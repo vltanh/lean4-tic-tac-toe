@@ -1,0 +1,28 @@
+{
+  "format": "five-cube-endpoint-inner-v1",
+  "roots": 6670,
+  "max_round": 8,
+  "entries": 7160118,
+  "files": {
+    "README.md": {
+      "bytes": 4800,
+      "sha256": "d394fde723f99e4c6d81cd3fb841d1fc23b8f2d4c79a36b2c5a85faba182ce33"
+    },
+    "domains.py": {
+      "bytes": 681,
+      "sha256": "e70a8974edad59b3d5757943d6a686b084560bdc236718e2ea2c0a5855924eff"
+    },
+    "routing.py": {
+      "bytes": 6093,
+      "sha256": "ea20b61a13bb36bd5f433c6243af25a9ea5e44595c56f29f70f31fddc6959c9b"
+    },
+    "verify.py": {
+      "bytes": 3411,
+      "sha256": "b80764602332db716e21251597d281640918265c7a8258706423183bf2795a0b"
+    },
+    "tables.tar.gz": {
+      "bytes": 9507453,
+      "sha256": "bf7b004c865e8fbdbddcfead9ab0efc582fe435a8e352d3f6b809db12fd206e4"
+    }
+  }
+}

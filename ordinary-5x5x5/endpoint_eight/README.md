@@ -54,17 +54,22 @@ When 93 is free, O6 creates a four on `{0,31,62,93,124}`: X7=93 enters the
 core, and every other X7 permits an immediate O7 win at 93. The checker
 verifies the incidence bounds that exclude an earlier X win.
 
-### Cases not proved by this package
+### Earlier opening interceptions
 
 This is **not yet the entire generic X4=4 branch**. Starting from
 `X4={1,4,57,a}`, `O3={33,62,91}`, the proposed earlier default moves are
-O4=0, O5=124 and O6=31. Their preemptions still require separate strategies:
+O4=0, O5=124 and O6=31. Two earlier preemptions still require separate strategies:
 
 | First unavailable default move | Exact outstanding condition |
 | --- | --- |
 | O4=0 | `a=0` |
 | O5=124 | O4 was legal, but X owns 124 by X5 |
-| O6=31 | O4 and O5 were legal, but X owns 31 by X6 |
+
+Early ownership of31 is covered by the separate
+[endpoint-inner continuation](../endpoint_inner/README.md). That certificate
+handles all6,670 complementary six-X positions. Together the two packages
+cover all260,130 positions with the displayed fixed X marks and O5 set,
+without requiring31 to be free.
 
 These conditions are stated in order, so the rows do not double-count a
 branch already excluded earlier. Earlier X ownership of 93 creates no additional exception once the
