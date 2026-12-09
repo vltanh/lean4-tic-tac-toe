@@ -3,3 +3,11 @@ import FiveCube.Tactic
 import FiveCube.PlanarPotential
 import FiveCube.PlanarOpening
 import FiveCube.Axes
+import FiveCube.CoreThreat
+import FiveCube.SliceCapacity
+import FiveCube.SliceSix
+import FiveCube.Greedy
+import FiveCube.CenterSliceA
+import FiveCube.CenterSliceB
+import FiveCube.SliceOpenings
+import FiveCube.CenterSliceSeven
