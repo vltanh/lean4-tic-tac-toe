@@ -27,6 +27,7 @@ python3 -B critical_five/verify.py
 python3 -B swapped_four/verify.py
 python3 -B generic_four/verify.py
 python3 -B endpoint_four/verify.py
+python3 -B early91_exception/verify.py
 python3 -B isolated_four/verify.py
 python3 -B core_structure/verify.py
 python3 -B -m slices.noncenter_six
