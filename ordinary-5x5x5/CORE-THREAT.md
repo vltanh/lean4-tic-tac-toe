@@ -2,6 +2,8 @@
 
 In the one-sided game on the full 5 × 5 × 5 board, X can open at the center and force a line containing four X marks and one empty cell by X's ninth move. This permits arbitrary legal O moves. O must then take the empty cell to avoid an X win on the next turn. In ordinary play the same strategy forces that threat unless O wins first. The initial game value remains open.
 
+Repeatedly claiming outside cells only after completing their core triples cannot force a win: an explicit O response defeats that entire attack class. The [core obstruction and two-core decomposition](CORE-STRUCTURE.md) describe this limitation and the additional interactions a successful attack would need to use.
+
 ## The 27-cell reduction
 
 Take the 27 cells whose coordinates all belong to $\{0,2,4\}$. Divide their coordinates by two to obtain the ordinary 3 × 3 × 3 cube. Each of its 49 winning triples lies on a five-cell line of the original board. Call the other two cells its tail.

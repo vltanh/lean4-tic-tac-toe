@@ -21,6 +21,8 @@ do
     "$work/$checker"
 done
 python3 -B four_round/verify.py
+python3 -B three_round/verify.py
+python3 -B core_structure/verify.py
 python3 -B -m slices.noncenter_six
 compile slices/two_rounds
 python3 -B -m slices.two_rounds "$work/two_rounds"
