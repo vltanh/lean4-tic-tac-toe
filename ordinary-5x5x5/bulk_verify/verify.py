@@ -145,22 +145,28 @@ def inferred_coverage(path):
     return compressed
 
 
-def verify(json_path, coverage_path=None, compiler="c++"):
+def verify_many(tables, compiler="c++"):
+    """Check several (JSON, coverage-or-None) pairs with one fresh compiler run."""
     require(__debug__, "Run Python with assertions enabled")
-    json_path = Path(json_path)
-    coverage_path = (Path(coverage_path) if coverage_path is not None
-                     else inferred_coverage(json_path))
-    data, total = load_table(json_path)
     require(shutil.which(compiler) is not None, f"C++ compiler not found: {compiler}")
     with tempfile.TemporaryDirectory(prefix="fivecube-bulk-check-") as temporary:
         directory = Path(temporary)
         normalized, coverage = directory / "table.txt", directory / "coverage.bin"
         executable = directory / "check"
-        write_normalized(data, normalized)
-        copy_coverage(coverage_path, coverage, total)
         subprocess.run([compiler, "-O3", "-std=c++20", str(HERE / "check.cpp"),
                         "-o", str(executable)], check=True)
-        subprocess.run([str(executable), str(normalized), str(coverage)], check=True)
+        for json_path, coverage_path in tables:
+            json_path = Path(json_path)
+            coverage_path = (Path(coverage_path) if coverage_path is not None
+                             else inferred_coverage(json_path))
+            data, total = load_table(json_path)
+            write_normalized(data, normalized)
+            copy_coverage(coverage_path, coverage, total)
+            subprocess.run([str(executable), str(normalized), str(coverage)], check=True)
+
+
+def verify(json_path, coverage_path=None, compiler="c++"):
+    verify_many([(json_path, coverage_path)], compiler)
 
 
 def main():

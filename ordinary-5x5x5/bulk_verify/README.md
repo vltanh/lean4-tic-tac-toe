@@ -22,6 +22,11 @@ The wrapper always compiles the included C++ source into a temporary directory.
 No compiled search library, SAT solver, support catalog, or supplied matching is
 loaded. Temporary files are removed on completion.
 
+Composite checkers can call `verify_many([(json_path, coverage_path), ...])`
+to compile once and check several complete tables. Each table still receives
+the same schema, local-game, full-enumeration, and fresh-matching checks.
+Passing `None` for a coverage path uses the usual filename inference.
+
 ## Table format
 
 The JSON object has five required fields:
