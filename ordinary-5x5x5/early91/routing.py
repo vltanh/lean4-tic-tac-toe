@@ -220,5 +220,3 @@ def check_prefix():
     return {'post_x4_roots':118,'x4_x5_histories':x5_count,'x4_x5_x6_histories':sum(records.values()),
             'x4_x5_x6_x7_histories':sum(counts.values()),'distinct_x6_o5_states':len(records),
             'counts':dict(counts),'small_frames':dict(branches),'doublecorner_x8_counts':dict(after8)}
-
-

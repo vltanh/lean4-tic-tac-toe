@@ -129,5 +129,3 @@ def commutation_exceptions():
             count+=1
         print('COMMUTATION',label,count,flush=True)
     return result
-
-
