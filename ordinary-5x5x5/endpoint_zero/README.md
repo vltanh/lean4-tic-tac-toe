@@ -97,9 +97,10 @@ rejected.
 
 For every support, the independent Python minimax solver verifies all five
 local planar games. A newly compiled standalone C++ checker independently
-regenerates the 109 lines, enumerates every direct-only table position, and reconstructs
-a fresh matching that reserves two disjoint free cells for every crossing
-line. Tables with explicit later continuations receive the same full-enumeration
+regenerates the 109 lines and enumerates every direct-only table position.
+It derives exact component Hall conditions once per support to prove that
+two disjoint free cells can be reserved for every crossing line, with fresh
+matching as a fallback. See the [matching proof](../matching_reduction/README.md). Tables with explicit later continuations receive the same full-enumeration
 and fresh-matching checks in the independent Python checker, including every
 ordinary branch of their later books. These local games and pairs give a permanent Maker–Breaker defense
 against X, hence an ordinary-game defense; an O win may terminate play earlier.

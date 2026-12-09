@@ -81,20 +81,26 @@ def domains():
     return d
 
 
+# The controller depends only on occupancy of these priority cells.  Keep the
+# lists shared with the symbolic core checker so its domain partition checks
+# the actual controller, rather than a separately reconstructed policy.
+CORE_PRIORITY={
+    'force93':((92,'force93_block92'),(94,'force93_pin92_block94'),
+               (90,'force93_pin92_94_block90')),
+    'force124':((120,'force124_default120'),(122,'force124_block122'),
+                (123,'force124_pin122_block123'),(121,'force124_pin122_123_block121')),
+    'early0':((120,'early0_default120'),(24,'early0_pin120_corner24'),
+              (104,'early0_pin120_24_corner104'),(20,'early0_pin120_24_104_corner20')),
+}
+CORE_GUARDED_LINES={
+    'force93':frozenset({90,91,92,93,94}),
+    'force124':frozenset({120,121,122,123,124}),
+}
+
+
 def default_reply(label,x):
-    if label=='force93':
-        for q,name in [(92,'force93_block92'),(94,'force93_pin92_block94'),
-                       (90,'force93_pin92_94_block90')]:
-            if q not in x:return q,name
-    elif label=='force124':
-        for q,name in [(120,'force124_default120'),(122,'force124_block122'),
-                       (123,'force124_pin122_block123'),(121,'force124_pin122_123_block121')]:
-            if q not in x:return q,name
-    else:
-        assert label=='early0'
-        for q,name in [(120,'early0_default120'),(24,'early0_pin120_corner24'),
-                       (104,'early0_pin120_24_corner104'),(20,'early0_pin120_24_104_corner20')]:
-            if q not in x:return q,name
+    for q,name in CORE_PRIORITY[label]:
+        if q not in x:return q,name
     raise AssertionError((label,x,'no free default'))
 
 
@@ -102,9 +108,16 @@ def commutation_exceptions():
     result={};ds=domains()
     for label,(xb,o) in CORE.items():
         variables=BOARD-xb-o;threatened=set()
+        guarded=CORE_GUARDED_LINES.get(label)
+        if guarded is not None:
+            # First-free priority play always blocks this line; if all its
+            # priority cells are occupied, X has already won. It therefore
+            # contributes no nonwinning forced-response exception.
+            assert guarded in map(frozenset,LINES) and not guarded&o
+            assert guarded-xb=={q for q,_ in CORE_PRIORITY[label]}
         for raw in LINES:
             line=set(raw)
-            if line&o:continue
+            if line&o or line==guarded:continue
             need=4-len(line&xb)
             if not 0<=need<=3:continue
             for chosen in combinations(sorted(line-xb),need):
@@ -129,3 +142,4 @@ def commutation_exceptions():
             count+=1
         print('COMMUTATION',label,count,flush=True)
     return result
+

@@ -1,9 +1,10 @@
 """Exhaustive ordinary routing. The public verifier first replays every named continuation."""
 from collections import Counter,defaultdict
 from itertools import combinations
+from math import comb
 from time import monotonic
 import json
-from early91.domains import B,O4,CORE,BOARD,LINES,domains,default_reply,BASE,commutation_exceptions
+from early91.domains import B,O4,CORE,CORE_PRIORITY,CORE_GUARDED_LINES,BOARD,LINES,domains,default_reply,BASE,commutation_exceptions
 
 FULL=(1<<125)-1
 def bits(s):return sum(1<<p for p in s)
@@ -36,7 +37,103 @@ def table(name,x7,o7,forced=None):
         assert not won(x7|p)
 
 
+def threatened_extensions(base,o,degree,guarded=()):
+    """All fixed-size extensions with a live line containing >=4 X marks.
+
+    Every such extension contains a seed completing some live line to four;
+    conversely every returned extension contains its generating seed.  This
+    exact union replaces enumeration of extensions having no possible threat.
+    Lines in guarded are omitted; the caller must separately prove them safe.
+    """
+    variables=BOARD-base-o;result=set()
+    for raw in LINES:
+        line=set(raw)
+        if line&o or bits(line) in guarded:continue
+        need=max(0,4-len(line&base))
+        if need>degree:continue
+        for seed in combinations(sorted(line-base),need):
+            for rest in combinations(sorted(variables-set(seed)),degree-need):
+                result.add(bits(base|set(seed)|set(rest)))
+    return result
+
+
 def check_cores():
+    """Prove all core routes using 11 families, 148 threats and 1 win witness.
+
+    See routing_quotient/README.md for the universal argument: first-free
+    priority domains partition the cardinality family; every position outside
+    threatened_extensions has no unguarded four. A first-free priority reply
+    blocks each guarded line and enters its table immediately.
+    """
+    source=commutation_exceptions()
+    repairs={(bits(r['x7']),bits(r['o6'])):r for r in source.values()}
+    assert len(repairs)==147
+    used=set();totals={};explicit=0;covered=0;wins_checked=0
+    for label,(base,o) in CORE.items():
+        xm,om=bits(base),bits(o);variables=BOARD-base-o
+        assert len(base)==4 and len(o)==6 and len(variables)==115
+        assert not base&o and not won(xm) and not won(om)
+        rules=CORE_PRIORITY[label];priority=[q for q,_ in rules]
+        assert len(priority)==len(set(priority)) and set(priority)<=variables
+        guarded=()
+        if label in CORE_GUARDED_LINES:
+            # The priorities are exactly the unowned cells of one winning
+            # line. Any legal priority reply therefore blocks that line.
+            line=bits(CORE_GUARDED_LINES[label])
+            assert line in LS and not line&om and bits(priority)==line&~xm
+            guarded=(line,)
+        family_total=0;required=set(base)
+        for index,(q,name) in enumerate(rules):
+            # Universal branch: X contains base and all earlier priorities,
+            # excludes q, and has exactly seven marks.  Every other X cell
+            # is arbitrary.  The table's base is exactly this required set.
+            assert index<=3 and TABLES[name]==(bits(required),om|(1<<q))
+            assert len(required)==4+index and q not in required
+            family_total+=comb(len(variables)-index-1,3-index)
+            required.add(q)
+        unresolved=max(0,3-len(priority))
+        no_reply_count=(comb(len(variables)-len(priority),unresolved)
+                        if len(priority)<=3 else 0)
+        if no_reply_count:
+            # The only exhausted priority list is 90,92,94 together with
+            # base cell 91 and fixed cell 93.  X has already won that line.
+            assert len(priority)==3 and no_reply_count==1 and won(bits(required))
+        total=comb(len(variables),3)
+        assert family_total+no_reply_count==total==246905
+        threatened=threatened_extensions(base,o,3,guarded)
+        assert len(threatened)=={'force93':48,'force124':48,'early0':52}[label]
+        assert no_reply_count==0 or bits(required) not in threatened
+        counts=Counter();counts['table']=total-len(threatened)-no_reply_count
+        if no_reply_count:
+            counts['already_won']=no_reply_count;wins_checked+=no_reply_count
+        # All omitted nonwinning states have no unguarded four. The free
+        # priority reply blocks the guarded line, and its table contains X.
+        for x in sorted(threatened):
+            assert x.bit_count()==7 and not x&om and xm&~x==0
+            assert not won(x)
+            hs=holes(x,om)
+            assert hs.bit_count()==1
+            q,name=default_reply(label,set(points(x)));qb=1<<q
+            assert not qb&(x|om)
+            if hs!=qb:
+                key=x,om;row=repairs[key];used.add(key)
+                assert row['core']==label and row['forced']==hs.bit_length()-1
+                assert row['default']==q and row['table']==name
+                assert bits(row['x'])==x|qb and bits(row['o'])==om|hs
+                counts['commutation']+=1
+            else:
+                table(name,x,om|qb)
+                counts['table']+=1
+        assert counts['already_won']==(1 if label=='force93' else 0)
+        assert sum(counts.values())==total
+        totals[label]=dict(counts);explicit+=len(threatened);covered+=total
+        print('CORE ROUTED SYMBOLICALLY',label,dict(counts),
+              '; explicit threat positions',len(threatened),flush=True)
+    assert used==set(repairs) and explicit==148 and wins_checked==1 and covered==740715
+    return totals
+
+
+def check_cores_exhaustive():
     source=commutation_exceptions()
     repairs={(bits(r['x7']),bits(r['o6'])):r for r in source.values()}
     assert len(repairs)==147
@@ -74,6 +171,12 @@ def check_cores():
 
 
 def check_prefix():
+    """Symbolic default; the original position loop is retained below for audit."""
+    from routing_quotient.sparse_prefix import check_prefix_sparse
+    return check_prefix_sparse()
+
+
+def check_prefix_exhaustive():
     assert len(B)==3 and len(O4)==4 and 31 in O4
     assert all(l&OM or (l&BM).bit_count()<=1 for l in LS)
     variables=sorted(BOARD-B-O4);assert len(variables)==118
@@ -220,3 +323,4 @@ def check_prefix():
     return {'post_x4_roots':118,'x4_x5_histories':x5_count,'x4_x5_x6_histories':sum(records.values()),
             'x4_x5_x6_x7_histories':sum(counts.values()),'distinct_x6_o5_states':len(records),
             'counts':dict(counts),'small_frames':dict(branches),'doublecorner_x8_counts':dict(after8)}
+

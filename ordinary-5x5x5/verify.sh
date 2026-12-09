@@ -26,6 +26,9 @@ python3 -B center_frontier/verify.py
 python3 -B center_five/verify.py
 python3 -B critical_five/verify.py
 python3 -B swapped_four/verify.py
+compile matching_reduction/test_hall_components
+"$work/test_hall_components"
+python3 -B matching_reduction/check_sixth.py
 python3 -B two_round/verify.py
 python3 -B isolated_four/verify.py
 python3 -B core_structure/verify.py

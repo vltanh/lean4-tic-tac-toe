@@ -1,5 +1,5 @@
 // Independent ordinary-game replay. Reuse only the public verifier's line
-// generator, strict integer parser, and fresh matching implementation.
+// generator, strict integer parser, and exact Hall/matching implementation.
 #define main public_bulk_checker_main
 #if __has_include("../bulk_verify/check.cpp")
 #include "../bulk_verify/check.cpp"

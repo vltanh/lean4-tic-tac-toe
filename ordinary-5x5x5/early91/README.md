@@ -22,6 +22,14 @@ The certificate archive is distributed as 13 parts, `tables.tar.gz.part00` throu
 
 The verifier checks all 30 universal continuation tables: 21,271,115 entries, including 37 explicitly checked positions where X has already won. The ordinary controller cannot reach those exclusions: it checks that X has no live four before each universal next-X table is entered. The 21,271,078 remaining entries each contain either a permanent defense or a complete later response book. It also checks all 147 exceptional forced-response books and all 179,408,970 ordered fourth-through-seventh X histories.
 
+The routing proof now handles its 1,007,630 distinct core and prefix positions
+using **185 explicit positions and 27 symbolic priority families**. Live-line
+geometry identifies every possible exceptional threat; first-free priority
+rules and guarded lines cover the rest. The original loops remain available
+for an independent exhaustive comparison. The 179,408,970 histories are the
+coverage count, not the number of iterations required by either implementation.
+[Logical proof and audit commands](../routing_quotient/README.md)
+
 ## Opening controller
 
 After O4=31, the fixed X marks `{1,57,91}` meet every unblocked winning line in at most one cell. The next two X moves are arbitrary.
@@ -42,7 +50,7 @@ An additional counterthreat handles 32 early sixth-move four-in-a-row states in 
 
 ## What is certified at a terminal handoff
 
-A terminal certificate partitions resources into five parallel 25-cell planes and disjoint pairs on the remaining crossing lines. Python independently solves each finite planar blocking game. A freshly compiled standalone checker reconstructs a full crossing-line matching for every table entry. The resulting local strategies and pair replies prevent every possible X winning line.
+A terminal certificate partitions resources into five parallel 25-cell planes and disjoint pairs on the remaining crossing lines. Python independently solves each finite planar blocking game. A freshly compiled checker constructs one matching per used support and derives exact component Hall inequalities for its entire variable-X family. It uses fresh per-position matching if a component is too large for that reduction. The resulting local strategies and pair replies prevent every possible X winning line. [Matching reduction and proof](../matching_reduction/README.md)
 
 The binary coverage arrays use colexicographic subset indices. Positive ordinary tokens select an explicit support. `0xffffffff` marks an already-winning X set, which is recomputed and checked. `0xfffffffe` marks a later response book: the native checker confirms that X has not already won, and Python separately binds that exact position to a recursively complete legal-response book. Missing entries are rejected.
 

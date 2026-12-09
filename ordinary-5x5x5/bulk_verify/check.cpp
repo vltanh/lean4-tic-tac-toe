@@ -1,6 +1,9 @@
-// Independent enumeration and fresh matching for a bulk handoff table.
+// Independent enumeration and exact Hall conditions for a bulk handoff table.
 // The Python wrapper checks local games before invoking this program.
-// No discovery implementation, certificate matcher, or cached matching is used.
+// One independently constructed matching per support identifies mandatory
+// cells. Component Hall inequalities then handle every assigned X subset.
+// --fresh-matchings retains the original per-position check; --audit-hall
+// compares both methods on every entry. No discovery code is imported.
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -13,8 +16,15 @@
 #include <stdexcept>
 #include <string>
 #include <vector>
+#include "../matching_reduction/hall_components.hpp"
 
 using Bits = unsigned __int128;
+
+#ifdef FIVECUBE_BULK_ALLOW_DEFERRED
+static constexpr bool allow_deferred = true;
+#else
+static constexpr bool allow_deferred = false;
+#endif
 
 static Bits bit(int p) { return Bits(1) << p; }
 static int count(Bits b) {
@@ -101,6 +111,8 @@ struct Row {
     // Crossing cells after removing fixed X, final O, and local support.
     // Variable X cells are removed afresh for every table entry.
     std::vector<Bits> crossing;
+    bool hall_ready = false;
+    fivecube_hall::Certificate hall;
 };
 
 // A fresh owner array is constructed for each position. Every crossing line
@@ -180,9 +192,13 @@ class Checker {
     std::vector<Row> rows;
     std::vector<Bits> possible_wins;
     std::vector<std::uint32_t> coverage;
-    std::uint64_t checked = 0, certified = 0, excluded = 0;
+    std::uint64_t checked = 0, certified = 0, excluded = 0, deferred = 0;
     std::array<int, 4> selected{};
     Matching matching;
+    bool fresh_matchings = false, audit_hall = false;
+    std::uint64_t template_checks = 0, hall_checks = 0, fresh_checks = 0;
+    std::uint64_t hall_subsets = 0, hall_cuts = 0;
+    unsigned max_component = 0;
     std::chrono::steady_clock::time_point started;
 
     std::string location() const {
@@ -203,14 +219,43 @@ class Checker {
         if (token == 0xffffffffU) {
             if (!x_won) throw std::runtime_error(location() + ": exclusion sentinel on a nonwinning X set");
             ++excluded;
+        } else if (allow_deferred && token == 0xfffffffeU) {
+            if (x_won) throw std::runtime_error(location() + ": deferred book on already-winning X set");
+            ++deferred; // The mixed-table Python verifier binds and replays each book.
         } else {
             if (token < 1 || token > rows.size())
                 throw std::runtime_error(location() + ": missing or invalid support ID");
             if (x_won) throw std::runtime_error(location() + ": X has already won before O's reply");
-            const auto &row = rows[token - 1];
+            auto &row = rows[token - 1];
             if (variable_x & (row.final_o | row.local))
                 throw std::runtime_error(location() + ": X overlaps O's reply or local support");
-            if (!matching.check(row, variable_x))
+            bool accepted;
+            if (fresh_matchings) {
+                ++fresh_checks;
+                accepted = matching.check(row, variable_x);
+            } else {
+                if (!row.hall_ready) {
+                    row.hall = fivecube_hall::build(row.crossing, degree);
+                    row.hall_ready = true;
+                    ++template_checks;
+                    hall_subsets += row.hall.hall_subsets;
+                    hall_cuts += row.hall.cuts.size();
+                    max_component = std::max(max_component, row.hall.max_component);
+                }
+                if (row.hall.supported) {
+                    ++hall_checks;
+                    accepted = row.hall.accepts(variable_x);
+                } else {
+                    ++fresh_checks;
+                    accepted = matching.check(row, variable_x);
+                }
+                if (audit_hall) {
+                    ++fresh_checks;
+                    require(accepted == matching.check(row, variable_x),
+                            location() + ": Hall/fresh matching disagreement");
+                }
+            }
+            if (!accepted)
                 throw std::runtime_error(location() + ": no full transversal matching for support " + std::to_string(token));
             ++certified;
         }
@@ -235,7 +280,9 @@ class Checker {
     }
 
 public:
-    Checker(const std::string &table_path, const std::string &coverage_path) {
+    Checker(const std::string &table_path, const std::string &coverage_path,
+            bool fresh = false, bool audit = false)
+        : fresh_matchings(fresh), audit_hall(audit) {
         std::ifstream input(table_path);
         require(bool(input), "Cannot open normalized table");
         std::string format;
@@ -244,7 +291,7 @@ public:
         require(degree >= 1, "degree must be at least one");
         const int nx = int(integer(input, 125)), no = int(integer(input, 125));
         const int nv = int(integer(input, 125));
-        const auto nr = integer(input, 0xfffffffeU);
+        const auto nr = integer(input, allow_deferred ? 0xfffffffdU : 0xfffffffeU);
         require(nx + degree == no + 1 && nv >= degree, "Invalid ordinary move counts");
         base_x = read_cells(input, nx);
         base_o = read_cells(input, no);
@@ -316,20 +363,28 @@ public:
     void run() {
         started = std::chrono::steady_clock::now();
         enumerate(degree, int(variables.size()), 0, 0);
-        require(checked == coverage.size() && certified + excluded == checked,
+        require(checked == coverage.size() && certified + excluded + deferred == checked,
                 "Incomplete table enumeration");
         const auto seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - started).count();
         std::cout << "Verified " << certified << " handoffs and " << excluded
-                  << " already-winning X exclusions; all " << checked
-                  << " colex entries checked with fresh full matchings ("
-                  << seconds << "s)." << std::endl;
+                  << " already-winning X exclusions and " << deferred
+                  << " deferred books; all " << checked
+                  << " colex entries checked (" << seconds << "s).\n"
+                  << "Matching reduction: " << template_checks << " template matchings; "
+                  << hall_checks << " exact Hall checks; " << fresh_checks
+                  << " fresh position matchings; " << hall_cuts << " retained quotas; "
+                  << hall_subsets << " component subsets; largest component "
+                  << max_component << " lines." << std::endl;
     }
 };
 
 int main(int argc, char **argv) {
     try {
-        require(argc == 3, "Usage: check NORMALIZED_TABLE COVERAGE");
-        Checker checker(argv[1], argv[2]);
+        const bool fresh = argc == 4 && std::string(argv[3]) == "--fresh-matchings";
+        const bool audit = argc == 4 && std::string(argv[3]) == "--audit-hall";
+        require(argc == 3 || fresh || audit,
+                "Usage: check NORMALIZED_TABLE COVERAGE [--fresh-matchings|--audit-hall]");
+        Checker checker(argv[1], argv[2], fresh, audit);
         checker.run();
         return 0;
     } catch (const std::exception &error) {

@@ -2,6 +2,18 @@
 
 X and O alternately mark one empty cell. The first to own five collinear cells wins. There are 109 winning lines, comprising 75 coordinate-axis lines, 30 diagonals in coordinate planes, and four body diagonals. **The perfect-play outcome from the empty board remains open.** The results below concern the ordinary game and, where indicated, the stronger defensive task in which only X can win.
 
+## Logical reductions in the verifier
+
+The early-91 routing proof now replaces 1,007,630 position checks with
+**185 explicit positions and 27 symbolic priority families**. The shared
+handoff verifier uses mandatory-cell contraction and component Hall
+inequalities: the normal eighth-round family needs **39,966 template
+matchings instead of 6,672,864 fresh position matchings**. Independent
+exhaustive comparisons give exactly the same answers. These reductions
+preserve the existing strategy domains; the missing opening controller
+remains the obstacle to an empty-board proof.
+[Arguments, examples, verification, and remaining scope](LOGICAL-REDUCTIONS.md)
+
 ## Why the five-cube is harder
 
 The six-cube draw reaches independent, defensible local games after two or three rounds for every opening continuation. The five-cube has 109 five-cell winning lines sharing 125 cells. The six-cube has 148 six-cell lines sharing 216 cells. On an empty board the defender has room for 62 disjoint pairs on the five-cube and 108 on the six-cube. Since two distinct lines share at most one cell, a pair protects at most one line. The initial shortage is therefore 47 pairs on the five-cube and 40 on the six-cube. The five-cube also has a center where 13 lines meet. At most seven meet at any six-cube cell. [Six-cube proof and strategy](https://github.com/vltanh/lean4-tic-tac-toe/pull/1)
@@ -76,7 +88,7 @@ From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler 
 sh verify.sh
 ```
 
-The Lean kernel checks the ordinary opening reduction, pure pairings, planar support bounds, explicit local response books, the center threat and the restricted potential strategy. To run the Lean portion alone, use `LEAN_NUM_THREADS=1 lake build`. The C++ checks reproduce the plane calculations for the eleven-move defense and the opening-specific capacity and matching obstructions. The Python checks replay the three-round strategy, the center frontier, the critical five-round branch, the swapped fourth-move branch, the third unused body-diagonal branch, the earlier four-round positions, the core incidence arguments, and the remaining noncentral six-round witnesses. The center-five, endpoint, eighth-round, and inner-diagonal families combine exact Python local-game checks with independent C++ enumeration and fresh matchings for every position. These new response books and the bulk families are not yet formalized in Lean. The case notes give the mathematical arguments connecting these finite checks to ordinary play. [Complete replay](verify.sh) · [Three-round proof](THREE-ROUND.md) · [Five-round center defense](center_five/README.md) · [Center frontier](center_frontier/README.md) · [Endpoint continuation](endpoint_eight/README.md) · [Eighth-round family](normal_eight/README.md) · [Inner-diagonal family](inner_diagonal/README.md) · [Eleven-move proof](ELEVEN.md) · [Ordinary-game interpretation of a pairing](FiveCube/Positions.lean)
+The Lean kernel checks the ordinary opening reduction, pure pairings, planar support bounds, explicit local response books, the center threat and the restricted potential strategy. To run the Lean portion alone, use `LEAN_NUM_THREADS=1 lake build`. The C++ checks reproduce the plane calculations for the eleven-move defense and the opening-specific capacity and matching obstructions. The Python checks replay the three-round strategy, the center frontier, the critical five-round branch, the swapped fourth-move branch, the third unused body-diagonal branch, the earlier four-round positions, the core incidence arguments, and the remaining noncentral six-round witnesses. The center-five, endpoint, eighth-round, and inner-diagonal families combine exact Python local-game checks with independent enumeration and exact transverse-pair checks. The shared bulk checker uses component Hall conditions derived once per support, with fresh matching as a fallback; the separate center-five checker retains fresh position matchings. These new response books and the bulk families are not yet formalized in Lean. The case notes give the mathematical arguments connecting these finite checks to ordinary play. [Complete replay](verify.sh) · [Three-round proof](THREE-ROUND.md) · [Five-round center defense](center_five/README.md) · [Center frontier](center_frontier/README.md) · [Endpoint continuation](endpoint_eight/README.md) · [Eighth-round family](normal_eight/README.md) · [Inner-diagonal family](inner_diagonal/README.md) · [Eleven-move proof](ELEVEN.md) · [Ordinary-game interpretation of a pairing](FiveCube/Positions.lean)
 
 ## Relation to prior work
 

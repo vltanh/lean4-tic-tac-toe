@@ -24,8 +24,14 @@ loaded. Temporary files are removed on completion.
 
 Composite checkers can call `verify_many([(json_path, coverage_path), ...])`
 to compile once and check several complete tables. Each table still receives
-the same schema, local-game, full-enumeration, and fresh-matching checks.
+the same schema, local-game, full-enumeration, and exact pairability checks.
 Passing `None` for a coverage path uses the usual filename inference.
+
+The default pairability check uses the [component Hall reduction](../matching_reduction/README.md).
+Pass `--fresh-matchings` to run the original matching search on every position,
+or `--audit-hall` to compare both methods on every position. The corresponding
+keyword arguments to `verify` and `verify_many` are `fresh_matchings=True` and
+`audit_hall=True`.
 
 ## Table format
 
@@ -72,11 +78,27 @@ All support cells must be outside the fixed X marks and final O marks.
 The C++ phase independently regenerates the 109 geometric winning lines and
 reconstructs the local support cells from the axis and five masks. For every
 subset, in colex order, it checks X's winning lines and rejects occupation of
-O's reply or any local support cell. It removes every O-blocked line, separates
-planar from crossing lines, and assigns two distinct available cells to every
-crossing line through a bipartite matching. Each position starts with an empty
-matching. Its augmenting-path search does not reuse a preceding position's
-matching or invoke any discovery code.
+O's reply or any local support cell. It removes every O-blocked line and
+separates planar from crossing lines.
+
+For each support when first used, a fresh matching fills two slots per crossing
+line. Alternating reachability identifies cells required by every matching.
+Removing this mandatory block leaves components with disjoint neighborhoods.
+Hall's theorem gives an exact condition for each remaining line family S:
+the variable X cells may occupy at most `|N(S)| - 2|S|` of its available cells.
+Conditions whose allowance exceeds the deletion budget are automatic; implied
+conditions are removed. Subsequent X subsets need only these count comparisons.
+All matching witnesses and conditions are reconstructed from the geometry.
+
+A component larger than 22 lines uses the original fresh matcher, so the
+resource limit cannot silently discard an obligation. The normal eighth-round
+table has no such fallback: its 6,672,864 nonwinning entries use 39,966 template
+matchings and 292,692 retained inequalities. A complete audit compared the
+reduced predicate with a fresh matching for every one of those entries.
+
+The mixed-table wrapper in `early91/bulk_mixed.cpp` uses this same implementation
+with the additional deferred-book sentinel enabled. Its Python caller still
+binds and independently replays every deferred response book.
 
 The exact local games and these disjoint crossing pairs together give a
 Maker–Breaker defense from the post-reply position. Such a defense prevents

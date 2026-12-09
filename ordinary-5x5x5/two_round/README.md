@@ -65,6 +65,10 @@ not establish the result without the independently verified constituents.
 The handoffs use exact local-game checks and disjoint matching certificates
 to defend against arbitrary play for the remainder of the game.
 
+The default replay now uses [symbolic routing and component Hall conditions](../LOGICAL-REDUCTIONS.md).
+These reduce repeated verification while preserving the same complete
+continuation domains. Exhaustive comparison modes remain available.
+
 **The ordinary empty-board outcome remains open.** This theorem starts
 after the specified two-round prefix. It does not supply a reply to every
 possible second X move, nor a defense against the center opening. These

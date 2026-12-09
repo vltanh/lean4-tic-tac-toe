@@ -1,8 +1,9 @@
 """Independently verify a complete table of planar-support handoffs.
 
-Python checks the schema and solves every local game. A freshly compiled,
-standalone C++20 program enumerates the complete table and reconstructs every
-crossing-line matching. Neither phase imports or links any discovery code.
+Python checks the schema and solves every local game. A freshly compiled
+C++20 program enumerates the complete table. One matching per used support
+reduces its crossing-line obligations to exact component Hall inequalities.
+Neither phase imports or links any discovery code.
 """
 from argparse import ArgumentParser
 import gzip
@@ -145,9 +146,10 @@ def inferred_coverage(path):
     return compressed
 
 
-def verify_many(tables, compiler="c++"):
+def verify_many(tables, compiler="c++", *, fresh_matchings=False, audit_hall=False):
     """Check several (JSON, coverage-or-None) pairs with one fresh compiler run."""
     require(__debug__, "Run Python with assertions enabled")
+    require(not (fresh_matchings and audit_hall), "Choose only one matching audit mode")
     require(shutil.which(compiler) is not None, f"C++ compiler not found: {compiler}")
     with tempfile.TemporaryDirectory(prefix="fivecube-bulk-check-") as temporary:
         directory = Path(temporary)
@@ -162,11 +164,15 @@ def verify_many(tables, compiler="c++"):
             data, total = load_table(json_path)
             write_normalized(data, normalized)
             copy_coverage(coverage_path, coverage, total)
-            subprocess.run([str(executable), str(normalized), str(coverage)], check=True)
+            mode = (["--fresh-matchings"] if fresh_matchings else
+                    ["--audit-hall"] if audit_hall else [])
+            subprocess.run([str(executable), str(normalized), str(coverage), *mode], check=True)
 
 
-def verify(json_path, coverage_path=None, compiler="c++"):
-    verify_many([(json_path, coverage_path)], compiler)
+def verify(json_path, coverage_path=None, compiler="c++", *,
+           fresh_matchings=False, audit_hall=False):
+    verify_many([(json_path, coverage_path)], compiler,
+                fresh_matchings=fresh_matchings, audit_hall=audit_hall)
 
 
 def main():
@@ -175,8 +181,14 @@ def main():
     parser.add_argument("coverage", type=Path, nargs="?",
                         help="Little-endian uint32 coverage, optionally gzip compressed")
     parser.add_argument("--compiler", default="c++", help="C++20 compiler executable")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--fresh-matchings", action="store_true",
+                       help="use the original fresh matching for every position")
+    modes.add_argument("--audit-hall", action="store_true",
+                       help="compare Hall and fresh matching on every position")
     args = parser.parse_args()
-    verify(args.table, args.coverage, args.compiler)
+    verify(args.table, args.coverage, args.compiler,
+           fresh_matchings=args.fresh_matchings, audit_hall=args.audit_hall)
 
 
 if __name__ == "__main__":

@@ -45,10 +45,12 @@ colex order. Both files are ordinary gzip streams; the uncompressed coverage
 is a little-endian unsigned 32-bit array.
 
 The [independent bulk verifier](../bulk_verify/README.md) checks every local
-game by exact minimax and every table entry by a fresh full matching. It
-regenerates all 109 winning lines, verifies the legal O move and unoccupied
-local supports, and assigns two distinct free cells to every remaining
-transverse line. These pairs and the local games give a defense against every
+game by exact minimax and every table entry by exact component Hall conditions
+derived from one matching per support. It regenerates all 109 winning lines,
+verifies the legal O move and unoccupied local supports, and proves that two
+distinct free cells can be assigned to every remaining transverse line. The
+[matching reduction](../matching_reduction/README.md) proves the equivalence;
+`--audit-hall` compares it with fresh matching on every entry. These pairs and the local games give a defense against every
 future X move. No discovery library, search catalogue, SAT solver, or supplied
 matching is trusted.
 
