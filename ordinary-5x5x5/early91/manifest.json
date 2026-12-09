@@ -1,0 +1,100 @@
+{
+  "format": "five-cube-early-91-v1",
+  "roots": 118,
+  "max_round": 10,
+  "table_entries": 21271115,
+  "nonwinning_entries": 21271078,
+  "files": {
+    "README.md": {
+      "bytes": 4867,
+      "sha256": "b22ace866592197cdded00c24c9e0977ea229cb2c7ea8936d4cad32a80d494ac"
+    },
+    "bulk_mixed.cpp": {
+      "bytes": 14383,
+      "sha256": "9c7828a5ad3640073d96437ca80330ea148f77e1b9b5bd74ad08e407ec4a7265"
+    },
+    "domains.py": {
+      "bytes": 5528,
+      "sha256": "3aa5fa28bf4aa2f89261305708ba5a836b666f863bfae184514b9137f49a8aa6"
+    },
+    "routing.py": {
+      "bytes": 10536,
+      "sha256": "3be1d057e35e5b5a7a6223338083838c6de0c28688c4edff9ac0a9b0ff8a6883"
+    },
+    "tables.tar.gz.part00": {
+      "bytes": 3000000,
+      "sha256": "f7a0f20f32e6b05b6f7be30b81f947ebede8db3ac61dc82d7cfd114c4477486b"
+    },
+    "tables.tar.gz.part01": {
+      "bytes": 3000000,
+      "sha256": "c3a9c683252ba95ae110227b1db29a84560890aecb143ed5a792e7f5ae9f3c08"
+    },
+    "tables.tar.gz.part02": {
+      "bytes": 3000000,
+      "sha256": "6b33b5dffdc870be89f749667d5b8825da19f34dd409f881a9bacfcdf981900d"
+    },
+    "tables.tar.gz.part03": {
+      "bytes": 3000000,
+      "sha256": "b08f7c3d088a4cdc5d5e7880a75ef6936eb0bc59fff9444a0fafed0035fb3b31"
+    },
+    "tables.tar.gz.part04": {
+      "bytes": 3000000,
+      "sha256": "745c731eddc70d0bbf36d0ca77148f7cff0fdbde49c8c252fa17ace6d50f8df5"
+    },
+    "tables.tar.gz.part05": {
+      "bytes": 3000000,
+      "sha256": "f85f02b3cd51a1d39d11317ea76c120c10b1202ac4406824a7f40af1555de668"
+    },
+    "tables.tar.gz.part06": {
+      "bytes": 3000000,
+      "sha256": "8ca15bfffda537838c4826553ec0ae3ab970dc4e0fac3068fd5fe4255fcf64d3"
+    },
+    "tables.tar.gz.part07": {
+      "bytes": 3000000,
+      "sha256": "1c0b32d22ada607c2646ac00475c6b6885ee70107a3f5c671ca9e51d88eea9cc"
+    },
+    "tables.tar.gz.part08": {
+      "bytes": 3000000,
+      "sha256": "b8f97f250fae2b8c568214f81a571d41859fe7379b3489e30a0fd780566ae901"
+    },
+    "tables.tar.gz.part09": {
+      "bytes": 3000000,
+      "sha256": "8e264a183e39765e976377f29782f3300201f420447eb55e9720fe7cdd7cc434"
+    },
+    "tables.tar.gz.part10": {
+      "bytes": 3000000,
+      "sha256": "c28498b898a59cbaad889fc982735bed300d5ceaf6fb6a7359d40c6ff5561406"
+    },
+    "tables.tar.gz.part11": {
+      "bytes": 3000000,
+      "sha256": "2a376b5fcfb7011c52763316e008ab82e6f914bbb4089294286b7fb7c199546f"
+    },
+    "tables.tar.gz.part12": {
+      "bytes": 1646038,
+      "sha256": "3e09f182796ac2130d4cc9c9dce1520419e90abc34c3a02ae4591b0b62e892e3"
+    },
+    "verify.py": {
+      "bytes": 8794,
+      "sha256": "24ee2e41cc4d89d327c659edfb06ce84dbe3b7c17465b27b8f19be1e1263bd0a"
+    }
+  },
+  "archive": {
+    "bytes": 37646038,
+    "sha256": "7c0ce351af2396c563b9117e83f0cfb0d724d84174c7b4fe2e02e6b25ddc105c",
+    "ordered_parts": [
+      "tables.tar.gz.part00",
+      "tables.tar.gz.part01",
+      "tables.tar.gz.part02",
+      "tables.tar.gz.part03",
+      "tables.tar.gz.part04",
+      "tables.tar.gz.part05",
+      "tables.tar.gz.part06",
+      "tables.tar.gz.part07",
+      "tables.tar.gz.part08",
+      "tables.tar.gz.part09",
+      "tables.tar.gz.part10",
+      "tables.tar.gz.part11",
+      "tables.tar.gz.part12"
+    ]
+  }
+}
