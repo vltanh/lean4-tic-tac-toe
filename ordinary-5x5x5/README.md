@@ -46,6 +46,8 @@ A round consists of one X move and one O move. Each entry is the minimum over le
 
 A central coordinate plane has one coordinate fixed at 2. For a center opening, sort the absolute coordinate distances of the O mark from the center, identifying triples under a simultaneous exchange of distances 1 and 2. The constructive bounds allow both players to choose the intervening moves. The impossibility bounds hold under every legal continuation. [Noncentral openings](SLICE-OPENINGS.md) · [Center openings](CENTER-EIGHT.md) · [Pure pairings](PAIRING.md)
 
+Even after any two complete rounds have been prescribed, some legal continuation reaches a permanent five-slice defense by round twelve. This bound covers all 232,593,000 ordered four-move histories. [Two-round extension and replay](PREFIXES.md)
+
 ## A solved subgame
 
 **The game with all 75 axes and any two prescribed body diagonals is a draw.** After a center opening, O can block the two chosen diagonals in the first two replies and then defend every axis. After any of the 124 noncentral openings, taking the center defends all 75 axes and all ten nonaxial lines through the center simultaneously. That leaves 24 diagonals on which X could still win. The proof uses disjoint twelve-cell local games and matched pairs after two rounds. Strategy stealing rules out an O win from the empty board under the restricted ordinary rules. [Axis defense](AXES.md)
