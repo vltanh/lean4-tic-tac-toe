@@ -23,6 +23,7 @@ done
 python3 -B four_round/verify.py
 python3 -B three_round/verify.py
 python3 -B center_frontier/verify.py
+python3 -B center_five/verify.py
 python3 -B critical_five/verify.py
 python3 -B swapped_four/verify.py
 python3 -B two_round/verify.py
