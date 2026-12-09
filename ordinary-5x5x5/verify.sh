@@ -27,6 +27,7 @@ python3 -B critical_five/verify.py
 python3 -B swapped_four/verify.py
 python3 -B diagonal_two/verify.py
 python3 -B normal_eight/verify.py
+python3 -B inner_diagonal/verify.py
 python3 -B core_structure/verify.py
 python3 -B -m slices.noncenter_six
 compile slices/two_rounds
