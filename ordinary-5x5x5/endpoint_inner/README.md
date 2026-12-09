@@ -15,8 +15,10 @@ This closes the early occupation of31 excluded from the
 [earlier endpoint continuation](../endpoint_eight/README.md). Together the
 two certificates cover all 260,130 positions immediately after X6 with
 X's fixed marks `{1,4,57}`, any three additional X marks, and the stated O5.
-Earlier occupation of0 or124, before the stated O moves, requires separate
-opening continuations. The empty-board outcome remains open.
+Earlier occupation of124 is handled by the
+[early-124 continuation](../endpoint_early124/README.md). The preceding
+interception at0 still requires a separate opening continuation.
+The empty-board outcome remains open.
 
 Cells use the index `25*x + 5*y + z`, with coordinates in `0..4`. All 109
 ordinary five-cell straight lines are winning lines. These certificates are

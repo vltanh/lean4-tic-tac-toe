@@ -58,12 +58,15 @@ verifies the incidence bounds that exclude an earlier X win.
 
 This is **not yet the entire generic X4=4 branch**. Starting from
 `X4={1,4,57,a}`, `O3={33,62,91}`, the proposed earlier default moves are
-O4=0, O5=124 and O6=31. Two earlier preemptions still require separate strategies:
+O4=0, O5=124 and O6=31. The remaining earlier interception is:
 
 | First unavailable default move | Exact outstanding condition |
 | --- | --- |
 | O4=0 | `a=0` |
-| O5=124 | O4 was legal, but X owns 124 by X5 |
+
+Early ownership of124 is covered by the separate
+[early-124 continuation](../endpoint_early124/README.md), for all117
+positions `X5={1,4,57,124,a}`, `O4={0,33,62,91}`, through O8.
 
 Early ownership of31 is covered by the separate
 [endpoint-inner continuation](../endpoint_inner/README.md). That certificate
