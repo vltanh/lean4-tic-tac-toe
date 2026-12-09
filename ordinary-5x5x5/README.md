@@ -20,9 +20,21 @@ X and O alternately mark one empty cell. The first to own five collinear cells w
 
 Coordinates run from 0 through 4. The center opening has precisely the other five first-move representatives as reply representatives. In addition to coordinate permutations and reflections, a common permutation of the five levels that commutes with reversal preserves every full line. Lean proves that the generators preserve ordinary wins at every horizon and checks the two-ply reduction. Dvořák and Valla characterize the general line-preserving group. [Automorphisms of the Cube](https://arxiv.org/abs/1610.05498)
 
+## Earliest pairing after a specified first move and reply
+
+A round consists of one X move followed by one O move. On fixing both first moves, the minimum over all legal continuations depends only on the following three conditions. A central coordinate plane has at least one coordinate fixed at 2.
+
+| First round | Earliest possible pairing | Opening/reply classes | Labeled opening/reply pairs |
+|---|---:|---:|---:|
+| X takes the center | 12 | 5 | 124 |
+| X opens elsewhere and O takes a noncentral cell in a central coordinate plane | 11 | 79 | 7,380 |
+| All other legal first rounds | 10 | 73 | 7,996 |
+
+These 15,500 ordered pairs exhaust the legal first rounds. Each upper bound allows both players to choose later moves to reach the exhibited position. Each lower bound holds regardless of their choices. [Sharpness proof and certificates](PAIRING.md)
+
 ## A solved subgame
 
-O can defend all 75 axis-parallel lines for the entire game, with complete freedom in choosing the first legal reply. This also defends any one prescribed additional diagonal, since O can open on it. After any of the 124 noncentral X openings, taking the center defends all 75 axes and all ten nonaxial lines through the center simultaneously. The proof uses disjoint twelve-cell local games and matched pairs after two rounds. In the ordinary game, strategy stealing rules out an O win from the empty board, so the restricted game is a draw. [Axis defense](AXES.md)
+**The game with all 75 axes and any two prescribed body diagonals is a draw.** After a center opening, O can block the two chosen diagonals in the first two replies and then defend every axis. After any of the 124 noncentral openings, taking the center defends all 75 axes and all ten nonaxial lines through the center simultaneously. That leaves 24 diagonals on which X could still win. The proof uses disjoint twelve-cell local games and matched pairs after two rounds. Strategy stealing rules out an O win from the empty board under the restricted ordinary rules. [Axis defense](AXES.md)
 
 ## Verification
 
@@ -32,7 +44,7 @@ From this directory, run the following with the pinned Lean 4.36.0 toolchain.
 lake build
 ```
 
-The build uses the Lean standard library. It checks the ordinary-game opening reduction, the numerical pairing witnesses and their defensive responses, the planar potential lemma and its sharp projected opening bound of 28/32, and the finite local certificates for the axis game. The ten-move geometric argument, the incidence bounds underlying the earliest-pairing theorem, and the composition of the axis defenses are given in the accompanying proofs. [Ordinary-game interpretation of the pairing certificates](FiveCube/Positions.lean)
+The build uses the Lean standard library. It checks the ordinary-game opening reduction, the pairing witnesses and the 157 symmetry mappings, the planar potential lemma and its sharp projected opening bound of 28/32, and the local certificates for the axis game. It also proves a forced ordinary win from a specified reachable nine-mark X position. This example exhibits the obstruction to extending the ten-move proof by the same fork argument. [Tactical position](FiveCube/Tactic.lean) The ten-move geometric argument, the incidence bounds underlying the earliest-pairing theorem, and the composition of the axis defenses are given in the accompanying proofs. [Ordinary-game interpretation of the pairing certificates](FiveCube/Positions.lean)
 
 ## Relation to prior work
 

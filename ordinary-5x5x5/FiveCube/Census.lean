@@ -36,6 +36,10 @@ set_option maxHeartbeats 0
 
 theorem six_openings : firstMoves = representatives := by decide
 
+theorem opening_orbit_sizes : representatives.map
+    (fun a => ((frames.map fun w => applyWord w a).eraseDups).length) =
+    [16,48,24,24,12,1] := by decide
+
 theorem reply_counts : representatives.map (fun a => (replies a).length) =
     [23,47,32,27,23,5] := by decide
 

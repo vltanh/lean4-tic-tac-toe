@@ -100,6 +100,25 @@ departure from P comes on move nine or ten, that move creates no immediate
 threat and the same conclusion follows. The argument gives no bound on
 the outcome from move eleven onward once Maker has left the plane.
 
+### Why the eight-mark fork lemma stops there
+
+Use coordinates 0 through 4. After Maker's ninth move, give Maker the nine
+cells `(j,0,0)`, `(0,j,0)`, and `(1,0,j)` for `j = 1,2,3`. Give Breaker
+the eight cells `(x,y,4)` with `x,y ∈ {1,2,3}`, omitting `(1,1,4)`.
+These disjoint sets can be played in any alternating order within each color.
+No earlier line could have been completed, since neither final set contains
+a full line.
+
+The nine Maker marks are noncoplanar. Breaker must take `(1,0,4)` to stop
+an immediate win. Maker can then take the origin, creating threats at
+`(4,0,0)` and `(0,4,0)`. Breaker has at most three marks on any line even
+after the forced reply, so cannot win first. Maker therefore wins by move
+eleven from this position under ordinary rules. This example establishes
+the limit of the eight-mark lemma. The Lean theorems `position_counts`,
+`position_live`, and `forced_win` in `FiveCube/Tactic.lean` check the
+position and forced ordinary-game win with four plies left. Whether Maker
+can force such a position from the empty board remains open.
+
 ### A separate defense allowing six moves outside the plane
 
 Use the same carrier and planar initialization. Once P is determined, answer

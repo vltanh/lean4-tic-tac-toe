@@ -2,9 +2,10 @@
 
 **Theorem.** In Maker–Breaker play on the 5×5×5 board, Breaker can prevent Maker from taking any of the 75 axis-parallel lines. Breaker may choose any legal first reply. In ordinary play this gives a draw for the game with those 75 winning lines.
 
-The opening freedom gives two consequences for the ordinary 109-line board.
+The opening freedom gives three consequences for the ordinary 109-line board.
 
 * Against any one prescribed additional diagonal, choose the first reply on an unoccupied cell of that diagonal. Breaker then protects the 75 axes and the additional diagonal throughout play.
+* Breaker can protect **77 prescribed lines** from every opening: all axes and any two space diagonals. The center opening uses both of Breaker’s initial replies, as proved below.
 * If Maker opens anywhere except the center, Breaker can occupy the center and protect **85 lines** at once. These comprise all 75 axes, all four space diagonals, and the six face-direction diagonals in the three central coordinate planes. This holds for all 124 noncentral openings. The other 24 face-direction diagonals still offer winning opportunities.
 
 The defense is stated for Maker–Breaker play, in which Breaker's own lines have no effect. It therefore remains valid until an ordinary game ends. On the restricted board, the standard strategy-stealing argument precludes a win for the second player under optimal play. Equivalently, the first player can use the same blocking strategy with a surplus mark to prevent the second player from completing an axis.
@@ -31,10 +32,16 @@ For Maker's second move, each coordinate that uses a previously unseen digit can
 
 These 25 cases exhaust all legal openings through Maker's second turn. In each case the certificate gives Breaker's second move, five disjoint copies of the twelve-cell game, and disjoint ordinary pairs. The four opening marks are excluded from all groups. A typical construction places one local game per layer by choosing four rows, four columns, and deleting a matching of their intersections. The table supplies the actual cells for each opening.
 
+## Choosing both opening replies
+
+Suppose the first Maker move and the first two Breaker replies have three distinct values in each coordinate. They can be labeled `000`, `111`, and `222`, respectively. For the second Maker move, relabel any fresh coordinate digit as 3 and sort its three digits. There are 20 nondecreasing triples from four digits. Removing the three occupied cells gives 17 legal second moves. The table `prescribedCases` gives axis defenses for all 17. Seven cases are shared with the first table. Breaker can therefore choose any legal second reply meeting the coordinate condition after seeing Maker's second move.
+
+To protect two prescribed space diagonals, play at their common center whenever it is available. If Maker opens at the center, place the first Breaker mark at an outer corner of the first prescribed diagonal. The second prescribed diagonal contains two inner-cube corners, each having all coordinates in {1,3}. At most one is occupied by Maker's second move. Choose the other as the second Breaker mark. The opening Maker mark has all its coordinates equal to 2 and the first Breaker mark uses only 0 and 4. The required coordinate condition holds, so Breaker protects every axis. Both prescribed space diagonals already contain Breaker marks.
+
 ## Composing the defenses
 
 Every axis either contains an opening Breaker mark, contains both cells of a response pair, or contains the three cells of a local target. Whenever Maker enters one of the disjoint groups, run that group's response strategy. Maker cannot complete the pair or target contained in an axis.
 
 If Maker plays outside the groups, Breaker may play any legal move. To handle these extra Breaker marks, keep a separate record of the local game in each group. Record Maker's real moves and the responses prescribed by its local strategy. Every recorded response is already occupied by Breaker or can be occupied immediately. If that cell is already occupied by Breaker, use the real turn anywhere else. Inductively every recorded Breaker mark is real, and every real Maker move is legal in its local record. Local play stays synchronized even if the opponent moves between groups. If a real Maker move fills the board, each local strategy already rules out winning on that move.
 
-[FiveCube/Axes.lean](FiveCube/Axes.lean) contains the response tables and all 25 certificates. It encodes a cell as `25*z + 5*x + y` so that each z-layer occupies 25 consecutive positions. The file constructs every geometric axis directly from the three coordinates. The theorems `recordedOrbits` and `allAxisCertificates` check the opening list, cell bounds, absence of overlaps, and incidence of every axis. The Lean kernel checks these finite assertions using `decide +kernel`. The arguments transporting arbitrary openings to representatives and composing the local strategies into a full strategy are given above.
+[FiveCube/Axes.lean](FiveCube/Axes.lean) contains the response tables and all 35 distinct certificates used in the two reductions. It encodes a cell as `25*z + 5*x + y` so that each z-layer occupies 25 consecutive positions. The file constructs every geometric axis directly from the three coordinates. The theorems `recordedOrbits`, `allAxisCertificates`, `prescribedOrbits` and `allPrescribedCertificates` check the opening list, cell bounds, absence of overlaps, and incidence of every axis. The Lean kernel checks these finite assertions using `decide +kernel`. The arguments transporting arbitrary openings to representatives and composing the local strategies into a full strategy are given above.

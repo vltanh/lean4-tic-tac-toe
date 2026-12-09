@@ -19,13 +19,13 @@ def cellOf (p : Pairing.Point) : Cell :=
 def liftMarks (m : Pairing.Marks) : Marks := fun u => m (idOf u)
 
 private def strokes : List Stroke := ((List.finRange 5).map Stroke.fixed) ++ [.up,.down]
-private def patterns : List Line :=
+def patterns : List Line :=
   strokes.flatMap fun x => strokes.flatMap fun y => strokes.map fun z => (x,y,z)
 
 private theorem mem_strokes (s : Stroke) : s ∈ strokes := by
   cases s <;> simp [strokes]
 
-private theorem mem_patterns (l : Line) : l ∈ patterns := by
+theorem mem_patterns (l : Line) : l ∈ patterns := by
   obtain ⟨x,y,z⟩ := l
   simp [patterns,mem_strokes]
 
