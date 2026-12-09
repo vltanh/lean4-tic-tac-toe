@@ -26,6 +26,7 @@ python3 -B center_frontier/verify.py
 python3 -B critical_five/verify.py
 python3 -B swapped_four/verify.py
 python3 -B diagonal_two/verify.py
+python3 -B diagonal_one/verify.py
 python3 -B normal_eight/verify.py
 python3 -B inner_diagonal/verify.py
 python3 -B endpoint_eight/verify.py
