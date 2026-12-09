@@ -56,13 +56,14 @@ verifies the incidence bounds that exclude an earlier X win.
 
 ### Earlier opening interceptions
 
-This is **not yet the entire generic X4=4 branch**. Starting from
-`X4={1,4,57,a}`, `O3={33,62,91}`, the proposed earlier default moves are
-O4=0, O5=124 and O6=31. The remaining earlier interception is:
+Starting from `X4={1,4,57,a}`, `O3={33,62,91}`, the earlier default moves
+are O4=0, O5=124 and O6=31. The [complete endpoint composition](../endpoint_four/README.md)
+now handles every interception of those moves through the separate
+certificates below.
 
-| First unavailable default move | Exact outstanding condition |
+| First unavailable default move | Complete continuation |
 | --- | --- |
-| O4=0 | `a=0` |
+| O4=0 because `a=0` | O4=3 and the [early-0 controller](../endpoint_zero/README.md), through O9 |
 
 Early ownership of124 is covered by the separate
 [early-124 continuation](../endpoint_early124/README.md), for all117
