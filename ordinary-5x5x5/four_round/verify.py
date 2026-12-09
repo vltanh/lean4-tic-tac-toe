@@ -4,11 +4,7 @@ from functools import cache
 from itertools import product
 from pathlib import Path
 
-X4 = (13, 14, 30, 54)
 O4 = (4, 33, 62, 91)
-X5 = frozenset((*X4, 120))
-O5 = frozenset((*O4, 124))
-LATE = frozenset({34, 39, 59, 69, 89, 94})
 BOARD = frozenset(range(125))
 
 
@@ -81,16 +77,16 @@ def covers_twice(lines, spare):
 
 
 @cache
-def setup(round_number, reply, axis, masks):
+def setup(round_number, reply, axis, masks, x5, o5):
     assert round_number in (6, 7) and axis in range(3)
     assert len(masks) == 5 and all(0 <= m < 1 << 25 for m in masks)
-    before = O5 if round_number == 6 else O5 | {0}
-    assert reply in BOARD - X5 - before
+    before = o5 if round_number == 6 else o5 | {0}
+    assert reply in BOARD - x5 - before
     o = before | {reply}
     assert not any(o.issuperset(line) for line in LINES)
     oriented = tuple(transform(p, axis) for p in range(125))
     local = frozenset(p for p in BOARD if masks[oriented[p]%5] & (1 << (oriented[p]//5)))
-    assert local.isdisjoint(X5 | o)
+    assert local.isdisjoint(x5 | o)
     planar = [[] for _ in masks]
     cross = []
     for line in LINES:
@@ -105,30 +101,35 @@ def setup(round_number, reply, axis, masks):
     return o, local, cross
 
 
-def certifies(template, path):
+def certifies(template, path, x5, o5):
     r, y, axis, *masks = template
-    o, local, cross = setup(r, y, axis, tuple(masks))
-    x = X5.union(path)
+    o, local, cross = setup(r, y, axis, tuple(masks), x5, o5)
+    x = x5.union(path)
     assert len(path) == r - 5 and len(x) == r
     if not x.isdisjoint(local | o):
         return False
     return covers_twice(cross, BOARD - x - o - local)
 
 
-def verify():
+def verify_position(x4, reply_five, late, filename):
+    x5 = frozenset((*x4, 120))
+    o5 = frozenset((*O4, reply_five))
     assert len(LINES) == len(set(LINES)) == 109
-    assert len(X5 | O5) == 10 and 120 not in O4 and 124 not in X5
+    assert len(x5 | o5) == 10 and x5 | o5 <= BOARD
     # At round four, X cannot end the game on move five. Failing to block
     # at 120 gives O an immediate ordinary win there.
-    assert max(len(set(X4).intersection(line)) for line in LINES) <= 3
+    assert max(len(set(x4).intersection(line)) for line in LINES) <= 3
     assert any(set(line) == set(O4) | {120} for line in LINES)
-    assert all(not O5.issuperset(line) for line in LINES)
+    assert all(not o5.issuperset(line) for line in LINES)
     # Even X7 cannot terminate the game before a promised O response.
-    assert max(len(X5.intersection(line)) for line in LINES) <= 2
-    expected = {(x,) for x in BOARD - X5 - O5 - LATE}
-    expected.update((x,y) for x in LATE for y in BOARD - X5 - O5 - {x,0})
+    assert max(len(x5.intersection(line)) for line in LINES) <= 2
+    assert late <= BOARD - x5 - o5 - {0}
+    if late:
+        assert 0 not in x5 | o5
+    expected = {(x,) for x in BOARD - x5 - o5 - late}
+    expected.update((x,y) for x in late for y in BOARD - x5 - o5 - {x,0})
     checked = set()
-    data = Path(__file__).with_name('handoffs.txt')
+    data = Path(__file__).with_name(filename)
     for row in data.read_text().splitlines():
         left, right = row.split('|')
         template = tuple(map(int, left.split()))
@@ -136,9 +137,15 @@ def verify():
         for code in map(int, right.split()):
             path = (code,) if template[0] == 6 else divmod(code, 125)
             assert path in expected and path not in checked
-            assert certifies(template, path), (template, path)
+            assert certifies(template, path, x5, o5), (template, path)
             checked.add(path)
     assert checked == expected
+
+
+def verify():
+    verify_position((1, 57, 67, 90), 0, set(), 'sixth-move-handoffs.txt')
+    print("Verified all 115 sixth moves from the round-five position with O at 0.")
+    verify_position((13, 14, 30, 54), 124, {34, 39, 59, 69, 89, 94}, 'handoffs.txt')
     print("Verified 109 round-six handoffs and all 678 continuations of the other six moves.")
 
 

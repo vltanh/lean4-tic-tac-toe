@@ -1,22 +1,31 @@
-# Permanent defense from a four-round ordinary position
+# O can force a six-round handoff against every sixth move
 
-On the full 109-line board, O can prevent an X win from the following legal position. Cell coordinates are encoded as $25x+5y+z$.
+On the full 109-line board, the earliest possible five-slice defense is round six. A legal round-five position lets O attain this bound against **every** sixth X move. Its round-four predecessor in ordinary tic-tac-toe is already non-losing. Cell IDs are $25x+5y+z$.
 
-| Player | 1 | 2 | 3 | 4 |
-|---|---:|---:|---:|---:|
-| X | 13 | 14 | 30 | 54 |
-| O | 4 | 33 | 62 | 91 |
+| Player | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| X | 1 | 57 | 67 | 90 | 120 |
+| O | 4 | 33 | 62 | 91 | 0 |
 
-On move five, X must play 120 or O completes the body diagonal 4, 33, 62, 91, 120. X has at most two marks on any line before this decision. After the forced block, O plays 124. From here O can prevent any X line even under Maker–Breaker rules, with no further use of O's own winning threats.
+On move five, X must take 120 or O completes the body diagonal 4, 33, 62, 91, 120. X cannot win on that move. After X blocks, O plays 0. For each of X's **115** legal sixth moves, the table gives O a reply and a permanent five-slice defense. X may play anywhere for the remainder of the game. From the round-five position the strategy also works under Maker–Breaker rules, where O's own lines have no effect. [Sixth-move handoffs](four_round/sixth-move-handoffs.txt) · [Six-round lower bound](SLICES.md)
 
-There are 115 legal sixth choices for X. A permanent five-slice defense is available immediately after O's sixth reply in 109 of them. If X chooses 34, 39, 59, 69, 89, or 94, O instead plays 0. Every one of the 113 legal seventh choices after each of those six moves has a permanent defense following a reply at 21, 23, or 31. X's five-mark set has at most two points on any line, so X cannot complete a line before the prescribed handoff. Together the 109 short branches and 678 longer branches cover every continuation from the displayed four-round ordinary position.
+## A second four-round position
 
-Each certificate splits the board into five planar components and disjoint two-cell pairs covering the surviving lines that cross the slices. The slicing direction, local board masks and O reply may vary with the history. Inside a component the checker evaluates each possible attacking move and looks for a defending reply leaving another winning local position. It stops when every target is blocked, or when the attacker has a surviving target with at most one free cell. Projecting the surviving lines onto the five components and using the disjoint matching gives a defense through the end of play by the argument in [the five-slice proof](SLICES.md).
+| Player | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| X | 13 | 14 | 30 | 54 | 120 |
+| O | 4 | 33 | 62 | 91 | 124 |
 
-The table groups move histories sharing the same seven integers for the reply, axis, and five 25-cell masks. For round seven a pair of moves is recorded as $125X_6+X_7$. The independent checker reconstructs all 109 lines, verifies the ordinary forced block and all legal continuations, solves each local game by exact minimax and finds every required crossing pair by bipartite matching. Run it from this directory with Python 3.10 or later.
+The same body diagonal forces X's fifth move in the ordinary game. After O plays 124, a permanent defense is available at round six for 109 sixth moves. If X plays 34, 39, 59, 69, 89, or 94, O takes 0. Every one of the 113 legal seventh choices in each of those six positions then has a permanent defense following a reply at 21, 23, or 31. X's five-mark set has at most two points on any line, so X cannot complete a line before the handoff. [Sixth- and seventh-move handoffs](four_round/handoffs.txt)
+
+## Verification
+
+Each table groups move histories that share an O reply, a slicing axis, and five 25-cell local board masks. For round seven a pair of moves is recorded as $125X_6+X_7$. The checker reconstructs all 109 lines, verifies the forced ordinary block and enumerates every legal continuation to the handoff. In each plane it solves the surviving targets by exact minimax. A bipartite matching supplies a pair of distinct empty cells for every surviving line across slices. The five local boards and all pairs are disjoint, so answering moves in their own components prevents any future X line as in the [five-slice proof](SLICES.md).
+
+Run the independent checker from this directory with Python 3.10 or later.
 
 ```sh
 python3 four_round/verify.py
 ```
 
-[Verifier](four_round/verify.py) · [Grouped certificates](four_round/handoffs.txt)
+[Verifier](four_round/verify.py)

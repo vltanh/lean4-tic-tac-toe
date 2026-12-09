@@ -1,0 +1,24 @@
+#!/bin/sh
+# Run from any directory with the pinned Lean toolchain, C++20 and Python 3.10+.
+set -eu
+cd "$(dirname "$0")"
+LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-1} lake build
+work=$(mktemp -d)
+trap 'rm -rf "$work"' 0
+compile() {
+    "${CXX:-c++}" -std=c++20 -O3 "$1.cpp" -o "$work/${1##*/}"
+}
+compile eleven/plane_census
+"$work/plane_census"
+compile eleven/planar_policy
+"$work/planar_policy" 0
+"$work/planar_policy" 1
+compile eleven/fork_patterns
+"$work/fork_patterns"
+for checker in center_bound reply_bound reply_packing noncentral_bound
+do
+    compile "slices/$checker"
+    "$work/$checker"
+done
+python3 -B four_round/verify.py
+python3 -B -m slices.noncenter_six

@@ -6,13 +6,13 @@ X and O alternately mark one empty cell. The first to own five collinear cells w
 
 The six-cube draw reaches independent, defensible local games after two or three rounds for every opening continuation. The five-cube has 109 five-cell winning lines sharing 125 cells. The six-cube has 148 six-cell lines sharing 216 cells. On an empty board the defender has room for 62 disjoint pairs on the five-cube and 108 on the six-cube. Since two distinct lines share at most one cell, a pair protects at most one line. The initial shortage is therefore 47 pairs on the five-cube and 40 on the six-cube. The five-cube also has a center where 13 lines meet. At most seven meet at any six-cube cell. [Six-cube proof and strategy](https://github.com/vltanh/lean4-tic-tac-toe/pull/1)
 
-On the five-cube, even an optimal local defense in each of five parallel coordinate slices needs **at least six rounds** if every surviving line across slices is to receive its own disjoint pair. After five rounds at least 60 empty cells are needed for the slice games and 56 for the crossing pairs. Only 115 remain. A legal round-six position attains the bound. Every such position requires O to own the center. If X opens there, round seven is the earliest possible handoff. From its round-five predecessor, O can force an immediate ordinary win or this permanent defense against every X continuation. Reaching that predecessor from arbitrary opening play remains a separate question. [Five-slice lower bound and strategy](SLICES.md)
+On the five-cube, even an optimal local defense in each of five parallel coordinate slices needs **at least six rounds** if every surviving line across slices is to receive its own disjoint pair. After five rounds at least 60 empty cells are needed for the slice games and 56 for the crossing pairs. Only 115 remain. A legal round-six position attains the bound. Every such position requires O to own the center. If X opens there, round seven is the earliest possible handoff. [Five-slice lower bound and strategy](SLICES.md)
 
-After any prescribed first X move and O reply, some legal continuation reaches a permanent five-slice defense by round eight. Round seven suffices for every noncentral X opening. If X opens off center and O replies on a body diagonal, round six is sharp. From the center, X and O can reach the sharp round-seven bound for at least 28 of the 124 first replies. These are bounds on reachable positions. For an empty-board draw, O needs a strategy that works through the opening against every legal X choice. [Noncentral openings](SLICE-OPENINGS.md) · [Center openings](CENTER-EIGHT.md)
+Across all 15,500 choices of the first move and reply, **eight rounds is the sharp uniform bound** for reaching a five-slice defense when the players cooperate until the handoff. Some openings admit one in six rounds. Once a handoff is complete, O can defend against every X move for the rest of the game. On the empty five-cube, O still needs an opening strategy that can force a safe position against arbitrary X play.
 
 ## Results on the full board
 
-* **O can defend a specified position after four rounds against every subsequent X move.** The opening is X 13, 14, 30, 54 and O 4, 33, 62, 91, in the order shown for each player. X must block an immediate O win. After the block, O can defend even in the one-sided game. Of the next 115 legal X moves, 109 lead directly to permanent defenses on round six. All continuations after the other six lead to them on round seven. [Four-round strategy and independent verifier](FOUR-ROUND.md)
+* **O can force a permanent full-board defense from a four-round ordinary position.** X has played 1, 57, 67, 90, and O has played 4, 33, 62, 91. X must block O's body diagonal on move five or lose immediately. After the block, every one of the 115 legal sixth X moves lets O establish a five-slice defense on round six. A second four-round position reaches a permanent defense by round seven. [Both positions and their exhaustive verifier](FOUR-ROUND.md)
 * **O can prevent X from winning through X's eleventh move against arbitrary play.** The ninth O reply leaves no immediate threat and no cell where X could create two threats at once. The proof uses the geometry of intersecting lines and exhaustive finite checks on five-by-five planes. [Eleven-move proof and reproduction](ELEVEN.md)
 * **A center opening lets X force a live four by move nine in the one-sided game.** X can compel a line with four X marks and one empty cell against every O defense. In ordinary play O can also win first. [Core strategy and certificate](CORE-THREAT.md)
 * **O can force a permanent pairing by round twelve against maximum-potential opening play.** X is free to open anywhere, break every tie, and play arbitrarily after the handoff. The assumption on X's moves two through twelve is essential to the scope of this book. [Twelve-round book and counterexample to a fixed potential defense](POTENTIAL.md)
@@ -33,17 +33,18 @@ After any prescribed first X move and O reply, some legal continuation reaches a
 
 Coordinates run from 0 through 4. The center opening has precisely the other five first-move representatives as reply representatives. In addition to coordinate permutations and reflections, a common permutation of the five levels that commutes with reversal preserves every full line. Lean proves that the generators preserve ordinary wins at every horizon and checks the two-ply reduction. Dvořák and Valla characterize the general line-preserving group. [Automorphisms of the Cube](https://arxiv.org/abs/1610.05498)
 
-## Earliest pairing after a specified first move and reply
+## Earliest defensive handoff after each first move and reply
 
-A round consists of one X move followed by one O move. On fixing both first moves, the minimum over all legal continuations depends only on the following three conditions. A central coordinate plane has at least one coordinate fixed at 2.
+A round consists of one X move and one O move. Each entry is the minimum over legal continuations from the stated opening. A five-slice defense uses adaptive local play inside five parallel coordinate planes and disjoint pairs on the lines crossing them. A pure pairing uses disjoint pairs for all surviving lines.
 
-| First round | Earliest possible pairing | Opening/reply classes | Labeled opening/reply pairs |
-|---|---:|---:|---:|
-| X takes the center | 12 | 5 | 124 |
-| X opens elsewhere and O takes a noncentral cell in a central coordinate plane | 11 | 79 | 7,380 |
-| All other legal first rounds | 10 | 73 | 7,996 |
+| First round | Five-slice defense | Pure pairing | Symmetry classes | Labeled pairs |
+|---|---:|---:|---:|---:|
+| X off center, O at the center or outside every central coordinate plane | 6 | 10 | 73 | 7,996 |
+| X off center, O elsewhere in a central coordinate plane | 7 | 11 | 79 | 7,380 |
+| X at center, O distance class (0,0,1), (0,1,1), or (1,1,1) | 7 | 12 | 3 | 52 |
+| X at center, O distance class (0,1,2) or (1,1,2) | 8 | 12 | 2 | 72 |
 
-These 15,500 ordered pairs exhaust the legal first rounds. Each upper bound allows both players to choose later moves to reach the exhibited position. Each lower bound holds regardless of their choices. [Sharpness proof and certificates](PAIRING.md)
+A central coordinate plane has one coordinate fixed at 2. For a center opening, sort the absolute coordinate distances of the O mark from the center, identifying triples under a simultaneous exchange of distances 1 and 2. The constructive bounds allow both players to choose the intervening moves. The impossibility bounds hold under every legal continuation. [Noncentral openings](SLICE-OPENINGS.md) · [Center openings](CENTER-EIGHT.md) · [Pure pairings](PAIRING.md)
 
 ## A solved subgame
 
@@ -51,15 +52,13 @@ These 15,500 ordered pairs exhaust the legal first rounds. Each upper bound allo
 
 ## Verification
 
-From this directory, run the following with the pinned Lean 4.36.0 toolchain.
+From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler and Python 3.10 or later.
 
 ```sh
-LEAN_NUM_THREADS=1 lake build
+sh verify.sh
 ```
 
-The build uses the Lean standard library. It replays the planar support bounds, the round-six local strategies, the center-threat certificate and the twelve-round potential books. Three C++20 checkers support the eleven-move theorem, and a fourth supports the center-specific six-round obstruction. [Run the finite plane checks](ELEVEN.md#reproduction)
-
-The package also checks the ordinary-game opening reduction, the pairing witnesses and the 157 symmetry mappings, the planar potential lemma and its sharp projected opening bound of 28/32, and the local certificates for the axis game. It also proves a forced ordinary win from a specified reachable nine-mark X position. This example exhibits the obstruction to extending the ten-move proof by the same fork argument. [Tactical position](FiveCube/Tactic.lean) The ten-move geometric argument, the incidence bounds underlying the earliest-pairing theorem, and the composition of the axis defenses are given in the accompanying proofs. [Ordinary-game interpretation of the pairing certificates](FiveCube/Positions.lean)
+The Lean kernel checks the ordinary opening reduction, pure pairings, planar support bounds, explicit local response books, the center threat and the restricted potential strategy. To run the Lean portion alone, use `LEAN_NUM_THREADS=1 lake build`. The C++ checks reproduce the plane calculations for the eleven-move defense and the opening-specific capacity and matching obstructions. The Python checks replay the two four-round positions and the remaining noncentral six-round witnesses. The case notes give the mathematical arguments connecting these finite checks to ordinary play. [Complete replay](verify.sh) · [Eleven-move proof](ELEVEN.md) · [Ordinary-game interpretation of a pairing](FiveCube/Positions.lean)
 
 ## Relation to prior work
 
