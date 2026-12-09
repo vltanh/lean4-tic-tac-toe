@@ -8,6 +8,21 @@ Gardner described the winning center-and-reflection strategy in 1971. [“Mathem
 
 Golomb and Hales gave the reflection theorem in general dimensions and proposed using a computer to decide whether the center was the only winning first move on this cube. The three noncentral refutations below answer their question. [“Hypercube Tic-Tac-Toe,” *More Games of No Chance* (2002), §6, pp. 177–178](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12)
 
+## Lean verification
+
+Run `lake build` in this directory with Lean 4.36.0. This builds the proof using the standard Lean distribution. The proof reads no external certificate and calls no external program.
+
+| Claim | Verification |
+| --- | --- |
+| The cube has exactly the 49 geometric lines listed in the proof | Lean |
+| Every full coloring contains a line, and the center opening wins in misère play | Lean |
+| All 26 noncentral openings lose | Two exhaustive C++ replays. Lean reduces uniqueness to three closed numerical equalities. The equalities themselves still require a practical kernel proof. |
+| All nine ordinary planar openings draw. Under misère play the center draws and the other eight openings lose. | Lean |
+
+The cube uses cells numbered from 0 through 26. In `CubicMisere.centerWins`, the Boolean `false` describes the losing player to move *after* the center has been taken. The kernel theorem `CubicMisere.uniqueness_of_evaluations` states exactly the three hypotheses remaining for the 26 other openings. The planar proofs cover every opening separately and distinguish forcing a win from forcing at least a draw.
+
+[Auditable statements](Misere/Challenge.lean) · [Proof entry](Misere/Solution.lean) · [Comparator configuration](comparator.json)
+
 ## Opening classification
 
 Cell numbers are zero-based, with index x + 3y + 9z. The value is from the perspective of the first player.
@@ -31,7 +46,7 @@ For each listed reply the checker evaluates the resulting position with X to mov
 
 For each player's marks the checker maintains the cells that would complete a line. If the opponent has no safe move left after a legal move, the opponent must lose on the next turn provided an empty cell remains. This also covers taking the opponent's only safe cell. The move ordering affects runtime only. The cache compares both full mark masks, so hash collisions can replace an entry but cannot change a value.
 
-## Reproduce
+## Independent computational replays
 
 From this directory, compile the standalone checker with a C++20 compiler. Its transposition table occupies 128 MiB.
 
@@ -57,11 +72,3 @@ A second standalone implementation enumerates the geometric lines by displacemen
 c++ -O3 -std=c++20 independent.cpp -o independent
 ./independent
 ```
-
-With Lean 4.36.0, run
-
-```sh
-lean Reflection.lean
-```
-
-The Lean module checks the geometry, absence of a drawn coloring, availability of reflected replies, preservation of the center strategy's invariant, and impossibility of exhausting the board while O remains line-free. The noncentral search uses C++. The Lean bit-vector proofs use the standard `bv_decide` tactic, whose certificate checking in this Lean version uses native evaluation.
