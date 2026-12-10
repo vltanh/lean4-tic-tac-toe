@@ -143,4 +143,18 @@ theorem ordinary_cube_draw (hn : 7 ≤ n) : OrdinaryDraw n 3 := by
 theorem large_cube_misere_draw (hn : 8 ≤ n) : Misere.Draw (@HasLine n 3) := by
   sorry
 
+def antipode (p : Cell n d) : Cell n d := fun i => (p i).rev
+
+/-- A full coloring in which both colors are line-free, the center has the first
+color when it exists, and all antipodal pairs are split. -/
+def AntipodalDrawColoring (n d : Nat) : Prop :=
+  ∃ s : SixCube.Marks (Cell n d),
+    (∀ p, antipode p = p → s p) ∧
+    (∀ p, antipode p ≠ p → (s (antipode p) ↔ ¬ s p)) ∧
+    ¬ HasLine s ∧ ¬ HasLine (fun p => ¬ s p)
+
+/-- On a cube of side at least four, central reflection can lead to a full line-free board. -/
+theorem cube_antipodal_draw_coloring (hn : 4 ≤ n) : AntipodalDrawColoring n 3 := by
+  sorry
+
 end TicTacToe

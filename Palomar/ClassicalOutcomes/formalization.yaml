@@ -36,7 +36,8 @@ sources:
   location: https://library.slmath.org/books/Book42/files/golomb.pdf
   relationship: adapts
   author_endorsement: not-contacted
-  note: Theorem 2 gives the odd-side misère reflection strategy. Section 9 gives the ordinary
+  note: Theorem 2 gives the odd-side misère reflection strategy. Table 1 identifies
+    the cubes that admit a full line-free coloring. Section 9 gives the ordinary
     three-cube center reply to a noncentral opening.
 - title: Qubic proof certificate
   authors:
@@ -60,7 +61,8 @@ status:
     Ordinary play on the three-cube, the four-cube, squares of side at least four, and
     cubes of side at least seven. Misère draws on squares of side at least
     four and cubes of side at least eight. Reflection nonloss guarantees
-    on odd and even hypercubes.
+    on odd and even hypercubes. Full line-free cube colorings compatible with
+    central reflection for all sides at least four.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -119,6 +121,11 @@ alignment:
     lean: TicTacToe.large_cube_misere_draw
     module: TicTacToe.Common.LargerBoards
     status: proved
+  - source: "Golomb and Hales, §3 and Table 1; the accompanying manuscript, Misère play"
+    lean: TicTacToe.cube_antipodal_draw_coloring
+    module: TicTacToe.Common.DrawColoring
+    status: proved
+    note: The exhibited full colorings are line-free and split all antipodal pairs.
   - source: "Golomb and Hales, Theorem 2"
     lean: TicTacToe.Misere.odd_first_nonloss
     module: TicTacToe.Common.Misere

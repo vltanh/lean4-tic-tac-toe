@@ -140,13 +140,12 @@ def SafeHistory : Marks → Marks → List Cell → Marks → Marks → Prop
   | a, b, p :: moves, u, v =>
       free a b p ∧ ¬ hasLine (insert a p) ∧ SafeHistory b (insert a p) moves u v
 
-def flip (p : Cell) : Cell := ⟨26 - p.val, by omega⟩
-
 /-- After this center opening and sequence of antipodal replies, cell 2 is a winning reply to 21. -/
 theorem nonAntipodalReply :
     ∃ a b : Marks,
       SafeHistory empty empty [13, 0, 26, 1, 25, 3, 23, 4, 22, 10, 16, 11, 15, 14, 12, 18, 8, 21] a b ∧
-      (2 : Cell) ≠ flip 21 ∧ free a b 2 ∧ ¬ hasLine (insert a 2) ∧ Outcome false b (insert a 2) := by
+      (2 : Cell).val ≠ 26 - (21 : Cell).val ∧
+      free a b 2 ∧ ¬ hasLine (insert a 2) ∧ Outcome false b (insert a 2) := by
   sorry
 
 end CubicMisere

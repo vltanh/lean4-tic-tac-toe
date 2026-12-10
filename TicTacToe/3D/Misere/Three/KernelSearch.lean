@@ -151,7 +151,8 @@ private theorem follow_sound {a b u v : Nat} {moves : List Cell}
 theorem nonAntipodalReply :
     ∃ a b : Marks,
       SafeHistory empty empty [13, 0, 26, 1, 25, 3, 23, 4, 22, 10, 16, 11, 15, 14, 12, 18, 8, 21] a b ∧
-      (2 : Cell) ≠ flip 21 ∧ free a b 2 ∧ ¬ hasLine (insert a 2) ∧ Outcome false b (insert a 2) := by
+      (2 : Cell).val ≠ 26 - (21 : Cell).val ∧
+      free a b 2 ∧ ¬ hasLine (insert a 2) ∧ Outcome false b (insert a 2) := by
   let first := 0x6c1b100
   let second := 0x244c1b
   refine ⟨marks first, marks second, ?_, by decide +kernel, ?_, ?_, ?_⟩

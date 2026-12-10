@@ -159,6 +159,26 @@ A different line would reflect to a line that the second player had
 completed first. This is the odd-board strategy of Golomb and
 Hales~\cite{golomb}.
 
+\begin{theorem}
+Every cube of side at least four has a full line-free coloring in
+which each antipodal pair receives opposite colors. On an odd cube the
+center has the first player's color.
+\end{theorem}
+
+Golomb and Hales record the existence of full line-free colorings on
+these cubes~\cite[Table~1]{golomb}. Lean checks antipodal colorings on the
+four-cube and the five-cube. To extend a coloring from side $k$ to side
+$k+2s$, project each coordinate $t$ onto the central interval by sending
+it to $\min(k-1,\max(0,t-s))$. This map is onto, commutes with reversal,
+and sends only the midpoint to the midpoint. A varying coordinate of a
+full line projects through all $k$ values in the stated or reversed
+order, so every full line projects onto a full line. The pullback
+coloring splits all antipodal pairs and stays line-free. To realize
+the coloring in play, take the center first on odd cubes and then fill
+the prescribed pairs in any order. Each pair starts with the cell
+assigned to the player who moves first in that pair and ends with its
+antipode. This gives a cooperative draw with central reflection.
+
 \begin{thebibliography}{9}
 \bibitem{cain}
 J.~W. Cain, I.~M. Raymond, and N.~C. Källersjö.
