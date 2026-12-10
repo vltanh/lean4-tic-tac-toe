@@ -282,7 +282,7 @@ the same report. Separately written censuses agreed on the source union,
 the backward count, all history counts, and the 32 delayed entries.
 
 The immutable source premise is commit
-[`5e059e206c88d0704a7e49c170f5e3fb8a80d98e`](https://github.com/vltanh/lean 4-tic-tac-toe/tree/5e059e206c88d0704a7e49c170f5e3fb8a80d98e).
+[`5e059e206c88d0704a7e49c170f5e3fb8a80d98e`](https://github.com/vltanh/lean4-tic-tac-toe/tree/5e059e206c88d0704a7e49c170f5e3fb8a80d98e).
 [main_prefix_reuse.json](main_prefix_reuse.json) records the report,
 source-entry Git blobs, witness lists, and verification limits.
 
