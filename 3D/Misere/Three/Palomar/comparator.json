@@ -1,0 +1,18 @@
+{
+  "challenge_module": "CubicMiserePalomar.Challenge",
+  "solution_module": "CubicMiserePalomar.Solution",
+  "theorem_names": [
+    "CubicMisere.geometry",
+    "CubicMisere.lineCount",
+    "CubicMisere.noDraw",
+    "CubicMisere.centerWins",
+    "CubicMisere.uniqueness_of_evaluations"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

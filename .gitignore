@@ -1,0 +1,9 @@
+.lake/
+__pycache__/
+*.so
+/3D/Normal/Six/local_exact
+/3D/Misere/Three/check
+/3D/Misere/Three/independent
+**/docs/paper/*.aux
+**/docs/paper/*.log
+**/docs/paper/*.out

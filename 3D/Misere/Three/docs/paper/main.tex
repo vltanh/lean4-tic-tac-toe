@@ -1,0 +1,131 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The winning opening in misere cubic tic-tac-toe},
+  pdfauthor={The-Anh Vu-Le}}
+
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\title{The winning opening in \(3\times3\times3\) mis\`ere tic-tac-toe}
+\author{The-Anh Vu-Le}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The center is the unique winning opening in \(3\times3\times3\)
+mis\`ere tic-tac-toe played with distinct marks. Taking the center
+and reflecting each opponent move wins by the impossibility of a
+line-free full board. Each noncentral opening has a reply that wins for
+the second player, verified by two independent finite searches.
+Lean checks the board geometry, the impossibility of a draw, the
+reflection strategy, and the reduction of uniqueness to the search values.
+\end{abstract}
+
+\section{Geometry and absence of draws}
+
+On \(\{0,1,2\}^{3}\), the players alternate placing their own marks on
+empty cells. A player loses immediately upon completing a line of their
+own marks. Label a cell \((x,y,z)\) by \(x+3y+9z\).
+A line consists of distinct endpoints and their coordinatewise midpoint
+when that midpoint is integral. Each coordinate then varies by
+\(-1\), \(0\), or \(1\) at each step. The \(49\) lines comprise
+\(27\) axis lines, \(18\) diagonals in coordinate planes, and four
+space diagonals.
+
+A full board without a loss would give a coloring of all cells in which
+every line contains both colors. For a Boolean variable \(s_i\) at cell
+\(i\), the two conditions contributed by a line \(\{i,j,k\}\) are
+\[
+  (s_i\lor s_j\lor s_k)
+  \quad\text{and}\quad
+  (\neg s_i\lor\neg s_j\lor\neg s_k).
+\]
+The conjunction is unsatisfiable. One finite verification branches on a
+cell's color, shortens a clause when a literal becomes false, and rejects
+a branch when a clause becomes empty. If two colors on a line agree, the
+third cell must have the opposite color. The proof of \lean{CubicMisere.noDraw}
+checks a case tree using this forcing step and explicit contradictions
+with the two line conditions. The independent replay also checks the
+coloring obstruction directly by assigning colors recursively and rejecting
+a branch when it first contains a monochromatic line.
+
+\section{The center opening}
+
+The center is cell \(13\). The map \(\rho(i)=26-i\) is central reflection,
+and all other cells form distinct antipodal pairs. After taking the center,
+the first player replies at \(\rho(i)\) whenever the second player plays
+at \(i\) without losing. Before each second-player turn, any unoccupied
+pair is wholly free. In particular the prescribed reply is always legal.
+
+A line through the center has antipodal endpoints. Such a line cannot
+be filled by the first player because every occupied pair is split.
+A first-player line off the center would reflect to a second-player line
+already present before the reply. Thus the first player stays line-free
+as long as the second player does. The board is finite and cannot fill
+with both players line-free, so eventually the second player loses.
+Golomb and Hales give this reflection argument for odd hypercubes
+where draws are impossible \cite[\S6]{golomb-hales}.
+
+\section{Noncentral openings}
+
+Coordinate permutations and individual reversals preserve the game.
+The number of coordinates equal to \(1\) determines the orbit of a
+cell. The following table gives a reply for each orbit outside the
+center and the value with the first player to move after the reply.
+
+\begin{center}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Orbit & First move & Reply & Value \\
+\midrule
+Corner & \(0\) & \(14\) & loss \\
+Edge midpoint & \(1\) & \(3\) & loss \\
+Face center & \(4\) & \(14\) & loss \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To compute a value, let \(A\) be the mover's marks and \(B\) the
+opponent's. Consider every \(p\) outside \(A\cup B\) such that
+\(A\cup\{p\}\) contains no line. A move completing a line
+loses immediately and supplies no winning continuation. The mover wins
+exactly when some safe \(p\) leaves a loss at \((B,A\cup\{p\})\).
+If no safe \(p\) exists, the mover loses, since a line-free position
+always has a free cell by the coloring obstruction. Every recursive
+move decreases the number of free cells by one.
+
+The two replays construct lines independently, one from integral
+midpoints and one from displacements. They implement the recurrence with
+memoization and detect positions where every remaining move loses
+immediately. Both evaluate the three positions in the table as losses
+for the mover. Every other noncentral first move inherits the appropriate
+refutation by symmetry. This answers the uniqueness question posed by
+Golomb and Hales \cite[p.~178]{golomb-hales}.
+
+\section{Lean statements}
+
+The inductive predicate \lean{Outcome false a b} means that the player
+to move with mark set \(a\) against \(b\) loses. A winning mover has a
+safe move to a losing position. A losing mover has at least one legal
+move, and every safe move goes to a winning position for the other player.
+The theorem \lean{CubicMisere.centerWins} proves that the empty mover
+loses when the opponent has just taken the center.
+
+The theorem \lean{CubicMisere.uniqueness_of_evaluations} states the
+equivalence between winning and opening at the center subject to the
+closed search equalities for the table. Lean proves that the Boolean
+recurrence gives the inductive outcome and transports the values to all
+openings. The numerical equalities are evaluated by the standalone
+replays.
+
+\begin{thebibliography}{9}
+\bibitem{golomb-hales} S. W. Golomb and A. W. Hales,
+\emph{Hypercube tic-tac-toe}, in R. J. Nowakowski (ed.),
+More Games of No Chance, MSRI Publications 42 (2002), 167--182.
+\href{https://library.slmath.org/books/Book42/files/golomb.pdf}{Chapter PDF}.
+\end{thebibliography}
+\end{document}

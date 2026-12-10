@@ -1,0 +1,36 @@
+name = "tictactoe"
+version = "0.1.0"
+defaultTargets = ["SixCube", "KernelSearch", "Planar", "SixCubePalomar", "CubicMiserePalomar", "PlanarPalomar"]
+
+[[lean_lib]]
+name = "SixCube"
+srcDir = "3D/Normal/Six"
+
+[[lean_lib]]
+name = "CubicMisere"
+srcDir = "3D/Misere/Three"
+moreLeanArgs = ["-j1", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "KernelSearch"
+srcDir = "3D/Misere/Three"
+
+[[lean_lib]]
+name = "Planar"
+srcDir = "2D/Misere/Three"
+
+[[lean_lib]]
+name = "SixCubePalomar"
+srcDir = "3D/Normal/Six/Palomar"
+globs = ["SixCubePalomar.+"]
+
+[[lean_lib]]
+name = "CubicMiserePalomar"
+srcDir = "3D/Misere/Three/Palomar"
+globs = ["CubicMiserePalomar.+"]
+moreLeanArgs = ["-j1", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "PlanarPalomar"
+srcDir = "2D/Misere/Three/Palomar"
+globs = ["PlanarPalomar.+"]

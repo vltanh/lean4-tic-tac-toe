@@ -1,0 +1,107 @@
+version: v0.4
+project:
+  name: Opening values of ordinary and misère three-by-three tic-tac-toe
+  description: An exact finite minimax proof of the value of every opening of the 3 × 3 board with
+    distinct marks. Every ordinary opening draws, while only the center draws in misère play.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Mathematical Games
+  authors:
+  - Martin Gardner
+  type: article
+  location: https://doi.org/10.1038/scientificamerican0871-102
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Gardner discusses the center-and-reflection strategy. The Lean proof uses an exact finite
+    recurrence to classify all openings.
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: background
+  note: The chapter discusses the ordinary planar draw.
+related_formalizations: []
+status:
+  scope: Geometry of the line masks, move coverage, and optimal play after each opening under ordinary
+    and misère rules. The Lean proof evaluates both objectives at every opening.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 Astra Pro
+    framework: ChatGPT
+    tool_setup: Lean proof development and finite game evaluation
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: CPU workstation
+    prompting_notes: Formalize the case and check it with the pinned Lean toolchain.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: Codex
+    tool_setup: formalize-math-paper 4.8.1, Lean 4, Comparator, NanoDa, con-ron, Verso, and Tectonic
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: CPU workstation
+    prompting_notes: Prepare the game proofs, manuscripts, and Palomar packages for the case directories.
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+fidelity:
+  divergences: The proof uses a minimax recurrence for every opening in place of a symmetry strategy
+    for the misère center.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: The local Lean build, axiom audit and Comparator check verify the formal scope.
+alignment:
+  namespace: Plane
+  statements:
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.line_geometry
+    module: Planar.Rules
+    status: proved
+    note: The line test agrees with the geometric masks.
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.move_geometry
+    module: Planar.Rules
+    status: proved
+    note: The move list contains one mask for each cell.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_can_draw
+    module: Planar
+    status: proved
+    note: The first player can draw after any ordinary opening.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_cannot_win
+    module: Planar
+    status: proved
+    note: The first player cannot force a win after any ordinary opening.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_can_draw
+    module: Planar
+    status: proved
+    note: Only the center permits the first player to avoid a loss.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_cannot_win
+    module: Planar
+    status: proved
+    note: No misère opening is a forced win for the first player.
