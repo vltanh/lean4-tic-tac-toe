@@ -1,0 +1,73 @@
+{
+  "format": "bypass31-delayed-source-v1",
+  "complete_source": true,
+  "source_X6_positions": 115,
+  "rich_carrier": [
+    1,
+    31,
+    61,
+    91,
+    121
+  ],
+  "forced_O6_blocks": [
+    [
+      61,
+      121
+    ],
+    [
+      121,
+      61
+    ]
+  ],
+  "post_O6_live_X_bound": 2,
+  "post_X7_live_X_bound": 3,
+  "ordinary_handoff_by_O": 7,
+  "source_books": {
+    "normal": 6441,
+    "early61": 113
+  },
+  "allocations": {
+    "normal": 885,
+    "early61": 39
+  },
+  "actual_X7_bindings": {
+    "normal": 12882,
+    "early61": 113
+  },
+  "actual_X7_total": 12995,
+  "fresh_local_games": 537,
+  "maximum_local_support": 14,
+  "isolated_policy_checks": 3,
+  "actual_continuing_traces": [
+    {
+      "source_variable": 2,
+      "next_X": 3,
+      "later_policy_rounds": 49,
+      "result": "OWIN"
+    },
+    {
+      "source_variable": 61,
+      "next_X": 2,
+      "later_policy_rounds": 37,
+      "result": "OWIN"
+    },
+    {
+      "source_variable": 121,
+      "next_X": 2,
+      "later_policy_rounds": 30,
+      "result": "OWIN"
+    }
+  ],
+  "input_bytes": 48157,
+  "proof_inputs": {
+    "bypass31_source.py": "3445e367f2ff186bf8f399180dad8d391b370c1f802de58e9144aa4aa1809ba7",
+    "bypass31_source.json": "8282592397fac0f484ad8a36a8b5813517e9aba31c393916710a4749b9469d87",
+    "uniform_endpoint_exception.py": "6426062652ad301a262241c1fc0973ec30914553b46773ec7e579cb67f5a8b9c",
+    "endpoint20_opposite_source.py": "06ca8f6f6ac1601ebc307b56d3b597cc3861d5683fcfb103c39ec796ff6ff3f7",
+    "threat_closure_replay.py": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2",
+    "residual_slice_transport.py": "203c9a65df269ab372ec9a9a9361f5162533ad21d5915462c5097e3c356dfbaf"
+  },
+  "empty_board_solution_claimed": false,
+  "ordinary_Lean_theorem_claimed": false,
+  "seconds": 30.908
+}

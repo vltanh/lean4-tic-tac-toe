@@ -30,9 +30,9 @@ CHECKS = (
     "endpoint20_prefix.py",
     "degree_two_rank_three.py",
     "degree_two_crossing_check.py",
-    # This complete prefix freshly replays the general opposite source,
-    # collision book, normal family and every exceptional source book.
-    "uniform_endpoint_prefix.py",
+    # The earlier third-position controller freshly replays the complete
+    # uniform endpoint family and both new one-block source families.
+    "endpoint_third_bypass.py",
     "../opening_closure_prefix.py",
     "forcing_clean.py",
     "forcing_anticipation.py",

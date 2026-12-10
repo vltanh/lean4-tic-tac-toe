@@ -11,8 +11,11 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Five second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. This does not cover all 123 legal second-X moves. |
+| 283 specified third roots containing 1, with O2=`{33,62}` | The [combined third-position selector](strategy_extensions/opening_complete_union.md) checks all 33,677 legal X4 bindings. It preserves the concurrent 274-root inventory and adds nine complete entries using O3=4 or O3=0. The independent 267-root move-order selector overlaps it in 258 positions. Most reused entries are consequences of already completed source theorems. |
+| X3=`{1,4,120}`, with O2=`{33,62}` | The [complete move-order bypass](strategy_extensions/endpoint_third_bypass.md) plays O3=0. All 118 nonexceptional X4 replies transpose exactly into the uniform endpoint family; X4=91 enters two complete one-block sources. Every continuation closes by O10, and the exceptional branch closes by O7. The full gate checks all 119 X4 replies and 25,990 actual new-source handoffs. |
 | 45,806 fourth-move roots containing 1, with O3=`{33,62,91}` | The [merged opening inventory](strategy_extensions/opening_frontier_union.md) combines the 45,688 known-source roots, 114 additional uniform endpoint roots, and four new 24/45 roots. Every stated continuation reaches an O win or permanent defense by O10. All prior source domains are retained. |
-| 274 specified third-move roots, with O2=`{33,62}` | Play O3=91. The merged gate checks all 32,606 legal fourth-child bindings. Four thirds use the new 24/45 source, and `{1,120,124}` follows from the uniform endpoint addition. No new complete second-move class is claimed. |
+| The 274-root fixed-O3=91 third subfamily, with O2=`{33,62}` | Its gate checks all 32,606 legal fourth-child bindings. Four thirds use the new 24/45 source, and `{1,120,124}` follows from the uniform endpoint addition. Every entry is retained in the combined 283-root selector above. |
 | X4=`{1,24,45,120}` and three checked O3-stabilizer images | The [complete fourth-root controller](fourth_24_45/README.md) freshly replays two 6,441-position main sources, six full later books, the 338-position corner source, and the 113-reply collision book. The new roots close by O9; their four third-root corollaries retain the inherited O10 bound. |
 | All 118 fourth roots `X4={1,4,120,a}`, with `a≠0` and O3=`{33,62,91}` | The [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md) plays O4=0. All 13,806 actual fifth histories enter complete normal or exceptional sources; every continuation reaches an O win or permanent defense by O10. The remaining legal value a=0 is excluded. |
 | All 6,786 normal fifth roots containing `{1,4,120}`, against O5=`{0,33,62,91,124}` | The [normal endpoint controller](strategy_extensions/opposite_normal_prefix.md) freshly replays both complete 246,905-position counter sources and the 115-position collision family. One forced block resets every surviving line, and the actual handoff is by O8. |
@@ -43,6 +46,13 @@ O4=`{4,33,62,91}`.
 The repository also retains its earlier complete normal, companion,
 corner, double-interception and fixed-prefix families. Their starting
 conditions must be established before invoking them.
+
+The five second-move entries above follow from two explicit symmetries:
+swap x and y; or apply the common rank permutation exchanging 1 and 3,
+then reflect z. Both fix cells 1 and 62 and preserve every winning line.
+They transport the two complete two-round source policies without adding
+a move. These are source-derived continuations, not an exhaustive count
+of every possible defensive policy.
 
 The known-source inventory combines complete conditional theorems. Its
 Python interface exports exact source entries, with an executable callback
@@ -108,6 +118,14 @@ legal. Its normal source uses two existing plane configurations and one
 reset block; its X-owned-124 exception has only two live rich carriers in
 the plane of the fixed marks. The a=0 fourth root remains outside it.
 
+The [earlier third-position bypass](strategy_extensions/endpoint_third_bypass.md)
+avoids that child altogether: play O3=0, then O4=91 unless X4=91.
+The latter reply is handled by O4=124 and a body-diagonal counter. Each
+of its two actual endpoint sources is completed by one block and a quiet
+O7 reply, using only 6,441 normal and 113 exceptional source positions.
+The full X3=`{1,4,120}` position is therefore complete even though the
+old O3=91/X4=0 continuation remains unproved.
+
 The [elementary crossing invariant](strategy_extensions/degree_two_crossing.md)
 extends the local tools to linear target families of rank at most three
 and cell degree at most two. A component with at most one cycle and at
@@ -128,11 +146,13 @@ Within the 260,104 quiet roots with both setup corners free, 28,106 belong
 to the enlarged union. No incomplete regular fourth root has only one or
 two missing fifth children. The 118 endpoint fourth roots are included
 through their complete O4=0 sources.
-The [merged third frontier](strategy_extensions/opening_frontier_union.md)
-has 474 roots with one missing fourth child: 456 lack X4=4, 17 lack X4=120,
-and `{1,4,120}` lacks X4=0. The gate regenerates every residual row. These
-are obligations within the selected opening family. Earlier side branches
-remain, and no entire first-move class is closed.
+The older fixed-O3=91 [merged third frontier](strategy_extensions/opening_frontier_union.md)
+has 474 roots with one missing fourth child. The [combined selector](strategy_extensions/opening_complete_union.md)
+closes five of those third positions by changing the O3 reply, including
+`{1,4,120}`. Its nearest remaining frontier has **469** third positions:
+453 lack a completed child at X4=4 and 16 at X4=120 in that old frame.
+These are limitations of the selected opening policies. Earlier side
+branches remain, and no entire first-move class is closed.
 
 A separate move-order adoption supplies 32 further complete delayed
 continuations through O9, leaving 708 in that enlarged logical family.

@@ -1,0 +1,30 @@
+{
+  "actual_initial_responses": 115,
+  "actual_ordered_O7_handoffs": 12995,
+  "allocations": {
+    "early90": 38,
+    "normal": 722
+  },
+  "complete_source": true,
+  "complete_third_root_claimed_here": false,
+  "early90_X7_positions": 113,
+  "empty_board_solution_claimed": false,
+  "format": "five-cube-bypass93-v1",
+  "fresh_local_games": 403,
+  "initial_X6_positions": 115,
+  "initial_current_fours": 0,
+  "input_bytes": 39804,
+  "isolated_returned_policy_checks": 1,
+  "later_actual_replies": 32,
+  "latest_permanent_handoff": 7,
+  "maximum_local_support": 15,
+  "normal_X7_positions": 6441,
+  "proof_inputs": {
+    "bypass93_source.json": "d5ff378619cc91cca2b9523118349cc8be7b88b22d615072ce467e8aca8daad5",
+    "bypass93_source.py": "79e23cc5267f4f44a567c68ed5f424c331952a60f99bb4d0ff221cdab20d6088",
+    "endpoint20_opposite_source.py": "06ca8f6f6ac1601ebc307b56d3b597cc3861d5683fcfb103c39ec796ff6ff3f7"
+  },
+  "seconds": 21.376,
+  "source_current_fours": 0,
+  "source_positions": 6554
+}

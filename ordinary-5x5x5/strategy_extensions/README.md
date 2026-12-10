@@ -20,8 +20,12 @@ earlier quiet interceptions and other opening classes remain unresolved.
 
 | Result | What it establishes | What it does not establish |
 | --- | --- | --- |
-| [45,806 fourth and 274 third continuations](opening_frontier_union.md) | Preserves the known-source union, all 118 uniform endpoint roots, and the four new 24/45 roots. The finite gate checks every one of the 32,606 third-child bindings; all inherited bounds are at most O10 | The endpoint value a=0, a new complete second-move class, a default callback for every older theorem, or an empty-board theorem |
-| [Earlier 45,242 fourth and 21 third continuations](uniform_endpoint_prefix_reuse.md) | This selected subfamily preserves the complete initial0 union and adds 116 fourth roots plus three third roots. All 5,293,314 fifth histories and 2,499 third-child bindings are checked; the main fifth union remains 41,821 | Other earlier roots, a whole first-move class, or an empty-board theorem |
+| [Combined 283-third-root inventory](opening_complete_union.md) | Exact union of 274 and 267 entries with overlap 258; all 33,677 actual X4 bindings are checked. It retains 45,806 fourth roots and 41,821 main fifth roots, preserves retimed inner states, and leaves 469 nearest unresolved third entries | A complete default runtime for every older source, an entire first-move class, or an empty-board result |
+| [267 complete third-position entries](early_third_bypass.md) | All 31,773 actual X4 bindings are checked, including 27,848 exact retimings. The selector retains 21 earlier roots, reuses complete early and two-round source theorems, and includes the new O3=0 endpoint bypass. Its 410 pinned inputs and independent set reconstruction agree | An autonomous runtime for every older source, a new independent result for every reused entry, a full first-move class, or the empty-board outcome |
+| [Complete third-position move-order bypass](endpoint_third_bypass.md) | X3=`{1,4,120}`, O2=`{33,62}` closes by O10 after O3=0. All 119 fourth replies are covered: 118 exact transpositions and one counter branch completed by two one-block sources. The full gate checks 25,990 actual source handoffs | The old O3=91/X4=0 child, a complete first-move class, or an empty-board solution |
+| [Endpoint-31 source](bypass31_source.md) and [endpoint-93 source](bypass93_source.md) | Each of the 115 actual source roots blocks its sole rich carrier at O6, then reaches permanent defense at O7; each reader freshly checks 6,441 normal and 113 exceptional source positions | Other source frames without the specified fixed marks |
+| [45,242 fourth and 21 fixed-reply third continuations](uniform_endpoint_prefix_reuse.md) | This preserved selector retains the complete initial0 union and adds 116 fourth roots plus three third roots. All 5,293,314 fifth histories and 2,499 third-child bindings are checked; the main fifth union remains 41,821 | Other earlier roots, a whole first-move class, or an empty-board theorem |
+| [45,806 fourth and 274 fixed-reply third continuations](opening_frontier_union.md) | Preserves the known-source union, all 118 uniform endpoint roots, and the four new 24/45 roots. The finite gate checks every one of the 32,606 third-child bindings; all inherited bounds are at most O10. This is retained by the combined inventory | The old endpoint fourth value a=0, a new complete second-move class, a default callback for every older theorem, or an empty-board theorem |
 | [118 complete endpoint fourth roots](uniform_endpoint_prefix.md) | For every legal a except 0, X4=`{1,4,120,a}`, O3=`{33,62,91}` has a complete continuation after O4=0. All 13,806 actual fifth histories enter freshly replayed normal or exceptional sources and close by O10 | The a=0 root, earlier reachability, or an empty-board solution |
 | [Complete normal endpoint family](opposite_normal_prefix.md) | All 6,786 X5 roots containing `{1,4,120}` against O5=`{0,33,62,91,124}` close by O8; a plane argument permits one forced block, and exact source exchanges cover interceptions | The X-owned-124 exception or arbitrary earlier openings |
 | [Complete endpoint exception](uniform_endpoint_exception.md) | All 117 X5=`{1,4,120,124,a}` roots against O4=`{0,33,62,91}` close by O10; 2,074 allocations, 19,323 principal source positions and fifteen complete later books are freshly checked | The a=0 fourth root, where O cannot take 0 |
@@ -161,9 +165,10 @@ python3 -B ordinary-5x5x5/strategy_extensions/verify.py
 ```
 
 They use the Python standard library, a C++20 compiler, and the existing
-independent local-game and matching checkers. The complete uniform endpoint
-gate freshly replays both 246,905-position counter sources, the collision
-book, all exceptional books, and the actual earlier controller. It checks
+independent local-game and matching checkers. The complete third-position
+gate freshly replays the uniform endpoint family's two 246,905-position
+counter sources, collision and exceptional books, and both new one-block
+source books, then checks the actual earlier controller. It checks
 each matching from the occupied sets; saved coverage indices only select
 candidate allocations. Other adapters retain their explicitly named source
 theorems as premises. No discovery solver is used by these proof gates.

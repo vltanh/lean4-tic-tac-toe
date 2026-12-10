@@ -7,12 +7,22 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-The [merged opening inventory](strategy_extensions/opening_frontier_union.md)
-now contains **45,806 complete fourth roots and 274 complete third roots**,
-through O10. It preserves the known-source union, all 118 uniform endpoint
-roots, and the four new 24/45 roots. Exact overlap checks count each occupied
-position once, and all 32,606 third-to-fourth bindings are checked. The sole
-remaining member of the uniform endpoint family is `{0,1,4,120}`.
+The [new move-order bypass](strategy_extensions/endpoint_third_bypass.md)
+completely closes **X3=`{1,4,120}`, O2=`{33,62}`** by playing O3=0.
+All 118 ordinary X4 replies transpose into the completed endpoint family.
+The sole exception X4=91 is handled by a body-diagonal counter and two
+one-block source books, with permanent defense by O7. The whole third
+position inherits the O10 bound. Its fresh full gate checks all 119
+fourth moves, 13,455 exceptional setup histories and 25,990 actual new
+source handoffs. The empty-board outcome remains open.
+
+The [combined opening inventory](strategy_extensions/opening_complete_union.md)
+now contains **45,806 complete fourth roots and 283 complete third roots**,
+through O10. It preserves the concurrent known-source/24/45 inventory and
+the independent move-order selector: their 274 and 267 third-root sets
+overlap in 258 positions. All **33,677** third-to-fourth bindings are
+checked. The old uniform fourth family still excludes `{0,1,4,120}`;
+the new earlier O3=0 strategy avoids that child.
 
 The [known-source inventory](strategy_extensions/opening_known_sources.md)
 combines the existing theorems into **45,688 fourth roots and 269 third
@@ -36,17 +46,21 @@ O3=`{33,62,91}`, by playing O4=0. The 13,806 actual fifth histories split
 between a [complete normal family](strategy_extensions/opposite_normal_prefix.md)
 of 6,786 positions and a [complete X-owned-124 exception](strategy_extensions/uniform_endpoint_exception.md)
 of 117 positions. A plane-incidence reset limits the forced delays; all
-continuations reach an O win or permanent defense by O10. The a=0 root
-and the empty-board game remain unresolved.
+continuations reach an O win or permanent defense by O10. Its old a=0
+fourth root remains unresolved; the new earlier move order avoids it.
 
 The [endpoint controller](strategy_extensions/endpoint20_prefix.md) now closes
 `{1,4,20,120}` and `{1,4,100,120}` against O3=`{33,62,91}` by O9.
 This completes the two earlier third roots `{1,20,120}` and `{1,100,120}`.
 The endpoint addition and the [complete initial0 prefix](initial0_prefix/README.md)
-are retained in the earlier [endpoint selector](strategy_extensions/uniform_endpoint_prefix_reuse.md):
-**41,821 main fifth roots, 45,242 fourth roots, and twenty-one third roots**.
-The new uniform family adds 116 fourth roots and three third roots to that
-earlier union; the main fifth frame is unchanged.
+are retained in the [earlier cumulative fourth selector](strategy_extensions/uniform_endpoint_prefix_reuse.md):
+**41,821 main fifth roots and 45,242 fourth roots**. The independent
+[third-position selector](strategy_extensions/early_third_bypass.md)
+contains **267 complete third roots** and checks all **31,773** legal
+fourth-move bindings. It retains the earlier fixed-reply 21-root family,
+transports existing early and two-round strategies, and includes the new
+O3=0 endpoint bypass. All are included in the combined 283-root inventory.
+Most additions reuse complete source theorems.
 The new [generic reset lemma](FiveCube/SeparatedCarriers.md) is compiled in
 Lean: after one forced block, every surviving line has at most two X marks.
 The concrete source policies remain separately replayed Python proofs.
