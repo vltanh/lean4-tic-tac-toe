@@ -29,9 +29,14 @@ covers **7,673,829 nonwinning X6 positions** with only `{1,120}` fixed,
 against O5=`{0,33,62,91,124}`, by O9. Its finite gate checks all
 346,458 bindings after a first block and actual source exchanges, using
 three completed source theorems without adding another response archive.
-The new [Lean local-defense interface](FiveCube/LocalDefense.md) supplies
-the generic implication from a proved local book to ordinary nonloss;
-the concrete external sources are still separate formalization obligations.
+The [Lean local-defense interface](FiveCube/LocalDefense.md) supplies
+the generic implication from a proved local book to ordinary nonloss.
+The new [bitboard bridge](FiveCube/BitboardDefense.md) and complete
+[h20/h100 guard](FiveCube/H20Guard/README.md) now formalize all 113 replies
+in one concrete source and its coordinate-swapped orientation. Their
+924 local games and every full-board support are checked by Lean's kernel,
+without an external source-policy hypothesis. Other source archives and
+the earlier opening controllers remain separate formalization obligations.
 
 The [generalized inner-source proof](strategy_extensions/inner_counter_extension.md)
 removes a fixed-X-cell restriction from both counter orientations. Each

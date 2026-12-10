@@ -18,4 +18,8 @@ jobs:
       - uses: leanprover/lean-action@v1
       - run: lake build Palomar
       - run: lake build Audit
+      - run: lake build FiveCube
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditGuard.lean
+        working-directory: ordinary-5x5x5
       - run: python3 -B TicTacToe/3D/Normal/Six/verify_strategy.py --trace TicTacToe/3D/Normal/Six/local_defenses.json.gz
