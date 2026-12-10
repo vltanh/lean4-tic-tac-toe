@@ -150,3 +150,16 @@ adds 3,271 fourth roots to the pinned seven-prefix union, for 38,285. All
 public gate reconstructs its source domain from scratch; no private
 coverage list is trusted. The separate new startup root has not yet been
 folded into that census.
+
+## All eleven nearest single-child gaps closed
+
+The [three-root corner package](initial0_corner_roots/README.md) passed its
+full gate in 58.440 seconds, covering all 12,882 source positions, complete
+interception/later books, and 38,985 physical prefixes through O8. With the
+startup proof, all four remaining corner roots are complete. The new
+[combined census](strategy_extensions/corner_prefix_reuse.md) folds them
+into the earlier union: 34,653 fifth roots, 35,022 regular fourth roots,
+and 38,293 after O3 transports. Every one of the 4,480,281 fifth histories
+is checked. The original eleven single-child gaps are closed; the next
+214 fourth roots each have two missing children. The empty-board game
+and complete first-move classes remain unresolved.

@@ -11,9 +11,10 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 38,285 fourth-move roots containing 1, with O3=`{33,62,91}` | The [exact symmetry selector](strategy_extensions/opening_symmetry_reuse.md) chooses O4=4 or O4=120. Every continuation closes by O10. It checks all 4,479,345 fifth-move histories, including 4,395,240 immediate O wins. |
+| 38,293 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/corner_prefix_reuse.md) chooses O4=4 or O4=120. Every continuation closes by O10. It checks all 4,480,281 fifth-move histories, including 4,395,704 immediate O wins. |
 | Four specified third-move roots, with O2=`{33,62}` | Play O3=91. All 476 legal X4 children enter the [completed fourth-move family](strategy_extensions/opening_symmetry_reuse.md), through O10. |
-| 34,649 main fifth-move roots | The [extended source union and selector](strategy_extensions/main_prefix_seven.md) combines completed predecessors, exact source transports, and seven additional complete row/outer roots; all continue through O10. |
+| 34,653 main fifth-move roots | The [combined source union and selector](strategy_extensions/corner_prefix_reuse.md) includes the four completed initially-owned-0 corner roots. All eleven previously nearest single-child gaps are closed; all selected roots continue through O10. |
+| Three specified initially-owned-0 corner fifth roots | The [complete corner controller](initial0_corner_roots/README.md) closes all three by O8. Its full gate checks all 12,882 source positions, complete later/interception books, and 38,985 actual X6/X7 histories. |
 | X5=`{0,1,24,104,120}`, with the main O4 | The [complete startup controller](initial0_startup_small/README.md) plays O5=124, then 100 or 20, and closes every continuation by O8. Its fresh gate checks all 6,441 source positions, ten complete later books, and 12,995 actual X6/X7 histories. |
 | All 32 main fifth-move fours | Every later opponent choice reaches an O win or permanent defense by O10. See the [prefix proof](opening_closure_prefix.md). |
 | 13,461 quiet main fifth-move roots with both 0 and 124 free | Every later choice is defended by O10. The [complete predecessor census](strategy_extensions/quiet_fifth_predecessors.md) proves that all pending delayed histories begin at already-pending early roots; it combines 342 row-four roots, sixteen nonstar-four roots, the prior nine literal roots, and 13,094 outer/startup roots. |
@@ -50,15 +51,15 @@ source adoption by O9. Those policies have not been supplied.
 
 ## Concrete remaining obligations
 
-The [extended source selector](strategy_extensions/main_prefix_seven.md)
-certifies 34,649 of the 273,819 main fifth-move roots. Its complement has
-239,170 roots. Within the 260,104 quiet roots with both setup corners free,
-27,460 are in this enlarged union. Its report records four fourth-move
-parents with a single missing child, X5=0. The separate startup theorem
-above now supplies one of those children; that new source is not yet folded
-into the pinned fifth-source selector. Three nearby children remain open.
-The [O3 symmetry extension](strategy_extensions/opening_symmetry_reuse.md)
-transports the completed fourth roots and adds 3,271 using O4=120. These counts permit different source
+The [combined source selector](strategy_extensions/corner_prefix_reuse.md)
+certifies 34,653 of the 273,819 main fifth-move roots. Its complement has
+239,166 roots. Within the 260,104 quiet roots with both setup corners free,
+27,460 are in this enlarged union. The four completed initial0 corner
+sources are now included, closing all eleven previously nearest
+single-child gaps. The next closest 214 fourth roots each have two missing
+children: 107 containing `{1,20,120}` lack X5=0 and104, and their 107
+coordinate-swap partners containing `{1,100,120}` lack X5=0 and24. The
+report specifies their exact domains. Other roots have larger gaps. These counts permit different source
 controllers and different O5 replies.
 
 A separate move-order adoption supplies 32 further complete delayed

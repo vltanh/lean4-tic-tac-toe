@@ -183,31 +183,34 @@ opponent choice. The standalone JavaScript check regenerates the geometry
 and every predecessor; it uses the published source theorems and does not
 claim a new full archive replay.
 
-The [extended exact source composition](strategy_extensions/main_prefix_seven.md)
-now covers **34,649 main fifth-move roots and 35,014 fourth-move roots
-through O10**. The previous full generic-four and second two-round normal
+The [combined exact source composition](strategy_extensions/corner_prefix_reuse.md)
+now covers **34,653 main fifth-move roots and 35,022 fourth-move roots
+with O4=4, through O10**. The previous full generic-four and second two-round normal
 transports are supplemented by seven complete row/outer roots, checked
 through all 90,965 actual X6/X7 histories and 898 new book responses.
-The fourth-move counter classifies 4,096,638 legal X5 histories:
-4,018,356 actual O5 wins and 78,282 calls to completed fifth-move sources.
+The fixed-O4 counter classifies 4,097,574 legal X5 histories:
+4,018,820 actual O5 wins and 78,754 calls to completed fifth-move sources.
 A separate virtual-predecessor adoption proves 32 more delayed continuations
 through O9. Its 708-state logical residual is distinct from the unchanged
 Python adapter's 740-state residual. Native Node and independent censuses
 agree on the exact source union and all predecessor counts.
 
-The [O3 symmetry extension](strategy_extensions/opening_symmetry_reuse.md)
-adds 3,271 fourth-move roots, for **38,285 complete X4 continuations through
-O10**. The actual fourth reply is 120 on the added roots. Its fresh census
-checks all 4,479,345 physical fifth histories and all 476 children of four
+The [combined O3 symmetry extension](strategy_extensions/corner_prefix_reuse.md)
+adds 3,271 further fourth-move roots, for **38,293 complete X4 continuations
+through O10**. The actual fourth reply is 120 on those transported roots.
+Its fresh census checks all 4,480,281 physical fifth histories and all 476 children of four
 complete third-move roots. Exact forward and inverse maps preserve the
 occupied sets, ordinary turn, and round bound.
 
-A separate [startup proof](initial0_startup_small/README.md) closes the
+The [startup proof](initial0_startup_small/README.md) closes the
 entire fifth root `{0,1,24,104,120}` **through O8**. Play O5=124 and then
 100, or 20 when X takes 100. Its full independent gate checks all 6,441
 source positions, ten complete later books, all 12,995 physical X6/X7
-histories, and 15,195 terminal adapter calls. This source is separate from
-the pinned 34,649-root selector above.
+histories, and 15,195 terminal adapter calls. The [three-root corner
+controller](initial0_corner_roots/README.md) closes the remaining three
+nearby corner roots through O8, checking all 12,882 source positions and
+38,985 physical prefixes. All four are included in the combined selector;
+all eleven previously nearest single-child gaps are closed.
 
 A [complete row-source composition](strategy_extensions/row_public_reuse.md)
 also covers **44,630 specified post-X7 row cuts through O9**. It extends the

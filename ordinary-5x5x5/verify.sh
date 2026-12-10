@@ -78,6 +78,9 @@ node strategy_extensions/main_prefix_seven.cjs
 node --max-old-space-size=256 strategy_extensions/opening_symmetry_reuse.cjs
 # Reconstructed startup source and every physical fifth-root continuation.
 python3 -B initial0_startup_small/verify.py
+# Three remaining corner roots and their complete opening source union.
+python3 -B initial0_corner_roots/verify.py
+node --max-old-space-size=256 strategy_extensions/corner_prefix_reuse.cjs
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py

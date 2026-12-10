@@ -1,0 +1,106 @@
+{
+  "format": "FIVECUBE-INITIAL0-CORNER-ROOTS-V1",
+  "complete": true,
+  "theorem": {
+    "x5_roots": [
+      [
+        0,
+        1,
+        20,
+        24,
+        120
+      ],
+      [
+        0,
+        1,
+        20,
+        100,
+        120
+      ],
+      [
+        0,
+        1,
+        100,
+        104,
+        120
+      ]
+    ],
+    "o4": [
+      4,
+      33,
+      62,
+      91
+    ],
+    "maximum_handoff_round": 8
+  },
+  "files": {
+    "README.md": {
+      "bytes": 3573,
+      "sha256": "a17ecd5f5866125cf52c3444bd6678f67e5f69c2df06ca73896e08c9b19ae518"
+    },
+    "domains.py": {
+      "bytes": 1091,
+      "sha256": "8b236767d28d74c7514d6fce194620c74a95911950fc52bed96302fd08414445"
+    },
+    "data.py": {
+      "bytes": 2280,
+      "sha256": "d89eb7609f8229efafe3c008b6c98865ed9028a3d8544145cffebe6ac8f6cf22"
+    },
+    "strategy.py": {
+      "bytes": 6433,
+      "sha256": "169cbf4661c9765e5c16365e5954bfc1bbe89a2723e68328ec18d9538dd52df5"
+    },
+    "verify.py": {
+      "bytes": 11659,
+      "sha256": "2266c131a3ea48dc318fff019b6f7f531c58fd6a8674b1cf198112d536e71d18"
+    },
+    "proof.json.gz": {
+      "bytes": 75603,
+      "sha256": "2262030430e75cf32e23acecbf2ec99f7994da88668e64c3255845ce45063dbd"
+    }
+  },
+  "dependencies": {
+    "three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    "four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    }
+  },
+  "uncompressed": {
+    "bytes": 575065,
+    "sha256": "5972747e4354aeefd405a19a0436375a61d4a9e6aae3b501929eb117def4f254"
+  },
+  "discovery_provenance": {
+    "exploration/one_child_gaps/corner_star_source_verified.json": {
+      "bytes": 3615,
+      "sha256": "76659d5a34c719dd74b40d260ccccce9c5bf36514232aaef8cd3ee02fa1b59fc"
+    },
+    "exploration/one_child_gaps/root_interceptions/star_complete.json": {
+      "bytes": 188738,
+      "sha256": "bdf2bff5b1a1a2356502c398e5e6c31c46bb816af0a40862d76808dc38d5502c"
+    },
+    "exploration/one_child_gaps/corner_square_source_verified.json": {
+      "bytes": 2684,
+      "sha256": "077ec094f6444dc807d3b916d6cc6326658ffa6e6a2b53131a2a1d339c3a9fc2"
+    },
+    "exploration/one_child_gaps/root_interceptions/square_complete.json": {
+      "bytes": 13258,
+      "sha256": "b78e542485553717cfdd4fd3b9d8f195c5373f96f8b8ebcfd71d5a98a229d85f"
+    }
+  }
+}
