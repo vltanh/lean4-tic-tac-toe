@@ -1,16 +1,17 @@
 name: Palomar preflight
+run-name: Palomar preflight (${{ inputs.case }})
 
 on:
   workflow_dispatch:
     inputs:
       case:
-        description: Case directory
+        description: Palomar case
         required: true
         type: choice
         options:
-          - 3D/Normal/Six
-          - 3D/Misere/Three
-          - 2D/Misere/Three
+          - NormalSix
+          - CubicMisere
+          - Planar
       authorization_relationship:
         description: Your relationship to the formalization
         required: true
@@ -33,4 +34,4 @@ jobs:
       mode: full
       execution_profile: palomar-standard-v1
       options: >-
-        ${{ format('{{"comparator_config_path":"{0}/Palomar/comparator.json","formalization_metadata_path":"{0}/Palomar/formalization.yaml","authorization_relationship":{1}}}', inputs.case, toJSON(inputs.authorization_relationship)) }}
+        ${{ format('{{"comparator_config_path":"Palomar/{0}/comparator.json","formalization_metadata_path":"Palomar/{0}/formalization.yaml","authorization_relationship":{1}}}', inputs.case, toJSON(inputs.authorization_relationship)) }}

@@ -1,35 +1,79 @@
-# Tic-tac-toe on squares and cubes
+# Tic-tac-toe on squares and cubes, in Lean 4
 
-In ordinary tic-tac-toe, completing a line wins. In misère play, completing a line with your own marks loses. Both versions use distinct marks and end in a draw if the board fills without a line.
+[![Lean build](https://github.com/vltanh/lean4-tic-tac-toe/actions/workflows/lean_action_ci.yml/badge.svg?branch=main)](https://github.com/vltanh/lean4-tic-tac-toe/actions/workflows/lean_action_ci.yml)
 
-| Board and rule | Perfect play | Verification |
-| --- | --- | --- |
-| [Ordinary $6×6×6$](3D/Normal/Six/README.md) | Draw. The second player can prevent a line even in the Maker–Breaker game. | Lean checks the reduction from a valid opening book. Python and C++ replay the concrete strategy. |
-| [Misère $3×3×3$](3D/Misere/Three/README.md) | The center wins. A corner, edge midpoint or face center loses. | Lean checks the center strategy and the reduction of uniqueness to the minimax values. C++ checks those values. |
-| [Misère and ordinary $3×3$](2D/Misere/Three/README.md) | The center alone draws in misère play. Every opening draws in ordinary play. | Lean checks the complete opening classification. |
+Completing a line wins in ordinary tic-tac-toe and loses in misère play. The ordinary $6\times6\times6$ game is a draw with perfect play. On the misère $3\times3\times3$ cube, the first player wins by taking the center and reflecting each opposing move. The same opening on the misère square can secure a draw.
 
-## Manuscripts and verification
+![An O blocks a full line on the ordinary six-cube. Three layers show X opening at the center of the misère cube and reflecting an O move. On the misère square, the center is marked D for draw and every other opening L for loss.](docs/figures/boards.svg)
 
-Each case has a manuscript with the game rules, proof, and correspondence with the Lean statements.
+## Definitions
 
-| Case | Manuscript | Palomar |
-| --- | --- | --- |
-| Ordinary cube | [PDF](3D/Normal/Six/docs/paper/main.pdf), [LaTeX](3D/Normal/Six/docs/paper/main.tex) | [Comparator](3D/Normal/Six/Palomar/comparator.json), [metadata](3D/Normal/Six/Palomar/formalization.yaml) |
-| Misère cube | [PDF](3D/Misere/Three/docs/paper/main.pdf), [LaTeX](3D/Misere/Three/docs/paper/main.tex) | [Comparator](3D/Misere/Three/Palomar/comparator.json), [metadata](3D/Misere/Three/Palomar/formalization.yaml) |
-| Square | [PDF](2D/Misere/Three/docs/paper/main.pdf), [LaTeX](2D/Misere/Three/docs/paper/main.tex) | [Comparator](2D/Misere/Three/Palomar/comparator.json), [metadata](2D/Misere/Three/Palomar/formalization.yaml) |
+On the square or cube of side $n$, the players alternate placing their own marks in empty cells. A full line has the form $\{p+td: t=0,\ldots,n-1\}$, where $d$ is a nonzero direction with entries from $\{-1,0,1\}$ and the entire line lies on the board. This includes rows, columns, diagonals of coordinate planes, and space diagonals where applicable. A board filled without a line is a draw.
 
-Run the following commands from the repository root. The project uses the standard library of the pinned Lean toolchain.
+In the **Maker–Breaker** game, Maker moves first and tries to complete a line. Breaker tries to prevent every Maker line and has no line-completion objective of their own. In Lean, a mark set is a predicate on cells. On the six-cube, an attacker wins by owning every cell of an enumerated line.
+
+```lean
+abbrev Coord := Fin 6
+abbrev Cell := Coord × Coord × Coord
+
+def win (m : Marks Cell) : Prop := ∃ l ∈ lines, ∀ t, m (point l t)
+```
+
+`SixCube.survives win n m b` says the defender can keep Maker line-free for the next `n` rounds. In cubic misère play, `CubicMisere.Outcome false a b` says the player to move with marks `a` loses against marks `b`. On the square, `Plane.opening misere strict i` asks whether the first player can reach the chosen objective after opening at cell `i`. A strict objective requires a win. Otherwise a draw suffices. [Ordinary cube definitions](TicTacToe/3D/Normal/Six/SixCube/Defs.lean) · [Misère cube definitions](TicTacToe/3D/Misere/Three/CubicMisere.lean) · [Planar rules](TicTacToe/2D/Misere/Three/Planar/Rules.lean)
+
+## Results
+
+| Board and rules | Prior work | Result here | Verification |
+| --- | --- | --- | --- |
+| [Ordinary $6\times6\times6$](TicTacToe/3D/Normal/Six/README.md) | Patashnik lists the six-cube problem. Cain, Raymond, and Källersjö settle the seven-cube and discuss the six-cube. [Patashnik, Table 1](https://doi.org/10.1080/0025570X.1980.11976855) · [Cain et al., §6.2](https://arxiv.org/html/2509.21494v1#S6.SS2) | Breaker can prevent Maker from completing a line. Ordinary play draws with perfect play. | Lean proves the defensive guarantees given a valid opening book. Python and C++ replay the strategy certificate. |
+| [Misère $3\times3\times3$](TicTacToe/3D/Misere/Three/README.md) | Golomb and Hales give the center win and ask whether it is the only winning opening. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) | The center wins. A corner, edge midpoint, or face center loses. | Lean proves the center win and reduces uniqueness to representative minimax values. Independent C++ programs evaluate those positions. |
+| [Ordinary and misère $3\times3$](TicTacToe/2D/Misere/Three/README.md) | The ordinary draw is classical. Gardner discusses the center strategy in misère play. [Golomb and Hales](https://library.slmath.org/books/Book42/files/golomb.pdf) · [Gardner](https://doi.org/10.1038/scientificamerican0871-102) | Every ordinary opening draws. The center alone draws in misère play. Every other misère opening loses. | Lean proves both classifications at every opening cell. |
+
+## Proof outline
+
+- **Ordinary cube.** Symmetries reduce the opening cell. After Breaker’s second or third reply, the opening book assigns each surviving line to a component of free cells. Local defenses on disjoint components compose. For ordinary play, either player can use the defense, with the first player treating their opening mark as an extra defensive mark. [Defense composition](TicTacToe/3D/Normal/Six/SixCube/Defense.lean) · [Manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf)
+- **Misère cube.** Every full two-coloring has a monochromatic line. X takes the center and replies at the antipode of each O move. A line through the center uses a split antipodal pair. An X line off the center would reflect to an O line already on the board. Since the board cannot fill safely, O loses. Coordinate symmetries transport the computed replies to every noncentral opening. [Reflection proof](TicTacToe/3D/Misere/Three/CubicMisere.lean) · [Search specification](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Manuscript](TicTacToe/3D/Misere/Three/docs/paper/main.pdf)
+- **Square.** A finite recurrence asks whether the mover can force a win or can force at least a draw. After a safe move, forcing a win is equivalent to denying the opponent a draw or better. The proof reuses values from positions with fewer empty cells. [Opening theorems](TicTacToe/2D/Misere/Three/Planar.lean) · [Manuscript](TicTacToe/2D/Misere/Three/docs/paper/main.pdf)
+
+## Layout
+
+```text
+TicTacToe.lean               Lean library entry point
+TicTacToe/
+├── 3D/Normal/Six/           ordinary six-cube proofs, strategy certificate, and manuscript
+├── 3D/Misere/Three/         cubic misère proofs, minimax replays, and manuscript
+└── 2D/Misere/Three/         planar rules, minimax proofs, and manuscript
+Palomar/
+├── NormalSix/               ordinary cube entry
+├── CubicMisere/             misère cube entry
+└── Planar/                  square entry
+docs/figures/                board illustrations
+scripts/Audit.lean           axiom audit
+```
+
+## Verification
+
+The project uses Lean 4.36.0 and its standard library. From the repository root, build the library and Palomar modules, then run the axiom audit.
 
 ```sh
 lake build
+lake build Palomar
 lake env lean scripts/Audit.lean
-lake env lake comparator --config=3D/Normal/Six/Palomar/comparator.json
-lake env lake comparator --config=3D/Misere/Three/Palomar/comparator.json
-lake env lake comparator --config=2D/Misere/Three/Palomar/comparator.json
+for config in Palomar/*/comparator.json; do
+  lake env lake comparator --config="$config" || exit
+done
 ```
 
-Build a manuscript by running `tectonic main.tex` in its `docs/paper` directory. The case READMEs give the external replay commands for the cubic results.
+The case READMEs give the external replays for the ordinary and misère cubes. Build any manuscript with `tectonic main.tex` from its `docs/paper` directory.
 
-The manual Palomar preflight workflow takes the case directory and the submitter's authorization relationship.
+## Palomar
+
+Each case has a standalone Challenge and a Solution importing its proof library. The Comparator lists the declarations to check, and the metadata records their scope. The manual [Palomar preflight workflow](.github/workflows/palomar_preflight.yml) takes a case and an authorization relationship.
+
+| Entry | Lean statements | Configuration |
+| --- | --- | --- |
+| Ordinary cube | [Challenge](Palomar/NormalSix/Challenge.lean) · [Solution](Palomar/NormalSix/Solution.lean) | [Comparator](Palomar/NormalSix/comparator.json) · [Metadata](Palomar/NormalSix/formalization.yaml) |
+| Misère cube | [Challenge](Palomar/CubicMisere/Challenge.lean) · [Solution](Palomar/CubicMisere/Solution.lean) | [Comparator](Palomar/CubicMisere/comparator.json) · [Metadata](Palomar/CubicMisere/formalization.yaml) |
+| Square | [Challenge](Palomar/Planar/Challenge.lean) · [Solution](Palomar/Planar/Solution.lean) | [Comparator](Palomar/Planar/comparator.json) · [Metadata](Palomar/Planar/formalization.yaml) |
 
 [Credits](CREDITS.md) · [Apache-2.0 license](LICENSE)
