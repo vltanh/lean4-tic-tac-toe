@@ -1,6 +1,7 @@
 module
 
 public import TicTacToe.«3D».Misere.Three.EndgameCache
+public import TicTacToe.«3D».Misere.Three.Matching
 public import TicTacToe.«3D».Misere.Three.Reserve
 public import TicTacToe.«3D».Misere.Three.Restricted
 
@@ -16,6 +17,7 @@ inductive Step (size : Nat) where
   | endgame (fuel : Nat)
   | memoized (fuel depth : Nat)
   | restricted (reserve fuel : Nat)
+  | matching (mate : Mates size)
 
 structure Row where
   position : Position
@@ -33,6 +35,7 @@ def Row.check (row : Row) (lookup : Nat → Option Row) (index : Nat) : Bool :=
   | .restricted reserve fuel =>
     !TicTacToe.Bitboard.hasLine row.position.second reserve &&
       checkRestricted row.position reserve fuel 0 0
+  | .matching mate => checkMatching row.position mate
 
 private theorem Row.sound {row : Row} {lookup : Nat → Option Row} {index : Nat}
     (checked : row.check lookup index = true)
@@ -56,6 +59,7 @@ private theorem Row.sound {row : Row} {lookup : Nat → Option Row} {index : Nat
   | restricted reserve fuel =>
     obtain ⟨safe, search⟩ := Bool.and_eq_true_iff.mp checked
     exact checkedRestricted P reserve fuel (by simpa using safe) search
+  | matching mate => exact checkedMatching P mate checked
 
 /-- Check an interval of rows so a large table can be verified in separate batches. -/
 def checkRange (lookup : Nat → Option Row) (start count : Nat) : Bool :=

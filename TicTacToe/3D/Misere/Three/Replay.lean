@@ -21,6 +21,29 @@ structure Position where
 def extend (m : Marks) (f : Fin size → Cell) (owned : Fin size → Prop) : Marks :=
   fun q => m q ∨ ∃ i, f i = q ∧ owned i
 
+def place (m : Marks) (f : Fin size → Cell) (xs : List (Fin size)) : Marks :=
+  extend m f (· ∈ xs)
+
+theorem place_nil (m : Marks) (f : Fin size → Cell) : place m f [] = m := by
+  funext q
+  apply propext
+  simp [place, extend]
+
+theorem place_cons (m : Marks) (f : Fin size → Cell) (p : Fin size) (xs : List (Fin size)) :
+    place m f (p :: xs) = insert (place m f xs) (f p) := by
+  funext q
+  apply propext
+  simp only [place, extend, List.mem_cons, insert]
+  constructor
+  · rintro (owned | ⟨i, eq, rfl | listed⟩)
+    · exact .inr (.inl owned)
+    · exact .inl eq.symm
+    · exact .inr (.inr ⟨i, eq, listed⟩)
+  · rintro (rfl | owned | ⟨i, eq, listed⟩)
+    · exact .inr ⟨p, rfl, .inl rfl⟩
+    · exact .inl owned
+    · exact .inr ⟨i, eq, .inr listed⟩
+
 /-- The abstract board gives the first player extra options and restricts the second player's
     options. A second-player defense for it also applies to the represented position. -/
 structure Represents (P : Position) (a b : Marks) where

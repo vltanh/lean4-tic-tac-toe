@@ -11,6 +11,7 @@ import all TicTacToe.«3D».Misere.Three.KernelSearch
 import all TicTacToe.«3D».Misere.Three.Certificate
 import all TicTacToe.«3D».Misere.Three.Endgame
 import all TicTacToe.«3D».Misere.Three.EndgameCache
+import all TicTacToe.«3D».Misere.Three.Matching
 import all TicTacToe.«3D».Misere.Three.Packed
 import all TicTacToe.«3D».Misere.Three.Replay
 import all TicTacToe.«3D».Misere.Three.Reserve

@@ -10,29 +10,6 @@ namespace CubicMisere.Replay
 
 open TicTacToe.LocalFamilies (Win)
 
-private def place (m : Marks) (f : Fin size → Cell) (xs : List (Fin size)) : Marks :=
-  extend m f (· ∈ xs)
-
-private theorem place_nil (m : Marks) (f : Fin size → Cell) : place m f [] = m := by
-  funext q
-  apply propext
-  simp [place, extend]
-
-private theorem place_cons (m : Marks) (f : Fin size → Cell) (p : Fin size) (xs : List (Fin size)) :
-    place m f (p :: xs) = insert (place m f xs) (f p) := by
-  funext q
-  apply propext
-  simp only [place, extend, List.mem_cons, insert]
-  constructor
-  · rintro (owned | ⟨i, eq, rfl | listed⟩)
-    · exact .inr (.inl owned)
-    · exact .inl eq.symm
-    · exact .inr (.inr ⟨i, eq, listed⟩)
-  · rintro (rfl | owned | ⟨i, eq, listed⟩)
-    · exact .inr ⟨p, rfl, .inl rfl⟩
-    · exact .inl owned
-    · exact .inr ⟨i, eq, .inr listed⟩
-
 def reserveCost (reserve xs : List (Fin size)) : Nat :=
   xs.length + (reserve.filter fun i => decide (i ∈ xs)).length
 

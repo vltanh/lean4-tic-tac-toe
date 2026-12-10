@@ -36,6 +36,12 @@ def readLinks {size : Nat} (positive : 0 < size) (referenceBits data : Nat) :
 def reserveCells (size reserve : Nat) : List (Fin size) :=
   (List.finRange size).filter fun p => reserve.testBit p.val
 
+/-- Each entry holds a mate's index plus one, with zero for an unpaired cell. -/
+def readMates (size data offset : Nat) : Mates size := fun p =>
+  let width := cellBits (size + 1)
+  let label := field data (offset + p.val * width) width
+  if inside : 0 < label ∧ label ≤ size then some ⟨label - 1, by omega⟩ else none
+
 def readStep (size referenceBits data offset tag : Nat) : Option (Step size) :=
   match tag with
   | 0 =>
@@ -46,6 +52,7 @@ def readStep (size referenceBits data offset tag : Nat) : Option (Step size) :=
   | 2 => some (.endgame (field data offset 5))
   | 3 => some (.memoized (field data offset 5) (field data (offset + 5) 6))
   | 4 => some (.restricted (field data offset size) (field data (offset + size) 5))
+  | 5 => some (.matching (readMates size data offset))
   | _ => none
 
 /-- The header records the width, target counts, and proof method. Target masks use the
