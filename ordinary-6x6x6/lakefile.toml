@@ -1,0 +1,6 @@
+name = "sixcube"
+version = "0.1.0"
+defaultTargets = ["SixCube"]
+
+[[lean_lib]]
+name = "SixCube"
