@@ -7,15 +7,23 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [endpoint controller](strategy_extensions/endpoint20_prefix.md) now closes
+`{1,4,20,120}` and `{1,4,100,120}` against O3=`{33,62,91}` by O9.
+This completes the two earlier third roots `{1,20,120}` and `{1,100,120}`.
+The [cumulative selector](strategy_extensions/endpoint20_prefix_reuse.md)
+therefore covers **35,083 fifth roots, 38,943 fourth roots, and six third roots**.
+The new [generic reset lemma](FiveCube/SeparatedCarriers.md) is compiled in
+Lean: after one forced block, every surviving line has at most two X marks.
+The concrete source policies remain separately replayed Python proofs.
+
 The new [square-source argument](strategy_extensions/initial0_square_source.md)
 closes all 210 single-child gaps in the previous opening frontier. Only
 three live carriers can create an early four, so exact move-order exchanges
 reduce 228 complete fifth roots to **one 6,441-position source**. Its
 282 literal allocations occupy **14,536 bytes**; all source positions,
-including two complete later response books, pass fresh replay. The updated
-[opening selector](strategy_extensions/initial0_square_reuse.md) proves
-35,083 fifth roots and 38,941 fourth roots through O10. Four third roots
-remain complete.
+including two complete later response books, pass fresh replay. That square-source
+[opening selector](strategy_extensions/initial0_square_reuse.md) supplied
+35,083 fifth and 38,941 fourth roots before the two endpoint additions above.
 
 Three small logical tools make the local certificates simpler:
 [independent residual slice symmetries](strategy_extensions/residual_slice_transport.md),

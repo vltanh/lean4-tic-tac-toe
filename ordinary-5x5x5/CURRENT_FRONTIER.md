@@ -11,8 +11,9 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 38,941 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/initial0_square_reuse.md) closes every continuation by O10. The square source adds 426 roots with 49,842 checked fifth histories: 23,432 actual O wins and 26,410 exact source entries. |
-| Four specified third-move roots, with O2=`{33,62}` | Play O3=91. All 476 legal X4 children enter the [completed fourth-move family](strategy_extensions/opening_symmetry_reuse.md), through O10. |
+| 38,943 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/endpoint20_prefix_reuse.md) closes every continuation by O10. Its two new endpoint roots use O4=0 and close by O9; all 234 actual fifth entries are checked. |
+| Six specified third-move roots, with O2=`{33,62}` | Play O3=91. All 714 legal X4 children enter the [completed fourth-move family](strategy_extensions/endpoint20_prefix_reuse.md), through O10. The new roots are `{1,20,120}` and `{1,100,120}`. |
+| Two endpoint fourth roots `{1,4,20,120}` and `{1,4,100,120}` | The [complete O4=0 controller](strategy_extensions/endpoint20_prefix.md) freshly replays both 6,441-position counter sources and the 338-position exception. One forced block resets every surviving line; the normal route closes by O8 and the full root by O9. |
 | 35,083 main fifth-move roots | The [combined source union and selector](strategy_extensions/initial0_square_reuse.md) adds 210 distinct roots from the completed square-source prefix. Every selected root continues through O10. |
 | 228 specified square-prefix fifth roots | The [complete square-source controller](strategy_extensions/initial0_square_source.md) supplies all 6,441 source positions from 282 allocations in 14,536 bytes. A three-carrier proof and exact normal-source exchanges cover every earlier continuation through O10. |
 | 228 specified outer-pair fifth roots | The [complete outer-pair controller](initial0_outer_pair/README.md) checks all 6,441 new source positions, sixteen full later books and 2,962,860 actual X6/X7 histories. The normal-source theorem is an explicit premise; the ordinary bound is O10. |
@@ -60,6 +61,12 @@ edges, and a theta graph. Its final condition has only one failing demand
 profile. The companion [O7=20 criterion](strategy_extensions/outer20_crossing_hall.md)
 has a subdivided K4 core; after the same reductions, total remaining demand
 not exceeding the number of shared cells is necessary and sufficient.
+The [dynamic crossing theorem](strategy_extensions/dynamic_crossing_core.md)
+now removes all twelve final static-matching failures: four literal
+first-reply tables give a continuing defense for every terminal demand
+profile, with components of at most 23 cells. The earlier peeling phase
+can still fail, and a compatible allocation of planar defenses remains
+necessary. This has not yet enlarged the complete outer-source domain.
 The [ten-cell buffer lemma](strategy_extensions/square_buffer.md)
 gives explicit first replies and permanent pairs for a small local game.
 These are exact local tools, not complete outer-source policies.
@@ -88,14 +95,16 @@ certifies 35,083 of the 273,819 main fifth-move roots. Its complement has
 27,674 are in this enlarged union. The square source closes all 210 former
 single-child regular fourth gaps, and the updated census has no one- or
 two-child gaps in that frontier. Other fourth roots have larger gaps; the
-four completed third roots remain unchanged. The broader initially-owned-0
+completed third-root union has now increased to six. The broader initially-owned-0
 source and earlier openings are still unfinished. These counts permit
 different source controllers and O5 replies.
 
-The two third roots `{1,20,120}` and `{1,100,120}`, against
-O2=`{33,62}` followed by O3=91, each now lack only the fourth move X4=4.
-Their missing fourth roots are coordinate-swap partners. A complete defense
-of either would close both earlier third roots; that defense is still missing.
+The two former endpoint gaps are now closed by the
+[complete endpoint controller](strategy_extensions/endpoint20_prefix.md).
+The earlier opening frontier still has 624 third roots with one missing
+fourth child: 594 lack X4=4 and 30 lack X4=120. These are counts within the
+specified selector, not an exhaustive classification of the entire game.
+
 
 A separate move-order adoption supplies 32 further complete delayed
 continuations through O9, leaving 708 in that enlarged logical family.
@@ -137,9 +146,11 @@ certificates with independently checked JavaScript source compositions. They are
 Small source adapters explicitly depend on previously completed large
 source theorems; their fixture checks are not substitutes for those
 theorems. Conditional adapters label their missing policy hypotheses. The existing
-Lean development, including the new [forced-counter reduction](FiveCube/PrefixCounter.lean),
-also passed its pinned Lean 4.36.0 build. That lemma keeps the continuation
-as an explicit hypothesis; it does not formalize the external source
+Lean development includes the [forced-counter reduction](FiveCube/PrefixCounter.lean)
+and the new generic [separated-carrier reset](FiveCube/SeparatedCarriers.md).
+Both compile under the pinned Lean 4.36.0 toolchain. The forced-counter lemma keeps its continuation
+as an explicit hypothesis; the reset lemma keeps its geometric hypotheses
+explicit. They do not formalize the external source
 certificates or the opening censuses.
 
 The [extension verifier](strategy_extensions/verify.py) runs the Python
