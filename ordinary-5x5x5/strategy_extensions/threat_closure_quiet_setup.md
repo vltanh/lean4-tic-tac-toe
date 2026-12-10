@@ -1,7 +1,8 @@
 # Reorder setup moves around a forced block
 
 This reduction connects the main quiet opening branch to existing complete
-ordinary continuations. It adds **no response table**. Its two unresolved
+ordinary continuations. The move exchanges add **no response table**; a
+separate small source now closes all sixteen early nonstar fours. Its two unresolved
 interception domains are stated below; it does not close the whole opening.
 
 Write
@@ -91,6 +92,16 @@ setup priority with 0. Each has 114 possible extra marks. Exchanging O5=0
 and O6=h reaches the exact source post-O6 state and gives a permanent
 defense by O9.
 
+### All sixteen early nonstar fours now have a complete source
+
+If X6=124 instead creates a four on a line avoiding B, the four corner
+carriers and four possible holes give exactly sixteen six-X roots.
+[The complete early nonstar theorem](threat_closure_early124_nonstar.md)
+blocks at O6 and supplies a permanent defense after every legal X7 at O7.
+The adapter delegates these roots to that source, checking equality of
+the actual occupied sets at each move. Together with the 2,622 retimed
+roots above, all 2,638 stated six-X roots have complete continuations.
+
 ## Exact remaining domains
 
 These are open obligations of this adapter, not failed game positions.
@@ -98,7 +109,6 @@ These are open obligations of this adapter, not failed game positions.
 | Pending actual O turn | Exact unresolved domain | Positions |
 |---|---|---:|
 |O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots|259,746|
-|O6 after X6=124|A four on a line avoiding B|16|
 |O7 after O6=h and X7=124|h is 20, 24, 100 or 104; X7=F_h+{q,124}, q ranges over 113 cells|452|
 |O7 after O6=h and X7=124|L is one of 62 C-live lines avoiding B, h lies on L; X7=B+(L−{h})+{124}|310|
 
@@ -139,15 +149,17 @@ python3 -B ordinary-5x5x5/strategy_extensions/threat_closure_quiet_setup.py
 ```
 
 The gate regenerates all 109 lines, proves the incidence and forced-reply
-bounds, binds all 2,622 retimed source positions, reconstructs all 762 delayed
+bounds, binds all 2,622 retimed source positions and sixteen early nonstar
+roots, reconstructs all 762 delayed
 residual states, and checks both corner-normal transport identities. Actual
 adapter fixtures exercise the quiet counter, its actual O win, a delayed
 corner-star block, a delayed nonstar block, and the late124 interception in
-the complete clean source. Three embedded literal certificates are freshly
+the complete clean source. All sixteen new adapter routes also exercise
+their O7 permanent handoff and a later actual reply. Three embedded literal certificates are freshly
 checked; a selected clean-source entry is also checked at its actual state.
 
-The complete normal_six, forced_fifth_clean, forced_fifth121, and
-forced_fifth_neighbors theorems are explicit prior dependencies. This small
+The complete normal_six, forced_fifth_clean, forced_fifth121,
+forced_fifth_neighbors, and early nonstar theorems are explicit prior dependencies. This small
 gate does not rerun their full archives or count them as newly proved data.
 
 `start(x5)` plays O5=0. `advance(node,xp,family)` returns each actual O move
@@ -156,3 +168,5 @@ an already played O move. A pending unresolved turn raises `OpenBranch`,
 whose `.state` records the exact X/O position and whether 124 was intercepted
 early or late; no reply or handoff is fabricated. The report explicitly
 sets `complete_opening_strategy` and `empty_board_solution_claimed` to false.
+The early nonstar delegate marks its O7 state with `permanent_defense=True`
+and continues to supply actual component replies through the same interface.

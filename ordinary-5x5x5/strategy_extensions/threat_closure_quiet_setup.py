@@ -22,6 +22,7 @@ from normal_six import strategy as normal
 from forced_fifth_clean import strategy as clean
 from forced_fifth121 import strategy as row121
 from forced_fifth_neighbors import strategy as neighbors
+import threat_closure_early124_nonstar as early_nonstar
 
 BOARD = frozenset(range(125))
 B = frozenset((1, 120))
@@ -78,6 +79,13 @@ class Family:
         self._normal = normal_family
         self.clean = {}
         self.rows = {}
+        self._early_nonstar = None
+
+    @property
+    def early_nonstar(self):
+        if self._early_nonstar is None:
+            self._early_nonstar = early_nonstar.Family()
+        return self._early_nonstar
 
     @property
     def normal(self):
@@ -97,6 +105,12 @@ class Family:
 
 
 def wrap(source, child):
+    if source == 'early124_nonstar':
+        if child['kind'] in ('OWIN', 'DRAW'):
+            return {'mode': child['kind'], 'x': child['x'], 'o': child['o']}
+        return {'mode': 'delegated', 'source': source, 'state': child,
+                'x': child['x'], 'o': child['o'],
+                'permanent_defense': child['kind'] == 'permanent'}
     if child['mode'] in TERMINAL:
         return child
     return {'mode': 'delegated', 'source': source, 'state': child,
@@ -155,6 +169,10 @@ def after_six(x6):
     if current and current[0][0] in (121, 122, 123) and current[0][1] & B:
         return retime_row(x, current[0][0])
     if 124 in x:
+        if current:
+            assert not current[0][1] & B
+            reply, child = early_nonstar.start(x)
+            return reply, wrap('early124_nonstar', child)
         raise OpenBranch('early_124', x, O5)
     if not current or current[0][0] == 124:
         assert not fours(x, C)
@@ -201,6 +219,8 @@ def advance(node, xp, family=None):
         elif node['source'] == 'forced_fifth_clean':
             ff = family.clean_family(source['hole']) if len(x) >= 7 else None
             reply, source = clean.advance(source, xp, ff)
+        elif node['source'] == 'early124_nonstar':
+            reply, source = early_nonstar.advance(source, xp, family.early_nonstar)
         else:
             name = node['source']
             assert name in ('forced_fifth121', 'forced_fifth_neighbors')
@@ -303,12 +323,13 @@ def verify():
     assert len(initial_fours) == 26
     initial_quiet = comb(117, 3)-26
     assert initial_quiet == 260104
-    early_nonstar = {B | (line-{h}) for line in live if 124 in line and not line & B
+    nonstar_roots = {B | (line-{h}) for line in live if 124 in line and not line & B
                      for h in line-{124}}
-    assert len(early_nonstar) == 16
+    assert len(nonstar_roots) == 16
     assert all(len(x) == 6 and not fours(x-{124}, O4) and not won(x)
-               for x in early_nonstar)
-    early_quiet = initial_quiet-row_retimed-len(early_nonstar)
+               for x in nonstar_roots)
+    assert nonstar_roots == {x for x, _, _ in early_nonstar.ROOTS.values()}
+    early_quiet = initial_quiet-row_retimed-len(nonstar_roots)
     assert early_quiet == 259746
 
     # Both other body diagonals transport a both-corner X base to corner_normal.
@@ -372,6 +393,22 @@ def verify():
         assert q == 31 and set(node['x']) == fixed | {2, 3}
         assert set(node['o']) == O5 | {h, 31}
         actual_replies += 2
+    nonstar_bindings = 0
+    for x6 in sorted(nonstar_roots, key=lambda x: tuple(sorted(x))):
+        _, node = start(x6-{124})
+        h, node = advance(node, 124, family)
+        assert node['source'] == 'early124_nonstar'
+        assert node['state']['hole'] == h and not node['permanent_defense']
+        xp = min(BOARD-set(node['x'])-set(node['o']))
+        reply, node = advance(node, xp, family)
+        assert node['permanent_defense'] and node['state']['kind'] == 'permanent'
+        early_nonstar.check_policy(node['state'])
+        q = min(BOARD-set(node['x'])-set(node['o']))
+        reply, node = advance(node, q, family)
+        assert node['mode'] == 'OWIN' or node['permanent_defense']
+        actual_replies += 3
+        nonstar_bindings += 1
+    assert nonstar_bindings == 16
     for root, moves, label in (({1, 2, 3, 5, 120}, (124,), 'early_124'),
                                ({1, 32, 70, 95, 120}, (45, 124), 'delayed_124')):
         _, node = start(root)
@@ -388,7 +425,8 @@ def verify():
             'retimed_clean_sixth_roots': retimed,
             'retimed_early124_star_roots': row_retimed,
             'remaining_early124_quiet_roots': early_quiet,
-            'remaining_early124_nonstar_roots': len(early_nonstar),
+            'closed_early124_nonstar_roots': nonstar_bindings,
+            'remaining_early124_nonstar_roots': 0,
             'remaining_delayed_star_positions': 452,
             'remaining_delayed_nonstar_positions': 310,
             'remaining_delayed_positions': len(residual),
@@ -397,7 +435,8 @@ def verify():
             'normal_actual_win_fixtures': 1,
             'new_response_tables': 0,
             'prior_complete_sources': ['normal_six', 'forced_fifth_clean',
-                                       'forced_fifth121', 'forced_fifth_neighbors'],
+                                       'forced_fifth121', 'forced_fifth_neighbors',
+                                       'threat_closure_early124_nonstar'],
             'full_source_gates_replayed': False,
             'corner_normal_transport_identities': 2,
             'empty_board_solution_claimed': False}

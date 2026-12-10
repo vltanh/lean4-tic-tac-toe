@@ -131,9 +131,15 @@ handles many earlier forced blocks without adding any response table.
 When X leaves the second setup corner free, O can interchange that corner
 with the forced block and reach exactly the same completed source state.
 The same identity also binds 2,622 six-X roots to complete forced-fifth
-controllers, including 342 early interceptions of 124. The adapter's
-remaining obligations are explicit: 259,746 quiet early interceptions,
-16 early nonstar fours, and 762 delayed interceptions. These are open
+controllers, including 342 early interceptions of 124. A separate
+[early nonstar defense](strategy_extensions/threat_closure_early124_nonstar.md)
+now closes the other sixteen early fours by O7. Eight canonical sources
+and x/y symmetry cover all 1,808 next-X positions; their 17,591-byte data
+contains 329 planar allocations, with local games of at most 18 cells.
+Projecting existing defenses into a plane and repairing only damaged
+components avoided any additional ordinary search round. The adapter's
+remaining obligations are explicit: 259,746 quiet early interceptions
+and 762 delayed interceptions. These are open
 positions of this adapter, not evidence that X can force a win.
 
 A different [uniform counter construction](strategy_extensions/opening_transversal_screened.md)
