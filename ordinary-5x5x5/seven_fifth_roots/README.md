@@ -85,7 +85,7 @@ nonwinning and has no four.
 If X6 does not take124, O6=124 reaches the exact published `normal_six`
 domain at every following X7. If X6 takes124, O6=24 in canonical
 coordinates reaches one of two complete113-response H7 books. The
-reflected reply is100. Replies and every reserved support cell are
+reflected reply is104. Replies and every reserved support cell are
 transported back to the actual board.
 
 All51,980 X6/X7 histories partition into51,528 normal-source bindings

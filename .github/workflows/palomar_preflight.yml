@@ -1,0 +1,37 @@
+name: Palomar preflight
+run-name: Palomar preflight (${{ inputs.case }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: Palomar case
+        required: true
+        type: choice
+        options:
+          - NormalSix
+          - CubicMisere
+          - Planar
+      authorization_relationship:
+        description: Your relationship to the formalization
+        required: true
+        type: choice
+        options:
+          - I am a responsible author or maintainer
+          - I have approval from a responsible author or maintainer
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        ${{ format('{{"comparator_config_path":"Palomar/{0}/comparator.json","formalization_metadata_path":"Palomar/{0}/formalization.yaml","authorization_relationship":{1}}}', inputs.case, toJSON(inputs.authorization_relationship)) }}

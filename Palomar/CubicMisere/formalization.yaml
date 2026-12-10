@@ -1,0 +1,96 @@
+version: v0.4
+project:
+  name: The center opening in misère cubic tic-tac-toe
+  description: The center opening wins on the 3 × 3 × 3 misère cube. The Lean proof verifies the
+    geometry and the full-coloring obstruction, checks the reflection strategy, and gives a conditional
+    uniqueness theorem from the noncentral minimax values.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Section 6 gives the center reflection strategy and asks about uniqueness.
+related_formalizations: []
+status:
+  scope: The line geometry, full-coloring obstruction and center win are unconditional. Uniqueness
+    in Lean assumes the closed Boolean search equalities for the indicated corner, edge midpoint
+    and face center replies. Independent C++ programs evaluate those positions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 Astra Pro
+    framework: ChatGPT
+    tool_setup: Lean proof development and finite game evaluation
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: CPU workstation
+    prompting_notes: Formalize the case and check it with the pinned Lean toolchain.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: Codex
+    tool_setup: formalize-math-paper 4.8.1, Lean 4, Comparator, NanoDa, con-ron, Verso, and Tectonic
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: CPU workstation
+    prompting_notes: Prepare the game proofs, manuscripts, and Palomar packages for the case directories.
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+fidelity:
+  divergences: The Lean uniqueness theorem is conditional on the closed evaluation hypotheses. Section
+    6 of Golomb and Hales gives the unconditional center win.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: The local Lean build, axiom audit and Comparator check verify the formal scope.
+alignment:
+  namespace: CubicMisere
+  statements:
+  - source: Case manuscript, Geometry and absence of draws
+    lean: CubicMisere.geometry
+    module: TicTacToe.«3D».Misere.Three.CubicMisere
+    status: proved
+    note: The line list is the integral midpoint enumeration.
+  - source: Case manuscript, Geometry and absence of draws
+    lean: CubicMisere.lineCount
+    module: TicTacToe.«3D».Misere.Three.CubicMisere
+    status: proved
+    note: There are 49 lines.
+  - source: Case manuscript, Geometry and absence of draws
+    lean: CubicMisere.noDraw
+    module: TicTacToe.«3D».Misere.Three.CubicMisere
+    status: proved
+    note: Every full two-coloring has a monochromatic line.
+  - source: Case manuscript, The center opening
+    lean: CubicMisere.centerWins
+    module: TicTacToe.«3D».Misere.Three.CubicMisere
+    status: proved
+    note: The second player loses after a center opening.
+  - source: Case manuscript, Noncentral openings
+    lean: CubicMisere.uniqueness_of_evaluations
+    module: TicTacToe.«3D».Misere.Three.KernelSearch
+    status: proved
+    note: Uniqueness follows from the stated finite search hypotheses.

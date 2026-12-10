@@ -451,15 +451,14 @@ explicitly excluding eight live-four predecessors, these give **35,014
 complete fourth-move roots** with O3=`{33,62,91}` and O4=4. The seven new
 fifth roots use complete row/outer books and published normal sources.
 
-The [combined opening selector](strategy_extensions/corner_prefix_reuse.md)
-now includes all four initially-owned-0 corner roots, using the [startup
-theorem](initial0_startup_small/README.md) and [three-root controller](initial0_corner_roots/README.md),
-each through O8. Its 34,653 fifth roots give 35,022 O4=4 predecessors.
-Adding the 3,271 O4=120 symmetry transports gives 38,293 fourth roots and
-4,480,281 checked physical fifth histories. All 476 children of the four
-complete third roots still close. The eleven previously nearest
-single-child gaps are all closed; 214 next-nearest fourth roots each have
-two missing children.
+The [combined opening selector](strategy_extensions/outer_pair_prefix_reuse.md)
+includes all four initially-owned-0 corner roots and the new [outer-pair
+controller](initial0_outer_pair/README.md). Its 34,867 fifth roots give
+35,236 regular O4=4 predecessors. The 3,267 additional O4=120 symmetry
+transports give 38,503 fourth roots and 4,504,851 checked physical fifth
+histories. All 476 children of the four complete third roots still close,
+through O10. The nearest remaining 216 regular fourth roots each lack
+only their X5=0 child. The larger initially-owned-0 prefix is still pending.
 
 A separate first-diagonal source adoption closes 32 delayed states through
 O9; its logical residual is708. The old Python adapter remains unchanged.

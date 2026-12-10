@@ -11,9 +11,10 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 38,293 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/corner_prefix_reuse.md) chooses O4=4 or O4=120. Every continuation closes by O10. It checks all 4,480,281 fifth-move histories, including 4,395,704 immediate O wins. |
+| 38,503 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/outer_pair_prefix_reuse.md) chooses O4=4 or O4=120. Every continuation closes by O10. It checks all 4,504,851 fifth-move histories, including 4,420,064 immediate O wins. |
 | Four specified third-move roots, with O2=`{33,62}` | Play O3=91. All 476 legal X4 children enter the [completed fourth-move family](strategy_extensions/opening_symmetry_reuse.md), through O10. |
-| 34,653 main fifth-move roots | The [combined source union and selector](strategy_extensions/corner_prefix_reuse.md) includes the four completed initially-owned-0 corner roots. All eleven previously nearest single-child gaps are closed; all selected roots continue through O10. |
+| 34,867 main fifth-move roots | The [combined source union and selector](strategy_extensions/outer_pair_prefix_reuse.md) includes 214 new outer-pair roots and all four completed initially-owned-0 corner roots. Every selected root continues through O10. |
+| 228 specified outer-pair fifth roots | The [complete outer-pair controller](initial0_outer_pair/README.md) checks all 6,441 new source positions, sixteen full later books and 2,962,860 actual X6/X7 histories. The normal-source theorem is an explicit premise; the ordinary bound is O10. |
 | Three specified initially-owned-0 corner fifth roots | The [complete corner controller](initial0_corner_roots/README.md) closes all three by O8. Its full gate checks all 12,882 source positions, complete later/interception books, and 38,985 actual X6/X7 histories. |
 | X5=`{0,1,24,104,120}`, with the main O4 | The [complete startup controller](initial0_startup_small/README.md) plays O5=124, then 100 or 20, and closes every continuation by O8. Its fresh gate checks all 6,441 source positions, ten complete later books, and 12,995 actual X6/X7 histories. |
 | All 32 main fifth-move fours | Every later opponent choice reaches an O win or permanent defense by O10. See the [prefix proof](opening_closure_prefix.md). |
@@ -51,16 +52,16 @@ source adoption by O9. Those policies have not been supplied.
 
 ## Concrete remaining obligations
 
-The [combined source selector](strategy_extensions/corner_prefix_reuse.md)
-certifies 34,653 of the 273,819 main fifth-move roots. Its complement has
-239,166 roots. Within the 260,104 quiet roots with both setup corners free,
-27,460 are in this enlarged union. The four completed initial0 corner
-sources are now included, closing all eleven previously nearest
-single-child gaps. The next closest 214 fourth roots each have two missing
-children: 107 containing `{1,20,120}` lack X5=0 and104, and their 107
-coordinate-swap partners containing `{1,100,120}` lack X5=0 and24. The
-report specifies their exact domains. Other roots have larger gaps. These counts permit different source
-controllers and different O5 replies.
+The [combined source selector](strategy_extensions/outer_pair_prefix_reuse.md)
+certifies 34,867 of the 273,819 main fifth-move roots. Its complement has
+238,952 roots. Within the 260,104 quiet roots with both setup corners free,
+27,674 are in this enlarged union. The nearest 216 incomplete regular
+fourth roots each have just one missing child, X5=0: 108 contain
+`{1,20,120}` and 108 are their coordinate-swap partners containing
+`{1,100,120}`. The report specifies the exact domains; those containment
+conditions alone do not define them. The larger initially-owned-0 source
+is still unfinished and is not used in these counts. Other roots have
+larger gaps. These counts permit different source controllers and O5 replies.
 
 A separate move-order adoption supplies 32 further complete delayed
 continuations through O9, leaving 708 in that enlarged logical family.

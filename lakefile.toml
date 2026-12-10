@@ -1,0 +1,11 @@
+name = "tictactoe"
+version = "0.1.0"
+defaultTargets = ["TicTacToe"]
+
+[[lean_lib]]
+name = "TicTacToe"
+moreLeanArgs = ["-j1", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "Palomar"
+globs = ["Palomar.+"]

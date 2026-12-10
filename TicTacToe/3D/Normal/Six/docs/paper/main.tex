@@ -1,0 +1,145 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,microtype}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A drawing strategy for six-cube tic-tac-toe},
+  pdfauthor={The-Anh Vu-Le}}
+
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\title{A drawing strategy for \(6\times6\times6\) tic-tac-toe}
+\author{The-Anh Vu-Le}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Under ordinary six-in-a-row rules, the \(6\times6\times6\) game is a
+draw with perfect play. The second player can prevent a line even in
+the Maker--Breaker game. A finite opening book reduces play to disjoint
+local games, which have explicit defensive certificates. Lean verifies
+the composition of local defenses and the transfer to ordinary play.
+A standalone replay verifies the opening book and local certificates.
+\end{abstract}
+
+\section{The game}
+
+The board is \(V=\{0,\ldots,5\}^{3}\). A line is the set of cells
+\(p+td\) for integer \(t\) with \(0\leq t\leq5\), where \(p\in V\),
+\(d\in\{-1,0,1\}^{3}\setminus\{0\}\), and \(p+5d\in V\).
+Reversing direction describes the same line. There are \(3\cdot6^{2}\)
+axis lines, \(6\cdot6\) diagonals in coordinate planes, and four space
+diagonals, for a total of \(148\). A move claims one unoccupied cell.
+
+In ordinary play either player wins immediately upon completing a line.
+In Maker--Breaker play Maker moves first and has the same winning condition.
+Breaker wins by preventing Maker from ever completing a line. Patashnik
+listed the six-cube case in his survey of higher-dimensional boards
+\cite[Table~1]{patashnik}. Cain, Raymond, and K\"allersj\"o proved the
+seven-cube draw using opening play followed by a pairing strategy and
+discussed a computational approach for the six-cube \cite[\S6.2]{cain}.
+
+\section{The opening book}
+
+Number \((x,y,z)\) by \(36x+6y+z\) and label the lines by the
+lexicographic order of their increasing cell tuples. Permuting the axes
+and reversing individual coordinates preserve the lines. So does applying
+the same permutation of \(\{0,5\},\{1,4\},\{2,3\}\) to every axis,
+by sending each lower level to a lower level and commuting with
+\(t\mapsto5-t\). Indeed, each varying coordinate on a full line is
+\(t\) or \(5-t\). After applying that permutation, the common
+parameter can be reindexed, and the same description holds.
+
+Fold each opening coordinate \(v\) to \(\min(v,5-v)\). The only
+distinction under these symmetries is the equality pattern among the
+folded coordinates. Representatives are \((0,1,2)\), \((0,0,1)\),
+and \((1,1,1)\). In representative coordinates Breaker takes
+\((0,0,0)\) first. The second reply is \((5,5,5)\) when
+available and \((1,1,4)\) otherwise. The opening book assigns a defense
+after this reply or lists every legal third Maker move and a corresponding
+Breaker reply and defense. Maker has at most three marks at every handoff
+and so cannot complete a line during the opening.
+
+\section{Composition of the local defenses}
+
+A live line contains no Breaker mark. At each handoff the book specifies
+pairwise disjoint sets \(C\) of free cells and assigns each live line \(L\)
+to one such set. The local targets in \(C\) are \(L\cap C\) for the lines
+assigned there. If Maker completes a live line, Maker also completes
+its assigned target.
+
+Breaker replies in the component containing each Maker move. Components
+can be simulated independently since their boards are disjoint. If a local
+policy has no reply to make, or Maker moves outside the components,
+Breaker takes any free cell when possible. The simulated Breaker marks
+stay a subset of the actual marks. If a prescribed simulated reply is
+already owned by Breaker, it can be recorded in the simulation and the
+actual move spent on another free cell. Every actual Maker move is legal
+for its simulation, since the extra Breaker marks only remove choices.
+These observations apply to any finite horizon.
+
+For example, let \(A,\ldots,E\) denote the cells numbered
+\(91, 121, 122, 125, 151\). The targets are
+\(\{A,B,E\}\), \(\{C,E\}\), and \(\{B,C,D\}\).
+If Maker plays \(C\), Breaker takes \(E\), leaving \(\{B,D\}\).
+On any other first move Breaker takes \(C\), leaving the unclaimed
+cells of \(\{A,B,E\}\) as the sole target. At least two cells of that
+target are free, so Breaker can claim one in reply to a move there.
+The original targets intersect pairwise in at most one cell, so
+dedicating a pair to each would require six cells.
+
+\section{Certificate replay}
+
+The opening checker constructs the geometric lines, checks the opening
+coverage and legality of every recorded move, and verifies the handoff
+conditions directly. The local checker uses residual targets. A Maker move
+deletes its cell from each target, and the presence of an empty target
+means that Maker has won. A Breaker reply discards every target
+containing that cell. A target containing a smaller target can be dropped
+because defending the smaller target suffices.
+
+A local certificate is a directed acyclic graph. Its nodes have the
+following meanings.
+\begin{itemize}
+\item An empty family of targets is safe.
+\item A reserved pair is defended by taking the other cell when Maker
+  plays in it. Targets containing both cells are secured. For every other
+  target, the graph defends the stronger requirement obtained by removing
+  both cells and working on the remaining board.
+\item An explicit reply node checks, for every relevant Maker move, that
+  no target has become empty, that the reply is legal, and that the child
+  encodes the resulting family.
+\end{itemize}
+Each child precedes its parent. The checker compares its full target
+family whenever it is reached. Induction over the graph gives a defense
+at every accepted root. Separate minimax programs solve the same local
+games directly from the handoff positions.
+
+\section{The ordinary game and the Lean statements}
+
+The verified book gives the second player a nonlosing strategy in
+ordinary play. The first player can take any initial cell, then simulate
+the defense against the second player with that mark in reserve. The
+extra-mark argument makes the simulation legal for the first player. An
+opponent cannot complete a line while either strategy is being followed.
+Thus neither player can force a win, and the ordinary game is a draw
+with perfect play.
+
+Lean checks the geometric enumeration in \lean{SixCube.Board.line_count}
+and the composition of local guards in \lean{SixCube.disjoint_defenses}.
+The theorem \lean{SixCube.Board.draw_of_book} proves nonloss in both move
+orders from a valid book. The external replay checks the archived strategy
+and local responses against that hypothesis.
+
+\begin{thebibliography}{9}
+\bibitem{patashnik} O. Patashnik,
+\emph{Qubic: \(4\times4\times4\) tic-tac-toe},
+Mathematics Magazine 53 (1980), 202--216.
+\href{https://doi.org/10.1080/0025570X.1980.11976855}{DOI}.
+\bibitem{cain} J. W. Cain, I. M. Raymond, and N. C. K\"allersj\"o,
+\emph{Cubic tic-tac-toe: A matching-based approach} (2025).
+\href{https://arxiv.org/abs/2509.21494}{arXiv:2509.21494}.
+\end{thebibliography}
+\end{document}

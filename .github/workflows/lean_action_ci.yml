@@ -1,0 +1,19 @@
+name: Lean Action CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+      - run: lake build Palomar
+      - run: lake env lean scripts/Audit.lean
+      - run: python3 -B TicTacToe/3D/Normal/Six/verify_strategy.py --trace TicTacToe/3D/Normal/Six/local_defenses.json.gz
