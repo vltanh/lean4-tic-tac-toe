@@ -10,8 +10,10 @@ now covers every endpoint case and later forced block in its 151,872-position
 domain. The X31 erasure and block-exchange packages below are smaller logical
 alternatives for parts of that domain. Their remaining cases are limitations
 of those particular arguments; the earlier corner-setup interceptions remain
-the missing connection for 18 main compatible roots. The complete controller
-at holes 6 and 26 now supplies that connection for the other two.
+the missing connection for ten main compatible roots. Complete two-corner
+controllers now supply that connection for the other ten. Together with
+the earlier corner, neighbor and face-block proofs, 22 of the 32 main
+early-four roots are complete. This count is within one opening branch.
 
 ## Independently checked results
 
@@ -20,6 +22,11 @@ at holes 6 and 26 now supplies that connection for the other two.
 | [Geometric forced-block bounds](threat_closure_geometry.md) | Replaces a 5,461,512-subset bound with plane geometry; improves the delayed-counter, six-round and second two-round handoffs to O10; gives two quiet setup turns after all 32 main early blocks | A defense from every opening |
 | [Complete corner-hole resets](threat_closure_corners.md) | All six main early fours blocked at `{0,20,24,100,104,124}` have a complete ordinary continuation through O8, using one shared controller | Closure of the remaining 26 main early-block roots |
 | [Complete resets at 6 and 26](threat_closure_h6.md) | Every later legal X choice is defended by O10; two 113-position families and exact clean-source bindings close all setup interceptions | Other early-block roots or a complete opening class |
+| [Reusable two-corner controller](threat_closure_corner_family.md) | Combines two complete 113-position sources and the clean theorem; arrival-order equality binds all 25,990 histories in a root pair without enumerating clean pairs; partial local cores are completed by fresh matchings | Existence of the required source books for an arbitrary root |
+| [Complete resets at 11 and 51](threat_closure_h11.md) | Every later legal X choice closes by O10, with 80 slice allocations and two small local cores | Earlier opening reachability |
+| [Complete resets at 21 and 101](opening_reset_interceptions_h21.md) | Two exception-free source books, with 71 allocations, close every later move by O10 | Earlier opening reachability |
+| [Complete resets at 45 and 105](opening_reset_interceptions_h45.md) | All later play closes by O10; one common allocation handles three exceptional seventh moves | Earlier opening reachability |
+| [Complete resets at 48 and 108](opening_reset_interceptions_h48.md) | All later play closes by O10; two fixed local cores and fresh matching cover five exceptional seventh moves | Earlier opening reachability |
 | [Forced-reply replay](threat_closure_replay.md) | Reuses the complete normal source after one or two earlier forced blocks; the stated route in 20 noncorner reset roots closes by O10 without a new response table | Interceptions of the reserved setup cells 0, 124, or 31; none of the 20 full roots is newly closed by this conditional route |
 | [Complete double interception](global_quiet_double_complete.md) | Every one of the 246,905 stated X7 roots, including all quiet and forced cases, has permanent defense after O7; all actual positions receive fresh replay | Earlier opening reachability or a complete empty-board class |
 | [Five-round double theorem](global_quiet_double_five.md) | A plane argument closes all 460 stated five-round roots and 52,900 sixth-move branches by O7; two tiny collision covers suffice | A strategy forcing these roots from an opening |

@@ -24,8 +24,12 @@ early-block roots remain outside this theorem. Together with the separate
 [forced blocks at 121](forced_fifth121/README.md) and
 [122 and 123](forced_fifth_neighbors/README.md), plus the
 [face-diagonal blocks at 30, 60 and 90](forced_fifth_face/README.md),
-and the new [blocks at 6 and 26](strategy_extensions/threat_closure_h6.md),
-**fourteen of the 32** main early-four roots are now complete; 18 still need
+the [blocks at 6 and 26](strategy_extensions/threat_closure_h6.md), and
+the new blocks at [11 and 51](strategy_extensions/threat_closure_h11.md),
+[21 and 101](strategy_extensions/opening_reset_interceptions_h21.md),
+[45 and 105](strategy_extensions/opening_reset_interceptions_h45.md), and
+[48 and 108](strategy_extensions/opening_reset_interceptions_h48.md),
+**twenty-two of the 32** main early-four roots are now complete; ten still need
 full continuations. This count concerns one branch of one opening class.
 [Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
 
@@ -37,6 +41,17 @@ enter the completed clean post-block controller. The additional input is
 only **2,681 bytes**. Independent replay checks all 25,990 ordered setup
 histories, 452 distinct direct positions, 12,656 clean source bindings,
 and actual source routes including forced blocks and ordinary O wins.
+
+The [reusable two-corner controller](strategy_extensions/threat_closure_corner_family.md)
+extends that argument to eight further roots. Their combined inputs contain
+303 slice allocations and six literal component allocations in **20,695 bytes**.
+Both corner arrival orders share one source; the clean history counts follow
+from finite-set identities instead of enumerating pairs. The component reader
+keeps a small checked local core and freshly matches all other live lines.
+In the 48/108 proof, two such cores close five exceptions. In the 45/105 proof,
+one common allocation avoids all three exceptional cells simultaneously.
+Every complete root closes by O10, using the previously completed clean
+source. These are independent Python certificates, not Lean theorems.
 
 A [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 reuses the normal source after one or two early blocks. Its regular counter
@@ -109,7 +124,7 @@ needed. The other 400 second-star positions remain outside this argument.
 These X31 extensions provide smaller replay arguments for subsets of the
 later family. The independently completed
 [clean post-block controller](clean_forced_companions/README.md) covers
-all endpoint and later-block cases at that cut. For the remaining 18 main
+all endpoint and later-block cases at that cut. For the remaining ten main
 compatible early roots, reaching its cut still requires defenses when X
 intercepts 0 or 124 during the two setup rounds.
 

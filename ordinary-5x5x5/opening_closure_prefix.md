@@ -280,12 +280,16 @@ Together with the completed blocks at
 [122 and 123](forced_fifth_neighbors/README.md),
 [30, 60, 90](forced_fifth_face/README.md), and
 [6 and 26](strategy_extensions/threat_closure_h6.md),
-fourteen of these 32 roots have complete ordinary continuations. A
+[11 and 51](strategy_extensions/threat_closure_h11.md),
+[21 and 101](strategy_extensions/opening_reset_interceptions_h21.md),
+[45 and 105](strategy_extensions/opening_reset_interceptions_h45.md), and
+[48 and 108](strategy_extensions/opening_reset_interceptions_h48.md),
+twenty-two of these 32 roots have complete ordinary continuations. A
 [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 also handles the regular counter route in 20 noncorner roots through O10,
-without a new response table. The complete controller at 6 and 26 now
-supplies all of its reserved-cell interceptions. Earlier corner
-interceptions still need defenses in the other 18 compatible roots;
+without a new response table. Complete two-corner controllers now
+supply all reserved-cell interceptions for ten of these roots. Earlier corner
+interceptions still need defenses in the other ten compatible roots;
 the regular route alone does not close them in full.
 The prefix reduction alone does not give permanent defenses for the other
 output families.
