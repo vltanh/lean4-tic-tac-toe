@@ -61,9 +61,10 @@ On other moves the contribution is
 \]
 For a win, the mover must deny the other player a draw or better.
 For at least a draw, the mover must deny the other player a forced win.
-This accounts for the change of objective. Each safe move reduces the
-number of empty cells by one, so induction on \(k\) gives the stated
-game-theoretic meaning.
+Each safe move reduces the number of empty cells by one. The predicate
+\lean{Plane.Forces} quantifies over legal cells and tests lines in the
+resulting set of marks. By induction on \(k\), \lean{Plane.canForce_correct}
+identifies the Boolean value with this predicate.
 
 After the first move \(i\), the opening value for the first player is
 \[
@@ -88,12 +89,11 @@ Edge midpoint & Draw & Loss for the first player \\
 \end{tabular}
 \end{center}
 
-Lean checks the value at each cell individually. In \lean{Plane.ordinary_can_draw}
-the first player can attain at least a draw at every opening, and
-\lean{Plane.ordinary_cannot_win} excludes a forced win. In
-\lean{Plane.misere_can_draw} the first player can attain at least a draw
-exactly at cell \(4\), and \lean{Plane.misere_cannot_win} excludes
-a forced win at every opening.
+Lean checks the value at each cell individually. The theorem
+\lean{Plane.ordinary_opening_draw} gives the first player at least a draw
+and excludes a forced win after every ordinary opening. The theorem
+\lean{Plane.misere_opening_draw} gives the first player at least a draw
+exactly at cell \(4\) and excludes a forced win at every mis\`ere opening.
 
 There is also a geometric explanation of the first player's nonloss
 at the mis\`ere center. After taking the center, answer each move by

@@ -7,7 +7,11 @@
     "Plane.ordinary_can_draw",
     "Plane.ordinary_cannot_win",
     "Plane.misere_can_draw",
-    "Plane.misere_cannot_win"
+    "Plane.misere_cannot_win",
+    "Plane.canForce_correct",
+    "Plane.opening_correct",
+    "Plane.ordinary_opening_draw",
+    "Plane.misere_opening_draw"
   ],
   "definition_names": [],
   "permitted_axioms": [

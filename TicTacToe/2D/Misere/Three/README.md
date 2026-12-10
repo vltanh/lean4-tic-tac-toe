@@ -6,14 +6,15 @@ In misère tic-tac-toe, the center is the only drawing opening. With perfect pla
 
 The players use distinct marks. Play stops when the mover completes a row, column or diagonal of their own marks. This wins in ordinary play and loses in misère play. If the board fills without a line, the game is a draw.
 
-Lean uses row-major cell indices and bit masks for the two players' marks. The recurrence evaluates whether the mover can force a win and whether the mover can force at least a draw. A safe move passes play and switches the objective to be denied to the opponent. The proof starts from a full board and reuses the values at shorter horizons until it obtains the value after each first move. [Rules and line geometry](Planar/Rules.lean) · [Opening values](Planar.lean)
+Lean uses row-major cell indices and bit masks for the two players' marks. The recurrence evaluates whether the mover can force a win and whether the mover can force at least a draw. A safe move passes play and switches the objective to be denied to the opponent. Induction on the number of empty cells connects the recurrence to a geometric predicate that quantifies over legal moves. The finite calculation reuses the values at shorter horizons until it obtains the value after each first move. [Rules and line geometry](Planar/Rules.lean) · [Opening values](Planar.lean) · [Forcing strategies](Planar/Semantics.lean)
 
 | Declaration | Statement |
 | --- | --- |
 | `Plane.line_geometry` | The bit masks test exactly the rows, columns and diagonals. |
 | `Plane.move_geometry` | The move list contains each square's bit mask once. |
-| `Plane.ordinary_can_draw` and `Plane.ordinary_cannot_win` | Ordinary play draws after every opening. |
-| `Plane.misere_can_draw` and `Plane.misere_cannot_win` | The center draws and every other opening loses in misère play. |
+| `Plane.canForce_correct` | The Boolean recurrence gives the same forcing thresholds as the geometric game. |
+| `Plane.ordinary_opening_draw` | Ordinary play draws after every opening. |
+| `Plane.misere_opening_draw` | The center draws and every other opening loses in misère play. |
 
 [Challenge](../../../../Palomar/Planar/Challenge.lean) · [Solution](../../../../Palomar/Planar/Solution.lean) · [Comparator](../../../../Palomar/Planar/comparator.json) · [Metadata](../../../../Palomar/Planar/formalization.yaml)
 

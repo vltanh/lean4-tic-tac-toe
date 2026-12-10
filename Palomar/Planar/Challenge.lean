@@ -56,4 +56,45 @@ theorem ordinary_can_draw (i : Fin 9) : opening false false i = true := by sorry
 theorem ordinary_cannot_win (i : Fin 9) : opening false true i = false := by sorry
 theorem misere_can_draw (i : Fin 9) : opening true false i = (i.val == 4) := by sorry
 theorem misere_cannot_win (i : Fin 9) : opening true true i = false := by sorry
+
+/-- The marked cells represented by a bit mask. -/
+def marks (board : Nat) (i : Fin 9) : Prop := board.testBit i.val = true
+
+def mark (board : Fin 9 → Prop) (i : Fin 9) : Fin 9 → Prop :=
+  fun j => j = i ∨ board j
+
+def geometricLine (board : Fin 9 → Prop) : Prop :=
+  ∃ target ∈ geometricMasks, ∀ j : Fin 9, target.testBit j.val = true → board j
+
+/-- A player can force the stated threshold with the given number of empty cells.
+    `strict = true` requires a win. A safe move exchanges the players and the
+    complementary thresholds. -/
+def Forces (misere : Bool) : Nat → Bool → (Fin 9 → Prop) → (Fin 9 → Prop) → Prop
+  | 0, strict, _, _ => strict = false
+  | k + 1, strict, a, b =>
+    ∃ i, ¬ a i ∧ ¬ b i ∧
+      ((geometricLine (mark a i) ∧ misere = false) ∨
+        (¬ geometricLine (mark a i) ∧ ¬ Forces misere k (!strict) b (mark a i)))
+
+/-- The first player can force the threshold after placing the opening mark. -/
+def OpeningForces (misere strict : Bool) (i : Fin 9) : Prop :=
+  ¬ Forces misere 8 (!strict) (fun _ => False) (fun j => j = i)
+
+/-- The Boolean minimax recurrence agrees with the geometric forcing predicate. -/
+theorem canForce_correct (misere : Bool) (k : Nat) (strict : Bool) (a b : Nat) :
+    canForce misere k strict a b = true ↔ Forces misere k strict (marks a) (marks b) := by
+  sorry
+
+theorem opening_correct (misere strict : Bool) (i : Fin 9) :
+    opening misere strict i = true ↔ OpeningForces misere strict i := by
+  sorry
+
+theorem ordinary_opening_draw (i : Fin 9) :
+    OpeningForces false false i ∧ ¬ OpeningForces false true i := by
+  sorry
+
+theorem misere_opening_draw (i : Fin 9) :
+    (OpeningForces true false i ↔ i = 4) ∧ ¬ OpeningForces true true i := by
+  sorry
+
 end Plane

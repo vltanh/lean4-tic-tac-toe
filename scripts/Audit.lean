@@ -77,6 +77,7 @@ import all TicTacToe.«2D».Misere.Three.Planar.Level6
 import all TicTacToe.«2D».Misere.Three.Planar.Level7
 import all TicTacToe.«2D».Misere.Three.Planar.Level8
 import all TicTacToe.«2D».Misere.Three.Planar.Rules
+import all TicTacToe.«2D».Misere.Three.Planar.Semantics
 import all TicTacToe.«3D».Normal.Six.SixCube
 import all TicTacToe.«3D».Normal.Six.SixCube.Board
 import all TicTacToe.Common.Positional

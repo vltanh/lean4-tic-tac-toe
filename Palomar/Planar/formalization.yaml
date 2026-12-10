@@ -36,8 +36,8 @@ sources:
   note: The chapter discusses the ordinary planar draw.
 related_formalizations: []
 status:
-  scope: Geometry of the line masks, move coverage, and optimal play after each opening under ordinary
-    and misère rules. The Lean proof evaluates both objectives at every opening.
+  scope: Geometry of the line masks, move coverage, correctness of the minimax recurrence, and
+    optimal play after each opening under ordinary and misère rules.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -105,3 +105,23 @@ alignment:
     module: TicTacToe.«2D».Misere.Three.Planar
     status: proved
     note: No misère opening is a forced win for the first player.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.canForce_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean recurrence agrees with the geometric forcing predicate.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.opening_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean opening value expresses the first player's forcing objective.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_opening_draw
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The first player can force a draw but cannot force a win after every ordinary opening.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_opening_draw
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: Only the center permits a draw, and no misère opening permits a forced win.
