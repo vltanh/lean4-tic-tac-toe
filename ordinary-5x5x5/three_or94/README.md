@@ -21,7 +21,7 @@ In every domain X has seven marks, contains A, and contains at least one of
 |---|---|---|---:|---:|
 | Outside block | r and s empty; X has a four against C whose hole h is outside C, X, r and s | Post-O7: C+{h} | 7,520 | O9 |
 | Endpoint block | r and s empty; X has a four against C whose hole is r | Post-O7: C+{r} | 8 | O8 |
-| Quiet X31 | s belongs to X, r is empty, and X has no live four against C | Play O7=r | 474,504 | O8 |
+| X31 owned | s belongs to X and r is empty | Play O7=r when quiet; otherwise block the unique four | 474,600 | O8 |
 
 All later X moves, including either endpoint interception, are covered. These
 domains exclude pre-existing X wins. The exact geometry checker proves this
@@ -29,9 +29,10 @@ automatically for the stated roots. An ordinary game may end earlier if O wins.
 The O9 bound means that O has won or acquired a permanent Maker–Breaker
 defense by then; it does not claim that every game finishes by round 9.
 
-The quiet-X31 domain excludes exactly 96 current-four positions. In those
-positions O7 must block their unique hole. Their exceptional X8=r continuation
-is not proved here. The exact list is exported in the verifier's report.
+The X31-owned domain includes all 96 positions with a current four. Their
+exceptional X8=r continuations have literal permanent-defense certificates
+in [collisions.json.gz](collisions.json.gz). The verifier checks all 96 at
+their actual occupied sets; no separate collision theorem is assumed.
 
 ## Both virtual completions come from one public theorem
 
@@ -103,7 +104,24 @@ universal fixed triple, so O8 has a certified permanent defense. The two
 disjoint labelled domains have 114 and 113 possible extra cells, respectively;
 the latter excludes marker 3 to prevent double counting. Their three-extra
 subsets number 474,600. Exactly 96 form a current four, leaving 474,504 quiet
-roots and 52,669,944 legal X8 choices.
+roots and 52,669,944 legal X8 choices in that quiet part.
+
+For each of the 96 remaining roots, let h be the unique four's hole. O7=h
+blocks it, so no following X8 can win. If X8 differs from r, consult the
+companion source as though O7 had been r. This virtual position retains the
+four at h. The universal pure defensive response must therefore be h.
+Actual O has already occupied h and instead plays O8=r, reaching exactly
+the same occupied sets as that source certificate. The checker verifies
+all 10,560 such retimings, including their line automorphism, unique forced
+hole, legal actual reply, and final O-set equality. It also performs the
+actual source lookup and response construction for every one of them.
+
+The sole other choice, X8=r, uses one of the 96 literal certificates. There
+are 48 roots with marker 3 and 48 with marker 94, and none has both markers.
+All 96 certificates are independently checked by exact local-game minimax
+and fresh crossing-line matching. Together the quiet and current-four
+routes cover all 474,600 X31-owned roots and 52,680,600 legal X8 choices,
+with a permanent defense by O8.
 
 The counts are obtained from complete geometry, not sampled histories.
 The supplied adapter execution checks supplement the general proofs and the
@@ -117,13 +135,19 @@ python3 -B ordinary-5x5x5/three_or94/verify.py --full-source
 ```
 
 The source dependency is [normal_universal](../normal_universal/README.md). Its complete gate passed before this extension was verified. The default checks the exact domains, the stronger live-incidence bound, actual
-source lookups and response construction. It explicitly assumes the already
+source lookups and response construction, all 96 literal collision defenses,
+and every actual retimed response. It explicitly assumes the already
 published universal source theorem. `--full-source` also repeats that public
 fresh complete gate. Both modes use a 512 MiB address-space cap.
 
 [strategy.py](strategy.py) exports `outside_start` and `advance`,
-`endpoint_response`, and `quiet_start` with `companion_response`. It loads
-only public source masks and independent checkers. [domains.py](domains.py)
+`endpoint_response`, and the complete X31-owned interface `inner_start`
+with `inner_response`. Construct `CollisionFamily()` once and pass it,
+along with the public `NormalFamily()`, to `inner_response`. The existing
+`quiet_start` and `companion_response` interfaces remain available; the
+current-four route also has explicit `four_start` and `four_response`
+functions. The package loads only its literal archive, public source masks,
+and independent checkers. [domains.py](domains.py)
 regenerates all 109 lines and every finite root condition. No discovery code or private file is imported.
 
 The additional marker is necessary for this particular transport argument:

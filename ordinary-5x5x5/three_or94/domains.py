@@ -157,6 +157,35 @@ def quiet_member(x):
     assert extra not in frame['forbidden']
 
 
+@lru_cache(maxsize=1)
+def four_roots():
+    """All 96 X31-owned marker roots with a unique current four."""
+    result = []
+    for frame in quiet_frames():
+        for extra in frame['forbidden']:
+            x = frame['base'] | set(extra)
+            h, = finishers(x, C)
+            assert h not in (R, S) and not won(x)
+            result.append((tuple(sorted(x)), h))
+    assert len(result) == len(set(result)) == 96
+    assert sum(3 in x for x, _ in result) == 48
+    assert sum(94 in x for x, _ in result) == 48
+    return tuple(sorted(result))
+
+
+def inner_member(x):
+    """The complete 474,600-root X31-owned, X93-free marker family."""
+    x = frozenset(x)
+    assert len(x) == 7 and A | {S} <= x <= BOARD
+    assert not x & (C | {R}) and set(MARKERS) & x and not won(x)
+    hs = finishers(x, C)
+    if hs:
+        h, = hs
+        assert (tuple(sorted(x)), h) in four_roots()
+    else:
+        quiet_member(x)
+
+
 def verify_domains():
     for f in (F3, F94, TRANSFER):
         assert image(BOARD, f) == BOARD
@@ -247,11 +276,14 @@ def verify_domains():
     assert len(quiet_frames()[0]['variables']) == 114
     assert len(quiet_frames()[1]['variables']) == 113
     assert quiet_count + four_exclusions == comb(114, 3) + comb(113, 3) == 474600
+    assert len(four_roots()) == four_exclusions == 96
     return {'outside_roots': len(outside_roots()), 'selected_marker3': counts[3],
             'selected_marker94': counts[94], 'outside_roots_with_both_markers': counts['both'],
             'endpoint_roots': len(endpoint_roots()), 'endpoint_x8_choices': endpoint_choices,
             'quiet31_roots': quiet_count, 'quiet31_four_exclusions': four_exclusions,
             'quiet31_x8_choices': 111 * quiet_count,
+            'four31_roots': len(four_roots()), 'inner31_roots': 474600,
+            'inner31_x8_choices': 111 * 474600,
             'source_outside_bindings': 2 * len(outside_roots()),
             'maximum_live_X_after_block': maximum_after_block,
             'finite_guard_bound': 9, 'quiet_and_endpoint_bound': 8,

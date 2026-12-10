@@ -5,6 +5,8 @@ are checked at the actual occupied sets; no discovery oracle is imported.
 """
 from functools import lru_cache
 from pathlib import Path
+import gzip
+import json
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -15,7 +17,7 @@ sys.path.insert(0, str(HERE))
 from three_or94 import domains as d
 from delayed_counter import response as dual
 from normal_universal.strategy import NormalFamily
-from three_round.verify import ORIENTED, check_cert
+from three_round.verify import ORIENTED, cells, check_cert, unique_object
 
 if not __debug__:
     raise RuntimeError('Run the continuation with Python assertions enabled.')
@@ -152,3 +154,92 @@ def companion_response(node, xp, family):
     final = o | {reply}
     return reply, {'mode': 'OWIN' if d.won(final) else 'handoff',
                    'x': sorted(xx), 'o': sorted(final), 'certificate': certificate}
+
+
+def collision_data(path=HERE / 'collisions.json.gz'):
+    """Read bounded data only; acceptance still needs an actual check_cert."""
+    with gzip.open(path, 'rb') as source:
+        raw = source.read((1 << 20) + 1)
+    assert len(raw) <= 1 << 20, 'Oversized collision archive'
+    def reject_constant(value):
+        raise ValueError('Nonfinite JSON constant: ' + value)
+    data = json.loads(raw, object_pairs_hook=unique_object, parse_constant=reject_constant)
+    assert set(data) == {'format', 'count', 'max_round', 'roots'}
+    assert data['format'] == 'five-cube-three-or94-collisions-v1'
+    assert type(data['count']) is int and data['count'] == 96
+    assert type(data['max_round']) is int and data['max_round'] == 8
+    assert isinstance(data['roots'], list) and len(data['roots']) == 96
+    return data
+
+
+class CollisionFamily:
+    """Literal actual-position defenses for X8=93 after a forced O7."""
+    def __init__(self, path=HERE / 'collisions.json.gz'):
+        self.rows = {}
+        expected = {(tuple(sorted(set(x) | {d.R})), tuple(sorted(d.C | {h})))
+                    for x, h in d.four_roots()}
+        for row in collision_data(path)['roots']:
+            assert set(row) == {'x', 'o', 'reply', 'certificate'}
+            x, o = cells(row['x']), cells(row['o'])
+            key = tuple(sorted(x)), tuple(sorted(o))
+            assert key in expected and key not in self.rows
+            q = row['reply']
+            assert type(q) is int and q in d.BOARD - x - o
+            self.rows[key] = q, row['certificate']
+        assert set(self.rows) == expected
+
+    def find(self, x, o):
+        reply, certificate = self.rows[tuple(sorted(x)), tuple(sorted(o))]
+        assert reply in d.BOARD - x - o
+        check_cert(set(x), set(o) | {reply}, certificate)
+        return reply, certificate
+
+
+def four_start(x7):
+    """Block the unique four at any of the 96 inner marker roots."""
+    x = frozenset(x7)
+    h, = d.finishers(x, d.C)
+    assert (tuple(sorted(x)), h) in d.four_roots()
+    o = d.C | {h}
+    assert h in d.BOARD - x - d.C and not d.finishers(x, o)
+    return h, {'mode': 'inner_four', 'x': sorted(x), 'o': sorted(o), 'hole': h}
+
+
+def four_response(node, xp, family, collisions):
+    """Every actual X8 after four_start, including the occupied endpoint."""
+    assert node['mode'] == 'inner_four'
+    x, o = frozenset(node['x']), frozenset(node['o'])
+    h = node['hole']
+    assert (tuple(sorted(x)), h) in d.four_roots() and o == d.C | {h}
+    assert type(xp) is int and xp in d.BOARD - x - o
+    xx = x | {xp}
+    assert not d.won(xx)
+    if xp == d.R:
+        reply, certificate = collisions.find(xx, o)
+    else:
+        virtual_o = d.C | {d.R}
+        assert not xx & virtual_o and d.finishers(xx, virtual_o) == {h}
+        virtual_reply, certificate = source_response(
+            xx, virtual_o, d.companion_map(x), family, required=h)
+        assert virtual_reply == h and o | {d.R} == virtual_o | {h}
+        reply = d.R
+    assert reply in d.BOARD - xx - o
+    final = o | {reply}
+    check_cert(set(xx), set(final), certificate)
+    return reply, {'mode': 'OWIN' if d.won(final) else 'handoff',
+                   'x': sorted(xx), 'o': sorted(final), 'certificate': certificate}
+
+
+def inner_start(x7):
+    """Complete first reply for all 474,600 X31-owned marker positions."""
+    x = frozenset(x7)
+    d.inner_member(x)
+    return four_start(x) if d.finishers(x, d.C) else quiet_start(x)
+
+
+def inner_response(node, xp, family, collisions):
+    """Complete O8 response following inner_start."""
+    if node['mode'] == 'inner_four':
+        return four_response(node, xp, family, collisions)
+    assert node['mode'] == 'companion'
+    return companion_response(node, xp, family)
