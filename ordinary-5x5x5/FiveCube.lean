@@ -16,3 +16,5 @@ import FiveCube.SeparatedCarriers
 import FiveCube.LocalDefense
 import FiveCube.BitboardDefense
 import FiveCube.H20Guard.Strategy
+import FiveCube.CounterDefense
+import FiveCube.H24Guard.Strategy

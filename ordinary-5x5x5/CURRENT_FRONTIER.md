@@ -11,7 +11,7 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| Two concrete normal-fifth corner guards, fully formalized in Lean | The [h20/h100 guard](FiveCube/H20Guard/README.md) proves ordinary nonloss before O6 from both stated X6/O5 positions. Its complete 113-response table uses 924 proved local games; the bitboard interface and every component embedding are checked by the kernel. It has no remaining external source-policy premise and adds no earlier opening count. |
+| All four small normal-fifth corner guards, fully formalized in Lean | The [h20/h100 guard](FiveCube/H20Guard/README.md) proves its 113-response family using 924 local-game proofs. The [h24/h104 guard](FiveCube/H24Guard/README.md) proves the two 111-response books using 401 local games and a general ordinary counter theorem. All four stated X6/O5 positions have kernel-checked nonloss before O6, with no external source-policy premise. Earlier opening counts are unchanged. |
 | All 266,916 fifth roots containing `{1,120}`, against O4=`{0,33,62,91}`, with 124 free | The [complete normal fifth controller](strategy_extensions/normal_fifth_complete.md) adds the 24 forced O5 replies to the earlier 266,892 safe starts. All 2,736 ordinary block exchanges and 20 clean-source interceptions are checked; four new corner guards freshly replay 335 original certificates. The uniform bound is O10. The 6,903 roots already owning 124 and all earlier opening obligations remain separate. |
 | Normal source with only two fixed X marks | The [generalized normal controller](strategy_extensions/general_normal_prefix.md) covers all 7,673,829 nonwinning X6 sets containing `{1,120}` against O5=`{0,33,62,91,124}`, by O9. It also closes 266,892 fifth roots where O5=124 is safe. All 3,066 current fours reset the live incidence to at most two; 346,458 subsequent bindings and the new finite interfaces are checked. The three completed source theorems remain explicit premises; no earlier opening count changes. |
 | Two inner X7 sources with only three fixed X marks | The [generalized inner sources](strategy_extensions/inner_counter_extension.md) each cover all 7,160,235 nonwinning positions: X7 contains `{1,u,120}`, O6=`{0,33,62,91,124}` plus the other cell of `{31,93}`. The bounds are O8 for u=93 and O9 for u=31. Reordering forced replies, deleting seven redundant pairs, and ten small fork allocations replace a new large response archive. These are source theorems; earlier opening coverage is unchanged. |
@@ -75,9 +75,12 @@ a Lean-proved local book excludes an ordinary X win at every finite horizon,
 including the mandatory-reply and full-board boundaries. The new
 [numeric bridge](FiveCube/BitboardDefense.md) connects all 109 cube lines
 and concrete bitboard certificates to that interface. The complete
-[h20/h100 response family](FiveCube/H20Guard/README.md) now supplies all
-its own Lean premises; other external archives and opening adapters
-remain separate formalization obligations.
+[h20/h100 response family](FiveCube/H20Guard/README.md) and
+[h24/h104 counter family](FiveCube/H24Guard/README.md) supply all their own
+Lean premises. The new [counter theorem](FiveCube/CounterDefense.md)
+reduces a real two-cell O counter to its two endpoint books, with explicit
+two-X-move safety and exact move-order exchange. Other external archives
+and opening adapters remain separate formalization obligations.
 
 The [sharp planar handicap theorem](strategy_extensions/planar_handicap.md)
 now gives a permanent planar defense by a self-contained hand proof.

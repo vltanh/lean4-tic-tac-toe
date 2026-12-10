@@ -31,12 +31,17 @@ against O5=`{0,33,62,91,124}`, by O9. Its finite gate checks all
 three completed source theorems without adding another response archive.
 The [Lean local-defense interface](FiveCube/LocalDefense.md) supplies
 the generic implication from a proved local book to ordinary nonloss.
-The new [bitboard bridge](FiveCube/BitboardDefense.md) and complete
-[h20/h100 guard](FiveCube/H20Guard/README.md) now formalize all 113 replies
-in one concrete source and its coordinate-swapped orientation. Their
-924 local games and every full-board support are checked by Lean's kernel,
-without an external source-policy hypothesis. Other source archives and
-the earlier opening controllers remain separate formalization obligations.
+The [bitboard bridge](FiveCube/BitboardDefense.md), complete
+[h20/h100 guard](FiveCube/H20Guard/README.md), and new
+[h24/h104 counter guard](FiveCube/H24Guard/README.md) now formalize all
+four small corner guards. The first source has 113 replies and 924 local
+games; the counter sources have 222 replies and 401 local games. Every
+full-board support is checked by Lean's kernel. A general
+[ordinary counter theorem](FiveCube/CounterDefense.md) proves the forced
+reply and source exchange, with two-X-move safety checked separately.
+These four guards have no external source-policy hypothesis. Other source
+archives and the earlier opening controllers remain separate formalization
+obligations.
 
 The [generalized inner-source proof](strategy_extensions/inner_counter_extension.md)
 removes a fixed-X-cell restriction from both counter orientations. Each
