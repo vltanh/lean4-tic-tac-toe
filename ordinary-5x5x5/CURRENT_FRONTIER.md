@@ -14,12 +14,13 @@ O4=`{4,33,62,91}`.
 | Normal source with only two fixed X marks | The [generalized normal controller](strategy_extensions/general_normal_prefix.md) covers all 7,673,829 nonwinning X6 sets containing `{1,120}` against O5=`{0,33,62,91,124}`, by O9. It also closes 266,892 fifth roots where O5=124 is safe. All 3,066 current fours reset the live incidence to at most two; 346,458 subsequent bindings and the new finite interfaces are checked. The three completed source theorems remain explicit premises; no earlier opening count changes. |
 | Two inner X7 sources with only three fixed X marks | The [generalized inner sources](strategy_extensions/inner_counter_extension.md) each cover all 7,160,235 nonwinning positions: X7 contains `{1,u,120}`, O6=`{0,33,62,91,124}` plus the other cell of `{31,93}`. The bounds are O8 for u=93 and O9 for u=31. Reordering forced replies, deleting seven redundant pairs, and ten small fork allocations replace a new large response archive. These are source theorems; earlier opening coverage is unchanged. |
 | Five second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. This does not cover all 123 legal second-X moves. |
-| 283 specified third roots containing 1, with O2=`{33,62}` | The [combined third-position selector](strategy_extensions/opening_complete_union.md) checks all 33,677 legal X4 bindings. It preserves the concurrent 274-root inventory and adds nine complete entries using O3=4 or O3=0. The independent 267-root move-order selector overlaps it in 258 positions. Most reused entries are consequences of already completed source theorems. |
+| 284 specified third roots containing 1, with O2=`{33,62}` | The [endpoint-zero source union](strategy_extensions/endpoint0_120_reuse.md) preserves all 283 previous policies and adds `{0,1,120}` after O3=91. Its 119 new X4 bindings, together with the 33,677 bindings in the pinned prior theorem, cover all 33,796 obligations. The older `{1,4,120}` policy still has priority O3=0. |
 | X3=`{1,4,120}`, with O2=`{33,62}` | The [complete move-order bypass](strategy_extensions/endpoint_third_bypass.md) plays O3=0. All 118 nonexceptional X4 replies transpose exactly into the uniform endpoint family; X4=91 enters two complete one-block sources. Every continuation closes by O10, and the exceptional branch closes by O7. The full gate checks all 119 X4 replies and 25,990 actual new-source handoffs. |
-| 45,806 fourth-move roots containing 1, with O3=`{33,62,91}` | The [merged opening inventory](strategy_extensions/opening_frontier_union.md) combines the 45,688 known-source roots, 114 additional uniform endpoint roots, and four new 24/45 roots. Every stated continuation reaches an O win or permanent defense by O10. All prior source domains are retained. |
-| The 274-root fixed-O3=91 third subfamily, with O2=`{33,62}` | Its gate checks all 32,606 legal fourth-child bindings. Four thirds use the new 24/45 source, and `{1,120,124}` follows from the uniform endpoint addition. Every entry is retained in the combined 283-root selector above. |
+| 45,807 fourth-move roots containing 1, with O3=`{33,62,91}` | The [latest source union](strategy_extensions/endpoint0_120_reuse.md) retains the entire 45,806-root inventory and adds `{0,1,4,120}`. Every stated continuation reaches an O win or permanent defense by O10. |
+| The 276-root fixed-O3=91 third subfamily, with O2=`{33,62}` | The new fourth entry closes both `{0,1,120}` and `{1,4,120}` in this fixed-reply frame. Only the first is new to the combined inventory, because the second already had a complete O3=0 policy. |
+| X4=`{0,1,4,120}`, with O3=`{33,62,91}` | The [complete endpoint-zero controller](endpoint0_120/README.md) plays O4=3 and closes by O9. Fresh replay checks every original source, 2,008,959 main-controller calls and 5,509,760 physical calls, including all 1,520,415 X7 arrivals and 3,975,773 later replies. |
 | X4=`{1,24,45,120}` and three checked O3-stabilizer images | The [complete fourth-root controller](fourth_24_45/README.md) freshly replays two 6,441-position main sources, six full later books, the 338-position corner source, and the 113-reply collision book. The new roots close by O9; their four third-root corollaries retain the inherited O10 bound. |
-| All 118 fourth roots `X4={1,4,120,a}`, with `a≠0` and O3=`{33,62,91}` | The [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md) plays O4=0. All 13,806 actual fifth histories enter complete normal or exceptional sources; every continuation reaches an O win or permanent defense by O10. The remaining legal value a=0 is excluded. |
+| All 119 fourth roots `X4={1,4,120,a}`, with O3=`{33,62,91}` | For all 118 values a≠0, the [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md) plays O4=0 and closes by O10. The [a=0 controller](endpoint0_120/README.md) plays O4=3 and closes by O9. No legal value of a remains excluded from this family. |
 | All 6,786 normal fifth roots containing `{1,4,120}`, against O5=`{0,33,62,91,124}` | The [normal endpoint controller](strategy_extensions/opposite_normal_prefix.md) freshly replays both complete 246,905-position counter sources and the 115-position collision family. One forced block resets every surviving line, and the actual handoff is by O8. |
 | All 117 fifth roots `X5={1,4,120,124,a}`, against O4=`{0,33,62,91}` | The [complete exceptional controller](strategy_extensions/uniform_endpoint_exception.md) supplies every source and later book. The plane-incidence argument permits at most two forced blocks before X10; every continuation closes by O10. |
 | Earlier 45,242-root selected fourth family, with O3=`{33,62,91}` | The [uniform endpoint selector](strategy_extensions/uniform_endpoint_prefix_reuse.md) chooses O4=4, O4=120, or O4=0. It checks all 5,293,314 fifth-move histories, including 5,147,152 immediate O wins. This complete O10 family is contained in the merged inventory above. |
@@ -134,15 +135,18 @@ The new [complete endpoint controller](strategy_extensions/uniform_endpoint_pref
 uses O4=0 instead and independently closes all 118 roots where that move is
 legal. Its normal source uses two existing plane configurations and one
 reset block; its X-owned-124 exception has only two live rich carriers in
-the plane of the fixed marks. The a=0 fourth root remains outside it.
+the plane of the fixed marks. Its excluded a=0 fourth root is now supplied
+by the separate [O4=3 controller](endpoint0_120/README.md), completing all
+119 endpoint values.
 
 The [earlier third-position bypass](strategy_extensions/endpoint_third_bypass.md)
 avoids that child altogether: play O3=0, then O4=91 unless X4=91.
 The latter reply is handled by O4=124 and a body-diagonal counter. Each
 of its two actual endpoint sources is completed by one block and a quiet
 O7 reply, using only 6,441 normal and 113 exceptional source positions.
-The full X3=`{1,4,120}` position is therefore complete even though the
-old O3=91/X4=0 continuation remains unproved.
+The full X3=`{1,4,120}` position was completed by this earlier choice.
+The old O3=91/X4=0 continuation is now also complete through the new
+endpoint-zero source; the selector retains its original O3=0 policy.
 
 The [elementary crossing invariant](strategy_extensions/degree_two_crossing.md)
 extends the local tools to linear target families of rank at most three
@@ -162,13 +166,13 @@ has 231,998 roots, all quiet and with both setup corners free. Every main
 root containing any additional cell in `{0,20,37,57,100,124}` is complete.
 Within the 260,104 quiet roots with both setup corners free, 28,106 belong
 to the enlarged union. No incomplete regular fourth root has only one or
-two missing fifth children. The 118 endpoint fourth roots are included
-through their complete O4=0 sources.
-The older fixed-O3=91 [merged third frontier](strategy_extensions/opening_frontier_union.md)
-has 474 roots with one missing fourth child. The [combined selector](strategy_extensions/opening_complete_union.md)
-closes five of those third positions by changing the O3 reply, including
-`{1,4,120}`. Its nearest remaining frontier has **469** third positions:
-453 lack a completed child at X4=4 and 16 at X4=120 in that old frame.
+two missing fifth children. All 119 endpoint fourth roots are now included:
+118 use O4=0, and the final a=0 entry uses O4=3.
+The latest fixed-O3=91 frontier has 472 roots with one missing fourth child.
+After retaining the older alternate O3 policies, the
+[combined selector](strategy_extensions/endpoint0_120_reuse.md) leaves
+**468** unresolved nearest third positions: 452 lack a completed child
+at X4=4 and 16 at X4=120 in that fixed frame.
 These are limitations of the selected opening policies. Earlier side
 branches remain, and no entire first-move class is closed.
 

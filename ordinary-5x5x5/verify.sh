@@ -99,6 +99,8 @@ node --max-old-space-size=256 strategy_extensions/opening_prefix_union.cjs
 python3 -B strategy_extensions/opening_known_sources.py
 # Fresh new sources, full fourth-position play, and four third-root corollaries.
 python3 -B fourth_24_45/verify.py
+# Fresh endpoint-zero sources and every ordinary continuation through O9.
+python3 -B endpoint0_120/verify.py
 # Complete uniform endpoint source passed in the extension gate above.
 node --max-old-space-size=256 strategy_extensions/uniform_endpoint_prefix_reuse.cjs
 # Move-order bypasses into the complete early and two-round source policies.
@@ -108,6 +110,8 @@ python3 -B strategy_extensions/early_third_bypass_check.py
 python3 -B strategy_extensions/opening_frontier_union.py
 # Preserve both concurrent inventories, including alternate O3 replies.
 python3 -B strategy_extensions/opening_complete_union.py
+# Add the completed endpoint-zero fourth root and its new third predecessor.
+python3 -B strategy_extensions/endpoint0_120_reuse.py
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py
