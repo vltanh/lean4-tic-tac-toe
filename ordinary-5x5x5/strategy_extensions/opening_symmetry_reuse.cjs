@@ -15,8 +15,8 @@ function buildOpeningSymmetryReuse() {
   const key = a => sort([...a]).join(",");
   const digest = p => crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
   const sourceHashes = {
-    "main_prefix_seven.cjs":"9b7cdf8cb42ab4c8e2601e11f227ea35fdb7d0104e4fa88a0bdf075f5dd8a1e8",
-    "main_prefix_seven.json":"7308fe7b7674ed69bb87167dc72ae15c441bda536a3504aaf6a590b3478bcc24"
+    "main_prefix_seven.cjs":"2eb20aa2cf5bb5a209c48e24ce8d4355eb75a1b3deee589623d8802f9dd08dd2",
+    "main_prefix_seven.json":"98e62b985bea7d79a0a5aa6be1d20188e8bceb6e66c2e5a36900b9a0fc38e621"
   };
   for (const [name,sha] of Object.entries(sourceHashes))
     assert(digest(path.join(__dirname,name))===sha,"completed source bytes: "+name);
@@ -232,7 +232,7 @@ function buildOpeningSymmetryReuse() {
   const canonicalDigest=roots=>crypto.createHash("sha256").update(roots.map(key).sort().join("\n")).digest("hex");
   const fourthRoots=[...selected.values()].map(r=>[...r.target]);
   const report={format:"opening-symmetry-reuse-v1",
-    completed_source_commit:"f742e7410c28eafe846076eb1b7f6cdf243a2c45",source_hashes:sourceHashes,
+    completed_source_baseline_commit:"f742e7410c28eafe846076eb1b7f6cdf243a2c45",source_hashes:sourceHashes,
     generated_lines:109,generated_motions:192,O3:[...O3],O3_stabilizer:24,retained_images:retainedImages,
     fourth:{initial_X_cell:1,baseline_complete:35014,new_complete:3271,complete:38285,
       first_reply_options:{only4,only120,both},new_roots_owning4:22,new_roots_with4_free:3249,

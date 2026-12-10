@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Palomar.NormalSix.Challenge",
+  "solution_module": "Palomar.NormalSix.Solution",
+  "theorem_names": [
+    "SixCube.Board.cell_count",
+    "SixCube.Board.line_count",
+    "SixCube.Board.endpoints_nodup",
+    "SixCube.disjoint_defenses",
+    "SixCube.Board.draw_of_book"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

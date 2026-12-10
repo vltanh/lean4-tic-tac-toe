@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" width="1200" height="382"
+     role="img" aria-labelledby="title description">
+  <title id="title">Tic-tac-toe on squares and cubes</title>
+  <desc id="description">An O blocks a full line of the ordinary six-cube. On the misère three-cube, X opens at the center, then reflects an O move into the opposite layer. On the misère square only the center draws.</desc>
+  <defs>
+    <style>
+      .title { fill: #172c40; font: 700 23px system-ui, sans-serif }
+      .caption { fill: #465e72; font: 16px system-ui, sans-serif }
+      .label { fill: #465e72; font: 600 13px system-ui, sans-serif }
+      .card { fill: #fff; stroke: #cfdae3; stroke-width: 1.25 }
+      .grid { fill: none; stroke: #8ba0b1; stroke-width: 1.2; stroke-linejoin: round }
+      .x { fill: #165d82; stroke: #165d82 }
+      .o { fill: #a44a24; stroke: #a44a24 }
+      .stroke { fill: none; stroke-width: 3; stroke-linecap: round }
+      .value { font: 700 23px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central }
+    </style>
+    <g id="layer">
+      <rect width="88" height="88" fill="#f2f7fa" stroke="#8ba0b1" stroke-width="1.25" rx="3"/>
+      <path class="grid" d="M29.33 0v88M58.67 0v88M0 29.33h88M0 58.67h88"/>
+    </g>
+    <g id="x"><path class="x stroke" d="M-5.5-5.5l11 11m0-11l-11 11"/></g>
+    <g id="o"><circle class="o stroke" r="6.5"/></g>
+    <g id="loss"><text class="value" fill="#7d452f">L</text></g>
+  </defs>
+  <rect width="1200" height="382" rx="18" fill="#eaf0f5"/>
+  <rect class="card" x="20" y="20" width="368" height="342" rx="14"/>
+  <rect class="card" x="404" y="20" width="392" height="342" rx="14"/>
+  <rect class="card" x="812" y="20" width="368" height="342" rx="14"/>
+
+  <text class="title" x="44" y="66">Ordinary 6 × 6 × 6</text>
+  <g transform="translate(109 230)">
+    <path d="M0 0L110 45V-55L0-100Z" fill="#edf4f7"/>
+    <path d="M110 45l65-35V-90l-65 35Z" fill="#e0ebf1"/>
+    <path d="M0-100l110 45 65-35-110-45Z" fill="#f5f9fb"/>
+    <path class="grid" d="
+      M0 0L110 45 175 10V-90L65-135 0-100Z M110 45V-55L0-100 M110-55L175-90
+      M22 9V-91L87-126 M44 18V-82L109-117 M66 27V-73L131-108 M88 36V-64L153-99
+      M0-20L110 25 175-10 M0-40L110 5 175-30 M0-60L110-15 175-50 M0-80L110-35 175-70
+      M123 38V-62L13-107 M136 31V-69L26-114 M149 24V-76L39-121 M162 17V-83L52-128"/>
+    <path d="M0 0L110 45" stroke="#915f29" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round"/>
+    <g fill="#a97535">
+      <circle cx="0" cy="0" r="2.8"/>
+      <circle cx="44" cy="18" r="2.8"/>
+      <circle cx="110" cy="45" r="2.8"/>
+    </g>
+    <circle cx="22" cy="9" r="10" fill="#edf4f7"/>
+    <circle cx="66" cy="27" r="10" fill="#fff8ea"/>
+    <circle cx="88" cy="36" r="10" fill="#edf4f7"/>
+    <use href="#x" x="22" y="9"/>
+    <use href="#o" x="66" y="27"/>
+    <use href="#x" x="88" y="36"/>
+  </g>
+  <text class="caption" x="44" y="323">An O blocks the highlighted line.</text>
+
+  <text class="title" x="428" y="66">Misère 3 × 3 × 3</text>
+  <g transform="translate(443 145)">
+    <use href="#layer"/>
+    <use href="#layer" x="113"/>
+    <use href="#layer" x="226"/>
+    <path d="M15 44H299" stroke="#a7b5c1" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <circle cx="14.67" cy="44" r="11.5" fill="#faeee6"/>
+    <circle cx="157" cy="44" r="11.5" fill="#deedf6"/>
+    <circle cx="299.33" cy="44" r="11.5" fill="#deedf6"/>
+    <use href="#o" x="14.67" y="44"/>
+    <use href="#x" x="157" y="44"/>
+    <use href="#x" x="299.33" y="44"/>
+    <g class="label" text-anchor="middle">
+      <text x="44" y="112">z = 0</text>
+      <text x="157" y="112">z = 1</text>
+      <text x="270" y="112">z = 2</text>
+    </g>
+  </g>
+  <text class="caption" x="428" y="323">After the center, X reflects O’s move.</text>
+
+  <text class="title" x="836" y="66">Misère 3 × 3</text>
+  <g transform="translate(915 111)">
+    <rect width="162" height="162" rx="5" fill="#faf3ec"/>
+    <rect x="54" y="54" width="54" height="54" fill="#dcefe9"/>
+    <path class="grid" d="M54 0v162M108 0v162M0 54h162M0 108h162"/>
+    <rect class="grid" width="162" height="162" rx="5"/>
+    <use href="#loss" x="27" y="27"/>
+    <use href="#loss" x="81" y="27"/>
+    <use href="#loss" x="135" y="27"/>
+    <use href="#loss" x="27" y="81"/>
+    <text class="value" fill="#155244" x="81" y="81">D</text>
+    <use href="#loss" x="135" y="81"/>
+    <use href="#loss" x="27" y="135"/>
+    <use href="#loss" x="81" y="135"/>
+    <use href="#loss" x="135" y="135"/>
+  </g>
+  <text class="caption" x="836" y="323">D means draw. L means loss.</text>
+</svg>

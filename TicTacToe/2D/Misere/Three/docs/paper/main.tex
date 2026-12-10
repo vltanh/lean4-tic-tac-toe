@@ -1,0 +1,114 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Opening values of three-by-three tic-tac-toe},
+  pdfauthor={The-Anh Vu-Le}}
+
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\title{Opening values of \(3\times3\) tic-tac-toe under ordinary and mis\`ere rules}
+\author{The-Anh Vu-Le}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Every opening of ordinary \(3\times3\) tic-tac-toe leads to a draw
+with perfect play. With mis\`ere rules and distinct marks, the center
+is the only drawing opening, and each other opening loses.
+A finite minimax recurrence proves both classifications in Lean.
+\end{abstract}
+
+\section{Board and outcomes}
+
+Each player has a distinct mark. A turn places that mark in an empty
+cell and play ends as soon as the mover completes a row, column, or
+diagonal of their marks. In ordinary play doing so wins, and in
+mis\`ere play it loses. If the board fills without a line, the
+result is a draw. Golomb and Hales discuss the familiar ordinary
+draw \cite[\S3]{golomb-hales}. Gardner calls the game in which a
+line loses \emph{toetacktick} and discusses its symmetry strategy
+\cite{gardner}.
+
+Use coordinates \(0\le x,y\le2\) and cell index \(x+3y\). A set of
+marks is represented by a mask whose bit \(i\) records cell \(i\).
+For a line mask \(\ell\), the bitwise intersection \(m\mathbin{\&}\ell=\ell\)
+means that the mark set \(m\) contains the line. The test uses the rows,
+columns, and the two diagonals. The Lean theorem \lean{Plane.line_geometry}
+identifies the actual line test with this geometric enumeration, and
+\lean{Plane.move_geometry} identifies the moves with the powers of two
+corresponding to the cells.
+
+\section{Minimax with two objectives}
+
+Let \(F_g(k,s,m,t)\) be the Boolean value for the player about to
+move, with mark masks \(m,t\) for the mover and the opponent.
+Here \(g\) is the rule, \(k\) is the number of empty cells, and
+\(s=\mathrm{true}\) asks whether the mover can force a win.
+For \(s=\mathrm{false}\) the objective is to force at least a draw.
+All positions considered have disjoint masks and have yet to complete
+a line. At \(k=0\) the position is a draw, so the value is \(\neg s\).
+
+At \(k>0\) take the disjunction over the cell masks \(p\). An
+occupied cell contributes false. A free cell that completes the mover's
+line contributes true in ordinary play and false in mis\`ere play.
+On other moves the contribution is
+\[
+  \neg F_g(k-1,\neg s,t,m\mathbin{\vert}p).
+\]
+For a win, the mover must deny the other player a draw or better.
+For at least a draw, the mover must deny the other player a forced win.
+This accounts for the change of objective. Each safe move reduces the
+number of empty cells by one, so induction on \(k\) gives the stated
+game-theoretic meaning.
+
+After the first move \(i\), the opening value for the first player is
+\[
+  O_g(s,i) = \neg F_g(8,\neg s,0,2^i).
+\]
+The proof evaluates this recurrence by proving a winning objective
+from one certified move, or refuting an objective by checking every
+move. Values at smaller \(k\) are reused in the proofs at larger \(k\).
+The initial values follow directly from \(F_g(0,s,m,t)=\neg s\).
+
+\section{Classification}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Opening & Ordinary & Mis\`ere \\
+\midrule
+Center & Draw & Draw \\
+Corner & Draw & Loss for the first player \\
+Edge midpoint & Draw & Loss for the first player \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Lean checks the value at each cell individually. In \lean{Plane.ordinary_can_draw}
+the first player can attain at least a draw at every opening, and
+\lean{Plane.ordinary_cannot_win} excludes a forced win. In
+\lean{Plane.misere_can_draw} the first player can attain at least a draw
+exactly at cell \(4\), and \lean{Plane.misere_cannot_win} excludes
+a forced win at every opening.
+
+There is also a geometric explanation of the first player's nonloss
+at the mis\`ere center. After taking the center, answer each move by
+central reflection. A line through the center has endpoints in a split
+pair, while a line off the center would reflect to a line the opponent
+had already made. The recurrence supplies the matching upper bound
+and the verdicts for other first moves.
+
+\begin{thebibliography}{9}
+\bibitem{gardner} M. Gardner,
+\emph{Mathematical games}, Scientific American 225 (August 1971),
+102--105. \href{https://doi.org/10.1038/scientificamerican0871-102}{DOI}.
+\bibitem{golomb-hales} S. W. Golomb and A. W. Hales,
+\emph{Hypercube tic-tac-toe}, in R. J. Nowakowski (ed.),
+More Games of No Chance, MSRI Publications 42 (2002), 167--182.
+\href{https://library.slmath.org/books/Book42/files/golomb.pdf}{Chapter PDF}.
+\end{thebibliography}
+\end{document}

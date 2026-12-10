@@ -4,7 +4,7 @@
   "source_hashes": {
     "strategy_extensions/main_prefix_reuse.cjs": "5183d5aa4d7b4480ab6f2c25c6caa3de2c80edb72d40f2e207f196a28960e476",
     "strategy_extensions/quiet_fifth_predecessors.cjs": "5b7fb5c0ca5b3d2266b5ee28c1cc6045caa272714078a4105b287c5704399132",
-    "seven_fifth_roots/manifest.json": "c9379b51b17b690425024162aad6a09fb7ee95aeb211845cb6131cb89d4d7cd1"
+    "seven_fifth_roots/manifest.json": "0f7758f233b85b96f94a92a0a532165aa484bf21344cc7ad96a832e1efbd8075"
   },
   "generated_line_preserving_motions": 192,
   "stabilizer_of_K": 12,
