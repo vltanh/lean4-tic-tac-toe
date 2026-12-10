@@ -644,7 +644,7 @@ private theorem refute {p q : Cell} (ne : q ≠ p)
     Outcome.win q ⟨fun e => e, fun e => e.elim ne False.elim⟩ safe h
   exact incompatible first
 
-private theorem singleton_safe (p : Cell) : ¬ hasLine (singleton p) := by
+theorem singleton_safe (p : Cell) : ¬ hasLine (singleton p) := by
   rintro ⟨l, hl, h1, h2, _⟩
   have different : l.1 ≠ l.2.1 := of_decide_eq_true (List.all_eq_true.mp
     (show lines.all (fun t => decide (t.1 ≠ t.2.1)) = true by decide) l hl)

@@ -93,18 +93,12 @@ private theorem initMarks (p : Cell) : marks (2 ^ p.val) = singleton p := by
   simp only [decide_eq_true_eq, or_false, Fin.ext_iff]
   exact eq_comm
 
-private theorem single_safe (p : Cell) : ¬ hasLine (singleton p) := by
-  rintro ⟨l, hl, ha, hb, _⟩
-  have diff : l.1 ≠ l.2.1 := of_decide_eq_true (List.all_eq_true.mp
-    (show lines.all (fun l => decide (l.1 ≠ l.2.1)) = true by decide) l hl)
-  exact diff ((ha.resolve_right id).trans (hb.resolve_right id).symm)
-
 theorem twoStoneSearch (p q : Cell) :
     Outcome (search 27 (2 ^ p.val) (2^q.val)) (singleton p) (singleton q) := by
   rw [←initMarks p, ←initMarks q]
   apply search_spec _ _ _ (List.finRange 27)
-  · rw [initMarks]; exact single_safe p
-  · rw [initMarks]; exact single_safe q
+  · rw [initMarks]; exact singleton_safe p
+  · rw [initMarks]; exact singleton_safe q
   · exact fun r _ => List.mem_finRange r
   · simp
 
