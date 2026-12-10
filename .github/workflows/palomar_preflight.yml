@@ -9,6 +9,7 @@ on:
         required: true
         type: choice
         options:
+          - ClassicalOutcomes
           - NormalSix
           - CubicMisere
           - Planar

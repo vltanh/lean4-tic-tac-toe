@@ -1,0 +1,98 @@
+version: v0.4
+project:
+  name: Winning and drawing strategies in square and cubic tic-tac-toe
+  description: >
+    Lean proofs of ordinary and misère outcomes by opening strategies,
+    disjoint pairings, finite move certificates, and central reflection.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv: [math.CO]
+  msc2020: [91A46, 05C65]
+sources:
+- title: "Cubic tic-tac-toe: A matching-based approach"
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: >
+    The paper supplies the ordinary square opening pairings and the seven-cube
+    opening and matching method. Reserve assignments and Hall's theorem carry
+    the seven-cube computation across vacant-cell deletions.
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Theorem 2 is the odd-side misère reflection strategy.
+related_formalizations: []
+status:
+  scope: >
+    Ordinary play on the three-cube, squares of side at least four, and
+    cubes of side at least seven. Misère draws on squares of side at least
+    four and cubes of side at least eight. Reflection nonloss guarantees
+    on odd and even hypercubes.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: AI-assisted
+    tool_setup: Lean 4, Comparator, NanoDa, con-ron, and Python certificate generation
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: CPU workstation
+  spend_usd: not tracked
+  notes: The Lean kernel checks all finite certificates.
+fidelity:
+  divergences: >
+    The seven-cube proof uses spare assignments in fixed residual graphs and
+    Hall's theorem to cover the possible attacker moves. Large-board pairings
+    extend finite even and odd base tables by slicing the outer layers.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  namespace: TicTacToe
+  statements:
+  - source: "Cain, Raymond and Källersjö, §3 and §2.5"
+    lean: TicTacToe.ordinary_square_draw
+    module: TicTacToe.Outcomes
+    status: proved
+  - source: "The accompanying manuscript, Misère play"
+    lean: TicTacToe.misere_square_draw
+    module: TicTacToe.Outcomes
+    status: proved
+  - source: "Cain, Raymond and Källersjö, §2.5"
+    lean: TicTacToe.ordinary_three_cube_win
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+  - source: "Cain, Raymond and Källersjö, Corollary 4.2 and §2.5"
+    lean: TicTacToe.ordinary_cube_draw
+    module: TicTacToe.Outcomes
+    status: proved
+  - source: "The accompanying manuscript, Misère play"
+    lean: TicTacToe.large_cube_misere_draw
+    module: TicTacToe.Common.LargerBoards
+    status: proved
+  - source: "Golomb and Hales, Theorem 2"
+    lean: TicTacToe.Misere.odd_first_nonloss
+    module: TicTacToe.Common.Misere
+    status: proved
+  - source: "The accompanying manuscript, Misère play"
+    lean: TicTacToe.Misere.even_second_nonloss
+    module: TicTacToe.Common.Misere
+    status: proved

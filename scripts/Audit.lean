@@ -1,6 +1,7 @@
 module
 
 meta import Lean.Elab.Command
+import all Palomar.ClassicalOutcomes.Solution
 import all Palomar.CubicMisere.Solution
 import all Palomar.NormalSix.Solution
 import all Palomar.Planar.Solution
@@ -62,16 +63,43 @@ import all TicTacToe.«2D».Misere.Three.Planar.Level8
 import all TicTacToe.«2D».Misere.Three.Planar.Rules
 import all TicTacToe.«3D».Normal.Six.SixCube
 import all TicTacToe.«3D».Normal.Six.SixCube.Board
-import all TicTacToe.«3D».Normal.Six.SixCube.Defense
+import all TicTacToe.Common.Positional
 import all TicTacToe.«3D».Normal.Six.SixCube.Defs
 import all TicTacToe.«3D».Normal.Six.SixCube.FixedFive
+
+import all TicTacToe.Outcomes
+import all TicTacToe.Common.BitPairingTable
+import all TicTacToe.Common.Bitboard
+import all TicTacToe.Common.Board
+import all TicTacToe.Common.CompletePairing
+import all TicTacToe.Common.Enumeration
+import all TicTacToe.Common.LargerBoards
+import all TicTacToe.Common.Matching
+import all TicTacToe.Common.MatchingDefense
+import all TicTacToe.Common.MatchingPatch
+import all TicTacToe.Common.Misere
+import all TicTacToe.Common.MisereBook
+import all TicTacToe.Common.Ordinary
+import all TicTacToe.Common.Pairing
+import all TicTacToe.Common.PairingExtension
+import all TicTacToe.Common.PairingSmallDimensions
+import all TicTacToe.Common.PairingTable
+import all TicTacToe.«2D».Misere.Four.Rules
+import all TicTacToe.«2D».Misere.Four.Strategy
+import all TicTacToe.«2D».Normal.Four.Strategy
+import all TicTacToe.«2D».PairingTables
+import all TicTacToe.«3D».Normal.Three.Strategy
+import all TicTacToe.«3D».Normal.Seven.Certificate
+import all TicTacToe.«3D».Normal.Seven.Plan
+import all TicTacToe.«3D».Normal.Seven.Strategy
+import all TicTacToe.«3D».PairingTables
 
 /-! Audit the axioms of the game library and Palomar solutions. -/
 
 open Lean Elab Command
 
 private meta def isGameModule (m : Name) : Bool :=
-  [`TicTacToe, `Palomar.CubicMisere.Solution, `Palomar.NormalSix.Solution,
+  [`TicTacToe, `Palomar.ClassicalOutcomes.Solution, `Palomar.CubicMisere.Solution, `Palomar.NormalSix.Solution,
     `Palomar.Planar.Solution].any (·.isPrefixOf m)
 
 run_cmd do

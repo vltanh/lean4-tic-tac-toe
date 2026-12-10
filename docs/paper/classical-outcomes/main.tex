@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Winning and drawing strategies in square and cubic tic-tac-toe}
+\author{The-Anh Vu-Le}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give Lean proofs of ordinary and misère tic-tac-toe outcomes on
+squares and cubes. The proofs use disjoint defensive pairs, the
+central reflection strategy, and finite move certificates. On the
+ordinary seven-cube, a reserve version of the matching argument
+covers all attacker placements after each defensive opening.
+\end{abstract}
+
+\section{Board and rules}
+
+A cell of the board is an element of $[n]^d$, where $[n]=\{0,\ldots,n-1\}$.
+A full line is the image of $[n]$ under a map whose coordinate functions
+are constant, the identity, or $t\mapsto n-1-t$. At least one
+coordinate varies. Players alternate marking empty cells. Completing a
+line wins under ordinary rules and loses under misère rules. A full
+board without a completed line draws.
+
+A \emph{pairing} is an involution of the cells. Its two-element orbits
+are reserved pairs. The remaining cells are fixed points. A pairing
+covers a family of lines when each line contains a reserved pair.
+In Maker--Breaker play the attacker tries to complete a line and
+the defender tries to deny every line.
+
+\section{Ordinary play}
+
+\begin{theorem}
+Ordinary tic-tac-toe is a draw on squares of side at least four and on
+cubes of side at least seven. The first player wins on the ordinary
+three-cube.
+\end{theorem}
+
+When a pairing covers every line, the defender answers an attack in a
+reserved pair by taking its mate, if they do not already own it. On
+other turns the defender can choose any free cell. The same argument
+applies after a finite opening when every line either contains a
+defensive mark or contains a reserved pair of free cells. A
+Maker--Breaker defense gives the second player a nonlosing strategy in
+ordinary play. The first player makes an opening mark and uses the same
+strategy. An extra defensive mark preserves a Maker--Breaker defense.
+
+On the four-square, the opening pairings of Cain, Raymond and
+Källersjö cover the lines after a single reply to each first
+move~\cite{cain}. On the three-cube, the certificate opens at the
+center. For each first reply, it gives a move that threatens an
+immediate win and a continuation through a fork if the opponent blocks
+that threat. Lean checks each legal reply against the full line
+geometry.
+
+\subsection{Reserve assignments on the seven-cube}
+
+The opening defense places the center when the first attack is
+noncentral. It takes a point on one space diagonal in the second
+round and a point on a different space diagonal in the third. If the
+first attack is central, the defense places one mark on each space
+diagonal in four rounds. Each defensive move chooses a free cell from a
+prescribed list. The lists are disjoint from earlier defensive marks.
+In the central case they also exclude the center, which is already
+occupied. Each list has enough entries to survive the relevant
+attacker moves. The use of residual matchings follows
+Cain, Raymond and Källersjö~\cite{cain}.
+
+\begin{lemma}
+Let $L$ be a finite list of distinct requests for cells, with a
+specified set of admissible cells for each request. Suppose that for
+each $x\in L$ there is an injective admissible assignment to $L$ and
+to $k$ extra copies of $x$. After deleting any set of at most $k$ cells,
+there is an injective admissible assignment to $L$.
+\end{lemma}
+\begin{proof}
+Take any nonempty $S\subseteq L$ and $x\in S$. Restrict the assignment
+with extra copies of $x$ to $S$ and those copies. The neighborhood of
+$S$ has at least $|S|+k$ cells. After the deletion it therefore has
+at least $|S|$ cells. The empty subset satisfies the same Hall
+condition, so Hall's theorem gives an assignment.
+\end{proof}
+
+For each possible set of opening defensive marks, the graph gives each
+surviving line two requests. A request accepts any cell on the line.
+The certificate provides a base assignment and records the edits
+needed to assign the extra copies of each request. Lean checks the
+assignments before deleting the attacker marks. The lemma gives two
+distinct free cells on every surviving line, and injectivity makes
+all the resulting pairs disjoint.
+
+\subsection{Extension to larger boards}
+
+The extension starts with a pairing on a central board of side
+$k\ge 2$, together with pairings of side $k$ in all lower dimensions.
+For a new side length $k+2s$, split the enlarged board into slices by
+fixing every coordinate outside the central interval of length $k$.
+The other coordinates range over the central interval. Each slice has
+its own pairing. On any full line, the points whose parameter is in
+the central interval form a full line in one slice, with the outer
+coordinates fixed. That segment supplies a pair to the line. The
+even and odd square and cube bases are finite matching tables checked
+against the line geometry.
+
+\section{Misère play}
+
+\begin{theorem}
+Misère tic-tac-toe is a draw on squares of side at least four and on
+cubes of side at least eight. On an odd hypercube the center opening
+avoids loss. On an even hypercube of positive dimension the second
+player can avoid loss.
+\end{theorem}
+
+A line-covering pairing gives both players a nonlosing strategy after
+it is completed by pairing unused cells, leaving at most one singleton.
+The first player takes the singleton if it exists or opens a fresh pair.
+After an opponent move in a fresh pair, take its mate. When the
+opponent closes a pair or takes the singleton, open a fresh pair if
+there is a move. Every completed pair is split, so a player following
+the strategy cannot complete a line. This applies to the same
+large-square and large-cube pairings as in ordinary play.
+
+The four-square certificate gives the first player a nonlosing
+corner opening. Each entry gives a first-player reply to every
+legal second-player move that neither loses immediately nor fills the
+board. The kernel checks that the reply is legal and the continuation
+has a certificate. The even-board reflection strategy supplies the
+second player's nonloss.
+
+On an even board, central reflection has no fixed cells. The second
+player takes the antipode of each move. If a reply completed a line,
+the first player would already have completed its reflection. On an
+odd board the first player begins by taking the center and then
+reflects. A line through the center meets a split antipodal pair.
+A different line would reflect to a line that the second player had
+completed first. This is the odd-board strategy of Golomb and
+Hales~\cite{golomb}.
+
+\begin{thebibliography}{9}
+\bibitem{cain}
+J.~W. Cain, I.~M. Raymond, and N.~C. Källersjö.
+\newblock Cubic tic-tac-toe: A matching-based approach.
+\newblock \href{https://arxiv.org/abs/2509.21494}{arXiv:2509.21494}, 2025.
+
+\bibitem{golomb}
+S.~W. Golomb and A.~W. Hales.
+\newblock Hypercube tic-tac-toe.
+\newblock In R.~J. Nowakowski, ed., \emph{More Games of No Chance},
+  MSRI Publications 42, pp.~167--182, 2002.
+\end{thebibliography}
+
+\end{document}

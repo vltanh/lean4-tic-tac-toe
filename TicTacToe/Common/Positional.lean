@@ -1,14 +1,66 @@
 module
 
-public import TicTacToe.«3D».Normal.Six.SixCube.Defs
+public import Std
 
-/-! Soundness of opening books and disjoint local defenses. -/
+/-! Safety, opening books and local defenses in positional games. -/
 
 @[expose] public section
 
 namespace SixCube
 
 universe u v
+
+abbrev Marks (α : Type u) := α → Prop
+
+def empty {α : Type u} : Marks α := fun _ => False
+
+def add {α : Type u} (m : Marks α) (p : α) : Marks α := fun q => q = p ∨ m q
+
+def record {α : Type u} (b : Marks α) (r : Option α) : Marks α :=
+  match r with
+  | none => b
+  | some q => add b q
+
+def free {α : Type u} (m b : Marks α) (q : α) : Prop := ¬m q ∧ ¬b q
+
+/-- The defender must mark a free point whenever any remain. -/
+def legal {α : Type u} (m b : Marks α) (r : Option α) : Prop :=
+  match r with
+  | none => ∀ q, ¬free m b q
+  | some q => free m b q
+
+/-- The attacker moves next. A completed target wins immediately, before the reply. -/
+def survives {α : Type u} (win : Marks α → Prop) : Nat → Marks α → Marks α → Prop
+  | 0, m, _ => ¬win m
+  | n + 1, m, b => ¬win m ∧ ∀ p, free m b p →
+      ¬win (add m p) ∧ ∃ r, legal (add m p) b r ∧
+        survives win n (add m p) (record b r)
+
+/-- An invariant describing positions from which a defense can be maintained.
+    A local policy may pass. Extra defender marks preserve its invariant. -/
+structure Guard (α : Type u) (win : Marks α → Prop) where
+  holds : Marks α → Marks α → Prop
+  safe : ∀ {m b}, holds m b → ¬win m
+  extra : ∀ {m b b'}, holds m b → (∀ q, b q → b' q) → holds m b'
+  step : ∀ {m b}, holds m b → ∀ p, free m b p →
+    ∃ r : Option α, (∀ q, r = some q → free (add m p) b q) ∧
+      holds (add m p) (record b r)
+
+/-- An opening book branches on every free attacker move. Each branch takes a
+    legal defender reply and ends in a further book or an invariant leaf. -/
+inductive Book {α : Type u} (win : Marks α → Prop) : Marks α → Marks α → Prop where
+  | leaf {m b} (G : Guard α win) (h : G.holds m b) : Book win m b
+  | fork {m b} (safe : ¬win m)
+      (reply : (p : α) → free m b p → Option α)
+      (after : ∀ p, free m b p → ¬win (add m p))
+      (allowed : ∀ p hp, legal (add m p) b (reply p hp))
+      (child : ∀ p hp, Book win (add m p) (record b (reply p hp))) :
+      Book win m b
+
+/-- The sigma type is the disjoint union of component boards. Unassigned
+    points can form one further component whose win predicate is False. -/
+def localMarks {ι : Type u} {C : ι → Type v}
+    (marks : Marks (Sigma C)) (i : ι) : Marks (C i) := fun q => marks ⟨i, q⟩
 
 theorem Guard.play {α : Type u} {win : Marks α → Prop} (G : Guard α win) :
     ∀ n {m b}, G.holds m b → survives win n m b := by

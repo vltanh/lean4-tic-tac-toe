@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Palomar.ClassicalOutcomes.Challenge",
+  "solution_module": "Palomar.ClassicalOutcomes.Solution",
+  "theorem_names": [
+    "TicTacToe.ordinary_square_draw",
+    "TicTacToe.misere_square_draw",
+    "TicTacToe.ordinary_three_cube_win",
+    "TicTacToe.ordinary_cube_draw",
+    "TicTacToe.large_cube_misere_draw",
+    "TicTacToe.Misere.odd_first_nonloss",
+    "TicTacToe.Misere.even_second_nonloss"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

@@ -10,16 +10,16 @@ The game value is the outcome under optimal play from the empty board. An openin
 
 A full line has the form $\{p+td: t=0,\ldots,n-1\}$, where $d$ is a nonzero direction with entries from $\{-1,0,1\}$ and the entire line lies on the board. This includes rows, columns, diagonals of coordinate planes, and space diagonals where applicable. A board filled without a line is a draw.
 
-In the **Maker–Breaker** game, Maker moves first and tries to complete a line. Breaker tries to prevent every Maker line and has no line-completion objective of their own. In Lean, a mark set is a predicate on cells. On the six-cube, an attacker wins by owning every cell of an enumerated line.
+Lean represents a cell as a tuple of coordinates and a line as a function of its position along the line. A mark set is a predicate on cells.
 
 ```lean
-abbrev Coord := Fin 6
-abbrev Cell := Coord × Coord × Coord
+abbrev Cell (n d : Nat) := Fin d → Fin n
 
-def win (m : Marks Cell) : Prop := ∃ l ∈ lines, ∀ t, m (point l t)
+def HasLine (marks : SixCube.Marks (Cell n d)) : Prop :=
+  ∃ l : Line n d, (∃ i, (l i).varies = true) ∧ ∀ t, marks (point l t)
 ```
 
-`SixCube.survives win n m b` says the defender can keep Maker line-free for the next `n` rounds. In cubic misère play, `CubicMisere.Outcome false a b` says the player to move with marks `a` loses against marks `b`. On the square, `Plane.opening misere strict i` asks whether the first player can reach the chosen objective after opening at cell `i`. A strict objective requires a win. Otherwise a draw suffices. [Ordinary cube definitions](TicTacToe/3D/Normal/Six/SixCube/Defs.lean) · [Misère cube definitions](TicTacToe/3D/Misere/Three/CubicMisere.lean) · [Planar rules](TicTacToe/2D/Misere/Three/Planar/Rules.lean)
+In **Maker–Breaker** play, Maker tries to complete a line and Breaker tries to prevent every Maker line. A Breaker defense also gives a nonlosing strategy for ordinary play. The ordinary win predicate gives a move that completes a line or leaves a winning continuation after every legal opponent reply. A misère draw gives both players a strategy to avoid completing a line before their opponent. [Board geometry](TicTacToe/Common/Board.lean) · [Ordinary rules](TicTacToe/Common/Ordinary.lean) · [Misère rules](TicTacToe/Common/Misere.lean)
 
 ## Results
 
@@ -27,31 +27,29 @@ def win (m : Marks Cell) : Prop := ∃ l ∈ lines, ∀ t, m (point l t)
 
 | Rule | Side length | Perfect play | Previously known | Contribution here |
 | --- | --- | --- | --- | --- |
-| Ordinary | $n\ge 3$ | Draw. | Classical draw at $n=3$ and defenses for larger squares. [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean proves a draw after every opening at $n=3$. [Planar formalization](TicTacToe/2D/Misere/Three/README.md) |
+| Ordinary | $n\ge 3$ | Draw. | Classical draw at $n=3$ and defenses for larger squares. [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean proves a draw after every opening at $n=3$ and a draw for $n\ge4$. [Three-square openings](TicTacToe/2D/Misere/Three/README.md) · [Square draw theorem](TicTacToe/Outcomes.lean) |
 | Misère | $n=3$ | Draw. Only the center draws. | Gardner discusses the center strategy. Levine computes that the other openings lose. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Levine, §5](https://erich-friedman.github.io/research/levine.pdf#page=32) | Lean verifies the value after every opening. [Planar formalization](TicTacToe/2D/Misere/Three/README.md) |
-| Misère | $n\ge 4$ | Draw. | David Friedman reports the draw at $n=4$ in *Optimal mnk-games* (2020). Disjoint pairs covering all lines are known for $n\ge 5$. [Square pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | Independent minimax replay at $n=4$. The pairing argument below gives the draw for $n\ge 5$. [Replay for 4 × 4](TicTacToe/2D/Misere/Three/README.md#four-in-a-row-on-the-square) |
+| Misère | $n\ge 4$ | Draw. | David Friedman reports the draw at $n=4$ in *Optimal mnk-games* (2020). Disjoint pairs covering all lines are known for $n\ge 5$. [Square pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean proves the draw by a corner opening and reflection at $n=4$ and by pairings for $n\ge 5$. [Square draw theorem](TicTacToe/Outcomes.lean) |
 
 ### Cubes (3D)
 
 | Rule | Side length | Perfect play or known guarantee | Previously known | Contribution here |
 | --- | --- | --- | --- | --- |
-| Ordinary | $n=3,4$ | First-player win. | The center wins on the three-cube. Patashnik solved Qubic on the four-cube. [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) · [Patashnik](https://doi.org/10.1080/0025570X.1980.11976855) | |
+| Ordinary | $n=3$ | First-player win. | The center wins on the three-cube. [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean verifies the center opening. [Three-cube strategy](TicTacToe/3D/Normal/Three/Strategy.lean) |
+| Ordinary | $n=4$ | First-player win. | Patashnik solved Qubic. [Patashnik](https://doi.org/10.1080/0025570X.1980.11976855) | |
 | Ordinary | $n=5$ | Open. | [Cain et al., §6.2](https://arxiv.org/html/2509.21494v1#S6.SS2) | |
 | Ordinary | $n=6$ | Draw. | Patashnik lists the six-cube as open. Cain et al. discuss a computational approach. [Patashnik, Table 1](https://doi.org/10.1080/0025570X.1980.11976855) · [Cain et al., §6.2](https://arxiv.org/html/2509.21494v1#S6.SS2) | A verified Breaker strategy gives the draw. Lean proves the reduction from a valid book. Python and C++ replay the strategy. [Six-cube proof](TicTacToe/3D/Normal/Six/README.md) |
-| Ordinary | $n\ge 7$ | Draw. | Cain, Raymond, and Källersjö settle the seven-cube. Static pairs suffice on larger cubes. [Seven-cube proof](https://arxiv.org/html/2509.21494v1#S4) · [Larger pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | |
+| Ordinary | $n\ge 7$ | Draw. | Cain, Raymond, and Källersjö settle the seven-cube. Static pairs suffice on larger cubes. [Seven-cube proof](https://arxiv.org/html/2509.21494v1#S4) · [Larger pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean proves the draw using reserve matchings at $n=7$ and pairings for $n\ge8$. [Cube draw theorem](TicTacToe/Outcomes.lean) |
 | Misère | $n=3$ | First-player win. Only the center wins. | Golomb and Hales prove the center win and ask whether the opening is unique. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) | Lean verifies the center strategy and reduces uniqueness to representative minimax values. Independent C++ replays establish those values. [Misère cube proof](TicTacToe/3D/Misere/Three/README.md) |
-| Misère | $4\le n\le 7$ | For odd $n$, the first player can avoid a loss. For even $n$, the second player can avoid a loss. | Golomb and Hales give the odd-size guarantee. [Theorem 2](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) | The reflection argument below gives the even-size guarantee. |
-| Misère | $n\ge 8$ | Draw. | Disjoint pairs covering all lines are known on these cubes. [Cubic pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | The pairing argument below gives the misère draw. |
-
-For the misère pairing argument, extend the disjoint pairs that cover the lines to a matching of the board with at most one singleton. As the first player, take the singleton if present, or one cell in a fresh pair. In either move order, if the opponent moves in a pair whose cells were both free, take the other cell. If the opponent takes the singleton or closes a pair you opened, open a fresh pair if play continues. Every completed pair is split. A player using this strategy can therefore never own a full line.
-
-For the even misère boards, central reflection pairs every cell with a distinct antipode. The second player can reply at the antipode of each first-player move. Any second-player line would reflect to a line the first player completed on an earlier turn.
+| Misère | $4\le n\le 7$ | For odd $n$, the first player can avoid a loss. For even $n$, the second player can avoid a loss. | Golomb and Hales give the odd-size guarantee. [Theorem 2](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) | Lean proves both guarantees by central reflection. [Reflection theorems](TicTacToe/Common/Misere.lean) |
+| Misère | $n\ge 8$ | Draw. | Disjoint pairs covering all lines are known on these cubes. [Cubic pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) | Lean proves the draw by extending line-covering pairings. [Large-board draw theorems](TicTacToe/Common/LargerBoards.lean) |
 
 ## Proof outline
 
 ![An O blocks a full line on the ordinary six-cube. Three layers show X opening at the center of the misère cube and reflecting an O move. On the misère square, the center is marked D for draw and every other opening L for loss.](docs/figures/boards.svg)
 
-- **Ordinary cube.** Symmetries reduce the opening cell. After Breaker’s second or third reply, the opening book assigns each surviving line to a component of free cells. Local defenses on disjoint components compose. For ordinary play, either player can use the defense, with the first player treating their opening mark as an extra defensive mark. [Defense composition](TicTacToe/3D/Normal/Six/SixCube/Defense.lean) · [Manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf)
+- **Pairings and reflection.** A reserved pair on each line gives a defense. On the ordinary seven-cube, an opening reduces the problem to assigning two free cells to each surviving line. On larger boards, pairings extend from even and odd base boards via slices. Central reflection gives the first player nonloss on odd misère boards and the second player nonloss on even misère boards. [Shared proofs](TicTacToe/Common) · [Manuscript](docs/paper/classical-outcomes/main.pdf)
+- **Ordinary cube.** Symmetries reduce the opening cell. After Breaker’s second or third reply, the opening book assigns each surviving line to a component of free cells. Local defenses on disjoint components compose. For ordinary play, either player can use the defense, with the first player treating their opening mark as an extra defensive mark. [Defense composition](TicTacToe/Common/Positional.lean) · [Manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf)
 - **Misère cube.** Every full two-coloring has a monochromatic line. X takes the center and replies at the antipode of each O move. A line through the center uses a split antipodal pair. An X line off the center would reflect to an O line already on the board. Since the board cannot fill safely, O loses. Coordinate symmetries transport the computed replies to every noncentral opening. [Reflection proof](TicTacToe/3D/Misere/Three/CubicMisere.lean) · [Search specification](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Manuscript](TicTacToe/3D/Misere/Three/docs/paper/main.pdf)
 - **Square.** A finite recurrence asks whether the mover can force a win or can force at least a draw. After a safe move, forcing a win is equivalent to denying the opponent a draw or better. The proof reuses values from positions with fewer empty cells. [Opening theorems](TicTacToe/2D/Misere/Three/Planar.lean) · [Manuscript](TicTacToe/2D/Misere/Three/docs/paper/main.pdf)
 
@@ -60,13 +58,15 @@ For the even misère boards, central reflection pairs every cell with a distinct
 ```text
 TicTacToe.lean               Lean library entry point
 TicTacToe/
-├── 3D/Normal/Six/           ordinary six-cube proofs, strategy certificate, and manuscript
-├── 3D/Misere/Three/         cubic misère proofs, minimax replays, and manuscript
-└── 2D/Misere/Three/         planar rules, minimax proofs, and manuscript
+├── Common/                 geometry, game rules, pairing and matching proofs
+├── Outcomes.lean            win and draw theorems on squares and cubes
+├── 2D/                      ordinary and misère squares
+└── 3D/                      ordinary and misère cubes
 Palomar/
-├── NormalSix/               ordinary cube entry
-├── CubicMisere/             misère cube entry
-└── Planar/                  square entry
+├── ClassicalOutcomes/       square and cube outcomes and reflection guarantees
+├── NormalSix/               ordinary six-cube entry
+├── CubicMisere/             misère three-cube entry
+└── Planar/                  three-square entry
 docs/figures/                board illustrations
 scripts/Audit.lean           axiom audit
 ```
@@ -92,6 +92,7 @@ Each case has a standalone Challenge and a Solution importing its proof library.
 
 | Entry | Lean statements | Configuration |
 | --- | --- | --- |
+| Square and cube outcomes | [Challenge](Palomar/ClassicalOutcomes/Challenge.lean) · [Solution](Palomar/ClassicalOutcomes/Solution.lean) | [Comparator](Palomar/ClassicalOutcomes/comparator.json) · [Metadata](Palomar/ClassicalOutcomes/formalization.yaml) |
 | Ordinary cube | [Challenge](Palomar/NormalSix/Challenge.lean) · [Solution](Palomar/NormalSix/Solution.lean) | [Comparator](Palomar/NormalSix/comparator.json) · [Metadata](Palomar/NormalSix/formalization.yaml) |
 | Misère cube | [Challenge](Palomar/CubicMisere/Challenge.lean) · [Solution](Palomar/CubicMisere/Solution.lean) | [Comparator](Palomar/CubicMisere/comparator.json) · [Metadata](Palomar/CubicMisere/formalization.yaml) |
 | Square | [Challenge](Palomar/Planar/Challenge.lean) · [Solution](Palomar/Planar/Solution.lean) | [Comparator](Palomar/Planar/comparator.json) · [Metadata](Palomar/Planar/formalization.yaml) |
