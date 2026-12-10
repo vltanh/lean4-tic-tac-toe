@@ -19,7 +19,7 @@ public theorem win_200819_8800040008000100 : Winning 28 0x200819 0x8800040008000
     (0x404420021000, .force 15 7 (.force 5 10 (.force 37 53 (.force 13 49 (.fork 1 2 9))))),
     (0x8000000000000, .force 55 38 (.force 1 2 (.force 15 7 (.force 5 10 (.force 9 13 (.fork 41 57 61))))))]
     [55] (by decide +kernel)
-    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_605003_e000040040000004,
+    ⟨transportedSparse sym64 (by decide +kernel) (by decide +kernel) win_605003_e000040040000004,
      True.intro⟩
 
 public theorem win_200819_8880000008000002 : Winning 28 0x200819 0x8880000008000002 :=
@@ -42,7 +42,7 @@ public theorem win_200819_8880040008000000 : Winning 28 0x200819 0x8880040008000
     [(0x7777bbffd7df6046, .force 8 12 (.force 10 9 (.fork 15 5 7))),
     (0x4000200096a0, .force 2 1 (.force 35 19 (.force 34 17 (.force 18 50 (.fork 33 32 48)))))]
     [8] (by decide +kernel)
-    ⟨transported sym47 (by decide +kernel) (by decide +kernel) win_100481009_1000121810000000,
+    ⟨transportedSparse sym47 (by decide +kernel) (by decide +kernel) win_100481009_1000121810000000,
      True.intro⟩
 
 public theorem win_200819_8880080008000000 : Winning 28 0x200819 0x8880080008000000 :=
@@ -72,8 +72,8 @@ public theorem win_200a09_20002000182 : Winning 28 0x200a09 0x20002000182 :=
     [(0x7777f07ff55ff474, .force 63 42 (.force 59 55 (.fork 43 23 27))),
     (0x880098008800000, .force 42 63 (.force 19 35 (.force 17 34 (.force 16 18 (.force 26 31 (.force 10 58 (.force 15 5 (.fork 48 32 37))))))))]
     [42, 63] (by decide +kernel)
-    ⟨transported sym47 (by decide +kernel) (by decide +kernel) win_500401009_64800010004,
-     transported sym47 (by decide +kernel) (by decide +kernel) win_500401009_1000044800010004,
+    ⟨transportedSparse sym47 (by decide +kernel) (by decide +kernel) win_500401009_64800010004,
+     transportedSparse sym47 (by decide +kernel) (by decide +kernel) win_500401009_1000044800010004,
      True.intro⟩
 
 public theorem win_200a09_20002008102 : Winning 28 0x200a09 0x20002008102 :=
@@ -82,7 +82,7 @@ public theorem win_200a09_20002008102 : Winning 28 0x200a09 0x20002008102 :=
     (0x880000000800010, .force 42 63 (.force 6 12 (.force 22 54 (.force 2 62 (.force 14 10 (.force 50 26 (.fork 34 18 46))))))),
     (0x8008098008000000, .force 6 12 (.force 4 55 (.force 7 5 (.force 22 54 (.force 20 23 (.fork 52 36 37))))))]
     [42] (by decide +kernel)
-    ⟨transported sym47 (by decide +kernel) (by decide +kernel) win_502400009_1064800000004,
+    ⟨transportedSparse sym47 (by decide +kernel) (by decide +kernel) win_502400009_1064800000004,
      True.intro⟩
 
 public theorem win_200a09_60002000102 : Winning 28 0x200a09 0x60002000102 :=
@@ -93,8 +93,8 @@ public theorem win_200a09_60002000102 : Winning 28 0x200a09 0x60002000102 :=
     (0x840180008c010400, .force 6 12 (.force 7 15 (.force 4 5 (.force 38 55 (.force 22 54 (.force 20 23 (.fork 52 36 37))))))),
     (0x800000, .force 15 7 (.force 12 6 (.force 14 13 (.force 5 10 (.force 37 53 (.force 26 48 (.force 38 50 (.force 39 36 (.fork 27 43 51)))))))))]
     [15, 43] (by decide +kernel)
-    ⟨transported sym29 (by decide +kernel) (by decide +kernel) win_2060a8000_9000008240008,
-     transported sym29 (by decide +kernel) (by decide +kernel) win_2060a8000_b000008040008,
+    ⟨transportedSparse sym29 (by decide +kernel) (by decide +kernel) win_2060a8000_9000008240008,
+     transportedSparse sym29 (by decide +kernel) (by decide +kernel) win_2060a8000_b000008040008,
      True.intro⟩
 
 public theorem win_200a09_100020001000102 : Winning 28 0x200a09 0x100020001000102 :=
@@ -111,7 +111,7 @@ public theorem win_200a09_100030000000102 : Winning 28 0x200a09 0x10003000000010
     (0x421003004001460, .force 63 42 (.force 43 23 (.force 15 7 (.force 47 31 (.force 39 35 (.fork 27 51 59)))))),
     (0x80000008080, .force 42 63 (.force 12 6 (.force 48 36 (.force 32 16 (.force 33 18 (.force 34 35 (.force 38 46 (.fork 51 17 25))))))))]
     [42] (by decide +kernel)
-    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_245041_4044400000014,
+    ⟨transportedSparse sym64 (by decide +kernel) (by decide +kernel) win_245041_4044400000014,
      True.intro⟩
 
 public theorem win_20100b_22002000024 : Winning 28 0x20100b 0x22002000024 :=
@@ -123,8 +123,8 @@ public theorem win_20100b_22002000024 : Winning 28 0x20100b 0x22002000024 :=
     (0x400000000, .force 4 8 (.force 38 55 (.force 49 17 (.force 48 18 (.force 50 51 (.force 16 32 (.fork 26 14 31))))))),
     (0x200000000000000, .force 9 6 (.force 48 18 (.force 32 16 (.force 34 35 (.fork 17 49 51)))))]
     [9, 49] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_20020100b_22002000224,
-     transported sym0 (by decide +kernel) (by decide +kernel) win_20020100b_2022002000024,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_20020100b_22002000224,
+     transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_20020100b_2022002000024,
      True.intro⟩
 
 public theorem win_20100b_22200000024 : Winning 28 0x20100b 0x22200000024 :=
@@ -224,7 +224,7 @@ public theorem win_201029_4004004012 : Winning 28 0x201029 0x4004004012 :=
     (0x20002000008000, .force 9 6 (.force 63 42 (.force 23 43 (.force 22 20 (.force 41 60 (.force 25 57 (.fork 29 17 46))))))),
     (0x400000000000000, .force 10 15 (.force 9 6 (.force 11 8 (.force 63 42 (.force 23 43 (.force 22 20 (.force 41 60 (.force 25 57 (.fork 29 17 46)))))))))]
     [42] (by decide +kernel)
-    ⟨transported sym95 (by decide +kernel) (by decide +kernel) win_216201000_9000021040008,
+    ⟨transportedSparse sym95 (by decide +kernel) (by decide +kernel) win_216201000_9000021040008,
      True.intro⟩
 
 public theorem win_201029_4004004210 : Winning 28 0x201029 0x4004004210 :=
@@ -250,8 +250,8 @@ public theorem win_201029_1000600040004 : Winning 28 0x201029 0x1000600040004 :=
     [(0xfffafff0ffdbec02, .force 6 9 (.fork 4 7 8)),
     (0x3d0, .force 15 10 (.force 14 13 (.force 26 38 (.force 31 16 (.fork 63 42 47)))))]
     [32, 35] (by decide +kernel)
-    ⟨transported sym95 (by decide +kernel) (by decide +kernel) win_216201000_2202020000020002,
-     transported sym95 (by decide +kernel) (by decide +kernel) win_216201000_2022020000020002,
+    ⟨transportedSparse sym95 (by decide +kernel) (by decide +kernel) win_216201000_2202020000020002,
+     transportedSparse sym95 (by decide +kernel) (by decide +kernel) win_216201000_2022020000020002,
      True.intro⟩
 
 public theorem win_201029_4004004000012 : Winning 28 0x201029 0x4004004000012 :=
@@ -274,8 +274,8 @@ public theorem win_201029_5000200040004 : Winning 28 0x201029 0x5000200040004 :=
     [(0xfff0fff9ffdbec02, .force 6 9 (.fork 4 7 8)),
     (0x3d0, .force 42 63 (.force 38 46 (.fork 51 17 25)))]
     [49, 51] (by decide +kernel)
-    ⟨moveForcesPacked 51 17 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym48 (by decide +kernel) (by decide +kernel) win_2084600011_1b890000),
-     transported sym15 (by decide +kernel) (by decide +kernel) win_200408049_b000400020002,
+    ⟨moveForcesPacked 51 17 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transportedSparse sym48 (by decide +kernel) (by decide +kernel) win_2084600011_1b890000),
+     transportedSparse sym15 (by decide +kernel) (by decide +kernel) win_200408049_b000400020002,
      True.intro⟩
 
 public theorem win_201029_800000800a010 : Winning 28 0x201029 0x800000800a010 :=
@@ -365,8 +365,8 @@ public theorem win_201029_800080080000a000 : Winning 28 0x201029 0x800080080000a
     [(0x7fff77777fdf4c06, .force 6 9 (.fork 4 7 8)),
     (0x3d0, .force 2 1 (.force 16 26 (.force 48 32 (.force 18 33 (.force 34 50 (.fork 17 19 51))))))]
     [39, 43] (by decide +kernel)
-    ⟨transported sym79 (by decide +kernel) (by decide +kernel) win_2089201_8000b00000808,
-     transported sym79 (by decide +kernel) (by decide +kernel) win_2089201_8000d00000808,
+    ⟨transportedSparse sym79 (by decide +kernel) (by decide +kernel) win_2089201_8000b00000808,
+     transportedSparse sym79 (by decide +kernel) (by decide +kernel) win_2089201_8000d00000808,
      True.intro⟩
 
 public theorem win_201049_500222 : Winning 28 0x201049 0x500222 :=
@@ -385,10 +385,10 @@ public theorem win_201049_4000104210 : Winning 28 0x201049 0x4000104210 :=
     (0x21002000000420, .force 1 2 (.force 41 61 (.force 11 7 (.force 26 56 (.force 31 16 (.fork 63 42 47)))))),
     (0x8000c40591010000, .force 1 2 (.force 5 10 (.force 11 7 (.force 41 61 (.force 26 56 (.fork 37 48 53))))))]
     [26, 36, 50, 52] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_209049_4004104210,
-     transported sym0 (by decide +kernel) (by decide +kernel) win_209049_5000104210,
-     transported sym0 (by decide +kernel) (by decide +kernel) win_209049_4004000104210,
-     transported sym0 (by decide +kernel) (by decide +kernel) win_209049_10004000104210,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_209049_4004104210,
+     transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_209049_5000104210,
+     transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_209049_4004000104210,
+     transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_209049_10004000104210,
      True.intro⟩
 
 public theorem win_201049_7000008200 : Winning 28 0x201049 0x7000008200 :=
@@ -398,8 +398,8 @@ public theorem win_201049_7000008200 : Winning 28 0x201049 0x7000008200 :=
     (0x800000008001b0, .force 1 2 (.force 42 63 (.force 41 61 (.force 40 43 (.fork 60 20 22))))),
     (0x80000c0000000000, .force 1 2 (.force 4 8 (.force 7 5 (.force 23 55 (.force 22 20 (.fork 41 60 61))))))]
     [26, 48] (by decide +kernel)
-    ⟨transported sym79 (by decide +kernel) (by decide +kernel) win_202009021_222000400408,
-     transported sym79 (by decide +kernel) (by decide +kernel) win_202009021_1000222000000408,
+    ⟨transportedSparse sym79 (by decide +kernel) (by decide +kernel) win_202009021_222000400408,
+     transportedSparse sym79 (by decide +kernel) (by decide +kernel) win_202009021_1000222000000408,
      True.intro⟩
 
 public theorem win_201049_d000008200 : Winning 28 0x201049 0xd000008200 :=
@@ -407,8 +407,8 @@ public theorem win_201049_d000008200 : Winning 28 0x201049 0xd000008200 :=
     [(0xffd7ff0ff7df6c06, .force 5 53 (.fork 4 7 8)),
     (0x200000000001b0, .force 1 2 (.force 41 61 (.force 42 63 (.force 60 22 (.fork 40 20 43)))))]
     [27, 51] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_2000201049_d008008200,
-     transported sym0 (by decide +kernel) (by decide +kernel) win_2000201049_800d000008200,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_2000201049_d008008200,
+     transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_2000201049_800d000008200,
      True.intro⟩
 
 public theorem win_201049_1000004000000700 : Winning 28 0x201049 0x1000004000000700 :=
@@ -461,9 +461,9 @@ public theorem win_201049_4000044000000210 : Winning 28 0x201049 0x4000044000000
     (0x5802b000d0000, .force 17 51 (.force 29 25 (.force 63 46 (.force 23 43 (.force 1 2 (.force 22 20 (.fork 41 60 61))))))),
     (0x8000000400000, .force 2 1 (.force 18 50 (.force 48 33 (.force 16 32 (.force 26 31 (.force 10 14 (.fork 15 5 37)))))))]
     [1, 2, 17] (by decide +kernel)
-    ⟨transported sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000000484,
-     transported sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000000482,
-     transported sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000040480,
+    ⟨transportedSparse sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000000484,
+     transportedSparse sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000000482,
+     transportedSparse sym15 (by decide +kernel) (by decide +kernel) win_200408029_2000022000040480,
      True.intro⟩
 
 public theorem win_201049_8000004000008210 : Winning 28 0x201049 0x8000004000008210 :=
@@ -472,7 +472,7 @@ public theorem win_201049_8000004000008210 : Winning 28 0x201049 0x8000004000008
     (0xfff68bf6e8e6da0, .force 1 2 (.force 41 61 (.force 60 22 (.force 20 40 (.fork 28 24 44))))),
     (0x7000170011500000, .force 2 1 (.force 48 32 (.force 18 33 (.force 17 19 (.fork 34 50 51)))))]
     [31] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_211049_8000004080008210,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_211049_8000004080008210,
      True.intro⟩
 
 public theorem win_201049_c000004000000210 : Winning 28 0x201049 0xc000004000000210 :=
@@ -490,8 +490,8 @@ public theorem win_201083_10022000400008 : Winning 28 0x201083 0x10022000400008 
     (0x110, .force 63 42 (.force 62 61 (.force 46 29 (.force 30 14 (.force 45 15 (.fork 44 28 47)))))),
     (0xefafdd9dff9f0000, .force 4 8 (.force 5 6 (.force 15 10 (.fork 13 9 14))))]
     [33, 45] (by decide +kernel)
-    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_206200021_1002000048088,
-     transported sym176 (by decide +kernel) (by decide +kernel) win_206200021_1002000048808,
+    ⟨transportedSparse sym176 (by decide +kernel) (by decide +kernel) win_206200021_1002000048088,
+     transportedSparse sym176 (by decide +kernel) (by decide +kernel) win_206200021_1002000048808,
      True.intro⟩
 
 public theorem win_201089_24002008200 : Winning 28 0x201089 0x24002008200 :=
@@ -503,11 +503,11 @@ public theorem win_201089_24002008200 : Winning 28 0x201089 0x24002008200 :=
     (0x2000000000, .force 2 1 (.force 4 8 (.force 42 63 (.force 22 62 (.force 20 23 (.force 36 52 (.force 48 24 (.force 32 16 (.fork 40 44 60))))))))),
     (0x8000000000000000, .force 1 2 (.force 4 8 (.force 5 6 (.force 53 37 (.force 49 61 (.force 33 17 (.force 48 18 (.force 36 24 (.force 52 20 (.force 54 55 (.fork 60 51 56)))))))))))]
     [5, 22, 35, 42, 44] (by decide +kernel)
-    ⟨moveForcesPacked 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym82 (by decide +kernel) (by decide +kernel) win_10c640008_8001000042090001),
-     transported sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8001000002018001,
-     transported sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8401000002010001,
-     moveForcesPacked 8 4 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym82 (by decide +kernel) (by decide +kernel) win_10c700008_9001000002810001),
-     transported sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8021000002010001,
+    ⟨moveForcesPacked 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transportedSparse sym82 (by decide +kernel) (by decide +kernel) win_10c640008_8001000042090001),
+     transportedSparse sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8001000002018001,
+     transportedSparse sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8401000002010001,
+     moveForcesPacked 8 4 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transportedSparse sym82 (by decide +kernel) (by decide +kernel) win_10c700008_9001000002810001),
+     transportedSparse sym82 (by decide +kernel) (by decide +kernel) win_10c600008_8021000002010001,
      True.intro⟩
 
 public theorem win_201089_24802008000 : Winning 28 0x201089 0x24802008000 :=
@@ -516,7 +516,7 @@ public theorem win_201089_24802008000 : Winning 28 0x201089 0x24802008000 :=
     (0x800000000000170, .force 42 63 (.force 2 1 (.force 22 62 (.force 60 28 (.fork 20 23 40))))),
     (0x200040000000000, .force 9 6 (.force 8 4 (.force 60 28 (.force 40 20 (.force 36 32 (.fork 24 48 56))))))]
     [9] (by decide +kernel)
-    ⟨transported sym66 (by decide +kernel) (by decide +kernel) win_10040c009_842000201020,
+    ⟨transportedSparse sym66 (by decide +kernel) (by decide +kernel) win_10040c009_842000201020,
      True.intro⟩
 
 public theorem win_201089_124002008000 : Winning 28 0x201089 0x124002008000 :=
@@ -525,7 +525,7 @@ public theorem win_201089_124002008000 : Winning 28 0x201089 0x124002008000 :=
     (0x800040000000170, .force 2 1 (.force 51 19 (.force 34 17 (.force 33 32 (.fork 18 48 50))))),
     (0x200000000000000, .force 9 6 (.force 2 1 (.force 51 19 (.force 34 17 (.force 33 32 (.fork 18 48 50))))))]
     [9] (by decide +kernel)
-    ⟨transported sym15 (by decide +kernel) (by decide +kernel) win_100408019_842004001400,
+    ⟨transportedSparse sym15 (by decide +kernel) (by decide +kernel) win_100408019_842004001400,
      True.intro⟩
 
 public theorem win_201089_1001001100010 : Winning 28 0x201089 0x1001001100010 :=
@@ -534,8 +534,8 @@ public theorem win_201089_1001001100010 : Winning 28 0x201089 0x1001001100010 :=
     (0x20000000008c20, .force 1 2 (.force 41 61 (.fork 22 37 60))),
     (0x2000400000, .force 6 9 (.force 15 11 (.force 10 5 (.fork 2 1 14))))]
     [16, 28] (by decide +kernel)
-    ⟨transported sym16 (by decide +kernel) (by decide +kernel) win_202640001_2002000022022,
-     transported sym16 (by decide +kernel) (by decide +kernel) win_202640001_2002000022202,
+    ⟨transportedSparse sym16 (by decide +kernel) (by decide +kernel) win_202640001_2002000022022,
+     transportedSparse sym16 (by decide +kernel) (by decide +kernel) win_202640001_2002000022202,
      True.intro⟩
 
 public theorem win_201089_1001001110000 : Winning 28 0x201089 0x1001001110000 :=
@@ -543,7 +543,7 @@ public theorem win_201089_1001001110000 : Winning 28 0x201089 0x1001001110000 :=
     [(0xfefefeefeeceec06, .force 4 8 (.fork 6 5 9)),
     (0x100010000000360, .force 1 2 (.force 41 61 (.fork 60 22 44)))]
     [4] (by decide +kernel)
-    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_283009_1000200070002,
+    ⟨transportedSparse sym64 (by decide +kernel) (by decide +kernel) win_283009_1000200070002,
      True.intro⟩
 
 public theorem win_201089_1001011100000 : Winning 28 0x201089 0x1001011100000 :=
@@ -551,7 +551,7 @@ public theorem win_201089_1001011100000 : Winning 28 0x201089 0x1001011100000 :=
     [(0xfefefeefeeceec06, .force 4 8 (.fork 6 5 9)),
     (0x100010000000360, .force 15 11 (.force 63 42 (.fork 31 26 47)))]
     [4] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_211089_1001011100010,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_211089_1001011100010,
      True.intro⟩
 
 public theorem win_201089_1000000040408020 : Winning 28 0x201089 0x1000000040408020 :=
@@ -561,8 +561,8 @@ public theorem win_201089_1000000040408020 : Winning 28 0x201089 0x1000000040408
     (0x40000000000, .force 4 8 (.force 38 55 (.force 25 51 (.force 29 17 (.force 61 13 (.fork 1 2 41)))))),
     (0x8000000000000000, .force 1 2 (.force 61 41 (.force 29 13 (.force 25 17 (.force 6 9 (.force 4 8 (.fork 38 51 55)))))))]
     [18, 26] (by decide +kernel)
-    ⟨transported sym2 (by decide +kernel) (by decide +kernel) win_202009801_1000044040208,
-     transported sym2 (by decide +kernel) (by decide +kernel) win_202009801_1000004440208,
+    ⟨transportedSparse sym2 (by decide +kernel) (by decide +kernel) win_202009801_1000044040208,
+     transportedSparse sym2 (by decide +kernel) (by decide +kernel) win_202009801_1000004440208,
      True.intro⟩
 
 end TicTacToe.Qubic

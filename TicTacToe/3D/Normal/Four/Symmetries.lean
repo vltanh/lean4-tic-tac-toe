@@ -1,6 +1,6 @@
 module
 
-public import TicTacToe.«3D».Normal.Four.Rules
+public import TicTacToe.«3D».Normal.Four.SparseTransport
 
 @[expose] public section
 

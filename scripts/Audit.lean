@@ -116,6 +116,7 @@ import all TicTacToe.«3D».Normal.Four.Rules
 import all TicTacToe.«3D».Normal.Four.Geometry
 import all TicTacToe.«3D».Normal.Four.PackedChecks
 import all TicTacToe.«3D».Normal.Four.PackedLanes
+import all TicTacToe.«3D».Normal.Four.SparseTransport
 import all TicTacToe.«3D».Normal.Four.Strategy
 import all TicTacToe.«3D».Normal.Four.Symmetries
 import all TicTacToe.«3D».Normal.Six.Certificate.Board

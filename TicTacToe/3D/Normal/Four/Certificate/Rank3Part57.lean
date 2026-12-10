@@ -455,8 +455,8 @@ public theorem win_200003_40000040400000 : Winning 30 0x200003 0x40000040400000 
     (0x2000008000, .force 16 31 (.force 3 2 (.force 61 41 (.force 48 32 (.force 33 18 (.force 49 17 (.force 53 57 (.fork 63 42 58)))))))),
     (0x8000800080010000, .force 41 61 (.force 11 56 (.force 3 2 (.force 15 7 (.force 5 10 (.fork 37 48 53))))))]
     [6, 38] (by decide +kernel)
-    ⟨transported sym80 (by decide +kernel) (by decide +kernel) win_228001_100010005000,
-     transported sym80 (by decide +kernel) (by decide +kernel) win_228001_1000100000005000,
+    ⟨transportedSparse sym80 (by decide +kernel) (by decide +kernel) win_228001_100010005000,
+     transportedSparse sym80 (by decide +kernel) (by decide +kernel) win_228001_1000100000005000,
      True.intro⟩
 
 public theorem win_200003_40000080000004 : Winning 30 0x200003 0x40000080000004 :=

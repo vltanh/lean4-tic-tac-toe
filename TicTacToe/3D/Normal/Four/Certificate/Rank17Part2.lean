@@ -14,7 +14,7 @@ public theorem win_389aa401258210_8081011b089010e9 : Winning 16 0x389aa401258210
     (0x20000000, .force 46 45 (.fork 57 25 54)),
     (0x80000000, .force 19 17 (.fork 45 30 46))]
     [46] (by decide +kernel)
-    ⟨transported sym177 (by decide +kernel) (by decide +kernel) win_9015218386500b_104825e14790014,
+    ⟨transportedSparse sym177 (by decide +kernel) (by decide +kernel) win_9015218386500b_104825e14790014,
      True.intro⟩
 
 public theorem win_389aa401258210_8081411b088010e9 : Winning 16 0x389aa401258210 0x8081411b088010e9 :=
@@ -25,7 +25,7 @@ public theorem win_389aa401258210_8081411b088010e9 : Winning 16 0x389aa401258210
     (0x80000000, .force 19 17 (.force 57 25 (.fork 61 1 49))),
     (0x1000000000000000, .force 20 28 (.fork 17 19 25))]
     [20] (by decide +kernel)
-    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_389aa421258210_8081411b089010e9,
+    ⟨transportedSparse sym0 (by decide +kernel) (by decide +kernel) win_389aa421258210_8081411b089010e9,
      True.intro⟩
 
 public theorem win_52984607209009_170d07b108000102 : Winning 16 0x52984607209009 0x170d07b108000102 :=
@@ -55,8 +55,8 @@ public theorem win_52c31804649009_1b0d246740000014 : Winning 16 0x52c31804649009
     [(0x60a01880199b6ee2, .fork 63 29 31),
     (0x80000000a0000000, .force 55 53 (.force 7 11 (.fork 39 23 43)))]
     [8, 25] (by decide +kernel)
-    ⟨transported sym39 (by decide +kernel) (by decide +kernel) win_59c68044a02419_84200068b048d0e4,
-     transported sym39 (by decide +kernel) (by decide +kernel) win_59c68044a02419_84200068b240d0e4,
+    ⟨transportedSparse sym39 (by decide +kernel) (by decide +kernel) win_59c68044a02419_84200068b048d0e4,
+     transportedSparse sym39 (by decide +kernel) (by decide +kernel) win_59c68044a02419_84200068b240d0e4,
      True.intro⟩
 
 end TicTacToe.Qubic

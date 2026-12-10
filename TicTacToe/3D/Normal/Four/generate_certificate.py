@@ -74,7 +74,7 @@ def write_symmetries(symmetries):
     }
     text = [f"""module
 
-public import {MODULE}.Rules
+public import {MODULE}.SparseTransport
 
 @[expose] public section
 
@@ -155,7 +155,7 @@ def emit_row(row, symmetries, sym_index):
                 continue
             (child_a, child_b), direct = target
             back = compose(undo, inverse(symmetries[direct]))
-            bridge = (f"transported sym{sym_index[back]} {checked} {checked} "
+            bridge = (f"transportedSparse sym{sym_index[back]} {checked} {checked} "
                       f"{win_name(child_a, child_b)}")
             for advance, reply in reversed(actions):
                 bridge = f"moveForcesPacked {advance} {reply} {' '.join([checked] * 4)} ({bridge})"
