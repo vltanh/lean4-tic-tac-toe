@@ -24,9 +24,19 @@ early-block roots remain outside this theorem. Together with the separate
 [forced blocks at 121](forced_fifth121/README.md) and
 [122 and 123](forced_fifth_neighbors/README.md), plus the
 [face-diagonal blocks at 30, 60 and 90](forced_fifth_face/README.md),
-**twelve of the 32** main early-four roots are now complete; 20 still need
-full continuations.
+and the new [blocks at 6 and 26](strategy_extensions/threat_closure_h6.md),
+**fourteen of the 32** main early-four roots are now complete; 18 still need
+full continuations. This count concerns one branch of one opening class.
 [Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
+
+The new roots at 6 and 26 close by **O10**. A move-order identity merges
+early and late interceptions of 124, leaving just **two canonical
+113-position families**, with 81 slice allocations. Their fresh local
+games and matchings provide every direct O7 defense; all other positions
+enter the completed clean post-block controller. The additional input is
+only **2,681 bytes**. Independent replay checks all 25,990 ordered setup
+histories, 452 distinct direct positions, 12,656 clean source bindings,
+and actual source routes including forced blocks and ordinary O wins.
 
 A [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 reuses the normal source after one or two early blocks. Its regular counter
@@ -57,6 +67,14 @@ of `{3,123}`. The O marks block every line in the plane containing these
 four X marks, so no X6 choice creates a four. All 52,900 sixth-move branches
 then reach an O win or permanent defense by O7. The two exceptional covers
 occupy only 270 bytes. Earlier opening reachability remains unproved.
+
+An [earlier plane-center reply](strategy_extensions/global_quiet_double_four.md)
+closes **eight four-round predecessors** of that family, including every
+interception of the missing inner move 33 or 91. Its counter forces one X
+reply; preplaying a threatened plane's center then leaves two small O7
+families. The new 2,823-byte input contains 42 allocations, with local
+games of at most 13 cells. The complete independent gate checks all 936
+fifth-move branches, 912 actual counter wins, and 904 later handoffs.
 
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
@@ -91,9 +109,9 @@ needed. The other 400 second-star positions remain outside this argument.
 These X31 extensions provide smaller replay arguments for subsets of the
 later family. The independently completed
 [clean post-block controller](clean_forced_companions/README.md) covers
-all endpoint and later-block cases at that cut. For the 20 main compatible
-early roots, reaching its cut still requires defenses when X intercepts
-0 or 124 during the two setup rounds.
+all endpoint and later-block cases at that cut. For the remaining 18 main
+compatible early roots, reaching its cut still requires defenses when X
+intercepts 0 or 124 during the two setup rounds.
 
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply
