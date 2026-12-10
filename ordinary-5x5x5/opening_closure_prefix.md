@@ -382,3 +382,25 @@ a stronger permanent defense.
 The checker ends at these explicit prefix domains. It does not read
 the normal-family support tables or make a claim about their coverage;
 new permanent families can be composed with this reduction separately.
+
+### Complete both-corner fifth-move branch
+
+The [both-corner controller](corner_prefix/README.md) now supplies complete
+ordinary continuations for every root
+
+```
+X5 = {0,1,120,124,t},   O4 = {4,33,62,91},
+```
+
+where t ranges over all 117 remaining cells. A free alternate body diagonal
+always exists. The checked coordinate normalization, every setup
+interception, and both possible forced-block orders lead to an actual O win
+or permanent defense by O10. Its complete source replay includes the
+normal-corner theorem and the additional early-interception and later-block
+families; no source obligation remains within these 117 roots.
+
+This closes the quiet main subfamily in which X already owns both 0 and124.
+The other quiet subfamilies and earlier output families retain their stated
+obligations. The broader [normal-corner continuation](alternate_corner_normal/README.md)
+also supplies a complete late theorem with fixed X marks {19,100,120};
+it requires its own earlier routing argument.
