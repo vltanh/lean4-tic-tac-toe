@@ -341,6 +341,23 @@ Thus an arbitrary legal O5 leaves X6 unable to make a four. These 64
 roots require a different attack or defense because every body diagonal
 is already blocked by X; safe tempo is not itself a permanent defense.
 
+### A uniform counter setup for every quiet root
+
+The [screened fork theorem](strategy_extensions/opening_transversal_screened.md)
+now supplies one geometric setup for all `273,819−32 = 273,787` quiet
+positions, including the 64 transversals. O chooses two X-free lines
+through a mixed inner-cube point and the old O marks 33 and 91. Their
+support can also avoid X's only possible triple line. If necessary, O
+blocks that line once; the next setup move then creates a counter pair.
+
+A separated-star argument bounds the dangerous endpoint choices by two.
+O can therefore choose the counter so both virtual endpoint assignments
+have no current X four and no next-move double-four. The actual counter
+is established by O7. No enumeration of the arbitrary three-mark set T
+is used in the argument. Complete Maker–Breaker defenses for the returned
+virtual states remain necessary; the checker explicitly stops at those
+source obligations and makes no empty-board claim.
+
 ## 5. Transporting a different unused diagonal
 
 The existing coordinate permutations

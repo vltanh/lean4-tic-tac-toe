@@ -29,6 +29,8 @@ CHECKS = (
     "threat_closure_corners.py",
     "threat_closure_replay.py",
     "threat_closure_quiet_setup.py",
+    "opening_transversal_forks.py",
+    "opening_transversal_screened.py",
     "threat_closure_x0.py",
     "threat_closure_x124.py",
     "threat_closure_h6.py",

@@ -136,6 +136,19 @@ remaining obligations are explicit: 259,746 quiet early interceptions,
 16 early nonstar fours, and 762 delayed interceptions. These are open
 positions of this adapter, not evidence that X can force a win.
 
+A different [uniform counter construction](strategy_extensions/opening_transversal_screened.md)
+applies to **all 273,787 quiet main fifth-move positions**, including the
+64 body-diagonal transversals. Six pairs of lines through the existing
+inner O marks have disjoint seven-cell supports. At least two usable pairs
+avoid both X and its sole possible triple line. A separated-star argument
+then shows that at most two candidate endpoints are dangerous. Choosing
+the counter accordingly makes both virtual completions free of current
+fours and next-move double-fours. One exterior forced block can delay the
+setup only until O7. This replaces an opening-history search with small
+incidence checks, but **the virtual completions still need permanent
+Maker–Breaker defenses**. The first selector's explicit losing completion
+is retained as a regression; the stronger selector repairs it.
+
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
 Only 38 allocations in 2,093 bytes are needed. Moving the handoff back one
