@@ -42,6 +42,13 @@ contains only literal targets; all local games, line coverage, 56 actual
 handoffs, and 6,216 next-move responses are checked independently. The
 246,849 quiet roots of that family remain separate.
 
+A [pair-extension argument](strategy_extensions/global_quiet_double.md) moves
+six of those uniform covers back to O6. Adding the two remaining cells of
+the distinguished line as a disjoint response pair proves **72 permanent
+six-round defenses**, covering every next X move and **7,938 distinct quiet
+X7 positions**. The proof reuses the literal covers and adds no support
+archive. It does not yet close all quiet double-interception roots.
+
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply
 is pending. Applied to the completed universal normal family, 64 symmetry

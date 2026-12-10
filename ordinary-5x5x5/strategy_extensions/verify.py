@@ -31,6 +31,7 @@ CHECKS = (
     "opening_transport.py",
     "opening_transport_forced.py",
     "opening_transport_double.py",
+    "global_quiet_double.py",
     "planar_buffer.py",
     "global_response_cubic.py",
     "global_response_ports.py",
