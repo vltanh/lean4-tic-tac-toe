@@ -15,7 +15,7 @@ GROUP_SIZE = 24
 GROUPS_PER_MODULE = 8
 ROWS_PER_BLOCK = 8
 STOCK_BLOCK_SIZE = 12
-OPENING_REPLIES = {0: 14, 1: 3, 4: 14}
+OPENING_REPRESENTATIVES = (0, 1, 4)
 NUMERAL_MODULE = 'TicTacToe.«3D».Misere.Three.PackedNumeral'
 REPLAY_PREFIX = 'TicTacToe.«3D».Misere.Three.'
 DEPENDENCY_TABLE_MODULE = REPLAY_PREFIX + 'DependencyTable'
@@ -382,17 +382,17 @@ def emit_solution(output, openings, graph, groups, by_position, offset):
             f'  have rest : Certified opening{p}.child :=',
             f'    (group{index}.result valid{index} ⟨{row}, by decide +kernel⟩).certifyAt (by decide +kernel)',
             f'  exact refute_opening (p := {p}) (r := opening{p}) (by decide +kernel) rest']
-    if {p for p, *_ in openings} == OPENING_REPLIES.keys():
+    for p, q, *_ in openings:
+        lines += [f'public theorem opening{p}Loses : Outcome true empty (singleton {p}) :=',
+            f'  Outcome.win {q} ⟨id, fun occupied => occupied.elim (by decide) id⟩',
+            f'    (singleton_safe {q}) reply{p}']
+    if {p for p, *_ in openings} == set(OPENING_REPRESENTATIVES):
+        results = 'opening0Loses opening1Loses opening4Loses'
         lines += ['public theorem uniqueWinningOpening : ∀ p : Cell, winsOpening p ↔ p = 13 :=',
-            '  uniqueness_of_three reply0 reply1 reply4',
+            f'  uniqueness_of_representatives {results}',
             'public theorem noncentralOpeningLoses (p : Cell) (h : p ≠ 13) :',
             '    Outcome true empty (singleton p) :=',
-            '  noncentral_loses_of_three reply0 reply1 reply4 p h']
-    else:
-        for p, q, *_ in openings:
-            lines += [f'public theorem opening{p}Loses : Outcome true empty (singleton {p}) :=',
-                f'  Outcome.win {q} ⟨id, fun occupied => occupied.elim (by decide) id⟩',
-                f'    (singleton_safe {q}) reply{p}']
+            f'  noncentral_loses_of_representatives {results} p h']
     lines.append(f'end {output.name}')
     with (output / 'Solution.lean').open('x') as file:
         print('\n'.join(lines), file=file)
@@ -403,7 +403,7 @@ def main():
     parser.add_argument('graph', type=Path)
     parser.add_argument('roots', type=Path)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--opening', type=int, choices=OPENING_REPLIES,
+    parser.add_argument('--opening', type=int, choices=OPENING_REPRESENTATIVES,
         help='Build the replay for one representative opening.')
     parser.add_argument('--stock-plans', action='store_true',
         help='Emit explicit replies for fixed-reserve searches on wider positions.')
@@ -412,8 +412,9 @@ def main():
     if args.opening is not None:
         openings = [opening for opening in openings if opening[0] == args.opening]
     if (not openings or len(openings) != len({p for p, *_ in openings}) or
-            any(OPENING_REPLIES.get(p) != q for p, q, *_ in openings)):
-        parser.error('The roots must give a recorded reply for each selected opening.')
+            any(p not in OPENING_REPRESENTATIVES or not 0 <= q < 27 or q == p
+                for p, q, *_ in openings)):
+        parser.error('The roots must give a legal reply for each selected representative.')
     args.output.mkdir()
     with args.graph.open('rb') as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as data:
         graph = Graph(data)

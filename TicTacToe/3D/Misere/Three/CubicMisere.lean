@@ -652,40 +652,57 @@ private theorem orbits : ∀ p : Cell,
     representative p = 0 ∨ representative p = 1 ∨ representative p = 4 ∨
     p = 13 := by decide
 
-/-- The winning replies at the noncentral representatives give a win against every
-noncentral opening. -/
-theorem noncentral_loses_of_three
-    (corner : Outcome false (singleton 0) (singleton 14))
-    (edge : Outcome false (singleton 1) (singleton 3))
-    (face : Outcome false (singleton 4) (singleton 14)) :
+/-- Wins for the second player at the representatives transport to all noncentral openings. -/
+theorem noncentral_loses_of_representatives
+    (corner : Outcome true empty (singleton 0))
+    (edge : Outcome true empty (singleton 1))
+    (face : Outcome true empty (singleton 4)) :
     ∀ p : Cell, p ≠ 13 → Outcome true empty (singleton p) := by
   intro p offCenter
   have win : Outcome true empty (singleton (representative p)) := by
     rcases orbits p with h0 | h1 | h4 | hc
     · rw [h0]
-      exact reply_wins (by decide) (singleton_safe 14) corner
+      exact corner
     · rw [h1]
-      exact reply_wins (by decide) (singleton_safe 3) edge
+      exact edge
     · rw [h4]
-      exact reply_wins (by decide) (singleton_safe 14) face
+      exact face
     · exact (offCenter hc).elim
   have transported := moveOutcome p win
   change Outcome true empty (rename p (insert empty (representative p))) at transported
   rw [rename_insert, ← sym_first p, sym_invol] at transported
   exact transported
 
-theorem uniqueness_of_three
-    (corner : Outcome false (singleton 0) (singleton 14))
-    (edge : Outcome false (singleton 1) (singleton 3))
-    (face : Outcome false (singleton 4) (singleton 14)) :
+theorem uniqueness_of_representatives
+    (corner : Outcome true empty (singleton 0))
+    (edge : Outcome true empty (singleton 1))
+    (face : Outcome true empty (singleton 4)) :
     ∀ p : Cell, winsOpening p ↔ p = 13 := by
   intro p
   constructor
   · intro h
     apply Classical.byContradiction
     intro offCenter
-    exact incompatible (noncentral_loses_of_three corner edge face p offCenter) h
+    exact incompatible (noncentral_loses_of_representatives corner edge face p offCenter) h
   · rintro rfl
     exact centerWins
+
+theorem noncentral_loses_of_three
+    (corner : Outcome false (singleton 0) (singleton 14))
+    (edge : Outcome false (singleton 1) (singleton 3))
+    (face : Outcome false (singleton 4) (singleton 14)) :
+    ∀ p : Cell, p ≠ 13 → Outcome true empty (singleton p) :=
+  noncentral_loses_of_representatives (reply_wins (by decide) (singleton_safe 14) corner)
+    (reply_wins (by decide) (singleton_safe 3) edge)
+    (reply_wins (by decide) (singleton_safe 14) face)
+
+theorem uniqueness_of_three
+    (corner : Outcome false (singleton 0) (singleton 14))
+    (edge : Outcome false (singleton 1) (singleton 3))
+    (face : Outcome false (singleton 4) (singleton 14)) :
+    ∀ p : Cell, winsOpening p ↔ p = 13 :=
+  uniqueness_of_representatives (reply_wins (by decide) (singleton_safe 14) corner)
+    (reply_wins (by decide) (singleton_safe 3) edge)
+    (reply_wins (by decide) (singleton_safe 14) face)
 
 end CubicMisere

@@ -581,14 +581,24 @@ unsigned extract(Mask a, Mask b, Mask badA, Mask badB, bool w,
     return id;
 }
 int main(int argc, char **argv) {
-    if (argc != 3) {
-        std::cerr << "Usage: certificate_graph OPENING OUTPUT_PREFIX\n";
+    if (argc != 3 && argc != 4) {
+        std::cerr << "Usage: certificate_graph OPENING OUTPUT_PREFIX [EDGE_REPLY]\n";
         return 2;
     }
     const std::string_view selected = argv[1];
     if (selected != "all" && selected != "0" && selected != "1" && selected != "4") {
         std::cerr << "OPENING must be all, 0, 1, or 4.\n";
         return 2;
+    }
+    int edgeReply = 3;
+    if (argc == 4) {
+        const std::string_view reply = argv[3];
+        if ((selected != "all" && selected != "1") ||
+            (reply != "0" && reply != "3" && reply != "4")) {
+            std::cerr << "EDGE_REPLY must be 0, 3, or 4 for an edge replay.\n";
+            return 2;
+        }
+        edgeReply = reply[0] - '0';
     }
     const int requested = selected == "all" ? -1 : selected[0] - '0';
     const std::string prefix = argv[2];
@@ -599,7 +609,7 @@ int main(int argc, char **argv) {
         std::cerr << "Could not open the certificate output files.\n";
         return 1;
     }
-    for (auto [a, b] : std::array<std::pair<int, int>, 3>{{{4, 14}, {0, 14}, {1, 3}}}) {
+    for (auto [a, b] : std::array<std::pair<int, int>, 3>{{{4, 14}, {0, 14}, {1, edgeReply}}}) {
         if (requested >= 0 && a != requested)
             continue;
         Normalized n = reduce(1u << a, 1u << b, 0, 0);
