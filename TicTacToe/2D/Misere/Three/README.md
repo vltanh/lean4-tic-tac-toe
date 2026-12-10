@@ -24,4 +24,4 @@ The first player can draw by opening in a corner and following the finite reply 
 
 ## Related work
 
-Gardner discusses the center-and-reflection strategy for avoiding a loss in misère play. Golomb and Hales place the ordinary planar draw in the classification of hypercube games. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Golomb and Hales](https://library.slmath.org/books/Book42/files/golomb.pdf)
+Gardner discusses the center-and-reflection strategy for avoiding a loss in misère play, and Cohen analyzes optimal play in the same game. Golomb and Hales place the ordinary planar draw in the classification of hypercube games. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Cohen](https://doi.org/10.2307/2688661) · [Golomb and Hales](https://library.slmath.org/books/Book42/files/golomb.pdf)

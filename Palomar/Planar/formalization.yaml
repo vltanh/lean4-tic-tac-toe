@@ -26,6 +26,14 @@ sources:
   author_endorsement: not-contacted
   note: Gardner discusses the center-and-reflection strategy. The Lean proof uses an exact finite
     recurrence to classify all openings.
+- title: The Solution of a Simple Game
+  authors:
+  - Daniel I. A. Cohen
+  type: article
+  location: https://doi.org/10.2307/2688661
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Cohen analyzes optimal play in the planar misère game.
 - title: Hypercube Tic-Tac-Toe
   authors:
   - Solomon W. Golomb

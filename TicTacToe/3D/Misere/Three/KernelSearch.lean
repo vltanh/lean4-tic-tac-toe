@@ -120,4 +120,57 @@ theorem uniqueness_of_evaluations
     change Outcome (search 27 16 16384) _ _ at h
     rwa [face] at h
 
+/-- A sequence of legal, line-free moves from one position to another, with the mover listed first. -/
+def SafeHistory : Marks → Marks → List Cell → Marks → Marks → Prop
+  | a, b, [], u, v => a = u ∧ b = v
+  | a, b, p :: moves, u, v =>
+      free a b p ∧ ¬ hasLine (insert a p) ∧ SafeHistory b (insert a p) moves u v
+
+private def follow : Nat → Nat → List Cell → Option (Nat × Nat)
+  | a, b, [] => some (a, b)
+  | a, b, p :: moves =>
+      if safePlay a b p then follow b (addBit a p) moves else none
+
+private theorem follow_sound {a b u v : Nat} {moves : List Cell}
+    (h : follow a b moves = some (u, v)) : SafeHistory (marks a) (marks b) moves (marks u) (marks v) := by
+  induction moves generalizing a b with
+  | nil =>
+    simp only [follow, Option.some.injEq, Prod.mk.injEq] at h
+    rcases h with ⟨rfl, rfl⟩
+    exact ⟨rfl, rfl⟩
+  | cons p moves ih =>
+    simp only [follow] at h
+    split at h
+    · rename_i played
+      obtain ⟨vacant, safe⟩ := (can_play a b p).mp played
+      rw [read_add] at safe
+      exact ⟨vacant, safe, read_add a p ▸ ih h⟩
+    · cases h
+
+/-- After this center opening and sequence of antipodal replies, cell 2 is a winning reply to 21. -/
+theorem nonAntipodalReply :
+    ∃ a b : Marks,
+      SafeHistory empty empty [13, 0, 26, 1, 25, 3, 23, 4, 22, 10, 16, 11, 15, 14, 12, 18, 8, 21] a b ∧
+      (2 : Cell) ≠ flip 21 ∧ free a b 2 ∧ ¬ hasLine (insert a 2) ∧ Outcome false b (insert a 2) := by
+  let first := 0x6c1b100
+  let second := 0x244c1b
+  refine ⟨marks first, marks second, ?_, by decide +kernel, ?_, ?_, ?_⟩
+  · have checked :
+        follow 0 0 [13, 0, 26, 1, 25, 3, 23, 4, 22, 10, 16, 11, 15, 14, 12, 18, 8, 21] =
+          some (first, second) := by decide +kernel
+    have blank : marks 0 = empty := by funext p; simp [marks, empty]
+    simpa only [blank] using follow_sound checked
+  · exact ((can_play first second 2).mp (by decide +kernel)).1
+  · rw [← read_add]
+    exact ((can_play first second 2).mp (by decide +kernel)).2
+  · rw [← read_add]
+    apply Outcome.lose ⟨5, (available_iff second (addBit first 2) 5).mp (by decide +kernel)⟩
+    intro p vacant safe
+    rw [← read_add] at safe
+    have played := (can_play second (addBit first 2) p).mpr ⟨vacant, safe⟩
+    have exhausted : (List.finRange 27).all (fun p => !(safePlay second (addBit first 2) p)) = true :=
+      by decide +kernel
+    have forbidden := List.all_eq_true.mp exhausted p (List.mem_finRange p)
+    simp [played] at forbidden
+
 end CubicMisere

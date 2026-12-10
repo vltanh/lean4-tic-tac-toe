@@ -27,11 +27,20 @@ sources:
   relationship: formalizes
   author_endorsement: not-contacted
   note: Section 6 gives the center reflection strategy and asks about uniqueness.
+- title: Ticktacktoe Games
+  authors:
+  - Martin Gardner
+  type: book chapter
+  location: https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6
+  relationship: background
+  author_endorsement: not-contacted
+  note: Page 99 states that the center opening is unique and that subsequent winning replies must be antipodal.
 related_formalizations: []
 status:
-  scope: The line geometry, full-coloring obstruction and center win are unconditional. Uniqueness
-    in Lean assumes the closed Boolean search equalities for the indicated corner, edge midpoint
-    and face center replies. Independent C++ programs evaluate those positions.
+  scope: The line geometry, full-coloring obstruction, center win and a non-antipodal winning reply
+    are unconditional. Uniqueness in Lean assumes the closed Boolean search equalities for the
+    indicated corner, edge midpoint and face center replies. Independent C++ programs evaluate
+    those positions.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -89,6 +98,11 @@ alignment:
     module: TicTacToe.«3D».Misere.Three.CubicMisere
     status: proved
     note: The second player loses after a center opening.
+  - source: Case manuscript, The center opening
+    lean: CubicMisere.nonAntipodalReply
+    module: TicTacToe.«3D».Misere.Three.KernelSearch
+    status: proved
+    note: Cell 2 is a winning reply to cell 21 in the stated legal history.
   - source: Case manuscript, Noncentral openings
     lean: CubicMisere.uniqueness_of_evaluations
     module: TicTacToe.«3D».Misere.Three.KernelSearch

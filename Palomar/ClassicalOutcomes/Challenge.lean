@@ -116,6 +116,24 @@ theorem misere_square_draw (hn : 4 ≤ n) : Misere.Draw (@HasLine n 2) := by
 theorem ordinary_three_cube_win : Ordinary.Wins (@HasLine 3 3) 4 empty empty := by
   sorry
 
+namespace Ordinary
+
+/-- An opening completes a line or allows a forced win against every legal reply. -/
+def OpeningWins {α : Type u} (line : SixCube.Marks α → Prop) (p : α) : Prop :=
+  line (add empty p) ∨ ∃ k, (∃ q, free (add empty p) empty q) ∧
+    ∀ q, free (add empty p) empty q → ¬ line (add empty q) ∧
+      Wins line k (add empty p) (add empty q)
+
+end Ordinary
+
+theorem ordinary_three_cube_second_win (p : Cell 3 3) (noncentral : p ≠ fun _ => 1) :
+    Ordinary.Wins (@HasLine 3 3) 5 empty (add empty p) := by
+  sorry
+
+theorem ordinary_three_cube_opening (p : Cell 3 3) :
+    Ordinary.OpeningWins (@HasLine 3 3) p ↔ p = fun _ => 1 := by
+  sorry
+
 theorem ordinary_four_cube_win : Ordinary.Wins (@HasLine 4 3) 33 empty empty := by
   sorry
 

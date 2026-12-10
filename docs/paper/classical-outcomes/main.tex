@@ -40,7 +40,8 @@ the defender tries to deny every line.
 \begin{theorem}
 Ordinary tic-tac-toe is a draw on squares of side at least four and on
 cubes of side at least seven. The first player wins on the ordinary
-three-cube and four-cube.
+three-cube and four-cube. The center is the only winning opening on
+the three-cube. After any other opening the second player can win.
 \end{theorem}
 
 When a pairing covers every line, the defender answers an attack in a
@@ -58,7 +59,10 @@ move~\cite{cain}. On the three-cube, the certificate opens at the
 center. For each first reply, it gives a move that threatens an
 immediate win and a continuation through a fork if the opponent blocks
 that threat. Lean checks each legal reply against the full line
-geometry.
+geometry. If the first player opens elsewhere, the second player takes
+the center. After each pair of first-player marks, a forcing sequence
+or fork gives the second player a win within four further turns.
+Golomb and Hales describe the center reply in this case~\cite[\S9]{golomb}.
 
 In Qubic, the ordinary four-cube, the first player can win by opening
 in a corner, as in Patashnik's solution~\cite{patashnik}. The proof

@@ -22,6 +22,7 @@ The cell number for $(x,y,z)$ is $x+3y+9z$. Coordinate permutations and reversal
 | `CubicMisere.geometry` | The line list agrees with the coordinate midpoint test. |
 | `CubicMisere.noDraw` | Every two-coloring of the full cube has a monochromatic line. |
 | `CubicMisere.centerWins` | The second player loses when moving after the first player has taken the center. |
+| `CubicMisere.nonAntipodalReply` | Cell `2` is a winning reply to cell `21` in a position reached by antipodal play. |
 | `CubicMisere.uniqueness_of_evaluations` | The center is the only winning opening given the finite search values for the noncentral representatives. |
 
 Lean proves the reduction from the minimax values to uniqueness. The C++ replays check the values in the table. [Challenge](../../../../Palomar/CubicMisere/Challenge.lean) · [Solution](../../../../Palomar/CubicMisere/Solution.lean) · [Reflection and symmetry](CubicMisere.lean) · [Search specification](KernelSearch.lean) · [Comparator](../../../../Palomar/CubicMisere/comparator.json) · [Metadata](../../../../Palomar/CubicMisere/formalization.yaml)
@@ -59,4 +60,4 @@ The output contains Lean modules and a manifest of their dependencies. The modul
 
 ## Related work
 
-Golomb and Hales proved the center-and-reflection strategy for odd hypercubes where a draw is impossible. They asked whether the center is the only winning opening on this cube. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12)
+Golomb and Hales prove the center-and-reflection strategy for odd hypercubes where a draw is impossible and pose the opening uniqueness question for this cube. Gardner reports opening uniqueness and also claims that all subsequent winning replies are antipodal. The certified reply at cell `2` gives a counterexample to the latter claim. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Gardner, p. 99](https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6)

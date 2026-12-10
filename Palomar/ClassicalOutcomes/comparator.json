@@ -5,6 +5,8 @@
     "TicTacToe.ordinary_square_draw",
     "TicTacToe.misere_square_draw",
     "TicTacToe.ordinary_three_cube_win",
+    "TicTacToe.ordinary_three_cube_second_win",
+    "TicTacToe.ordinary_three_cube_opening",
     "TicTacToe.ordinary_four_cube_win",
     "TicTacToe.ordinary_cube_draw",
     "TicTacToe.large_cube_misere_draw",

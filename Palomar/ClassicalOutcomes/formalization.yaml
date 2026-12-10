@@ -36,7 +36,8 @@ sources:
   location: https://library.slmath.org/books/Book42/files/golomb.pdf
   relationship: adapts
   author_endorsement: not-contacted
-  note: Theorem 2 is the odd-side misère reflection strategy.
+  note: Theorem 2 gives the odd-side misère reflection strategy. Section 9 gives the ordinary
+    three-cube center reply to a noncentral opening.
 - title: Qubic proof certificate
   authors:
   - mjqxxxx
@@ -96,6 +97,16 @@ alignment:
     lean: TicTacToe.ordinary_three_cube_win
     module: TicTacToe.«3D».Normal.Three.Strategy
     status: proved
+  - source: "Golomb and Hales, §9(i)"
+    lean: TicTacToe.ordinary_three_cube_second_win
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+    note: The second player has a forced win after any noncentral opening.
+  - source: "Golomb and Hales, §9(i)"
+    lean: TicTacToe.ordinary_three_cube_opening
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+    note: A first move wins exactly when it takes the center.
   - source: "Cain, Raymond and Källersjö, Corollary 4.2 and §2.5"
     lean: TicTacToe.ordinary_cube_draw
     module: TicTacToe.Outcomes

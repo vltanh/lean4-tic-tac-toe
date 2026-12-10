@@ -6,6 +6,7 @@
     "CubicMisere.lineCount",
     "CubicMisere.noDraw",
     "CubicMisere.centerWins",
+    "CubicMisere.nonAntipodalReply",
     "CubicMisere.uniqueness_of_evaluations"
   ],
   "definition_names": [],
