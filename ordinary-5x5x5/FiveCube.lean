@@ -13,3 +13,4 @@ import FiveCube.SliceOpenings
 import FiveCube.CenterSliceSeven
 import FiveCube.PrefixCounter
 import FiveCube.SeparatedCarriers
+import FiveCube.LocalDefense
