@@ -7,6 +7,17 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [generalized normal controller](strategy_extensions/general_normal_prefix.md)
+now covers **7,673,829 nonwinning X6 positions** with only `{1,120}` fixed,
+against O5=`{0,33,62,91,124}`. Its bound is O9. This also closes **266,892
+fifth roots** where O5=124 is safe, while leaving the early X124 exception
+and 24 other forced fifth replies explicit. The finite gate checks all
+346,458 bindings after a first block and actual source exchanges, using
+three completed source theorems without adding another response archive.
+The new [Lean local-defense interface](FiveCube/LocalDefense.md) supplies
+the generic implication from a proved local book to ordinary nonloss;
+the concrete external sources are still separate formalization obligations.
+
 The [generalized inner-source proof](strategy_extensions/inner_counter_extension.md)
 removes a fixed-X-cell restriction from both counter orientations. Each
 now covers **7,160,235 nonwinning X7 positions**, through O8 or O9.

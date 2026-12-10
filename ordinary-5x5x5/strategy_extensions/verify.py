@@ -34,6 +34,7 @@ CHECKS = (
     # uniform endpoint family and both new one-block source families.
     "endpoint_third_bypass.py",
     "inner_counter_extension.py",
+    "general_normal_prefix.py",
     "../opening_closure_prefix.py",
     "forcing_clean.py",
     "forcing_anticipation.py",

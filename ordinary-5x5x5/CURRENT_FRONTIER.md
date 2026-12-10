@@ -11,6 +11,7 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Normal source with only two fixed X marks | The [generalized normal controller](strategy_extensions/general_normal_prefix.md) covers all 7,673,829 nonwinning X6 sets containing `{1,120}` against O5=`{0,33,62,91,124}`, by O9. It also closes 266,892 fifth roots where O5=124 is safe. All 3,066 current fours reset the live incidence to at most two; 346,458 subsequent bindings and the new finite interfaces are checked. The three completed source theorems remain explicit premises; no earlier opening count changes. |
 | Two inner X7 sources with only three fixed X marks | The [generalized inner sources](strategy_extensions/inner_counter_extension.md) each cover all 7,160,235 nonwinning positions: X7 contains `{1,u,120}`, O6=`{0,33,62,91,124}` plus the other cell of `{31,93}`. The bounds are O8 for u=93 and O9 for u=31. Reordering forced replies, deleting seven redundant pairs, and ten small fork allocations replace a new large response archive. These are source theorems; earlier opening coverage is unchanged. |
 | Five second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. This does not cover all 123 legal second-X moves. |
 | 283 specified third roots containing 1, with O2=`{33,62}` | The [combined third-position selector](strategy_extensions/opening_complete_union.md) checks all 33,677 legal X4 bindings. It preserves the concurrent 274-root inventory and adds nine complete entries using O3=4 or O3=0. The independent 267-root move-order selector overlaps it in 258 positions. Most reused entries are consequences of already completed source theorems. |
@@ -65,6 +66,11 @@ large archives. The new four-root package supplies its own complete player
 and freshly replays all of its new source certificates.
 
 ## Logical reductions and local tools
+
+The [Lean local-defense interface](FiveCube/LocalDefense.md) now proves that
+a Lean-proved local book excludes an ordinary X win at every finite horizon,
+including the mandatory-reply and full-board boundaries. Concrete external
+source archives and opening adapters still require their own Lean proofs.
 
 The [inner-source extension](strategy_extensions/inner_counter_extension.md)
 removes the requirement that X already owns cell 4. A threatened carrier
