@@ -1,0 +1,29 @@
+module
+
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part0
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part1
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part2
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part3
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part4
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part5
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part6
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part7
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part8
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part9
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part10
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part11
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part12
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part13
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part14
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part15
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part16
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part17
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part18
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part19
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part20
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part21
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part22
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part23
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part24
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part25
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank8Part26

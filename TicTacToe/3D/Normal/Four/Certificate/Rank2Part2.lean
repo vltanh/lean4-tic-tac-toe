@@ -1,0 +1,1584 @@
+module
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank3
+
+namespace TicTacToe.Qubic
+
+set_option maxRecDepth 12000
+set_option maxHeartbeats 0
+
+public theorem win_21_401000000 : Winning 31 0x21 0x401000000 :=
+  node 21 1 false
+    [(0x7bde7bdafade7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2010000080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10020080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000080100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1010000080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000080000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8010000080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10080080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000080400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000080000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10040080000000,
+     True.intro⟩
+
+public theorem win_21_800000002 : Winning 31 0x21 0x800000002 :=
+  node 21 2 false
+    [(0x7fde7bd6fbde7bdc, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8120000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8420000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8020004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40008020000,
+     True.intro⟩
+
+public theorem win_21_800000010 : Winning 31 0x21 0x800000010 :=
+  node 21 1 false
+    [(0x7fde7bd77bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
+    (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000008000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20008000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8100020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000008000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8400020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000024,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40008000020,
+     True.intro⟩
+
+public theorem win_21_800020000 : Winning 31 0x21 0x800020000 :=
+  node 21 1 false
+    [(0x7fde7bd6fbdc7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8110000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8410000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8010004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40008010000,
+     True.intro⟩
+
+public theorem win_21_800040000 : Winning 31 0x21 0x800040000 :=
+  node 21 1 false
+    [(0x7fde7bd6bb9a7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x140400000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40018000000,
+     True.intro⟩
+
+public theorem win_21_800100000 : Winning 31 0x21 0x800100000 :=
+  node 21 1 false
+    [(0x7fde7bd77bce7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
+    (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000008000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20008000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8100010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000008000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8400010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000014,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40008000010,
+     True.intro⟩
+
+public theorem win_21_800200000 : Winning 31 0x21 0x800200000 :=
+  node 3 1 false
+    [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0xfffffff7ffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800200400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800201000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800208000,
+     True.intro⟩
+
+public theorem win_21_801000000 : Winning 31 0x21 0x801000000 :=
+  node 21 1 false
+    [(0x7fde7bd6f0de7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x10a000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000008010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_28010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8010100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000008010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000008010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_88010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8010400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8010000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_48010000000,
+     True.intro⟩
+
+public theorem win_21_2000000002 : Winning 31 0x21 0x2000000002 :=
+  node 21 2 false
+    []
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_22008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20208,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_200000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_228,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_200000020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_38,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_21008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20108,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_128,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_100000020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_a8,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20088,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20808,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_828,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_800000020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_68,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40020008,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_8002000000402),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20048,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2c,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_24008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20408,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000000000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_428,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_400000020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000000028,
+     True.intro⟩
+
+public theorem win_21_2000020000 : Winning 31 0x21 0x2000020000 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_38,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_12008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10208,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_200000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_218,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_200000010008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_11008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10108,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000018,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_208021_2000500400),
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_118,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_100000010008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_98,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10088,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10808,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_818,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_800000010008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_58,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10048,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1c,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_14008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10408,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000000000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_418,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_400000010008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000000018,
+     True.intro⟩
+
+public theorem win_21_2000040000 : Winning 31 0x21 0x2000040000 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_30000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_12000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10002008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000208,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000020000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10200000000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_210000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_200010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10100008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10010008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_11000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10001008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000108,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10100000000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_110000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_100010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10800008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10080008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_90000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_18000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000088,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10008008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000808,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000080000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10800000000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_810000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_800010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10400008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10040008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_50000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_14000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000048,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000c,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10004008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000408,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000040000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4000010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4000000010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10400000000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_410000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_400010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40010000008,
+     True.intro⟩
+
+public theorem win_21_2000200000 : Winning 31 0x21 0x2000200000 :=
+  node 3 1 false
+    [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0xfffdffdffddf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2000002002800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200400,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_4000408200),
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000208000,
+     True.intro⟩
+
+public theorem win_21_4000000002 : Winning 31 0x21 0x4000000002 :=
+  node 21 2 false
+    [(0x7bde7b9efbde7bdc, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym112 (by decide +kernel) (by decide +kernel) win_20000b_2000000000028004),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000028000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_128000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000028000,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000028000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000028000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_428000,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_20004000000402),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000028000,
+     True.intro⟩
+
+public theorem win_21_4000000010 : Winning 31 0x21 0x4000000010 :=
+  node 21 1 false
+    [(0x7bde7b9e7bde7bce, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000008020,
+     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000008020,
+     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_408020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8024,
+     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     True.intro⟩
+
+public theorem win_21_4000020000 : Winning 31 0x21 0x4000020000 :=
+  node 3 1 false
+    [(0xffffffbffffd0080, .force 1 2 (.force 9 13 (.force 10 15 (.force 8 11 (.fork 12 4 6))))),
+    (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020004,
+     move_forces 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 12 6 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
+     move_forces 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 12 4 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000021000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000028000,
+     True.intro⟩
+
+public theorem win_21_4000040000 : Winning 31 0x21 0x4000040000 :=
+  node 21 1 false
+    [(0x7bde7b9efbda7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000010008000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010008000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10108000,
+     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_10c0002000000),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10008008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010008000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010008000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10408000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10008004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40010008000,
+     True.intro⟩
+
+public theorem win_21_4000100000 : Winning 31 0x21 0x4000100000 :=
+  node 21 1 false
+    [(0x7bde7b9efbce7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000000008010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000008010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_108010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000008010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000008010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000008010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_408010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8014,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000008010,
+     True.intro⟩
+
+public theorem win_21_4000200000 : Winning 31 0x21 0x4000200000 :=
+  node 3 1 false
+    [(0xff7fffbfffdf0080, .force 1 2 (.force 9 13 (.force 10 15 (.force 8 11 (.fork 12 4 6))))),
+    (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15, 55] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000200400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000201000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000208000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80004000200000,
+     True.intro⟩
+
+public theorem win_21_4001000000 : Winning 31 0x21 0x4001000000 :=
+  node 21 1 false
+    [(0x7bde7b9efade7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2008000010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8020010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1008000010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8008000010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8080010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8040010000000,
+     True.intro⟩
+
+public theorem win_21_8000000002 : Winning 31 0x21 0x8000000002 :=
+  node 21 2 false
+    [(0x7fde7b5f7bde7bdc, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
+    (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000000020800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000020800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_120800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000020800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20808,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_420800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20804,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000020800,
+     True.intro⟩
+
+public theorem win_21_8000000010 : Winning 31 0x21 0x8000000010 :=
+  node 21 1 false
+    [(0x7fde7b5f7bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
+    (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_100820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_828,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_400820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_824,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000000820,
+     True.intro⟩
+
+public theorem win_21_8000020000 : Winning 31 0x21 0x8000020000 :=
+  node 21 1 false
+    [(0x7fde7b5efbdc7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000000010800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000010800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_110800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000010800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10808,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_410800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10804,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000010800,
+     True.intro⟩
+
+public theorem win_21_8000040000 : Winning 31 0x21 0x8000040000 :=
+  node 21 1 false
+    [(0x7fde7b5ebb9a7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x140400000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000010000800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010000800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10100800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000010000800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000808,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010000800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10400800,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10000804,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40010000800,
+     True.intro⟩
+
+public theorem win_21_8000100000 : Winning 31 0x21 0x8000100000 :=
+  node 21 1 false
+    [(0x7fde7b5efbce7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_100810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_818,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_400810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_814,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000000810,
+     True.intro⟩
+
+public theorem win_21_8000200000 : Winning 31 0x21 0x8000200000 :=
+  node 12 1 false
+    [(0xff7fff7fff5f0804, .force 4 8 (.force 6 7 (.force 9 3 (.force 15 10 (.fork 13 1 14))))),
+    (0x804080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13))))),
+    (0x2000, .force 4 8 (.force 6 7 (.force 10 15 (.force 3 9 (.fork 2 1 14))))),
+    (0x80000000000000, .force 15 10 (.force 13 14 (.force 4 8 (.force 9 1 (.fork 6 3 7)))))]
+    [1, 3, 4, 6, 8, 9, 10, 15] (by decide +kernel)
+    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000201000,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200002,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200200,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200004,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200040,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000200400,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_200000208000,
+     True.intro⟩
+
+public theorem win_21_8001000000 : Winning 31 0x21 0x8001000000 :=
+  node 21 1 false
+    [(0x7fde7b4f7ade6bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
+    (0x1080001000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000810000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20810000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_810100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000810000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_810000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000810000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80810000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_810400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_810000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40810000000,
+     True.intro⟩
+
+public theorem win_21_40000000002 : Winning 31 0x21 0x40000000002 :=
+  node 21 2 false
+    []
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000020020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000002020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000022000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020200,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000020000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000002020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_a000000000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000200000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000002000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000220,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000200000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000020000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000100020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000030,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000001020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000010020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000021000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020100,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000010000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000001020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_9000000000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000100000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000001000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000120,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000100000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000800020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000000000a0,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000080020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020080,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000028000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000080000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000008020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000008000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000800000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000080000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000400020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000060,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000004020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000024,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000024000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000020400,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000040000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000004020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_c000000000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000400000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000004000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000420,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000400000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000040000000020,
+     True.intro⟩
+
+public theorem win_21_40000020000 : Winning 31 0x21 0x40000020000 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000030,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000020010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000002010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000012000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010200,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000020000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000002010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_a000000000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000200000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000002000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000210,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000200000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000020000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000100010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000001010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000011000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010100,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000010000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000001010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_9000000000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000100000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000001000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000110,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000100000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000010000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000800010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000090,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000080010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010080,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000018000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000080000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000008010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000008000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000800000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000080000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000400010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000050,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000004010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000014,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000014000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000010400,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000040000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000004010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_c000000000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000400000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000004000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000410,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000400000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000040000000010,
+     True.intro⟩
+
+public theorem win_21_40000040000 : Winning 31 0x21 0x40000040000 :=
+  node 12 1 false
+    [(0x4, .force 4 8 (.force 6 7 (.force 9 3 (.force 13 1 (.fork 15 10 14))))),
+    (0xfffffbfffffb4080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13))))),
+    (0x2800, .force 4 8 (.force 6 7 (.force 10 15 (.force 3 9 (.fork 2 1 14)))))]
+    [1, 3, 4, 6, 8, 9, 10, 15] (by decide +kernel)
+    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001001000,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000002,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000200,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000004,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000040,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001000400,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_40001008000,
+     True.intro⟩
+
+public theorem win_21_40000200000 : Winning 31 0x21 0x40000200000 :=
+  node 3 1 false
+    [(0xbffffbffff9f4080, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0x100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x4000000000402800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200004,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym71 (by decide +kernel) (by decide +kernel) win_1049_4002004200),
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000201000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000208000,
+     True.intro⟩
+
+public theorem win_21_80000000002 : Winning 31 0x21 0x80000000002 :=
+  node 21 2 false
+    [(0x7bde73df7bde7bdc, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000800000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_820000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000100020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000800000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000028,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000400020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000024,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_840000000020,
+     True.intro⟩
+
+public theorem win_21_80000000010 : Winning 31 0x21 0x80000000010 :=
+  node 21 1 false
+    [(0x7bde73df7bde7bce, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000800000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_820000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000120000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000800000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000020008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000420000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000020004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_840000020000,
+     True.intro⟩
+
+public theorem win_21_80000020000 : Winning 31 0x21 0x80000020000 :=
+  node 21 1 false
+    [(0x7fde73defb5c7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000800000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_820000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000100010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000800000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000018,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000400010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000014,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_840000000010,
+     True.intro⟩
+
+public theorem win_21_80000040000 : Winning 31 0x21 0x80000040000 :=
+  node 21 1 false
+    [(0x7fde73debb1a7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x140c00008, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2010800000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10820000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10800000100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1010800000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10800000000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8010800000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10880000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10800000400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10800000000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10840000000000,
+     True.intro⟩
+
+public theorem win_21_80000100000 : Winning 31 0x21 0x80000100000 :=
+  node 21 1 false
+    [(0x7fde73defb4e7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000800000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_820000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000110000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000800000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000010008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000410000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000010004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_840000010000,
+     True.intro⟩
+
+public theorem win_21_80000200000 : Winning 31 0x21 0x80000200000 :=
+  node 3 1 false
+    [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0xfffff7ffffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000200400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000201000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_80000208000,
+     True.intro⟩
+
+public theorem win_21_80001000000 : Winning 31 0x21 0x80001000000 :=
+  node 21 1 false
+    [(0x7fde73def05e7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x10a800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000800010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_820010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800010100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000800010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800010000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000800010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800010400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800010000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_840010000000,
+     True.intro⟩
+
+public theorem win_21_800000000002 : Winning 31 0x21 0x800000000002 :=
+  node 21 2 false
+    []
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80020020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80002020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000022000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020200,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80020000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000002020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000080000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_280000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80002000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000220,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_280000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_a0000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000100020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000030,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80001020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000010020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000021000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020100,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80010000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000001020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000080000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_180000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80001000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000120,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_180000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_90000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000800020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_800000000a0,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80080020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020080,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000028000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80080000020,
+     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym179 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000080000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80008000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000820,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_880000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000400020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000060,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80004020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000024,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000024000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020400,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80040000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000004020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000080000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_480000000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80004000020,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000420,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_480000020000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_c0000000020,
+     True.intro⟩
+
+public theorem win_21_800000020000 : Winning 31 0x21 0x800000020000 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000030,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80020010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80002010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000012000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010200,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80020000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000002010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000080000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_280000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80002000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000210,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_280000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_a0000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000100010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80001010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000011000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010100,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80010000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000001010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000080000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_180000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80001000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000110,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_180000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_90000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000800010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000090,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80080010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80008010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010080,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000018,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000018000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80080000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000008010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000080000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80008000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000810,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_880000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000400010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000050,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80004010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000014,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000014000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000010400,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80040000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000004010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_4000080000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_480000000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80004000010,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000410,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_480000010000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_c0000000010,
+     True.intro⟩
+
+public theorem win_21_800000040000 : Winning 31 0x21 0x800000040000 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80030000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80012000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000200,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10080020000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2080010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000080010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10280000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_82010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80210000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_280010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_a0010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80011000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010001000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000100,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10080010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1080010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000080010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10180000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_81010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80110000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_180010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_90010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010800000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010080000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80090000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80018000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000080,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010008000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10080080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8080010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000080010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10880000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_88010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80810000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_880010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80050000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80014000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000040,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010004000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010000400,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10080040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4080010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_4000080010000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10480000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_84010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80410000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_480010000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_c0010000000,
+     True.intro⟩
+
+public theorem win_21_800000200000 : Winning 31 0x21 0x800000200000 :=
+  node 3 1 false
+    [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0xffff7fffffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000200400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000201000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_800000208000,
+     True.intro⟩
+
+public theorem win_21_1000000000002 : Winning 31 0x21 0x1000000000002 :=
+  node 12 2 false
+    []
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000110,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000001010,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_8000000000284),
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000210,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000002010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000014,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000050,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000410,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000004010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000090,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000810,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000008010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000010010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000100010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000001000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000010000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000020010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000200010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000002000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000020000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000040010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000400010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000004000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000040000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000080010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000800010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000008000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000080000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000100000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1001000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1010000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1100000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000200000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1002000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1020000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1200000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000400000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1004000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1040000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1400000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000800000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1008000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1080000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1800000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_11000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_101000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_1001000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_3000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_21000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_201000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_2001000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_5000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_41000000000010,
+     move_forces 4 8 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_2b_401000000000014),
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_4001000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_9000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_81000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_801000000000010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_8001000000000010,
+     True.intro⟩
+
+public theorem win_21_1000000020000 : Winning 31 0x21 0x1000000020000 :=
+  node 3 1 false
+    [(0xfffefffffffd0080, .force 1 2 (.force 9 13 (.force 12 6 (.force 8 4 (.fork 10 11 15))))),
+    (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000020400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000021000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000028000,
+     True.intro⟩
+
+public theorem win_21_1000000040000 : Winning 31 0x21 0x1000000040000 :=
+  node 3 1 false
+    [(0x80, .force 1 2 (.force 9 13 (.force 12 6 (.force 8 4 (.fork 10 11 15))))),
+    (0x2004004100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
+    (0xfffeffdffbfb2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000040400,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000041000,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000048000,
+     True.intro⟩
+
+public theorem win_21_1000000200000 : Winning 31 0x21 0x1000000200000 :=
+  node 3 1 false
+    [(0x4080, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
+    (0xfffeffffffdf0100, .force 15 10 (.force 1 2 (.force 7 11 (.force 9 13 (.fork 6 4 12))))),
+    (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
+    [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
+    ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200002,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200004,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200010,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200040,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200200,
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200400,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_8000000408200),
+     transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000208000,
+     True.intro⟩
+
+public theorem win_21_2000000000002 : Winning 31 0x21 0x2000000000002 :=
+  node 21 2 false
+    [(0x7bdc7bdc7bdc7bdc, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
+    [10, 15, 16, 17, 26, 33, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000000060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000000060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_70,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000000060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_e0,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_68,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400060,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_64,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000000060,
+     True.intro⟩
+
+public theorem win_21_2000000000010 : Winning 31 0x21 0x2000000000010 :=
+  node 21 1 false
+    [(0x7bdc7bde7bde7bce, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_120040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20048,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000020040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_420040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20044,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000020040,
+     True.intro⟩
+
+public theorem win_21_2000000020000 : Winning 31 0x21 0x2000000020000 :=
+  node 21 1 false
+    [(0x5ddc7bdcfbdc7bdc, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
+    [1, 10, 15, 16, 26, 33, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_70,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000000050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000000050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000000050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_d0,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_58,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400050,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_54,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000000050,
+     True.intro⟩
+
+public theorem win_21_2000000040000 : Winning 31 0x21 0x2000000040000 :=
+  node 21 1 false
+    [(0x59dc7bdf7bda7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10140000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10040008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10440000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10040004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40010040000,
+     True.intro⟩
+
+public theorem win_21_2000000100000 : Winning 31 0x21 0x2000000100000 :=
+  node 21 1 false
+    [(0x5ddc7bdefbce7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_110040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10048,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000010040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_410040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10044,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40000010040,
+     True.intro⟩
+
+public theorem win_21_2000000200000 : Winning 31 0x21 0x2000000200000 :=
+  node 12 1 false
+    [(0xfffdffffffdf0804, .force 4 8 (.force 6 7 (.force 9 3 (.force 15 10 (.fork 13 1 14))))),
+    (0x4080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13)))))]
+    [1, 3, 4, 6, 8, 9, 10, 13, 15] (by decide +kernel)
+    ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200010,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000201000,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400204),
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200200,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200004,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200040,
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200400,
+     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400210),
+     transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000208000,
+     True.intro⟩
+
+public theorem win_21_2000001000000 : Winning 31 0x21 0x2000001000000 :=
+  node 21 1 false
+    [(0x59dc7bdf7ade7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2000000010000040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_20010000040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10100040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000010000040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000048,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000010000040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80010000040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10400040,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000044,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40010000040,
+     True.intro⟩
+
+public theorem win_21_4000000000002 : Winning 31 0x21 0x4000000000002 :=
+  node 21 2 false
+    [(0x7bda7bdf7bde7bdc, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40120000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40020008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40420000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40020004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40040020000,
+     True.intro⟩
+
+public theorem win_21_4000000000004 : Winning 31 0x21 0x4000000000004 :=
+  node 21 1 false
+    [(0x7bda7bda7bda7bda, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
+    [10, 15, 16, 18, 26, 34, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_60100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_70000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_e0000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_60000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_60400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_60000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40060000000,
+     True.intro⟩
+
+public theorem win_21_4000000000008 : Winning 31 0x21 0x4000000000008 :=
+  node 21 1 false
+    [(0x7bda7bdf7bde7bd6, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40042000000,
+     True.intro⟩
+
+public theorem win_21_4000000000010 : Winning 31 0x21 0x4000000000010 :=
+  node 21 1 false
+    [(0x7bda7bdf7bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40100020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000028,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40400020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000024,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40040000020,
+     True.intro⟩
+
+public theorem win_21_4000000000040 : Winning 31 0x21 0x4000000000040 :=
+  node 21 1 false
+    [(0x7bda7bde7bde7b9e, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40102000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40002008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40402000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40002004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40040002000,
+     True.intro⟩
+
+public theorem win_21_4000000000080 : Winning 31 0x21 0x4000000000080 :=
+  node 21 1 false
+    [(0x7bda7bdf7bde7b5e, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40100200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000208,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40400200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000204,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40040000200,
+     True.intro⟩
+
+public theorem win_21_4000000000100 : Winning 31 0x21 0x4000000000100 :=
+  node 21 1 false
+    [(0x7bda7bde7bde7ade, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
+    (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2020000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20020040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000040100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1020000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000040000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8020000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20080040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000040400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000040000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20040040000000,
+     True.intro⟩
+
+public theorem win_21_4000000000200 : Winning 31 0x21 0x4000000000200 :=
+  node 21 1 false
+    [(0x7bda7bde7bde79de, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x80000000, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2002000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2020040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000040100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1002000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000040000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8002000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2080040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000040400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000040000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2040040000000,
+     True.intro⟩
+
+public theorem win_21_4000000000400 : Winning 31 0x21 0x4000000000400 :=
+  node 21 1 false
+    []
+    [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040020000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000060000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000042000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000020,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040002000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000200,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2020000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2002000040000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040200000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000002040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000200040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000020040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040010000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000050000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000041000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000010,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040001000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000100,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2010000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2001000040000000,
+     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801040000000400),
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040100000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000001040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000140000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000100040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000010040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040800000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040080000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000000c0000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000048000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000080,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000008,
+     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801000002000400),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000800,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040000080000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2008000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_a000000040000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040800000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000008040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000840000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000800040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000080040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040040000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000044000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000040,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040004000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000400,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2040000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2004000040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_6000000040000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040400000000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000004040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000440000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000400040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000040040000000,
+     True.intro⟩
+
+public theorem win_21_4000000000800 : Winning 31 0x21 0x4000000000800 :=
+  node 21 1 false
+    [(0x7bda7bde7bde73de, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
+    (0x80000000, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040200000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40220000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40200000100000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1040200000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40200000000008,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8040200000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40280000000000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40200000400000,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40200000000004,
+     transported sym176 (by decide +kernel) (by decide +kernel) win_200003_40240000000000,
+     True.intro⟩
+
+public theorem win_21_4000000001000 : Winning 31 0x21 0x4000000001000 :=
+  node 21 1 false
+    [(0x7bda7bdf7bde6bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
+    (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000002040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_22040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2040100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000002040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2040000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000002040000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_82040000000,
+     move_forces 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1030000200000),
+     move_forces 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1010000200800),
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42040000000,
+     True.intro⟩
+
+public theorem win_21_4000000002000 : Winning 31 0x21 0x4000000002000 :=
+  node 21 1 false
+    [(0x7bda7bdefbde5bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
+    (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
+    [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
+    ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_240100000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_240000008,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80240000000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_240400000,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_240000004,
+     transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40240000000,
+     True.intro⟩
+
+end TicTacToe.Qubic

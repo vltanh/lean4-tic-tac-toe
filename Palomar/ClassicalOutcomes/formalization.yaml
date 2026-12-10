@@ -37,10 +37,26 @@ sources:
   relationship: adapts
   author_endorsement: not-contacted
   note: Theorem 2 is the odd-side misère reflection strategy.
+- title: Qubic proof certificate
+  authors:
+  - mjqxxxx
+  type: repository
+  location: https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The proof checks the portion of the certificate reachable from a corner opening.
+- title: 'Qubic: 4 × 4 × 4 Tic-Tac-Toe'
+  authors:
+  - Oren Patashnik
+  type: article
+  location: https://doi.org/10.1080/0025570X.1980.11976855
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The paper establishes the value of the ordinary four-cube.
 related_formalizations: []
 status:
   scope: >
-    Ordinary play on the three-cube, squares of side at least four, and
+    Ordinary play on the three-cube, the four-cube, squares of side at least four, and
     cubes of side at least seven. Misère draws on squares of side at least
     four and cubes of side at least eight. Reflection nonloss guarantees
     on odd and even hypercubes.
@@ -83,6 +99,10 @@ alignment:
   - source: "Cain, Raymond and Källersjö, Corollary 4.2 and §2.5"
     lean: TicTacToe.ordinary_cube_draw
     module: TicTacToe.Outcomes
+    status: proved
+  - source: "Patashnik, Qubic; mjqxxxx, Qubic proof certificate"
+    lean: TicTacToe.ordinary_four_cube_win
+    module: TicTacToe.«3D».Normal.Four.Strategy
     status: proved
   - source: "The accompanying manuscript, Misère play"
     lean: TicTacToe.large_cube_misere_draw

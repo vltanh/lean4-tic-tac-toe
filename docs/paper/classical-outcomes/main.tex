@@ -41,7 +41,7 @@ the defender tries to deny every line.
 \begin{theorem}
 Ordinary tic-tac-toe is a draw on squares of side at least four and on
 cubes of side at least seven. The first player wins on the ordinary
-three-cube.
+three-cube and four-cube.
 \end{theorem}
 
 When a pairing covers every line, the defender answers an attack in a
@@ -60,6 +60,17 @@ center. For each first reply, it gives a move that threatens an
 immediate win and a continuation through a fork if the opponent blocks
 that threat. Lean checks each legal reply against the full line
 geometry.
+
+In Qubic, the ordinary four-cube, the first player can win by opening
+in a corner, as in Patashnik's solution~\cite{patashnik}. The proof
+certificate of mjqxxxx gives strategic moves and forcing
+sequences~\cite{qubic}. Each forcing move leaves a line with one vacant
+cell, so the opponent must win immediately or block that vacancy. A
+fork forces a win when the opponent cannot win immediately and cannot
+stop both threats. The checker verifies these conditions against the
+board geometry. It checks a common sequence for several opponent
+replies by tracking the sets of possible opponent marks, and transports
+subproofs by line-preserving symmetries.
 
 \subsection{Reserve assignments on the seven-cube}
 
@@ -155,6 +166,16 @@ S.~W. Golomb and A.~W. Hales.
 \newblock Hypercube tic-tac-toe.
 \newblock In R.~J. Nowakowski, ed., \emph{More Games of No Chance},
   MSRI Publications 42, pp.~167--182, 2002.
+
+\bibitem{patashnik}
+O.~Patashnik.
+\newblock Qubic: $4 \times 4 \times 4$ tic-tac-toe.
+\newblock \emph{Mathematics Magazine} 53 (1980), 202--216.
+\href{https://doi.org/10.1080/0025570X.1980.11976855}{DOI}.
+
+\bibitem{qubic}
+mjqxxxx.
+\newblock \href{https://github.com/mjquist/qubic-proof}{Qubic proof certificate}.
 \end{thebibliography}
 
 \end{document}

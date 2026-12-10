@@ -19,9 +19,8 @@
 Under ordinary six-in-a-row rules, the \(6\times6\times6\) game is a
 draw with perfect play. The second player can prevent a line even in
 the Maker--Breaker game. A finite opening book reduces play to disjoint
-local games, which have explicit defensive certificates. Lean verifies
-the composition of local defenses and the transfer to ordinary play.
-A standalone replay verifies the opening book and local certificates.
+local games with explicit defensive certificates. Lean verifies the
+book, the local certificates, and the transfer to ordinary play.
 \end{abstract}
 
 \section{The game}
@@ -112,10 +111,13 @@ following meanings.
   no target has become empty, that the reply is legal, and that the child
   encodes the resulting family.
 \end{itemize}
-Each child precedes its parent. The checker compares its full target
-family whenever it is reached. Induction over the graph gives a defense
-at every accepted root. Separate minimax programs solve the same local
-games directly from the handoff positions.
+Each child precedes its parent. The Lean checker verifies an injective
+cell map from the child family into the residual board. Every residual
+target must contain an image target, so a defense for the image family
+also defends the residual family. This permits identical subgames up to
+cell relabeling to share a proof. Induction over the graph gives a
+defense at every accepted root. Separate minimax programs solve the
+local games directly from the handoff positions.
 
 \section{The ordinary game and the Lean statements}
 
@@ -130,8 +132,9 @@ with perfect play.
 Lean checks the geometric enumeration in \lean{SixCube.Board.line_count}
 and the composition of local guards in \lean{SixCube.disjoint_defenses}.
 The theorem \lean{SixCube.Board.draw_of_book} proves nonloss in both move
-orders from a valid book. The external replay checks the archived strategy
-and local responses against that hypothesis.
+orders from a valid book. The theorem \lean{SixCube.Board.six_cube_draw}
+uses the checked book to give nonloss in both move orders on the empty
+board.
 
 \begin{thebibliography}{9}
 \bibitem{patashnik} O. Patashnik,

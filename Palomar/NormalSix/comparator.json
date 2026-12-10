@@ -6,7 +6,8 @@
     "SixCube.Board.line_count",
     "SixCube.Board.endpoints_nodup",
     "SixCube.disjoint_defenses",
-    "SixCube.Board.draw_of_book"
+    "SixCube.Board.draw_of_book",
+    "SixCube.Board.six_cube_draw"
   ],
   "definition_names": [],
   "permitted_axioms": [

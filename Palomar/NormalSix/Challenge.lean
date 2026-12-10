@@ -142,6 +142,11 @@ theorem draw_of_book (book : Book win empty empty) :
     (∀ (p : Cell) n, survives win n empty (add empty p)) := by
   sorry
 
+theorem six_cube_draw :
+    (∀ n, survives win n empty empty) ∧
+      (∀ (p : Cell) n, survives win n empty (add empty p)) := by
+  sorry
+
 end Board
 
 end SixCube

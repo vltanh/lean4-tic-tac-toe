@@ -1,0 +1,36 @@
+module
+
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part0
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part1
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part2
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part3
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part4
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part5
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part6
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part7
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part8
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part9
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part10
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part11
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part12
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part13
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part14
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part15
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part16
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part17
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part18
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part19
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part20
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part21
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part22
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part23
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part24
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part25
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part26
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part27
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part28
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part29
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part30
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part31
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part32
+public import TicTacToe.«3D».Normal.Four.Certificate.Rank7Part33

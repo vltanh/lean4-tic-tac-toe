@@ -3,10 +3,11 @@ module
 public import TicTacToe.«2D».Misere.Four.Strategy
 public import TicTacToe.«2D».Normal.Four.Strategy
 public import TicTacToe.«3D».Normal.Three.Strategy
+public import TicTacToe.«3D».Normal.Four.Strategy
 public import TicTacToe.«3D».Normal.Seven.Strategy
 public import TicTacToe.Common.LargerBoards
 
-/-! Perfect play on the boards admitting pairing defenses and on the three-cube. -/
+/-! Perfect play on boards admitting pairing defenses and on the smaller cubes. -/
 
 namespace TicTacToe
 

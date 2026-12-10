@@ -1,0 +1,31 @@
+module
+
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part0
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part1
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part2
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part3
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part4
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part5
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part6
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part7
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part8
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part9
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part10
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part11
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part12
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part13
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part14
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part15
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part16
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part17
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part18
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part19
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part20
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part21
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part22
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part23
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part24
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part25
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part26
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part27
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells16Part28

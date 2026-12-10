@@ -116,6 +116,9 @@ theorem misere_square_draw (hn : 4 ≤ n) : Misere.Draw (@HasLine n 2) := by
 theorem ordinary_three_cube_win : Ordinary.Wins (@HasLine 3 3) 4 empty empty := by
   sorry
 
+theorem ordinary_four_cube_win : Ordinary.Wins (@HasLine 4 3) 33 empty empty := by
+  sorry
+
 theorem ordinary_cube_draw (hn : 7 ≤ n) : OrdinaryDraw n 3 := by
   sorry
 
