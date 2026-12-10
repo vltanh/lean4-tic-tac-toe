@@ -35,6 +35,7 @@ CHECKS = (
     "endpoint_third_bypass.py",
     "inner_counter_extension.py",
     "general_normal_prefix.py",
+    "normal_fifth_complete.py",
     "../opening_closure_prefix.py",
     "forcing_clean.py",
     "forcing_anticipation.py",

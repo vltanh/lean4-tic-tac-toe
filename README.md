@@ -123,7 +123,7 @@ The project uses Lean 4.36.0 and its standard library. From the repository root,
 ```sh
 lake build
 lake build Palomar
-lake env lean scripts/Audit.lean
+lake build Audit
 find Palomar -name comparator.json -exec sh -c '
   for config do
     lake env lake comparator --config="$config" || exit 1

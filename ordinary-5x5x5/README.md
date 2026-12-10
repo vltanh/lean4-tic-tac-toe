@@ -16,11 +16,17 @@ older O4=0 strategy, this closes **all 119** endpoint fourth roots
 also completes the new third root `{0,1,120}` after O3=91. The complete
 game remains open.
 
-The [generalized normal controller](strategy_extensions/general_normal_prefix.md)
-now covers **7,673,829 nonwinning X6 positions** with only `{1,120}` fixed,
-against O5=`{0,33,62,91,124}`. Its bound is O9. This also closes **266,892
-fifth roots** where O5=124 is safe, while leaving the early X124 exception
-and 24 other forced fifth replies explicit. The finite gate checks all
+The [complete normal fifth controller](strategy_extensions/normal_fifth_complete.md)
+now covers **all 266,916 fifth roots** containing `{1,120}`, against
+O4=`{0,33,62,91}`, with 124 free. The 24 forced fifth replies use exact
+source exchanges and four new small corner guards; all continuations
+reach an O win or permanent defense by O10. The 6,903 roots already owning
+124 remain outside this theorem. Its default gate freshly replays all
+335 new original certificates and every new ordinary boundary.
+
+The underlying [generalized normal controller](strategy_extensions/general_normal_prefix.md)
+covers **7,673,829 nonwinning X6 positions** with only `{1,120}` fixed,
+against O5=`{0,33,62,91,124}`, by O9. Its finite gate checks all
 346,458 bindings after a first block and actual source exchanges, using
 three completed source theorems without adding another response archive.
 The new [Lean local-defense interface](FiveCube/LocalDefense.md) supplies
