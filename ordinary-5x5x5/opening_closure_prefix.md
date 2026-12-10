@@ -269,10 +269,12 @@ a planned setup cell. [General reset proof](strategy_extensions/threat_closure_g
 Also, each of these T triples
 hits at most one remaining body diagonal; X6 can hit at most one more.
 Consequently O6 can safely start an unused remaining body diagonal.
-The branch with X5=`{1,120,121,122,123}` and forced O5=124 now has a
-[complete continuation by O8](strategy_extensions/threat_closure_h124.md).
-The branch with X5=`{1,30,60,90,120}` and forced O5=0 has a second
-[complete continuation by O8](strategy_extensions/threat_closure_h0.md).
+All six corner-hole roots, with the forced block at
+`{0,20,24,100,104,124}`, now have a
+[complete shared continuation by O8](strategy_extensions/threat_closure_corners.md).
+The two earlier standalone proofs at holes
+[124](strategy_extensions/threat_closure_h124.md) and
+[0](strategy_extensions/threat_closure_h0.md) are retained.
 The prefix reduction alone does not give permanent defenses for the other
 output families.
 

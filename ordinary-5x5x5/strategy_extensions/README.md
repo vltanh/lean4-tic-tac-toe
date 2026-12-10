@@ -10,8 +10,7 @@ conditional results below supplies the missing unrestricted opening strategy.
 | Result | What it establishes | What it does not establish |
 | --- | --- | --- |
 | [Geometric forced-block bounds](threat_closure_geometry.md) | Replaces a 5,461,512-subset bound with plane geometry; improves the delayed-counter, six-round and second two-round handoffs to O10; gives two quiet setup turns after all 32 main early blocks | A defense from every opening |
-| [Complete early-124 reset](threat_closure_h124.md) | From `X5={1,120,121,122,123}, O5={4,33,62,91,124}`, all later legal play leads to an O win or permanent defense by O8 | Closure of the other early-block roots |
-| [Complete early-0 reset](threat_closure_h0.md) | From `X5={1,30,60,90,120}, O5={0,4,33,62,91}`, all later legal play leads to an O win or permanent defense by O8 | Closure of the remaining 30 main early-block roots |
+| [Complete corner-hole resets](threat_closure_corners.md) | All six main early fours blocked at `{0,20,24,100,104,124}` have a complete ordinary continuation through O8, using one shared controller | Closure of the remaining 26 main early-block roots |
 | [Several simultaneous counters](opening_transport.md) | A general composition theorem with pending virtual replies; 64 incidence bindings give a conditional 1,760-root family through O8 using the complete universal normal source | A proof that an opening controller forces those roots |
 | [Ten-cell defense](planar_buffer.md) | Eight carriers protected by seven triples and a four-cell target; 36 second-move cases, 24 later leaves, and 336 cube images | A full-board cover |
 | [Shared protected pairs](global_response_ports.md) | Defensive components may overlap on protected pairs, even in cyclic arrangements; explicit planar and cubic compounds follow | A policy reaching a complete cover from every opening |
@@ -91,10 +90,11 @@ python3 -B ordinary-5x5x5/strategy_extensions/verify.py
 
 They use the Python standard library, a C++20 compiler, and the existing
 independent local-game and matching checkers. They do not load the large
-late-position archives or use a discovery solver. The early-124 and early-0
-reset packages contain 194 and 193 original allocations respectively, with
-12,432 support-index entries apiece; every entry is checked against a fresh
-matching and the independently derived Hall inequalities. The simultaneous-counter applications check
+late-position archives or use a discovery solver. The shared corner-reset
+package checks 749 original allocations, 49,728 support-index entries,
+eight direct component defenses, and all six actual-board normalizations.
+Every table entry is checked against a fresh matching and independently
+derived Hall inequalities. The simultaneous-counter applications check
 their bindings to previously completed source theorems, not those sources'
 large coverage replays. The symbolic transfer experiment has a separate
 reproduction command and is not part of this gate.

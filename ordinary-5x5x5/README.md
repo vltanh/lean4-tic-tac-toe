@@ -13,20 +13,17 @@ strategies therefore improve from **O12 to O10**, with their support books
 and actual policies unchanged.
 
 The same geometry leaves at most one live X mark per line after each of the
-32 main early blocks, giving O two quiet setup turns. Two such branches are
-now fully closed through **O8**:
-
-| X5 | O5 | Complete continuation |
-|---|---|---|
-| `{1,120,121,122,123}` | `{4,33,62,91,124}` | [Early block at 124](strategy_extensions/threat_closure_h124.md) |
-| `{1,30,60,90,120}` | `{0,4,33,62,91}` | [Early block at 0](strategy_extensions/threat_closure_h0.md) |
-
-Each standalone replay checks all 12,432 terminal positions, two direct
-component defenses, and all 12,882 sixth/seventh-move histories. The packages
-contain 194 and 193 original support allocations respectively; every table
-entry receives a fresh matching check. Their earlier opening reachability is
-explicit, but the other 30 main early-block roots remain outside these two
-theorems.
+32 main early blocks, giving O two quiet setup turns. All **six corner-hole
+roots**, blocked at `{0,20,24,100,104,124}`, are now fully closed through
+**O8** by one shared controller. Four canonical positions and eight small
+tables cover every later legal X choice. The independent replay checks
+**749** original support allocations, **49,728** terminal table positions,
+eight direct component defenses, and all six actual-board normalizations.
+Every table entry receives a fresh matching check. The other 26 main
+early-block roots remain outside this theorem. Together with the separate
+[forced block at 121](forced_fifth121/README.md), **seven of the 32** main
+early-four roots are now complete; 25 still need full continuations.
+[Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
 
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply
