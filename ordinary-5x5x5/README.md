@@ -183,12 +183,13 @@ opponent choice. The standalone JavaScript check regenerates the geometry
 and every predecessor; it uses the published source theorems and does not
 claim a new full archive replay.
 
-A [larger exact source composition](strategy_extensions/main_prefix_reuse.md)
-now covers **34,642 main fifth-move roots and 35,000 fourth-move roots
-through O10**. The full generic-four and second two-round normal theorems,
-transported through checked line symmetries, supply additional complete
-entries. The fourth-move counter classifies 4,095,000 legal X5 histories:
-4,017,544 actual O5 wins and 77,456 calls to completed fifth-move sources.
+The [extended exact source composition](strategy_extensions/main_prefix_seven.md)
+now covers **34,649 main fifth-move roots and 35,014 fourth-move roots
+through O10**. The previous full generic-four and second two-round normal
+transports are supplemented by seven complete row/outer roots, checked
+through all 90,965 actual X6/X7 histories and 898 new book responses.
+The fourth-move counter classifies 4,096,638 legal X5 histories:
+4,018,356 actual O5 wins and 78,282 calls to completed fifth-move sources.
 A separate virtual-predecessor adoption proves 32 more delayed continuations
 through O9. Its 708-state logical residual is distinct from the unchanged
 Python adapter's 740-state residual. Native Node and independent censuses
@@ -428,7 +429,7 @@ From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler,
 sh verify.sh
 ```
 
-The [reusable counter reduction](FiveCube/PrefixCounter.lean) is also kernel-checked: a supplied defense after X takes O's winning cell gives a defense one move earlier. Its fifth-position defense remains an explicit hypothesis; the external source certificates and the 35,000-root census are not thereby formalized.
+The [reusable counter reduction](FiveCube/PrefixCounter.lean) is also kernel-checked: a supplied defense after X takes O's winning cell gives a defense one move earlier. Its fifth-position defense remains an explicit hypothesis; the external source certificates and the enlarged 35,014-root census are not thereby formalized.
 
 The Lean kernel checks the ordinary opening reduction, pure pairings, planar support bounds, explicit local response books, the center threat and the restricted potential strategy. To run the Lean portion alone, use `LEAN_NUM_THREADS=1 lake build`. The C++ checks reproduce the plane calculations for the eleven-move defense and the opening-specific capacity and matching obstructions. The Python checks replay the three-round strategy, the center frontier, the critical five-round branch, the swapped fourth-move branch, the third unused body-diagonal branch, the earlier four-round positions, the core incidence arguments, and the remaining noncentral six-round witnesses. The center-five, endpoint, eighth-round, and inner-diagonal families combine exact Python local-game checks with independent enumeration and exact transverse-pair checks. The shared bulk checker uses component Hall conditions derived once per support, with fresh matching as a fallback; the separate center-five checker retains fresh position matchings. These new response books and the bulk families are not yet formalized in Lean. The case notes give the mathematical arguments connecting these finite checks to ordinary play. [Complete replay](verify.sh) · [Three-round proof](THREE-ROUND.md) · [Five-round center defense](center_five/README.md) · [Center frontier](center_frontier/README.md) · [Endpoint continuation](endpoint_eight/README.md) · [Eighth-round family](normal_eight/README.md) · [Inner-diagonal family](inner_diagonal/README.md) · [Eleven-move proof](ELEVEN.md) · [Ordinary-game interpretation of a pairing](FiveCube/Positions.lean)
 

@@ -124,3 +124,13 @@ entire logical report after the repository was restored.
 
 These source-reuse results use only published premises. They do not depend
 on the missing initial0 or q121/q122 discovery files.
+
+## Seven additional complete fifth roots
+
+The [seven-root package](seven_fifth_roots/README.md) was reconstructed from
+new small response books and existing public normal sources. Its full
+default pure replay passed all 898 new responses and 90,965 actual prefix
+histories. It does not use any lost source catalog. The [extended opening
+census](strategy_extensions/main_prefix_seven.md) now closes 34,649 fifth
+roots and 35,014 fourth roots through O10. Four nearby fourth roots each
+still need their X5=0 child; broader opening obligations remain.

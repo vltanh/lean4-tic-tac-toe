@@ -11,8 +11,8 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 35,000 fourth-move roots containing1, with O3=`{33,62,91}` and4 free | Play O4=4. Every continuation reaches an O win or permanent defense by O10. The [exact source composition](strategy_extensions/main_prefix_reuse.md) classifies all 4,095,000 fifth-move histories, including 4,017,544 immediate O wins. |
-| 34,642 main fifth-move roots | The [source union and selector](strategy_extensions/main_prefix_reuse.md) combines completed predecessors and exact symmetry transports of the full generic-four and second two-round normal families; all continue through O10. |
+| 35,014 fourth-move roots containing 1, with O3=`{33,62,91}` and4 free | Play O4=4. Every continuation reaches an O win or permanent defense by O10. The [extended source composition](strategy_extensions/main_prefix_seven.md) classifies all 4,096,638 fifth-move histories, including 4,018,356 immediate O wins. |
+| 34,649 main fifth-move roots | The [extended source union and selector](strategy_extensions/main_prefix_seven.md) combines completed predecessors, exact source transports, and seven additional complete row/outer roots; all continue through O10. |
 | All 32 main fifth-move fours | Every later opponent choice reaches an O win or permanent defense by O10. See the [prefix proof](opening_closure_prefix.md). |
 | 13,461 quiet main fifth-move roots with both 0 and 124 free | Every later choice is defended by O10. The [complete predecessor census](strategy_extensions/quiet_fifth_predecessors.md) proves that all pending delayed histories begin at already-pending early roots; it combines 342 row-four roots, sixteen nonstar-four roots, the prior nine literal roots, and 13,094 outer/startup roots. |
 | All 117 both-corner fifth-move roots | X5=`{0,1,120,124,t}` is completely defended for every legal t, through O10. See the [both-corner controller](corner_prefix/README.md). |
@@ -48,10 +48,11 @@ source adoption by O9. Those policies have not been supplied.
 
 ## Concrete remaining obligations
 
-The [combined source selector](strategy_extensions/main_prefix_reuse.md)
-certifies 34,642 of the 273,819 main fifth-move roots. Its complement has
-239,177 roots. Within the 260,104 quiet roots with both setup corners free,
-27,456 are in this enlarged union. These counts permit different source
+The [extended source selector](strategy_extensions/main_prefix_seven.md)
+certifies 34,649 of the 273,819 main fifth-move roots. Its complement has
+239,170 roots. Within the 260,104 quiet roots with both setup corners free,
+27,460 are in this enlarged union. Four fourth-move parents still have a
+single missing child, X5=0; their exact roots are recorded in the census. These counts permit different source
 controllers and different O5 replies.
 
 A separate move-order adoption supplies 32 further complete delayed
@@ -97,7 +98,7 @@ theorems. Conditional adapters label their missing policy hypotheses. The existi
 Lean development, including the new [forced-counter reduction](FiveCube/PrefixCounter.lean),
 also passed its pinned Lean 4.36.0 build. That lemma keeps the continuation
 as an explicit hypothesis; it does not formalize the external source
-certificates or the 35,000-root census.
+certificates or the enlarged 35,014-root census.
 
 The [extension verifier](strategy_extensions/verify.py) runs the Python
 checks. The independent predecessor census has its own standalone
