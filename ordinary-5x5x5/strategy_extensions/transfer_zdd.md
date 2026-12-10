@@ -1,5 +1,10 @@
 # Symbolic coverage of transferred support certificates
 
+**Later result:** the complete fixed-32 family is now proved in
+[normal_transfer](../normal_transfer/README.md). This note preserves the
+exact result for the earlier frozen support pool. Its 59,194 gaps are
+historical pool omissions, not unresolved positions in that complete family.
+
 This experiment changes the normal handoff's fixed X cell from 57 to 32.
 The fixed marks are
 

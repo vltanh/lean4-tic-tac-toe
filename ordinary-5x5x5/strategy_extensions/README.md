@@ -9,6 +9,10 @@ conditional results below supplies the missing unrestricted opening strategy.
 
 | Result | What it establishes | What it does not establish |
 | --- | --- | --- |
+| [Unrestricted second-move prefix](../opening_closure_prefix.md) | All 123 second X moves after `X1=1,O1=62` normalize to one controller; incidence arguments isolate 8 early, 32 main, and two sets of 28 side threats, plus 64 body-diagonal transversals | Permanent defenses for the enlarged output families |
+| [Eight-cell defenses](center_global_dense.md) | Two six-line defenses with explicit first replies and three residual pairs; 840 geometric instances, including 168 that avoid their plane center | A disjoint full-board cover or an opening policy reaching one |
+| [Global component budgets](global_kernel.md) | Weighted cell bounds and a 4,096-placement geometric rejection of one tight round-five cover, including all listed target-deleted components | An impossibility result for other components, overlapping strategies, or ordinary counterattacks |
+| [Ordinary core counterattack](center_global_counter.md) | A four-move gated-octahedron attack and a separately replayable 24-cell ordinary defense; at most two body-ray pairs may be added to that component | A strategy forcing the tail colors or defending the nine central axis/face rays |
 | [Forced reply at 57](transfer_forced57.md) | A permanent defense for 110 choices of one X cell, plus one isolated position; 20 matchings and a 4,421-byte certificate | A strategy forcing these positions from an opening |
 | [Separated-star guard](transfer_base_stars.md) | A ten-line incidence argument protects every five-mark extension of `{1,93,120}` through X10 | A permanent defense after X10 |
 | [Exact CLEAN repair](forcing_clean.md) | A repair criterion using three- or four-line witnesses, valid at every game length | Preservation of cleanliness indefinitely |
@@ -17,7 +21,7 @@ conditional results below supplies the missing unrestricted opening strategy.
 | [Ray and plane geometry](forcing_rays.md) | Eighteen outside cycles in nine planes; a uniform counterstrategy to a chase that reacts only to immediate fours | A counterstrategy to every possible O defense |
 | [Nonplanar Q3 defenses](forcing_q3.md) | Twelve-cell defenses for eight lines; 306 nonplanar systems among the 96 noncentral lines reduce to eleven symmetry representatives | A full-board handoff or a classification involving central lines |
 
-The strongest new permanent-defense theorem fixes
+The compact permanent-defense theorem in this directory fixes
 
 ```
 X7 = {1,7,32,82,93,107,120}
@@ -53,6 +57,11 @@ is an additional obligation.
 
 ## Optional symbolic coverage experiment
 
+**The complete fixed-32 family is now proved separately in
+[normal_transfer](../normal_transfer/README.md).** The experiment below is
+a historical, reproducible measurement of its frozen smaller support pool;
+59,194 is no longer the number of unresolved positions in that late family.
+
 [Certificate transfer and ZDD coverage](transfer_zdd.md) changes the old
 normal family's fixed X cell from 57 to 32. The frozen union of 55,584
 validated support domains covers 6,613,670 of its 6,672,864 nonwinning
@@ -62,8 +71,8 @@ does not certify the position; it is not evidence that X wins there.
 The ZDD represents sets satisfying local-support exclusions and component
 Hall inequalities. It computes their exact union and complement without
 enumerating the four-cell subsets. This is a reduction in verification
-work, not a complete new opening theorem. Even closing this entire late
-family would still require an opening strategy.
+work. The subsequent complete late-family certificate still requires an
+opening strategy forcing its hypotheses.
 
 ## Reproduction and trust boundary
 
@@ -78,6 +87,25 @@ checker, and the compact certificate in this directory. They read no bulk
 coverage arrays and use no discovery solver. The symbolic transfer
 experiment has its own separate reproduction command and requires a
 C++20 compiler; it is not part of the fast check.
+
+The new prefix check uses 16 symbolic routing patterns instead of 13,923
+ordered histories, and line-incidence bounds instead of enumerating the
+273,819-position main family. The eight-cell defense check uses explicit
+response pairs. The global obstruction checks 4,096 geometric placements
+after a cell-count argument forces that form; it performs no optimization
+or game-tree search.
+
+Two optional local checks have separate commands:
+
+```sh
+python3 -B ordinary-5x5x5/strategy_extensions/center_global_dense.py --planar-census
+python3 -B ordinary-5x5x5/strategy_extensions/center_global_counter.py --central-pairs
+```
+
+The first classifies small planar supports. The second recomputes the
+ordinary core game and the symmetry representatives that determine all
+4,096 antipodal-pair subsets by monotonicity. These checks are local and
+do not establish the full cube's outcome.
 
 The mathematical arguments are in the linked notes. These additions are
 not yet formalized in Lean. The existing opening strategy and its full

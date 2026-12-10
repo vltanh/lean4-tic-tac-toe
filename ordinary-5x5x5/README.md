@@ -16,14 +16,32 @@ remains the obstacle to an empty-board proof.
 
 ## Further logical extensions
 
-A compact new certificate proves permanent defense for a 110-position
+The new [opening-prefix reduction](opening_closure_prefix.md) admits all
+123 second X moves after `X1=1,O1=62`. Sixteen symbolic routing patterns
+replace 13,923 ordered histories, and incidence arguments replace
+enumeration of the 273,819-position main fifth-move family. The main branch
+has exactly 32 four-threat exceptions and 64 body-diagonal transversals.
+Blocking a listed four, or entering a transversal, leaves every other live
+line with at most two X marks. Permanent defenses for the enlarged output
+families remain necessary.
+
+Two [eight-cell local defenses](strategy_extensions/center_global_dense.md)
+protect six lines by one reply followed by three disjoint pairs. Their
+840 geometric instances include 168 that avoid their plane center.
+[Cell budgets and a small geometric obstruction](strategy_extensions/global_kernel.md)
+identify a tight round-five position where the listed disjoint components
+cannot cover the board, using 4,096 placements and no game-tree search.
+A [conditional ordinary core game](strategy_extensions/center_global_counter.md)
+also shows why retaining O's actual counterthreats matters; the remaining
+central axis/face rays still require coordination.
+
+The earlier compact certificate proves permanent defense for a 110-position
 forced-reply family and one isolated position using twenty matchings.
-General incidence arguments characterize CLEAN repair at every game length,
-reduce anticipatory replies to small intersections, and give a one-reply
-reserve for 72 lines after a center/corner opening. Explicit counterexamples
-show why the proposed local invariants do not yet combine into a full-game
-strategy. An optional symbolic transfer experiment records its exact
-remaining complement. [Proofs, scope, and small independent checks](strategy_extensions/README.md)
+General incidence arguments characterize CLEAN repair and anticipatory
+replies, and give a one-reply reserve for 72 lines after a center/corner
+opening. The frozen transfer experiment remains reproducible, while its
+fixed-32 late-position family has since been [completed](normal_transfer/README.md).
+[Proofs, exact scope, and independent checks](strategy_extensions/README.md)
 
 ## Why the five-cube is harder
 

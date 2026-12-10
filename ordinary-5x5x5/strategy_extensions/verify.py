@@ -11,11 +11,16 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 CHECKS = (
+    "../opening_closure_prefix.py",
     "forcing_clean.py",
     "forcing_anticipation.py",
     "forcing_rays.py",
     "forcing_q3.py",
     "center_gadgets.py",
+    "center_global_dense.py",
+    "center_global_counter.py",
+    "global_kernel_budget.py",
+    "global_kernel_exact.py",
     "center_gateflow.py",
     "center_corner_gateflow.py",
     "transfer_base_stars.py",
@@ -36,7 +41,8 @@ def main():
             print(result.stderr, end="", file=sys.stderr)
             raise SystemExit(f"FAILED {filename}: exit {result.returncode}")
         print(f"PASS {filename}", flush=True)
-    print("VERIFIED scoped logical extensions; empty-board outcome remains unresolved.")
+    print("VERIFIED fast logical checks; optional core-game and coverage replays are separate.")
+    print("The empty-board outcome remains unresolved.")
 
 
 if __name__ == "__main__":
