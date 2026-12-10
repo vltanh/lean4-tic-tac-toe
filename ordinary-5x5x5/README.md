@@ -7,14 +7,25 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-The [two new fourth-root policies](strategy_extensions/normal_double_fourth.md)
+The [compact-fiber opening controller](strategy_extensions/normal_fiber_openings.md)
+adds **ten complete fourth positions and five complete third positions**,
+bringing the exact union to **45,819 fourths and 289 thirds**. The new
+fourth policies close by O9; their third-position corollaries retain the
+historical O10 bound. The new [fifth sources](normal_owned124_fibers/README.md)
+replay 1,344 pure virtual leaves, six double-endpoint leaves and 678
+collision leaves, with every nonterminal actual branch checked. The
+opening adapter checks all 1,170 fifth and 134,550 sixth replies plus
+595 new third-to-fourth bindings. Two transported fourth entries require
+actual O4=20 or 100. No new second-move class or empty-board result follows.
+
+The [earlier two fourth-root policies](strategy_extensions/normal_double_fourth.md)
 close `X4={1,41,83,120}` and `{1,43,81,120}`, against
 O3=`{33,62,91}`, after O4=0. Their 116 fifth replies leaving 124 free
 enter the complete normal fifth theorem. The remaining X5=124 reply
 uses a new 6,441-position source and a complete 113-response collision
 book, both freshly replayed. Every continuation closes by O9. The
-exact combined inventory now has **45,809 fourth roots and 284 third
-roots**; no new complete third or second-move class is asserted.
+corresponding earlier inventory has **45,809 fourth roots and 284 third
+roots**; those two additions alone give no new third or second-move class.
 
 Seven further [owned-124 fifth policies](strategy_extensions/normal_owned124_reuse.md)
 use exact move-order exchanges into completed row and outer sources.

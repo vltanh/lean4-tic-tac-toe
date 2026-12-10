@@ -50,7 +50,7 @@ The **game value** is the outcome under optimal play from the empty board, where
 | $n=6$ | Draw. | Lean proves that every opening draws. |
 | $n\ge7$ | Draw. | Lean proves that every opening draws. |
 
-The [five-cube research](ordinary-5x5x5/README.md) supplies verified defensive continuations and opening reductions. Its [current frontier](ordinary-5x5x5/CURRENT_FRONTIER.md) records 45,809 complete fourth-position continuations and 284 third-position continuations; the empty-board game remains open. Most source certificates and their opening compositions are external Python/C++/JavaScript proofs. The four small [h20/h100](ordinary-5x5x5/FiveCube/H20Guard/README.md) and [h24/h104](ordinary-5x5x5/FiveCube/H24Guard/README.md) guards now have complete kernel-checked Lean proofs.
+The [five-cube research](ordinary-5x5x5/README.md) supplies verified defensive continuations and opening reductions. Its [current frontier](ordinary-5x5x5/CURRENT_FRONTIER.md) records 45,819 complete fourth-position continuations and 289 third-position continuations; the empty-board game remains open. Most source certificates and their opening compositions are external Python/C++/JavaScript proofs. The four small [h20/h100](ordinary-5x5x5/FiveCube/H20Guard/README.md) and [h24/h104](ordinary-5x5x5/FiveCube/H24Guard/README.md) guards now have complete kernel-checked Lean proofs.
 
 ### Misère
 
