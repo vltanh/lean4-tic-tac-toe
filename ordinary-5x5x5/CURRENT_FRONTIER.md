@@ -73,6 +73,19 @@ a Lean-proved local book excludes an ordinary X win at every finite horizon,
 including the mandatory-reply and full-board boundaries. Concrete external
 source archives and opening adapters still require their own Lean proofs.
 
+The [sharp planar handicap theorem](strategy_extensions/planar_handicap.md)
+now gives a permanent planar defense by a self-contained hand proof.
+For every n >= 5, at most 2n-4 nonwinning X preclaims are defensible,
+and 2n-3 can already force a win.
+From any six X marks that do not already complete a square winning line,
+O establishes disjoint defensive pairs within three local replies. Seven
+preclaims can already give two immediate threats, so six is sharp. The
+argument uses uniform Hall bounds and carrier geometry; no computer
+output or older source archive is a premise. Its application to the cube
+still requires a strategy coordinating local and transverse replies and
+their use of shared cells. It adds no completed opening and does not solve
+the empty-board game.
+
 The [inner-source extension](strategy_extensions/inner_counter_extension.md)
 removes the requirement that X already owns cell 4. A threatened carrier
 preserves its forced O reply when an unrelated X mark is temporarily

@@ -5,6 +5,18 @@ new general reductions, small complete ordinary continuations, and
 explicit counterexamples to proposed opening invariants. None of the
 conditional results below supplies the missing unrestricted opening strategy.
 
+The [sharp planar handicap theorem](planar_handicap.md) is a self-contained
+hand proof for every n >= 5: any nonwinning set of at most 2n-4 X preclaims
+is defensible, with permanent pairs established within three O replies.
+The threshold is sharp. In particular, six X preclaims on a 5 by 5 square
+are always defensible, while seven can already force a win. Uniform Hall
+inequalities and carrier geometry replace position enumeration. It
+provides three unconditional initial replies per slice that may be spent
+elsewhere, and up to two more when no local four has formed. Coordinating
+these replies and their cell supports with the transverse lines remains
+an open obligation; the note includes an explicit example showing why
+independent slice safety is insufficient. No opening count changes.
+
 The concurrent [clean post-block theorem](../clean_forced_companions/README.md)
 now covers every endpoint case and later forced block in its 151,872-position
 domain. The X31 erasure and block-exchange packages below are smaller logical
