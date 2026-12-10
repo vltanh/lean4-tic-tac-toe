@@ -141,8 +141,8 @@ def emit_row(row, symmetries, sym_index):
         if len(threats) >= 2:
             q, r = threats
             checks = " ".join([checked] * 7)
-            return [head, f"  move_forks {p} {q} {r} {checks}", ""]
-        return [head, f"  move_wins {p} {checked} {checked}", ""]
+            return [head, f"  moveForksPacked {p} {q} {r} {checks}", ""]
+        return [head, f"  moveWinsPacked {p} {checked} {checked}", ""]
 
     options = defaultdict(int)
     bridges = {}
@@ -158,12 +158,12 @@ def emit_row(row, symmetries, sym_index):
             bridge = (f"transported sym{sym_index[back]} {checked} {checked} "
                       f"{win_name(child_a, child_b)}")
             for advance, reply in reversed(actions):
-                bridge = f"move_forces {advance} {reply} {' '.join([checked] * 4)} ({bridge})"
+                bridge = f"moveForcesPacked {advance} {reply} {' '.join([checked] * 4)} ({bridge})"
             bridges[r] = bridge
     selected = next(points(FULL ^ (a | b | 1 << p))) if not threats else threats[0]
     forced = "true" if threats else "false"
     group_rows = ",\n    ".join(f"({group:#x}, {tactic(path)})" for path, group in options.items())
-    code = [head, f"  node {p} {selected} {forced}"]
+    code = [head, f"  nodePacked {p} {selected} {forced}"]
     code.append(f"    [{group_rows}]" if options else "    []")
     code.append(f"    {list(bridges)} {checked}")
     if bridges:

@@ -4,6 +4,8 @@ The first player wins ordinary tic-tac-toe on the four-cube by opening in a corn
 
 After a strategic move, the certificate covers the legal replies by a forcing sequence or a certified position. A forcing move threatens a line on the next turn. If the opponent can neither win immediately nor stop both threats of a fork, the first player wins. The checker can use one forcing sequence for several opponent replies by checking which lines can survive those replies. Line-preserving permutations transport a continuation to each position it represents. [Tactical checks](../../../Common/OrdinaryAcross.lean) · [Symmetry proofs](../../../Common/OrdinarySymmetry.lean)
 
+The packed checker tests the line masks in parallel. Lean proves that these operations agree with the scalar tests for completed lines, safe replies, and forcing sequences. [Packed checks](PackedChecks.lean)
+
 ## Verification
 
 From the repository root, run `lake build 'TicTacToe.«3D».Normal.Four.Strategy'`. The generated Lean certificate and the finite checks suffice for the build. [Certificate](Certificate)

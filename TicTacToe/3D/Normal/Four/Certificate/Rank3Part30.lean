@@ -7,7 +7,7 @@ set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
 public theorem win_200003_34 : Winning 30 0x200003 0x34 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0xfff0fff0dff408, .force 42 63 (.force 59 8 (.force 41 61 (.force 43 40 (.force 11 27 (.force 56 26 (.fork 57 9 58))))))),
     (0x5f000b000d000b00, .force 17 29 (.force 49 33 (.force 37 13 (.force 51 34 (.force 42 63 (.force 32 47 (.fork 48 16 50))))))),
     (0x8000040000000000, .force 17 29 (.force 41 61 (.force 57 9 (.force 51 34 (.force 60 54 (.force 20 40 (.fork 22 3 23))))))),
@@ -18,7 +18,7 @@ public theorem win_200003_34 : Winning 30 0x200003 0x34 :=
      True.intro⟩
 
 public theorem win_200003_38 : Winning 30 0x200003 0x38 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x4da7d0ebddcdcd04, .force 17 34 (.force 25 29 (.force 41 61 (.force 57 9 (.force 60 54 (.force 40 20 (.fork 42 43 63))))))),
     (0x92500f1000100200, .force 17 34 (.force 49 33 (.force 48 50 (.force 25 29 (.force 37 13 (.force 26 15 (.fork 16 31 32))))))),
     (0x200422023000, .force 61 41 (.force 63 42 (.force 59 55 (.force 60 62 (.force 57 54 (.force 53 49 (.fork 58 48 56))))))),
@@ -29,7 +29,7 @@ public theorem win_200003_38 : Winning 30 0x200003 0x38 :=
      True.intro⟩
 
 public theorem win_200003_54 : Winning 30 0x200003 0x54 :=
-  node 5 3 false
+  nodePacked 5 3 false
     [(0x7bde7bde7bde3b88, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x4000, .force 10 15 (.force 13 9 (.force 41 61 (.force 37 53 (.force 49 25 (.fork 33 17 45)))))),
     (0x8401840184018000, .force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45))))),
@@ -39,7 +39,7 @@ public theorem win_200003_54 : Winning 30 0x200003 0x54 :=
      True.intro⟩
 
 public theorem win_200003_58 : Winning 30 0x200003 0x58 :=
-  node 5 2 false
+  nodePacked 5 2 false
     [(0xddddddddddddcd84, .force 37 53 (.force 41 61 (.force 33 45 (.force 49 17 (.fork 13 9 25))))),
     (0x1000, .force 9 13 (.force 15 10 (.force 63 42 (.force 31 47 (.force 37 53 (.fork 26 16 48)))))),
     (0x2202220222022000, .force 15 10 (.force 37 53 (.force 48 26 (.force 32 16 (.fork 42 47 63))))),
@@ -49,7 +49,7 @@ public theorem win_200003_58 : Winning 30 0x200003 0x58 :=
      True.intro⟩
 
 public theorem win_200003_64 : Winning 30 0x200003 0x64 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0x3f77bbbfdd9daa08, .force 29 17 (.force 63 42 (.force 12 46 (.force 38 51 (.fork 4 8 55))))),
     (0xc000040000000100, .force 17 29 (.force 41 61 (.force 57 9 (.force 51 34 (.force 60 54 (.force 20 40 (.fork 22 3 23))))))),
     (0x1000, .force 41 61 (.force 9 57 (.force 42 63 (.force 40 43 (.force 8 59 (.force 56 24 (.fork 11 10 26))))))),
@@ -62,7 +62,7 @@ public theorem win_200003_64 : Winning 30 0x200003 0x64 :=
      True.intro⟩
 
 public theorem win_200003_68 : Winning 30 0x200003 0x68 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x7777bbbbdddded04, .force 17 34 (.force 25 29 (.force 63 42 (.force 55 59 (.fork 38 4 12))))),
     (0x422020000, .force 61 41 (.force 63 42 (.force 59 55 (.force 60 62 (.force 57 54 (.force 53 49 (.fork 58 48 56))))))),
     (0x8880444000000000, .force 17 34 (.force 49 33 (.force 48 50 (.force 25 29 (.force 37 13 (.force 26 15 (.fork 16 31 32)))))))]
@@ -74,7 +74,7 @@ public theorem win_200003_68 : Winning 30 0x200003 0x68 :=
      True.intro⟩
 
 public theorem win_200003_70 : Winning 30 0x200003 0x70 :=
-  node 7 2 false
+  nodePacked 7 2 false
     [(0x4, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 3 22 (.force 11 15 (.force 56 26 (.force 8 24 (.force 25 59 (.fork 9 10 57)))))))))),
     (0x4ffff1ffff0fbb00, .force 3 2 (.force 41 61 (.force 22 60 (.force 63 42 (.fork 23 20 43))))),
     (0x4400, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.fork 3 2 22))))),
@@ -88,7 +88,7 @@ public theorem win_200003_70 : Winning 30 0x200003 0x70 :=
      True.intro⟩
 
 public theorem win_200003_94 : Winning 30 0x200003 0x94 :=
-  node 5 3 false
+  nodePacked 5 3 false
     [(0xdfdddddfdddddd48, .force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45))))),
     (0x2002220022022200, .force 15 10 (.force 37 53 (.force 42 63 (.force 48 26 (.fork 32 16 47))))),
     (0x20002000000000, .force 9 13 (.force 10 15 (.force 11 8 (.force 41 61 (.force 26 56 (.fork 42 58 63))))))]
@@ -96,7 +96,7 @@ public theorem win_200003_94 : Winning 30 0x200003 0x94 :=
     True.intro
 
 public theorem win_200003_98 : Winning 30 0x200003 0x98 :=
-  node 5 2 false
+  nodePacked 5 2 false
     [(0x7bde7bdf7bde7b44, .force 15 10 (.force 63 42 (.force 31 47 (.force 37 53 (.fork 26 16 48))))),
     (0x8401840084010400, .force 13 9 (.force 37 53 (.force 41 61 (.force 49 25 (.fork 33 17 45))))),
     (0x20002000000000, .force 9 13 (.force 10 15 (.force 11 8 (.force 41 61 (.force 26 56 (.fork 42 58 63))))))]
@@ -105,7 +105,7 @@ public theorem win_200003_98 : Winning 30 0x200003 0x98 :=
      True.intro⟩
 
 public theorem win_200003_a4 : Winning 30 0x200003 0xa4 :=
-  node 4 3 false
+  nodePacked 4 3 false
     [(0x3777bbbbdd9dee48, .force 12 8 (.force 63 42 (.force 29 46 (.force 25 17 (.fork 38 51 55))))),
     (0x401100, .force 38 55 (.force 41 61 (.force 42 63 (.force 40 43 (.force 44 35 (.force 36 32 (.fork 20 52 60))))))),
     (0xc808440422020000, .force 12 8 (.force 38 55 (.force 41 61 (.force 44 35 (.force 60 28 (.force 20 40 (.fork 22 3 23))))))),
@@ -114,7 +114,7 @@ public theorem win_200003_a4 : Winning 30 0x200003 0xa4 :=
     True.intro
 
 public theorem win_200003_a8 : Winning 30 0x200003 0xa8 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x7777bbbbdddd6704, .force 63 42 (.force 17 34 (.force 55 59 (.force 25 29 (.fork 38 4 12))))),
     (0x404422021000, .force 61 41 (.force 63 42 (.force 60 62 (.force 57 54 (.force 53 49 (.force 59 55 (.fork 58 48 56))))))),
     (0x40000000000, .force 17 34 (.force 49 33 (.force 48 50 (.force 25 29 (.force 37 13 (.force 38 12 (.force 39 36 (.fork 15 26 27)))))))),
@@ -127,7 +127,7 @@ public theorem win_200003_a8 : Winning 30 0x200003 0xa8 :=
      True.intro⟩
 
 public theorem win_200003_b0 : Winning 30 0x200003 0xb0 :=
-  node 6 2 false
+  nodePacked 6 2 false
     [(0x4, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 3 22 (.force 9 12 (.force 25 57 (.force 8 59 (.force 11 10 (.fork 56 24 26)))))))))),
     (0x4ffff1ffff0fff00, .force 3 2 (.force 41 61 (.force 22 60 (.force 63 42 (.fork 23 20 43))))),
     (0xc0000900000, .force 3 2 (.force 12 9 (.force 41 61 (.force 22 60 (.force 38 54 (.force 35 44 (.fork 51 19 25))))))),
@@ -140,7 +140,7 @@ public theorem win_200003_b0 : Winning 30 0x200003 0xb0 :=
      True.intro⟩
 
 public theorem win_200003_d0 : Winning 30 0x200003 0xd0 :=
-  node 5 2 false
+  nodePacked 5 2 false
     [(0x90000c0000d04404, .force 37 53 (.force 13 9 (.force 25 49 (.force 61 41 (.fork 29 17 45))))),
     (0x2000020000000008, .force 15 10 (.force 37 53 (.force 42 63 (.force 48 26 (.fork 32 16 47))))),
     (0x4ffff1ffff0fbb00, .force 3 2 (.force 41 61 (.force 22 60 (.force 63 42 (.fork 23 20 43)))))]
@@ -148,7 +148,7 @@ public theorem win_200003_d0 : Winning 30 0x200003 0xd0 :=
     True.intro
 
 public theorem win_200003_e0 : Winning 30 0x200003 0xe0 :=
-  node 4 2 false
+  nodePacked 4 2 false
     [(0x7f77bb3fdd5dee0c, .force 12 8 (.force 38 55 (.force 25 51 (.force 63 42 (.fork 29 17 46))))),
     (0x8840c022821100, .force 3 2 (.force 41 61 (.force 42 63 (.force 40 43 (.fork 60 20 22))))),
     (0x8000040000000000, .force 12 8 (.force 38 55 (.force 41 61 (.force 44 35 (.force 3 2 (.fork 60 22 28))))))]
@@ -156,7 +156,7 @@ public theorem win_200003_e0 : Winning 30 0x200003 0xe0 :=
     True.intro
 
 public theorem win_200003_10c : Winning 30 0x200003 0x10c :=
-  node 37 4 false
+  nodePacked 37 4 false
     [(0xdfdddddddddddcd0, .force 41 61 (.force 33 45 (.force 49 17 (.force 5 53 (.fork 13 9 25))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53)))))]
@@ -164,7 +164,7 @@ public theorem win_200003_10c : Winning 30 0x200003 0x10c :=
     True.intro
 
 public theorem win_200003_114 : Winning 30 0x200003 0x114 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde7ac8, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x8001840184018400, .force 41 61 (.force 33 45 (.force 49 17 (.force 5 53 (.fork 13 9 25)))))]
@@ -172,7 +172,7 @@ public theorem win_200003_114 : Winning 30 0x200003 0x114 :=
     True.intro
 
 public theorem win_200003_118 : Winning 30 0x200003 0x118 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0xdfdddddddddddcc4, .force 41 61 (.force 33 45 (.force 49 17 (.force 5 53 (.fork 13 9 25))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53)))))]
@@ -180,7 +180,7 @@ public theorem win_200003_118 : Winning 30 0x200003 0x118 :=
     True.intro
 
 public theorem win_200003_124 : Winning 30 0x200003 0x124 :=
-  node 51 3 false
+  nodePacked 51 3 false
     [(0x3773fbbbdd99eec8, .force 17 34 (.force 25 29 (.force 38 12 (.force 63 42 (.fork 55 4 59))))),
     (0x800004022401010, .force 61 41 (.force 17 34 (.force 49 33 (.force 57 53 (.force 60 54 (.fork 63 42 62)))))),
     (0x4000400060000, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 3 22 (.force 35 19 (.force 57 54 (.force 38 44 (.fork 25 9 12))))))))),
@@ -189,7 +189,7 @@ public theorem win_200003_124 : Winning 30 0x200003 0x124 :=
     True.intro
 
 public theorem win_200003_128 : Winning 30 0x200003 0x128 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x7777bbbbddddeec4, .force 17 34 (.force 25 29 (.force 63 42 (.force 55 59 (.fork 38 4 12))))),
     (0x404422021010, .force 61 41 (.force 63 42 (.force 59 55 (.force 60 62 (.force 57 54 (.force 53 49 (.fork 58 48 56))))))),
     (0x8880040000000000, .force 17 34 (.force 49 33 (.force 48 50 (.force 25 29 (.force 37 13 (.force 26 15 (.fork 16 31 32)))))))]
@@ -197,7 +197,7 @@ public theorem win_200003_128 : Winning 30 0x200003 0x128 :=
     True.intro
 
 public theorem win_200003_144 : Winning 30 0x200003 0x144 :=
-  node 10 3 false
+  nodePacked 10 3 false
     [(0x7bfefbde7bde7a08, .force 15 5 (.force 42 63 (.force 26 58 (.force 48 37 (.fork 16 31 32))))),
     (0x8401040184010090, .force 5 15 (.force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45)))))),
     (0x2000008020, .force 41 61 (.force 42 63 (.force 26 58 (.force 40 43 (.force 56 11 (.force 60 20 (.force 48 52 (.fork 16 31 32))))))))]
@@ -205,7 +205,7 @@ public theorem win_200003_144 : Winning 30 0x200003 0x144 :=
     True.intro
 
 public theorem win_200003_184 : Winning 30 0x200003 0x184 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0xdfdddddddddddc58, .force 41 61 (.force 33 45 (.force 49 17 (.force 5 53 (.fork 13 9 25))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53)))))]
@@ -213,7 +213,7 @@ public theorem win_200003_184 : Winning 30 0x200003 0x184 :=
     True.intro
 
 public theorem win_200003_214 : Winning 30 0x200003 0x214 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde79c8, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x20000000000020, .force 42 63 (.force 41 61 (.force 33 45 (.force 32 47 (.force 34 35 (.fork 17 49 51)))))),
     (0x8001840184018400, .force 53 5 (.force 61 41 (.force 49 57 (.force 25 13 (.fork 17 29 33)))))]
@@ -221,7 +221,7 @@ public theorem win_200003_214 : Winning 30 0x200003 0x214 :=
     True.intro
 
 public theorem win_200003_218 : Winning 30 0x200003 0x218 :=
-  node 5 2 false
+  nodePacked 5 2 false
     [(0x7bde7bdf7bde6084, .force 63 42 (.force 15 10 (.force 31 47 (.force 37 53 (.fork 26 16 48))))),
     (0x84018d00, .force 37 53 (.force 41 61 (.force 42 63 (.force 43 40 (.force 45 33 (.force 47 32 (.force 35 39 (.fork 44 38 46)))))))),
     (0x21002000000000, .force 15 10 (.force 61 41 (.force 63 42 (.force 60 62 (.force 45 30 (.force 29 13 (.force 47 31 (.fork 46 12 44)))))))),
@@ -233,7 +233,7 @@ public theorem win_200003_218 : Winning 30 0x200003 0x218 :=
      True.intro⟩
 
 public theorem win_200003_224 : Winning 30 0x200003 0x224 :=
-  node 38 3 false
+  nodePacked 38 3 false
     [(0x7f77bbbbddddecc8, .force 42 63 (.force 34 46 (.force 51 17 (.force 4 55 (.fork 12 8 25))))),
     (0x88000022021110, .force 41 61 (.force 35 44 (.force 42 63 (.force 43 40 (.force 47 39 (.force 32 37 (.fork 34 33 46))))))),
     (0x8000440400000000, .force 4 55 (.force 12 8 (.force 41 61 (.force 44 35 (.force 60 28 (.force 20 40 (.fork 22 3 23)))))))]
@@ -241,7 +241,7 @@ public theorem win_200003_224 : Winning 30 0x200003 0x224 :=
     True.intro
 
 public theorem win_200003_228 : Winning 30 0x200003 0x228 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x7777bbbbdddded84, .force 63 42 (.force 17 34 (.force 55 59 (.force 25 29 (.fork 38 4 12))))),
     (0x800404022000010, .force 17 34 (.force 49 33 (.force 61 41 (.force 57 53 (.force 60 54 (.fork 63 42 62)))))),
     (0x400020000, .force 61 41 (.force 63 42 (.force 60 62 (.force 57 54 (.force 53 49 (.force 59 55 (.fork 58 48 56))))))),
@@ -252,7 +252,7 @@ public theorem win_200003_228 : Winning 30 0x200003 0x228 :=
      True.intro⟩
 
 public theorem win_200003_414 : Winning 30 0x200003 0x414 :=
-  node 5 3 false
+  nodePacked 5 3 false
     [(0xdfdddddfdddd9088, .force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45))))),
     (0x22022b00, .force 37 53 (.force 41 61 (.force 42 63 (.force 32 47 (.force 40 43 (.force 44 36 (.force 35 38 (.fork 33 34 45)))))))),
     (0x2000000000, .force 9 13 (.force 41 61 (.force 25 57 (.force 29 17 (.force 63 42 (.force 12 46 (.force 38 51 (.force 44 35 (.force 60 28 (.fork 3 6 22)))))))))),
@@ -266,7 +266,7 @@ public theorem win_200003_414 : Winning 30 0x200003 0x414 :=
      True.intro⟩
 
 public theorem win_200003_418 : Winning 30 0x200003 0x418 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0xdfddddddddddd9c4, .force 41 61 (.force 33 45 (.force 49 17 (.force 13 25 (.fork 5 9 53))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 53 5 (.force 63 42 (.force 48 58 (.force 26 15 (.fork 16 31 32)))))]
@@ -274,7 +274,7 @@ public theorem win_200003_418 : Winning 30 0x200003 0x418 :=
     True.intro
 
 public theorem win_200003_424 : Winning 30 0x200003 0x424 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0x7773bbbbddd9ab08, .force 17 29 (.force 51 34 (.force 38 12 (.force 55 4 (.fork 63 42 59))))),
     (0x8c404420061090, .force 41 61 (.force 57 9 (.force 42 63 (.force 43 40 (.force 59 8 (.force 11 27 (.fork 56 26 58))))))),
     (0x8800040000000000, .force 17 29 (.force 41 61 (.force 57 9 (.force 51 34 (.force 60 54 (.force 20 40 (.fork 22 3 23)))))))]
@@ -284,7 +284,7 @@ public theorem win_200003_424 : Winning 30 0x200003 0x424 :=
      True.intro⟩
 
 public theorem win_200003_428 : Winning 30 0x200003 0x428 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x7f77b3bbfd5deac4, .force 34 17 (.force 42 63 (.force 38 46 (.force 12 25 (.fork 4 8 55))))),
     (0x404402821110, .force 61 41 (.force 63 42 (.force 59 55 (.force 60 62 (.force 57 54 (.force 53 49 (.fork 58 48 56))))))),
     (0x80800c0000000000, .force 17 34 (.force 49 33 (.force 48 50 (.force 25 29 (.force 37 13 (.force 26 15 (.fork 16 31 32)))))))]
@@ -292,7 +292,7 @@ public theorem win_200003_428 : Winning 30 0x200003 0x428 :=
     True.intro
 
 public theorem win_200003_484 : Winning 30 0x200003 0x484 :=
-  node 5 3 false
+  nodePacked 5 3 false
     [(0xdfdddddfdddd9018, .force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45))))),
     (0x22022b00, .force 37 53 (.force 41 61 (.force 42 63 (.force 32 47 (.force 40 43 (.force 44 36 (.force 35 38 (.fork 33 34 45)))))))),
     (0x2000000000, .force 42 63 (.force 9 13 (.force 41 61 (.force 25 57 (.force 8 59 (.force 12 4 (.force 51 38 (.fork 17 29 34)))))))),
@@ -305,7 +305,7 @@ public theorem win_200003_484 : Winning 30 0x200003 0x484 :=
      True.intro⟩
 
 public theorem win_200003_488 : Winning 30 0x200003 0x488 :=
-  node 25 2 false
+  nodePacked 25 2 false
     [(0xcfdddddfdd9d5154, .force 29 17 (.force 61 41 (.force 13 45 (.force 37 49 (.fork 5 9 53))))),
     (0x3022222000402220, .force 17 29 (.force 51 34 (.force 12 38 (.force 42 63 (.fork 8 4 59))))),
     (0x20020000, .force 41 61 (.force 42 63 (.force 43 40 (.force 59 8 (.force 11 27 (.force 56 26 (.fork 57 9 58)))))))]
@@ -315,7 +315,7 @@ public theorem win_200003_488 : Winning 30 0x200003 0x488 :=
      True.intro⟩
 
 public theorem win_200003_504 : Winning 30 0x200003 0x504 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0xdfdddddfdddd9098, .force 29 17 (.force 61 41 (.force 13 45 (.force 37 49 (.fork 5 9 53))))),
     (0x2022222000002020, .force 17 29 (.force 51 34 (.force 38 12 (.force 55 4 (.fork 63 42 59))))),
     (0x20020000, .force 41 61 (.force 9 57 (.force 13 5 (.force 42 63 (.force 40 43 (.force 60 20 (.force 3 22 (.force 12 6 (.force 14 15 (.force 44 28 (.fork 38 35 51)))))))))))]
@@ -327,7 +327,7 @@ public theorem win_200003_504 : Winning 30 0x200003 0x504 :=
      True.intro⟩
 
 public theorem win_200003_508 : Winning 30 0x200003 0x508 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0xdfddddddddddd0d4, .force 41 61 (.force 33 45 (.force 5 53 (.force 49 17 (.fork 13 9 25))))),
     (0x20000002000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220220022000, .force 53 5 (.force 63 42 (.force 48 58 (.force 26 15 (.fork 16 31 32)))))]
@@ -337,7 +337,7 @@ public theorem win_200003_508 : Winning 30 0x200003 0x508 :=
      True.intro⟩
 
 public theorem win_200003_604 : Winning 30 0x200003 0x604 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0xddddfddddddd9098, .force 17 29 (.force 49 33 (.force 61 41 (.force 37 13 (.fork 53 5 57))))),
     (0x2222022200002020, .force 42 63 (.force 8 59 (.force 12 4 (.force 51 38 (.fork 17 29 34))))),
     (0x20020000, .force 42 63 (.force 8 59 (.force 12 4 (.force 41 61 (.force 40 43 (.force 60 20 (.force 28 44 (.fork 22 3 19))))))))]
@@ -349,7 +349,7 @@ public theorem win_200003_604 : Winning 30 0x200003 0x604 :=
      True.intro⟩
 
 public theorem win_200003_608 : Winning 30 0x200003 0x608 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0x7bdefbde7bde6014, .force 53 5 (.force 63 42 (.force 48 58 (.force 26 15 (.fork 16 31 32))))),
     (0x20000000000020, .force 42 63 (.force 41 61 (.force 33 45 (.force 32 47 (.force 34 35 (.fork 17 49 51)))))),
     (0x8401040184018080, .force 53 5 (.force 61 41 (.force 49 57 (.force 25 13 (.fork 17 29 33)))))]
@@ -361,7 +361,7 @@ public theorem win_200003_608 : Winning 30 0x200003 0x608 :=
      True.intro⟩
 
 public theorem win_200003_700 : Winning 30 0x200003 0x700 :=
-  node 11 2 false
+  nodePacked 11 2 false
     [(0x404c, .force 41 61 (.force 26 56 (.force 16 31 (.force 48 32 (.force 37 15 (.force 53 5 (.fork 63 42 58))))))),
     (0x4ffff0ffff8fb0b0, .force 3 2 (.force 41 61 (.force 42 63 (.force 60 22 (.fork 40 20 43))))),
     (0x90000c0000500000, .force 3 2 (.force 15 7 (.force 41 61 (.force 26 56 (.force 16 31 (.fork 48 32 37)))))),
@@ -370,7 +370,7 @@ public theorem win_200003_700 : Winning 30 0x200003 0x700 :=
     True.intro
 
 public theorem win_200003_814 : Winning 30 0x200003 0x814 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0xdfddddddddddd5c8, .force 41 61 (.force 33 45 (.force 49 17 (.force 13 25 (.fork 5 9 53))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 42 63 (.force 32 47 (.force 48 16 (.force 5 53 (.fork 15 10 26)))))]
@@ -378,7 +378,7 @@ public theorem win_200003_814 : Winning 30 0x200003 0x814 :=
     True.intro
 
 public theorem win_200003_818 : Winning 30 0x200003 0x818 :=
-  node 15 2 false
+  nodePacked 15 2 false
     [(0x7bde7bdf7bde70c4, .force 63 42 (.force 5 10 (.force 31 47 (.force 37 53 (.fork 26 16 48))))),
     (0x20002000000720, .force 61 41 (.force 63 42 (.force 47 31 (.force 60 62 (.force 45 30 (.force 29 13 (.fork 46 12 44))))))),
     (0x8401840084010000, .force 5 10 (.force 37 53 (.force 41 61 (.force 33 45 (.force 49 17 (.fork 13 9 25))))))]
@@ -386,7 +386,7 @@ public theorem win_200003_818 : Winning 30 0x200003 0x818 :=
     True.intro
 
 public theorem win_200003_824 : Winning 30 0x200003 0x824 :=
-  node 38 3 false
+  nodePacked 38 3 false
     [(0x7f77bbbbdddde6c8, .force 42 63 (.force 34 46 (.force 51 17 (.force 12 25 (.fork 4 8 55))))),
     (0x88000022021110, .force 41 61 (.force 35 44 (.force 42 63 (.force 43 40 (.force 47 39 (.force 32 37 (.fork 34 33 46))))))),
     (0x8000440400000000, .force 4 55 (.force 12 8 (.force 41 61 (.force 44 35 (.force 60 28 (.force 20 40 (.fork 22 3 23)))))))]
@@ -394,7 +394,7 @@ public theorem win_200003_824 : Winning 30 0x200003 0x824 :=
     True.intro
 
 public theorem win_200003_828 : Winning 30 0x200003 0x828 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0x77f7f3bbdd5d6644, .force 17 34 (.force 25 29 (.force 42 63 (.force 12 38 (.fork 8 4 59))))),
     (0x4422821110, .force 61 41 (.force 63 42 (.force 59 55 (.force 60 62 (.force 57 54 (.force 53 49 (.fork 58 48 56))))))),
     (0x40000000000, .force 17 34 (.force 49 33 (.force 48 50 (.force 32 16 (.force 25 29 (.force 37 13 (.force 38 12 (.force 39 36 (.fork 15 26 27))))))))),
@@ -405,7 +405,7 @@ public theorem win_200003_828 : Winning 30 0x200003 0x828 :=
      True.intro⟩
 
 public theorem win_200003_904 : Winning 30 0x200003 0x904 :=
-  node 9 3 false
+  nodePacked 9 3 false
     [(0xddfdfdddddddd4d8, .force 13 5 (.force 41 61 (.force 25 57 (.force 49 37 (.fork 17 29 33))))),
     (0x2000002020, .force 41 61 (.force 25 57 (.force 29 17 (.force 63 42 (.force 12 46 (.force 3 6 (.force 22 60 (.fork 23 20 43)))))))),
     (0x2202020222020000, .force 5 13 (.force 15 10 (.force 37 53 (.force 26 48 (.force 31 16 (.fork 63 42 47))))))]
@@ -413,7 +413,7 @@ public theorem win_200003_904 : Winning 30 0x200003 0x904 :=
     True.intro
 
 public theorem win_200003_c04 : Winning 30 0x200003 0xc04 :=
-  node 25 3 false
+  nodePacked 25 3 false
     [(0xddfdfddddddd9098, .force 17 29 (.force 49 33 (.force 13 37 (.force 41 61 (.fork 9 5 57))))),
     (0x2202022200002020, .force 17 29 (.force 51 34 (.force 12 38 (.force 42 63 (.fork 8 4 59))))),
     (0x20020000, .force 41 61 (.force 42 63 (.force 57 9 (.force 8 59 (.force 12 4 (.force 51 38 (.force 60 54 (.fork 40 20 43))))))))]
@@ -425,7 +425,7 @@ public theorem win_200003_c04 : Winning 30 0x200003 0xc04 :=
      True.intro⟩
 
 public theorem win_200003_c08 : Winning 30 0x200003 0xc08 :=
-  node 25 2 false
+  nodePacked 25 2 false
     [(0x77f7bbbbdddd6064, .force 17 29 (.force 51 34 (.force 12 38 (.force 8 4 (.fork 42 59 63))))),
     (0x8808444400001010, .force 41 61 (.force 9 57 (.force 13 5 (.force 49 37 (.fork 17 29 33))))),
     (0x20020000, .force 41 61 (.force 42 63 (.force 57 9 (.force 8 59 (.force 12 4 (.force 51 38 (.force 60 54 (.fork 40 20 43))))))))]
@@ -437,7 +437,7 @@ public theorem win_200003_c08 : Winning 30 0x200003 0xc08 :=
      True.intro⟩
 
 public theorem win_200003_d00 : Winning 30 0x200003 0xd00 :=
-  node 9 2 false
+  nodePacked 9 2 false
     [(0xddfdfdddddddd0dc, .force 13 5 (.force 41 61 (.force 25 57 (.force 49 37 (.fork 17 29 33))))),
     (0x202002222022020, .force 3 2 (.force 41 61 (.force 42 63 (.force 60 22 (.fork 40 20 43))))),
     (0x2000020000000000, .force 5 13 (.force 3 2 (.force 6 12 (.force 4 7 (.force 38 55 (.force 22 54 (.force 23 20 (.fork 63 42 43))))))))]
@@ -445,7 +445,7 @@ public theorem win_200003_d00 : Winning 30 0x200003 0xd00 :=
     True.intro
 
 public theorem win_200003_e00 : Winning 30 0x200003 0xe00 :=
-  node 8 2 false
+  nodePacked 8 2 false
     [(0x77f7f3bbd5dde0ec, .force 12 4 (.force 42 63 (.force 25 59 (.force 51 38 (.fork 17 29 34))))),
     (0x80800442a021010, .force 3 2 (.force 41 61 (.force 42 63 (.force 60 22 (.fork 40 20 43))))),
     (0x40000000000, .force 4 12 (.force 3 2 (.force 41 61 (.force 38 55 (.force 22 60 (.force 6 54 (.force 7 5 (.force 20 23 (.fork 52 36 37))))))))),
@@ -454,7 +454,7 @@ public theorem win_200003_e00 : Winning 30 0x200003 0xe00 :=
     True.intro
 
 public theorem win_200003_1014 : Winning 30 0x200003 0x1014 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0xdfddddddddddcdc8, .force 41 61 (.force 33 45 (.force 49 17 (.force 5 53 (.fork 13 9 25))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 5 53 (.force 15 10 (.force 48 26 (.force 32 16 (.fork 42 47 63)))))]
@@ -462,7 +462,7 @@ public theorem win_200003_1014 : Winning 30 0x200003 0x1014 :=
     True.intro
 
 public theorem win_200003_1024 : Winning 30 0x200003 0x1024 :=
-  node 17 3 false
+  nodePacked 17 3 false
     [(0xd01d9d0ffd9efd8, .force 61 41 (.force 51 34 (.force 49 33 (.force 57 53 (.force 60 54 (.fork 63 42 62)))))),
     (0x8000000000040000, .force 33 49 (.force 34 51 (.force 32 35 (.force 48 16 (.force 41 61 (.force 37 45 (.force 26 15 (.force 56 11 (.force 60 52 (.force 40 20 (.fork 42 43 47))))))))))),
     (0x40b2042b00000000, .force 51 34 (.force 25 29 (.force 41 61 (.force 57 9 (.force 60 54 (.force 20 40 (.fork 22 3 23))))))),
@@ -472,7 +472,7 @@ public theorem win_200003_1024 : Winning 30 0x200003 0x1024 :=
     True.intro
 
 public theorem win_200003_1028 : Winning 30 0x200003 0x1028 :=
-  node 51 2 false
+  nodePacked 51 2 false
     [(0xd04d9d0ff99ed94, .force 17 34 (.force 49 33 (.force 61 41 (.force 57 53 (.force 60 54 (.fork 63 42 62)))))),
     (0x2f00060000, .force 63 42 (.force 59 55 (.force 61 41 (.force 60 62 (.force 57 54 (.force 58 56 (.fork 53 48 49))))))),
     (0x72f0220000400000, .force 17 34 (.force 49 33 (.force 48 50 (.force 32 16 (.force 42 63 (.force 37 47 (.fork 25 13 29))))))),
@@ -484,7 +484,7 @@ public theorem win_200003_1028 : Winning 30 0x200003 0x1028 :=
      True.intro⟩
 
 public theorem win_200003_1104 : Winning 30 0x200003 0x1104 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0xddddfdddddddccd8, .force 53 5 (.force 61 41 (.force 49 57 (.force 17 33 (.fork 25 13 29))))),
     (0x20000000000220, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2202020222022000, .force 5 53 (.force 15 10 (.force 48 26 (.force 32 16 (.fork 42 47 63)))))]
@@ -492,7 +492,7 @@ public theorem win_200003_1104 : Winning 30 0x200003 0x1104 :=
     True.intro
 
 public theorem win_200003_200c : Winning 30 0x200003 0x200c :=
-  node 37 4 false
+  nodePacked 37 4 false
     [(0x7bde7bdefbde1b90, .force 5 53 (.force 15 10 (.force 48 26 (.force 32 16 (.fork 42 47 63))))),
     (0x42100000401c460, .force 41 61 (.force 42 63 (.force 47 32 (.force 43 40 (.force 35 39 (.force 44 38 (.fork 45 33 46))))))),
     (0x8000800100000000, .force 5 53 (.force 15 10 (.force 48 26 (.force 41 61 (.force 45 33 (.force 60 30 (.force 52 56 (.force 22 7 (.fork 20 23 40))))))))),
@@ -501,7 +501,7 @@ public theorem win_200003_200c : Winning 30 0x200003 0x200c :=
     True.intro
 
 public theorem win_200003_2014 : Winning 30 0x200003 0x2014 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde5bc8, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x21000084018420, .force 41 61 (.force 45 33 (.force 42 63 (.force 43 40 (.force 47 32 (.force 35 39 (.fork 44 38 46))))))),
     (0x8000840100000000, .force 5 53 (.force 41 61 (.force 45 33 (.force 15 10 (.force 60 30 (.force 20 40 (.fork 22 3 23)))))))]
@@ -509,7 +509,7 @@ public theorem win_200003_2014 : Winning 30 0x200003 0x2014 :=
     True.intro
 
 public theorem win_200003_2018 : Winning 30 0x200003 0x2018 :=
-  node 15 2 false
+  nodePacked 15 2 false
     [(0x7bde7bdf7bde5bc4, .force 63 42 (.force 5 10 (.force 31 47 (.force 37 53 (.fork 26 16 48))))),
     (0x20000000000420, .force 61 41 (.force 63 42 (.force 31 47 (.force 26 16 (.force 60 62 (.force 30 45 (.force 22 18 (.fork 20 23 40)))))))),
     (0x400800084010000, .force 41 61 (.force 5 10 (.force 37 53 (.force 45 33 (.force 60 30 (.force 40 20 (.fork 42 43 63))))))),
@@ -521,7 +521,7 @@ public theorem win_200003_2018 : Winning 30 0x200003 0x2018 :=
     True.intro
 
 public theorem win_200003_2024 : Winning 30 0x200003 0x2024 :=
-  node 38 3 false
+  nodePacked 38 3 false
     [(0x7777bbbbfdddcec8, .force 42 63 (.force 4 55 (.force 34 46 (.force 12 8 (.fork 51 17 25))))),
     (0x80000000001110, .force 41 61 (.force 35 44 (.force 42 63 (.force 43 40 (.force 47 39 (.force 32 37 (.fork 34 33 46))))))),
     (0x8808440402020000, .force 4 55 (.force 41 61 (.force 44 35 (.force 12 8 (.force 60 28 (.force 20 40 (.fork 22 3 23)))))))]
@@ -529,7 +529,7 @@ public theorem win_200003_2024 : Winning 30 0x200003 0x2024 :=
     True.intro
 
 public theorem win_200003_2028 : Winning 30 0x200003 0x2028 :=
-  node 12 2 false
+  nodePacked 12 2 false
     [(0x7775bb9bfdddcec4, .force 4 8 (.force 38 55 (.force 51 25 (.force 34 17 (.fork 42 46 63))))),
     (0x802002000000110, .force 61 41 (.force 63 42 (.force 29 46 (.force 25 17 (.force 60 62 (.force 28 44 (.force 22 19 (.fork 20 23 40)))))))),
     (0x88404400020000, .force 8 4 (.force 41 61 (.force 42 63 (.force 43 40 (.force 59 25 (.force 11 27 (.force 10 9 (.fork 26 56 58)))))))),
@@ -538,7 +538,7 @@ public theorem win_200003_2028 : Winning 30 0x200003 0x2028 :=
     True.intro
 
 public theorem win_200003_2044 : Winning 30 0x200003 0x2044 :=
-  node 12 3 false
+  nodePacked 12 3 false
     [(0x7777bbbbfddd8aa8, .force 4 8 (.force 38 55 (.force 42 63 (.force 34 46 (.fork 51 17 25))))),
     (0x80000000000110, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 44 28 (.force 38 35 (.force 34 46 (.fork 51 17 25)))))))),
     (0x8808440402020000, .force 4 8 (.force 41 61 (.force 38 55 (.force 44 35 (.force 60 28 (.force 20 40 (.fork 22 3 23))))))),
@@ -549,7 +549,7 @@ public theorem win_200003_2044 : Winning 30 0x200003 0x2044 :=
      True.intro⟩
 
 public theorem win_200003_2084 : Winning 30 0x200003 0x2084 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde5b58, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x20000000008420, .force 41 61 (.force 45 33 (.force 42 63 (.force 43 40 (.force 47 32 (.force 44 46 (.fork 35 38 39))))))),
     (0x8001840184010000, .force 5 53 (.force 41 61 (.force 45 33 (.force 15 10 (.force 60 30 (.force 20 40 (.fork 22 3 23)))))))]
@@ -557,7 +557,7 @@ public theorem win_200003_2084 : Winning 30 0x200003 0x2084 :=
     True.intro
 
 public theorem win_200003_2104 : Winning 30 0x200003 0x2104 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde5ad8, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x21000084018420, .force 41 61 (.force 45 33 (.force 42 63 (.force 43 40 (.force 47 32 (.force 35 39 (.fork 44 38 46))))))),
     (0x8000840100000000, .force 5 53 (.force 15 10 (.force 41 61 (.force 45 33 (.force 60 30 (.force 22 3 (.fork 20 23 40)))))))]
@@ -565,7 +565,7 @@ public theorem win_200003_2104 : Winning 30 0x200003 0x2104 :=
     True.intro
 
 public theorem win_200003_2204 : Winning 30 0x200003 0x2204 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde59d8, .force 42 63 (.force 32 47 (.force 48 16 (.force 15 26 (.fork 5 10 53))))),
     (0x21000084018420, .force 41 61 (.force 45 33 (.force 42 63 (.force 43 40 (.force 47 32 (.force 35 39 (.fork 44 38 46))))))),
     (0x8000840100000000, .force 5 53 (.force 41 61 (.force 45 33 (.force 15 10 (.force 60 30 (.force 20 40 (.fork 22 3 23)))))))]
@@ -573,7 +573,7 @@ public theorem win_200003_2204 : Winning 30 0x200003 0x2204 :=
     True.intro
 
 public theorem win_200003_2404 : Winning 30 0x200003 0x2404 :=
-  node 12 3 false
+  nodePacked 12 3 false
     [(0x7777bbbbfddd80a8, .force 4 8 (.force 38 55 (.force 42 63 (.force 34 46 (.fork 51 17 25))))),
     (0x80000000000b10, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 44 28 (.force 38 35 (.force 34 46 (.fork 51 17 25)))))))),
     (0x8808440402020000, .force 4 8 (.force 41 61 (.force 38 55 (.force 44 35 (.force 60 28 (.force 20 40 (.fork 22 3 23))))))),
@@ -584,7 +584,7 @@ public theorem win_200003_2404 : Winning 30 0x200003 0x2404 :=
      True.intro⟩
 
 public theorem win_200003_2408 : Winning 30 0x200003 0x2408 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0x7bdefbde7bde0354, .force 53 5 (.force 63 42 (.force 48 58 (.force 26 15 (.fork 16 31 32))))),
     (0x42100008401d8a0, .force 41 61 (.force 42 63 (.force 43 40 (.force 47 32 (.force 35 39 (.force 44 38 (.fork 45 33 46))))))),
     (0x100000000, .force 53 5 (.force 61 41 (.force 49 57 (.force 17 33 (.force 63 42 (.force 48 58 (.force 26 15 (.fork 51 34 50)))))))),
@@ -593,7 +593,7 @@ public theorem win_200003_2408 : Winning 30 0x200003 0x2408 :=
     True.intro
 
 public theorem win_200003_2804 : Winning 30 0x200003 0x2804 :=
-  node 37 3 false
+  nodePacked 37 3 false
     [(0x7fde7bde7bde53d8, .force 42 63 (.force 32 47 (.force 48 16 (.force 5 53 (.fork 15 10 26))))),
     (0x21000084018420, .force 41 61 (.force 45 33 (.force 42 63 (.force 43 40 (.force 47 32 (.force 35 39 (.fork 44 38 46))))))),
     (0x8000840100000000, .force 5 53 (.force 41 61 (.force 45 33 (.force 15 10 (.force 60 30 (.force 20 40 (.fork 22 3 23)))))))]
@@ -601,7 +601,7 @@ public theorem win_200003_2804 : Winning 30 0x200003 0x2804 :=
     True.intro
 
 public theorem win_200003_3004 : Winning 30 0x200003 0x3004 :=
-  node 15 3 false
+  nodePacked 15 3 false
     [(0x7bde7bdefbde0b98, .force 5 10 (.force 37 53 (.force 48 26 (.force 32 16 (.fork 42 47 63))))),
     (0x20000000004460, .force 41 61 (.force 42 63 (.force 40 43 (.force 60 20 (.force 45 30 (.force 37 33 (.force 48 26 (.fork 32 16 47)))))))),
     (0x8401840104010000, .force 5 10 (.force 37 53 (.force 41 61 (.force 45 33 (.force 60 30 (.force 20 40 (.fork 22 3 23))))))),
@@ -610,7 +610,7 @@ public theorem win_200003_3004 : Winning 30 0x200003 0x3004 :=
     True.intro
 
 public theorem win_200003_4014 : Winning 30 0x200003 0x4014 :=
-  node 10 3 false
+  nodePacked 10 3 false
     [(0x7bfefbde7bde3b08, .force 15 5 (.force 42 63 (.force 26 58 (.force 48 37 (.fork 16 31 32))))),
     (0x2000008020, .force 41 61 (.force 42 63 (.force 43 40 (.force 26 58 (.force 11 56 (.force 59 27 (.fork 8 9 25))))))),
     (0x84010401840100c0, .force 5 15 (.force 13 9 (.force 37 53 (.force 25 49 (.force 61 41 (.fork 29 17 45))))))]
@@ -618,7 +618,7 @@ public theorem win_200003_4014 : Winning 30 0x200003 0x4014 :=
     True.intro
 
 public theorem win_200003_4018 : Winning 30 0x200003 0x4018 :=
-  node 37 2 false
+  nodePacked 37 2 false
     [(0xdfdddddddddd9dc4, .force 41 61 (.force 33 45 (.force 49 17 (.force 13 25 (.fork 5 9 53))))),
     (0x20000000000020, .force 42 63 (.force 32 47 (.force 41 61 (.force 33 45 (.force 34 35 (.fork 17 49 51)))))),
     (0x2002220222022200, .force 53 5 (.force 63 42 (.force 48 58 (.force 16 32 (.fork 26 15 31)))))]

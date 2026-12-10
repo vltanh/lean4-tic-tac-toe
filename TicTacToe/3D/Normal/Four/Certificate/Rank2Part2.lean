@@ -7,7 +7,7 @@ set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
 public theorem win_21_401000000 : Winning 31 0x21 0x401000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde7bdafade7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -24,7 +24,7 @@ public theorem win_21_401000000 : Winning 31 0x21 0x401000000 :=
      True.intro⟩
 
 public theorem win_21_800000002 : Winning 31 0x21 0x800000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7fde7bd6fbde7bdc, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -41,7 +41,7 @@ public theorem win_21_800000002 : Winning 31 0x21 0x800000002 :=
      True.intro⟩
 
 public theorem win_21_800000010 : Winning 31 0x21 0x800000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7bd77bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
     (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -58,7 +58,7 @@ public theorem win_21_800000010 : Winning 31 0x21 0x800000010 :=
      True.intro⟩
 
 public theorem win_21_800020000 : Winning 31 0x21 0x800020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7bd6fbdc7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -75,7 +75,7 @@ public theorem win_21_800020000 : Winning 31 0x21 0x800020000 :=
      True.intro⟩
 
 public theorem win_21_800040000 : Winning 31 0x21 0x800040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7bd6bb9a7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x140400000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -92,7 +92,7 @@ public theorem win_21_800040000 : Winning 31 0x21 0x800040000 :=
      True.intro⟩
 
 public theorem win_21_800100000 : Winning 31 0x21 0x800100000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7bd77bce7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
     (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -109,7 +109,7 @@ public theorem win_21_800100000 : Winning 31 0x21 0x800100000 :=
      True.intro⟩
 
 public theorem win_21_800200000 : Winning 31 0x21 0x800200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0xfffffff7ffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -125,7 +125,7 @@ public theorem win_21_800200000 : Winning 31 0x21 0x800200000 :=
      True.intro⟩
 
 public theorem win_21_801000000 : Winning 31 0x21 0x801000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7bd6f0de7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x10a000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -142,7 +142,7 @@ public theorem win_21_801000000 : Winning 31 0x21 0x801000000 :=
      True.intro⟩
 
 public theorem win_21_2000000002 : Winning 31 0x21 0x2000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     []
     [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20020008,
@@ -178,7 +178,7 @@ public theorem win_21_2000000002 : Winning 31 0x21 0x2000000002 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80020008,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8020008,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20088,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20808,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000028,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8028,
@@ -191,7 +191,7 @@ public theorem win_21_2000000002 : Winning 31 0x21 0x2000000002 :=
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_400028,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_68,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40020008,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_8002000000402),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_8002000000402),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20048,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2c,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_24008,
@@ -207,7 +207,7 @@ public theorem win_21_2000000002 : Winning 31 0x21 0x2000000002 :=
      True.intro⟩
 
 public theorem win_21_2000020000 : Winning 31 0x21 0x2000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_38,
@@ -231,7 +231,7 @@ public theorem win_21_2000020000 : Winning 31 0x21 0x2000020000 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_11008,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10108,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_10000018,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_208021_2000500400),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_208021_2000500400),
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000000000000018,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_100000000018,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_1000018,
@@ -272,7 +272,7 @@ public theorem win_21_2000020000 : Winning 31 0x21 0x2000020000 :=
      True.intro⟩
 
 public theorem win_21_2000040000 : Winning 31 0x21 0x2000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10020008,
@@ -337,7 +337,7 @@ public theorem win_21_2000040000 : Winning 31 0x21 0x2000040000 :=
      True.intro⟩
 
 public theorem win_21_2000200000 : Winning 31 0x21 0x2000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0xfffdffdffddf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2000002002800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -348,55 +348,55 @@ public theorem win_21_2000200000 : Winning 31 0x21 0x2000200000 :=
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200040,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200200,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000200400,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_4000408200),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_4000408200),
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_2000208000,
      True.intro⟩
 
 public theorem win_21_4000000002 : Winning 31 0x21 0x4000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7bde7b9efbde7bdc, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
-    ⟨move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym112 (by decide +kernel) (by decide +kernel) win_20000b_2000000000028004),
+    ⟨moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym112 (by decide +kernel) (by decide +kernel) win_20000b_2000000000028004),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000028000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_128000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_1000000000028000,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_6000000402),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000028000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000028000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_428000,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_20004000000402),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym0 (by decide +kernel) (by decide +kernel) win_208021_20004000000402),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_40000028000,
      True.intro⟩
 
 public theorem win_21_4000000010 : Winning 31 0x21 0x4000000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde7b9e7bde7bce, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
-    ⟨move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+    ⟨moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20000008020,
-     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
-     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8028,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000000008020,
-     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_408020,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8024,
-     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 47 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym126 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
      True.intro⟩
 
 public theorem win_21_4000020000 : Winning 31 0x21 0x4000020000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0xffffffbffffd0080, .force 1 2 (.force 9 13 (.force 10 15 (.force 8 11 (.fork 12 4 6))))),
     (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
     [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
     ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020002,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020004,
-     move_forces 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 12 6 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
-     move_forces 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 12 4 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
+     moveForcesPacked 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 12 6 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
+     moveForcesPacked 1 2 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 9 13 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 10 15 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 8 11 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 12 4 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym8 (by decide +kernel) (by decide +kernel) win_147d_40200c382))))),
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020200,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000020400,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_4000021000,
@@ -404,14 +404,14 @@ public theorem win_21_4000020000 : Winning 31 0x21 0x4000020000 :=
      True.intro⟩
 
 public theorem win_21_4000040000 : Winning 31 0x21 0x4000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde7b9efbda7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000010008000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_20010008000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10108000,
-     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_10c0002000000),
+     moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_10c0002000000),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_10008008,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000010008000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010008000,
@@ -421,7 +421,7 @@ public theorem win_21_4000040000 : Winning 31 0x21 0x4000040000 :=
      True.intro⟩
 
 public theorem win_21_4000100000 : Winning 31 0x21 0x4000100000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde7b9efbce7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -438,7 +438,7 @@ public theorem win_21_4000100000 : Winning 31 0x21 0x4000100000 :=
      True.intro⟩
 
 public theorem win_21_4000200000 : Winning 31 0x21 0x4000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0xff7fffbfffdf0080, .force 1 2 (.force 9 13 (.force 10 15 (.force 8 11 (.fork 12 4 6))))),
     (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -455,7 +455,7 @@ public theorem win_21_4000200000 : Winning 31 0x21 0x4000200000 :=
      True.intro⟩
 
 public theorem win_21_4001000000 : Winning 31 0x21 0x4001000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde7b9efade7bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -472,7 +472,7 @@ public theorem win_21_4001000000 : Winning 31 0x21 0x4001000000 :=
      True.intro⟩
 
 public theorem win_21_8000000002 : Winning 31 0x21 0x8000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7fde7b5f7bde7bdc, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
     (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -489,7 +489,7 @@ public theorem win_21_8000000002 : Winning 31 0x21 0x8000000002 :=
      True.intro⟩
 
 public theorem win_21_8000000010 : Winning 31 0x21 0x8000000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7b5f7bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
     (0x80000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -506,7 +506,7 @@ public theorem win_21_8000000010 : Winning 31 0x21 0x8000000010 :=
      True.intro⟩
 
 public theorem win_21_8000020000 : Winning 31 0x21 0x8000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7b5efbdc7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -523,7 +523,7 @@ public theorem win_21_8000020000 : Winning 31 0x21 0x8000020000 :=
      True.intro⟩
 
 public theorem win_21_8000040000 : Winning 31 0x21 0x8000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7b5ebb9a7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x140400000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -540,7 +540,7 @@ public theorem win_21_8000040000 : Winning 31 0x21 0x8000040000 :=
      True.intro⟩
 
 public theorem win_21_8000100000 : Winning 31 0x21 0x8000100000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7b5efbce7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -557,7 +557,7 @@ public theorem win_21_8000100000 : Winning 31 0x21 0x8000100000 :=
      True.intro⟩
 
 public theorem win_21_8000200000 : Winning 31 0x21 0x8000200000 :=
-  node 12 1 false
+  nodePacked 12 1 false
     [(0xff7fff7fff5f0804, .force 4 8 (.force 6 7 (.force 9 3 (.force 15 10 (.fork 13 1 14))))),
     (0x804080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13))))),
     (0x2000, .force 4 8 (.force 6 7 (.force 10 15 (.force 3 9 (.fork 2 1 14))))),
@@ -574,7 +574,7 @@ public theorem win_21_8000200000 : Winning 31 0x21 0x8000200000 :=
      True.intro⟩
 
 public theorem win_21_8001000000 : Winning 31 0x21 0x8001000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde7b4f7ade6bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47))))),
     (0x1080001000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -591,7 +591,7 @@ public theorem win_21_8001000000 : Winning 31 0x21 0x8001000000 :=
      True.intro⟩
 
 public theorem win_21_40000000002 : Winning 31 0x21 0x40000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     []
     [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000000020020000,
@@ -656,7 +656,7 @@ public theorem win_21_40000000002 : Winning 31 0x21 0x40000000002 :=
      True.intro⟩
 
 public theorem win_21_40000020000 : Winning 31 0x21 0x40000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000000000000030,
@@ -721,7 +721,7 @@ public theorem win_21_40000020000 : Winning 31 0x21 0x40000020000 :=
      True.intro⟩
 
 public theorem win_21_40000040000 : Winning 31 0x21 0x40000040000 :=
-  node 12 1 false
+  nodePacked 12 1 false
     [(0x4, .force 4 8 (.force 6 7 (.force 9 3 (.force 13 1 (.fork 15 10 14))))),
     (0xfffffbfffffb4080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13))))),
     (0x2800, .force 4 8 (.force 6 7 (.force 10 15 (.force 3 9 (.fork 2 1 14)))))]
@@ -737,14 +737,14 @@ public theorem win_21_40000040000 : Winning 31 0x21 0x40000040000 :=
      True.intro⟩
 
 public theorem win_21_40000200000 : Winning 31 0x21 0x40000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0xbffffbffff9f4080, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0x100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x4000000000402800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
     [1, 2, 4, 6, 9, 10, 12, 15] (by decide +kernel)
     ⟨transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200002,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200004,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym71 (by decide +kernel) (by decide +kernel) win_1049_4002004200),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym71 (by decide +kernel) (by decide +kernel) win_1049_4002004200),
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200040,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200200,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_40000200400,
@@ -753,7 +753,7 @@ public theorem win_21_40000200000 : Winning 31 0x21 0x40000200000 :=
      True.intro⟩
 
 public theorem win_21_80000000002 : Winning 31 0x21 0x80000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7bde73df7bde7bdc, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -770,7 +770,7 @@ public theorem win_21_80000000002 : Winning 31 0x21 0x80000000002 :=
      True.intro⟩
 
 public theorem win_21_80000000010 : Winning 31 0x21 0x80000000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bde73df7bde7bce, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -787,7 +787,7 @@ public theorem win_21_80000000010 : Winning 31 0x21 0x80000000010 :=
      True.intro⟩
 
 public theorem win_21_80000020000 : Winning 31 0x21 0x80000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde73defb5c7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -804,7 +804,7 @@ public theorem win_21_80000020000 : Winning 31 0x21 0x80000020000 :=
      True.intro⟩
 
 public theorem win_21_80000040000 : Winning 31 0x21 0x80000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde73debb1a7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x140c00008, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -821,7 +821,7 @@ public theorem win_21_80000040000 : Winning 31 0x21 0x80000040000 :=
      True.intro⟩
 
 public theorem win_21_80000100000 : Winning 31 0x21 0x80000100000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde73defb4e7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -838,7 +838,7 @@ public theorem win_21_80000100000 : Winning 31 0x21 0x80000100000 :=
      True.intro⟩
 
 public theorem win_21_80000200000 : Winning 31 0x21 0x80000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0xfffff7ffffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -854,7 +854,7 @@ public theorem win_21_80000200000 : Winning 31 0x21 0x80000200000 :=
      True.intro⟩
 
 public theorem win_21_80001000000 : Winning 31 0x21 0x80001000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7fde73def05e7bd6, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x10a800008, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -871,7 +871,7 @@ public theorem win_21_80001000000 : Winning 31 0x21 0x80001000000 :=
      True.intro⟩
 
 public theorem win_21_800000000002 : Winning 31 0x21 0x800000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     []
     [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80020020000,
@@ -911,7 +911,7 @@ public theorem win_21_800000000002 : Winning 31 0x21 0x800000000002 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000028000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80000020800,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80080000020,
-     move_forces 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym179 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
+     moveForcesPacked 37 53 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 48 26 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 32 16 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym179 (by decide +kernel) (by decide +kernel) win_100400700d000_c003008002401))))),
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_8000080000000020,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_880000000020,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80008000020,
@@ -936,7 +936,7 @@ public theorem win_21_800000000002 : Winning 31 0x21 0x800000000002 :=
      True.intro⟩
 
 public theorem win_21_800000020000 : Winning 31 0x21 0x800000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym176 (by decide +kernel) (by decide +kernel) win_200003_80000000030,
@@ -1001,7 +1001,7 @@ public theorem win_21_800000020000 : Winning 31 0x21 0x800000020000 :=
      True.intro⟩
 
 public theorem win_21_800000040000 : Winning 31 0x21 0x800000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_80010020000,
@@ -1066,7 +1066,7 @@ public theorem win_21_800000040000 : Winning 31 0x21 0x800000040000 :=
      True.intro⟩
 
 public theorem win_21_800000200000 : Winning 31 0x21 0x800000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x80, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0xffff7fffffdf4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -1082,12 +1082,12 @@ public theorem win_21_800000200000 : Winning 31 0x21 0x800000200000 :=
      True.intro⟩
 
 public theorem win_21_1000000000002 : Winning 31 0x21 0x1000000000002 :=
-  node 12 2 false
+  nodePacked 12 2 false
     []
     [2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000110,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000001010,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_8000000000284),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_8000000000284),
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000210,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000002010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_1000000000014,
@@ -1138,7 +1138,7 @@ public theorem win_21_1000000000002 : Winning 31 0x21 0x1000000000002 :=
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_2001000000000010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_5000000000010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_41000000000010,
-     move_forces 4 8 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_2b_401000000000014),
+     moveForcesPacked 4 8 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym64 (by decide +kernel) (by decide +kernel) win_2b_401000000000014),
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_4001000000000010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_9000000000010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_81000000000010,
@@ -1147,7 +1147,7 @@ public theorem win_21_1000000000002 : Winning 31 0x21 0x1000000000002 :=
      True.intro⟩
 
 public theorem win_21_1000000020000 : Winning 31 0x21 0x1000000020000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0xfffefffffffd0080, .force 1 2 (.force 9 13 (.force 12 6 (.force 8 4 (.fork 10 11 15))))),
     (0x4100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -1163,7 +1163,7 @@ public theorem win_21_1000000020000 : Winning 31 0x21 0x1000000020000 :=
      True.intro⟩
 
 public theorem win_21_1000000040000 : Winning 31 0x21 0x1000000040000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x80, .force 1 2 (.force 9 13 (.force 12 6 (.force 8 4 (.fork 10 11 15))))),
     (0x2004004100, .force 1 2 (.force 9 13 (.force 6 12 (.force 15 10 (.fork 7 4 11))))),
     (0xfffeffdffbfb2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -1179,7 +1179,7 @@ public theorem win_21_1000000040000 : Winning 31 0x21 0x1000000040000 :=
      True.intro⟩
 
 public theorem win_21_1000000200000 : Winning 31 0x21 0x1000000200000 :=
-  node 3 1 false
+  nodePacked 3 1 false
     [(0x4080, .force 1 2 (.force 9 13 (.force 10 15 (.force 12 6 (.fork 8 4 11))))),
     (0xfffeffffffdf0100, .force 15 10 (.force 1 2 (.force 7 11 (.force 9 13 (.fork 6 4 12))))),
     (0x2800, .force 2 1 (.force 10 15 (.force 6 14 (.force 12 9 (.fork 4 7 8)))))]
@@ -1190,12 +1190,12 @@ public theorem win_21_1000000200000 : Winning 31 0x21 0x1000000200000 :=
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200040,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200200,
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000200400,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_8000000408200),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym15 (by decide +kernel) (by decide +kernel) win_1049_8000000408200),
      transported sym0 (by decide +kernel) (by decide +kernel) win_29_1000000208000,
      True.intro⟩
 
 public theorem win_21_2000000000002 : Winning 31 0x21 0x2000000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7bdc7bdc7bdc7bdc, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
@@ -1215,7 +1215,7 @@ public theorem win_21_2000000000002 : Winning 31 0x21 0x2000000000002 :=
      True.intro⟩
 
 public theorem win_21_2000000000010 : Winning 31 0x21 0x2000000000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bdc7bde7bde7bce, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
@@ -1233,7 +1233,7 @@ public theorem win_21_2000000000010 : Winning 31 0x21 0x2000000000010 :=
      True.intro⟩
 
 public theorem win_21_2000000020000 : Winning 31 0x21 0x2000000020000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x5ddc7bdcfbdc7bdc, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
@@ -1253,7 +1253,7 @@ public theorem win_21_2000000020000 : Winning 31 0x21 0x2000000020000 :=
      True.intro⟩
 
 public theorem win_21_2000000040000 : Winning 31 0x21 0x2000000040000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x59dc7bdf7bda7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
@@ -1271,7 +1271,7 @@ public theorem win_21_2000000040000 : Winning 31 0x21 0x2000000040000 :=
      True.intro⟩
 
 public theorem win_21_2000000100000 : Winning 31 0x21 0x2000000100000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x5ddc7bdefbce7bde, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
@@ -1289,23 +1289,23 @@ public theorem win_21_2000000100000 : Winning 31 0x21 0x2000000100000 :=
      True.intro⟩
 
 public theorem win_21_2000000200000 : Winning 31 0x21 0x2000000200000 :=
-  node 12 1 false
+  nodePacked 12 1 false
     [(0xfffdffffffdf0804, .force 4 8 (.force 6 7 (.force 9 3 (.force 15 10 (.fork 13 1 14))))),
     (0x4080, .force 8 4 (.force 10 15 (.force 9 11 (.force 3 6 (.fork 1 2 13)))))]
     [1, 3, 4, 6, 8, 9, 10, 13, 15] (by decide +kernel)
     ⟨transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200010,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000201000,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400204),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400204),
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200200,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200004,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200040,
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000200400,
-     move_forces 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400210),
+     moveForcesPacked 15 10 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym66 (by decide +kernel) (by decide +kernel) win_1049_80000000400210),
      transported sym64 (by decide +kernel) (by decide +kernel) win_29_10000000208000,
      True.intro⟩
 
 public theorem win_21_2000001000000 : Winning 31 0x21 0x2000001000000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x59dc7bdf7ade7bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x2200000000000000, .force 15 10 (.force 63 42 (.force 31 47 (.force 26 16 (.fork 37 48 53)))))]
@@ -1323,7 +1323,7 @@ public theorem win_21_2000001000000 : Winning 31 0x21 0x2000001000000 :=
      True.intro⟩
 
 public theorem win_21_4000000000002 : Winning 31 0x21 0x4000000000002 :=
-  node 21 2 false
+  nodePacked 21 2 false
     [(0x7bda7bdf7bde7bdc, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -1340,7 +1340,7 @@ public theorem win_21_4000000000002 : Winning 31 0x21 0x4000000000002 :=
      True.intro⟩
 
 public theorem win_21_4000000000004 : Winning 31 0x21 0x4000000000004 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bda7bda7bda, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
@@ -1360,7 +1360,7 @@ public theorem win_21_4000000000004 : Winning 31 0x21 0x4000000000004 :=
      True.intro⟩
 
 public theorem win_21_4000000000008 : Winning 31 0x21 0x4000000000008 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bdf7bde7bd6, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -1377,7 +1377,7 @@ public theorem win_21_4000000000008 : Winning 31 0x21 0x4000000000008 :=
      True.intro⟩
 
 public theorem win_21_4000000000010 : Winning 31 0x21 0x4000000000010 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bdf7bde7bce, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -1394,7 +1394,7 @@ public theorem win_21_4000000000010 : Winning 31 0x21 0x4000000000010 :=
      True.intro⟩
 
 public theorem win_21_4000000000040 : Winning 31 0x21 0x4000000000040 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bde7bde7b9e, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48)))))]
@@ -1412,7 +1412,7 @@ public theorem win_21_4000000000040 : Winning 31 0x21 0x4000000000040 :=
      True.intro⟩
 
 public theorem win_21_4000000000080 : Winning 31 0x21 0x4000000000080 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bdf7bde7b5e, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -1429,7 +1429,7 @@ public theorem win_21_4000000000080 : Winning 31 0x21 0x4000000000080 :=
      True.intro⟩
 
 public theorem win_21_4000000000100 : Winning 31 0x21 0x4000000000100 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bde7bde7ade, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47))))),
     (0x100000000, .force 37 53 (.force 15 10 (.force 26 48 (.force 31 16 (.fork 63 42 47)))))]
@@ -1447,7 +1447,7 @@ public theorem win_21_4000000000100 : Winning 31 0x21 0x4000000000100 :=
      True.intro⟩
 
 public theorem win_21_4000000000200 : Winning 31 0x21 0x4000000000200 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bde7bde79de, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x80000000, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
@@ -1465,7 +1465,7 @@ public theorem win_21_4000000000200 : Winning 31 0x21 0x4000000000200 :=
      True.intro⟩
 
 public theorem win_21_4000000000400 : Winning 31 0x21 0x4000000000400 :=
-  node 21 1 false
+  nodePacked 21 1 false
     []
     [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] (by decide +kernel)
     ⟨transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040020000,
@@ -1490,7 +1490,7 @@ public theorem win_21_4000000000400 : Winning 31 0x21 0x4000000000400 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000100,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2010000040000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2001000040000000,
-     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801040000000400),
+     moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801040000000400),
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040100000000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000001040000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000140000000,
@@ -1502,7 +1502,7 @@ public theorem win_21_4000000000400 : Winning 31 0x21 0x4000000000400 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000048000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000080,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000008,
-     move_forces 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801000002000400),
+     moveForcesPacked 42 63 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym69 (by decide +kernel) (by decide +kernel) win_2004008020_801000002000400),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2000000040000800,
      transported sym176 (by decide +kernel) (by decide +kernel) win_200003_2040000080000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2008000040000000,
@@ -1530,7 +1530,7 @@ public theorem win_21_4000000000400 : Winning 31 0x21 0x4000000000400 :=
      True.intro⟩
 
 public theorem win_21_4000000000800 : Winning 31 0x21 0x4000000000800 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bde7bde73de, .force 37 53 (.force 42 63 (.force 32 47 (.force 48 16 (.fork 15 10 26))))),
     (0x80000000, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
@@ -1548,7 +1548,7 @@ public theorem win_21_4000000000800 : Winning 31 0x21 0x4000000000800 :=
      True.intro⟩
 
 public theorem win_21_4000000001000 : Winning 31 0x21 0x4000000001000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bdf7bde6bde, .force 37 53 (.force 15 10 (.force 63 42 (.force 31 47 (.fork 26 16 48))))),
     (0x400000080000000, .force 37 53 (.force 15 10 (.force 48 26 (.force 42 63 (.fork 32 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
@@ -1559,13 +1559,13 @@ public theorem win_21_4000000001000 : Winning 31 0x21 0x4000000001000 :=
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_2040000008,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_8000002040000000,
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_82040000000,
-     move_forces 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1030000200000),
-     move_forces 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1010000200800),
+     moveForcesPacked 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1030000200000),
+     moveForcesPacked 63 42 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) (transported sym54 (by decide +kernel) (by decide +kernel) win_2004008080_1010000200800),
      transported sym112 (by decide +kernel) (by decide +kernel) win_200003_42040000000,
      True.intro⟩
 
 public theorem win_21_4000000002000 : Winning 31 0x21 0x4000000002000 :=
-  node 21 1 false
+  nodePacked 21 1 false
     [(0x7bda7bdefbde5bde, .force 42 63 (.force 37 53 (.force 32 47 (.force 15 10 (.fork 48 16 26))))),
     (0x400000100000000, .force 37 53 (.force 15 10 (.force 63 42 (.force 26 48 (.fork 31 16 47)))))]
     [10, 15, 16, 26, 37, 42, 47, 48, 53, 63] (by decide +kernel)
