@@ -183,24 +183,24 @@ opponent choice. The standalone JavaScript check regenerates the geometry
 and every predecessor; it uses the published source theorems and does not
 claim a new full archive replay.
 
-The [combined exact source composition](strategy_extensions/corner_prefix_reuse.md)
-now covers **34,653 main fifth-move roots and 35,022 fourth-move roots
-with O4=4, through O10**. The previous full generic-four and second two-round normal
-transports are supplemented by seven complete row/outer roots, checked
-through all 90,965 actual X6/X7 histories and 898 new book responses.
-The fixed-O4 counter classifies 4,097,574 legal X5 histories:
-4,018,820 actual O5 wins and 78,754 calls to completed fifth-move sources.
+The [combined exact source composition](strategy_extensions/outer_pair_prefix_reuse.md)
+now covers **34,867 main fifth-move roots and 35,236 fourth-move roots
+with O4=4, through O10**. It includes the seven complete row/outer roots,
+all four initially-owned-0 corner roots, and the new [228-root outer-pair
+controller](initial0_outer_pair/README.md). The latter adds 214 fifth roots;
+its full gate checks all 6,441 new source positions and 2,962,860 actual
+X6/X7 histories. The fixed-O4 counter classifies 4,122,612 legal X5
+histories: 4,043,644 actual O5 wins and 78,968 complete-source entries.
 A separate virtual-predecessor adoption proves 32 more delayed continuations
 through O9. Its 708-state logical residual is distinct from the unchanged
-Python adapter's 740-state residual. Native Node and independent censuses
-agree on the exact source union and all predecessor counts.
+Python adapter's 740-state residual.
 
-The [combined O3 symmetry extension](strategy_extensions/corner_prefix_reuse.md)
-adds 3,271 further fourth-move roots, for **38,293 complete X4 continuations
-through O10**. The actual fourth reply is 120 on those transported roots.
-Its fresh census checks all 4,480,281 physical fifth histories and all 476 children of four
-complete third-move roots. Exact forward and inverse maps preserve the
-occupied sets, ordinary turn, and round bound.
+The [combined O3 symmetry extension](strategy_extensions/outer_pair_prefix_reuse.md)
+adds 3,267 further fourth-move roots, for **38,503 complete X4 continuations
+through O10**. Its census checks all 4,504,851 physical fifth histories and
+all 476 children of four complete third-move roots. Native JavaScript and
+independent Python counts and exact sets agree. Forward and inverse maps
+preserve the occupied sets, ordinary turn, and round bound.
 
 The [startup proof](initial0_startup_small/README.md) closes the
 entire fifth root `{0,1,24,104,120}` **through O8**. Play O5=124 and then

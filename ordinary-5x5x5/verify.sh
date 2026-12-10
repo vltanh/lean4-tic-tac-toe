@@ -81,6 +81,9 @@ python3 -B initial0_startup_small/verify.py
 # Three remaining corner roots and their complete opening source union.
 python3 -B initial0_corner_roots/verify.py
 node --max-old-space-size=256 strategy_extensions/corner_prefix_reuse.cjs
+# Complete outer-pair source and its earlier ordinary continuations.
+python3 -B initial0_outer_pair/verify.py
+node --max-old-space-size=256 strategy_extensions/outer_pair_prefix_reuse.cjs
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py

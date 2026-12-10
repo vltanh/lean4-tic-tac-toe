@@ -163,3 +163,21 @@ and 38,293 after O3 transports. Every one of the 4,480,281 fifth histories
 is checked. The original eleven single-child gaps are closed; the next
 214 fourth roots each have two missing children. The empty-board game
 and complete first-move classes remain unresolved.
+
+## Complete outer-pair reconstruction
+
+The new [outer-pair package](initial0_outer_pair/README.md) freshly proves
+all 6,441 source positions and all 228 earlier fifth roots. Its default
+source/composition gate checks 2,962,860 actual X6/X7 histories, with the
+published normal-source theorem as an explicit premise. The [combined
+census](strategy_extensions/outer_pair_prefix_reuse.md) now has 34,867
+fifth roots and 38,503 fourth roots. Native and independent Python gates
+agree on all 4,504,851 fifth histories and exact sets. The nearest 216
+remaining fourth roots each lack only X5=0.
+
+The larger initially-owned-0 source is being reconstructed separately;
+its incomplete positive discovery snapshots are preserved on the
+`research/ordinary-five-cube-checkpoints` recovery branch. Those snapshots
+are not completed strategies and do not change the proof counts. No lost
+archive is claimed to have been recovered. The empty-board outcome and
+complete first-move classes remain open.
