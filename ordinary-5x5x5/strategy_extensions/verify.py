@@ -11,6 +11,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 CHECKS = (
+    "residual_slice_transport.py",
+    "initial0_outer_forks.py",
+    "initial0_outer_forced.py",
+    "initial0_prefix_reduction.py",
+    "initial0_residual_roots.py",
     "../opening_closure_prefix.py",
     "forcing_clean.py",
     "forcing_anticipation.py",

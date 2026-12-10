@@ -7,6 +7,20 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+Independent [symmetries of residual slice targets](strategy_extensions/residual_slice_transport.md)
+now give a compact new defense. Each slice may use its own symmetry after
+O-blocked lines are removed; a fresh matching checks all crossing lines.
+A nine-cell row/column strategy supplies smaller local supports. Together
+these close [six full initially-owned-0 fifth roots](strategy_extensions/initial0_residual_roots.md)
+through O10 with **35 literal allocations in 2,779 bytes**, whose local
+games have at most thirteen cells. The updated [opening selector](strategy_extensions/initial0_residual_reuse.md)
+combines the complete outer-pair family with these sources, giving 34,873
+fifth roots and 38,515 fourth roots; four third roots remain
+complete. A separate [line-incidence reduction](strategy_extensions/initial0_prefix_reduction.md)
+reduces all 6,783 quiet initial0 fifth roots to one explicitly missing
+outer source. That source, earlier openings, and the empty-board outcome
+remain unresolved.
+
 A new [geometric forced-block argument](strategy_extensions/threat_closure_geometry.md)
 replaces the delayed-counter verifier's **5,461,512 five-line checks** with
 small direction and plane-incidence checks. Three historical X fours using
