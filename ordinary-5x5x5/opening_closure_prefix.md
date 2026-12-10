@@ -451,6 +451,13 @@ explicitly excluding eight live-four predecessors, these give **35,014
 complete fourth-move roots** with O3=`{33,62,91}` and O4=4. The seven new
 fifth roots use complete row/outer books and published normal sources.
 
+The [O3 symmetry selector](strategy_extensions/opening_symmetry_reuse.md)
+adds 3,271 further fourth roots, using O4=120, for a total of 38,285. It
+checks all 4,479,345 physical fifth histories and all 476 children of four
+complete third roots with O3=91. A separate [startup theorem](initial0_startup_small/README.md)
+now supplies the complete fifth root `{0,1,24,104,120}` through O8; it is not
+yet included in that pinned source-union census.
+
 A separate first-diagonal source adoption closes 32 delayed states through
 O9; its logical residual is708. The old Python adapter remains unchanged.
 The empty-board outcome and other earlier branches remain open.

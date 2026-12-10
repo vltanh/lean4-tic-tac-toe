@@ -134,3 +134,19 @@ histories. It does not use any lost source catalog. The [extended opening
 census](strategy_extensions/main_prefix_seven.md) now closes 34,649 fifth
 roots and 35,014 fourth roots through O10. Four nearby fourth roots each
 still need their X5=0 child; broader opening obligations remain.
+
+## Reconstructed startup root and earlier symmetry reuse
+
+The [small startup package](initial0_startup_small/README.md) is a new
+complete proof for X5=`{0,1,24,104,120}` against the main O4, through O8.
+It reconstructs 6,431 direct source positions and ten complete reserve
+books, with a fresh full gate over all 6,441 source positions and every
+physical setup history. This does not assert recovery of the older full
+initially-owned-0 prefix archive.
+
+The independent [O3 transport census](strategy_extensions/opening_symmetry_reuse.md)
+adds 3,271 fourth roots to the pinned seven-prefix union, for 38,285. All
+4,479,345 fifth histories and 476 third-child bindings are checked. Its
+public gate reconstructs its source domain from scratch; no private
+coverage list is trusted. The separate new startup root has not yet been
+folded into that census.

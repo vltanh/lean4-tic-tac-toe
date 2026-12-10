@@ -74,6 +74,10 @@ python3 -B strategy_extensions/main_prefix_reuse_audit.py
 # Complete small row/outer books, followed by their earlier opening census.
 python3 -B seven_fifth_roots/verify.py
 node strategy_extensions/main_prefix_seven.cjs
+# Exact O3 transports and complete third-position predecessors.
+node --max-old-space-size=256 strategy_extensions/opening_symmetry_reuse.cjs
+# Reconstructed startup source and every physical fifth-root continuation.
+python3 -B initial0_startup_small/verify.py
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py
