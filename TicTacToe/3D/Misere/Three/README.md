@@ -39,6 +39,24 @@ c++ -O3 -std=c++20 independent.cpp -o independent
 
 The first executable also accepts an opening cell `0`, `1`, `4` or `13` to check in isolation. The second builds its line list from displacements and independently checks the full-coloring obstruction and the noncentral replies.
 
+## Generate replay tables
+
+The strategy extractor uses nauty 2.9.3 to label the incidence graph of each residual position. The graph distinguishes the cells and the target families of both players. With nauty built, set `nauty` to the directory containing `nauty.h` and `nauty.a`, then run these commands from this directory.
+
+```sh
+scratch_root="$HOME/.local/state/agent-scratch/tic-tac-toe"
+mkdir -p "$scratch_root"
+scratch=$(mktemp -d "$scratch_root/certificate.XXXXXX")
+cc -O3 -I "$nauty" -c canonical_labeling.c -o "$scratch/canonical_labeling.o"
+c++ -O3 -std=c++20 certificate_graph.cpp "$scratch/canonical_labeling.o" \
+  "$nauty/nauty.a" -o "$scratch/certificate_graph"
+"$scratch/certificate_graph" all "$scratch/cube"
+python3 generate_certificate.py "$scratch/cube_graph.txt" "$scratch/cube_roots.txt" \
+  "$scratch/CubeReplay"
+```
+
+The output contains Lean modules and a manifest of their dependencies. The modules check the replies and maps between residual positions against the target masks. [Extractor](certificate_graph.cpp) · [Table generator](generate_certificate.py) · [Lean replay checker](GroupedReplay.lean)
+
 ## Related work
 
 Golomb and Hales proved the center-and-reflection strategy for odd hypercubes where a draw is impossible. They asked whether the center is the only winning opening on this cube. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12)

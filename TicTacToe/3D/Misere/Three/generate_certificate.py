@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""Translate a cubic misère strategy graph into Lean replay modules."""
+
+import argparse
+from array import array
+import base64
+from dataclasses import dataclass
+import json
+import mmap
+from pathlib import Path
+
+GROUP_SIZE = 24
+GROUPS_PER_MODULE = 8
+ROWS_PER_BLOCK = 8
+NUMERAL_MODULE = 'TicTacToe.«3D».Misere.Three.PackedNumeral'
+REPLAY_PREFIX = 'TicTacToe.«3D».Misere.Three.'
+
+
+class Bits:
+    def __init__(self):
+        self.value = 0
+        self.width = 0
+
+    def add(self, value, width):
+        if not 0 <= value < 1 << width:
+            raise ValueError(f'Value {value} exceeds a {width}-bit field.')
+        self.value |= value << self.width
+        self.width += width
+
+
+def numeral(value):
+    hexadecimal = format(value, 'x')
+    if len(hexadecimal) < 48:
+        return '0x' + hexadecimal
+    byte_count = (value.bit_length() + 31) // 32 * 4
+    encoded = base64.b85encode(value.to_bytes(byte_count, 'big')).decode('ascii')
+    return f'(packedNat% "{encoded}")'
+
+
+class Graph:
+    """Index the text graph without retaining the move payloads in memory."""
+
+    def __init__(self, text):
+        self.text = text
+        self.offsets = array('Q')
+        self.widths = [array('I') for _ in range(28)]
+        text.seek(0)
+        offset = 0
+        while line := text.readline():
+            label, won, width, _ = line.split(maxsplit=3)
+            index = int(label)
+            missing = index + 1 - len(self.offsets)
+            if missing > 0:
+                self.offsets.extend([0] * missing)
+            self.offsets[index] = offset
+            if won == b'0':
+                self.widths[int(width)].append(index)
+            offset += len(line)
+
+    def row(self, label):
+        start = self.offsets[label]
+        stop = self.text.find(b'\n', start)
+        index, won, width, first, second, *data = map(int, self.text[start:stop].split())
+        assert index == label
+        return won, width, data[:first], data[first:first + second], data[first + second:]
+
+    @staticmethod
+    def edges(words):
+        start = 0
+        while start < len(words):
+            width = words[start]
+            assert width >= 2 and start + 1 + width <= len(words)
+            stop = start + 1 + width
+            yield words[start + 1:stop]
+            start = stop
+
+    def replies(self, words):
+        # Compose the first move and its reply into one map of retained cells.
+        for move, intermediate, *parent_cells in self.edges(words):
+            won, _, _, _, data = self.row(intermediate)
+            assert won
+            [(reply, child, *child_cells)] = self.edges(data)
+            yield move, parent_cells[reply], [parent_cells[cell] for cell in child_cells], child
+
+
+@dataclass
+class Group:
+    index: int
+    rows: array
+    width: int
+    layer: str
+
+
+@dataclass
+class Layer:
+    name: str
+    width: int
+    groups: list[Group]
+
+
+def group_positions(graph):
+    by_position = array('i', [-1]) * len(graph.offsets)
+    offset = array('B', [0]) * len(graph.offsets)
+    groups = []
+    layers = []
+    capacity = GROUP_SIZE * GROUPS_PER_MODULE
+    for width, rows in enumerate(graph.widths):
+        for start in range(0, len(rows), capacity):
+            name = f'W{width}P{start // capacity}'
+            layer = Layer(name, width, [])
+            stop = min(start + capacity, len(rows))
+            for group_start in range(start, stop, GROUP_SIZE):
+                group = Group(len(groups), rows[group_start:group_start + GROUP_SIZE], width, name)
+                for i, label in enumerate(group.rows):
+                    by_position[label] = group.index
+                    offset[label] = i
+                groups.append(group)
+                layer.groups.append(group)
+            layers.append(layer)
+    return groups, layers, by_position, offset
+
+
+def encode_row(width, first, second, tag, strategy, reference_bits):
+    data = Bits()
+    data.add(width, 5)
+    data.add(len(first), 6)
+    data.add(len(second), 6)
+    data.add(tag, 3)
+    for target in first + second:
+        data.add(target, width)
+    if tag == 0:
+        data.add(len(strategy), 5)
+        cell_bits = max(1, (width - 1).bit_length())
+        for move, reply, keep, child in strategy:
+            data.add(move, cell_bits)
+            data.add(reply, cell_bits)
+            data.add(child, reference_bits)
+            data.add(len(keep), 5)
+            for cell in keep:
+                data.add(cell, cell_bits)
+    elif tag == 1:
+        data.add(strategy[0], width)
+    elif tag == 4:
+        data.add(strategy[0], width)
+        data.add(width // 2, 5)
+    else:
+        assert tag == 5 and len(strategy) == width
+        for mate in strategy:
+            data.add(mate + 1, max(1, width.bit_length()))
+    return data
+
+
+def block_literal(rows):
+    offsets = [0]
+    contents = Bits()
+    for row in rows:
+        contents.add(row.value, row.width)
+        offsets.append(contents.width)
+    width = max(1, offsets[-1].bit_length())
+    boundaries = Bits()
+    for offset in offsets:
+        boundaries.add(offset, width)
+    return f'⟨{len(rows)}, {width}, {numeral(boundaries.value)}, {numeral(contents.value)}⟩'
+
+
+def row_data(graph, group):
+    result = []
+    needed = set()
+    for label in group.rows:
+        won, width, first, second, data = graph.row(label)
+        assert not won and width == group.width
+        if data and data[0] < 0:
+            kind = {-1: 1, -3: 4, -5: 5}[data[0]]
+            result.append((first, second, kind, data[1:]))
+        else:
+            replies = list(graph.replies(data))
+            needed.update(reply[3] for reply in replies)
+            result.append((first, second, 0, replies))
+    return result, sorted(needed)
+
+
+def emit_layer(output, graph, layer, groups, by_position, offset):
+    # A module shares its imported proof groups across its row tables.
+    dependencies = {}
+    prepared = []
+    for group in layer.groups:
+        rows, needed = row_data(graph, group)
+        references = {child: i for i, child in enumerate(needed)}
+        width = max(1, (len(needed) - 1).bit_length())
+        blocks = []
+        for first, second, tag, strategy in rows:
+            if tag == 0:
+                strategy = [(p, q, keep, references[child]) for p, q, keep, child in strategy]
+            blocks.append(encode_row(layer.width, first, second, tag, strategy, width))
+        for child in needed:
+            assert by_position[child] >= 0 and groups[by_position[child]].width < layer.width
+            dependencies.setdefault(by_position[child], len(dependencies))
+        prepared.append((group, needed, width, blocks))
+    imports = sorted({groups[group].layer for group in dependencies})
+    fast = layer.width >= 12
+    prefix = next((group.index for group, needed, _, _ in prepared if needed), 0)
+    lines = [f'namespace {output.name}']
+    if dependencies:
+        lines.append(f'def moduleGroups{prefix} : Array ProvedGroup := #[')
+        lines.append(',\n'.join(f'  ⟨group{group}, valid{group}⟩' for group in dependencies))
+        lines += [']', f'def moduleGroupAt{prefix} (i : Nat) : Option ProvedGroup := moduleGroups{prefix}[i]?']
+    group_bits = max(1, (len(dependencies) - 1).bit_length())
+    for group, needed, width, blocks in prepared:
+        index = group.index
+        lines.append(f'def blocks{index} : Nat → Option Packed.Block')
+        for start in range(0, len(blocks), ROWS_PER_BLOCK):
+            literal = block_literal(blocks[start:start + ROWS_PER_BLOCK])
+            lines.append(f'  | {start // ROWS_PER_BLOCK} => some {literal}')
+        lines.append('  | _ => none')
+        if needed:
+            row_bits = max(1, max(offset[child] for child in needed).bit_length())
+            packed = Bits()
+            for child in needed:
+                packed.add(dependencies[by_position[child]], group_bits)
+                packed.add(offset[child], row_bits)
+            lines += [f'def children{index} : Nat → Option ProvedPosition :=',
+                f'  packedDependencies moduleGroupAt{prefix} {group_bits} {row_bits}'
+                f' {len(needed)} {numeral(packed.value)}']
+        else:
+            lines += [f'def children{index} : Nat → Option ProvedPosition', '  | _ => none']
+        lines += [f'def group{index} : ProofGroup := ⟨{len(blocks)}, Packed.lookup blocks{index}'
+            f' {ROWS_PER_BLOCK} {width}, children{index}, fun _ => none⟩',
+            f'theorem valid{index} : group{index}.check = true := '
+            + ('ProofGroup.checkedFast (by decide +kernel)' if fast else 'by decide +kernel')]
+    header = ['module']
+    if any('packedNat%' in line for line in lines):
+        header.append(f'meta import {NUMERAL_MODULE}')
+    header.append('public import ' + REPLAY_PREFIX + ('FastReplay' if fast else 'PackedDependencies'))
+    header += [f'public import {output.name}.{name}' for name in imports]
+    header += ['@[expose] public section', 'open CubicMisere.Replay',
+        'set_option maxHeartbeats 0', 'set_option maxRecDepth 24000']
+    with (output / f'{layer.name}.lean').open('x') as file:
+        print('\n'.join(header + lines + [f'end {output.name}']), file=file)
+    return layer.width, layer.name, imports
+
+
+def emit_solution(output, roots, graph, groups, by_position, offset):
+    openings = [list(map(int, line.split())) for line in roots.read_text().splitlines()]
+    assert {(p, q) for p, q, *_ in openings} == {(0, 14), (1, 3), (4, 14)}
+    imports = sorted({groups[by_position[root]].layer for _, _, root, *_ in openings})
+    lines = ['module'] + [f'public import {output.name}.{layer}' for layer in imports]
+    lines += ['open CubicMisere CubicMisere.Replay', 'set_option maxHeartbeats 0',
+        'set_option maxRecDepth 24000', f'namespace {output.name}']
+    for p, q, root, *layout in openings:
+        won, width, first, second, _ = graph.row(root)
+        assert not won and width == len(layout)
+        index, row = by_position[root], offset[root]
+        lines += [f'private abbrev opening{p} : Reply 27 := ⟨{q}, {layout}, {first}, {second}⟩',
+            f'public theorem reply{p} : Outcome false (singleton {p}) (singleton {q}) := by',
+            f'  have rest : Certified opening{p}.child :=',
+            f'    (group{index}.result valid{index} ⟨{row}, by decide +kernel⟩).certifyAt (by decide +kernel)',
+            f'  exact refute_opening (p := {p}) (r := opening{p}) (by decide +kernel) rest']
+    lines += ['public theorem uniqueWinningOpening : ∀ p : Cell, winsOpening p ↔ p = 13 :=',
+        '  uniqueness_of_three reply0 reply1 reply4', f'end {output.name}']
+    with (output / 'Solution.lean').open('x') as file:
+        print('\n'.join(lines), file=file)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('graph', type=Path)
+    parser.add_argument('roots', type=Path)
+    parser.add_argument('output', type=Path)
+    args = parser.parse_args()
+    args.output.mkdir()
+    with args.graph.open('rb') as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as data:
+        graph = Graph(data)
+        groups, layers, by_position, offset = group_positions(graph)
+        manifest = [emit_layer(args.output, graph, layer, groups, by_position, offset) for layer in layers]
+        emit_solution(args.output, args.roots, graph, groups, by_position, offset)
+    with (args.output / 'layers.json').open('x') as file:
+        json.dump(manifest, file)
+
+
+if __name__ == '__main__':
+    main()
