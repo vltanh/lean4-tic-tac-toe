@@ -50,11 +50,24 @@ covering **20,547 distinct quiet X7 sets** without a new support archive.
 The [earlier 56-root certificate](strategy_extensions/opening_transport_double.md)
 retains its small direct proof from ten literal component covers.
 
+A [plane argument and two collision covers](strategy_extensions/global_quiet_double_five.md)
+move the complete double theorem back to **460 five-round roots**. With
+O5=`{0,33,62,91,124}`, X5 contains `{4,120}`, one of `{1,121}`, and one
+of `{3,123}`. The O marks block every line in the plane containing these
+four X marks, so no X6 choice creates a four. All 52,900 sixth-move branches
+then reach an O win or permanent defense by O7. The two exceptional covers
+occupy only 270 bytes. Earlier opening reachability remains unproved.
+
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
 Only 38 allocations in 2,093 bytes are needed. Moving the handoff back one
 round replaces a prospective 6,216-position family by 113 next-X choices;
 all 226 actual handoffs in the two orientations are independently checked.
+The [X124 companion](strategy_extensions/threat_closure_x124.md) closes the
+same two roots when X6=124. Its reply is O7=100 except against X7=100,
+when O plays 104; the other orientation uses 20 and 24. The 7,399-byte input
+contains 37 slice allocations and seven literal component allocations,
+with every source position and actual handoff checked afresh.
 
 The [X31 interception extension](strategy_extensions/opening_reset_interceptions.md)
 closes **6,600 X8 positions** across the 20 compatible reset roots. Its ten
@@ -62,6 +75,25 @@ small source certificates prove all **2,220 X31-and-X93 collisions** by
 replaying one arbitrary X mark; 40 incidence checks bind another **4,380**
 marker positions to the complete normal source. Other interceptions remain
 explicit obligations, so this does not close all 20 starting roots.
+
+[Erasing the virtual X93 claim](strategy_extensions/opening_reset_interceptions_erasure.md)
+extends those same ten source rows to **388 permanent seven-X prefixes**.
+Fresh local games and crossing matchings justify the edited supports.
+Replaying one further move covers **39,004 X8 positions**, or **41,380**
+including the marker transport, without any additional certificate data.
+
+A [two-block exchange](strategy_extensions/opening_reset_interceptions_reorder.md)
+closes **456 of the 856 X9=31 interceptions** after a second block. The
+nonstar companion source forces the same two actual O blocks in reverse
+order; actual O9=93 then reaches its permanent state. No new table is
+needed. The other 400 second-star positions remain outside this argument.
+
+These X31 extensions provide smaller replay arguments for subsets of the
+later family. The independently completed
+[clean post-block controller](clean_forced_companions/README.md) covers
+all endpoint and later-block cases at that cut. For the 20 main compatible
+early roots, reaching its cut still requires defenses when X intercepts
+0 or 124 during the two setup rounds.
 
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply
