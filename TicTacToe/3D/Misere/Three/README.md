@@ -55,10 +55,10 @@ c++ -O3 -std=c++20 certificate_graph.cpp "$scratch/canonical_labeling.o" \
   "$nauty/nauty.a" -o "$scratch/certificate_graph"
 "$scratch/certificate_graph" all "$scratch/cube"
 python3 generate_certificate.py "$scratch/cube_graph.txt" "$scratch/cube_roots.txt" \
-  "$scratch/CubeReplay"
+  "$scratch/CubeReplay" --stock-plans
 ```
 
-From the repository root, build the replay checker and compile the generated proof modules. The generated files and Lean objects use disk scratch space. The job limit controls memory use.
+From the repository root, build the replay checker and compile the generated proof modules. The generator can record explicit replies within the reserves to speed up kernel checking. The build uses disk scratch space and may take hours. The job limit controls memory use.
 
 ```sh
 lake build 'TicTacToe.«3D».Misere.Three.PackedNumeral' \

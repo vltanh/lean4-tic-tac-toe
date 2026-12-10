@@ -5,6 +5,8 @@ import argparse
 from array import array
 import base64
 from dataclasses import dataclass
+from functools import cache
+import itertools
 import json
 import mmap
 from pathlib import Path
@@ -12,6 +14,7 @@ from pathlib import Path
 GROUP_SIZE = 24
 GROUPS_PER_MODULE = 8
 ROWS_PER_BLOCK = 8
+STOCK_BLOCK_SIZE = 12
 NUMERAL_MODULE = 'TicTacToe.«3D».Misere.Three.PackedNumeral'
 REPLAY_PREFIX = 'TicTacToe.«3D».Misere.Three.'
 DEPENDENCY_TABLE_MODULE = REPLAY_PREFIX + 'DependencyTable'
@@ -164,6 +167,93 @@ def block_literal(rows):
     return f'⟨{len(rows)}, {width}, {numeral(boundaries.value)}, {numeral(contents.value)}⟩'
 
 
+def bits(mask):
+    while mask:
+        low = mask & -mask
+        yield low
+        mask ^= low
+
+
+def stock_plan(width, targets, reserve):
+    """Record the reachable replies of a successful fixed-reserve search."""
+    full = (1 << width) - 1
+    states = []
+
+    @cache
+    def forbidden(first):
+        poison = 0
+        for line in targets:
+            missing = line & ~first
+            if not missing:
+                return full
+            if not (missing & (missing - 1)):
+                poison |= missing
+        return poison
+
+    @cache
+    def search(first, second):
+        free = full & ~(first | second)
+        safe = free & ~forbidden(first)
+        stock = free & reserve
+        choices = []
+        if safe.bit_count() + (safe & stock).bit_count() > stock.bit_count():
+            for move in bits(safe):
+                after = first | move
+                preferred = safe & ~forbidden(after)
+                available = stock & ~move
+                ordered = itertools.chain(bits(available & preferred), bits(available & ~preferred))
+                for reply in ordered:
+                    child = search(after, second | reply)
+                    if child is not None:
+                        choices.append((move.bit_length() - 1, reply.bit_length() - 1, child))
+                        break
+                else:
+                    return None
+        states.append((first, second, choices))
+        return len(states) - 1
+
+    root = search(0, 0)
+    if root is None:
+        raise ValueError('A recorded reserve does not give a strategy.')
+    needed = set()
+    waiting = [root]
+    while waiting:
+        i = waiting.pop()
+        if i not in needed:
+            needed.add(i)
+            waiting.extend(child for _, _, child in states[i][2])
+    ordered = sorted(needed)
+    references = {i: index for index, i in enumerate(ordered)}
+    plan = []
+    for i in ordered:
+        first, second, choices = states[i]
+        plan.append((first, second, [(p, q, references[child]) for p, q, child in choices]))
+    search.cache_clear()
+    forbidden.cache_clear()
+    return plan
+
+
+def emit_stock_plan(name, width, states):
+    references = max(1, (len(states) - 1).bit_length())
+    cell_bits = max(1, (width - 1).bit_length())
+    blocks = []
+    for first, second, choices in states:
+        data = Bits()
+        data.add(first, width)
+        data.add(second, width)
+        data.add(len(choices), 5)
+        for move, reply, child in choices:
+            data.add(move, cell_bits)
+            data.add(reply, cell_bits)
+            data.add(child, references)
+        blocks.append(data)
+    lines = [f'def {name}Blocks : Nat → Option StockPlan.Block']
+    lines.extend(f'  | {i // STOCK_BLOCK_SIZE} => some {block_literal(blocks[i:i + STOCK_BLOCK_SIZE])}'
+                 for i in range(0, len(blocks), STOCK_BLOCK_SIZE))
+    return [*lines, '  | _ => none',
+            f'def {name} : StockPlan.Book := ⟨{len(states)}, {STOCK_BLOCK_SIZE}, {references}, {name}Blocks⟩']
+
+
 def row_data(graph, group):
     result = []
     needed = set()
@@ -180,7 +270,7 @@ def row_data(graph, group):
     return result, sorted(needed)
 
 
-def emit_layer(output, graph, layer, groups, by_position, offset):
+def emit_layer(output, graph, layer, groups, by_position, offset, stock_plans=False):
     # A module shares its imported proof groups across its row tables.
     dependencies = {}
     prepared = []
@@ -189,18 +279,21 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
         references = {child: i for i, child in enumerate(needed)}
         width = max(1, (len(needed) - 1).bit_length())
         blocks = []
-        for first, second, tag, strategy in rows:
+        stocks = []
+        for i, (first, second, tag, strategy) in enumerate(rows):
             if tag == 0:
                 strategy = [(p, q, keep, references[child]) for p, q, keep, child in strategy]
+            if tag == 4 and stock_plans and layer.width >= 14:
+                stocks.append((i, stock_plan(layer.width, first, strategy[0])))
             blocks.append(encode_row(layer.width, first, second, tag, strategy, width))
         for child in needed:
             assert by_position[child] >= 0 and groups[by_position[child]].width < layer.width
             dependencies.setdefault(by_position[child], len(dependencies))
-        prepared.append((group, needed, width, blocks))
+        prepared.append((group, needed, width, blocks, stocks))
     imports = sorted({groups[group].layer for group in dependencies})
     covered = layer.width >= 11
     use_tree = bool(dependencies) and layer.width >= 12
-    prefix = next((group.index for group, needed, _, _ in prepared if needed), 0)
+    prefix = next((group.index for group, needed, _, _, _ in prepared if needed), 0)
     lines = [f'namespace {output.name}']
     if dependencies:
         entries = ',\n'.join(f'  ⟨group{group}, valid{group}⟩' for group in dependencies)
@@ -211,7 +304,7 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
             lines += [f'def moduleGroups{prefix} : Array ProvedGroup := #[', entries, ']',
                 f'def moduleGroupAt{prefix} (i : Nat) : Option ProvedGroup := moduleGroups{prefix}[i]?']
     group_bits = max(1, (len(dependencies) - 1).bit_length())
-    for group, needed, width, blocks in prepared:
+    for group, needed, width, blocks, stocks in prepared:
         index = group.index
         lines.append(f'def blocks{index} : Nat → Option Packed.Block')
         for start in range(0, len(blocks), ROWS_PER_BLOCK):
@@ -229,8 +322,15 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
                 f' {len(needed)} {numeral(packed.value)}']
         else:
             lines += [f'def children{index} : Nat → Option ProvedPosition', '  | _ => none']
+        stock_lookup = 'fun _ => none'
+        if stocks:
+            stock_lookup = f'stockBooks{index}'
+            for i, plan in stocks:
+                lines.extend(emit_stock_plan(f'stock{index}Row{i}', layer.width, plan))
+            lines += [f'def {stock_lookup} : Nat → Option StockPlan.Book',
+                      *(f'  | {i} => some stock{index}Row{i}' for i, _ in stocks), '  | _ => none']
         lines += [f'def group{index} : ProofGroup := ⟨{len(blocks)}, Packed.lookup blocks{index}'
-            f' {ROWS_PER_BLOCK} {width}, children{index}, fun _ => none⟩',
+            f' {ROWS_PER_BLOCK} {width}, children{index}, {stock_lookup}⟩',
             f'theorem valid{index} : group{index}.check = true := '
             + ('ProofGroup.checkedCovered (by decide +kernel)' if covered else 'by decide +kernel')]
     header = ['module']
@@ -277,12 +377,15 @@ def main():
     parser.add_argument('graph', type=Path)
     parser.add_argument('roots', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--stock-plans', action='store_true',
+        help='Emit explicit replies for fixed-reserve searches on wider positions.')
     args = parser.parse_args()
     args.output.mkdir()
     with args.graph.open('rb') as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as data:
         graph = Graph(data)
         groups, layers, by_position, offset = group_positions(graph)
-        manifest = [emit_layer(args.output, graph, layer, groups, by_position, offset) for layer in layers]
+        manifest = [emit_layer(args.output, graph, layer, groups, by_position, offset, args.stock_plans)
+                    for layer in layers]
         emit_solution(args.output, args.roots, graph, groups, by_position, offset)
     with (args.output / 'layers.json').open('x') as file:
         json.dump(manifest, file)
