@@ -197,7 +197,7 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
             dependencies.setdefault(by_position[child], len(dependencies))
         prepared.append((group, needed, width, blocks))
     imports = sorted({groups[group].layer for group in dependencies})
-    fast = layer.width >= 12
+    covered = layer.width >= 11
     prefix = next((group.index for group, needed, _, _ in prepared if needed), 0)
     lines = [f'namespace {output.name}']
     if dependencies:
@@ -226,11 +226,11 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
         lines += [f'def group{index} : ProofGroup := ⟨{len(blocks)}, Packed.lookup blocks{index}'
             f' {ROWS_PER_BLOCK} {width}, children{index}, fun _ => none⟩',
             f'theorem valid{index} : group{index}.check = true := '
-            + ('ProofGroup.checkedFast (by decide +kernel)' if fast else 'by decide +kernel')]
+            + ('ProofGroup.checkedCovered (by decide +kernel)' if covered else 'by decide +kernel')]
     header = ['module']
     if any('packedNat%' in line for line in lines):
         header.append(f'meta import {NUMERAL_MODULE}')
-    header.append('public import ' + REPLAY_PREFIX + ('FastReplay' if fast else 'PackedDependencies'))
+    header.append('public import ' + REPLAY_PREFIX + ('CoveredReplay' if covered else 'PackedDependencies'))
     header += [f'public import {output.name}.{name}' for name in imports]
     header += ['@[expose] public section', 'open CubicMisere.Replay',
         'set_option maxHeartbeats 0', 'set_option maxRecDepth 24000']

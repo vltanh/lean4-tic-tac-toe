@@ -9,6 +9,7 @@ import all TicTacToe
 import all TicTacToe.«3D».Misere.Three.CubicMisere
 import all TicTacToe.«3D».Misere.Three.KernelSearch
 import all TicTacToe.«3D».Misere.Three.Certificate
+import all TicTacToe.«3D».Misere.Three.CoveredReplay
 import all TicTacToe.«3D».Misere.Three.Endgame
 import all TicTacToe.«3D».Misere.Three.EndgameCache
 import all TicTacToe.«3D».Misere.Three.FastReplay

@@ -55,26 +55,29 @@ private theorem checkOmitted_eq {P : Position} (p q : Fin P.size) (kept : Nat) :
     let i : Fin P.size := ⟨j, (relevant _).mp hj⟩
     exact (point i).trans (full i (List.mem_finRange _))
 
-def Reply.checkFast {P : Position} (r : Reply P.size) (p : Fin P.size) : Bool :=
-  (r.play != p) &&
-    (!TicTacToe.Bitboard.hasLine P.second (bit r.play) &&
-    ((r.keep.all fun i => i != p && i != r.play) &&
-    (decide r.keep.Nodup &&
-    ((r.second.all fun t => t < 2 ^ r.keep.length) &&
+/-- Check the target maps after the retained cells have been validated. -/
+def Reply.checkTargets {P : Position} (r : Reply P.size) (p : Fin P.size) (retained : Nat) : Bool :=
+  (r.second.all fun t => t < 2 ^ r.keep.length) &&
     ((withMask (MaskTransform.forwardData P.size r.keep) fun forward =>
       r.first.all fun t =>
         withMask (bit p ||| MaskTransform.sparseMap P.size forward (transportMask r.keep) 3 t)
           (TicTacToe.Bitboard.hasLine P.first)) &&
-     withMask (mask r.keep) fun kept =>
+     withMask retained fun kept =>
       (withMask (MaskTransform.inverseData r.keep.length r.keep 0) fun inverse =>
         P.second.all fun t => !contains (bit r.play ||| kept) t ||
           withMask (MaskTransform.sparseMap r.keep.length inverse (restrictMask r.keep) 3 t)
             (TicTacToe.Bitboard.hasLine r.second)) &&
-      checkOmitted (P := P) p r.play kept)))))
+      checkOmitted (P := P) p r.play kept)
+
+def Reply.checkFast {P : Position} (r : Reply P.size) (p : Fin P.size) : Bool :=
+  (r.play != p) &&
+    (!TicTacToe.Bitboard.hasLine P.second (bit r.play) &&
+    ((r.keep.all fun i => i != p && i != r.play) &&
+      (decide r.keep.Nodup && r.checkTargets (P := P) p (mask r.keep))))
 
 theorem Reply.checkFast_eq {P : Position} (r : Reply P.size) (p : Fin P.size) :
     r.checkFast (P := P) p = r.check (P := P) p := by
-  simp only [Reply.checkFast, Reply.check, withMask_eq, checkOmitted_eq, TicTacToe.Bitboard.hasLine,
+  simp only [Reply.checkFast, Reply.checkTargets, Reply.check, withMask_eq, checkOmitted_eq, TicTacToe.Bitboard.hasLine,
     MaskTransform.sparseForward, MaskTransform.sparseInverse]
 
 def Link.checkFast {P : Position} (lookup : Nat → Option Position)
