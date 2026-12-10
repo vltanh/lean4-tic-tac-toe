@@ -11,6 +11,7 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Two inner X7 sources with only three fixed X marks | The [generalized inner sources](strategy_extensions/inner_counter_extension.md) each cover all 7,160,235 nonwinning positions: X7 contains `{1,u,120}`, O6=`{0,33,62,91,124}` plus the other cell of `{31,93}`. The bounds are O8 for u=93 and O9 for u=31. Reordering forced replies, deleting seven redundant pairs, and ten small fork allocations replace a new large response archive. These are source theorems; earlier opening coverage is unchanged. |
 | Five second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. This does not cover all 123 legal second-X moves. |
 | 283 specified third roots containing 1, with O2=`{33,62}` | The [combined third-position selector](strategy_extensions/opening_complete_union.md) checks all 33,677 legal X4 bindings. It preserves the concurrent 274-root inventory and adds nine complete entries using O3=4 or O3=0. The independent 267-root move-order selector overlaps it in 258 positions. Most reused entries are consequences of already completed source theorems. |
 | X3=`{1,4,120}`, with O2=`{33,62}` | The [complete move-order bypass](strategy_extensions/endpoint_third_bypass.md) plays O3=0. All 118 nonexceptional X4 replies transpose exactly into the uniform endpoint family; X4=91 enters two complete one-block sources. Every continuation closes by O10, and the exceptional branch closes by O7. The full gate checks all 119 X4 replies and 25,990 actual new-source handoffs. |
@@ -64,6 +65,17 @@ large archives. The new four-root package supplies its own complete player
 and freshly replays all of its new source certificates.
 
 ## Logical reductions and local tools
+
+The [inner-source extension](strategy_extensions/inner_counter_extension.md)
+removes the requirement that X already owns cell 4. A threatened carrier
+preserves its forced O reply when an unrelated X mark is temporarily
+erased. Restoring that mark to the existing policy then gives exactly the
+actual occupied sets. Only 540 nonstar bindings, 36 two-block frames and
+18 quiet forks need separate checks. In seven two-block cases, a pair's
+unique carrier has already been blocked, so the pair can be deleted.
+The gate checks all 9,420 one-block interceptions and 72 two-block histories,
+while retaining four already completed large source theorems as explicit
+dependencies. It does not establish earlier reachability by itself.
 
 The [initially-owned-zero prefix reduction](strategy_extensions/initial0_prefix_reduction.md)
 reduces all 6,783 quiet initial0 fifth roots to one precisely specified

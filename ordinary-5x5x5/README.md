@@ -7,6 +7,16 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [generalized inner-source proof](strategy_extensions/inner_counter_extension.md)
+removes a fixed-X-cell restriction from both counter orientations. Each
+now covers **7,160,235 nonwinning X7 positions**, through O8 or O9.
+Forced-reply exchanges reduce the new obligations to 540 nonstar bindings,
+36 two-block frames and 18 quiet forks. Seven difficult cases simply
+delete a defensive pair whose unique line is already blocked. The only
+new allocation data is **613 bytes**; the four complete prior source
+theorems remain explicit dependencies. This extends the available sources
+without changing the opening counts below.
+
 The [new move-order bypass](strategy_extensions/endpoint_third_bypass.md)
 completely closes **X3=`{1,4,120}`, O2=`{33,62}`** by playing O3=0.
 All 118 ordinary X4 replies transpose into the completed endpoint family.
