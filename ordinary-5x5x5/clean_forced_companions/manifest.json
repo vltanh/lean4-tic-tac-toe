@@ -1,0 +1,35 @@
+{
+  "format": "five-cube-clean-forced-companions-v1",
+  "post_o7_roots": 151872,
+  "maximum_round": 10,
+  "files": {
+    "README.md": {
+      "bytes": 8954,
+      "sha256": "d3162fc539d357477d6202cc8399348a1b589057e28f3344380c457732f83e4e"
+    },
+    "domains.py": {
+      "bytes": 9893,
+      "sha256": "0e56ff49439750b294e4b0ad2fd1dd15be4b326c0ee38ada7549f550e9b07d0b"
+    },
+    "tables.py": {
+      "bytes": 8985,
+      "sha256": "40cf7d17a16a98977089297f4e941e633a27b2b0eeaffcc5b204d82ccb40d739"
+    },
+    "strategy.py": {
+      "bytes": 7101,
+      "sha256": "66a6d97af52c4cce55a95aec499a4e987c70afb3acaabda0ce4e8b037554ac36"
+    },
+    "verify.py": {
+      "bytes": 15704,
+      "sha256": "c62a15f89ab5abdf7687ad33b12e39ffcfd2aa2eda524b0bb3fdf2443d37ee6f"
+    },
+    "tables.tar.gz": {
+      "bytes": 160601,
+      "sha256": "ab0cfe4cec4e5143fdcb45ff1d3602886b5abd4135bfae0b8578cb0b34301f86"
+    },
+    "exceptions.json.gz": {
+      "bytes": 541,
+      "sha256": "bc8bccad9685d0f43f3d9790887082182542d60886d8c4746f78b96bef9b6c23"
+    }
+  }
+}
