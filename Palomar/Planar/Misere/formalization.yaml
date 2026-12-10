@@ -1,0 +1,127 @@
+version: v0.4
+project:
+  name: Misère tic-tac-toe on squares
+  description: Every square of side at least three is drawn under optimal play. On the three-square
+    only the center draws.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Mathematical Games
+  authors:
+  - Martin Gardner
+  type: article
+  location: https://doi.org/10.1038/scientificamerican0871-102
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Gardner discusses the center-and-reflection strategy. The Lean proof uses an exact finite
+    recurrence to classify all openings.
+- title: The Solution of a Simple Game
+  authors:
+  - Daniel I. A. Cohen
+  type: article
+  location: https://doi.org/10.2307/2688661
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Cohen analyzes optimal play in the planar misère game.
+- title: Exploring Tic-Tac-Toe Variants
+  authors:
+  - Alec Levine
+  type: report
+  location: https://erich-friedman.github.io/research/levine.pdf#page=32
+  relationship: independently-proves
+  note: Section 5 computes the opening values of the misère three-square.
+- title: Optimal mnk-games
+  authors:
+  - David Friedman
+  type: computational report
+  location: https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html
+  relationship: independently-proves
+  note: The table reports a draw under misère rules at side four.
+- title: 'Cubic tic-tac-toe: A matching-based approach'
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: background
+  author_endorsement: not-contacted
+  note: Section 2.5 gives the line-covering square pairings used for the larger misère draws.
+- title: Avoidance Games Are PSPACE-Complete
+  authors:
+  - Valentin Gledel
+  - Nacim Oijid
+  type: conference paper
+  location: https://doi.org/10.4230/LIPIcs.STACS.2023.34
+  relationship: background
+  note: Lemma 6 gives related strategies for splitting pairs in Avoider–Enforcer games.
+related_formalizations: []
+status:
+  scope: All three-square opening values and the empty-board result for all larger squares.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+fidelity:
+  divergences: The proof gives a corner opening that avoids loss at side four and derives the larger-square
+    draws from known line-covering pairings.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.line_geometry
+    module: TicTacToe.«2D».Misere.Three.Planar.Rules
+    status: proved
+    note: The line test agrees with the geometric masks.
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.move_geometry
+    module: TicTacToe.«2D».Misere.Three.Planar.Rules
+    status: proved
+    note: The move list contains one mask for each cell.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.canForce_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean recurrence agrees with the geometric forcing predicate.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.opening_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean opening value expresses the first player's forcing objective.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_can_draw
+    module: TicTacToe.«2D».Misere.Three.Planar
+    status: proved
+    note: Only the center permits the first player to avoid a loss.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_cannot_win
+    module: TicTacToe.«2D».Misere.Three.Planar
+    status: proved
+    note: No misère opening is a forced win for the first player.
+  - source: Case manuscript, Classification
+    lean: Plane.misere_opening_draw
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: Only the center permits a draw, and no misère opening permits a forced win.
+  - source: Friedman, Optimal mnk-games; the manuscript, Misère play
+    lean: TicTacToe.misere_square_draw
+    module: TicTacToe.«2D».Misere.Outcomes
+    status: proved

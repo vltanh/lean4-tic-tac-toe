@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Palomar.Cubic.Ordinary.Three.Challenge",
+  "solution_module": "Palomar.Cubic.Ordinary.Three.Solution",
+  "theorem_names": [
+    "TicTacToe.ordinary_three_cube_win",
+    "TicTacToe.ordinary_three_cube_second_win",
+    "TicTacToe.ordinary_three_cube_opening"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

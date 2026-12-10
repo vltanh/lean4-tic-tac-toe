@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: A winning corner opening in Qubic
+  description: The first player wins on the ordinary four-cube by opening in a corner.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: 'Qubic: 4 × 4 × 4 Tic-Tac-Toe'
+  authors:
+  - Oren Patashnik
+  type: article
+  location: https://doi.org/10.1080/0025570X.1980.11976855
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The paper establishes the value of the ordinary four-cube.
+- title: Proof-number search
+  authors:
+  - L. Victor Allis
+  - Maarten van der Meulen
+  - H. Jaap van den Herik
+  type: article
+  location: https://doi.org/10.1016/0004-3702(94)90004-3
+  relationship: background
+  note: Proof-number search gives an independent first-player win on the ordinary four-cube.
+- title: Qubic proof certificate
+  authors:
+  - mjqxxxx
+  type: repository
+  location: https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The proof checks the portion of the certificate reachable from a corner opening.
+related_formalizations: []
+status:
+  scope: The value of the ordinary four-cube from the empty board.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Patashnik, Qubic; mjqxxxx, Qubic proof certificate
+    lean: TicTacToe.ordinary_four_cube_win
+    module: TicTacToe.«3D».Normal.Four.Strategy
+    status: proved

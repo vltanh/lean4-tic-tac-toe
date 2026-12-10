@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Palomar.Cubic.Ordinary.Four.Challenge",
+  "solution_module": "Palomar.Cubic.Ordinary.Four.Solution",
+  "theorem_names": [
+    "TicTacToe.ordinary_four_cube_win"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

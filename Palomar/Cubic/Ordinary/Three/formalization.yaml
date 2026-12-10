@@ -1,0 +1,69 @@
+version: v0.4
+project:
+  name: Opening values of ordinary three-cube tic-tac-toe
+  description: The first player wins by opening in the center. After any other opening the second
+    player wins.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Section 9(i) gives the second-player win by taking the center after a noncentral opening.
+- title: 'Cubic tic-tac-toe: A matching-based approach'
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: background
+  author_endorsement: not-contacted
+  note: Section 2.5 describes the first-player win after the center opening.
+related_formalizations: []
+status:
+  scope: The value after every first move on the ordinary three-cube.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Cain, Raymond and Källersjö, §2.5
+    lean: TicTacToe.ordinary_three_cube_win
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+  - source: Golomb and Hales, §9(i)
+    lean: TicTacToe.ordinary_three_cube_second_win
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+    note: The second player has a forced win after any noncentral opening.
+  - source: Golomb and Hales, §9(i)
+    lean: TicTacToe.ordinary_three_cube_opening
+    module: TicTacToe.«3D».Normal.Three.Strategy
+    status: proved
+    note: A first move wins exactly when it takes the center.

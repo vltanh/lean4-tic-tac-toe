@@ -16,18 +16,21 @@ The opening book assigns a defense after Breaker's second or third reply. At eac
 | `SixCube.Board.endpoints_nodup` | Each oriented line has a distinct pair of endpoints. |
 | `SixCube.disjoint_defenses` | Local safety strategies on disjoint boards compose. |
 | `SixCube.Board.draw_of_book` | A valid opening book yields a nonlosing strategy in either move order. |
+| `SixCube.Board.six_cube_draw` | Both players have a nonlosing strategy on the empty six-cube. |
 
-The hypothesis of `draw_of_book` is a valid book for the geometric board. A standalone replay checks the archived book and its local defenses. [Challenge](../../../../Palomar/NormalSix/Challenge.lean) · [Solution](../../../../Palomar/NormalSix/Solution.lean) · [Board proof](SixCube/Board.lean) · [Comparator](../../../../Palomar/NormalSix/comparator.json) · [Metadata](../../../../Palomar/NormalSix/formalization.yaml)
+The kernel checks the opening coverage, component handoffs and local replies. Equivalent target families share a defense through checked cell maps. [Certificate proof](Certificate/Strategy.lean) · [Challenge](../../../../Palomar/Cubic/Ordinary/Six/Challenge.lean) · [Solution](../../../../Palomar/Cubic/Ordinary/Six/Solution.lean) · [Comparator](../../../../Palomar/Cubic/Ordinary/Six/comparator.json) · [Metadata](../../../../Palomar/Cubic/Ordinary/Six/formalization.yaml)
 
 ## Reproduce the certificate checks
 
-Run these commands from this directory. Python 3.10 or later replays the opening book and explicit local replies with assertions enabled.
+From the repository root, run `lake build 'TicTacToe.«3D».Normal.Six.Certificate.Strategy'` to check the Lean certificate.
+
+Run the external replays from this directory. Python 3.10 or later checks the opening book and explicit local replies with assertions enabled.
 
 ```sh
 python3 verify_strategy.py --trace local_defenses.json.gz
 ```
 
-Two independent minimax replays reconstruct their local games from the opening book and solve them with C++20.
+Independent minimax replays reconstruct their local games from the opening book and solve them with C++20.
 
 ```sh
 c++ -O3 -std=c++20 -fPIC -shared component_reference.cpp -o component_reference.so
@@ -35,6 +38,16 @@ python3 verify_strategy.py
 
 c++ -O3 -std=c++20 local_exact.cpp -o local_exact
 python3 replay_full.py strategy.json --workers 4
+```
+
+To regenerate the Lean certificate, set `nauty_dir` to a configured and built [nauty 2.9.3](https://pallini.di.uniroma1.it/) source directory and `out` to a fresh scratch directory. Run these commands from this directory.
+
+```sh
+cc -O3 -fPIC -shared -I"$nauty_dir" family_canon.c -L"$nauty_dir/.libs" \
+  -Wl,-rpath,"$nauty_dir/.libs" -lnauty -o "$out/family_canon.so"
+python3 canonicalize_local.py "$out/family_canon.so" "$out"
+python3 generate_lean_certificate.py "$out/local_canonical.json" \
+  --strategy strategy.json --bindings "$out/local_component_bindings.json"
 ```
 
 ## Related work

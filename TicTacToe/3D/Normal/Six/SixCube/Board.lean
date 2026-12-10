@@ -1,6 +1,6 @@
 module
 
-public import TicTacToe.«3D».Normal.Six.SixCube.Defense
+public import TicTacToe.«3D».Normal.Six.SixCube.Defs
 
 @[expose] public section
 

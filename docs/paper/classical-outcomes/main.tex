@@ -1,0 +1,237 @@
+\documentclass[11pt]{article}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Winning and drawing strategies in square and cubic tic-tac-toe}
+\author{The-Anh Vu-Le}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Lean proofs of ordinary and misère tic-tac-toe outcomes on
+squares and cubes use disjoint defensive pairs, central reflection,
+and finite move certificates. On the ordinary seven-cube, reserve
+matchings cover all attacker placements after each defensive opening.
+\end{abstract}
+
+\section{Board and rules}
+
+A cell of the board is an element of $[n]^d$, where $[n]=\{0,\ldots,n-1\}$.
+A full line is the image of $[n]$ under a map whose coordinate functions
+are constant, the identity, or $t\mapsto n-1-t$. At least one
+coordinate varies. Players alternate marking empty cells. Completing a
+line wins under ordinary rules and loses under misère rules. A full
+board without a completed line draws.
+
+A \emph{pairing} is an involution of the cells. Its two-element orbits
+are reserved pairs. The remaining cells are fixed points. A pairing
+covers a family of lines when each line contains a reserved pair.
+In Maker--Breaker play the attacker tries to complete a line and
+the defender tries to deny every line.
+
+\section{Ordinary play}
+
+\begin{theorem}
+Ordinary tic-tac-toe is a draw on squares of side at least four and on
+cubes of side at least seven. The first player wins on the ordinary
+three-cube and four-cube. The center is the only winning opening on
+the three-cube. After any other opening the second player can win.
+\end{theorem}
+
+When a pairing covers every line, the defender answers an attack in a
+reserved pair by taking its mate, if they do not already own it. On
+other turns the defender can choose any free cell. The same argument
+applies after a finite opening when every line either contains a
+defensive mark or contains a reserved pair of free cells. A
+Maker--Breaker defense gives the second player a nonlosing strategy in
+ordinary play. The first player makes an opening mark and uses the same
+strategy. An extra defensive mark preserves a Maker--Breaker defense.
+
+Galvin gives an ordinary four-square defense with a pairing after
+the first reply~\cite{galvin}. The Lean proof uses the opening
+pairings of Cain, Raymond, and Källersjö~\cite[\S3]{cain}.
+On the three-cube, the certificate opens at the
+center. For each first reply, it gives a move that threatens an
+immediate win and a continuation through a fork if the opponent blocks
+that threat. Lean checks each legal reply against the full line
+geometry. If the first player opens elsewhere, the second player takes
+the center. After each pair of first-player marks, a forcing sequence
+or fork gives the second player a win within four further turns.
+Golomb and Hales describe the center reply in this case~\cite[\S9]{golomb}.
+
+Patashnik establishes the first-player win in Qubic, the ordinary
+four-cube~\cite{patashnik}, and Allis, van der Meulen, and van den
+Herik verify the outcome by proof-number search~\cite{allis}.
+The Lean proof verifies a corner opening. The certificate of
+mjqxxxx gives strategic moves and forcing
+sequences~\cite{qubic}. Each forcing move leaves a line with one vacant
+cell, so the opponent must win immediately or block that vacancy. A
+fork forces a win when the opponent cannot win immediately and cannot
+stop both threats. The checker verifies these conditions against the
+board geometry. It checks a common sequence for several opponent
+replies by tracking the sets of possible opponent marks, and transports
+subproofs by line-preserving symmetries.
+
+\subsection{Reserve assignments on the seven-cube}
+
+The opening defense places the center when the first attack is
+noncentral. It takes a point on one space diagonal in the second
+round and a point on a different space diagonal in the third. If the
+first attack is central, the defense places one mark on each space
+diagonal in four rounds. Each defensive move chooses a free cell from a
+prescribed list. The lists are disjoint from earlier defensive marks.
+In the central case they also exclude the center, which is already
+occupied. Each list has enough entries to survive the relevant
+attacker moves. Cain, Raymond, and Källersjö prove the seven-cube draw
+with residual matchings~\cite[Corollary~4.2]{cain}. The Lean proof
+uses reserve assignments to verify the required matchings.
+
+\begin{lemma}
+Let $L$ be a finite list of distinct requests for cells, with a
+specified set of admissible cells for each request. Suppose that for
+each $x\in L$ there is an injective admissible assignment to $L$ and
+to $k$ extra copies of $x$. After deleting any set of at most $k$ cells,
+there is an injective admissible assignment to $L$.
+\end{lemma}
+\begin{proof}
+Take any nonempty $S\subseteq L$ and $x\in S$. Restrict the assignment
+with extra copies of $x$ to $S$ and those copies. The neighborhood of
+$S$ has at least $|S|+k$ cells. After the deletion it therefore has
+at least $|S|$ cells. The empty subset satisfies the same Hall
+condition, so Hall's theorem gives an assignment.
+\end{proof}
+
+For each possible set of opening defensive marks, the graph gives each
+surviving line two requests. A request accepts any cell on the line.
+The certificate provides a base assignment and records the edits
+needed to assign the extra copies of each request. Lean checks the
+assignments before deleting the attacker marks. The lemma gives two
+distinct free cells on every surviving line, and injectivity makes
+all the resulting pairs disjoint.
+
+\subsection{Extension to larger boards}
+
+The extension starts with a pairing on a central board of side
+$k\ge 2$, together with pairings of side $k$ in all lower dimensions.
+For a new side length $k+2s$, split the enlarged board into slices by
+fixing every coordinate outside the central interval of length $k$.
+The other coordinates range over the central interval. Each slice has
+its own pairing. On any full line, the points whose parameter is in
+the central interval form a full line in one slice, with the outer
+coordinates fixed. That segment supplies a pair to the line. The
+even and odd square and cube bases are finite matching tables checked
+against the line geometry.
+
+\section{Misère play}
+
+\begin{theorem}
+Misère tic-tac-toe is a draw on squares of side at least four and on
+cubes of side at least eight. On an odd hypercube the center opening
+avoids loss. On an even hypercube of positive dimension the second
+player can avoid loss.
+\end{theorem}
+
+Gledel and Oijid give strategies for forcing the opponent to take a
+cell in every reserved pair in Avoider--Enforcer games~\cite[Lemma~6]{gledel-oijid}.
+For misère tic-tac-toe, the Lean proof shows that a line-covering
+pairing gives both players a nonlosing strategy. It pairs the unused
+cells, leaving at most one singleton.
+The first player takes the singleton if it exists or opens a fresh pair.
+After an opponent move in a fresh pair, take its mate. When the
+opponent closes a pair or takes the singleton, open a fresh pair if
+there is a move. Every completed pair is split, so a player following
+the strategy cannot complete a line. This converts the known
+large-square and large-cube pairings~\cite[\S2.5]{cain} into
+misère drawing strategies.
+
+Friedman reports the misère four-square draw~\cite{friedman}.
+The certificate gives the first player a nonlosing corner opening.
+Each entry gives a first-player reply to every
+legal second-player move that neither loses immediately nor fills the
+board. The kernel checks that the reply is legal and the continuation
+has a certificate. The even-board reflection strategy supplies the
+second player's nonloss.
+
+On an even board, central reflection has no fixed cells. The second
+player takes the antipode of each move. If a reply completed a line,
+the first player would already have completed its reflection. On an
+odd board the first player begins by taking the center and then
+reflects. A line through the center meets a split antipodal pair.
+A different line would reflect to a line that the second player had
+completed first. This is the odd-board strategy of Golomb and
+Hales~\cite{golomb}.
+
+\begin{theorem}
+Every cube of side at least four has a full line-free coloring in
+which each antipodal pair receives opposite colors. On an odd cube the
+center has the first player's color.
+\end{theorem}
+
+Golomb and Hales record the existence of full line-free colorings on
+these cubes~\cite[Table~1]{golomb}. Lean checks antipodal colorings on the
+four-cube and the five-cube. To extend a coloring from side $k$ to side
+$k+2s$, project each coordinate $t$ onto the central interval by sending
+it to $\min(k-1,\max(0,t-s))$. This map is onto, commutes with reversal,
+and sends only the midpoint to the midpoint. A varying coordinate of a
+full line projects through all $k$ values in the stated or reversed
+order, so every full line projects onto a full line. The pullback
+coloring splits all antipodal pairs and stays line-free. To realize
+the coloring in play, take the center first on odd cubes and then fill
+the prescribed pairs in any order. Each pair starts with the cell
+assigned to the player who moves first in that pair and ends with its
+antipode. This gives a cooperative draw with central reflection.
+For sides four through seven the reflection theorem guarantees
+nonloss to the reflecting player, and the game value remains open here.
+
+\begin{thebibliography}{9}
+\bibitem{cain}
+J.~W. Cain, I.~M. Raymond, and N.~C. Källersjö.
+\newblock Cubic tic-tac-toe: A matching-based approach.
+\newblock \href{https://arxiv.org/abs/2509.21494}{arXiv:2509.21494}, 2025.
+
+\bibitem{galvin}
+D.~Galvin.
+\newblock \href{https://academicweb.nd.edu/~dgalvin1/pdf/tictactoe.pdf}
+  {$[4]^2$ Tic-Tac-Toe is a Draw}, 1999.
+
+\bibitem{golomb}
+S.~W. Golomb and A.~W. Hales.
+\newblock Hypercube tic-tac-toe.
+\newblock In R.~J. Nowakowski, ed., \emph{More Games of No Chance},
+  MSRI Publications 42, pp.~167--182, 2002.
+
+\bibitem{patashnik}
+O.~Patashnik.
+\newblock Qubic: $4 \times 4 \times 4$ tic-tac-toe.
+\newblock \emph{Mathematics Magazine} 53 (1980), 202--216.
+\href{https://doi.org/10.1080/0025570X.1980.11976855}{DOI}.
+
+\bibitem{allis}
+L.~V. Allis, M.~van der Meulen, and H.~J. van den Herik.
+\newblock Proof-number search.
+\newblock \emph{Artificial Intelligence} 66 (1994), 91--124.
+\href{https://doi.org/10.1016/0004-3702(94)90004-3}{DOI}.
+
+\bibitem{qubic}
+mjqxxxx.
+\newblock \href{https://github.com/mjquist/qubic-proof}{Qubic proof certificate}.
+
+\bibitem{friedman}
+D.~Friedman.
+\newblock \href{https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html}
+  {Optimal mnk-games}, 2020.
+
+\bibitem{gledel-oijid}
+V.~Gledel and N.~Oijid.
+\newblock Avoidance Games Are PSPACE-Complete.
+\newblock \emph{STACS 2023}, LIPIcs 254, article 34.
+\href{https://doi.org/10.4230/LIPIcs.STACS.2023.34}{DOI}.
+\end{thebibliography}
+
+\end{document}

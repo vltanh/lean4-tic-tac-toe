@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Palomar.Cubic.Ordinary.Six.Challenge",
+  "solution_module": "Palomar.Cubic.Ordinary.Six.Solution",
+  "theorem_names": [
+    "SixCube.Board.cell_count",
+    "SixCube.Board.line_count",
+    "SixCube.Board.endpoints_nodup",
+    "SixCube.disjoint_defenses",
+    "SixCube.Board.draw_of_book",
+    "SixCube.Board.six_cube_draw",
+    "TicTacToe.ordinary_six_cube_draw"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

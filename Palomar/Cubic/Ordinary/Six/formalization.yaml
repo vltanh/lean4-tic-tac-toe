@@ -1,0 +1,94 @@
+version: v0.4
+project:
+  name: A drawing strategy for ordinary six-cube tic-tac-toe
+  description: An opening book and disjoint local defenses settle the ordinary six-cube as a draw
+    after every opening.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Disjoint defenses for six-cube tic-tac-toe
+  type: original-proof
+  relationship: other
+  location: https://github.com/vltanh/lean4-tic-tac-toe
+  note: The case manuscript presents the composition argument and concrete strategy.
+- title: 'Cubic tic-tac-toe: A matching-based approach'
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: background
+  note: Section 6.2 discusses the six-cube problem.
+- title: 'Qubic: 4 × 4 × 4 Tic-Tac-Toe'
+  authors:
+  - Oren Patashnik
+  type: article
+  location: https://doi.org/10.1080/0025570X.1980.11976855
+  relationship: background
+  note: Table 1 records the six-cube problem.
+related_formalizations: []
+status:
+  scope: Line geometry, composition of disjoint guards, the certified opening book, and a drawing
+    strategy for both players after every opening.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+fidelity:
+  divergences: The Lean certificate identifies local target families up to relabeling and checks the
+    cell maps used at each handoff.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Case manuscript, The game
+    lean: SixCube.Board.cell_count
+    module: TicTacToe.«3D».Normal.Six.SixCube.Board
+    status: proved
+  - source: Case manuscript, The game
+    lean: SixCube.Board.line_count
+    module: TicTacToe.«3D».Normal.Six.SixCube.Board
+    status: proved
+  - source: Case manuscript, The game
+    lean: SixCube.Board.endpoints_nodup
+    module: TicTacToe.«3D».Normal.Six.SixCube.Board
+    status: proved
+    note: Each oriented line has a distinct pair of endpoints.
+  - source: Case manuscript, Composition of the local defenses
+    lean: SixCube.disjoint_defenses
+    module: TicTacToe.«3D».Normal.Six.SixCube.Defense
+    status: proved
+    note: A local guard on each disjoint component gives simultaneous safety at every finite horizon.
+  - source: Case manuscript, The ordinary game and the Lean statements
+    lean: SixCube.Board.draw_of_book
+    module: TicTacToe.«3D».Normal.Six.SixCube.Board
+    status: proved
+    note: An opening book for the empty six-cube implies nonloss in either move order.
+  - source: Case manuscript, The ordinary game and the Lean statements
+    lean: SixCube.Board.six_cube_draw
+    module: TicTacToe.«3D».Normal.Six.Certificate.Strategy
+    status: proved
+    note: The certified book gives nonloss in either move order on the empty six-cube.
+  - lean: TicTacToe.ordinary_six_cube_draw
+    status: proved
+    source: Case manuscript, The ordinary game and the Lean statements
+    module: TicTacToe.«3D».Normal.Six.Certificate.Strategy
+    note: The draw uses the common geometric definition of a full line.

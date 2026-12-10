@@ -1,0 +1,91 @@
+module
+public import TicTacToe.«3D».Normal.Six.Certificate.Local.Cells6
+
+namespace SixCube.Certificate
+
+open TicTacToe.LocalFamilies
+
+set_option maxRecDepth 12000
+set_option maxHeartbeats 0
+
+public theorem defense22 : Defense 7 [0x3, 0xd, 0x54, 0x68] :=
+  from_parts [0x3, 0xd, 0x54, 0x68] [⟨[1, 0], [0x3]⟩, ⟨[2, 3, 4, 5, 6], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense23 : Defense 7 [0x3, 0xd, 0x70] :=
+  from_parts [0x3, 0xd, 0x70] [⟨[4, 5], [0x3]⟩, ⟨[0, 2, 3, 1], [0x7, 0x9]⟩] ⟨split_pair, defense4, True.intro⟩ (by decide +kernel)
+
+public theorem defense24 : Defense 7 [0x3, 0xe, 0x51, 0x62] :=
+  from_parts [0x3, 0xe, 0x51, 0x62] [⟨[2, 3], [0x3]⟩, ⟨[0, 1, 4, 5, 6], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense25 : Defense 7 [0x3, 0x1c, 0x26, 0x61] :=
+  from_parts [0x3, 0x1c, 0x26, 0x61] [⟨[3, 4], [0x3]⟩, ⟨[0, 1, 6, 2, 5], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense26 : Defense 7 [0x3, 0x1c, 0x29, 0x52] :=
+  with_replies [0x3, 0x1c, 0x29, 0x52] [(0, 1), (1, 0), (2, 0), (3, 0), (4, 1), (5, 0), (6, 1)] (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    ⟨compose [0x3, 0x1c, 0x29, 0x52] 0x1 0x2 [⟨[3, 4, 2, 5], [0x7, 0x9]⟩] ⟨defense4, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x2 0x1 [⟨[4, 3, 2, 6], [0x7, 0x9]⟩] ⟨defense4, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x4 0x1 [⟨[4, 1, 6, 3], [0x7, 0x9]⟩] ⟨defense4, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x8 0x1 [⟨[4, 1, 6, 2], [0x7, 0x9]⟩] ⟨defense4, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x10 0x2 [⟨[3, 0, 5, 2], [0x7, 0x9]⟩] ⟨defense4, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x20 0x1 [⟨[1, 3, 2, 6, 4], [0x16, 0x19]⟩] ⟨defense9, True.intro⟩ (by decide +kernel),
+     compose [0x3, 0x1c, 0x29, 0x52] 0x40 0x2 [⟨[0, 4, 2, 5, 3], [0x16, 0x19]⟩] ⟨defense9, True.intro⟩ (by decide +kernel),
+     True.intro⟩
+
+public theorem defense27 : Defense 7 [0x3, 0x1c, 0x31, 0x52] :=
+  from_parts [0x3, 0x1c, 0x31, 0x52] [⟨[2, 3], [0x3]⟩, ⟨[0, 1, 5, 6, 4], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense28 : Defense 7 [0x3, 0x4d, 0x72] :=
+  from_parts [0x3, 0x4d, 0x72] [⟨[4, 5], [0x3]⟩, ⟨[0, 2, 6, 3, 1], [0xf, 0x11]⟩] ⟨split_pair, defense8, True.intro⟩ (by decide +kernel)
+
+public theorem defense29 : Defense 7 [0x3, 0x58, 0x64] :=
+  from_parts [0x3, 0x58, 0x64] [⟨[0, 1], [0x3]⟩, ⟨[2, 3, 4, 5, 6], [0x16, 0x19]⟩] ⟨split_pair, defense9, True.intro⟩ (by decide +kernel)
+
+public theorem defense30 : Defense 7 [0x7, 0x30, 0x48] :=
+  from_parts [0x7, 0x30, 0x48] [⟨[3, 6], [0x3]⟩, ⟨[0, 1, 2, 4, 5], [0x7, 0x18]⟩] ⟨split_pair, defense7, True.intro⟩ (by decide +kernel)
+
+public theorem defense31 : Defense 7 [0xf, 0x11, 0x34, 0x62] :=
+  from_parts [0xf, 0x11, 0x34, 0x62] [⟨[6, 1], [0x3]⟩, ⟨[4, 0, 5, 3, 2], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense32 : Defense 7 [0xf, 0x11, 0x61] :=
+  from_parts [0xf, 0x11, 0x61] [⟨[1, 2], [0x3]⟩, ⟨[0, 5, 6, 4], [0x7, 0x9]⟩] ⟨split_pair, defense4, True.intro⟩ (by decide +kernel)
+
+public theorem defense33 : Defense 7 [0xf, 0x11, 0x62] :=
+  from_parts [0xf, 0x11, 0x62] [⟨[5, 6], [0x3]⟩, ⟨[0, 2, 1, 3, 4], [0xf, 0x11]⟩] ⟨split_pair, defense8, True.intro⟩ (by decide +kernel)
+
+public theorem defense34 : Defense 7 [0xf, 0x11, 0x70] :=
+  from_parts [0xf, 0x11, 0x70] [⟨[5, 6], [0x3]⟩, ⟨[0, 1, 2, 3, 4], [0xf, 0x11]⟩] ⟨split_pair, defense8, True.intro⟩ (by decide +kernel)
+
+public theorem defense35 : Defense 7 [0xf, 0x24, 0x31, 0x48] :=
+  from_parts [0xf, 0x24, 0x31, 0x48] [⟨[6, 3], [0x3]⟩, ⟨[5, 2, 4, 1, 0], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense36 : Defense 7 [0xf, 0x30, 0x41] :=
+  from_parts [0xf, 0x30, 0x41] [⟨[4, 5], [0x3]⟩, ⟨[0, 1, 2, 3, 6], [0xf, 0x11]⟩] ⟨split_pair, defense8, True.intro⟩ (by decide +kernel)
+
+public theorem defense37 : Defense 7 [0xf, 0x30, 0x51] :=
+  from_parts [0xf, 0x30, 0x51] [⟨[1, 2], [0x3]⟩, ⟨[4, 6, 0, 5], [0x7, 0x9]⟩] ⟨split_pair, defense4, True.intro⟩ (by decide +kernel)
+
+public theorem defense38 : Defense 7 [0xf, 0x30, 0x54, 0x68] :=
+  from_parts [0xf, 0x30, 0x54, 0x68] [⟨[0, 1], [0x3]⟩, ⟨[4, 5, 2, 3, 6], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense39 : Defense 7 [0xf, 0x54, 0x68] :=
+  from_parts [0xf, 0x54, 0x68] [⟨[0, 1], [0x3]⟩, ⟨[2, 3, 5, 4, 6], [0x16, 0x19]⟩] ⟨split_pair, defense9, True.intro⟩ (by decide +kernel)
+
+public theorem defense40 : Defense 7 [0x18, 0x25, 0x46, 0x60] :=
+  from_parts [0x18, 0x25, 0x46, 0x60] [⟨[3, 4], [0x3]⟩, ⟨[5, 6, 0, 1, 2], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense41 : Defense 7 [0x1f, 0x21, 0x62] :=
+  from_parts [0x1f, 0x21, 0x62] [⟨[2, 3], [0x3]⟩, ⟨[5, 1, 6, 0], [0x7, 0x9]⟩] ⟨split_pair, defense4, True.intro⟩ (by decide +kernel)
+
+public theorem defense42 : Defense 7 [0x26, 0x58, 0x61] :=
+  from_parts [0x26, 0x58, 0x61] [⟨[1, 2], [0x3]⟩, ⟨[5, 3, 4, 0, 6], [0x16, 0x19]⟩] ⟨split_pair, defense9, True.intro⟩ (by decide +kernel)
+
+public theorem defense43 : Defense 7 [0x28, 0x35, 0x4e, 0x50] :=
+  from_parts [0x28, 0x35, 0x4e, 0x50] [⟨[3, 5], [0x3]⟩, ⟨[6, 4, 1, 0, 2], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense44 : Defense 7 [0x2c, 0x31, 0x4a, 0x54] :=
+  from_parts [0x2c, 0x31, 0x4a, 0x54] [⟨[1, 3], [0x3]⟩, ⟨[2, 5, 6, 0, 4], [0x3, 0x15, 0x1a]⟩] ⟨split_pair, defense6, True.intro⟩ (by decide +kernel)
+
+public theorem defense45 : Defense 7 [0x43, 0x58, 0x64] :=
+  from_parts [0x43, 0x58, 0x64] [⟨[0, 1], [0x3]⟩, ⟨[2, 3, 4, 5, 6], [0x16, 0x19]⟩] ⟨split_pair, defense9, True.intro⟩ (by decide +kernel)
+
+end SixCube.Certificate

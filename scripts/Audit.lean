@@ -1,12 +1,33 @@
 module
 
 meta import Lean.Elab.Command
-import all Palomar.CubicMisere.Solution
-import all Palomar.NormalSix.Solution
-import all Palomar.Planar.Solution
+import all Palomar.Planar.Ordinary.Solution
+import all Palomar.Planar.Misere.Solution
+import all Palomar.Cubic.Ordinary.Three.Solution
+import all Palomar.Cubic.Ordinary.Four.Solution
+import all Palomar.Cubic.Ordinary.Six.Solution
+import all Palomar.Cubic.Ordinary.AtLeastSeven.Solution
+import all Palomar.Cubic.Misere.Solution
 import all TicTacToe
 import all TicTacToe.«3D».Misere.Three.CubicMisere
 import all TicTacToe.«3D».Misere.Three.KernelSearch
+import all TicTacToe.«3D».Misere.Three.Certificate
+import all TicTacToe.«3D».Misere.Three.CoveredReplay
+import all TicTacToe.«3D».Misere.Three.DependencyTable
+import all TicTacToe.«3D».Misere.Three.Endgame
+import all TicTacToe.«3D».Misere.Three.EndgameCache
+import all TicTacToe.«3D».Misere.Three.FastReplay
+import all TicTacToe.«3D».Misere.Three.GroupedReplay
+import all TicTacToe.«3D».Misere.Three.LocalReplay
+import all TicTacToe.«3D».Misere.Three.Matching
+import all TicTacToe.«3D».Misere.Three.MaskTransform
+import all TicTacToe.«3D».Misere.Three.Packed
+import all TicTacToe.«3D».Misere.Three.PackedDependencies
+import all TicTacToe.«3D».Misere.Three.Replay
+import all TicTacToe.«3D».Misere.Three.Reserve
+import all TicTacToe.«3D».Misere.Three.Restricted
+import all TicTacToe.«3D».Misere.Three.SparseMatching
+import all TicTacToe.«3D».Misere.Three.StockPlan
 import all TicTacToe.«2D».Misere.Three.Planar
 import all TicTacToe.«2D».Misere.Three.Planar.L0Part0
 import all TicTacToe.«2D».Misere.Three.Planar.L1Part0
@@ -60,19 +81,69 @@ import all TicTacToe.«2D».Misere.Three.Planar.Level6
 import all TicTacToe.«2D».Misere.Three.Planar.Level7
 import all TicTacToe.«2D».Misere.Three.Planar.Level8
 import all TicTacToe.«2D».Misere.Three.Planar.Rules
+import all TicTacToe.«2D».Misere.Three.Planar.Semantics
 import all TicTacToe.«3D».Normal.Six.SixCube
 import all TicTacToe.«3D».Normal.Six.SixCube.Board
-import all TicTacToe.«3D».Normal.Six.SixCube.Defense
+import all TicTacToe.Common.Positional
 import all TicTacToe.«3D».Normal.Six.SixCube.Defs
 import all TicTacToe.«3D».Normal.Six.SixCube.FixedFive
+
+import all TicTacToe.Outcomes
+import all TicTacToe.«2D».Normal.Outcomes
+import all TicTacToe.«2D».Misere.Outcomes
+import all TicTacToe.«3D».Normal.Seven.Outcomes
+import all TicTacToe.Common.BitPairingTable
+import all TicTacToe.Common.Bitboard
+import all TicTacToe.Common.Board
+import all TicTacToe.Common.CompletePairing
+import all TicTacToe.Common.Enumeration
+import all TicTacToe.Common.GuardEmbedding
+import all TicTacToe.Common.LargerBoards
+import all TicTacToe.Common.LocalFamilies
+import all TicTacToe.Common.LocalMoves
+import all TicTacToe.Common.Matching
+import all TicTacToe.Common.MatchingDefense
+import all TicTacToe.Common.MatchingPatch
+import all TicTacToe.Common.Misere
+import all TicTacToe.Common.MisereBook
+import all TicTacToe.Common.Ordinary
+import all TicTacToe.Common.OrdinaryAcross
+import all TicTacToe.Common.OrdinaryMoves
+import all TicTacToe.Common.OrdinaryNode
+import all TicTacToe.Common.OrdinarySymmetry
+import all TicTacToe.Common.Pairing
+import all TicTacToe.Common.PairingExtension
+import all TicTacToe.Common.PairingSmallDimensions
+import all TicTacToe.Common.PairingTable
+import all TicTacToe.«2D».Misere.Four.Rules
+import all TicTacToe.«2D».Misere.Four.Strategy
+import all TicTacToe.«2D».Normal.Four.Strategy
+import all TicTacToe.«2D».PairingTables
+import all TicTacToe.«3D».Normal.Three.Strategy
+import all TicTacToe.«3D».Normal.Four.Rules
+import all TicTacToe.«3D».Normal.Four.Geometry
+import all TicTacToe.«3D».Normal.Four.PackedChecks
+import all TicTacToe.«3D».Normal.Four.PackedLanes
+import all TicTacToe.«3D».Normal.Four.SparseTransport
+import all TicTacToe.«3D».Normal.Four.Strategy
+import all TicTacToe.«3D».Normal.Four.Symmetries
+import all TicTacToe.«3D».Normal.Six.Certificate.Board
+import all TicTacToe.«3D».Normal.Six.Certificate.First
+import all TicTacToe.«3D».Normal.Six.Certificate.Geometry
+import all TicTacToe.«3D».Normal.Six.Certificate.Handoff
+import all TicTacToe.«3D».Normal.Six.Certificate.Strategy
+import all TicTacToe.«3D».Normal.Six.Certificate.Symmetries
+import all TicTacToe.«3D».Normal.Seven.Certificate
+import all TicTacToe.«3D».Normal.Seven.Plan
+import all TicTacToe.«3D».Normal.Seven.Strategy
+import all TicTacToe.«3D».PairingTables
 
 /-! Audit the axioms of the game library and Palomar solutions. -/
 
 open Lean Elab Command
 
 private meta def isGameModule (m : Name) : Bool :=
-  [`TicTacToe, `Palomar.CubicMisere.Solution, `Palomar.NormalSix.Solution,
-    `Palomar.Planar.Solution].any (·.isPrefixOf m)
+  [`TicTacToe, `Palomar].any (·.isPrefixOf m)
 
 run_cmd do
   let env ← getEnv

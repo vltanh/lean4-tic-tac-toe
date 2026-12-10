@@ -1,0 +1,62 @@
+version: v0.4
+project:
+  name: Drawing strategies on ordinary cubes of side at least seven
+  description: Every opening draws under optimal play on an ordinary cube of side at least seven.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: background
+  author_endorsement: not-contacted
+  note: Table 1 records line-covering pairings for cubes of side at least eight.
+- title: 'Cubic tic-tac-toe: A matching-based approach'
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Corollary 4.2 gives the ordinary seven-cube draw. Section 2.5 describes line-covering pairings
+    for larger cubes.
+related_formalizations: []
+status:
+  scope: Drawing strategies in both move orders after every opening.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+fidelity:
+  divergences: On the seven-cube, reserve assignments and Hall's theorem make the residual pairings
+    robust under deletions. Larger boards use an extension of finite even and odd base pairings.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Cain, Raymond and Källersjö, Corollary 4.2 and §2.5
+    lean: TicTacToe.ordinary_cube_draw
+    module: TicTacToe.«3D».Normal.Seven.Outcomes
+    status: proved

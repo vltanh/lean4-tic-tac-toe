@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Palomar.Cubic.Misere.Challenge",
+  "solution_module": "Palomar.Cubic.Misere.Solution",
+  "theorem_names": [
+    "CubicMisere.geometry",
+    "CubicMisere.lineCount",
+    "CubicMisere.noDraw",
+    "CubicMisere.centerWins",
+    "CubicMisere.nonAntipodalReply",
+    "CubicMisere.uniqueness_of_evaluations",
+    "TicTacToe.Misere.odd_first_nonloss",
+    "TicTacToe.Misere.even_second_nonloss",
+    "TicTacToe.cube_antipodal_draw_coloring",
+    "TicTacToe.large_cube_misere_draw"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
