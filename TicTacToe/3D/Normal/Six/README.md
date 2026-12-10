@@ -18,7 +18,7 @@ The opening book assigns a defense after Breaker's second or third reply. At eac
 | `SixCube.Board.draw_of_book` | A valid opening book yields a nonlosing strategy in either move order. |
 | `SixCube.Board.six_cube_draw` | Both players have a nonlosing strategy on the empty six-cube. |
 
-The kernel checks the opening coverage, component handoffs and local replies. Equivalent target families share a defense through checked cell maps. [Certificate proof](Certificate/Strategy.lean) · [Challenge](../../../../Palomar/NormalSix/Challenge.lean) · [Solution](../../../../Palomar/NormalSix/Solution.lean) · [Comparator](../../../../Palomar/NormalSix/comparator.json) · [Metadata](../../../../Palomar/NormalSix/formalization.yaml)
+The kernel checks the opening coverage, component handoffs and local replies. Equivalent target families share a defense through checked cell maps. [Certificate proof](Certificate/Strategy.lean) · [Challenge](../../../../Palomar/Cubic/Ordinary/Six/Challenge.lean) · [Solution](../../../../Palomar/Cubic/Ordinary/Six/Solution.lean) · [Comparator](../../../../Palomar/Cubic/Ordinary/Six/comparator.json) · [Metadata](../../../../Palomar/Cubic/Ordinary/Six/formalization.yaml)
 
 ## Reproduce the certificate checks
 

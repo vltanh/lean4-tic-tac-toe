@@ -9,10 +9,13 @@ on:
         required: true
         type: choice
         options:
-          - ClassicalOutcomes
-          - NormalSix
-          - CubicMisere
-          - Planar
+          - Planar/Ordinary
+          - Planar/Misere
+          - Cubic/Ordinary/Three
+          - Cubic/Ordinary/Four
+          - Cubic/Ordinary/Six
+          - Cubic/Ordinary/AtLeastSeven
+          - Cubic/Misere
       authorization_relationship:
         description: Your relationship to the formalization
         required: true

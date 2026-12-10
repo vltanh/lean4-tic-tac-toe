@@ -2,8 +2,8 @@ module
 
 public import Std
 
-/-! Perfect play on the nine-square board. A mark at cell i has mask 2^i.
-    The eight masks are the rows, columns and diagonals in row-major order. -/
+/-! Misère draws on square boards of side at least three. -/
+
 @[expose] public section
 
 namespace Plane
@@ -52,8 +52,6 @@ def canForce (misere : Bool) : Nat → Bool → Nat → Nat → Bool
 def opening (misere strict : Bool) (i : Fin 9) : Bool :=
   !canForce misere 8 (!strict) 0 (2 ^ i.val)
 
-theorem ordinary_can_draw (i : Fin 9) : opening false false i = true := by sorry
-theorem ordinary_cannot_win (i : Fin 9) : opening false true i = false := by sorry
 theorem misere_can_draw (i : Fin 9) : opening true false i = (i.val == 4) := by sorry
 theorem misere_cannot_win (i : Fin 9) : opening true true i = false := by sorry
 
@@ -89,12 +87,83 @@ theorem opening_correct (misere strict : Bool) (i : Fin 9) :
     opening misere strict i = true ↔ OpeningForces misere strict i := by
   sorry
 
-theorem ordinary_opening_draw (i : Fin 9) :
-    OpeningForces false false i ∧ ¬ OpeningForces false true i := by
-  sorry
-
 theorem misere_opening_draw (i : Fin 9) :
     (OpeningForces true false i ↔ i = 4) ∧ ¬ OpeningForces true true i := by
   sorry
 
 end Plane
+
+namespace SixCube
+
+universe u
+
+abbrev Marks (α : Type u) := α → Prop
+
+def empty {α : Type u} : Marks α := fun _ => False
+
+def add {α : Type u} (m : Marks α) (p : α) : Marks α := fun q => q = p ∨ m q
+
+def record {α : Type u} (b : Marks α) (r : Option α) : Marks α :=
+  match r with
+  | none => b
+  | some q => add b q
+
+def free {α : Type u} (m b : Marks α) (q : α) : Prop := ¬m q ∧ ¬b q
+
+def legal {α : Type u} (m b : Marks α) (r : Option α) : Prop :=
+  match r with
+  | none => ∀ q, ¬free m b q
+  | some q => free m b q
+
+end SixCube
+
+namespace TicTacToe
+
+open SixCube (Marks empty add record free legal)
+
+abbrev Cell (n d : Nat) := Fin d → Fin n
+
+inductive Axis (n : Nat) where
+  | fixed (x : Fin n)
+  | rising
+  | falling
+  deriving DecidableEq
+
+namespace Axis
+
+def varies : Axis n → Bool
+  | .fixed _ => false
+  | _ => true
+
+def eval : Axis n → Fin n → Fin n
+  | .fixed x, _ => x
+  | .rising, t => t
+  | .falling, t => t.rev
+
+end Axis
+
+abbrev Line (n d : Nat) := Fin d → Axis n
+
+def point (l : Line n d) (t : Fin n) : Cell n d := fun i => (l i).eval t
+
+def HasLine (marks : SixCube.Marks (Cell n d)) : Prop :=
+  ∃ l : Line n d, (∃ i, (l i).varies = true) ∧ ∀ t, marks (point l t)
+
+namespace Misere
+
+def survives {α : Type u} (line : Marks α → Prop) (k : Nat) : Marks α → Marks α → Prop :=
+  Nat.rec (fun a _ => ¬ line a)
+    (fun _ next a b =>
+      ¬ line a ∧ ∀ p, free a b p →
+        line (add b p) ∨ ∃ r, legal (add b p) a r ∧ next (record a r) (add b p)) k
+
+def Draw {α : Type u} (line : Marks α → Prop) : Prop :=
+  (∃ p, ∀ n, survives line n (add empty p) empty) ∧
+  (∀ n, survives line n empty empty)
+
+end Misere
+
+theorem misere_square_draw (hn : 4 ≤ n) : Misere.Draw (@HasLine n 2) := by
+  sorry
+
+end TicTacToe

@@ -1,10 +1,13 @@
 module
 
 meta import Lean.Elab.Command
-import all Palomar.ClassicalOutcomes.Solution
-import all Palomar.CubicMisere.Solution
-import all Palomar.NormalSix.Solution
-import all Palomar.Planar.Solution
+import all Palomar.Planar.Ordinary.Solution
+import all Palomar.Planar.Misere.Solution
+import all Palomar.Cubic.Ordinary.Three.Solution
+import all Palomar.Cubic.Ordinary.Four.Solution
+import all Palomar.Cubic.Ordinary.Six.Solution
+import all Palomar.Cubic.Ordinary.AtLeastSeven.Solution
+import all Palomar.Cubic.Misere.Solution
 import all TicTacToe
 import all TicTacToe.«3D».Misere.Three.CubicMisere
 import all TicTacToe.«3D».Misere.Three.KernelSearch
@@ -86,6 +89,9 @@ import all TicTacToe.«3D».Normal.Six.SixCube.Defs
 import all TicTacToe.«3D».Normal.Six.SixCube.FixedFive
 
 import all TicTacToe.Outcomes
+import all TicTacToe.«2D».Normal.Outcomes
+import all TicTacToe.«2D».Misere.Outcomes
+import all TicTacToe.«3D».Normal.Seven.Outcomes
 import all TicTacToe.Common.BitPairingTable
 import all TicTacToe.Common.Bitboard
 import all TicTacToe.Common.Board
@@ -137,8 +143,7 @@ import all TicTacToe.«3D».PairingTables
 open Lean Elab Command
 
 private meta def isGameModule (m : Name) : Bool :=
-  [`TicTacToe, `Palomar.ClassicalOutcomes.Solution, `Palomar.CubicMisere.Solution, `Palomar.NormalSix.Solution,
-    `Palomar.Planar.Solution].any (·.isPrefixOf m)
+  [`TicTacToe, `Palomar].any (·.isPrefixOf m)
 
 run_cmd do
   let env ← getEnv

@@ -7,8 +7,15 @@ who fills a straight line with their own marks loses. Cell `13` is the center
 of the cube in the numbering `x + 3*y + 9*z`.
 
 `Outcome false a b` means the player to move with marks `a` against marks `b`
-loses. The uniqueness theorem takes the minimax values after a particular
-second move for each noncentral opening orbit as hypotheses.
+loses. The center wins, and after a particular history of reflection the
+first player has a winning reply away from the antipode. The uniqueness
+theorem assumes the minimax values after a particular second move for each
+noncentral opening orbit.
+
+On odd side lengths the first player can avoid losing. On even side lengths
+the second player can avoid losing. Full line-free colorings splitting all
+antipodal pairs exist on cubes of side at least four. Each player can force
+nonloss from the empty board on cubes of side at least eight.
 -/
 
 @[expose] public section
@@ -149,3 +156,100 @@ theorem nonAntipodalReply :
   sorry
 
 end CubicMisere
+
+namespace SixCube
+
+universe u
+
+abbrev Marks (α : Type u) := α → Prop
+
+def empty {α : Type u} : Marks α := fun _ => False
+
+def add {α : Type u} (m : Marks α) (p : α) : Marks α := fun q => q = p ∨ m q
+
+def record {α : Type u} (b : Marks α) (r : Option α) : Marks α :=
+  match r with
+  | none => b
+  | some q => add b q
+
+def free {α : Type u} (m b : Marks α) (q : α) : Prop := ¬m q ∧ ¬b q
+
+def legal {α : Type u} (m b : Marks α) (r : Option α) : Prop :=
+  match r with
+  | none => ∀ q, ¬free m b q
+  | some q => free m b q
+
+end SixCube
+
+namespace TicTacToe
+
+open SixCube (Marks empty add record free legal)
+
+abbrev Cell (n d : Nat) := Fin d → Fin n
+
+inductive Axis (n : Nat) where
+  | fixed (x : Fin n)
+  | rising
+  | falling
+  deriving DecidableEq
+
+namespace Axis
+
+def varies : Axis n → Bool
+  | .fixed _ => false
+  | _ => true
+
+def eval : Axis n → Fin n → Fin n
+  | .fixed x, _ => x
+  | .rising, t => t
+  | .falling, t => t.rev
+
+end Axis
+
+abbrev Line (n d : Nat) := Fin d → Axis n
+
+def point (l : Line n d) (t : Fin n) : Cell n d := fun i => (l i).eval t
+
+def HasLine (marks : SixCube.Marks (Cell n d)) : Prop :=
+  ∃ l : Line n d, (∃ i, (l i).varies = true) ∧ ∀ t, marks (point l t)
+
+namespace Misere
+
+def survives {α : Type u} (line : Marks α → Prop) (k : Nat) : Marks α → Marks α → Prop :=
+  Nat.rec (fun a _ => ¬ line a)
+    (fun _ next a b =>
+      ¬ line a ∧ ∀ p, free a b p →
+        line (add b p) ∨ ∃ r, legal (add b p) a r ∧ next (record a r) (add b p)) k
+
+def Draw {α : Type u} (line : Marks α → Prop) : Prop :=
+  (∃ p, ∀ n, survives line n (add empty p) empty) ∧
+  (∀ n, survives line n empty empty)
+
+theorem odd_first_nonloss {n d : Nat} (hn : 2 ≤ n) (odd : n % 2 = 1) :
+    ∃ (p : Cell n d), ∀ k, survives HasLine k (add empty p) empty := by
+  sorry
+
+theorem even_second_nonloss {n d : Nat} (hn : 2 ≤ n) (even : n % 2 = 0) (hd : 0 < d) :
+    ∀ k, survives (@HasLine n d) k empty empty := by
+  sorry
+
+end Misere
+
+theorem large_cube_misere_draw (hn : 8 ≤ n) : Misere.Draw (@HasLine n 3) := by
+  sorry
+
+def antipode (p : Cell n d) : Cell n d := fun i => (p i).rev
+
+/-- A full coloring in which both colors are line-free, the center has the first
+color when it exists, and all antipodal pairs are split. -/
+def AntipodalDrawColoring (n d : Nat) : Prop :=
+  ∃ s : SixCube.Marks (Cell n d),
+    (∀ p, antipode p = p → s p) ∧
+    (∀ p, antipode p ≠ p → (s (antipode p) ↔ ¬ s p)) ∧
+    ¬ HasLine s ∧ ¬ HasLine (fun p => ¬ s p)
+
+/-- On a cube of side at least four, central reflection can lead to a full line-free board. -/
+theorem cube_antipodal_draw_coloring (hn : 4 ≤ n) : AntipodalDrawColoring n 3 := by
+  sorry
+
+end TicTacToe

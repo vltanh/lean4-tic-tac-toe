@@ -1,8 +1,8 @@
 version: v0.4
 project:
   name: A drawing strategy for ordinary six-cube tic-tac-toe
-  description: Lean proves the ordinary six-cube draw by checking an opening book and composing
-    defensive strategies on disjoint components.
+  description: An opening book and disjoint local defenses settle the ordinary six-cube as a draw
+    after every opening.
   authors:
   - name: The-Anh Vu-Le
     github: vltanh
@@ -40,32 +40,24 @@ sources:
   note: Table 1 records the six-cube problem.
 related_formalizations: []
 status:
-  scope: Board geometry, composition of disjoint local defenses, certification of the opening
-    book, and nonloss for both players under ordinary rules.
+  scope: Line geometry, composition of disjoint guards, the certified opening book, and a drawing
+    strategy for both players after every opening.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
 automation:
   methods:
   - method: other
-    models: []
-    framework: Finite strategy replay
-    tool_setup: Python certificate replay and independent C++ minimax
-    cost:
-      wall_time: not tracked
-      spend_usd: not tracked
-      hardware: CPU workstation
-    prompting_notes: Original session details are untracked.
+    tool_setup: Lean 4, Comparator and NanoDa
   spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
 fidelity:
-  divergences: The Lean certificate identifies local target families up to relabeling and checks
-    the cell maps used at each handoff.
+  divergences: The Lean certificate identifies local target families up to relabeling and checks the
+    cell maps used at each handoff.
 review:
   status: self-assessed
   reviewers: []
-  notes: The local Lean build, axiom audit and Comparator check verify the formal scope.
 alignment:
-  namespace: SixCube
   statements:
   - source: Case manuscript, The game
     lean: SixCube.Board.cell_count
@@ -95,3 +87,8 @@ alignment:
     module: TicTacToe.«3D».Normal.Six.Certificate.Strategy
     status: proved
     note: The certified book gives nonloss in either move order on the empty six-cube.
+  - lean: TicTacToe.ordinary_six_cube_draw
+    status: proved
+    source: Case manuscript, The ordinary game and the Lean statements
+    module: TicTacToe.«3D».Normal.Six.Certificate.Strategy
+    note: The draw uses the common geometric definition of a full line.

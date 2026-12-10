@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Palomar.Planar.Misere.Challenge",
+  "solution_module": "Palomar.Planar.Misere.Solution",
+  "theorem_names": [
+    "Plane.line_geometry",
+    "Plane.move_geometry",
+    "Plane.canForce_correct",
+    "Plane.opening_correct",
+    "Plane.misere_can_draw",
+    "Plane.misere_cannot_win",
+    "Plane.misere_opening_draw",
+    "TicTacToe.misere_square_draw"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

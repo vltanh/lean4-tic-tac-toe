@@ -1,0 +1,101 @@
+version: v0.4
+project:
+  name: Ordinary tic-tac-toe on squares
+  description: Every opening draws under optimal play on an ordinary square of side at least three.
+  authors:
+  - name: The-Anh Vu-Le
+    github: vltanh
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: The-Anh Vu-Le
+    github: vltanh
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+  - 05C65
+sources:
+- title: Hypercube Tic-Tac-Toe
+  authors:
+  - Solomon W. Golomb
+  - Alfred W. Hales
+  type: book chapter
+  location: https://library.slmath.org/books/Book42/files/golomb.pdf
+  relationship: background
+  author_endorsement: not-contacted
+  note: Section 3 discusses the ordinary planar draw and gives larger-square pairings.
+- title: '[4]² Tic-Tac-Toe is a Draw'
+  authors:
+  - David Galvin
+  type: note
+  location: https://academicweb.nd.edu/~dgalvin1/pdf/tictactoe.pdf
+  relationship: background
+  note: The note gives an earlier ordinary four-square drawing strategy.
+- title: 'Cubic tic-tac-toe: A matching-based approach'
+  authors:
+  - John W. Cain
+  - Ioannis M. Raymond
+  - Nora C. Källersjö
+  type: preprint
+  location: https://arxiv.org/abs/2509.21494
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Sections 2.5 and 3 give square pairings, with a reply before pairing on the four-square.
+related_formalizations: []
+status:
+  scope: The value of each three-square opening and drawing strategies in both move orders on larger
+    squares.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: other
+    tool_setup: Lean 4, Comparator and NanoDa
+  spend_usd: not tracked
+  notes: See CREDITS.md for the proof and verification workflow.
+review:
+  status: self-assessed
+  reviewers: []
+alignment:
+  statements:
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.line_geometry
+    module: TicTacToe.«2D».Misere.Three.Planar.Rules
+    status: proved
+    note: The line test agrees with the geometric masks.
+  - source: Case manuscript, Board and outcomes
+    lean: Plane.move_geometry
+    module: TicTacToe.«2D».Misere.Three.Planar.Rules
+    status: proved
+    note: The move list contains one mask for each cell.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.canForce_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean recurrence agrees with the geometric forcing predicate.
+  - source: Case manuscript, Minimax with two objectives
+    lean: Plane.opening_correct
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The Boolean opening value expresses the first player's forcing objective.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_can_draw
+    module: TicTacToe.«2D».Misere.Three.Planar
+    status: proved
+    note: The first player can draw after any ordinary opening.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_cannot_win
+    module: TicTacToe.«2D».Misere.Three.Planar
+    status: proved
+    note: The first player cannot force a win after any ordinary opening.
+  - source: Case manuscript, Classification
+    lean: Plane.ordinary_opening_draw
+    module: TicTacToe.«2D».Misere.Three.Planar.Semantics
+    status: proved
+    note: The first player can force a draw but cannot force a win after every ordinary opening.
+  - source: Cain, Raymond and Källersjö, §2.5 and §3
+    lean: TicTacToe.ordinary_square_draw
+    module: TicTacToe.«2D».Normal.Outcomes
+    status: proved

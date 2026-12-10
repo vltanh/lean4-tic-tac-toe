@@ -1,17 +1,15 @@
 {
-  "challenge_module": "Palomar.Planar.Challenge",
-  "solution_module": "Palomar.Planar.Solution",
+  "challenge_module": "Palomar.Planar.Ordinary.Challenge",
+  "solution_module": "Palomar.Planar.Ordinary.Solution",
   "theorem_names": [
     "Plane.line_geometry",
     "Plane.move_geometry",
-    "Plane.ordinary_can_draw",
-    "Plane.ordinary_cannot_win",
-    "Plane.misere_can_draw",
-    "Plane.misere_cannot_win",
     "Plane.canForce_correct",
     "Plane.opening_correct",
+    "Plane.ordinary_can_draw",
+    "Plane.ordinary_cannot_win",
     "Plane.ordinary_opening_draw",
-    "Plane.misere_opening_draw"
+    "TicTacToe.ordinary_square_draw"
   ],
   "definition_names": [],
   "permitted_axioms": [

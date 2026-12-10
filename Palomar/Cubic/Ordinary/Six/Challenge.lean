@@ -150,3 +150,44 @@ theorem six_cube_draw :
 end Board
 
 end SixCube
+
+namespace TicTacToe
+
+open SixCube (empty add)
+
+abbrev Cell (n d : Nat) := Fin d → Fin n
+
+inductive Axis (n : Nat) where
+  | fixed (x : Fin n)
+  | rising
+  | falling
+  deriving DecidableEq
+
+namespace Axis
+
+def varies : Axis n → Bool
+  | .fixed _ => false
+  | _ => true
+
+def eval : Axis n → Fin n → Fin n
+  | .fixed x, _ => x
+  | .rising, t => t
+  | .falling, t => t.rev
+
+end Axis
+
+abbrev Line (n d : Nat) := Fin d → Axis n
+
+def point (l : Line n d) (t : Fin n) : Cell n d := fun i => (l i).eval t
+
+def HasLine (marks : SixCube.Marks (Cell n d)) : Prop :=
+  ∃ l : Line n d, (∃ i, (l i).varies = true) ∧ ∀ t, marks (point l t)
+
+def OrdinaryDraw (n d : Nat) : Prop :=
+  (∀ k, SixCube.survives (@HasLine n d) k empty empty) ∧
+    (∀ p : Cell n d, ∀ k, SixCube.survives HasLine k empty (add empty p))
+
+theorem ordinary_six_cube_draw : OrdinaryDraw 6 3 := by
+  sorry
+
+end TicTacToe

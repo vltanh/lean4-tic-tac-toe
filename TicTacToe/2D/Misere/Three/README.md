@@ -16,7 +16,7 @@ Lean uses row-major cell indices and bit masks for the two players' marks. The r
 | `Plane.ordinary_opening_draw` | Ordinary play draws after every opening. |
 | `Plane.misere_opening_draw` | The center draws and every other opening loses in misère play. |
 
-[Challenge](../../../../Palomar/Planar/Challenge.lean) · [Solution](../../../../Palomar/Planar/Solution.lean) · [Comparator](../../../../Palomar/Planar/comparator.json) · [Metadata](../../../../Palomar/Planar/formalization.yaml)
+The Palomar entries cover all square side lengths from three onward under each rule. [Ordinary entry](../../../../Palomar/Planar/Ordinary/comparator.json) · [Misère entry](../../../../Palomar/Planar/Misere/comparator.json)
 
 ## Four-in-a-row on the square
 

@@ -25,7 +25,7 @@ The cell number for $(x,y,z)$ is $x+3y+9z$. Coordinate permutations and reversal
 | `CubicMisere.nonAntipodalReply` | Cell `2` is a winning reply to cell `21` in a position reached by antipodal play. |
 | `CubicMisere.uniqueness_of_evaluations` | The center is the only winning opening given the finite search values for the noncentral representatives. |
 
-Lean proves the reduction from the minimax values to uniqueness. The C++ replays check the values in the table. [Challenge](../../../../Palomar/CubicMisere/Challenge.lean) · [Solution](../../../../Palomar/CubicMisere/Solution.lean) · [Reflection and symmetry](CubicMisere.lean) · [Search specification](KernelSearch.lean) · [Comparator](../../../../Palomar/CubicMisere/comparator.json) · [Metadata](../../../../Palomar/CubicMisere/formalization.yaml)
+Lean proves the reduction from the minimax values to uniqueness. The C++ replays check the values in the table. [Challenge](../../../../Palomar/Cubic/Misere/Challenge.lean) · [Solution](../../../../Palomar/Cubic/Misere/Solution.lean) · [Reflection and symmetry](CubicMisere.lean) · [Search specification](KernelSearch.lean) · [Comparator](../../../../Palomar/Cubic/Misere/comparator.json) · [Metadata](../../../../Palomar/Cubic/Misere/formalization.yaml)
 
 ## Reproduce the minimax checks
 

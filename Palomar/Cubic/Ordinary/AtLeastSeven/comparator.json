@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Palomar.Cubic.Ordinary.AtLeastSeven.Challenge",
+  "solution_module": "Palomar.Cubic.Ordinary.AtLeastSeven.Solution",
+  "theorem_names": [
+    "TicTacToe.ordinary_cube_draw"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

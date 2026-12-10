@@ -53,9 +53,10 @@ Maker--Breaker defense gives the second player a nonlosing strategy in
 ordinary play. The first player makes an opening mark and uses the same
 strategy. An extra defensive mark preserves a Maker--Breaker defense.
 
-On the four-square, the opening pairings of Cain, Raymond and
-Källersjö cover the lines after a single reply to each first
-move~\cite{cain}. On the three-cube, the certificate opens at the
+Galvin gives an ordinary four-square defense with a pairing after
+the first reply~\cite{galvin}. The Lean proof uses the opening
+pairings of Cain, Raymond, and Källersjö~\cite[\S3]{cain}.
+On the three-cube, the certificate opens at the
 center. For each first reply, it gives a move that threatens an
 immediate win and a continuation through a fork if the opponent blocks
 that threat. Lean checks each legal reply against the full line
@@ -64,9 +65,11 @@ the center. After each pair of first-player marks, a forcing sequence
 or fork gives the second player a win within four further turns.
 Golomb and Hales describe the center reply in this case~\cite[\S9]{golomb}.
 
-In Qubic, the ordinary four-cube, the first player can win by opening
-in a corner, as in Patashnik's solution~\cite{patashnik}. The proof
-certificate of mjqxxxx gives strategic moves and forcing
+Patashnik establishes the first-player win in Qubic, the ordinary
+four-cube~\cite{patashnik}, and Allis, van der Meulen, and van den
+Herik verify the outcome by proof-number search~\cite{allis}.
+The Lean proof verifies a corner opening. The certificate of
+mjqxxxx gives strategic moves and forcing
 sequences~\cite{qubic}. Each forcing move leaves a line with one vacant
 cell, so the opponent must win immediately or block that vacancy. A
 fork forces a win when the opponent cannot win immediately and cannot
@@ -85,8 +88,9 @@ diagonal in four rounds. Each defensive move chooses a free cell from a
 prescribed list. The lists are disjoint from earlier defensive marks.
 In the central case they also exclude the center, which is already
 occupied. Each list has enough entries to survive the relevant
-attacker moves. The use of residual matchings follows
-Cain, Raymond and Källersjö~\cite{cain}.
+attacker moves. Cain, Raymond, and Källersjö prove the seven-cube draw
+with residual matchings~\cite[Corollary~4.2]{cain}. The Lean proof
+uses reserve assignments to verify the required matchings.
 
 \begin{lemma}
 Let $L$ be a finite list of distinct requests for cells, with a
@@ -139,8 +143,9 @@ The first player takes the singleton if it exists or opens a fresh pair.
 After an opponent move in a fresh pair, take its mate. When the
 opponent closes a pair or takes the singleton, open a fresh pair if
 there is a move. Every completed pair is split, so a player following
-the strategy cannot complete a line. This applies to the same
-large-square and large-cube pairings as in ordinary play.
+the strategy cannot complete a line. This converts the known
+large-square and large-cube pairings~\cite[\S2.5]{cain} into
+misère drawing strategies.
 
 Friedman reports the misère four-square draw~\cite{friedman}.
 The certificate gives the first player a nonlosing corner opening.
@@ -178,12 +183,19 @@ the coloring in play, take the center first on odd cubes and then fill
 the prescribed pairs in any order. Each pair starts with the cell
 assigned to the player who moves first in that pair and ends with its
 antipode. This gives a cooperative draw with central reflection.
+For sides four through seven the reflection theorem guarantees
+nonloss to the reflecting player, and the game value remains open here.
 
 \begin{thebibliography}{9}
 \bibitem{cain}
 J.~W. Cain, I.~M. Raymond, and N.~C. Källersjö.
 \newblock Cubic tic-tac-toe: A matching-based approach.
 \newblock \href{https://arxiv.org/abs/2509.21494}{arXiv:2509.21494}, 2025.
+
+\bibitem{galvin}
+D.~Galvin.
+\newblock \href{https://academicweb.nd.edu/~dgalvin1/pdf/tictactoe.pdf}
+  {$[4]^2$ Tic-Tac-Toe is a Draw}, 1999.
 
 \bibitem{golomb}
 S.~W. Golomb and A.~W. Hales.
@@ -197,13 +209,20 @@ O.~Patashnik.
 \newblock \emph{Mathematics Magazine} 53 (1980), 202--216.
 \href{https://doi.org/10.1080/0025570X.1980.11976855}{DOI}.
 
+\bibitem{allis}
+L.~V. Allis, M.~van der Meulen, and H.~J. van den Herik.
+\newblock Proof-number search.
+\newblock \emph{Artificial Intelligence} 66 (1994), 91--124.
+\href{https://doi.org/10.1016/0004-3702(94)90004-3}{DOI}.
+
 \bibitem{qubic}
 mjqxxxx.
 \newblock \href{https://github.com/mjquist/qubic-proof}{Qubic proof certificate}.
 
 \bibitem{friedman}
 D.~Friedman.
-\newblock Optimal mnk-games, 2020.
+\newblock \href{https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html}
+  {Optimal mnk-games}, 2020.
 \end{thebibliography}
 
 \end{document}
