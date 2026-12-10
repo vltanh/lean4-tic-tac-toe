@@ -23,11 +23,31 @@ def win (m : Marks Cell) : Prop := ∃ l ∈ lines, ∀ t, m (point l t)
 
 ## Results
 
-| Board and rules | Prior work | Result here | Verification |
+The side length $n$ is also the length of a line required to win or lose.
+
+### Squares (2D)
+
+| Rule | Side length | Perfect play | Source and verification |
 | --- | --- | --- | --- |
-| [Ordinary $6\times6\times6$](TicTacToe/3D/Normal/Six/README.md) | Patashnik lists the six-cube problem. Cain, Raymond, and Källersjö settle the seven-cube and discuss the six-cube. [Patashnik, Table 1](https://doi.org/10.1080/0025570X.1980.11976855) · [Cain et al., §6.2](https://arxiv.org/html/2509.21494v1#S6.SS2) | Breaker can prevent Maker from completing a line. Ordinary play draws with perfect play. | Lean proves the defensive guarantees given a valid opening book. Python and C++ replay the strategy certificate. |
-| [Misère $3\times3\times3$](TicTacToe/3D/Misere/Three/README.md) | Golomb and Hales give the center win and ask whether it is the only winning opening. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) | The center wins. A corner, edge midpoint, or face center loses. | Lean proves the center win and reduces uniqueness to representative minimax values. Independent C++ programs evaluate those positions. |
-| [Ordinary and misère $3\times3$](TicTacToe/2D/Misere/Three/README.md) | The ordinary draw is classical. Gardner discusses the center strategy in misère play. [Golomb and Hales](https://library.slmath.org/books/Book42/files/golomb.pdf) · [Gardner](https://doi.org/10.1038/scientificamerican0871-102) | Every ordinary opening draws. The center alone draws in misère play. Every other misère opening loses. | Lean proves both classifications at every opening cell. |
+| Ordinary | $n\ge 3$ | Draw. | [Classical draw and larger-board defenses](https://arxiv.org/html/2509.21494v1#S2.SS5) · [Lean opening classification for 3 × 3](TicTacToe/2D/Misere/Three/README.md) |
+| Misère | $n=3$ | Draw. The center is the only drawing opening. | Gardner discusses the center strategy. Lean checks the value after every opening. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Lean opening classification](TicTacToe/2D/Misere/Three/README.md) |
+| Misère | $n\ge 4$ | Draw. | Exact minimax at $n=4$ and disjoint line pairs for $n\ge 5$. [Replay for the 4 × 4 board](TicTacToe/2D/Misere/Three/README.md#four-in-a-row-on-the-square) · [Square pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) |
+
+### Cubes (3D)
+
+| Rule | Side length | Perfect play or known guarantee | Source and verification |
+| --- | --- | --- | --- |
+| Ordinary | $n=3,4$ | First-player win. | The center wins on the three-cube. Patashnik solved Qubic on the four-cube. [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) · [Patashnik](https://doi.org/10.1080/0025570X.1980.11976855) |
+| Ordinary | $n=5$ | Open. | [Cain et al., §6.2](https://arxiv.org/html/2509.21494v1#S6.SS2) |
+| Ordinary | $n=6$ | Draw. | Breaker can prevent a line. Lean proves the defensive guarantees given a valid opening book. Python and C++ replay the book and local strategies. [Six-cube proof](TicTacToe/3D/Normal/Six/README.md) |
+| Ordinary | $n\ge 7$ | Draw. | Cain, Raymond, and Källersjö settle the seven-cube. Static pairs suffice on larger cubes. [Seven-cube proof](https://arxiv.org/html/2509.21494v1#S4) · [Larger pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) |
+| Misère | $n=3$ | First-player win. The center is the only winning opening. | Golomb and Hales give the center win and ask about uniqueness. Lean proves the center win and reduces uniqueness to the minimax values checked by C++. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Misère cube proof](TicTacToe/3D/Misere/Three/README.md) |
+| Misère | $4\le n\le 7$ | For odd $n$, the first player can avoid a loss. For even $n$, the second player can avoid a loss. | Central reflection gives the stated guarantees. [Golomb and Hales, Theorem 2](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) |
+| Misère | $n\ge 8$ | Draw. | Disjoint line pairs give either player a nonlosing strategy. [Cubic pairing constructions](https://arxiv.org/html/2509.21494v1#S2.SS5) |
+
+For the misère pairing argument, extend the disjoint pairs that cover the lines to a matching of the board with at most one singleton. As the first player, take the singleton if present, or one cell in a fresh pair. In either move order, if the opponent moves in a pair whose cells were both free, take the other cell. If the opponent takes the singleton or closes a pair you opened, open a fresh pair if play continues. Every completed pair is split. A player using this strategy can therefore never own a full line.
+
+For the even misère boards, central reflection pairs every cell with a distinct antipode. The second player can reply at the antipode of each first-player move. Any second-player line would reflect to a line the first player completed on an earlier turn.
 
 ## Proof outline
 
