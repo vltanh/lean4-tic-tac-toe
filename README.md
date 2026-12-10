@@ -19,7 +19,7 @@ def HasLine (marks : SixCube.Marks (Cell n d)) : Prop :=
   ∃ l : Line n d, (∃ i, (l i).varies = true) ∧ ∀ t, marks (point l t)
 ```
 
-In **Maker–Breaker** play, Maker tries to complete a line and Breaker tries to prevent every Maker line. A Breaker defense also gives a nonlosing strategy for ordinary play. The ordinary win predicate gives a move that completes a line or leaves a winning continuation after every legal opponent reply. A misère draw gives both players a strategy to avoid completing a line before their opponent. [Board geometry](TicTacToe/Common/Board.lean) · [Ordinary rules](TicTacToe/Common/Ordinary.lean) · [Misère rules](TicTacToe/Common/Misere.lean)
+In **Maker–Breaker** play, Maker tries to complete a line and Breaker tries to prevent every Maker line. A Breaker defense also gives a nonlosing strategy for ordinary play. The ordinary win predicate gives a move that completes a line or leaves a winning continuation after every legal opponent reply. A misère draw gives both players a strategy to avoid completing a line before their opponent. [Board geometry](TicTacToe/Common/Board.lean) · [Ordinary rules](TicTacToe/Common/Ordinary.lean) · [Draw criterion](TicTacToe/Outcomes.lean#L30) · [Misère rules](TicTacToe/Common/Misere.lean)
 
 ## Results
 
