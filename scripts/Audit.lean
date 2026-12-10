@@ -22,6 +22,7 @@ import all TicTacToe.«3D».Misere.Three.PackedDependencies
 import all TicTacToe.«3D».Misere.Three.Replay
 import all TicTacToe.«3D».Misere.Three.Reserve
 import all TicTacToe.«3D».Misere.Three.Restricted
+import all TicTacToe.«3D».Misere.Three.SparseMatching
 import all TicTacToe.«3D».Misere.Three.StockPlan
 import all TicTacToe.«2D».Misere.Three.Planar
 import all TicTacToe.«2D».Misere.Three.Planar.L0Part0

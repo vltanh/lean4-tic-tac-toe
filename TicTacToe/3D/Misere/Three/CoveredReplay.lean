@@ -1,6 +1,7 @@
 module
 
 public import TicTacToe.«3D».Misere.Three.FastReplay
+public import TicTacToe.«3D».Misere.Three.SparseMatching
 
 /-! Reply checks that accumulate coverage while validating the recorded moves. -/
 
@@ -174,6 +175,7 @@ def ProofGroup.checkCovered (group : ProofGroup) : Bool :=
   (List.range group.count).all fun i => (group.rows i).any fun row =>
     match row.step with
     | .replies links => checkRowCovered group.positions row.position links
+    | .matching mate => checkMatchingFast row.position mate
     | _ => group.checkRow i row
 
 theorem ProofGroup.checkedCovered {group : ProofGroup} (checked : group.checkCovered = true) :
@@ -185,6 +187,7 @@ theorem ProofGroup.checkedCovered {group : ProofGroup} (checked : group.checkCov
   | none => simp [found] at row
   | some rowData =>
     obtain ⟨position, step⟩ := rowData
-    cases step <;> simp_all [ProofGroup.checkRow, ProofGroup.checkCovered, checkRow_of_covered]
+    cases step <;> simp_all [ProofGroup.checkRow, ProofGroup.checkCovered, checkRow_of_covered,
+      checkMatchingFast_eq, Row.check]
 
 end CubicMisere.Replay
