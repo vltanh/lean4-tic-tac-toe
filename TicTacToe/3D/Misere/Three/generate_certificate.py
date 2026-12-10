@@ -15,6 +15,7 @@ GROUP_SIZE = 24
 GROUPS_PER_MODULE = 8
 ROWS_PER_BLOCK = 8
 STOCK_BLOCK_SIZE = 12
+OPENING_REPLIES = {0: 14, 1: 3, 4: 14}
 NUMERAL_MODULE = 'TicTacToe.«3D».Misere.Three.PackedNumeral'
 REPLAY_PREFIX = 'TicTacToe.«3D».Misere.Three.'
 DEPENDENCY_TABLE_MODULE = REPLAY_PREFIX + 'DependencyTable'
@@ -85,6 +86,26 @@ class Graph:
             assert won
             [(reply, child, *child_cells)] = self.edges(data)
             yield move, parent_cells[reply], [parent_cells[cell] for cell in child_cells], child
+
+    def restrict_to(self, roots):
+        """Visit the losing positions used by the specified opening proofs."""
+        seen = bytearray(len(self.offsets))
+        reachable = [array('I') for _ in self.widths]
+        waiting = list(roots)
+        while waiting:
+            label = waiting.pop()
+            if seen[label]:
+                continue
+            seen[label] = 1
+            won, width, _, _, data = self.row(label)
+            assert not won
+            reachable[width].append(label)
+            if data and data[0] >= 0:
+                for _, intermediate, *_ in self.edges(data):
+                    _, _, _, _, replies = self.row(intermediate)
+                    [(_, child, *keep)] = self.edges(replies)
+                    waiting.append(child)
+        self.widths = [array('I', sorted(labels)) for labels in reachable]
 
 
 @dataclass
@@ -347,9 +368,7 @@ def emit_layer(output, graph, layer, groups, by_position, offset, stock_plans=Fa
     return layer.width, layer.name, imports
 
 
-def emit_solution(output, roots, graph, groups, by_position, offset):
-    openings = [list(map(int, line.split())) for line in roots.read_text().splitlines()]
-    assert {(p, q) for p, q, *_ in openings} == {(0, 14), (1, 3), (4, 14)}
+def emit_solution(output, openings, graph, groups, by_position, offset):
     imports = sorted({groups[by_position[root]].layer for _, _, root, *_ in openings})
     lines = ['module'] + [f'public import {output.name}.{layer}' for layer in imports]
     lines += ['open CubicMisere CubicMisere.Replay', 'set_option maxHeartbeats 0',
@@ -363,11 +382,18 @@ def emit_solution(output, roots, graph, groups, by_position, offset):
             f'  have rest : Certified opening{p}.child :=',
             f'    (group{index}.result valid{index} ⟨{row}, by decide +kernel⟩).certifyAt (by decide +kernel)',
             f'  exact refute_opening (p := {p}) (r := opening{p}) (by decide +kernel) rest']
-    lines += ['public theorem uniqueWinningOpening : ∀ p : Cell, winsOpening p ↔ p = 13 :=',
-        '  uniqueness_of_three reply0 reply1 reply4',
-        'public theorem noncentralOpeningLoses (p : Cell) (h : p ≠ 13) :',
-        '    Outcome true empty (singleton p) :=',
-        '  noncentral_loses_of_three reply0 reply1 reply4 p h', f'end {output.name}']
+    if {p for p, *_ in openings} == OPENING_REPLIES.keys():
+        lines += ['public theorem uniqueWinningOpening : ∀ p : Cell, winsOpening p ↔ p = 13 :=',
+            '  uniqueness_of_three reply0 reply1 reply4',
+            'public theorem noncentralOpeningLoses (p : Cell) (h : p ≠ 13) :',
+            '    Outcome true empty (singleton p) :=',
+            '  noncentral_loses_of_three reply0 reply1 reply4 p h']
+    else:
+        for p, q, *_ in openings:
+            lines += [f'public theorem opening{p}Loses : Outcome true empty (singleton {p}) :=',
+                f'  Outcome.win {q} ⟨id, fun occupied => occupied.elim (by decide) id⟩',
+                f'    (singleton_safe {q}) reply{p}']
+    lines.append(f'end {output.name}')
     with (output / 'Solution.lean').open('x') as file:
         print('\n'.join(lines), file=file)
 
@@ -377,16 +403,26 @@ def main():
     parser.add_argument('graph', type=Path)
     parser.add_argument('roots', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--opening', type=int, choices=OPENING_REPLIES,
+        help='Build the replay for one representative opening.')
     parser.add_argument('--stock-plans', action='store_true',
         help='Emit explicit replies for fixed-reserve searches on wider positions.')
     args = parser.parse_args()
+    openings = [list(map(int, line.split())) for line in args.roots.read_text().splitlines()]
+    if args.opening is not None:
+        openings = [opening for opening in openings if opening[0] == args.opening]
+    if (not openings or len(openings) != len({p for p, *_ in openings}) or
+            any(OPENING_REPLIES.get(p) != q for p, q, *_ in openings)):
+        parser.error('The roots must give a recorded reply for each selected opening.')
     args.output.mkdir()
     with args.graph.open('rb') as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as data:
         graph = Graph(data)
+        if args.opening is not None:
+            graph.restrict_to(root for _, _, root, *_ in openings)
         groups, layers, by_position, offset = group_positions(graph)
         manifest = [emit_layer(args.output, graph, layer, groups, by_position, offset, args.stock_plans)
                     for layer in layers]
-        emit_solution(args.output, args.roots, graph, groups, by_position, offset)
+        emit_solution(args.output, openings, graph, groups, by_position, offset)
     with (args.output / 'layers.json').open('x') as file:
         json.dump(manifest, file)
 

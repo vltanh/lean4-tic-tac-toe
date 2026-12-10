@@ -69,6 +69,8 @@ python3 TicTacToe/3D/Misere/Three/build_certificate.py "$scratch/CubeReplay"
 
 The kernel checks the replies and the cell maps between residual positions against their target masks. The generated `Solution.lean` derives the opening theorems from the checked strategies. [Extractor](certificate_graph.cpp) · [Table generator](generate_certificate.py) · [Lean replay checker](GroupedReplay.lean)
 
+Use `--opening 0`, `--opening 1` or `--opening 4` with the generator to build an individual representative's proof. The output contains the positions reachable in that proof and a theorem that the representative opening loses. The full replay combines the representative replies with the symmetry theorem.
+
 ## Related work
 
 Golomb and Hales prove the center-and-reflection strategy for odd hypercubes where a draw is impossible and pose the opening uniqueness question for this cube. Gardner reports opening uniqueness and also claims that all subsequent winning replies are antipodal. The certified reply at cell `2` gives a counterexample to the latter claim. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Gardner, p. 99](https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6)
