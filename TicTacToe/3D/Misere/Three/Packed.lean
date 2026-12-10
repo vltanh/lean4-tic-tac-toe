@@ -33,9 +33,6 @@ def readLinks {size : Nat} (positive : 0 < size) (referenceBits data : Nat) :
     let keep := (List.range count).map fun i => cellAt positive data (keepAt + 5 + i * width)
     (p, ⟨q, keep, child⟩) :: readLinks positive referenceBits data length (keepAt + 5 + count * width)
 
-def reserveCells (size reserve : Nat) : List (Fin size) :=
-  (List.finRange size).filter fun p => reserve.testBit p.val
-
 /-- Each entry holds a mate's index plus one, with zero for an unpaired cell. -/
 def readMates (size data offset : Nat) : Mates size := fun p =>
   let width := cellBits (size + 1)
@@ -48,7 +45,7 @@ def readStep (size referenceBits data offset tag : Nat) : Option (Step size) :=
     let links := if positive : 0 < size then
       readLinks positive referenceBits data (field data offset 5) (offset + 5) else []
     some (.replies links)
-  | 1 => some (.reserve (reserveCells size (field data offset size)))
+  | 1 => some (.reserve (cellsOfMask size (field data offset size)))
   | 2 => some (.endgame (field data offset 5))
   | 3 => some (.memoized (field data offset 5) (field data (offset + 5) 6))
   | 4 => some (.restricted (field data offset size) (field data (offset + size) 5))

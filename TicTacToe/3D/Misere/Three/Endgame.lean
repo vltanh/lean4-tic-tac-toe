@@ -132,17 +132,20 @@ def withMask (mask : Nat) (use : Nat → α) : α :=
     withMask mask use = use mask := by
   cases mask <;> rfl
 
-/-- Direct endgame search. One round tests every safe first move for a safe reply, then
-    recurses with both marks recorded. At zero fuel it only checks immediate losses. -/
-def checkEndgame (P : Position) : Nat → Nat → Nat → Bool
+/-- Search one round at a time, with a mask of permitted replies and a test for a direct
+    defense. At zero fuel only immediate losses are accepted. -/
+def searchEndgame (P : Position) (reply : Nat → Nat → Nat)
+    (finish : Nat → Nat → Nat → Nat → Bool) : Nat → Nat → Nat → Bool
   | 0, a, b => safeMoves P.size P.first a b == 0
   | fuel + 1, a, b =>
     withMask (safeMoves P.size P.first a b) fun first =>
-      first == 0 || withMask (safeMoves P.size P.second b a) fun second =>
-        (List.finRange P.size).all fun p =>
-          !first.testBit p.val ||
-            (List.finRange P.size).any fun q =>
-              q != p && second.testBit q.val && checkEndgame P fuel (put a p) (put b q)
+      first == 0 || withMask (reply a b) fun second =>
+        finish a b first second || (List.finRange P.size).all fun p =>
+          !first.testBit p.val || (List.finRange P.size).any fun q =>
+            q != p && second.testBit q.val && searchEndgame P reply finish fuel (put a p) (put b q)
+
+abbrev checkEndgame (P : Position) : Nat → Nat → Nat → Bool :=
+  searchEndgame P (fun a b => safeMoves P.size P.second b a) (fun _ _ _ _ => false)
 
 private theorem extend_put (a : Marks) (f : Fin size → Cell) (m : Nat) (p : Fin size) :
     extend a f (marked (put m p)) = insert (extend a f (marked m)) (f p) := by
@@ -161,86 +164,104 @@ private theorem extend_put (a : Marks) (f : Fin size → Cell) (m : Nat) (p : Fi
     · exact .inl h
     · exact .inr ⟨i, eq, .inl owned⟩
 
-private theorem endgame_cut {P : Position} {a b : Marks} (board : Represents P a b)
-    (fuel x y : Nat) (checked : checkEndgame P fuel x y = true)
-    (safeX : ¬ hasLine (extend a board.cell (marked x)))
-    (safeY : ¬ hasLine (extend b board.cell (marked y))) :
-    Outcome false (extend a board.cell (marked x)) (extend b board.cell (marked y)) := by
-  have cover (x y : Nat) {p : Fin P.size} (freeP : free (extend a board.cell (marked x))
-      (extend b board.cell (marked y)) (board.cell p))
-      (safeP : ¬ hasLine (insert (extend a board.cell (marked x)) (board.cell p))) :
-      (safeMoves P.size P.first x y).testBit p.val = true := by
-    apply (safeMoves_bit p P.first x y).mpr
-    refine ⟨⟨Bool.eq_false_iff.mpr (fun h => freeP.1 (.inr ⟨p, rfl, h⟩)),
-      Bool.eq_false_iff.mpr (fun h => freeP.2 (.inr ⟨p, rfl, h⟩))⟩, ?_⟩
+theorem representedMove {P : Position} {a b : Marks} (board : Represents P a b)
+    (x y : Nat) {point : Cell} (vacant : free (extend a board.cell (marked x))
+      (extend b board.cell (marked y)) point)
+    (safe : ¬ hasLine (insert (extend a board.cell (marked x)) point)) :
+    ∃ p : Fin P.size, board.cell p = point ∧ (safeMoves P.size P.first x y).testBit p.val = true := by
+  classical
+  by_cases image : ∃ p, board.cell p = point
+  · obtain ⟨p, rfl⟩ := image
+    refine ⟨p, rfl, (safeMoves_bit p P.first x y).mpr ?_⟩
+    refine ⟨⟨Bool.eq_false_iff.mpr (fun h => vacant.1 (.inr ⟨p, rfl, h⟩)),
+      Bool.eq_false_iff.mpr (fun h => vacant.2 (.inr ⟨p, rfl, h⟩))⟩, ?_⟩
     apply Bool.eq_false_iff.mpr
     intro hit
     obtain ⟨t, ht, full⟩ := List.any_eq_true.mp hit
-    exact safeP (extend_put a board.cell x p ▸
+    exact safe (extend_put a board.cell x p ▸
       board.firstLine _ ⟨t, ht, fun i hi => contains_bits.mp full i.val hi⟩)
-  have omitted (x y : Nat) (q : Cell) (hq : free (extend a board.cell (marked x))
-      (extend b board.cell (marked y)) q) (absent : ∀ i, board.cell i ≠ q) :
-      hasLine (insert (extend a board.cell (marked x)) q) :=
-    line_mono (fun _ h => h.elim Or.inl fun hx => .inr (.inl hx))
-      (board.omitted q ⟨fun h => hq.1 (.inl h), fun h => hq.2 (.inl h)⟩ absent)
+  · have omitted := board.omitted point
+        ⟨fun h => vacant.1 (.inl h), fun h => vacant.2 (.inl h)⟩ (fun p same => image ⟨p, same⟩)
+    exact False.elim (safe (line_mono (fun _ h => h.elim Or.inl fun hx => .inr (.inl hx)) omitted))
+
+private theorem endgame_cut {P : Position} {a b : Marks} (board : Represents P a b)
+    (reply : Nat → Nat → Nat) (finish : Nat → Nat → Nat → Nat → Bool)
+    (admissible : ∀ x y (q : Fin P.size), (reply x y).testBit q.val = true →
+      (safeMoves P.size P.second y x).testBit q.val = true)
+    (terminal : ∀ x y, ¬ hasLine (extend a board.cell (marked x)) →
+      ¬ hasLine (extend b board.cell (marked y)) →
+      finish x y (safeMoves P.size P.first x y) (reply x y) = true →
+      Outcome false (extend a board.cell (marked x)) (extend b board.cell (marked y)))
+    (fuel x y : Nat) (checked : searchEndgame P reply finish fuel x y = true)
+    (safeX : ¬ hasLine (extend a board.cell (marked x)))
+    (safeY : ¬ hasLine (extend b board.cell (marked y))) :
+    Outcome false (extend a board.cell (marked x)) (extend b board.cell (marked y)) := by
+  have immediate (x y : Nat) (hx : ¬ hasLine (extend a board.cell (marked x)))
+      (hy : ¬ hasLine (extend b board.cell (marked y)))
+      (noChoice : safeMoves P.size P.first x y == 0) :
+      Outcome false (extend a board.cell (marked x)) (extend b board.cell (marked y)) := by
+    apply Outcome.lose (spaceRemains hx hy)
+    intro point vacant safe
+    obtain ⟨p, _, yes⟩ := representedMove board x y vacant safe
+    simp [beq_iff_eq.mp noChoice] at yes
   induction fuel generalizing x y with
-  | zero =>
-    apply Outcome.lose (spaceRemains safeX safeY)
-    intro q hq safeQ
-    classical
-    by_cases image : ∃ p, board.cell p = q
-    · obtain ⟨p, rfl⟩ := image
-      have canPlay := cover x y hq safeQ
-      change (safeMoves P.size P.first x y == 0) = true at checked
-      simp [beq_iff_eq.mp checked] at canPlay
-    · exact False.elim (safeQ (omitted x y q hq (fun p same => image ⟨p, same⟩)))
+  | zero => exact immediate x y safeX safeY checked
   | succ fuel ih =>
+    simp only [searchEndgame, withMask_eq] at checked
+    rcases Bool.or_eq_true_iff.mp checked with noChoice | next
+    · exact immediate x y safeX safeY noChoice
+    rcases Bool.or_eq_true_iff.mp next with done | replies
+    · exact terminal x y safeX safeY done
     apply Outcome.lose (spaceRemains safeX safeY)
     intro point freePoint safePoint
-    classical
-    by_cases image : ∃ p, board.cell p = point
-    · obtain ⟨p, rfl⟩ := image
-      have canPlay := cover x y freePoint safePoint
-      simp only [checkEndgame, withMask_eq] at checked
-      rcases Bool.or_eq_true_iff.mp checked with noChoice | replies
-      · simp [beq_iff_eq.mp noChoice] at canPlay
-      have reply := List.all_eq_true.mp replies p (List.mem_finRange p)
-      simp only [canPlay, Bool.not_true, Bool.false_or] at reply
-      obtain ⟨q, _, hq⟩ := List.any_eq_true.mp reply
-      obtain ⟨chosen, continues⟩ := Bool.and_eq_true_iff.mp hq
-      obtain ⟨diff, safeOther⟩ := Bool.and_eq_true_iff.mp chosen
-      have different : q ≠ p := by simpa using diff
-      obtain ⟨⟨freeY, freeX⟩, safeB⟩ := (safeMoves_bit q P.second y x).mp safeOther
-      have legal : free (extend b board.cell (marked y))
-          (insert (extend a board.cell (marked x)) (board.cell p)) (board.cell q) := by
-        refine ⟨?_, ?_⟩
-        · rintro (own | ⟨j, same, owns⟩)
-          · exact (board.vacant q).2 own
-          · exact Bool.false_ne_true (freeY.symm.trans (board.injective same ▸ owns))
-        · rintro (same | own | ⟨j, same, owns⟩)
-          · exact different (board.injective same)
-          · exact (board.vacant q).1 own
-          · exact Bool.false_ne_true (freeX.symm.trans (board.injective same ▸ owns))
-      have nextSafe : ¬ hasLine (extend b board.cell (marked (put y q))) := by
-        intro h
-        have target := (win_marked board.bounded).mp (board.secondLine _ h)
-        exact Bool.false_ne_true (safeB.symm.trans target)
-      have tail := ih (put x p) (put y q) continues
-        (by simpa only [extend_put] using safePoint) nextSafe
-      rw [extend_put, extend_put] at tail
-      exact Outcome.win (board.cell q) legal (by simpa only [extend_put] using nextSafe) tail
-    · exact False.elim (safePoint (omitted x y point freePoint (fun p same => image ⟨p, same⟩)))
+    obtain ⟨p, rfl, canPlay⟩ := representedMove board x y freePoint safePoint
+    have hasReply := List.all_eq_true.mp replies p (List.mem_finRange p)
+    simp only [canPlay, Bool.not_true, Bool.false_or] at hasReply
+    obtain ⟨q, _, hq⟩ := List.any_eq_true.mp hasReply
+    obtain ⟨chosen, continues⟩ := Bool.and_eq_true_iff.mp hq
+    obtain ⟨diff, replyBit⟩ := Bool.and_eq_true_iff.mp chosen
+    have different : q ≠ p := by simpa using diff
+    obtain ⟨⟨freeY, freeX⟩, safeB⟩ := (safeMoves_bit q P.second y x).mp (admissible x y q replyBit)
+    have legal : free (extend b board.cell (marked y))
+        (insert (extend a board.cell (marked x)) (board.cell p)) (board.cell q) := by
+      refine ⟨?_, ?_⟩
+      · rintro (own | ⟨j, same, owns⟩)
+        · exact (board.vacant q).2 own
+        · exact Bool.false_ne_true (freeY.symm.trans (board.injective same ▸ owns))
+      · rintro (same | own | ⟨j, same, owns⟩)
+        · exact different (board.injective same)
+        · exact (board.vacant q).1 own
+        · exact Bool.false_ne_true (freeX.symm.trans (board.injective same ▸ owns))
+    have nextSafe : ¬ hasLine (extend b board.cell (marked (put y q))) := by
+      intro h
+      have target := (win_marked board.bounded).mp (board.secondLine _ h)
+      exact Bool.false_ne_true (safeB.symm.trans target)
+    have tail := ih (put x p) (put y q) continues
+      (by simpa only [extend_put] using safePoint) nextSafe
+    rw [extend_put, extend_put] at tail
+    exact Outcome.win (board.cell q) legal (by simpa only [extend_put] using nextSafe) tail
 
 private theorem extend_zero (a : Marks) (f : Fin size → Cell) : extend a f (marked 0) = a := by
   funext q
   apply propext
   simp [extend, marked]
 
+theorem verifyEndgameSearch {P : Position} {a b : Marks} (board : Represents P a b)
+    (reply : Nat → Nat → Nat) (finish : Nat → Nat → Nat → Nat → Bool)
+    (admissible : ∀ x y (q : Fin P.size), (reply x y).testBit q.val = true →
+      (safeMoves P.size P.second y x).testBit q.val = true)
+    (terminal : ∀ x y, ¬ hasLine (extend a board.cell (marked x)) →
+      ¬ hasLine (extend b board.cell (marked y)) →
+      finish x y (safeMoves P.size P.first x y) (reply x y) = true →
+      Outcome false (extend a board.cell (marked x)) (extend b board.cell (marked y)))
+    (fuel : Nat) (verified : searchEndgame P reply finish fuel 0 0 = true) : Outcome false a b := by
+  simpa only [extend_zero] using endgame_cut board reply finish admissible terminal fuel 0 0 verified
+    (by simpa only [extend_zero] using board.firstSafe)
+    (by simpa only [extend_zero] using board.secondSafe)
+
 theorem checkedEndgame (P : Position) (fuel : Nat) (verified : checkEndgame P fuel 0 0 = true) :
     Certified P := by
   intro a b board
-  simpa only [extend_zero] using endgame_cut board fuel 0 0 verified
-    (by simpa only [extend_zero] using board.firstSafe)
-    (by simpa only [extend_zero] using board.secondSafe)
+  exact verifyEndgameSearch board _ _ (fun _ _ _ h => h) (by simp) fuel verified
 
 end CubicMisere.Replay
