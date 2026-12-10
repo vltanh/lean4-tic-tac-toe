@@ -1,0 +1,88 @@
+# Logical extensions and their exact scope
+
+**The empty-board 5×5×5 game remains unresolved.** This directory records
+new general reductions, a small complete late-position defense, and
+explicit counterexamples to proposed opening invariants. None of the
+conditional results below supplies the missing unrestricted opening strategy.
+
+## Independently checked results
+
+| Result | What it establishes | What it does not establish |
+| --- | --- | --- |
+| [Forced reply at 57](transfer_forced57.md) | A permanent defense for 110 choices of one X cell, plus one isolated position; 20 matchings and a 4,421-byte certificate | A strategy forcing these positions from an opening |
+| [Separated-star guard](transfer_base_stars.md) | A ten-line incidence argument protects every five-mark extension of `{1,93,120}` through X10 | A permanent defense after X10 |
+| [Exact CLEAN repair](forcing_clean.md) | A repair criterion using three- or four-line witnesses, valid at every game length | Preservation of cleanliness indefinitely |
+| [Anticipatory reply oracle](forcing_anticipation.md) | All replies preserving two-step cleanliness come from an intersection of sets of at most seven cells; eight local witnesses certify failure | A sufficient condition for an ordinary nonlosing strategy |
+| [Center cycle gadgets](center_gadgets.md) | Local composition rules and an unrestricted one-reply reserve for the 72 noncentral attached lines after X takes the center and O takes a corner | Joint control of the 13 central rays and 24 outside axes |
+| [Ray and plane geometry](forcing_rays.md) | Eighteen outside cycles in nine planes; a uniform counterstrategy to a chase that reacts only to immediate fours | A counterstrategy to every possible O defense |
+| [Nonplanar Q3 defenses](forcing_q3.md) | Twelve-cell defenses for eight lines; 306 nonplanar systems among the 96 noncentral lines reduce to eleven symmetry representatives | A full-board handoff or a classification involving central lines |
+
+The strongest new permanent-defense theorem fixes
+
+```
+X7 = {1,7,32,82,93,107,120}
+O7 = {0,4,31,33,62,91,124}.
+```
+
+For every legal additional X cell other than 57, O8=57 starts a permanent
+defense. The omitted X8=57 is already an X win. Each support's one matching
+identifies all safe deletions by alternating paths, so the checker proves
+the whole 110-choice family without a table of move histories. A separate
+isolated position is included in the same compact certificate.
+
+## What the failed invariants tell us
+
+The ordinary losses in the CLEAN examples are losses from explicitly given
+legal prefixes, whose earlier O replies are not forced. They rule out the
+proposed invariants, not the game's possible draw. In particular:
+
+- Ranking live triples without controlling earlier two-mark lines fails.
+- Even two-step cleanliness along an entire prefix does not imply a
+  nonlosing continuation.
+- Chasing central fours while interrupting only for immediate X fours
+  fails; an outside fork needs a proactive reply.
+- Separate minimal seven-cell cycle defenses cannot absorb untouched
+  outside axes for free.
+
+The center-corner construction is a positive resource calculation. After
+every possible second X move it defends the 72 attached lines even if O
+spends that reply elsewhere. Taking the opposite corner, or an inner body
+point when that corner is unavailable, leaves 7–13 unused core cells.
+Whether a controller can maintain all required defenses throughout play
+is an additional obligation.
+
+## Optional symbolic coverage experiment
+
+[Certificate transfer and ZDD coverage](transfer_zdd.md) changes the old
+normal family's fixed X cell from 57 to 32. The frozen union of 55,584
+validated support domains covers 6,613,670 of its 6,672,864 nonwinning
+positions and leaves **59,194 gaps**. A gap means that this support pool
+does not certify the position; it is not evidence that X wins there.
+
+The ZDD represents sets satisfying local-support exclusions and component
+Hall inequalities. It computes their exact union and complement without
+enumerating the four-cell subsets. This is a reduction in verification
+work, not a complete new opening theorem. Even closing this entire late
+family would still require an opening strategy.
+
+## Reproduction and trust boundary
+
+From the repository root, run the small independent checks:
+
+```sh
+python3 -B ordinary-5x5x5/strategy_extensions/verify.py
+```
+
+They use the Python standard library, the existing exact local-game
+checker, and the compact certificate in this directory. They read no bulk
+coverage arrays and use no discovery solver. The symbolic transfer
+experiment has its own separate reproduction command and requires a
+C++20 compiler; it is not part of the fast check.
+
+The mathematical arguments are in the linked notes. These additions are
+not yet formalized in Lean. The existing opening strategy and its full
+replay retain their previous scope.
+
+The optional `forcing_q3_pack.py` discovery program uses SciPy to look for
+disjoint combinations of the local components. It is not called by any
+proof replay, and optimizer failures are not used as game-theoretic claims.

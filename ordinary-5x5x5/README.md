@@ -14,6 +14,17 @@ preserve the existing strategy domains; the missing opening controller
 remains the obstacle to an empty-board proof.
 [Arguments, examples, verification, and remaining scope](LOGICAL-REDUCTIONS.md)
 
+## Further logical extensions
+
+A compact new certificate proves permanent defense for a 110-position
+forced-reply family and one isolated position using twenty matchings.
+General incidence arguments characterize CLEAN repair at every game length,
+reduce anticipatory replies to small intersections, and give a one-reply
+reserve for 72 lines after a center/corner opening. Explicit counterexamples
+show why the proposed local invariants do not yet combine into a full-game
+strategy. An optional symbolic transfer experiment records its exact
+remaining complement. [Proofs, scope, and small independent checks](strategy_extensions/README.md)
+
 ## Why the five-cube is harder
 
 The six-cube draw reaches independent, defensible local games after two or three rounds for every opening continuation. The five-cube has 109 five-cell winning lines sharing 125 cells. The six-cube has 148 six-cell lines sharing 216 cells. On an empty board the defender has room for 62 disjoint pairs on the five-cube and 108 on the six-cube. Since two distinct lines share at most one cell, a pair protects at most one line. The initial shortage is therefore 47 pairs on the five-cube and 40 on the six-cube. The five-cube also has a center where 13 lines meet. At most seven meet at any six-cube cell. [Six-cube proof and strategy](https://github.com/vltanh/lean4-tic-tac-toe/pull/1)

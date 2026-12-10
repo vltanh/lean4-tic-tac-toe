@@ -1,0 +1,76 @@
+{
+  "format": "five-cube-transfer-expanded-snapshot-v1",
+  "source_commit": "c48e29e6f0b2e1fc33a050f9f90f5754add80f27",
+  "target_base": [
+    1,
+    32,
+    93,
+    120
+  ],
+  "o7": [
+    0,
+    4,
+    31,
+    33,
+    62,
+    91,
+    124
+  ],
+  "domains": 55584,
+  "uncovered": 59194,
+  "report": {
+    "file": "transfer_zdd_32_expanded_result.json",
+    "sha256": "c05a210cfd1355d40d5bf93cbb6e4d63fffda59534ee555a89396ed02a4b84ae"
+  },
+  "files": [
+    {
+      "file": "transfer_pool_32.jsonl",
+      "bytes": 6697229,
+      "sha256": "86ecc22b4581039945fb0473d60dc3cd8e98efa6f79bcb472d916dff07116d5a"
+    },
+    {
+      "file": "transfer_repairs_32_domains.jsonl",
+      "bytes": 8655,
+      "sha256": "f22853d0ac1ceb8faef35d7a3f63c0606cad741990035d6750ae1d33099138e2"
+    },
+    {
+      "file": "transfer_from_121_to_32.jsonl",
+      "bytes": 6729865,
+      "sha256": "bda08fa45261eb3c9a686a408481aceded881d7004b1f595eb87455af050c03c"
+    },
+    {
+      "file": "transfer_from_122_to_32.jsonl",
+      "bytes": 5994036,
+      "sha256": "38df9f385bcd274e925074daf8700b75e6975831d8d14f0e4247e70519585216"
+    }
+  ],
+  "excluded_discovery": "transfer_expanded_repairs_32.json and its 19 domains were generated after this snapshot and were not counted.",
+  "reproduction_inputs": [
+    {
+      "file": "normal_eight/table.json.gz",
+      "bytes": 457627,
+      "sha256": "7c46f00e15412cd6da04708d7d484f7dd3a963dec0da7d5879aac1e91ecd7b2e"
+    },
+    {
+      "file": "normal_expansion/pair_1_121.json.gz",
+      "bytes": 491220,
+      "sha256": "9ca74b9541b0f1105bc271b46743bf02831295cdbb2931c526bda2cf3fa7e1ef"
+    },
+    {
+      "file": "normal_expansion/pair_1_122.json.gz",
+      "bytes": 455940,
+      "sha256": "8fb82820bab6fcb0a0cfc880df52295cb6523f5174410258517f83adc74a72fd"
+    },
+    {
+      "file": "strategy_extensions/transfer_repair_supports.json",
+      "bytes": 1012,
+      "sha256": "63b072ff7a06b4f0ae2958fa5b2aa52127aa9529955ce3439c9a91d6c0861ecf"
+    },
+    {
+      "file": "strategy_extensions/transfer_forced57_complete.json",
+      "bytes": 4421,
+      "sha256": "7f4486e9c176e389963cd5ede5d0956082885dcce01a5cc44b8434bde82a12d3"
+    }
+  ],
+  "generated_domains_note": "These four domain files are regenerated in a temporary directory by transfer_reproduce.py; they are not required input files."
+}
