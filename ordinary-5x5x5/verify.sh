@@ -44,6 +44,8 @@ python3 -B normal_seventh/verify.py
 python3 -B both_inner/verify.py
 python3 -B endpoint93/verify.py
 python3 -B three_or94/verify.py
+python3 -B strategy_extensions/verify.py
+python3 -B strategy_extensions/global_quiet_double_complete.py
 python3 -B nonstar_companions/verify.py
 # The universal source has already passed above; replay the remaining composition.
 python3 -B clean_forced_companions/verify.py --composition-only

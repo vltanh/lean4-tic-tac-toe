@@ -35,21 +35,33 @@ using only 862 second-four incidence checks and no new large response table.
 Interceptions of the reserved setup cells remain explicit open branches;
 this conditional route does not close any of those 20 roots in full.
 
-The [double-interception forced-four family](strategy_extensions/opening_transport_double.md)
-is complete: every one of its 56 roots has a permanent defense immediately
-after O7. Line incidence reduces 246,905 possible extra-mark sets to 14
-threatened lines. Symmetry and common free cells then reduce the proof to
-six uniform covers and four hole-specific covers. The 8,143-byte certificate
-contains only literal targets; all local games, line coverage, 56 actual
-handoffs, and 6,216 next-move responses are checked independently. The
-246,849 quiet roots of that family remain separate.
+The [complete double-interception theorem](strategy_extensions/global_quiet_double_complete.md)
+now covers **all 246,905 positions** with X7 containing `{1,4,93,120}`
+and O6=`{0,31,33,62,91,124}`. Every root has a permanent O7 defense,
+including **246,849 quiet roots and all 56 current fours**. There are no
+exclusions or later response books. Independent replay checks 3,418 local
+games and every actual position, rebuilding each required crossing matching.
+The largest local game has 22 cells; the compressed proof inputs total
+403,089 bytes. Earlier opening reachability remains a separate obligation.
 
-A [pair-extension argument](strategy_extensions/global_quiet_double.md) moves
-six of those uniform covers back to O6. Adding the two remaining cells of
-the distinguished line as a disjoint response pair proves **72 permanent
-six-round defenses**, covering every next X move and **7,938 distinct quiet
-X7 positions**. The proof reuses the literal covers and adds no support
-archive. It does not yet close all quiet double-interception roots.
+A [backward pair argument](strategy_extensions/global_quiet_double_support.md)
+reuses six uniform covers to establish **196 permanent O6 defenses**,
+covering **20,547 distinct quiet X7 sets** without a new support archive.
+The [earlier 56-root certificate](strategy_extensions/opening_transport_double.md)
+retains its small direct proof from ten literal component covers.
+
+Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
+also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
+Only 38 allocations in 2,093 bytes are needed. Moving the handoff back one
+round replaces a prospective 6,216-position family by 113 next-X choices;
+all 226 actual handoffs in the two orientations are independently checked.
+
+The [X31 interception extension](strategy_extensions/opening_reset_interceptions.md)
+closes **6,600 X8 positions** across the 20 compatible reset roots. Its ten
+small source certificates prove all **2,220 X31-and-X93 collisions** by
+replaying one arbitrary X mark; 40 incidence checks bind another **4,380**
+marker positions to the complete normal source. Other interceptions remain
+explicit obligations, so this does not close all 20 starting roots.
 
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply

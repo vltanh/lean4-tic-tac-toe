@@ -12,8 +12,11 @@ conditional results below supplies the missing unrestricted opening strategy.
 | [Geometric forced-block bounds](threat_closure_geometry.md) | Replaces a 5,461,512-subset bound with plane geometry; improves the delayed-counter, six-round and second two-round handoffs to O10; gives two quiet setup turns after all 32 main early blocks | A defense from every opening |
 | [Complete corner-hole resets](threat_closure_corners.md) | All six main early fours blocked at `{0,20,24,100,104,124}` have a complete ordinary continuation through O8, using one shared controller | Closure of the remaining 26 main early-block roots |
 | [Forced-reply replay](threat_closure_replay.md) | Reuses the complete normal source after one or two earlier forced blocks; the stated route in 20 noncorner reset roots closes by O10 without a new response table | Interceptions of the reserved setup cells 0, 124, or 31; none of the 20 full roots is newly closed by this conditional route |
-| [Double-interception forced fours](opening_transport_double.md) | All 56 forced-four roots with `X7` containing `{1,4,93,120}` and `O6={0,31,33,62,91,124}` have permanent defense immediately after O7; ten literal component covers suffice | The 246,849 quiet roots of that family or their earlier opening reachability |
-| [Backward pair extension](global_quiet_double.md) | Six existing uniform covers give 72 permanent defenses after O6 and all 8,136 next-X histories, including 7,938 distinct quiet X7 positions; no new support archive | All other quiet double-interception positions or their earlier opening reachability |
+| [Complete double interception](global_quiet_double_complete.md) | Every one of the 246,905 stated X7 roots, including all quiet and forced cases, has permanent defense after O7; all actual positions receive fresh replay | Earlier opening reachability or a complete empty-board class |
+| [Double-interception forced fours](opening_transport_double.md) | Ten literal covers retain an independent small proof of all 56 current-four roots | This small certificate alone covers only the forced subfamily; the complete result is linked above |
+| [Backward pair and support extension](global_quiet_double_support.md) | Six existing uniform covers give 196 permanent O6 defenses and all 22,148 next-X histories, including 20,547 distinct quiet X7 sets; no new support archive | A forced route from the empty board to these positions |
+| [Early X0 interceptions](threat_closure_x0.md) | Both h=6 and h=26 roots with X6=0 have complete O7 defense; 38 allocations replace the later 6,216-position route with 113 source positions | Other X6 choices or the full five-round roots |
+| [X31 collisions and marker transports](opening_reset_interceptions.md) | All 2,220 X31/X93 collisions and 4,380 marker positions across the 20 resets close by O8, using ten fixed prefix certificates and 40 incidence checks | Other X31 positions and X9=31 after a second block |
 | [Several simultaneous counters](opening_transport.md) | A general composition theorem with pending virtual replies; 64 incidence bindings give a conditional 1,760-root family through O8 using the complete universal normal source | A proof that an opening controller forces those roots |
 | [Ten-cell defense](planar_buffer.md) | Eight carriers protected by seven triples and a four-cell target; 36 second-move cases, 24 later leaves, and 336 cube images | A full-board cover |
 | [Shared protected pairs](global_response_ports.md) | Defensive components may overlap on protected pairs, even in cyclic arrangements; explicit planar and cubic compounds follow | A policy reaching a complete cover from every opening |
@@ -108,9 +111,21 @@ independently checked fixtures. Its universal conclusion uses the existing
 normal-family theorem as a dependency. The double-interception package
 instead contains ten literal component covers and proves its entire stated
 56-root domain directly; it needs no source archive or discovery program.
-The backward pair extension reuses six of its covers, adds one disjoint
-pair to each of 72 six-round roots, and checks all 8,136 actual next-move
-responses by fresh local minimax. It uses no additional proof data.
+The backward pair extension and its support-avoidance generalization reuse
+six covers and add a disjoint pair, giving 196 permanent six-round roots.
+The X0 gate checks both complete interception controllers; the X31 gate
+checks all 20 fixed collision prefixes and their 2,220 actual replies.
+These small checks are included in the default extension gate.
+
+The complete double-interception family has a separate larger command:
+
+```sh
+python3 -B ordinary-5x5x5/strategy_extensions/global_quiet_double_complete.py
+```
+
+It freshly checks all 246,905 actual positions and all 3,418 distinct local
+games, using no source coverage array or saved matching. This gate is also
+included in the repository verification script.
 
 The new prefix check uses 16 symbolic routing patterns instead of 13,923
 ordered histories, and line-incidence bounds instead of enumerating the
