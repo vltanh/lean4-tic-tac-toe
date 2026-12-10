@@ -9,11 +9,12 @@ The concurrent [clean post-block theorem](../clean_forced_companions/README.md)
 now covers every endpoint case and later forced block in its 151,872-position
 domain. The X31 erasure and block-exchange packages below are smaller logical
 alternatives for parts of that domain. Their remaining cases are limitations
-of those particular arguments; the earlier corner-setup interceptions remain
-the missing connection for ten main compatible roots. Complete two-corner
-controllers now supply that connection for the other ten. Together with
-the earlier corner, neighbor and face-block proofs, 22 of the 32 main
-early-four roots are complete. This count is within one opening branch.
+of those particular arguments. Smaller two-corner controllers now supply
+all earlier setup interceptions for eighteen of the twenty noncorner roots.
+The [complete twenty-root book](../forced_fifth_clean/README.md) also closes
+16 and 76. Together with the earlier corner, neighbor and face-block proofs,
+all 32 main early-four roots are complete. This closes one opening branch;
+earlier quiet interceptions and other opening classes remain unresolved.
 
 ## Independently checked results
 
@@ -27,10 +28,15 @@ early-four roots are complete. This count is within one opening branch.
 | [Complete resets at 21 and 101](opening_reset_interceptions_h21.md) | Two exception-free source books, with 71 allocations, close every later move by O10 | Earlier opening reachability |
 | [Complete resets at 45 and 105](opening_reset_interceptions_h45.md) | All later play closes by O10; one common allocation handles three exceptional seventh moves | Earlier opening reachability |
 | [Complete resets at 48 and 108](opening_reset_interceptions_h48.md) | All later play closes by O10; two fixed local cores and fresh matching cover five exceptional seventh moves | Earlier opening reachability |
+| [Complete resets at 70 and 110](opening_reset_interceptions_h70.md) | All later play closes by O10 with 80 slice allocations and two component allocations | Earlier opening reachability |
+| [Complete resets at 72 and 112](opening_reset_interceptions_h72.md) | Two exception-free books with 83 allocations close all later play by O10 | Earlier opening reachability |
+| [Complete resets at 95 and 115](opening_reset_interceptions_h95.md) | All later play closes by O10 with 78 slice allocations and two component allocations | Earlier opening reachability |
+| [Complete resets at 96 and 116](opening_reset_interceptions_h96.md) | Six sparse extra-round books, justified by a quiet-move incidence bound, complete the two full roots by O10 | An empty-board strategy |
 | [Forced-reply replay](threat_closure_replay.md) | Reuses the complete normal source after one or two earlier forced blocks; the stated route in 20 noncorner reset roots closes by O10 without a new response table | Interceptions of the reserved setup cells 0, 124, or 31; none of the 20 full roots is newly closed by this conditional route |
 | [Complete double interception](global_quiet_double_complete.md) | Every one of the 246,905 stated X7 roots, including all quiet and forced cases, has permanent defense after O7; all actual positions receive fresh replay | Earlier opening reachability or a complete empty-board class |
 | [Five-round double theorem](global_quiet_double_five.md) | A plane argument closes all 460 stated five-round roots and 52,900 sixth-move branches by O7; two tiny collision covers suffice | A strategy forcing these roots from an opening |
 | [Eight four-round predecessors](global_quiet_double_four.md) | Every fifth-move interception of the missing inner mark is closed by a counter and a preplayed plane center; all eight roots finish by O7 | The corner-missing prefixes and earlier opening reachability |
+| [First endpoint predecessor](global_quiet_double_endpoint_first.md) | Every later move from X4={1,3,4,120}, O4={0,33,62,91} is defended by O9; rank symmetry and a one-block plane bound reduce the corner interception to two small books | Its mixed-endpoint sibling and earlier opening reachability |
 | [Double-interception forced fours](opening_transport_double.md) | Ten literal covers retain an independent small proof of all 56 current-four roots | This small certificate alone covers only the forced subfamily; the complete result is linked above |
 | [Backward pair and support extension](global_quiet_double_support.md) | Six existing uniform covers give 196 permanent O6 defenses and all 22,148 next-X histories, including 20,547 distinct quiet X7 sets; no new support archive | A forced route from the empty board to these positions |
 | [Early X0 interceptions](threat_closure_x0.md) | Both h=6 and h=26 roots with X6=0 have complete O7 defense; 38 allocations replace the later 6,216-position route with 113 source positions | Other X6 choices or the full five-round roots |

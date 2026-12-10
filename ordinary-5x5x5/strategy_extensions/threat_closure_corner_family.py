@@ -67,15 +67,19 @@ def pair_complement(x, o, groups, crossing):
 
 
 class OneVariableSource:
-    """Independently certify every possible seventh X move at fixed X6/O6."""
-    def __init__(self, data):
-        assert isinstance(data, dict) and set(data) == {'base_x', 'base_o', 'slices', 'components'}
-        self.x, self.o = cells(data['base_x'], 6), cells(data['base_o'], 6)
+    """Check every next X move, with at most one fully checked extra round."""
+    def __init__(self, data, marks=6):
+        assert type(marks) is int and marks in (6, 7)
+        keys = {'base_x', 'base_o', 'slices', 'components'}
+        assert isinstance(data, dict)
+        assert set(data) == keys or (marks == 6 and set(data) == keys | {'continuations'})
+        self.marks = marks
+        self.x, self.o = cells(data['base_x'], marks), cells(data['base_o'], marks)
         assert not self.x & self.o and not won(self.x) and not won(self.o)
         self.variables = tuple(sorted(BOARD - self.x - self.o))
-        assert len(self.variables) == 113
+        assert len(self.variables) == 125 - 2 * marks
         assert isinstance(data['slices'], list) and isinstance(data['components'], list)
-        assert data['slices'] or data['components']
+        assert data['slices'] or data['components'] or data.get('continuations')
         self.slices, self.components = [], []
         for raw in data['slices']:
             assert isinstance(raw, list) and len(raw) == 3
@@ -115,6 +119,21 @@ class OneVariableSource:
             self.components.append((reply, tuple(normalized), frozenset(used), crossing))
         assert len({row[:2] for row in self.components}) == len(self.components)
 
+        self.continuations = {}
+        later = data.get('continuations', [])
+        assert isinstance(later, list)
+        for raw in later:
+            assert isinstance(raw, list) and len(raw) == 3
+            xp, reply, child_data = raw
+            assert type(xp) is int and xp in self.variables and xp not in self.continuations
+            assert type(reply) is int and reply in BOARD - self.x - self.o - {xp}
+            child = OneVariableSource(child_data, marks=7)
+            assert child.x == self.x | {xp} and child.o == self.o | {reply}
+            # Every next X move was checked by the child constructor. This
+            # incidence bound also proves the setup move is safe directly.
+            assert live_bound(child.x, child.o) <= 3
+            self.continuations[xp] = (reply, child)
+
         self.selected = {}
         for xp in self.variables:
             x = self.x | {xp}
@@ -136,23 +155,33 @@ class OneVariableSource:
                 pair_complement(x, self.o | {reply}, groups, crossing)
                 self.selected[xp] = ('components', index)
                 break
-            assert xp in self.selected, f'Uncovered source X7 cell {xp}'
-        assert len(self.selected) == 113
+            if xp not in self.selected and xp in self.continuations:
+                self.selected[xp] = ('continuation', xp)
+            assert xp in self.selected, f'Uncovered source next-X cell {xp}'
+        assert len(self.selected) == len(self.variables)
+        assert {p for p, (kind, _) in self.selected.items() if kind == 'continuation'} == set(self.continuations)
 
     def select(self, x7):
         x7 = frozenset(x7)
         assert all(type(p) is int and p in BOARD for p in x7)
-        assert len(x7) == 7 and self.x <= x7 and not x7 & self.o and not won(x7)
+        assert len(x7) == self.marks + 1 and self.x <= x7 and not x7 & self.o and not won(x7)
         xp, = x7 - self.x
         return xp, self.selected[xp]
 
     def reply(self, x7):
         _, (kind, index) = self.select(x7)
+        if kind == 'continuation':
+            return self.continuations[index][0]
         return (self.slices if kind == 'slice' else self.components)[index][0]
 
     def policy(self, x7):
         x7 = frozenset(x7)
         _, (kind, index) = self.select(x7)
+        if kind == 'continuation':
+            reply, child = self.continuations[index]
+            assert child.x == x7 and child.o == self.o | {reply}
+            return reply, {'kind': 'one_move_pending', 'x': sorted(child.x),
+                           'o': sorted(child.o), 'continuation_x': index}
         if kind == 'slice':
             reply, axis, masks, _, _ = self.slices[index]
             policy = policy_from_certificate(x7, self.o | {reply}, [axis, list(masks)])
@@ -189,7 +218,7 @@ class TwoCornerController:
 
     def __init__(self, data):
         assert isinstance(data, dict) and set(data) == {'format', 'hole', 'default_corner', 'sources'}
-        assert data['format'] == 'two-corner-reset-v1'
+        assert data['format'] in ('two-corner-reset-v1', 'two-corner-reset-v2')
         self.hole, self.corner = data['hole'], data['default_corner']
         assert type(self.hole) is int and self.hole in ROOTS
         assert type(self.corner) is int and self.corner in (0, 124)
@@ -203,6 +232,8 @@ class TwoCornerController:
         assert {exchange(p) for p in O4} == O4
         assert isinstance(data['sources'], list) and len(data['sources']) == 2
         self.sources = tuple(OneVariableSource(row) for row in data['sources'])
+        if data['format'] == 'two-corner-reset-v1':
+            assert all(not source.continuations for source in self.sources)
         x5, o5, _ = ROOTS[self.hole]
         early, opposite = self.sources
         assert early.x == x5 | {self.corner} and o5 < early.o
@@ -240,13 +271,21 @@ class TwoCornerController:
         return reply, node
 
     def materialize(self, node):
-        """Expand an already-played permanent handoff without playing O7 again."""
+        """Expand an already-played source handoff without playing O7 again."""
         assert node['kind'] == 'source_handoff'
         h, which = node['hole'], node['source_index']
         assert type(which) is int and which in (0, 1)
         transform, source = self.mapping(h), self.sources[which]
         x = frozenset(transform(p) for p in node['x'])
         reply, canonical = source.policy(x)
+        if canonical['kind'] == 'one_move_pending':
+            actual = {'kind': 'one_move_pending', 'hole': h, 'source_index': which,
+                      'continuation_x': canonical['continuation_x'],
+                      'x': sorted(transform(p) for p in canonical['x']),
+                      'o': sorted(transform(p) for p in canonical['o'])}
+            assert actual['x'] == node['x'] and actual['o'] == node['o']
+            assert transform(reply) in set(node['o'])
+            return actual
         actual = {'kind': canonical['kind'],
                   'x': sorted(transform(p) for p in canonical['x']),
                   'o': sorted(transform(p) for p in canonical['o']),
@@ -273,6 +312,23 @@ class TwoCornerController:
         transform = self.mapping(h)
         x5, o5, _ = ROOTS[h]
         assert not won(xx)
+        if kind == 'one_move_pending':
+            which, q = state['source_index'], state['continuation_x']
+            assert type(which) is int and which in (0, 1)
+            _, source = self.sources[which].continuations[q]
+            assert {transform(p) for p in x} == source.x
+            assert {transform(p) for p in o} == source.o
+            canonical_reply, policy = source.policy({transform(p) for p in xx})
+            reply = transform(canonical_reply)
+            actual = {'kind': policy['kind'],
+                      'x': sorted(transform(p) for p in policy['x']),
+                      'o': sorted(transform(p) for p in policy['o']),
+                      'components': [[[transform(p) for p in target] for target in group]
+                                     for group in policy['components']]}
+            assert reply in BOARD - xx - o
+            assert set(actual['x']) == xx and set(actual['o']) == o | {reply}
+            check_policy(actual)
+            return reply, actual
         if kind == 'root':
             assert state == self.start(h)
             early = xp == self.corner
@@ -417,6 +473,7 @@ class TwoCornerController:
                 'distinct_clean_source_positions': clean_positions,
                 'canonical_sources': [{'positions': len(s.selected), 'slices': len(s.slices),
                                        'components': len(s.components),
+                                       'one_move_continuations': len(s.continuations),
                                        'selected_kinds': dict(Counter(k for k, _ in s.selected.values()))}
                                       for s in self.sources],
                 'materialized_actual_policy_fixtures': len(fixtures),

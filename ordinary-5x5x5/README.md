@@ -27,13 +27,18 @@ early-block roots remain outside this theorem. Together with the separate
 the [blocks at 6 and 26](strategy_extensions/threat_closure_h6.md), and
 the new blocks at [11 and 51](strategy_extensions/threat_closure_h11.md),
 [21 and 101](strategy_extensions/opening_reset_interceptions_h21.md),
-[45 and 105](strategy_extensions/opening_reset_interceptions_h45.md), and
+[45 and 105](strategy_extensions/opening_reset_interceptions_h45.md),
 [48 and 108](strategy_extensions/opening_reset_interceptions_h48.md),
-and the [complete twenty-root interception book](forced_fifth_clean/README.md),
+[70 and 110](strategy_extensions/opening_reset_interceptions_h70.md),
+[72 and 112](strategy_extensions/opening_reset_interceptions_h72.md),
+[95 and 115](strategy_extensions/opening_reset_interceptions_h95.md),
+[96 and 116](strategy_extensions/opening_reset_interceptions_h96.md), and
+the [complete twenty-root interception book](forced_fifth_clean/README.md),
 **all 32 main early-four roots now have complete ordinary continuations by
-O10**. The twenty-root book covers the remaining ten roots and independently
-replays ten overlapping roots. This closes the forced-fifth-move branch of
-one opening class; earlier quiet interceptions remain separate obligations.
+O10**. The smaller two-corner controllers give alternative proofs for
+18 of the twenty noncorner roots; the larger complete book also handles
+16 and 76. This closes the forced-fifth-move branch of one opening class.
+Earlier quiet interceptions remain separate obligations.
 [Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
 
 The new roots at 6 and 26 close by **O10**. A move-order identity merges
@@ -55,6 +60,15 @@ In the 48/108 proof, two such cores close five exceptions. In the 45/105 proof,
 one common allocation avoids all three exceptional cells simultaneously.
 Every complete root closes by O10, using the previously completed clean
 source. These are independent Python certificates, not Lean theorems.
+
+Three further pairs at 70/110, 72/112 and 95/115 use the same immediate
+source format. The 96/116 pair adds one checked setup round in only six
+exceptional positions. A line-incidence argument makes that round quiet;
+six complete 111-position O8 books then finish every exception. Those
+books contain 217 allocations, and the entire 96/116 input is 17,455 bytes.
+The reader checks each child source before accepting its earlier setup
+move and forbids further deferral. All 1,332 reflected actual O8 handoffs
+and 1,308 later policy replies passed independent replay.
 
 A [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 reuses the normal source after one or two early blocks. Its regular counter
@@ -95,6 +109,14 @@ families. The new 2,823-byte input contains 42 allocations, with local
 games of at most 13 cells. The complete independent gate checks all 936
 fifth-move branches, 912 actual counter wins, and 904 later handoffs.
 
+The [first endpoint predecessor](strategy_extensions/global_quiet_double_endpoint_first.md)
+is now complete as well: X4=`{1,3,4,120}`, O4=`{0,33,62,91}`.
+Its missing-corner interception is handled by a counter pair. A common
+rank symmetry supplies both virtual completions from one 112-position
+book; a plane argument limits exterior forced blocks to one. All later
+play closes by O9. The new input is 3,738 bytes, with local games of at
+most 15 cells. The sibling mixed-endpoint prefix remains outside this theorem.
+
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
 Only 38 allocations in 2,093 bytes are needed. Moving the handoff back one
@@ -128,9 +150,9 @@ needed. The other 400 second-star positions remain outside this argument.
 These X31 extensions provide smaller replay arguments for subsets of the
 later family. The independently completed
 [clean post-block controller](clean_forced_companions/README.md) covers
-all endpoint and later-block cases at that cut. For the remaining ten main
-compatible early roots, reaching its cut still requires defenses when X
-intercepts 0 or 124 during the two setup rounds.
+all endpoint and later-block cases at that cut. The complete twenty-root
+interception book now connects every compatible main forced root to a
+permanent defense or that clean source, including interceptions of 0 and 124.
 
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply

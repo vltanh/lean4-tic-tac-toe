@@ -44,6 +44,22 @@ No coverage arrays, saved matchings, truth labels or optimizer metadata are
 accepted. Both source domains are reconstructed as all 113 cells outside
 the fixed X6/O6 sets; every position must receive a freshly checked defense.
 
+### One extra round in version two
+
+The format `two-corner-reset-v2` additionally permits a parent source key
+`continuations`. Each entry is `[q, reply, child_source]`. The child must
+have exactly the actual seven-X/seven-O sets reached after X7=q and the
+stated O7 reply. Its schema has the original four source keys and contains
+only immediate slice or component defenses.
+
+The reader independently verifies all 111 next-X choices of every child,
+checks the exact parent/child set identities, and checks that the setup
+leaves at most three X marks on each live line. No nested deferral is
+accepted. Every supplied child must be used for its stated parent q.
+Version-one data must have no continuations, so its immediate-handoff
+semantics remain unchanged. The [96/116 theorem](opening_reset_interceptions_h96.md)
+uses six such child books, with the stronger live-X bound of two.
+
 ## API
 
 ```python
@@ -58,10 +74,11 @@ the applicable source book supplies a permanent defense if a was intercepted
 or b is X-owned. Otherwise O plays b and adopts the clean theorem at its
 exact actual post-O7 position.
 
-`source_handoff` states are already permanent leaves, with their selected
-source retained explicitly. `materialize(state)` expands one into actual
-component targets and a fresh matching without playing a move. `advance`
-can also continue such a leaf directly. Clean-source initialization is
+In version one, `source_handoff` states are already permanent leaves, with
+their selected source retained explicitly. In version two a selected child
+book may instead be pending for exactly one more round. `materialize(state)`
+expands the selected source without playing a move; `advance` handles either
+form and returns exactly one actual O response. Clean-source initialization is
 equally move-free; only `advance` consumes an actual X move and returns an
 actual O move. Actual O wins are recognized from actual occupied sets.
 
