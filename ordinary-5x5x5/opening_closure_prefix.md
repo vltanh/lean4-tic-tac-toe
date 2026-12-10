@@ -405,4 +405,30 @@ This closes the quiet main subfamily in which X already owns both 0 and124.
 The other quiet subfamilies and earlier output families retain their stated
 obligations. The broader [normal-corner continuation](alternate_corner_normal/README.md)
 also supplies a complete late theorem with fixed X marks {19,100,120};
-it requires its own earlier routing argument.
+its initially-owned-124 routing is completed below.
+
+### Complete initially-owned-124 fifth-move branch
+
+The [initially-owned-124 controller](alternate_corner_prefix/README.md)
+supplies every quiet physical fifth-move position
+
+```
+{1,120,124} ⊆ X5,   |X5| = 5,
+O4 = {4,33,62,91},   cell 0 is free.
+```
+
+All 6,783 roots are defended through O10. O5 has not yet been played.
+The controller chooses physical O5=24 when that outer pair is free,
+or O5=104 for the second free pair; four intercepted-pair roots use
+explicit startup branches. The coordinate inverses transport the actual
+replies and every certificate support cell.
+
+Its full gate checks all 780,045 X5/X6 histories, the complete normal and
+both-corner dependencies, and 259,979 new actual source entries. All
+24 deferred source parents have complete H8 books. The three genuinely
+winning auxiliary sets are unreachable from the actual setup. No
+opponent reply in this fifth-move domain remains unresolved.
+
+Positions where physical O5=0 was already played are a different starting
+domain and require an explicit move-order or source-entry argument.
+The empty-board outcome and other earlier branches remain open.
