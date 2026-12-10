@@ -44,6 +44,7 @@ python3 -B normal_seventh/verify.py
 python3 -B both_inner/verify.py
 python3 -B endpoint93/verify.py
 python3 -B three_or94/verify.py
+python3 -B nonstar_companions/verify.py
 # This composition replays all five constituents and the delayed-counter dependency.
 python3 -B two_round_121/verify.py
 python3 -B isolated_four/verify.py
