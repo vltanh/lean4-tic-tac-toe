@@ -13,6 +13,7 @@ from three_round import verify as v
 from delayed_counter import response as dual
 from alternate_corner_normal import sources
 from alternate_corner_normal.domains import BOARD, LINES, B, C, Q, won, holes
+from alternate_corner_normal.round_bound import MAX_HISTORY, MAX_ROUND
 
 F3 = tuple(25*(0, 3, 2, 1, 4)[p//25]+5*(0, 3, 2, 1, 4)[p//5 % 5]
            +(0, 3, 2, 1, 4)[p % 5] for p in range(125))
@@ -53,7 +54,7 @@ def image_certificate(certificate, mapping):
 
 def terminal(x, o, certificate):
     x, o = cells(x), cells(o)
-    assert len(x) == len(o) and not x & o and not won(x)
+    assert len(x) == len(o) <= MAX_ROUND and not x & o and not won(x)
     if won(o):
         return {'mode': 'OWIN', 'x': sorted(x), 'o': sorted(o)}
     v.check_cert(set(x), set(o), certificate)
@@ -114,9 +115,10 @@ def outside_line(x, o, hole):
 
 def validate_history(node):
     x, o = cells(node['x']), cells(node['o'])
+    assert B <= x and C <= o
     history = node['history']
     assert len(history) == node['blocks']+1 and len(x) == len(o) == 6+len(history)
-    assert 1 <= len(history) <= 4
+    assert 1 <= len(history) <= MAX_HISTORY
     lines = [cells(row['line']) for row in history]
     hs = [row['hole'] for row in history]
     assert len(set(lines)) == len(lines) and len(set(hs)) == len(hs)
@@ -210,10 +212,14 @@ def advance(node, xp, family):
         return q, terminal(xx, o | {q}, certificate)
     if mode == 'counter':
         q, child = dual.settle_counter(node, xp)
-        assert len(child['o']) <= 12
+        assert len(child['o']) <= MAX_ROUND
         return q, child
     assert mode == 'dual'
     validate_history(node)
+    if len(node['history']) == MAX_HISTORY:
+        # A third historical four would use only nine X marks.  The
+        # transported three-carrier theorem in round_bound excludes it.
+        assert len(xx) == 9 and not holes(xx, o)
     q, child = dual.advance(node, xp)
     if child['mode'] == 'dual':
         child['blocks'] = node['blocks']+1
@@ -221,8 +227,9 @@ def advance(node, xp, family):
         child['hole'], child['root_x'] = node['hole'], node['root_x']
         validate_history(child)
     elif child['mode'] == 'counter':
-        assert len(child['o']) <= 11 and not holes(xx, frozenset(child['o']))
+        assert len(child['o']) <= MAX_ROUND-1 and not holes(xx, frozenset(child['o']))
     else:
         assert child['mode'] in ('handoff', 'OWIN', 'DRAW')
-    assert len(child['o']) <= 11
+    assert len(child['o']) <= MAX_ROUND-1
     return q, child
+

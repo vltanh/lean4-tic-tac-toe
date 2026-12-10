@@ -160,5 +160,7 @@ There is no SAT solver or saved search result in this gate.
 The `start` and `advance` interfaces have the same scope as the first
 geometric selector. They return actual O replies through the counter
 setup, then stop at `counter_sources_pending`. The two returned virtual
-states still require complete Maker–Breaker defenses. No empty-board
-outcome is claimed.
+states still require complete source defenses. The later
+[ordinary-source lift](opening_transversal_ordinary.md) proves that complete
+ordinary nonloss policies suffice; a permanent Maker–Breaker policy is
+one sufficient choice. No empty-board outcome is claimed.

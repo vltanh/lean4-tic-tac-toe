@@ -2,6 +2,9 @@
 
 X and O alternately mark one empty cell. The first to own five collinear cells wins. There are 109 winning lines, comprising 75 coordinate-axis lines, 30 diagonals in coordinate planes, and four body diagonals. **The perfect-play outcome from the empty board remains open.** The results below concern the ordinary game and, where indicated, the stronger defensive task in which only X can win.
 
+The [current proof frontier](CURRENT_FRONTIER.md) separates completed
+continuations, conditional reductions, and the remaining opening obligations.
+
 ## Logical reductions in the verifier
 
 A new [geometric forced-block argument](strategy_extensions/threat_closure_geometry.md)
@@ -126,6 +129,13 @@ blocks. Its 10,057-byte input has 158 allocations, certifying 779 static
 handoffs with local games of at most 17 cells. Every one of the 12,995
 ordered X6/X7 histories is checked. General fourth-move roots remain open.
 
+A [uniform endpoint reduction](strategy_extensions/global_quiet_double_predecessor.md)
+now routes all 119 roots X4=`{1,4,120,a}`, O3=`{33,62,91}` to eight
+fixed source families with 29,289 positions. Two forced blocks are the
+maximum before a quiet turn, and virtual O cannot win before that turn.
+This allows ordinary nonloss sources, with actual adoption or a real O win
+by O9. Those source policies are still missing; the reduction is conditional.
+
 A [quiet-setup exchange](strategy_extensions/threat_closure_quiet_setup.md)
 handles many earlier forced blocks without adding any response table.
 When X leaves the second setup corner free, O can interchange that corner
@@ -138,9 +148,18 @@ and x/y symmetry cover all 1,808 next-X positions; their 17,591-byte data
 contains 329 planar allocations, with local games of at most 18 cells.
 Projecting existing defenses into a plane and repairing only damaged
 components avoided any additional ordinary search round. The adapter's
-remaining obligations are explicit: 259,746 quiet early interceptions
+remaining obligations, after the nine-root result below, are explicit:
+259,737 quiet early interceptions
 and 762 delayed interceptions. These are open
 positions of this adapter, not evidence that X can force a win.
+
+Two [literal covers now close nine complete quiet fifth roots](strategy_extensions/opening_transversal_roots.md),
+including three body-diagonal transversals. The first cover's unreserved
+cells and x/y symmetry give eight roots; the second gives one. The input is
+only 1,723 bytes. Every one of their 1,035 X6 branches is checked: X6=124
+gets a permanent defense at O6, while every other reply enters the complete
+normal_six controller. All branches finish by O10. These roots are also
+integrated into the quiet-setup adapter.
 
 A different [uniform counter construction](strategy_extensions/opening_transversal_screened.md)
 applies to **all 273,787 quiet main fifth-move positions**, including the
@@ -151,9 +170,26 @@ then shows that at most two candidate endpoints are dangerous. Choosing
 the counter accordingly makes both virtual completions free of current
 fours and next-move double-fours. One exterior forced block can delay the
 setup only until O7. This replaces an opening-history search with small
-incidence checks, but **the virtual completions still need permanent
-Maker–Breaker defenses**. The first selector's explicit losing completion
+incidence checks, but **the virtual completions still need complete
+source defenses**. The first selector's explicit losing completion
 is retained as a regression; the stronger selector repairs it.
+
+A [new composition theorem](strategy_extensions/opening_transversal_ordinary.md)
+allows these sources to be ordinary nonloss strategies. Three historical
+four-rich carriers would require at least ten X marks: with nine they
+would form a triangle in the plane x=y, where only two O4-live carriers
+remain. Thus at most two forced blocks can delay the counter. Virtual O
+cannot win before O10, and the counter makes every virtual mark real
+before any potentially winning O10 reply is used. This removes the
+stronger Maker–Breaker requirement, but does not supply the missing policies.
+
+The [inner body-diagonal completion](strategy_extensions/threat_closure_inner_body.md)
+is now complete: a checked rank exchange maps its screened seven-X
+positions to the existing normal-companion theorem. A one-move exclusion
+argument replaces enumeration of 6,913,340 possible starting sets. Every
+legal next X move receives a permanent defense, and a delayed exterior
+block can be adopted without an extra move. The corresponding outer
+endpoint completions remain open.
 
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.
@@ -258,7 +294,7 @@ Across all 15,500 choices of the first move and reply, **eight rounds is the sha
 * **The entire normal six-move frontier now has a complete continuation.** For every nonwinning X7 set containing {1,120}, against O6={0,4,33,62,91,124}, O wins or establishes permanent defense by O10. The 167,548,993 roots are partitioned exactly by ownership of 31 and 93 and the unique current-four hole. The composition binds all 186,592 current-four roots to complete ordinary controllers; there are exactly 740 genuine X-win exclusions and no unresolved roots. This closes the stated late-position frontier, while earlier opening interceptions remain separate. [Full domain, ordinary controller, and replay](normal_six/README.md)
 * **A further corner-position continuation covers all 246,903 nonwinning X7 sets containing {19,24,100,120}.** Against O6={0,4,33,62,91,124}, every later legal X move leads to an O win or permanent defense by O10. Two narrow O8 sources each cover 234,134 nonwinning positions, and a third source covers all 113 positions with both inner cells owned. The default gate replays every local game and all 468,381 source entries with both Hall conditions and fresh matchings, then checks all 704 current-four bindings, six collision states, 36 later forced-block transitions, and 5,232 actual response calls. Only two genuine X wins are excluded from the X7 domain. The earlier both-corner fifth-move setup is completed by the following controller. [Exact domain, three complete sources, and full replay](corner_normal/README.md)
 * **All 117 both-corner fifth-move roots now have complete ordinary continuations.** From X5={0,1,120,124,t} and O4={4,33,62,91}, every later legal X move leads to an O win or permanent defense by O10. Checked coordinate maps reduce the roots to 113 canonical positions. The early interception source supplies 232,441 direct quiet O8 defenses; all 1,690 current-four parents bind to 55 complete later families, including 34 ninth-round blocks resolved by 17 complete O10 books with 1,819 responses. The full gate replays the normal-corner dependency, all 17,098 new original allocations, every direct matching, all 184,210 later bindings, and 44,283 actual response calls. No legal reply in the stated domain is excluded or unresolved. [Exact fifth-move roots, controller, and full replay](corner_prefix/README.md)
-* **The larger corner continuation covers all 7,160,125 nonwinning X7 sets containing {19,100,120}.** With O6={0,4,33,62,91,124}, O wins or establishes permanent defense by O12 against every later X choice. Two complete O8 sources each cover 6,672,754 positions; the both-inner source covers 6,441, and 393 literal guards handle the inner-cell collisions. Fresh replay checks all 78,251 original allocations and all 13,351,949 source positions with both Hall conditions and actual matchings. The ordinary composition binds all 22,420 current-four roots, including delayed counters; a five-line incidence census bounds their delay. Exactly 120 genuine X wins are excluded from the X7 domain. Reaching this family from earlier opening positions remains a separate task. [Exact domain, complete sources, and ordinary controller](alternate_corner_normal/README.md)
+* **The larger corner continuation covers all 7,160,125 nonwinning X7 sets containing {19,100,120}.** With O6={0,4,33,62,91,124}, O wins or establishes permanent defense by O10 against every later X choice. Two complete O8 sources each cover 6,672,754 positions; the both-inner source covers 6,441, and 393 literal guards handle the inner-cell collisions. Fresh replay checks all 78,251 original allocations and all 13,351,949 source positions with both Hall conditions and actual matchings. The ordinary composition binds all 22,420 current-four roots, including delayed counters. A checked symmetry transports the three-historical-four argument, replacing the 5,461,512-case delay census with 78 direction checks and improving the previous O12 bound to O10 without changing the source archive. Exactly 120 genuine X wins are excluded from the X7 domain. Reaching this family from earlier opening positions remains a separate task. [Exact domain, complete sources, and ordinary controller](alternate_corner_normal/README.md)
 * **O has a complete ordinary defense from a two-round position.** From X2 = {1,57}, O2 = {33,62}, with X to move, O wins or establishes a permanent full-board defense by round ten against every subsequent X choice. The composition checks all 121 third X moves and 14,399 X3/X4 histories, including every interception of the intended replies at 91, 4, and 31. Its default verifier replays all constituent certificates before checking the opening composition. This is a strategy from the specified prefix; the empty-board outcome remains open. [Two-round strategy and complete replay](two_round/README.md)
 * **A second complete ordinary defense starts from X2 = {1,121}, O2 = {31,62}.** Against every later legal X move, O wins or establishes a permanent full-board defense by round ten. The revised opening order covers all 121 third X moves and 14,399 third/fourth histories: 14,042 reach the normal family, 355 reach the early-124 defense, and two reach the opposite-corner guard. The normal branch composes the complete early-33, six-round, and early-91 continuations, covering all 260,130 relevant X6 sets. The default replay verifies all five constituent defenses and their exact ordinary move order. The empty-board outcome remains open. [Second two-round strategy, exact census, and full replay](two_round_121/README.md)
 * **O can force a permanent full-board defense from a three-round ordinary position.** X has played 1, 57, 67, and O has played 33, 62, 91. Against every subsequent X choice, O wins or establishes a five-slice defense by round seven. The strategy covers all 13,923 fourth- and fifth-move continuations, including early blocks at either end of O's body diagonal. Its independent verifier uses only Python. [Three-round strategy and certificate](THREE-ROUND.md) · [Earlier, smaller four-round examples](FOUR-ROUND.md)

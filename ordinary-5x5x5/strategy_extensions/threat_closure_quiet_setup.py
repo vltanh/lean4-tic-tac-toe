@@ -23,6 +23,7 @@ from forced_fifth_clean import strategy as clean
 from forced_fifth121 import strategy as row121
 from forced_fifth_neighbors import strategy as neighbors
 import threat_closure_early124_nonstar as early_nonstar
+import opening_transversal_roots as quiet_roots
 
 BOARD = frozenset(range(125))
 B = frozenset((1, 120))
@@ -105,7 +106,7 @@ class Family:
 
 
 def wrap(source, child):
-    if source == 'early124_nonstar':
+    if source in ('early124_nonstar', 'quiet_fifth_roots'):
         if child['kind'] in ('OWIN', 'DRAW'):
             return {'mode': child['kind'], 'x': child['x'], 'o': child['o']}
         return {'mode': 'delegated', 'source': source, 'state': child,
@@ -173,6 +174,9 @@ def after_six(x6):
             assert not current[0][1] & B
             reply, child = early_nonstar.start(x)
             return reply, wrap('early124_nonstar', child)
+        if x-{124} in quiet_roots.book().roots:
+            reply, child = quiet_roots.book().policy(x-{124})
+            return reply, wrap('quiet_fifth_roots', child)
         raise OpenBranch('early_124', x, O5)
     if not current or current[0][0] == 124:
         assert not fours(x, C)
@@ -221,6 +225,8 @@ def advance(node, xp, family=None):
             reply, source = clean.advance(source, xp, ff)
         elif node['source'] == 'early124_nonstar':
             reply, source = early_nonstar.advance(source, xp, family.early_nonstar)
+        elif node['source'] == 'quiet_fifth_roots':
+            reply, source = quiet_roots.advance(source, xp)
         else:
             name = node['source']
             assert name in ('forced_fifth121', 'forced_fifth_neighbors')
@@ -409,6 +415,20 @@ def verify():
         actual_replies += 3
         nonstar_bindings += 1
     assert nonstar_bindings == 16
+    quiet_bindings = 0
+    for x5 in quiet_roots.book().roots:
+        assert not x5 & {0, 124} and quiet_roots.max_live(x5, O4) <= 2
+        _, node = start(x5)
+        q, node = advance(node, 124, family)
+        assert q in (20, 100) and node['source'] == 'quiet_fifth_roots'
+        assert node['permanent_defense'] and node['state']['kind'] == 'permanent'
+        early_nonstar.check_policy(node['state'])
+        xp = min(BOARD-set(node['x'])-set(node['o']))
+        _, node = advance(node, xp, family)
+        assert node['mode'] == 'OWIN' or node['permanent_defense']
+        actual_replies += 2
+        quiet_bindings += 1
+    assert quiet_bindings == 9 and early_quiet-quiet_bindings == 259737
     for root, moves, label in (({1, 2, 3, 5, 120}, (124,), 'early_124'),
                                ({1, 32, 70, 95, 120}, (45, 124), 'delayed_124')):
         _, node = start(root)
@@ -424,7 +444,8 @@ def verify():
             'two_four_minimum_X_marks': two_four_minimum,
             'retimed_clean_sixth_roots': retimed,
             'retimed_early124_star_roots': row_retimed,
-            'remaining_early124_quiet_roots': early_quiet,
+            'closed_early124_quiet_roots': quiet_bindings,
+            'remaining_early124_quiet_roots': early_quiet-quiet_bindings,
             'closed_early124_nonstar_roots': nonstar_bindings,
             'remaining_early124_nonstar_roots': 0,
             'remaining_delayed_star_positions': 452,
@@ -436,7 +457,8 @@ def verify():
             'new_response_tables': 0,
             'prior_complete_sources': ['normal_six', 'forced_fifth_clean',
                                        'forced_fifth121', 'forced_fifth_neighbors',
-                                       'threat_closure_early124_nonstar'],
+                                       'threat_closure_early124_nonstar',
+                                       'opening_transversal_roots'],
             'full_source_gates_replayed': False,
             'corner_normal_transport_identities': 2,
             'empty_board_solution_claimed': False}

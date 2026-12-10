@@ -354,9 +354,11 @@ A separated-star argument bounds the dangerous endpoint choices by two.
 O can therefore choose the counter so both virtual endpoint assignments
 have no current X four and no next-move double-four. The actual counter
 is established by O7. No enumeration of the arbitrary three-mark set T
-is used in the argument. Complete Maker–Breaker defenses for the returned
-virtual states remain necessary; the checker explicitly stops at those
-source obligations and makes no empty-board claim.
+is used in the argument. The [ordinary-source lift](strategy_extensions/opening_transversal_ordinary.md)
+now proves that complete ordinary nonloss policies suffice for the returned
+virtual states: at most two exterior forced blocks occur, and every ghost
+mark becomes real before a virtual winning reply could be needed. Those
+source obligations remain explicit; the checker makes no empty-board claim.
 
 ## 5. Transporting a different unused diagonal
 

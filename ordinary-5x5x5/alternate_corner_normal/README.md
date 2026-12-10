@@ -10,7 +10,7 @@ O6 = {0,4,33,62,91,124}.
 
 Cells use `25*x + 5*y + z`. The raw domain has 7,160,245 positions; exactly
 120 already contain an X line. For all **7,160,125 nonwinning positions**, O
-can win or reach a permanent defensive certificate by **O12**. The statement
+can win or reach a permanent defensive certificate by **O10**. The statement
 does not provide the earlier opening that reaches this domain and does not
 settle the empty-board game. This is an executable finite proof in Python and
 C++20, not a Lean kernel theorem.
@@ -52,7 +52,7 @@ occupied sets as a source response. The other-inner interception produces
 393 distinct actual X8/O7 states; every one has a literal certificate in the
 archive. These are checked at their actual positions.
 
-## Why O12 is sufficient
+## Why O10 is sufficient
 
 After an outside block with both inner cells free, the two H8 sources give
 permanent defenses for both possible endpoint completions. The independent
@@ -62,17 +62,41 @@ reply in both virtual defenses. At a quiet move, O sets the counter and
 adopts its pending defensive response after X blocks it. Virtual O wins are
 never accepted as wins on the actual board.
 
-The adapter stores every historical outside four-line and its O hole. Each
-later line avoids earlier holes because it was live. A new hole cannot lie
-on an earlier line, whose five cells were already occupied. Thus the holes
-are private among the selected lines.
+The adapter retains every historical four-X carrier after blocking its
+remaining hole. Three distinct such carriers require at least ten X marks
+whenever X contains `{19,120}` and O contains `{4,33,62,91}`. The extra
+fixed X mark 100 and O marks 0/124 do not weaken this bound.
 
-A checked board automorphism sends the prohibited set `Q∪{93}` to the
-prohibited set in `delayed_counter/five_blocks.cpp`. A fresh census of all
-**5,461,512** five-line sets proves that five such historical fours require
-at least twelve X marks. Including the initial block, a fifth block at X11
-is therefore impossible. There can be at most three additional common
-blocks; the final counter, if needed, finishes at O12.
+To prove it, first use the equivalent anchor pair `{1,120}`. Three
+four-element subsets on distinct board lines have union of size at least
+nine, since distinct lines meet at most once. Equality requires three
+distinct pairwise intersections, giving a coplanar triangle. If at most
+nine X marks include both anchors, the triangle's plane contains them.
+The cross product of two winning-line directions has coordinates of
+magnitude at most two. Its dot product with the anchor difference
+`(4,4,-1)` vanishes, forcing its normal to be proportional to `(1,-1,0)`.
+Thus the plane is `x=y`. Only two complete O4-live carriers remain there,
+so a triangle is impossible.
+
+The board automorphism
+
+```
+g(x,y,z) = (x,4-z,4-y)
+```
+
+preserves O4 and sends `{1,120}` to `{19,120}`. It therefore transports
+the bound to this package. The finite geometric check uses only the
+**78 pairs of winning-line directions** and the two surviving carriers;
+the earlier census of 5,461,512 five-line sets is no longer required.
+
+In the delayed-counter route, the forced O7 block is already the first
+historical line. At most one further common block can occur, at X8/O8.
+A new four at X9 would give three historical four-lines with only nine
+X marks. Hence X9 is quiet: O9 sets the counter, and after the forced X10
+endpoint move O10 plays the held permanent-defense reply. An endpoint
+interception or refusal finishes sooner. Virtual O wins remain ignored
+throughout the Maker–Breaker simulations; only actual O lines terminate
+the ordinary game.
 
 ## Full verification
 
@@ -86,7 +110,7 @@ The default gate regenerates the geometry and exact winning exclusions,
 replays every original local game in **78,251 support rows**, and checks
 **13,351,949 source positions** using both exact Hall tests and fresh
 crossing-line matchings. It also checks all 393 literal leaves, all source
-bindings and retimings, the five-block census, and the actual reply adapter.
+bindings and retimings, the three-carrier geometry, and the actual reply adapter.
 No discovery library or saved matching is used.
 
 The archive contains original masks and little-endian uint32 colex coverage.
@@ -98,9 +122,24 @@ compact integer arrays rather than Python tuples of millions of integers.
 The checker bounds its address space to approximately 512 MiB and restores
 the caller's resource limit and exact-game solver afterward.
 
-`--composition-only` omits the complete source coverage replays and reports
-an explicitly partial result. Only the default full gate establishes the
-complete copied package.
+The source archive and all three source domains are unchanged from the
+complete source proof at commit
+`e25b0c8815c5104158e27031ea9671ff8bbd3f1f`. The strengthened round bound can
+be checked separately, without reading the nine archive parts:
+
+```sh
+python3 -B ordinary-5x5x5/alternate_corner_normal/verify.py --bound-only
+```
+
+This small gate verifies the automorphism, all 78 direction pairs, a literal
+two-block history, all 109 next X9 choices in that fixture, and the final
+counter's actual move order. It checks the small code-file hashes and binds
+the unchanged archive to the prior complete proof by its SHA256. It reports
+the full source theorem as an explicit dependency, not as a fresh replay.
+
+`--composition-only` additionally checks the source domains and actual
+adapter using the archive, but omits the full source coverage replays. The
+default gate freshly replays the complete package, including those sources.
 
 ## Actual interface
 
@@ -119,3 +158,4 @@ the permanent certificate; `OWIN` is an actual O line. For an earlier
 controller that has already played the forced O7 block,
 `blocked_start(x7, hole, family)` adopts that exact post-block position
 without adding a move. It also handles both-inner and inner-hole cases.
+

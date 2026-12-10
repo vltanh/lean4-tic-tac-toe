@@ -102,13 +102,23 @@ The adapter delegates these roots to that source, checking equality of
 the actual occupied sets at each move. Together with the 2,622 retimed
 roots above, all 2,638 stated six-X roots have complete continuations.
 
+### Nine quiet early interceptions have an immediate permanent defense
+
+The [two-cover theorem](opening_transversal_roots.md) supplies nine complete
+quiet fifth roots. All nine start with the same O5=0. If X6=124, the
+adapter uses the theorem's permanent O6 cover directly; its other X6 moves
+already follow the normal route above. The roots are derived from the
+covers' unused cells and x/y symmetry, without an additional response book.
+These nine states reduce the unresolved quiet early-interception count
+from 259,746 to **259,737**.
+
 ## Exact remaining domains
 
 These are open obligations of this adapter, not failed game positions.
 
 | Pending actual O turn | Exact unresolved domain | Positions |
 |---|---|---:|
-|O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots|259,746|
+|O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots, excluding the nine complete roots|259,737|
 |O7 after O6=h and X7=124|h is 20, 24, 100 or 104; X7=F_h+{q,124}, q ranges over 113 cells|452|
 |O7 after O6=h and X7=124|L is one of 62 C-live lines avoiding B, h lies on L; X7=B+(L−{h})+{124}|310|
 
@@ -150,7 +160,7 @@ python3 -B ordinary-5x5x5/strategy_extensions/threat_closure_quiet_setup.py
 
 The gate regenerates all 109 lines, proves the incidence and forced-reply
 bounds, binds all 2,622 retimed source positions and sixteen early nonstar
-roots, reconstructs all 762 delayed
+roots plus nine quiet early interceptions, reconstructs all 762 delayed
 residual states, and checks both corner-normal transport identities. Actual
 adapter fixtures exercise the quiet counter, its actual O win, a delayed
 corner-star block, a delayed nonstar block, and the late124 interception in
@@ -159,7 +169,7 @@ their O7 permanent handoff and a later actual reply. Three embedded literal cert
 checked; a selected clean-source entry is also checked at its actual state.
 
 The complete normal_six, forced_fifth_clean, forced_fifth121,
-forced_fifth_neighbors, and early nonstar theorems are explicit prior dependencies. This small
+forced_fifth_neighbors, early nonstar, and nine quiet-root theorems are explicit prior dependencies. This small
 gate does not rerun their full archives or count them as newly proved data.
 
 `start(x5)` plays O5=0. `advance(node,xp,family)` returns each actual O move
@@ -168,5 +178,6 @@ an already played O move. A pending unresolved turn raises `OpenBranch`,
 whose `.state` records the exact X/O position and whether 124 was intercepted
 early or late; no reply or handoff is fabricated. The report explicitly
 sets `complete_opening_strategy` and `empty_board_solution_claimed` to false.
-The early nonstar delegate marks its O7 state with `permanent_defense=True`
-and continues to supply actual component replies through the same interface.
+The early nonstar delegate marks its O7 state with `permanent_defense=True`;
+the nine quiet-root delegate does so already at O6. Both continue to supply
+actual component replies through the same interface.

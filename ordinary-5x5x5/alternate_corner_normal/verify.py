@@ -9,15 +9,13 @@ import hashlib
 import json
 from math import comb
 from pathlib import Path
-import subprocess
 import sys
-import tempfile
 from time import monotonic
 
 HERE = Path(__file__).resolve().parent
 CASE = HERE.parent
 sys.path.insert(0, str(CASE))
-from alternate_corner_normal import strategy as s, sources
+from alternate_corner_normal import strategy as s, sources, round_bound
 from alternate_corner_normal.domains import winning_extras, four_domain, double_four_minimum
 from alternate_corner_normal.sources import bounded_runtime
 from three_round import verify as v
@@ -26,31 +24,11 @@ from three_round import verify as v
 def snapshot():
     result = s.source_hashes()
     for name in ('three_round/verify.py', 'three_round/lift_response.py', 'four_round/verify.py',
-                 'delayed_counter/response.py', 'delayed_counter/five_blocks.cpp',
+                 'delayed_counter/response.py',
                  'corner_normal/tables.py', 'bulk_verify/verify.py', 'bulk_verify/check.cpp',
                  'matching_reduction/hall_components.hpp'):
         result[name] = hashlib.sha256((CASE/name).read_bytes()).hexdigest()
     return result
-
-
-def five_block_bound(compiler='c++'):
-    rank = (1, 0, 2, 4, 3)
-    f = tuple(25*rank[p//25]+5*rank[p//5 % 5]+4-rank[p % 5] for p in range(125))
-    assert set(f) == s.BOARD
-    assert {s.image(line, f) for line in s.LINES} == set(s.LINES)
-    assert s.image(s.PROHIBITED, f) == s.Q | {120}
-    source = CASE/'delayed_counter/five_blocks.cpp'
-    before = hashlib.sha256(source.read_bytes()).hexdigest()
-    with tempfile.TemporaryDirectory(prefix='larger-corner-five-block-') as temporary:
-        executable = Path(temporary)/'check'
-        subprocess.run([compiler, '-O3', '-std=c++20', str(source), '-o', str(executable)], check=True)
-        result = subprocess.run([str(executable)], check=True, text=True, capture_output=True)
-    assert '5461512 five-line sets' in result.stdout and 'five private holes = 12' in result.stdout
-    assert hashlib.sha256(source.read_bytes()).hexdigest() == before
-    print(result.stdout.strip(), flush=True)
-    return {'prohibited_actual': sorted(s.PROHIBITED), 'prohibited_compiled': sorted(s.Q | {120}),
-            'five_line_sets': 5461512, 'minimum_x_marks': 12, 'source_sha256': before,
-            'maximum_additional_common_blocks': 3, 'maximum_round': 12}
 
 
 def geometry():
@@ -126,7 +104,7 @@ def replay(*, compiler="c++", composition_only=False, report_path=None):
     source_report = sources.verify_sources(compiler=compiler, replay=not composition_only)
     with bounded_runtime():
         fours, collisions, report = geometry()
-        bound = five_block_bound(compiler)
+        bound = round_bound.verify()
         family = s.Family()
         assert set(family.literal) == collisions
         calls, modes = 0, Counter()
@@ -137,7 +115,7 @@ def replay(*, compiler="c++", composition_only=False, report_path=None):
             q, child = s.advance(node, xp, family)
             xx, oo = s.cells(child['x']), s.cells(child['o'])
             assert type(q) is int and q in s.BOARD-x-o-{xp}
-            assert xx == x | {xp} and oo == o | {q} and len(xx) == len(oo) <= 12
+            assert xx == x | {xp} and oo == o | {q} and len(xx) == len(oo) <= s.MAX_ROUND
             assert not xx & oo and not s.won(xx)
             if child['mode'] == 'handoff':
                 v.check_cert(set(xx), set(oo), child['certificate'])
@@ -209,11 +187,11 @@ def replay(*, compiler="c++", composition_only=False, report_path=None):
         assert before == snapshot()
         result = {'complete': not composition_only, 'complete_composition': True,
                   'source_coverage_replayed': not composition_only, 'sources': source_report,
-                  'source_and_code_hashes': before, 'geometry': report, 'five_block_bound': bound,
+                  'source_and_code_hashes': before, 'geometry': report, 'three_carrier_bound': bound,
                   'both_inner_actual_starts': 6441, 'single_inner_actual_parents': single_roots,
                   'inner_hole_actual_parents': endpoint_roots, 'sampled_dual_roots': sampled,
                   'sampled_common_blocks': forced, 'actual_response_calls': calls,
-                  'actual_response_modes': dict(modes), 'maximum_round': 12,
+                  'actual_response_modes': dict(modes), 'maximum_round': s.MAX_ROUND,
                   'earlier_prefix_claim': False, 'seconds': round(monotonic()-started, 3)}
         if report_path is not None:
             Path(report_path).write_text(json.dumps(result, indent=2)+'\n')
@@ -221,14 +199,25 @@ def replay(*, compiler="c++", composition_only=False, report_path=None):
         if composition_only:
             print('PARTIAL composition check; the full source coverage was not replayed.', flush=True)
         else:
-            print('VERIFIED all7160125 stated normal positions byO12 with fresh full source replay.', flush=True)
+            print('VERIFIED all 7160125 stated normal positions by O10 with fresh full source replay.', flush=True)
         return result
 
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--compiler', default='c++')
-    parser.add_argument('--composition-only', action='store_true')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--composition-only', action='store_true')
+    modes.add_argument('--bound-only', action='store_true',
+                       help='Check the O10 strengthening using the prior complete source proof; read no shards.')
     parser.add_argument('--report', type=Path)
     args = parser.parse_args()
-    replay(compiler=args.compiler, composition_only=args.composition_only, report_path=args.report)
+    if args.bound_only:
+        result = round_bound.verify()
+        if args.report is not None:
+            args.report.write_text(json.dumps(result, indent=2)+'\n')
+        print(json.dumps(result, indent=2))
+        print('VERIFIED the O10 bound using the unchanged prior source theorem; source coverage was not replayed.')
+    else:
+        replay(compiler=args.compiler, composition_only=args.composition_only, report_path=args.report)
+

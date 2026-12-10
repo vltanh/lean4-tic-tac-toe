@@ -25,7 +25,7 @@ FRAMES = {
 }
 PART_BYTES = 2 << 20
 PARTS = tuple('data.part'+str(i).zfill(2) for i in range(1, 10))
-FILES = {'README.md', 'domains.py', 'strategy.py', 'sources.py', 'verify.py'} | set(PARTS)
+FILES = {'README.md', 'domains.py', 'strategy.py', 'sources.py', 'verify.py', 'round_bound.py'} | set(PARTS)
 MEMBERS = {'literal.json'} | {name+suffix for name in FRAMES for suffix in ('.json', '.coverage')}
 
 
@@ -48,7 +48,7 @@ def checked_files():
                          'literal_collisions', 'sources', 'members', 'archive', 'files'}
     assert data['format'] == FORMAT and data['base_x'] == sorted(d.B) and data['base_o'] == sorted(d.C)
     assert data['raw_positions'] == 7160245 and data['winning_exclusions'] == 120
-    assert data['nonwinning_positions'] == 7160125 and data['maximum_round'] == 12
+    assert data['nonwinning_positions'] == 7160125 and data['maximum_round'] == 10
     assert data['literal_collisions'] == 393 and set(data['sources']) == set(FRAMES)
     assert set(data['files']) == FILES and set(data['members']) == MEMBERS
     assert set(data['archive']) == {'bytes', 'sha256', 'parts'}
@@ -183,3 +183,4 @@ def verify_sources(*, compiler='c++', replay=True):
             'both_inner_h7': 6441, 'literal_collisions': 393,
             'fresh_table_hall_and_matchings': 13351949 if replay else 0,
             'original_supports': 78251, 'source_coverage_replayed': replay}
+
