@@ -11,9 +11,11 @@ import all TicTacToe.«3D».Misere.Three.KernelSearch
 import all TicTacToe.«3D».Misere.Three.Certificate
 import all TicTacToe.«3D».Misere.Three.Endgame
 import all TicTacToe.«3D».Misere.Three.EndgameCache
+import all TicTacToe.«3D».Misere.Three.FastReplay
 import all TicTacToe.«3D».Misere.Three.GroupedReplay
 import all TicTacToe.«3D».Misere.Three.LocalReplay
 import all TicTacToe.«3D».Misere.Three.Matching
+import all TicTacToe.«3D».Misere.Three.MaskTransform
 import all TicTacToe.«3D».Misere.Three.Packed
 import all TicTacToe.«3D».Misere.Three.PackedDependencies
 import all TicTacToe.«3D».Misere.Three.Replay
