@@ -8,8 +8,13 @@ import all Palomar.Planar.Solution
 import all TicTacToe
 import all TicTacToe.«3D».Misere.Three.CubicMisere
 import all TicTacToe.«3D».Misere.Three.KernelSearch
+import all TicTacToe.«3D».Misere.Three.Certificate
+import all TicTacToe.«3D».Misere.Three.Endgame
+import all TicTacToe.«3D».Misere.Three.EndgameCache
+import all TicTacToe.«3D».Misere.Three.Packed
 import all TicTacToe.«3D».Misere.Three.Replay
 import all TicTacToe.«3D».Misere.Three.Reserve
+import all TicTacToe.«3D».Misere.Three.Restricted
 import all TicTacToe.«2D».Misere.Three.Planar
 import all TicTacToe.«2D».Misere.Three.Planar.L0Part0
 import all TicTacToe.«2D».Misere.Three.Planar.L1Part0
