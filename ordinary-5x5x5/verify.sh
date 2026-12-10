@@ -59,6 +59,8 @@ python3 -B corner_normal/verify.py
 python3 -B corner_prefix/verify.py
 # The larger corner family includes its complete sources and ordinary controller.
 python3 -B alternate_corner_normal/verify.py
+# Regenerates the distinct fixed-X24 geometry and fully replays its own sources.
+python3 -B initial0_normal/verify.py
 python3 -B strategy_extensions/global_quiet_double_complete.py
 # The extensions bind to the complete source theorems replayed above.
 python3 -B strategy_extensions/verify.py

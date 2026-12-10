@@ -17,6 +17,7 @@ O4=`{4,33,62,91}`.
 | All sixteen nonstar fours created by early X6=124 after O5=0 | A forced O6 block and one planar source reply give a permanent defense at O7, for all 1,808 next-X positions. See the [early-interception proof](strategy_extensions/threat_closure_early124_nonstar.md). |
 | Screened inner body-diagonal source | With X7 containing `{1,31,120}` and O7=`{0,4,33,62,91,93,124}`, every legal next X move receives a permanent defense. Delayed forced blocks can be adopted without another move. See the [companion transport](strategy_extensions/threat_closure_inner_body.md). |
 | Larger normal corner family | All 7,160,125 nonwinning X7 positions containing `{19,100,120}`, against O6=`{0,4,33,62,91,124}`, close by O10. The [geometric strengthening](alternate_corner_normal/README.md) replaces a 5,461,512-case delay check with 78 direction checks, using unchanged source certificates. |
+| Distinct fixed-X24 normal family | All 7,160,125 nonwinning X7 positions containing `{19,24,120}`, against the same O6, close by O10. Its [independent sources and controller](initial0_normal/README.md) regenerate this domain directly; no symmetry with the fixed-X100 family is assumed. The earlier initially-owned-0 prefix remains separate. |
 
 The repository also retains its earlier complete normal, companion,
 corner, double-interception and fixed-prefix families. Their starting
