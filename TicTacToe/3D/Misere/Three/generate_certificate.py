@@ -14,6 +14,7 @@ GROUPS_PER_MODULE = 8
 ROWS_PER_BLOCK = 8
 NUMERAL_MODULE = 'TicTacToe.«3D».Misere.Three.PackedNumeral'
 REPLAY_PREFIX = 'TicTacToe.«3D».Misere.Three.'
+DEPENDENCY_TABLE_MODULE = REPLAY_PREFIX + 'DependencyTable'
 
 
 class Bits:
@@ -198,12 +199,17 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
         prepared.append((group, needed, width, blocks))
     imports = sorted({groups[group].layer for group in dependencies})
     covered = layer.width >= 11
+    use_tree = bool(dependencies) and layer.width >= 12
     prefix = next((group.index for group, needed, _, _ in prepared if needed), 0)
     lines = [f'namespace {output.name}']
     if dependencies:
-        lines.append(f'def moduleGroups{prefix} : Array ProvedGroup := #[')
-        lines.append(',\n'.join(f'  ⟨group{group}, valid{group}⟩' for group in dependencies))
-        lines += [']', f'def moduleGroupAt{prefix} (i : Nat) : Option ProvedGroup := moduleGroups{prefix}[i]?']
+        entries = ',\n'.join(f'  ⟨group{group}, valid{group}⟩' for group in dependencies)
+        if use_tree:
+            lines += [f'def moduleGroupAt{prefix} : Nat → Option ProvedGroup := dependencyTable%[',
+                entries + ']']
+        else:
+            lines += [f'def moduleGroups{prefix} : Array ProvedGroup := #[', entries, ']',
+                f'def moduleGroupAt{prefix} (i : Nat) : Option ProvedGroup := moduleGroups{prefix}[i]?']
     group_bits = max(1, (len(dependencies) - 1).bit_length())
     for group, needed, width, blocks in prepared:
         index = group.index
@@ -230,6 +236,8 @@ def emit_layer(output, graph, layer, groups, by_position, offset):
     header = ['module']
     if any('packedNat%' in line for line in lines):
         header.append(f'meta import {NUMERAL_MODULE}')
+    if use_tree:
+        header += [f'meta import {DEPENDENCY_TABLE_MODULE}', f'public import {DEPENDENCY_TABLE_MODULE}']
     header.append('public import ' + REPLAY_PREFIX + ('CoveredReplay' if covered else 'PackedDependencies'))
     header += [f'public import {output.name}.{name}' for name in imports]
     header += ['@[expose] public section', 'open CubicMisere.Replay',
