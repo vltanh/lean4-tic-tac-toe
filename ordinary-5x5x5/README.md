@@ -10,8 +10,9 @@ continuations, conditional reductions, and the remaining opening obligations.
 The [endpoint controller](strategy_extensions/endpoint20_prefix.md) now closes
 `{1,4,20,120}` and `{1,4,100,120}` against O3=`{33,62,91}` by O9.
 This completes the two earlier third roots `{1,20,120}` and `{1,100,120}`.
-The [cumulative selector](strategy_extensions/endpoint20_prefix_reuse.md)
-therefore covers **35,083 fifth roots, 38,943 fourth roots, and six third roots**.
+The endpoint addition and the [complete initial0 prefix](initial0_prefix/README.md)
+are both retained in the [combined selector](strategy_extensions/opening_prefix_union.md):
+**41,821 fifth roots, 45,126 fourth roots, and eighteen third roots**.
 The new [generic reset lemma](FiveCube/SeparatedCarriers.md) is compiled in
 Lean: after one forced block, every surviving line has at most two X marks.
 The concrete source policies remain separately replayed Python proofs.
@@ -23,7 +24,8 @@ reduce 228 complete fifth roots to **one 6,441-position source**. Its
 282 literal allocations occupy **14,536 bytes**; all source positions,
 including two complete later response books, pass fresh replay. That square-source
 [opening selector](strategy_extensions/initial0_square_reuse.md) supplied
-35,083 fifth and 38,941 fourth roots before the two endpoint additions above.
+35,083 fifth and 38,941 fourth roots before the two endpoint additions above. These roots remain included
+in the newer [combined opening union](strategy_extensions/opening_prefix_union.md).
 
 Three small logical tools make the local certificates simpler:
 [independent residual slice symmetries](strategy_extensions/residual_slice_transport.md),
@@ -32,8 +34,10 @@ and an exact [theta-graph crossing criterion](strategy_extensions/square_crossin
 The latter reduces the remaining crossing assignment to three paths between
 two junctions. A separate [two-diagonal argument](strategy_extensions/initial0_outer_six_forks.md)
 classifies and closes all six quiet forks of the broader outer source.
-That broader source is still needed to close all 6,783 quiet initial0 fifth
-roots; earlier openings and the empty-board outcome remain unresolved.
+The [broader source and complete earlier controller](initial0_prefix/README.md)
+now close all 6,783 quiet initial0 fifth roots through O10. Their full gate
+replays every new source and all 780,045 actual setup histories. Earlier
+openings and the empty-board outcome remain unresolved.
 
 A new [geometric forced-block argument](strategy_extensions/threat_closure_geometry.md)
 replaces the delayed-counter verifier's **5,461,512 five-line checks** with
@@ -211,24 +215,33 @@ opponent choice. The standalone JavaScript check regenerates the geometry
 and every predecessor; it uses the published source theorems and does not
 claim a new full archive replay.
 
-The [combined exact source composition](strategy_extensions/outer_pair_prefix_reuse.md)
-now covers **34,867 main fifth-move roots and 35,236 fourth-move roots
-with O4=4, through O10**. It includes the seven complete row/outer roots,
-all four initially-owned-0 corner roots, and the new [228-root outer-pair
-controller](initial0_outer_pair/README.md). The latter adds 214 fifth roots;
-its full gate checks all 6,441 new source positions and 2,962,860 actual
-X6/X7 histories. The fixed-O4 counter classifies 4,122,612 legal X5
-histories: 4,043,644 actual O5 wins and 78,968 complete-source entries.
-A separate virtual-predecessor adoption proves 32 more delayed continuations
-through O9. Its 708-state logical residual is distinct from the unchanged
-Python adapter's 740-state residual.
+The [combined exact source composition](strategy_extensions/opening_prefix_union.md)
+now covers **41,821 main fifth-move roots and 42,525 fourth-move roots
+with O4=4, through O10**. The new [initially-owned-0 prefix](initial0_prefix/README.md)
+closes all 6,783 quiet roots containing `{0,1,120}`, with 124 free. Its
+full default gate checks all 780,045 setup histories and freshly replays
+every new source and later response. That source has 246,371 direct H7
+defenses and 531 exact deferred parents, all complete through O9. The
+published normal, corner, and small-source theorems are explicit premises.
 
-The [combined O3 symmetry extension](strategy_extensions/outer_pair_prefix_reuse.md)
-adds 3,267 further fourth-move roots, for **38,503 complete X4 continuations
-through O10**. Its census checks all 4,504,851 physical fifth histories and
-all 476 children of four complete third-move roots. Native JavaScript and
-independent Python counts and exact sets agree. Forward and inverse maps
-preserve the occupied sets, ordinary turn, and round bound.
+The cumulative selector adds 6,738 fifth roots. All main roots containing
+an additional cell in `{0,20,37,57,100,124}` are now complete. The earlier
+[228-root outer-pair theorem](initial0_outer_pair/README.md), corner roots,
+and row/outer sources remain included.
+
+The [O3 symmetry extension](strategy_extensions/opening_prefix_union.md)
+adds 2,599 further fourth roots. The two completed O4=0 endpoint roots
+bring the total to **45,126 complete X4 continuations**.
+It checks all **5,279,742** physical fifth histories: 5,147,152 actual O5
+wins and 132,590 exact source entries. All **2,142 children of eighteen
+complete third roots** are checked; twelve thirds are new. Native
+JavaScript and independent Python counts and exact sets agree. Forward
+and inverse maps preserve both occupied sets, the ordinary turn and the
+O10 bound. The empty-board game remains open.
+
+A separate virtual-predecessor adoption proves 32 more delayed
+continuations through O9. Its 708-state logical residual is distinct from
+the unchanged Python adapter's 740-state residual.
 
 The [startup proof](initial0_startup_small/README.md) closes the
 entire fifth root `{0,1,24,104,120}` **through O8**. Play O5=124 and then
@@ -384,7 +397,7 @@ Across all 15,500 choices of the first move and reply, **eight rounds is the sha
 * **All 117 both-corner fifth-move roots now have complete ordinary continuations.** From X5={0,1,120,124,t} and O4={4,33,62,91}, every later legal X move leads to an O win or permanent defense by O10. Checked coordinate maps reduce the roots to 113 canonical positions. The early interception source supplies 232,441 direct quiet O8 defenses; all 1,690 current-four parents bind to 55 complete later families, including 34 ninth-round blocks resolved by 17 complete O10 books with 1,819 responses. The full gate replays the normal-corner dependency, all 17,098 new original allocations, every direct matching, all 184,210 later bindings, and 44,283 actual response calls. No legal reply in the stated domain is excluded or unresolved. [Exact fifth-move roots, controller, and full replay](corner_prefix/README.md)
 * **The larger corner continuation covers all 7,160,125 nonwinning X7 sets containing {19,100,120}.** With O6={0,4,33,62,91,124}, O wins or establishes permanent defense by O10 against every later X choice. Two complete O8 sources each cover 6,672,754 positions; the both-inner source covers 6,441, and 393 literal guards handle the inner-cell collisions. Fresh replay checks all 78,251 original allocations and all 13,351,949 source positions with both Hall conditions and actual matchings. The ordinary composition binds all 22,420 current-four roots, including delayed counters. A checked symmetry transports the three-historical-four argument, replacing the 5,461,512-case delay census with 78 direction checks and improving the previous O12 bound to O10 without changing the source archive. Exactly 120 genuine X wins are excluded from the X7 domain. Its initially-owned-124 predecessor is completed by the following controller. [Exact domain, complete sources, and ordinary controller](alternate_corner_normal/README.md)
 * **All 6,783 quiet fifth-move roots with X owning 124 and cell 0 free now have complete continuations.** From X5 containing {1,120,124}, with O4={4,33,62,91} and O5 not yet played, every later legal X move reaches an actual O win or permanent defense by O10. Checked coordinate maps select a free outer pair; all interceptions and all four startup exceptions are covered. The full default gate freshly replays both complete dependencies, 9,064 new original allocations and 259,979 actual source matchings, all 24 deferred parents, 780,045 physical setup histories, and 59,379 actual composition calls. The three winning auxiliary entries are proved unreachable from the guarded prefix. [Exact initial domain, full source package, and replay](alternate_corner_prefix/README.md)
-* **The distinct fixed-X24 continuation covers all 7,160,125 nonwinning X7 sets containing {19,24,120}.** Against O6={0,4,33,62,91,124}, every later X choice leads to an actual O win or permanent defense by O10. The geometry is regenerated directly, with exactly 120 genuine X-win exclusions. Its full gate independently checks 89,786 original allocations and all 13,351,949 source positions, including fresh Hall tests and matchings, then 22,420 current-four bindings, 82,940 one-inner retimings, 393 literal collisions, and the geometric 78-direction delay bound. This supplies the canonical normal core for the initially-owned-0 branch; its earlier prefix remains a separate obligation. [Exact canonical domain, complete sources, and full replay](initial0_normal/README.md)
+* **The distinct fixed-X24 continuation covers all 7,160,125 nonwinning X7 sets containing {19,24,120}.** Against O6={0,4,33,62,91,124}, every later X choice leads to an actual O win or permanent defense by O10. The geometry is regenerated directly, with exactly 120 genuine X-win exclusions. Its full gate independently checks 89,786 original allocations and all 13,351,949 source positions, including fresh Hall tests and matchings, then 22,420 current-four bindings, 82,940 one-inner retimings, 393 literal collisions, and the geometric 78-direction delay bound. This supplies the canonical normal core for the now-complete [initially-owned-0 prefix](initial0_prefix/README.md). [Exact canonical domain, complete sources, and full replay](initial0_normal/README.md)
 * **O has a complete ordinary defense from a two-round position.** From X2 = {1,57}, O2 = {33,62}, with X to move, O wins or establishes a permanent full-board defense by round ten against every subsequent X choice. The composition checks all 121 third X moves and 14,399 X3/X4 histories, including every interception of the intended replies at 91, 4, and 31. Its default verifier replays all constituent certificates before checking the opening composition. This is a strategy from the specified prefix; the empty-board outcome remains open. [Two-round strategy and complete replay](two_round/README.md)
 * **A second complete ordinary defense starts from X2 = {1,121}, O2 = {31,62}.** Against every later legal X move, O wins or establishes a permanent full-board defense by round ten. The revised opening order covers all 121 third X moves and 14,399 third/fourth histories: 14,042 reach the normal family, 355 reach the early-124 defense, and two reach the opposite-corner guard. The normal branch composes the complete early-33, six-round, and early-91 continuations, covering all 260,130 relevant X6 sets. The default replay verifies all five constituent defenses and their exact ordinary move order. The empty-board outcome remains open. [Second two-round strategy, exact census, and full replay](two_round_121/README.md)
 * **O can force a permanent full-board defense from a three-round ordinary position.** X has played 1, 57, 67, and O has played 33, 62, 91. Against every subsequent X choice, O wins or establishes a five-slice defense by round seven. The strategy covers all 13,923 fourth- and fifth-move continuations, including early blocks at either end of O's body diagonal. Its independent verifier uses only Python. [Three-round strategy and certificate](THREE-ROUND.md) · [Earlier, smaller four-round examples](FOUR-ROUND.md)

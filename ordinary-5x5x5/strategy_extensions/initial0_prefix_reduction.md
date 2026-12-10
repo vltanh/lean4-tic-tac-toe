@@ -1,8 +1,11 @@
 # The initially-owned-zero prefix reduces to one outer source
 
-**This is a conditional reduction. The required outer source has not been
-proved.** It does not add complete fifth roots to the published source union
-and does not solve the empty-board game.
+**The source premise is now supplied by the separately verified
+[complete initial0 package](../initial0_prefix/README.md).** The reduction
+below retains its explicit source callback and original conditional
+interface. References to the missing source describe that interface's
+obligation; the complete package discharges it for the stated domain.
+The empty-board game remains open.
 
 One precisely specified source would complete all **6,783 quiet main
 fifth-move positions** with X owning 0 and 124 still free. The existing

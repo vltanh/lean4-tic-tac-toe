@@ -1,4 +1,11 @@
-# Research checkpoint: execution interrupted
+# Research checkpoint and reconstruction
+
+**Current reconstruction:** the [initially-owned-0 package](initial0_prefix/README.md)
+has now passed a fresh full source and ordinary-prefix replay. All 6,783
+stated fifth roots are complete through O10. The [new cumulative census](strategy_extensions/initial0_prefix_reuse.md)
+checks 41,821 fifth roots, 45,124 fourth roots, and sixteen third roots.
+The interrupted-run details below are historical and are not proof premises
+for this reconstructed package. The empty-board outcome remains open.
 
 **The ordinary 5 x 5 x 5 empty-board game remains open. No complete first-move class is claimed.** This note preserves the state of unpublished work after the execution workspace went offline. It is not an additional proof package and does not change the completed results in [CURRENT_FRONTIER.md](CURRENT_FRONTIER.md).
 
@@ -175,9 +182,30 @@ fifth roots and 38,503 fourth roots. Native and independent Python gates
 agree on all 4,504,851 fifth histories and exact sets. The nearest 216
 remaining fourth roots each lack only X5=0.
 
-The larger initially-owned-0 source is being reconstructed separately;
-its incomplete positive discovery snapshots are preserved on the
-`research/ordinary-five-cube-checkpoints` recovery branch. Those snapshots
-are not completed strategies and do not change the proof counts. No lost
-archive is claimed to have been recovered. The empty-board outcome and
-complete first-move classes remain open.
+The partial positive discovery snapshots are preserved on the separate
+`research/ordinary-five-cube-checkpoints` branch. They remain explicitly
+partial records, superseded for the stated theorem by the complete new
+package below. No lost archive is claimed to have been recovered.
+
+## Complete initially-owned-zero reconstruction
+
+The [new eight-file package](initial0_prefix/README.md) has a freshly checked
+564,608-byte archive and a strict hash-bound manifest. Its main source
+contains 246,371 direct H7 positions from 8,651 original allocations,
+plus 531 deferred parents: eleven literal books and 520 bindings to nine
+shared tables. The three genuine X wins are explicit source exclusions;
+every actual prefix caller avoids them.
+
+The standalone complete-source gate replayed all local games, 246,371
+fresh main-position matchings, all 55,944 shared positions, 58,941 actual
+X8 replies and 872 actual X9 replies, through O9. The separate default
+public gate replays the new source again with Hall/fresh-matching agreement,
+all 780,045 setup histories, every forced-block adoption, and the physical
+controller. Published normal/corner/small sources remain explicit pinned
+premises. The complete earlier bound is O10.
+
+The [cumulative opening gate](strategy_extensions/initial0_prefix_reuse.md)
+and independent Python census agree on 41,821 fifth roots, 45,124 fourth
+roots, all 5,279,508 fifth histories, and sixteen thirds with 1,904 actual
+children. All previously complete roots are retained. The empty-board
+outcome and complete first-move classes remain open.

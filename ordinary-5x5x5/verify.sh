@@ -88,8 +88,13 @@ node --max-old-space-size=256 strategy_extensions/outer_pair_prefix_reuse.cjs
 node --max-old-space-size=256 strategy_extensions/initial0_residual_reuse.cjs
 # Complete square source and physical prefix passed in the extension gate above.
 node --max-old-space-size=256 strategy_extensions/initial0_square_reuse.cjs
+# Complete initially-owned-zero source, actual prefixes and cumulative selector.
+python3 -B initial0_prefix/verify.py
+node --max-old-space-size=256 strategy_extensions/initial0_prefix_reuse.cjs
 # The endpoint controller freshly replays both restricted counter sources.
 node --max-old-space-size=256 strategy_extensions/endpoint20_prefix_reuse.cjs
+# Join the independently completed endpoint and initial0 branches.
+node --max-old-space-size=256 strategy_extensions/opening_prefix_union.cjs
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py
