@@ -25,6 +25,22 @@ early-block roots remain outside this theorem. Together with the separate
 early-four roots are now complete; 25 still need full continuations.
 [Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
 
+A [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
+reuses the normal source after one or two early blocks. Its regular counter
+route in 20 noncorner roots reaches an O win or permanent defense by O10,
+using only 862 second-four incidence checks and no new large response table.
+Interceptions of the reserved setup cells remain explicit open branches;
+this conditional route does not close any of those 20 roots in full.
+
+The [double-interception forced-four family](strategy_extensions/opening_transport_double.md)
+is complete: every one of its 56 roots has a permanent defense immediately
+after O7. Line incidence reduces 246,905 possible extra-mark sets to 14
+threatened lines. Symmetry and common free cells then reduce the proof to
+six uniform covers and four hole-specific covers. The 8,143-byte certificate
+contains only literal targets; all local games, line coverage, 56 actual
+handoffs, and 6,216 next-move responses are checked independently. The
+246,849 quiet roots of that family remain separate.
+
 A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
 now handles several reserved counters while the same virtual defensive reply
 is pending. Applied to the completed universal normal family, 64 symmetry

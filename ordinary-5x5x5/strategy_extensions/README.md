@@ -11,6 +11,8 @@ conditional results below supplies the missing unrestricted opening strategy.
 | --- | --- | --- |
 | [Geometric forced-block bounds](threat_closure_geometry.md) | Replaces a 5,461,512-subset bound with plane geometry; improves the delayed-counter, six-round and second two-round handoffs to O10; gives two quiet setup turns after all 32 main early blocks | A defense from every opening |
 | [Complete corner-hole resets](threat_closure_corners.md) | All six main early fours blocked at `{0,20,24,100,104,124}` have a complete ordinary continuation through O8, using one shared controller | Closure of the remaining 26 main early-block roots |
+| [Forced-reply replay](threat_closure_replay.md) | Reuses the complete normal source after one or two earlier forced blocks; the stated route in 20 noncorner reset roots closes by O10 without a new response table | Interceptions of the reserved setup cells 0, 124, or 31; none of the 20 full roots is newly closed by this conditional route |
+| [Double-interception forced fours](opening_transport_double.md) | All 56 forced-four roots with `X7` containing `{1,4,93,120}` and `O6={0,31,33,62,91,124}` have permanent defense immediately after O7; ten literal component covers suffice | The 246,849 quiet roots of that family or their earlier opening reachability |
 | [Several simultaneous counters](opening_transport.md) | A general composition theorem with pending virtual replies; 64 incidence bindings give a conditional 1,760-root family through O8 using the complete universal normal source | A proof that an opening controller forces those roots |
 | [Ten-cell defense](planar_buffer.md) | Eight carriers protected by seven triples and a four-cell target; 36 second-move cases, 24 later leaves, and 336 cube images | A full-board cover |
 | [Shared protected pairs](global_response_ports.md) | Defensive components may overlap on protected pairs, even in cyclic arrangements; explicit planar and cubic compounds follow | A policy reaching a complete cover from every opening |
@@ -98,6 +100,13 @@ derived Hall inequalities. The simultaneous-counter applications check
 their bindings to previously completed source theorems, not those sources'
 large coverage replays. The symbolic transfer experiment has a separate
 reproduction command and is not part of this gate.
+
+The forced-reply replay checks 20 reset geometries and 862 possible second
+fours, then exercises actual component replies and move exchanges using
+independently checked fixtures. Its universal conclusion uses the existing
+normal-family theorem as a dependency. The double-interception package
+instead contains ten literal component covers and proves its entire stated
+56-root domain directly; it needs no source archive or discovery program.
 
 The new prefix check uses 16 symbolic routing patterns instead of 13,923
 ordered histories, and line-incidence bounds instead of enumerating the

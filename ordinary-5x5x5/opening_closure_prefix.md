@@ -275,6 +275,12 @@ All six corner-hole roots, with the forced block at
 The two earlier standalone proofs at holes
 [124](strategy_extensions/threat_closure_h124.md) and
 [0](strategy_extensions/threat_closure_h0.md) are retained.
+The separately completed [block at 121](forced_fifth121/README.md) brings
+the total to seven of these 32 roots. A
+[forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
+also handles the regular counter route in 20 noncorner roots through O10,
+without a new response table. Interceptions of its reserved setup cells
+remain unresolved, so this does not close those 20 roots in full.
 The prefix reduction alone does not give permanent defenses for the other
 output families.
 
