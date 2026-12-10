@@ -27,6 +27,7 @@ python3 -B center_five/verify.py
 python3 -B center_fork102/verify.py
 python3 -B critical_five/verify.py
 python3 -B forced_fifth121/verify.py
+python3 -B forced_fifth_neighbors/verify.py
 python3 -B swapped_four/verify.py
 compile matching_reduction/test_hall_components
 "$work/test_hall_components"
