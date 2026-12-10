@@ -29,8 +29,11 @@ the new blocks at [11 and 51](strategy_extensions/threat_closure_h11.md),
 [21 and 101](strategy_extensions/opening_reset_interceptions_h21.md),
 [45 and 105](strategy_extensions/opening_reset_interceptions_h45.md), and
 [48 and 108](strategy_extensions/opening_reset_interceptions_h48.md),
-**twenty-two of the 32** main early-four roots are now complete; ten still need
-full continuations. This count concerns one branch of one opening class.
+and the [complete twenty-root interception book](forced_fifth_clean/README.md),
+**all 32 main early-four roots now have complete ordinary continuations by
+O10**. The twenty-root book covers the remaining ten roots and independently
+replays ten overlapping roots. This closes the forced-fifth-move branch of
+one opening class; earlier quiet interceptions remain separate obligations.
 [Complete corner-hole family](strategy_extensions/threat_closure_corners.md)
 
 The new roots at 6 and 26 close by **O10**. A move-order identity merges
@@ -57,8 +60,9 @@ A [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 reuses the normal source after one or two early blocks. Its regular counter
 route in 20 noncorner roots reaches an O win or permanent defense by O10,
 using only 862 second-four incidence checks and no new large response table.
-Interceptions of the reserved setup cells remain explicit open branches;
-this conditional route does not close any of those 20 roots in full.
+That smaller argument leaves interceptions of the reserved setup cells as
+separate premises. The [twenty-root book](forced_fifth_clean/README.md) now
+supplies complete continuations for all of them, including every later X move.
 
 The [complete double-interception theorem](strategy_extensions/global_quiet_double_complete.md)
 now covers **all 246,905 positions** with X7 containing `{1,4,93,120}`
@@ -206,6 +210,7 @@ Across all 15,500 choices of the first move and reply, **eight rounds is the sha
 * **A further 30,240 forced-four positions have complete ordinary continuations.** Write A={1,120} and C={0,4,33,62,91,124}. Choose a line L avoiding A, C, 31 and 93, a hole h in L, and a free p distinct from h; after the forced block the root is X7=A union (L minus {h}) union {p}, O7=C union {h}. The 29,700 roots with both counter endpoints free finish by O10; the 540 roots owning one endpoint finish by O8. The 87,059-byte archive supplies all companion and collision certificates. Fresh replay checks 29,700 actual matchings, 270 literal collisions and all 1,104 possible further forced blocks; the completed universal normal theorem is an explicit dependency. [Exact nonstar domain, controller, and replay](nonstar_companions/README.md)
 * **The neighboring forced fifth replies at 122 and 123 are also complete through O9.** From X5={1,120,121,123,124} or {1,120,121,122,124}, respectively, with O4={4,33,62,91}, the forced block has an ordinary continuation against every later legal X move. The two five-frame controllers cover 493,580 auxiliary positions: 493,568 direct O8 defenses and twelve complete ninth-round books with 1,308 replies. Fresh local-game and matching replay, all 25,990 prefix routes, and an independent controller audit passed. The proof represents 2,884,890 ordered X6/X7/X8 histories and closes two more initial-four roots. [Exact roots, shared controller, and complete replay](forced_fifth_neighbors/README.md)
 * **All three interior face-diagonal blocks now have complete continuations.** For h in {30,60,90}, take X5={0,1,30,60,90,120} minus {h}, with O4={4,33,62,91}. The forced reply O5=h leads to permanent defense by O8 for h=60 or 90 and by O9 for h=30. Fresh replay checks all 740,370 auxiliary entries: 740,366 direct handoffs and four complete ninth-round books with 436 replies. It also verifies all 38,985 prefix histories, representing 4,327,335 X6/X7/X8 histories, and 451 actual terminal calls. There are no exclusions or unresolved entries. [Exact roots, controller, and full replay](forced_fifth_face/README.md)
+* **All twenty noncorner clean forced-fifth roots are complete through O10.** After the unique fifth-move block, a shared priority controller handles both quiet setup turns and every interception. Fresh replay checks all 253,080 auxiliary parents: 253,036 direct O8 defenses and 44 complete O9 books with 4,796 actual responses. All 259,900 ordered X6/X7 histories bind to these books or the complete clean post-O7 source. There are no exclusions or unresolved entries. Together with the six corner-hole roots and the six completed neighboring and face roots, this closes all 32 main forced-fifth cases. The default gate replays the complete clean source, its universal source, and every new actual matching. [Exact twenty roots, controller, and full replay](forced_fifth_clean/README.md)
 * **A critical five-round branch is closed through round seven.** From X = {31,34,52,120,124}, O = {0,4,33,62,91}, the book covers all 115 next X moves: 78 immediate handoffs and 37 complete seventh-move response books. [Critical branch](critical_five/README.md)
 * **The swapped fourth-move branch is closed through round nine.** After X has played {1,4,57,91} and O has played {0,33,62}, O4=31 handles every one of the 117 next X moves. An ordinary counterthreat reaches the critical book in the main case; a complete exceptional book covers all 12,995 sixth/seventh X-move combinations. Five distinct late positions require a ninth-round response. [Complete branch and independent replay](swapped_four/README.md)
 * **A complete endpoint continuation covers 260,130 six-X positions through round eight.** With X's fixed marks {1,4,57} and O5 = {0,33,62,91,124}, every three additional X marks admit a permanent ordinary defense. The earlier core and four-threat certificates cover 253,460 positions with cell 31 free; nine complete new tables close the other 6,670 positions. Their independent replay checks 7,160,118 nonwinning entries and all 753,710 corresponding X6/X7 histories. The earlier occupations of 0 and 124 are covered by the complete endpoint composition above. [Original endpoint core](endpoint_eight/README.md) · [Early occupation of 31 and complete replay](endpoint_inner/README.md)

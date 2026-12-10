@@ -4,6 +4,9 @@ The input is 37 slice allocations and seven literal disjoint-component
 defenses. No supplied matching, coverage table, optimizer, or search catalog
 is read. The full 113-cell source domain is reconstructed independently.
 """
+if not __debug__:
+    raise RuntimeError('Run the independent checker with assertions enabled.')
+
 from collections import Counter
 from functools import cache
 from pathlib import Path

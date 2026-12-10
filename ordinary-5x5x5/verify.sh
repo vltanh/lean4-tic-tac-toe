@@ -49,6 +49,8 @@ python3 -B three_or94/verify.py
 python3 -B nonstar_companions/verify.py
 # The universal source has already passed above; replay the remaining composition.
 python3 -B clean_forced_companions/verify.py --composition-only
+# The complete clean source has passed above; replay all twenty earlier roots.
+python3 -B forced_fifth_clean/verify.py --composition-only
 # All source theorems have passed above; check their complete normal-O6 dispatch.
 python3 -B normal_six/verify.py
 python3 -B strategy_extensions/global_quiet_double_complete.py

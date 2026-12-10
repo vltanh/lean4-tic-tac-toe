@@ -284,13 +284,16 @@ Together with the completed blocks at
 [21 and 101](strategy_extensions/opening_reset_interceptions_h21.md),
 [45 and 105](strategy_extensions/opening_reset_interceptions_h45.md), and
 [48 and 108](strategy_extensions/opening_reset_interceptions_h48.md),
-twenty-two of these 32 roots have complete ordinary continuations. A
+and the [complete twenty-root interception book](forced_fifth_clean/README.md),
+all 32 roots have complete ordinary continuations by O10. The new book
+covers the remaining ten roots and independently replays ten overlapping
+roots, with every later X choice included. A
 [forced-reply replay argument](strategy_extensions/threat_closure_replay.md)
 also handles the regular counter route in 20 noncorner roots through O10,
-without a new response table. Complete two-corner controllers now
-supply all reserved-cell interceptions for ten of these roots. Earlier corner
-interceptions still need defenses in the other ten compatible roots;
-the regular route alone does not close them in full.
+without a new response table. The smaller two-corner controllers supply
+all reserved-cell interceptions for ten of those roots; the complete
+twenty-root book supplies them for all twenty. The regular-route argument
+alone retains these interception premises.
 The prefix reduction alone does not give permanent defenses for the other
 output families.
 
