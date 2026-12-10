@@ -27,50 +27,58 @@ In **Maker–Breaker** play, Maker tries to complete a line and Breaker tries to
 
 ### Ordinary
 
-The classical three-square is a draw. Galvin gives a defense on the four-square, and Cain, Raymond, and Källersjö give pairing defenses from side four onward. [Golomb and Hales, §3](https://library.slmath.org/books/Book42/files/golomb.pdf#page=5) · [Galvin](https://academicweb.nd.edu/~dgalvin1/pdf/tictactoe.pdf) · [Cain et al., §§2.5–3](https://arxiv.org/html/2509.21494v1#S2.SS5)
+**Prior work.** The classical three-square is a draw. Galvin gives a defense on the four-square, and Cain, Raymond, and Källersjö give pairing defenses from side four onward. [Golomb and Hales, §3](https://library.slmath.org/books/Book42/files/golomb.pdf#page=5) · [Galvin](https://academicweb.nd.edu/~dgalvin1/pdf/tictactoe.pdf) · [Cain et al., §§2.5–3](https://arxiv.org/html/2509.21494v1#S2.SS5)
 
-At $n=1$ the first player wins on their first turn. At $n=2$ the first player wins on their second turn. Lean formalizes the draw after every opening for $n\ge3$. [Ordinary square entry](Palomar/Planar/Ordinary/comparator.json)
+**Our contribution.** Lean formalizes ordinary square play for the full range $n\ge3$ and proves that every opening draws under optimal play. [Ordinary square entry](Palomar/Planar/Ordinary/comparator.json)
+
+At $n=1$ the first player wins on their first turn. At $n=2$ the first player wins on their second turn.
 
 ### Misère
 
-Gardner gives the center strategy on the three-square, Cohen analyzes optimal play, and Levine computes the opening values. David Friedman reports the four-square draw. For larger squares, Cain et al. give the line-covering pairings for ordinary play. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Cohen](https://doi.org/10.2307/2688661) · [Levine, §5](https://erich-friedman.github.io/research/levine.pdf#page=32) · [Friedman](https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5)
+**Prior work.** Gardner gives the center strategy on the three-square, Cohen analyzes optimal play, and Levine computes the opening values. David Friedman reports the four-square draw. For larger squares, Cain et al. give line-covering pairings for ordinary play. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Cohen](https://doi.org/10.2307/2688661) · [Levine, §5](https://erich-friedman.github.io/research/levine.pdf#page=32) · [Friedman](https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5)
 
-| Side length | Outcome | Proof |
-| --- | --- | --- |
-| $n=1$ | Second-player win. | The opening mark completes a line. |
-| $n=2$ | Second-player win. | The first player completes a line on their second turn. |
-| $n=3$ | The center draws. Every other opening loses. | Lean formalizes the full opening classification. [Misère square entry](Palomar/Planar/Misere/comparator.json) |
-| $n\ge4$ | Draw from the empty board. | Lean formalizes the four-square draw with a corner strategy and derives the larger draws from known pairings. [Misère square entry](Palomar/Planar/Misere/comparator.json) |
+**Our contribution.** Lean verifies every opening at $n=3$ and formalizes the four-square draw with a certified corner strategy. For $n\ge5$, a pairing theorem turns the known line-covering pairings into nonlosing strategies for both players under misère rules. [Misère square entry](Palomar/Planar/Misere/comparator.json) · [Pairing theorem](TicTacToe/Common/LargerBoards.lean)
+
+| Side length | Outcome |
+| --- | --- |
+| $n=1$ | The first player loses on their first turn. |
+| $n=2$ | The first player loses on their second turn. |
+| $n=3$ | The center draws. Every other opening loses. |
+| $n\ge4$ | Draw from the empty board. |
 
 ## Cubes (3D)
 
 ### Ordinary
 
-Golomb and Hales describe how the first player wins by taking the center at side three and how the second player wins by taking it after any other opening. Patashnik solves Qubic, and Allis et al. independently verify its value. Cain, Raymond, and Källersjö prove the seven-cube draw and leave sides five and six open. Line-covering pairings were known from side eight onward. [Golomb and Hales, §3](https://library.slmath.org/books/Book42/files/golomb.pdf#page=6) · [§9(i)](https://library.slmath.org/books/Book42/files/golomb.pdf#page=15) · [Patashnik](https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/patashnik.pdf) · [Allis et al.](https://doi.org/10.1016/0004-3702(94)90004-3) · [Cain et al., Corollary 4.2](https://arxiv.org/html/2509.21494v1#S4) · [Open cases in Cain et al.](https://arxiv.org/html/2509.21494v1#S6.SS2) · [Larger pairings](https://arxiv.org/html/2509.21494v1#S2.SS5)
+**Prior work.** Golomb and Hales describe how the first player wins by taking the center at side three and how the second player wins by taking it after any other opening. Patashnik solves Qubic, and Allis et al. independently verify its value. Cain, Raymond, and Källersjö prove the seven-cube draw and leave sides five and six open. Line-covering pairings were known from side eight onward. [Golomb and Hales, §3](https://library.slmath.org/books/Book42/files/golomb.pdf#page=6) · [§9(i)](https://library.slmath.org/books/Book42/files/golomb.pdf#page=15) · [Patashnik](https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/patashnik.pdf) · [Allis et al.](https://doi.org/10.1016/0004-3702(94)90004-3) · [Cain et al., Corollary 4.2](https://arxiv.org/html/2509.21494v1#S4) · [Open cases in Cain et al.](https://arxiv.org/html/2509.21494v1#S6.SS2) · [Larger pairings](https://arxiv.org/html/2509.21494v1#S2.SS5)
 
-| Side length | Outcome | Proof |
-| --- | --- | --- |
-| $n=1$ | First-player win. | The opening mark completes a line. |
-| $n=2$ | First-player win. | The first player completes a line on their second turn. |
-| $n=3$ | The center wins. Every other opening loses. | Lean formalizes the full opening classification. [Ordinary three-cube entry](Palomar/Cubic/Ordinary/Three/comparator.json) |
-| $n=4$ | First-player win. | Lean verifies a corner strategy from the Qubic certificate. [Ordinary four-cube entry](Palomar/Cubic/Ordinary/Four/comparator.json) |
-| $n=5$ | Open. | |
-| $n=6$ | Every opening draws. | **New game outcome.** Lean checks a drawing defense in both move orders. [Ordinary six-cube entry](Palomar/Cubic/Ordinary/Six/comparator.json) · [Manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf) |
-| $n\ge7$ | Every opening draws. | Lean formalizes the known draws with reserve matchings at side seven and line-covering pairings at larger sides. [Ordinary cubes of side at least seven](Palomar/Cubic/Ordinary/AtLeastSeven/comparator.json) |
+**Our contribution.** The new game outcome is the ordinary six-cube draw after every opening. Lean checks an opening book that gives a defense in both move orders. For the known cases, Lean verifies every opening on the three-cube, a winning corner strategy in Qubic, and the draws at all sides from seven onward. [Six-cube manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf) · [Ordinary cube entries](Palomar/Cubic/Ordinary)
+
+| Side length | Outcome |
+| --- | --- |
+| $n=1$ | The first player wins on their first turn. |
+| $n=2$ | The first player wins on their second turn. |
+| $n=3$ | The center wins. Every other opening loses. |
+| $n=4$ | First-player win. |
+| $n=5$ | Open. |
+| $n=6$ | Every opening draws. |
+| $n\ge7$ | Every opening draws. |
 
 ### Misère
 
-Golomb and Hales prove the center win at side three and first-player nonloss on odd boards. They record full line-free colorings from side four. Gardner reports that only the center wins at side three and claims a winning continuation must follow central reflection. Cain et al. record line-covering pairings for ordinary play from side eight onward. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Table 1](https://library.slmath.org/books/Book42/files/golomb.pdf#page=11) · [Gardner, p. 99](https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5)
+**Prior work.** Golomb and Hales prove the center win at side three and first-player nonloss on odd boards. They record full line-free colorings from side four. Gardner reports that only the center wins at side three and claims a winning continuation must follow central reflection. Cain et al. record line-covering pairings for ordinary play from side eight onward. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Table 1](https://library.slmath.org/books/Book42/files/golomb.pdf#page=11) · [Gardner, p. 99](https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5)
 
-| Side length | Outcome or guarantee | Proof |
-| --- | --- | --- |
-| $n=1$ | Second-player win. | The opening mark completes a line. |
-| $n=2$ | Second-player win. | The first player completes a line on their second turn. |
-| $n=3$ | The center wins for the first player. Every other opening loses according to the C++ replays. | Lean formalizes the center win. Its uniqueness theorem assumes the minimax values checked in C++. [Three-cube results](TicTacToe/3D/Misere/Three/README.md) |
-| $4\le n\le7$ | The first player can avoid losing on odd sides, and the second player can avoid losing on even sides. The game values remain unresolved here. | Lean formalizes the odd-side guarantee and extends the reflection argument to the second player on even sides. [Reflection theorems](TicTacToe/Common/Misere.lean) |
-| $n\ge8$ | Draw from the empty board. | Lean derives the misère draws from known line-covering pairings. [Misère cube entry](Palomar/Cubic/Misere/comparator.json) |
+**Our contribution.** On the three-cube, Lean verifies a winning non-antipodal reply after a center opening, refuting Gardner's claim about continuations. The antipodal coloring theorem strengthens the known existence result by giving a full line-free coloring with opposite colors on each antipodal pair for every cube of side at least four. Such a coloring gives a cooperative draw that follows central reflection. [Winning reply](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Antipodal colorings](TicTacToe/Common/DrawColoring.lean)
 
-**New results.** On the three-cube, Lean verifies a winning non-antipodal reply after a center opening, refuting Gardner's continuation claim. Lean proves that every cube of side at least four has a full line-free coloring that puts opposite colors on each antipodal pair. The stronger coloring result gives a cooperative draw that follows central reflection. [Winning reply](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Antipodal colorings](TicTacToe/Common/DrawColoring.lean)
+Lean formalizes the center win and the odd-side reflection guarantee, extends the reflection argument to the second player on even sides, and derives the draws at $n\ge8$ from known line-covering pairings. For the three-cube opening classification, Lean's uniqueness theorem assumes minimax values checked by independent C++ replays. [Three-cube results](TicTacToe/3D/Misere/Three/README.md) · [Misère cube entry](Palomar/Cubic/Misere/comparator.json)
+
+| Side length | Outcome or guarantee |
+| --- | --- |
+| $n=1$ | The first player loses on their first turn. |
+| $n=2$ | The first player loses on their second turn. |
+| $n=3$ | The center wins for the first player. Every other opening loses according to the C++ replays. |
+| $4\le n\le7$ | The first player can avoid losing on odd sides, and the second player can avoid losing on even sides. The game values remain unresolved here. |
+| $n\ge8$ | Draw from the empty board. |
 
 ## Proof outline
 
