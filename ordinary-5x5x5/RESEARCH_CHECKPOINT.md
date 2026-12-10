@@ -1,0 +1,105 @@
+# Research checkpoint: execution interrupted
+
+**The ordinary 5 x 5 x 5 empty-board game remains open. No complete first-move class is claimed.** This note preserves the state of unpublished work after the execution workspace went offline. It is not an additional proof package and does not change the completed results in [CURRENT_FRONTIER.md](CURRENT_FRONTIER.md).
+
+The latest completed code publication before this note is commit `79c270b46fa1bb288e20dc4cacfe6fffefbcafb7`. It adds the verified outer/startup reuse: 13,094 quiet early interceptions and 22 additional delayed interceptions, all through O8. The public quiet-setup residual remains **246,643 quiet early and 740 delayed positions**. Unpublished improvements below have not been integrated into that public count.
+
+## 1. Initial-X0 prefix: source complete, packaged replay unconfirmed
+
+The intended prefix domain is all 6,783 quiet physical X5 sets containing `{0,1,120}`, with cell 124 free, O4=`{4,33,62,91}`, and O5 not yet played. The intended ordinary bound is O10.
+
+The independent mixed-source gate completed successfully in **113.0914801050094 seconds** before the outage. Its exact canonical source is:
+
+- X7 contains `{19,24,120,124}`.
+- O6 is `{0,4,33,62,91,100}`.
+- 246,801 direct H7 certificates, using 6,780 original allocation rows.
+- 101 remaining parents bind to complete H8 response families.
+- Three genuine X-winning auxiliary entries are separately identified.
+- No unbound source entry remains.
+
+The five complete H8 reserves use forced O7 holes 16, 17, 48, 94, and 96. Their full source domains contain 111, 111, 6,216, 111, and 6,216 positions respectively: **12,765 positions** in total. The mixed gate freshly checked local games, Hall conditions, position matchings, and all **11,211 actual H8 responses** of the 101 deferred parents.
+
+The local combined release is `exploration/initial0_small/outer.release.json`; it binds the parent and all five helper JSON/coverage pairs. The independent replay is `exploration/initial0_outer_verify.py`, with log `exploration/initial0_outer_verified.log`. An initial run stopped on a missing geometry helper after its local-game phase; that helper was repaired, the domains were preflighted, and the entire gate was rerun successfully. The successful gate's native checker SHA256 is:
+
+```text
+28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d
+```
+
+The prepared public package is `ordinary-5x5x5/initial0_prefix/`. Its eight files include a 451,957-byte archive and **8,394 original allocations**, including the separate complete 6,441-position startup source. These files were frozen before the default full public source/dependency/composition replay began.
+
+**That public replay is unconfirmed.** The execution transport disconnected while session 89251 was active. Do not claim or publish the full prefix as verified until the complete report and its file hashes have been inspected, or the full gate has been rerun.
+
+Restored-workspace artifacts:
+
+- `ordinary-5x5x5/components/initial0_prefix_gate_snapshot.json`
+- `ordinary-5x5x5/components/initial0_prefix_public_replay.log`
+- `ordinary-5x5x5/components/initial0_prefix_public_report.json`
+- `ordinary-5x5x5/components/release_initial0_prefix.py`
+
+The release script rejects a missing/incomplete report or changed hashes. The default full command is:
+
+```sh
+python3 -B ordinary-5x5x5/initial0_prefix/verify.py
+```
+
+The final package archive/snapshot digests were saved locally but were not returned before the outage. They must be read from the restored workspace; no digest is inferred here.
+
+## 2. Row-blocking route: exact reduction, sources in progress
+
+After actual O5=`{0,4,33,62,91}`, the row-blocking route handles X6 containing `{1,120,124}` by selecting the first free cell among 121 and 122. The third row cell 123 is unnecessary on the guarded quiet and delayed domains. Geometry and independent timing audits passed.
+
+The current public residual splits as follows:
+
+| Route | Quiet early roots still pending publicly | Delayed roots still pending publicly |
+|---|---:|---:|
+| O6=121 | 240,426 | 728 |
+| O6=122 | 6,217 | 12 |
+
+These are a partition of the public residual, not completed-source claims.
+
+### Fallback O6=122
+
+Canonical source: X7 contains `{1,120,121,124}`; O6=`{0,4,33,62,91,122}`. It has 246,905 raw entries, no X-win exclusions, and 48 current-four parents.
+
+All **48 post-block H8 reserves, totaling 5,328 positions**, passed a fresh independent local-game/Hall/matching gate. All 32 delayed q122 roots also passed **3,552 actual response calls**; these include the 12 publicly pending delayed roots. The report is `adversarial/row124_q122_post_verified.json`, with replay time 16.001 seconds. This result is not yet integrated into the published controller.
+
+The quiet H7 table is unfinished. Last observed JSON metadata showed 239,651 entries in `adversarial/row124_sources/` and 239,792 in `adversarial/row124_q122_peer/`. These overlap and must not be added. Check JSON/coverage consistency after restoring execution, then rebuild the union from original allocation rows. Both isolated quiet UNKNOWN samples have independently checked repairs in `adversarial/row124_sources/q122.hard.json`.
+
+Resume the two disjoint search partitions from the repository root:
+
+```sh
+python3 -B -u adversarial/row124_source.py q122 fill --parity 0 --seconds 180 --seed 124132
+
+ROW124_DEST="$PWD/adversarial/row124_q122_peer" \
+python3 -B -u adversarial/row124_source.py q122 fill --parity 1 --seconds 180 --seed 224132
+```
+
+After both quiet partitions close, stop writers, run canonical `q122 merge`, and use `adversarial/build_row124_q122.py`. The draft public package is `ordinary-5x5x5/row124_q122/`; its manifest remains pending. Its prepared full gate includes all 727,833 next-X histories from the 6,441 raw quiet early roots, all deferred responses, and the 32 delayed roots. The draft domain/timing adapter passed an independent audit.
+
+### Primary O6=121
+
+Canonical source: X7 contains `{1,120,124}`; O6=`{0,4,33,62,91,121}`. Its raw domain has 7,160,245 entries, ten genuine X wins, and 4,780 current-four parents.
+
+All **54 quiet immediate-fork positions** have complete defenses: 51 direct checked H7 certificates and three complete H8 books with 333 freshly verified positions. These are stored under `exploration/row124_primary/forks.json` and `exploration/row124_primary/fork_books/`.
+
+Main quiet discovery remains incomplete. The last observed root log exceeded 4,002,967 covered entries; the last confirmed immutable root snapshot at handoff was `positive_snapshot08.json`, with 3,822,779 entries. Inspect later snapshots before resuming. The independent odd-index peer's last visible log reached 3,946,775 entries after 122/122 positive queries; its final immutable snapshot could not be confirmed. These are overlapping discovery counts, not a source proof.
+
+Work locations and ownership:
+
+- Root even-index discovery: `exploration/row124_primary.py`, `exploration/row124_primary_queue.py`, data in `exploration/row124_primary/`.
+- Independent odd-index peer: `winning_attack/row121_peer/run.py` and `queue.py`. If `positive_snapshot01.json` is absent, rerun stage 1; it rebuilds from saved original rows, not an incoming bitmap.
+- The 340 primary forced-postblock frames: `ordinary-5x5x5/components/row124_postblock/`. These contain 281,940 H8 positions. The last checkpoint had 186,773 candidate-covered entries and 31 complete small frames; the complete source replay is still pending.
+
+The two main workers exchange only original allocations and independently reconstruct their own coverage. Discovery workers use a 240 MiB soft RSS bound and a 512 MiB hard address-space bound. UNKNOWN remains an unproved obligation.
+
+## 3. Restart order and publication boundary
+
+1. Restore execution and inspect the frozen initial0 package report/snapshot first. If the full gate did not finish successfully, rerun it before release.
+2. Finish and independently replay the q122 source and its actual adapter. Integrate its exact new early/delayed domains only after the complete gate passes.
+3. Continue the q121 quiet partitions and forced-postblock families; bind every remaining parent to a complete response strategy before claiming the full row route.
+4. Inspect the current remote branch and PR before publishing. Another contributor has also updated this branch; preserve any intervening changes.
+5. Rebuild checkpoint unions from original allocation rows. Do not treat cached discovery bitmaps or partial query success as proof.
+
+The paths in this note refer to unpublished restored-workspace artifacts, which are not supplied by this documentation commit. They are not reproducible public proof inputs yet. The published complete results remain those in CURRENT_FRONTIER.md.
+
+No new Lean formalization or full Lean build is claimed. The empty-board outcome and earlier opening side branches remain unresolved.
