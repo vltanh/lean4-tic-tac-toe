@@ -17,6 +17,19 @@ these replies and their cell supports with the transverse lines remains
 an open obligation; the note includes an explicit example showing why
 independent slice safety is insufficient. No opening count changes.
 
+## Hand proofs for global coordination
+
+The following proofs use no game-tree archive or numerical output as a
+premise. They add structural results, but no completed cube opening.
+
+| Result | Exact scope |
+| --- | --- |
+| [Global Hall deficit and forcing fans](global_hall_deficit.md) | A common-core reply lowers the maximum matching deficit; forced star blocks have an explicit decrement. A winning forcing fan can retain deficit one throughout its attack, so nonincrease alone does not prove a draw. |
+| [All-plane counterexample](global_plane_obstruction.md) | A legal balanced position has disjoint pairs for every active line, no individual forcing fan, and a separate defense in every affine plane. One X move nevertheless activates two independent ordinary-game wins. Thus these local conditions do not imply a global reply. |
+| [Reserve and forest repair](reserve_forest_repair.md) | Mate replies always preserve the three-cell reserve invariant. Critical trees admit an explicit repair under a boundary inequality; cycle-count and cactus-credit criteria give further completion cases. Preservation along a full cube strategy is not proved. |
+| [Cyclic reserve counterexample](reserve_mobius_obstruction.md) | A legal position with O at the center satisfies the three-cell reserve condition with no pairs and critical free-cell degree two, yet X wins. A ten-vertex Möbius ladder supplies an explicit ordinary-game proof; the reserve condition alone is not a winning invariant. |
+| [Sharp forcing-attack threshold](six_mark_forcing.md) | For every grid {0,...,n−1}^d with n≥5 and d≥2, at most 2n−4 nonwinning X preclaims cannot launch a pure immediate-threat win; 2n−3 can. The six-mark cube corollary does not defend unrestricted attacks. A separate counting bound limits a direct disjoint planar handoff. |
+
 The concurrent [clean post-block theorem](../clean_forced_companions/README.md)
 now covers every endpoint case and later forced block in its 151,872-position
 domain. The X31 erasure and block-exchange packages below are smaller logical

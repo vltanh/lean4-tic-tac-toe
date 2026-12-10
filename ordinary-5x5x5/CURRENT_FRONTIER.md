@@ -92,6 +92,32 @@ still requires a strategy coordinating local and transverse replies and
 their use of shared cells. It adds no completed opening and does not solve
 the empty-board game.
 
+Five further notes isolate the global coordination issue by hand:
+
+- The [Hall deficit argument](strategy_extensions/global_hall_deficit.md)
+  proves a common-core reply and a quantitative forced-block bound, but
+  also exhibits winning forcing fans with constant deficit one.
+- The [all-plane counterexample](strategy_extensions/global_plane_obstruction.md)
+  has separate defensive pairs in every affine plane and no individual
+  forcing fan, yet X activates two independent ordinary winning attacks.
+- The [reserve repair theorem](strategy_extensions/reserve_forest_repair.md)
+  handles critical trees with controlled boundary intersections, and
+  gives unicyclic and cycle-credit completion criteria. It does not prove
+  that O can maintain those conditions from the empty board.
+- The [cyclic reserve counterexample](strategy_extensions/reserve_mobius_obstruction.md)
+  satisfies the reserve count with no pairs and critical free-cell
+  degree two, yet X wins in the ordinary game. Its explicit Möbius-ladder
+  proof shows that a cycle restriction is essential to this approach.
+- The [sharp forcing threshold](strategy_extensions/six_mark_forcing.md)
+  excludes pure immediate-threat wins from at most 2n−4 nonwinning X
+  preclaims in every grid of side length n≥5 and dimension d≥2; 2n−3
+  already suffice. In the five-cube the bound is six. Unrestricted
+  attacks may use quiet preparatory moves. A separate capacity count
+  limits direct disjoint handoffs using the planar theorem alone.
+
+These notes import no computational strategy certificate. They change no
+completed opening count and do not establish the empty-board outcome.
+
 The [inner-source extension](strategy_extensions/inner_counter_extension.md)
 removes the requirement that X already owns cell 4. A threatened carrier
 preserves its forced O reply when an unrelated X mark is temporarily
