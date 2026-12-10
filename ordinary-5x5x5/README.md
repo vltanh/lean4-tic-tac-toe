@@ -7,6 +7,29 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [merged opening inventory](strategy_extensions/opening_frontier_union.md)
+now contains **45,806 complete fourth roots and 274 complete third roots**,
+through O10. It preserves the known-source union, all 118 uniform endpoint
+roots, and the four new 24/45 roots. Exact overlap checks count each occupied
+position once, and all 32,606 third-to-fourth bindings are checked. The sole
+remaining member of the uniform endpoint family is `{0,1,4,120}`.
+
+The [known-source inventory](strategy_extensions/opening_known_sources.md)
+combines the existing theorems into **45,688 fourth roots and 269 third
+roots**. Its 562 added fourth entries use actual legal O4 moves and exact
+published source positions. The finite gate checks 65,754 new fifth-move
+bindings, including 36,621 calls to the published second-pair controller.
+This is source reuse, not a new second-move class. The interface explicitly
+identifies entries whose continuing policies must be supplied.
+
+The new [24/45 fourth-root proof](fourth_24_45/README.md) then closes
+`{1,24,45,120}` and its three relevant O3-stabilizer images by **O9**.
+Two complete 6,441-position main sources, six later books, and the fully
+replayed corner and collision branches cover every legal continuation.
+Four further third roots follow, bringing that source subunion to
+**45,692 fourth roots and 273 third roots**, through O10. These remain
+conditional opening results; the empty-board outcome is unresolved.
+
 The [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md)
 closes all **118** fourth roots `X4={1,4,120,a}` with `a≠0`, against
 O3=`{33,62,91}`, by playing O4=0. The 13,806 actual fifth histories split
@@ -20,7 +43,7 @@ The [endpoint controller](strategy_extensions/endpoint20_prefix.md) now closes
 `{1,4,20,120}` and `{1,4,100,120}` against O3=`{33,62,91}` by O9.
 This completes the two earlier third roots `{1,20,120}` and `{1,100,120}`.
 The endpoint addition and the [complete initial0 prefix](initial0_prefix/README.md)
-are retained in the [cumulative selector](strategy_extensions/uniform_endpoint_prefix_reuse.md):
+are retained in the earlier [endpoint selector](strategy_extensions/uniform_endpoint_prefix_reuse.md):
 **41,821 main fifth roots, 45,242 fourth roots, and twenty-one third roots**.
 The new uniform family adds 116 fourth roots and three third roots to that
 earlier union; the main fifth frame is unchanged.
@@ -249,6 +272,10 @@ complete third roots** are checked; twelve thirds are new. Native
 JavaScript and independent Python counts and exact sets agree. Forward
 and inverse maps preserve both occupied sets, the ordinary turn and the
 O10 bound. The empty-board game remains open.
+
+The newer known-source inventory and four-root proof above include this
+entire selected family. Their broader count does not change the exact
+41,821-root fifth-position domain of this earlier selector.
 
 A separate virtual-predecessor adoption proves 32 more delayed
 continuations through O9. Its 708-state logical residual is distinct from

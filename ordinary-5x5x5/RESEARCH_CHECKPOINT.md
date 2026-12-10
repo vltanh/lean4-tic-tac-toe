@@ -7,6 +7,19 @@ checks 41,821 fifth roots, 45,124 fourth roots, and sixteen third roots.
 The interrupted-run details below are historical and are not proof premises
 for this reconstructed package. The empty-board outcome remains open.
 
+**Subsequent opening work:** the [known-source union](strategy_extensions/opening_known_sources.md)
+retains the reconstructed prefix and completed endpoint roots, then adds
+562 entries into other already completed theorems. It has 45,688 fourth
+roots and 269 thirds. The [new 24/45 proof](fourth_24_45/README.md) closes
+four additional fourth roots by O9 and four thirds through O10, for a
+combined inventory of 45,692 fourth roots and 273 thirds. Its main, later,
+corner, and collision sources all receive fresh certificate replay. These
+are exact conditional domains, not fractions of an empty-board solution.
+The [latest merged gate](strategy_extensions/opening_frontier_union.md)
+also preserves the concurrent 118-root uniform endpoint theorem. After
+removing overlaps, the complete union has 45,806 fourth roots and 274 thirds.
+The endpoint value a=0 remains open.
+
 **The ordinary 5 x 5 x 5 empty-board game remains open. No complete first-move class is claimed.** This note preserves the state of unpublished work after the execution workspace went offline. It is not an additional proof package and does not change the completed results in [CURRENT_FRONTIER.md](CURRENT_FRONTIER.md).
 
 The latest completed code publication before this note is commit `79c270b46fa1bb288e20dc4cacfe6fffefbcafb7`. It adds the verified outer/startup reuse: 13,094 quiet early interceptions and 22 additional delayed interceptions, all through O8. The public quiet-setup residual remains **246,643 quiet early and 740 delayed positions**. Unpublished improvements below have not been integrated into that public count.

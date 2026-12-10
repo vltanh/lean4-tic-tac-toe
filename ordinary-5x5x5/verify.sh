@@ -95,8 +95,14 @@ node --max-old-space-size=256 strategy_extensions/initial0_prefix_reuse.cjs
 node --max-old-space-size=256 strategy_extensions/endpoint20_prefix_reuse.cjs
 # Join the independently completed endpoint and initial0 branches.
 node --max-old-space-size=256 strategy_extensions/opening_prefix_union.cjs
+# Exact reuse of other completed source theorems and actual next-move bindings.
+python3 -B strategy_extensions/opening_known_sources.py
+# Fresh new sources, full fourth-position play, and four third-root corollaries.
+python3 -B fourth_24_45/verify.py
 # Complete uniform endpoint source passed in the extension gate above.
 node --max-old-space-size=256 strategy_extensions/uniform_endpoint_prefix_reuse.cjs
+# Preserve all concurrent completed sources in one exact occupied-set union.
+python3 -B strategy_extensions/opening_frontier_union.py
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py

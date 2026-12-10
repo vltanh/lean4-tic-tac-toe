@@ -11,11 +11,14 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| 45,806 fourth-move roots containing 1, with O3=`{33,62,91}` | The [merged opening inventory](strategy_extensions/opening_frontier_union.md) combines the 45,688 known-source roots, 114 additional uniform endpoint roots, and four new 24/45 roots. Every stated continuation reaches an O win or permanent defense by O10. All prior source domains are retained. |
+| 274 specified third-move roots, with O2=`{33,62}` | Play O3=91. The merged gate checks all 32,606 legal fourth-child bindings. Four thirds use the new 24/45 source, and `{1,120,124}` follows from the uniform endpoint addition. No new complete second-move class is claimed. |
+| X4=`{1,24,45,120}` and three checked O3-stabilizer images | The [complete fourth-root controller](fourth_24_45/README.md) freshly replays two 6,441-position main sources, six full later books, the 338-position corner source, and the 113-reply collision book. The new roots close by O9; their four third-root corollaries retain the inherited O10 bound. |
 | All 118 fourth roots `X4={1,4,120,a}`, with `a≠0` and O3=`{33,62,91}` | The [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md) plays O4=0. All 13,806 actual fifth histories enter complete normal or exceptional sources; every continuation reaches an O win or permanent defense by O10. The remaining legal value a=0 is excluded. |
 | All 6,786 normal fifth roots containing `{1,4,120}`, against O5=`{0,33,62,91,124}` | The [normal endpoint controller](strategy_extensions/opposite_normal_prefix.md) freshly replays both complete 246,905-position counter sources and the 115-position collision family. One forced block resets every surviving line, and the actual handoff is by O8. |
 | All 117 fifth roots `X5={1,4,120,124,a}`, against O4=`{0,33,62,91}` | The [complete exceptional controller](strategy_extensions/uniform_endpoint_exception.md) supplies every source and later book. The plane-incidence argument permits at most two forced blocks before X10; every continuation closes by O10. |
-| 45,242 fourth-move roots containing 1, with O3=`{33,62,91}` | The [cumulative opening selector](strategy_extensions/uniform_endpoint_prefix_reuse.md) chooses O4=4, O4=120, or O4=0. Every continuation reaches an O win or permanent defense by O10. It checks all 5,293,314 fifth-move histories, including 5,147,152 immediate O wins. |
-| Twenty-one specified third-move roots, with O2=`{33,62}` | Play O3=91. All 2,499 legal X4 children enter the [completed fourth-move family](strategy_extensions/uniform_endpoint_prefix_reuse.md), through O10. The uniform endpoint addition closes `{1,37,120}`, `{1,57,120}`, and `{1,120,124}`. |
+| Earlier 45,242-root selected fourth family, with O3=`{33,62,91}` | The [uniform endpoint selector](strategy_extensions/uniform_endpoint_prefix_reuse.md) chooses O4=4, O4=120, or O4=0. It checks all 5,293,314 fifth-move histories, including 5,147,152 immediate O wins. This complete O10 family is contained in the merged inventory above. |
+| Twenty-one third roots in that earlier selected family, with O2=`{33,62}` | Play O3=91. All 2,499 legal X4 children enter its completed fourth family. Its uniform endpoint addition closes `{1,37,120}`, `{1,57,120}`, and `{1,120,124}`; the larger known-source union already includes the first two. |
 | Two endpoint fourth roots `{1,4,20,120}` and `{1,4,100,120}` | The [complete O4=0 controller](strategy_extensions/endpoint20_prefix.md) freshly replays both 6,441-position counter sources and the 338-position exception. One forced block resets every surviving line; the normal route closes by O8 and the full root by O9. |
 | 41,821 main fifth-move roots | The [combined source union and selector](strategy_extensions/opening_prefix_union.md) adds 6,738 fifth roots. Every selected root continues through O10. All main roots containing an additional cell in `{0,20,37,57,100,124}` are complete. |
 | All 6,783 quiet fifth-move roots containing `{0,1,120}`, with 124 free | The [complete initially-owned-0 controller](initial0_prefix/README.md) checks all 780,045 actual setup histories and freshly replays its complete 246,902-position nonwinning outer source, including every shared and literal continuation. The ordinary bound is O10. |
@@ -40,6 +43,15 @@ O4=`{4,33,62,91}`.
 The repository also retains its earlier complete normal, companion,
 corner, double-interception and fixed-prefix families. Their starting
 conditions must be established before invoking them.
+
+The known-source inventory combines complete conditional theorems. Its
+Python interface exports exact source entries, with an executable callback
+for the second-pair normal source. Other entries explicitly require their
+named continuing policies; the inventory is not a complete default game
+player for all 45,688 inherited roots. Its finite gate checks actual moves
+and occupied sets and pins the prior source inputs without rerunning their
+large archives. The new four-root package supplies its own complete player
+and freshly replays all of its new source certificates.
 
 ## Logical reductions and local tools
 
@@ -116,10 +128,11 @@ Within the 260,104 quiet roots with both setup corners free, 28,106 belong
 to the enlarged union. No incomplete regular fourth root has only one or
 two missing fifth children. The 118 endpoint fourth roots are included
 through their complete O4=0 sources.
-The enlarged third frontier has 722 roots with one missing fourth child:
-697 lack X4=4, 24 lack X4=120, and `{1,4,120}` lacks X4=0. These are obligations within the selected
-opening family. Earlier side branches remain, and no entire first-move
-class is closed.
+The [merged third frontier](strategy_extensions/opening_frontier_union.md)
+has 474 roots with one missing fourth child: 456 lack X4=4, 17 lack X4=120,
+and `{1,4,120}` lacks X4=0. The gate regenerates every residual row. These
+are obligations within the selected opening family. Earlier side branches
+remain, and no entire first-move class is closed.
 
 A separate move-order adoption supplies 32 further complete delayed
 continuations through O9, leaving 708 in that enlarged logical family.
