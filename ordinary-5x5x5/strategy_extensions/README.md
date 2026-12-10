@@ -20,13 +20,21 @@ earlier quiet interceptions and other opening classes remain unresolved.
 
 | Result | What it establishes | What it does not establish |
 | --- | --- | --- |
+| [45,242 fourth and 21 third continuations](uniform_endpoint_prefix_reuse.md) | The current cumulative selector preserves the complete initial0 union and adds 116 fourth roots plus three third roots. All 5,293,314 fifth histories and 2,499 third-child bindings are checked; the main fifth union remains 41,821 | Other earlier roots, a whole first-move class, or an empty-board theorem |
+| [118 complete endpoint fourth roots](uniform_endpoint_prefix.md) | For every legal a except 0, X4=`{1,4,120,a}`, O3=`{33,62,91}` has a complete continuation after O4=0. All 13,806 actual fifth histories enter freshly replayed normal or exceptional sources and close by O10 | The a=0 root, earlier reachability, or an empty-board solution |
+| [Complete normal endpoint family](opposite_normal_prefix.md) | All 6,786 X5 roots containing `{1,4,120}` against O5=`{0,33,62,91,124}` close by O8; a plane argument permits one forced block, and exact source exchanges cover interceptions | The X-owned-124 exception or arbitrary earlier openings |
+| [Complete endpoint exception](uniform_endpoint_exception.md) | All 117 X5=`{1,4,120,124,a}` roots against O4=`{0,33,62,91}` close by O10; 2,074 allocations, 19,323 principal source positions and fifteen complete later books are freshly checked | The a=0 fourth root, where O cannot take 0 |
+| [Complete opposite source](opposite_general_source.md) | All 246,905 X7 roots containing `{1,4,31,120}` against O6=`{0,33,62,91,93,124}` receive a permanent O7 defense; 3,613 allocations use local games of at most fifteen cells | Earlier opening reachability without the complete prefix controllers |
+| [Elementary crossing invariant](degree_two_crossing.md) | A linear target family of rank at most three and cell degree at most two has a continuing defense when each incidence component has at most one cycle and at most one two-cell target; a tree separator supplies the reply | A suitable full-board allocation in an arbitrary position |
+| [Dynamic full-board slice defense](dynamic_slice_defense.md) | A checked planar allocation composes with the seventeen-cell theta defense where a static crossing matching fails; all 111 next moves and actual complete traces are checked | A uniform allocation for every source position |
+| [Shared-buffer theta defense](theta_port_defense.md) | Four tiny reply tables protect an eighteen-cell theta component and an exterior pair sharing one buffer; two full-board fixtures check all 222 next moves | A general solution of crossing graphs or the opening game |
 | [Residual slice transport](residual_slice_transport.md) | Each slice can independently transport its remaining target family, release cells from deleted targets, and combine with a fresh crossing matching; exact residual symmetry counts and a literal repaired full-board defense | A uniform repair for every outer position |
 | [Six complete initial0 fifth roots](initial0_residual_roots.md) | A shared 35-allocation, 2,779-byte input closes three complete 113-position interception sources; exact normal-source adoption closes all six physical fifth roots by O10 | The other initial0 roots or an empty-board strategy |
 | [Two complete endpoint fourth roots](endpoint20_prefix.md) | Both 6,441-position counter sources and the 338-position exception are freshly replayed; one geometric reset block suffices; both physical roots close by O9 | Other endpoint roots or an empty-board solution |
 | [Six complete third roots](endpoint20_prefix_reuse.md) | The endpoint addition gives 38,943 fourth roots and six third roots; all 714 third-child source entries are checked; the fifth union remains 35,083 | The other third roots, earlier openings, or a Lean source-policy theorem |
 | [Bounded-depth component decision](degree_two_rank_three.md) | Linear rank-three target games with cell degree at most two are decided using connectivity and at most two move pairs; explicit primary theorems justify the reduction; every diamond ring has a separate six-row elementary defense | A full-board cover or an empty-board game result |
 | [Dynamic crossing defenses](dynamic_crossing_core.md) | Four literal first-reply tables replace every final theta/K4 matching obstruction by permanent defensive components; all 56 terminal demand profiles are checked without minimax | Failure during the earlier peeling phase, a suitable planar allocation at every source position, or a complete outer source |
-| [45,126 fourth-move continuations](opening_prefix_union.md) | The complete initially-owned-0 prefix adds 6,738 fifth roots and 6,183 physical fourth roots. The union has 41,821 fifth roots and checks all 5,279,742 fifth histories plus 2,142 children of eighteen third roots, through O10. All main roots containing an additional cell in `{0,20,37,57,100,124}` are complete | Other opening roots, a bridge in the old Python adapter, a complete first-move class, or an empty-board theorem |
+| [Earlier 45,126-root opening union](opening_prefix_union.md) | The complete initially-owned-0 prefix adds 6,738 fifth roots and 6,183 physical fourth roots. This preserved baseline has 41,821 fifth roots and checks all 5,279,742 fifth histories plus 2,142 children of eighteen third roots, through O10. All main roots containing an additional cell in `{0,20,37,57,100,124}` are complete | Other opening roots, a bridge in the old Python adapter, a complete first-move class, or an empty-board theorem |
 | [Complete square source and prefix](initial0_square_source.md) | All 6,441 source positions close by O8 from 282 allocations in 14,536 bytes; the three-carrier reduction gives 228 full fifth roots through O10, with the completed normal source as an explicit premise | The larger fixed-four-X outer source or an empty-board strategy |
 | [Theta-graph crossing criterion](square_crossing_hall.md) | Arbitrary available crossing cells reduce to private cells, forced edges and a three-path graph; exact feasibility and actual disjoint pairs follow from eight terminal demand profiles | Existence of suitable local supports in every position |
 | [K4 crossing criterion](outer20_crossing_hall.md) | After O7=20, arbitrary available crossing cells reduce to cycles, theta graphs, or a subdivided K4; one exact demand inequality constructs the pairs | Compatible local supports or a complete outer policy |
@@ -144,15 +152,20 @@ opening strategy forcing its hypotheses.
 
 ## Reproduction and trust boundary
 
-From the repository root, run the small independent checks:
+From the repository root, run the extension checks:
 
 ```sh
 python3 -B ordinary-5x5x5/strategy_extensions/verify.py
 ```
 
 They use the Python standard library, a C++20 compiler, and the existing
-independent local-game and matching checkers. They do not load the large
-late-position archives or use a discovery solver. The shared corner-reset
+independent local-game and matching checkers. The complete uniform endpoint
+gate freshly replays both 246,905-position counter sources, the collision
+book, all exceptional books, and the actual earlier controller. It checks
+each matching from the occupied sets; saved coverage indices only select
+candidate allocations. Other adapters retain their explicitly named source
+theorems as premises. No discovery solver is used by these proof gates.
+The shared corner-reset
 package checks 749 original allocations, 49,728 support-index entries,
 eight direct component defenses, and all six actual-board normalizations.
 Every table entry is checked against a fresh matching and independently

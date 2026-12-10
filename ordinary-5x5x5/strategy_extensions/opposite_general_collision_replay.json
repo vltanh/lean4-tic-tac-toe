@@ -1,0 +1,19 @@
+{
+  "actual_O6_responses": 115,
+  "allocations": 35,
+  "complete_collision_source": true,
+  "complete_opposite_B4_source_claimed": false,
+  "empty_board_solution_claimed": false,
+  "format": "opposite-general-collision-v1",
+  "fresh_local_games": 73,
+  "generic_reader_dependency_sha256": "06ca8f6f6ac1601ebc307b56d3b597cc3861d5683fcfb103c39ec796ff6ff3f7",
+  "input_bytes": 1938,
+  "input_sha256": "b38fb714b8408211a85ade141c054b8be1d2f212feb7e9a0c37f1696339e151b",
+  "isolated_returned_policy_checks": 1,
+  "later_actual_responses": 230,
+  "maximum_initial_X_incidence": 2,
+  "maximum_local_support": 13,
+  "reader_sha256": "849cdb76bfd133b0e27bf4dfe93265a64f917c5f1f5f174511f19b01c40a5cab",
+  "seconds": 3.341,
+  "source_positions": 115
+}

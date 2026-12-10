@@ -11,8 +11,11 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 45,126 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/opening_prefix_union.md) chooses O4=4, O4=120, or O4=0. Every continuation reaches an O win or permanent defense by O10. It checks all 5,279,742 fifth-move histories, including 5,147,152 immediate O wins. |
-| Eighteen specified third-move roots, with O2=`{33,62}` | Play O3=91. All 2,142 legal X4 children enter the [completed fourth-move family](strategy_extensions/opening_prefix_union.md), through O10. Twelve roots are new. |
+| All 118 fourth roots `X4={1,4,120,a}`, with `a≠0` and O3=`{33,62,91}` | The [uniform endpoint controller](strategy_extensions/uniform_endpoint_prefix.md) plays O4=0. All 13,806 actual fifth histories enter complete normal or exceptional sources; every continuation reaches an O win or permanent defense by O10. The remaining legal value a=0 is excluded. |
+| All 6,786 normal fifth roots containing `{1,4,120}`, against O5=`{0,33,62,91,124}` | The [normal endpoint controller](strategy_extensions/opposite_normal_prefix.md) freshly replays both complete 246,905-position counter sources and the 115-position collision family. One forced block resets every surviving line, and the actual handoff is by O8. |
+| All 117 fifth roots `X5={1,4,120,124,a}`, against O4=`{0,33,62,91}` | The [complete exceptional controller](strategy_extensions/uniform_endpoint_exception.md) supplies every source and later book. The plane-incidence argument permits at most two forced blocks before X10; every continuation closes by O10. |
+| 45,242 fourth-move roots containing 1, with O3=`{33,62,91}` | The [cumulative opening selector](strategy_extensions/uniform_endpoint_prefix_reuse.md) chooses O4=4, O4=120, or O4=0. Every continuation reaches an O win or permanent defense by O10. It checks all 5,293,314 fifth-move histories, including 5,147,152 immediate O wins. |
+| Twenty-one specified third-move roots, with O2=`{33,62}` | Play O3=91. All 2,499 legal X4 children enter the [completed fourth-move family](strategy_extensions/uniform_endpoint_prefix_reuse.md), through O10. The uniform endpoint addition closes `{1,37,120}`, `{1,57,120}`, and `{1,120,124}`. |
 | Two endpoint fourth roots `{1,4,20,120}` and `{1,4,100,120}` | The [complete O4=0 controller](strategy_extensions/endpoint20_prefix.md) freshly replays both 6,441-position counter sources and the 338-position exception. One forced block resets every surviving line; the normal route closes by O8 and the full root by O9. |
 | 41,821 main fifth-move roots | The [combined source union and selector](strategy_extensions/opening_prefix_union.md) adds 6,738 fifth roots. Every selected root continues through O10. All main roots containing an additional cell in `{0,20,37,57,100,124}` are complete. |
 | All 6,783 quiet fifth-move roots containing `{0,1,120}`, with 124 free | The [complete initially-owned-0 controller](initial0_prefix/README.md) checks all 780,045 actual setup histories and freshly replays its complete 246,902-position nonwinning outer source, including every shared and literal continuation. The ordinary bound is O10. |
@@ -84,23 +87,37 @@ delay the counter. Virtual O cannot win before O10, and all virtual marks
 become real before a possibly winning reply is used. **Complete ordinary
 nonloss policies for the required source positions are still needed.**
 
-The [119-root endpoint reduction](strategy_extensions/global_quiet_double_predecessor.md)
-similarly reduces X4=`{1,4,120,a}`, O3=`{33,62,91}` to eight source frames
-with 29,289 positions. It permits ordinary source policies and gives actual
-source adoption by O9. Those policies have not been supplied.
+The earlier [119-root endpoint reduction](strategy_extensions/global_quiet_double_predecessor.md)
+reduces X4=`{1,4,120,a}`, O3=`{33,62,91}` to eight source frames
+with 29,289 positions. That particular reduction still has source premises.
+The new [complete endpoint controller](strategy_extensions/uniform_endpoint_prefix.md)
+uses O4=0 instead and independently closes all 118 roots where that move is
+legal. Its normal source uses two existing plane configurations and one
+reset block; its X-owned-124 exception has only two live rich carriers in
+the plane of the fixed marks. The a=0 fourth root remains outside it.
+
+The [elementary crossing invariant](strategy_extensions/degree_two_crossing.md)
+extends the local tools to linear target families of rank at most three
+and cell degree at most two. A component with at most one cycle and at
+most one two-cell target has a continuing defense; deleting a suitable
+tree separator preserves that property. A [full-board dynamic slice
+wrapper](strategy_extensions/dynamic_slice_defense.md) and an [eighteen-cell
+shared-buffer defense](strategy_extensions/theta_port_defense.md) combine
+small reply tables with fresh planar allocations. Their checked fixtures
+give no additional opening count by themselves.
 
 ## Concrete remaining obligations
 
-The [combined source selector](strategy_extensions/opening_prefix_union.md)
+The [cumulative source selector](strategy_extensions/uniform_endpoint_prefix_reuse.md)
 certifies 41,821 of the 273,819 main fifth-move roots. Its exact complement
 has 231,998 roots, all quiet and with both setup corners free. Every main
 root containing any additional cell in `{0,20,37,57,100,124}` is complete.
 Within the 260,104 quiet roots with both setup corners free, 28,106 belong
 to the enlarged union. No incomplete regular fourth root has only one or
-two missing fifth children. The two endpoint roots are included through
-their complete O4=0 source.
-The enlarged third frontier has 724 roots with one missing fourth child:
-700 lack X4=4 and 24 lack X4=120. These are obligations within the selected
+two missing fifth children. The 118 endpoint fourth roots are included
+through their complete O4=0 sources.
+The enlarged third frontier has 722 roots with one missing fourth child:
+697 lack X4=4, 24 lack X4=120, and `{1,4,120}` lacks X4=0. These are obligations within the selected
 opening family. Earlier side branches remain, and no entire first-move
 class is closed.
 

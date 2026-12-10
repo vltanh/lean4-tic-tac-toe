@@ -95,6 +95,8 @@ node --max-old-space-size=256 strategy_extensions/initial0_prefix_reuse.cjs
 node --max-old-space-size=256 strategy_extensions/endpoint20_prefix_reuse.cjs
 # Join the independently completed endpoint and initial0 branches.
 node --max-old-space-size=256 strategy_extensions/opening_prefix_union.cjs
+# Complete uniform endpoint source passed in the extension gate above.
+node --max-old-space-size=256 strategy_extensions/uniform_endpoint_prefix_reuse.cjs
 # Fresh source replay and the complete ordinary row-cut controller.
 python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py
