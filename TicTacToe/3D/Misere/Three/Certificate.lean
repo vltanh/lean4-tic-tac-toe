@@ -68,6 +68,14 @@ def checkRange (lookup : Nat → Option Row) (start count : Nat) : Bool :=
     | none => false
     | some row => row.check lookup i
 
+theorem checkRange_append {lookup : Nat → Option Row} {start left right : Nat}
+    (first : checkRange lookup start left = true)
+    (second : checkRange lookup (start + left) right = true) :
+    checkRange lookup start (left + right) = true := by
+  simp only [checkRange] at first second ⊢
+  rw [← List.range'_append_1, List.all_append, first, second]
+  rfl
+
 theorem checkedRange {lookup : Nat → Option Row} {start count index : Nat} {row : Row}
     (check : checkRange lookup start count = true)
     (inside : start ≤ index ∧ index < start + count) (given : lookup index = some row) :
