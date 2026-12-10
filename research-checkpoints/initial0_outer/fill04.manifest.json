@@ -1,0 +1,151 @@
+{
+  "format": "initial0-outer-positive-checkpoint-v1",
+  "status": "PARTIAL DISCOVERY ONLY; NOT A COMPLETE STRATEGY",
+  "repository_commit": "62bad4b900f35d94c2a842b4a343cfffb9c298dc",
+  "base_x": [
+    19,
+    24,
+    120,
+    124
+  ],
+  "base_o": [
+    0,
+    4,
+    33,
+    62,
+    91,
+    100
+  ],
+  "degree": 3,
+  "raw_positions": 246905,
+  "winning_exclusions": 3,
+  "covered_nonwinning": 167302,
+  "remaining_nonwinning": 79600,
+  "retained_original_allocations": 835,
+  "known_complete_reserve_books": 1,
+  "coverage_role": "Diagnostic snapshot only. Resume rebuilds coverage from original masks; final proof must replay fresh local games and every matching.",
+  "files": {
+    "exploration/initial0_outer_rebuild/rebuild.py": {
+      "bytes": 17253,
+      "sha256": "fe070a382be96eac88889a96305de234cfc41a34f5fbc9d80802cd59ea3291d6"
+    },
+    "exploration/initial0_outer_rebuild/cover.cpp": {
+      "bytes": 4236,
+      "sha256": "a8d1f3d781a674787a612c7a46c008581c2e58d71da2d5170b520aee5f194c62"
+    },
+    "exploration/initial0_outer_rebuild/transports.py": {
+      "bytes": 1346,
+      "sha256": "1c2b90a0ccbcefd2428cc1ed7048cd2309392f15ad5d3915370ee3bb20317698"
+    },
+    "exploration/initial0_outer_rebuild/scan_candidates.py": {
+      "bytes": 4164,
+      "sha256": "710be6c628b8691a47c8f9441030fb18ea8e57215b8c99eca584d4bc0df33fd2"
+    },
+    "exploration/initial0_outer_rebuild/make_checkpoint.py": {
+      "bytes": 5787,
+      "sha256": "58a8c0d509bb52596574e6a326c080fdb62018a82ee254251f0117846a72858c"
+    },
+    "exploration/initial0_outer_rebuild/verify_positive.py": {
+      "bytes": 4510,
+      "sha256": "cd86a276bb095c638064bce17a38329fff0e181e5e026f0617f6ce9bf7652c92"
+    },
+    "exploration/initial0_outer_rebuild/outer.json": {
+      "bytes": 58782,
+      "sha256": "a97dd7e0bf0743b46efb4dddfdb6e3a3ca81766660337ef78e5cd2d115d674d2"
+    },
+    "exploration/initial0_outer_rebuild/outer.coverage": {
+      "bytes": 987620,
+      "sha256": "9774ff37a3f5e3bd9e153c319e992e16f8c00c3efa8a1f8a17920b1fca50dba8"
+    },
+    "exploration/initial0_outer_rebuild/geometry.json": {
+      "bytes": 13387,
+      "sha256": "6ce822cdf5c5fe87439ce0206ee5cb73c5ab09cbb63c0a3c5d4a260d7db95dc8"
+    },
+    "exploration/initial0_outer_rebuild/positives.jsonl": {
+      "bytes": 167942,
+      "sha256": "f8dd0ca6de81e9b2f55119fda52634fc88144e843e76b54bdf637a25aa8d1785"
+    },
+    "exploration/initial0_outer_rebuild/status.json": {
+      "bytes": 422,
+      "sha256": "060c7401ac61fac61ad9455b6f423d311ce305c3a77f46a13c47d8a155502a6f"
+    },
+    "exploration/one_child_gaps/search.py": {
+      "bytes": 4443,
+      "sha256": "aa5dd1b725d42127dbd2d0ace16955a670461c12611ae31dd1bba2abce4bb2ea"
+    },
+    "exploration/one_child_gaps/finder.cpp": {
+      "bytes": 8205,
+      "sha256": "217fb836f63e63f97a0cc7ea724b689805869a18cb980b10bc4107d1312dde34"
+    },
+    "exploration/one_child_gaps/catalog.py": {
+      "bytes": 2737,
+      "sha256": "9778dd90369fd8759235dcee5bf4b7a68eff88b56a8af7e201fdf0698334655e"
+    },
+    "exploration/one_child_gaps/catalog.json": {
+      "bytes": 4229,
+      "sha256": "628148781ce93ac7c45e8c1f250ba2c27ae23c38231a4b48733315d29981675e"
+    },
+    "exploration/initial0_outer_rebuild/reserves/index.json": {
+      "bytes": 550,
+      "sha256": "9ab1b026c5dbf123daf9d7d010646ab82fb39f7ef79a535bf60baeae6b043e07"
+    },
+    "exploration/initial0_outer_rebuild/reserves/parent_122429.json": {
+      "bytes": 6512,
+      "sha256": "067ce08feaad40324298f27ff50c61aa9adfef4ff6be49e5928dd1d18050d011"
+    }
+  },
+  "published_algorithm_hashes": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d",
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519",
+    "ordinary-5x5x5/three_round/verify.py": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78",
+    "ordinary-5x5x5/four_round/verify.py": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4",
+    "exploration/initial0_outer_rebuild/published_candidates.json": "66549f3a8e6d52da2f465792a83e8d6e8a52460ba329afb2b0d20900b6259f7c"
+  },
+  "candidate_source_provenance": {
+    "ordinary-5x5x5/early124_121/tables/early4_64.json.gz": {
+      "sha256": "756454425142b0617e3da16770259817c8a52469839345c85669cd6e3b95dd69",
+      "bytes": 43833,
+      "new_candidates": 12
+    },
+    "ordinary-5x5x5/early124_121/tables/early4_91.json.gz": {
+      "sha256": "2743b38bc403e04317d1d738a9314a7fb8741e0e4ac8e5c10d80ddc144cfa909",
+      "bytes": 43385,
+      "new_candidates": 26
+    },
+    "ordinary-5x5x5/early124_121/tables/late93.json.gz": {
+      "sha256": "ea1b2a000527a0b20487fd50513db8da861fc80cc4457d138182b6c11f7b121c",
+      "bytes": 37014,
+      "new_candidates": 32
+    },
+    "ordinary-5x5x5/early91_121/main24.json.gz": {
+      "sha256": "a880cd3d1d9496df43a7f4bdbbb60d94375d1ce07ed51adc9304f7c743b89b9b",
+      "bytes": 480594,
+      "new_candidates": 2610
+    },
+    "ordinary-5x5x5/endpoint_zero/early100.json.gz": {
+      "sha256": "81d9061dd5c8d8d36abf0e74a9f293ec283910f335daa48febcf6a3b4fd1833b",
+      "bytes": 43024,
+      "new_candidates": 38
+    },
+    "ordinary-5x5x5/opposite_121/endpoint33.json.gz": {
+      "sha256": "011f50af8731c97435d0e67082bf094ccf7efde41ee6a7ad28e37cc0f36e5aee",
+      "bytes": 41299,
+      "new_candidates": 10
+    },
+    "ordinary-5x5x5/opposite_121/endpoint91.json.gz": {
+      "sha256": "0427ca1edb5ca511b5f3861b76b986183663f56a2fae3aedc37ff3e3da8cf81c",
+      "bytes": 42910,
+      "new_candidates": 634
+    },
+    "ordinary-5x5x5/alternate_corner_prefix/data.tar.gz::outer124.json": {
+      "sha256": "12eb4938a99f12497ecf5519643788b4d03d9c03ea3e8f6f68aa4c83a24d78fe",
+      "bytes": 538803,
+      "new_candidates": 8164
+    },
+    "ordinary-5x5x5/alternate_corner_prefix/data.tar.gz::startup.json": {
+      "sha256": "353b98f664d30c645e08f209567e630cb3c3a83650f84faf28d8260390bab279",
+      "bytes": 54861,
+      "new_candidates": 1504
+    }
+  }
+}
