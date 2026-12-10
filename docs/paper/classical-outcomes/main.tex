@@ -14,11 +14,10 @@
 \maketitle
 
 \begin{abstract}
-We give Lean proofs of ordinary and misère tic-tac-toe outcomes on
-squares and cubes. The proofs use disjoint defensive pairs, the
-central reflection strategy, and finite move certificates. On the
-ordinary seven-cube, a reserve version of the matching argument
-covers all attacker placements after each defensive opening.
+The Lean proofs of ordinary and misère tic-tac-toe outcomes on
+squares and cubes use disjoint defensive pairs, central reflection,
+and finite move certificates. On the ordinary seven-cube, reserve
+matchings cover all attacker placements after each defensive opening.
 \end{abstract}
 
 \section{Board and rules}
@@ -139,8 +138,9 @@ there is a move. Every completed pair is split, so a player following
 the strategy cannot complete a line. This applies to the same
 large-square and large-cube pairings as in ordinary play.
 
-The four-square certificate gives the first player a nonlosing
-corner opening. Each entry gives a first-player reply to every
+Friedman reports the misère four-square draw~\cite{friedman}.
+The certificate gives the first player a nonlosing corner opening.
+Each entry gives a first-player reply to every
 legal second-player move that neither loses immediately nor fills the
 board. The kernel checks that the reply is legal and the continuation
 has a certificate. The even-board reflection strategy supplies the
@@ -176,6 +176,10 @@ O.~Patashnik.
 \bibitem{qubic}
 mjqxxxx.
 \newblock \href{https://github.com/mjquist/qubic-proof}{Qubic proof certificate}.
+
+\bibitem{friedman}
+D.~Friedman.
+\newblock Optimal mnk-games, 2020.
 \end{thebibliography}
 
 \end{document}
