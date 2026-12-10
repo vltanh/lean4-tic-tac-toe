@@ -1,0 +1,153 @@
+{
+  "archive": {
+    "bytes": 147865,
+    "sha256": "ebe35e5c913304acffa633b8a540fc8ae78c2edf85826fd387a11e6d39a1e11d"
+  },
+  "before_o4": [
+    4,
+    33,
+    43,
+    62
+  ],
+  "domain": "X5=F+{a}, a outside F union O4 union {20}; all 116 legal choices.",
+  "fifth_roots": 116,
+  "fixed_x4": [
+    0,
+    1,
+    81,
+    91
+  ],
+  "format": "EARLY81-GUARD-MANIFEST-V1",
+  "maximum_round": 10,
+  "members": {
+    "early81_ghost41/table.coverage": {
+      "bytes": 25312,
+      "sha256": "03085ed4ecab78eb4849120e2e846690e04f5f6275d61041d8a868fe45a579f8"
+    },
+    "early81_ghost41/table.json": {
+      "bytes": 41902,
+      "sha256": "e4fbd91f1584fba23b047cc9685b7852be09ebfb2207a4384d8bd3f3f1eddb98"
+    },
+    "early81_ghost83_extension/pair_seed.coverage": {
+      "bytes": 25312,
+      "sha256": "b2de15548fc33f7c381d3f10071f2d17952d6e22575faada5a1831c72a01fb29"
+    },
+    "early81_ghost83_extension/pair_seed.json": {
+      "bytes": 23159,
+      "sha256": "a7524148ded1e361c318a96945255c0fe27f92e5dd3e96fe7809b60c1477dd91"
+    },
+    "early81_ghost83_extension/table.coverage": {
+      "bytes": 936544,
+      "sha256": "5b019e8b5777ad7efb1820480f87dccd6efc3d4541bb6e1246df203e2f0b4ee7"
+    },
+    "early81_ghost83_extension/table.json": {
+      "bytes": 215992,
+      "sha256": "cf2a1031ed4c91eddcaaa66a3b38118b65ac133aef43eb086bcdde5b287e7dc5"
+    },
+    "interception104_owns31/proof.json": {
+      "bytes": 59024,
+      "sha256": "494b6596b7e8e41a6c4850c116eeaa1ae426459a0f516b8297f57058b2f6b00f"
+    },
+    "interception104_take31/late.json": {
+      "bytes": 13368,
+      "sha256": "e489ccc41fc43121b7c7d679b84e20725700e93915418408e327bea67815e39a"
+    },
+    "interception104_take31/table.coverage": {
+      "bytes": 25764,
+      "sha256": "6e8c1f938565732becc9b434c93755352357e5c7a77af4f55afaad994c8fc3d9"
+    },
+    "interception104_take31/table.json": {
+      "bytes": 88666,
+      "sha256": "4883d35839d7e15908ed892fdd6a66ab3166369d76efb4f93dbd464f7448aed2"
+    },
+    "small_interceptions/proof.json": {
+      "bytes": 110960,
+      "sha256": "e18684d0f60732c3c073095bb8d371e7e6e02d6d72480151ef273dd95149ef9f"
+    },
+    "special104/proof.json": {
+      "bytes": 99598,
+      "sha256": "f9d0ccabe4e1644886a44dff698ee7bb874e29c14a711081031b37cc574f6c6b"
+    }
+  },
+  "no_other_opening_claim": true,
+  "reply5": 20,
+  "shared_inputs": {
+    "bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "source_counts": {
+    "ghost41": {
+      "allocations": 862,
+      "raw": 6328,
+      "safe": 6312
+    },
+    "ghost83": {
+      "direct_H8": 12347,
+      "projection": 221785,
+      "pure_pairs": 4663,
+      "raw_pairs": 6328,
+      "raw_triples": 234136,
+      "safe_pairs": 6316,
+      "wins": 4
+    },
+    "owns31": {
+      "books": 8,
+      "children": 888,
+      "pure": 105,
+      "roots": 113
+    },
+    "small": {
+      "books": 14,
+      "children": 1554,
+      "pure": 127,
+      "roots": 141
+    },
+    "special104": {
+      "books": 15,
+      "children": 1665,
+      "pure": 1,
+      "roots": 16
+    },
+    "take31": {
+      "books": 2,
+      "children": 222,
+      "pure": 6439,
+      "roots": 6441
+    }
+  },
+  "uncompressed_tar_bytes": 1679360
+}

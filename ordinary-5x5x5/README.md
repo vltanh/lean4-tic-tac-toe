@@ -7,9 +7,19 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [reordered early81 guard](strategy_extensions/early81_openings.md)
+closes the third positions `{0,1,81}` and `{0,1,41}` against O2=`{33,62}`,
+using O3=4 and an O10 bound. The exact inventory is now **45,827 fourths
+and 299 thirds**; the fixed-O3=91 subfamily remains 289. All 27,846
+X4/X5 histories across the two roots bind to actual O wins, complete old
+fifth continuations, the new [116-root guard](early81_guard/README.md), or
+its [single swapped exception](early81_swapped43/README.md). Reversing
+O4 and O5 makes that exception a pair of complete 113-response books.
+No new second-move class or empty-board outcome follows.
+
 The [pair-24 opening extension](strategy_extensions/normal_pair24_openings.md)
 adds **eight fourth positions and eight third positions**, bringing the
-exact union to **45,827 fourths and 297 thirds**. Its four physical
+earlier source union to **45,827 fourths and 297 thirds**. Its four physical
 [fifth sources](normal_owned124_pair24/README.md) freshly replay all 676
 original certificates and every nonterminal ordinary branch. The earlier
 adapter checks all 936 fifth and 107,640 sixth replies, eight transported
