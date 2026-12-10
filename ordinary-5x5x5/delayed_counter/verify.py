@@ -16,6 +16,18 @@ from delayed_counter.strategy import (SOURCE_ROWS, NormalFamily, collision_book,
                                       endpoint_response, load_source, occupied_response, start)
 from four_round.verify import LINES as PUBLIC_LINES
 from support_union.verify import verify as verify_support_union
+from strategy_extensions import threat_closure_geometry as chain_geometry
+
+
+def verify_round_bound():
+    """Bind the short geometric proof to this exact delayed-counter domain."""
+    assert set(d.LINES) == set(chain_geometry.LINES)
+    assert d.BASE == chain_geometry.A and d.Q == chain_geometry.Q
+    assert d.R == 120 and d.S == 4
+    planes = chain_geometry.check_plane_lemmas()
+    chains = chain_geometry.check_delayed_second_blocks()
+    assert chains['latest_permanent_handoff_O_move'] == 10
+    return {'planes': planes, 'chains': chains}
 
 
 def verify_source(directory, compiler):
@@ -76,20 +88,18 @@ def verify(compiler='c++'):
     assert shutil.which(compiler), 'A C++20 compiler is required.'
     assert set(d.LINES) == {frozenset(e) for e in PUBLIC_LINES}
     geometry = d.verify_domains()
+    round_bound = verify_round_bound()
     assert len(collision_book()) == 48
     print('VERIFIED all root domains, source bindings and 48 collision certificates:', geometry, flush=True)
     with tempfile.TemporaryDirectory(prefix='five-cube-delayed-counter-') as temporary:
         directory = Path(temporary)
         source = verify_source(directory, compiler)
-        executable = directory/'five_blocks'
-        subprocess.run([compiler, '-std=c++20', '-O3', str(HERE/'five_blocks.cpp'),
-                        '-o', str(executable)], check=True)
-        subprocess.run([str(executable)], check=True)
     adapter = exercise_adapter(NormalFamily())
-    report = {'geometry': geometry, 'source': source, 'adapter': adapter,
-              'ordinary_maximum_round': 12, 'earlier_opening_claim': False}
+    report = {'geometry': geometry, 'round_bound': round_bound,
+              'source': source, 'adapter': adapter,
+              'ordinary_maximum_round': 10, 'earlier_opening_claim': False}
     print('VERIFIED unrestricted ordinary continuation for 3,832 conditional round-seven roots; '
-          'O wins or reaches a permanent defense by round 12. Earlier opening remains unproved.', flush=True)
+          'O wins or reaches a permanent defense by round 10. Earlier opening remains unproved.', flush=True)
     return report
 
 

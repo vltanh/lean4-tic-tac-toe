@@ -4,6 +4,44 @@ X and O alternately mark one empty cell. The first to own five collinear cells w
 
 ## Logical reductions in the verifier
 
+A new [geometric forced-block argument](strategy_extensions/threat_closure_geometry.md)
+replaces the delayed-counter verifier's **5,461,512 five-line checks** with
+small direction and plane-incidence checks. Three historical X fours using
+only nine marks would form a planar triangle; the fixed marks and O's center
+exclude that triangle. The delayed-counter, six-round, and second two-round
+strategies therefore improve from **O12 to O10**, with their support books
+and actual policies unchanged.
+
+The same geometry leaves at most one live X mark per line after each of the
+32 main early blocks, giving O two quiet setup turns. Two such branches are
+now fully closed through **O8**:
+
+| X5 | O5 | Complete continuation |
+|---|---|---|
+| `{1,120,121,122,123}` | `{4,33,62,91,124}` | [Early block at 124](strategy_extensions/threat_closure_h124.md) |
+| `{1,30,60,90,120}` | `{0,4,33,62,91}` | [Early block at 0](strategy_extensions/threat_closure_h0.md) |
+
+Each standalone replay checks all 12,432 terminal positions, two direct
+component defenses, and all 12,882 sixth/seventh-move histories. The packages
+contain 194 and 193 original support allocations respectively; every table
+entry receives a fresh matching check. Their earlier opening reachability is
+explicit, but the other 30 main early-block roots remain outside these two
+theorems.
+
+A [multiple-counter composition theorem](strategy_extensions/opening_transport.md)
+now handles several reserved counters while the same virtual defensive reply
+is pending. Applied to the completed universal normal family, 64 symmetry
+and incidence bindings cover a conditional family of **1,760 five-round
+positions** through O8, without enumerating later histories.
+
+[Protected-pair composition](strategy_extensions/global_response_ports.md)
+permits defensive components to share specified pairs, including cyclic
+arrangements. It supplies new 21-cell/17-line and 24-cell/19-line components.
+A separate [ten-cell defense](strategy_extensions/planar_buffer.md) protects
+eight lines using seven triples and one four-cell target, with only 36
+second-move cases and 24 later leaves. These enlarge the available defensive
+tools; a complete cover for every empty-board opening is still missing.
+
 The early-91 routing proof now replaces 1,007,630 position checks with
 **185 explicit positions and 27 symbolic priority families**. The shared
 handoff verifier uses mandatory-cell contraction and component Hall
@@ -21,9 +59,9 @@ The new [opening-prefix reduction](opening_closure_prefix.md) admits all
 replace 13,923 ordered histories, and incidence arguments replace
 enumeration of the 273,819-position main fifth-move family. The main branch
 has exactly 32 four-threat exceptions and 64 body-diagonal transversals.
-Blocking a listed four, or entering a transversal, leaves every other live
-line with at most two X marks. Permanent defenses for the enlarged output
-families remain necessary.
+Blocking a main-branch four leaves every other live line with at most one X
+mark; a transversal leaves at most two. Permanent defenses for the enlarged
+output families remain necessary.
 
 Two [eight-cell local defenses](strategy_extensions/center_global_dense.md)
 protect six lines by one reply followed by three disjoint pairs. Their
@@ -54,7 +92,7 @@ Across all 15,500 choices of the first move and reply, **eight rounds is the sha
 ## Results on the full board
 
 * **O has a complete ordinary defense from a two-round position.** From X2 = {1,57}, O2 = {33,62}, with X to move, O wins or establishes a permanent full-board defense by round ten against every subsequent X choice. The composition checks all 121 third X moves and 14,399 X3/X4 histories, including every interception of the intended replies at 91, 4, and 31. Its default verifier replays all constituent certificates before checking the opening composition. This is a strategy from the specified prefix; the empty-board outcome remains open. [Two-round strategy and complete replay](two_round/README.md)
-* **A second complete ordinary defense starts from X2 = {1,121}, O2 = {31,62}.** Against every later legal X move, O wins or establishes a permanent full-board defense by round twelve. The revised opening order covers all 121 third X moves and 14,399 third/fourth histories: 14,042 reach the normal family, 355 reach the early-124 defense, and two reach the opposite-corner guard. The normal branch composes the complete early-33, six-round, and early-91 continuations, covering all 260,130 relevant X6 sets. The default replay verifies all five constituent defenses and their exact ordinary move order. The empty-board outcome remains open. [Second two-round strategy, exact census, and full replay](two_round_121/README.md)
+* **A second complete ordinary defense starts from X2 = {1,121}, O2 = {31,62}.** Against every later legal X move, O wins or establishes a permanent full-board defense by round ten. The revised opening order covers all 121 third X moves and 14,399 third/fourth histories: 14,042 reach the normal family, 355 reach the early-124 defense, and two reach the opposite-corner guard. The normal branch composes the complete early-33, six-round, and early-91 continuations, covering all 260,130 relevant X6 sets. The default replay verifies all five constituent defenses and their exact ordinary move order. The empty-board outcome remains open. [Second two-round strategy, exact census, and full replay](two_round_121/README.md)
 * **O can force a permanent full-board defense from a three-round ordinary position.** X has played 1, 57, 67, and O has played 33, 62, 91. Against every subsequent X choice, O wins or establishes a five-slice defense by round seven. The strategy covers all 13,923 fourth- and fifth-move continuations, including early blocks at either end of O's body diagonal. Its independent verifier uses only Python. [Three-round strategy and certificate](THREE-ROUND.md) · [Earlier, smaller four-round examples](FOUR-ROUND.md)
 * **A complete ordinary defense covers 7,021 four-move positions.** From X4 = {1,57,a,b}, O3 = {33,62,91}, with cell 4 free, O4=4 forces an O win or permanent defense by round ten. Independent composition checks all 821,457 X4/X5 histories and routes the 6,903 five-X roots to three complete diagonal strategies. Earlier interceptions of 91 or 4 remain outside this theorem. [Opening reduction and complete replay](generic_four/README.md)
 * **The complementary endpoint family is complete through round nine.** From X4 = {1,4,57,a}, O3 = {33,62,91}, all 119 legal fourth-move positions admit ordinary nonlosing continuations. The newly closed early-0 branch independently replays 493,583 table positions, nine complete later books, two compact books, and all 1,520,415 X5/X6/X7 histories. The composition checks every route through the early-0, early-124, and 260,130-position endpoint continuations. Together with the preceding family, this covers all 7,140 post-X4 positions with X's fixed marks {1,57} and O3={33,62,91}. The earlier interception X3=91 is handled by the two families below. [Complete endpoint composition](endpoint_four/README.md) · [Early-0 controller and replay](endpoint_zero/README.md)
@@ -78,8 +116,8 @@ Across all 15,500 choices of the first move and reply, **eight rounds is the sha
 * **A further eighth-round family covers 6,672,862 nonwinning positions.** With fixed X = {59,93,107,120}, O7 = {0,4,31,33,62,91,124}, and any four additional X marks, every nonwinning position has a permanent O8 defense. Its 533,370-byte input contains 44,681 support rows. The verifier rebuilds the entire coverage union and proves its only omissions are the 14 genuine X wins, without reading a coverage array. An independent audit compared exact Hall conditions with fresh matchings on every nonwinning position. This is another conditional position theorem. [Complete family and replay](normal_diverse/README.md) · [Fresh support-union checker](support_union/README.md)
 * **The fixed-32 eighth-round family is complete.** With fixed X = {1,32,93,120}, the same O7 marks, and any four additional X marks, all 6,672,864 nonwinning positions have a permanent O8 defense; the only exclusions are 12 genuine X wins. A 518,215-byte archive contains 48,201 original support rows. The fresh coverage reconstruction and an exhaustive Hall-versus-matching audit both pass. This closes the conditional late-position family whose earlier frozen transfer pool left 59,194 gaps; the earlier opening controller is still needed. [Complete transferred family and replay](normal_transfer/README.md)
 * **Two further eighth-round families each cover 6,672,862 nonwinning positions.** The fixed X marks are {7,65,93,120} or {7,93,117,120}, with the same O7 and any four additional X marks. Each nonwinning position has a permanent O8 defense, and each exact complement consists of 14 genuine X wins. The two archives total 953,449 bytes and contain 44,288 and 39,923 support rows. Both fresh support-union reconstructions and exhaustive Hall-versus-matching audits pass. These are conditional position families; earlier opening reachability remains unproved. [Exact domains, compact inputs, and complete replay](normal_seven/README.md)
-* **A delayed counter gives an unrestricted ordinary continuation from 3,832 seventh-round positions.** The main 3,780 positions have X7 containing {1,93,121} and O7 = {0,31,33,62,91,124,h}, where h has just blocked an outside four and cells 4 and 120 remain free. Two verified defensive completions cover every later X move, including interceptions of either reserved cell, and yield an O win or permanent defense by round twelve. Four roots with h=120 and 48 roots with X already at 120 are complete by round eight. The proof uses the existing pair-1,121 family, 48 small certificates, and a fresh finite bound on forced-block chains. It starts at the stated positions and does not supply their earlier opening controller. [Exact domains, strategy, and complete replay](delayed_counter/README.md)
-* **The pair-1,121 continuation now starts before the sixth O reply.** For X6 containing {1,93,121}, O5 = {0,31,33,62,124}, and cell 91 free, all 253,460 positions have ordinary nonlosing continuations through round twelve. The proof also covers every one of the 7,160,237 nonwinning X7 sets containing {1,93,121} against O6 = {0,31,33,62,91,124}. It adds a 6,441-position direct table and 32 first-block collision certificates, and checks all 3,616 replies after those blocks. The default replay includes the complete delayed-counter dependencies and freshly enumerates every route. The earlier 33, 91, and conditional 124 branches are completed below and composed in the second two-round strategy. [Exact sixth- and seventh-round domains, strategy, and complete replay](six_121/README.md)
+* **A delayed counter gives an unrestricted ordinary continuation from 3,832 seventh-round positions.** The main 3,780 positions have X7 containing {1,93,121} and O7 = {0,31,33,62,91,124,h}, where h has just blocked an outside four and cells 4 and 120 remain free. Two verified defensive completions cover every later X move, including interceptions of either reserved cell, and yield an O win or permanent defense by round ten. Four roots with h=120 and 48 roots with X already at 120 are complete by round eight. The proof uses the existing pair-1,121 family, 48 small certificates, and a fresh finite bound on forced-block chains. It starts at the stated positions and does not supply their earlier opening controller. [Exact domains, strategy, and complete replay](delayed_counter/README.md)
+* **The pair-1,121 continuation now starts before the sixth O reply.** For X6 containing {1,93,121}, O5 = {0,31,33,62,124}, and cell 91 free, all 253,460 positions have ordinary nonlosing continuations through round ten. The proof also covers every one of the 7,160,237 nonwinning X7 sets containing {1,93,121} against O6 = {0,31,33,62,91,124}. It adds a 6,441-position direct table and 32 first-block collision certificates, and checks all 3,616 replies after those blocks. The default replay includes the complete delayed-counter dependencies and freshly enumerates every route. The earlier 33, 91, and conditional 124 branches are completed below and composed in the second two-round strategy. [Exact sixth- and seventh-round domains, strategy, and complete replay](six_121/README.md)
 * **The pair-1,121 early-33 interception is complete through round eight.** From X5 = {1,33,93,121,a}, O4 = {0,31,62,124}, all 117 legal choices of a have ordinary nonlosing continuations. Independent replay checks 253,427 direct seventh-round handoffs, 32 complete eighth-round books with 3,552 replies, and every one of the 1,520,415 X5/X6/X7 histories. There are no winning-position exclusions or unresolved entries. The 425,530-byte proof inputs include exact support indices, each compared with both Hall conditions and a fresh matching. This closes the stated earlier branch; the complete opening and empty-board outcome remain unresolved. [Strategy, exact scope, and full replay](early33_121/README.md)
 * **The pair-1,121 early-91 interception is complete through round eight.** Before O6, with X6 containing {1,91,93,121} and O5 = {0,31,33,62,124}, all 6,670 legal roots have unrestricted ordinary continuations. Fresh replay checks 265,176 direct handoffs, 336 carrier routes, 40 full H8 books with 4,440 replies, and all 753,710 X6/X7 histories. The single genuinely winning table entry is proved unreachable; 17,760 transported book replies are independently checked. The proof inputs total 490,531 compressed bytes. [Exact domains, constructive replies, and complete replay](early91_121/README.md)
 * **The pair-1,121 early-124 branch is complete for all 118 stated roots.** From X4 = {1,121,124,a}, O3 = {0,31,62}, with cell 120 free, O4=120 gives an unrestricted ordinary continuation through round eight. Independent replay checks 772,466 table positions, 40 complete later books with 4,440 replies, 48 collision certificates, the complete normal-family dependency, and all 1,587,690 ordered X4/X5/X6 histories. The root with a=120 is outside this theorem. [Exact domain, controller, and complete replay](early124_121/README.md)

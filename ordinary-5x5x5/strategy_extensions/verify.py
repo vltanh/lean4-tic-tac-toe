@@ -1,4 +1,4 @@
-"""Replay the small logical-extension checks, without bulk coverage inputs.
+"""Replay logical extensions and small complete ordinary continuations.
 
 Success proves only the explicitly scoped statements in README.md. In
 particular, this is not a verifier for a complete empty-board strategy.
@@ -25,6 +25,15 @@ CHECKS = (
     "center_corner_gateflow.py",
     "transfer_base_stars.py",
     "transfer_forced57_complete.py",
+    "threat_closure_geometry.py",
+    "threat_closure_h124.py",
+    "threat_closure_h0.py",
+    "opening_transport.py",
+    "opening_transport_forced.py",
+    "planar_buffer.py",
+    "global_response_cubic.py",
+    "global_response_ports.py",
+    "global_response_port_policy.py",
 )
 
 
@@ -41,7 +50,7 @@ def main():
             print(result.stderr, end="", file=sys.stderr)
             raise SystemExit(f"FAILED {filename}: exit {result.returncode}")
         print(f"PASS {filename}", flush=True)
-    print("VERIFIED fast logical checks; optional core-game and coverage replays are separate.")
+    print("VERIFIED logical checks and small continuations; optional core-game and large coverage replays are separate.")
     print("The empty-board outcome remains unresolved.")
 
 

@@ -110,8 +110,9 @@ def verify(compiler='c++'):
     print('VERIFIED all first-block domains, ordinary bindings and 32 direct collision leaves:',
           first, flush=True)
     # This includes a fresh full source-family union, local games, all 48
-    # occupied-endpoint repairs and the finite five-block round bound.
+    # occupied-endpoint repairs and the geometric three-block round bound.
     dependency = verify_delayed(compiler)
+    assert dependency['ordinary_maximum_round'] == 10
     with tempfile.TemporaryDirectory(prefix='five-cube-six-121-') as temporary:
         directory = Path(temporary)
         binary, report_path = directory / 'routing', directory / 'routing.json'
@@ -124,10 +125,10 @@ def verify(compiler='c++'):
     report = {'routing': routing, 'first_blocks': first,
               'double_endpoint': {'positions': 6441, 'supports': 570},
               'dependency': dependency, 'adapter': adapter,
-              'ordinary_maximum_round': 12, 'earlier_opening_claim': False}
+              'ordinary_maximum_round': 10, 'earlier_opening_claim': False}
     print('VERIFIED 7,160,237 post-X7 positions, 253,428 post-O6 positions, and '
           '253,460 pre-O6 positions with 91 free. O wins or reaches a permanent '
-          'defense by round 12; earlier interceptions remain outside this theorem.', flush=True)
+          'defense by round 10; earlier interceptions remain outside this theorem.', flush=True)
     return report
 
 

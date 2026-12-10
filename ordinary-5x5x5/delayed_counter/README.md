@@ -2,8 +2,8 @@
 
 This package proves a complete ordinary-game continuation for **3,832 exact
 positions after O's seventh move**. From every stated position, O wins or
-reaches a permanent defense by **O12**, against every legal continuation by X.
-The game itself need not finish by round 12.
+reaches a permanent defense by **O10**, against every legal continuation by X.
+The game itself need not finish by round 10.
 
 The theorem starts at the specified occupied sets. It does not establish a
 strategy for reaching them from an earlier opening or from the empty board.
@@ -26,7 +26,7 @@ The hole of an X four is its sole unoccupied fifth cell before O blocks it.
 
 | Domain | Required X marks and outside four | Actual O marks | Roots | Bound |
 |---|---|---|---:|---:|
-| Both endpoints empty | `A ⊆ X`, `X ∩ Q = ∅`, `r ∉ X`; an outside four has hole `h ∉ Q ∪ X ∪ {r}` | `(Q−{s}) ∪ {h}` |3,780|O12|
+| Both endpoints empty | `A ⊆ X`, `X ∩ Q = ∅`, `r ∉ X`; an outside four has hole `h ∉ Q ∪ X ∪ {r}` | `(Q−{s}) ∪ {h}` |3,780|O10|
 | First hole is r | `A ⊆ X`, `X ∩ Q = ∅`, `r ∉ X`; an outside four has hole r | `(Q−{s}) ∪ {r}` |4|O8|
 | r already belongs to X | `A∪{r} ⊆ X`, `X ∩ Q = ∅`; an outside four has hole `h ∉ Q ∪ X` | `(Q−{s}) ∪ {h}` |48|O8|
 
@@ -63,9 +63,10 @@ The default gate performs all of the following:
    44,054 local allocations and reconstructs their complete coverage from
    scratch: 6,672,864 nonwinning X8 positions, with exactly 12 geometric X-win
    exclusions. No saved coverage array or decision diagram is read.
-4. Freshly compiles [five_blocks.cpp](five_blocks.cpp), regenerates the 60
-   eligible outside lines, and checks all 5,461,512 five-line subsets used in
-   the round 12 bound.
+4. Binds the [geometric forced-block proof](../strategy_extensions/threat_closure_geometry.md)
+   to these exact lines and fixed marks. It checks 13 directions, 25 plane
+   normals, and the two possible star crossings. This replaces the previous
+   5,461,512-subset census and improves the handoff bound from O12 to O10.
 5. Exercises the constructive response adapter on exact source handoffs,
    including both common forced blocks and every reply to its closing
    counter. These execution checks supplement the general proof below; the
@@ -162,26 +163,37 @@ the virtual X8 positions is an excluded winning position.
 The real counter line is `{4,33,62,91,120}`. Its three middle O marks are
 present at every main root, so the two-completion lemma applies immediately.
 
-## The finite round bound
+## The geometric round bound
 
-During a continuing dual simulation, X avoids Q and r: all cells of Q except
-s are already O, while taking r or s immediately ends the simulation. Every
-blocked outside four therefore lies on one of the 60 lines disjoint from
-`Q∪{r}`.
+Three historical four-X lines need at least nine distinct X marks, since
+any two straight lines meet at most once. Equality forces the three lines
+to form a triangle in one plane: all three pairwise intersections must be
+distinct marked points.
 
-Each historical block has a distinct O hole that is private to its line
-among all historical blocked lines. An earlier O hole cannot belong to a
-later live line. A later O hole cannot be one of an earlier line's four
-permanent X marks. Consequently five historical blocks require five distinct
-lines, each with a private cell, and X must contain their entire union except
-those five private holes.
+Every main root already contains `A={1,93,121}` and one historical block.
+If a third block occurred by X9, its three fours would use the whole nine-X
+set, so their triangle plane would contain A. These three noncollinear
+points span `x=y`. In that plane the only nonaxial full winning lines are
+the two body diagonals, both blocked by O's center mark. Only two live
+directions remain, which cannot form a triangle. Thus three historical
+blocks require at least ten X marks.
 
-The fresh census proves that such a union needs at least 12 X marks. At the
-initial root there is already one blocked outside four. A continuing block
-can occur at X8, X9 and X10, but another at X11 would be a fifth historical
-block with only 11 X marks. It is impossible. By X11, X has taken an endpoint
-or O can close the counter at s. In the latter case O wins or reaches the
-permanent defense by O12.
+X8 may force a second outside block, but X9 cannot force a third. Taking a
+reserved endpoint ends the simulation immediately; otherwise a quiet move
+has occurred by X9. O then closes the counter at s. X must take r next or
+allow an O win, and the existing pending virtual reply establishes the
+permanent defense by O10. All other delayed-counter branches already hand
+off by O8.
+
+[The geometric proof and small checker](../strategy_extensions/threat_closure_geometry.md)
+also classify the only possible second blocks: two star crossings produce
+18 X8 sets, 36 main roots and 72 root/move incidents. The general triangle
+argument gives the round bound without enumerating these incidents.
+
+The older [five_blocks.cpp](five_blocks.cpp) remains a reproducible
+historical check of the weaker O12 argument. It is no longer needed or run
+by the default verifier. The support certificates and defensive policies
+are unchanged.
 
 ## The two short extensions
 

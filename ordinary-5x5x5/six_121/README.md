@@ -2,7 +2,7 @@
 
 This package proves an ordinary nonlosing continuation from each of the
 three exact domains below. O wins or obtains a permanent full-board defense
-by **O12**, against unrestricted later play. The game need not end by O12.
+by **O10**, against unrestricted later play. The game need not end by O10.
 
 Set
 
@@ -54,7 +54,7 @@ The default gate performs a full replay:
 3. Runs the complete [delayed_counter](../delayed_counter/README.md) gate.
    This rebuilds the coverage of the hash-bound normal pair 1,121 family
    from its original masks, checks its exact 12 winning exclusions, replays
-   the 48 occupied-endpoint repairs, and checks the finite round 12 bound.
+   the 48 occupied-endpoint repairs, and checks the geometric round 10 bound.
 4. Freshly compiles [routing.cpp](routing.cpp), which regenerates all 109
    lines and enumerates all 253,460 six-X sets and all 7,160,245 seven-X sets.
    It checks every route, all eight genuine X-win exclusions, and all exact
@@ -132,7 +132,7 @@ The exact 3,616 responses split into 32 direct collision leaves, 32 occupied
 roots, 32 reflected occupied roots, and 3,520 main delayed roots.
 
 The delayed-counter theorem already includes every later endpoint
-interception and any chain of forced outside blocks. Its bound is O12,
+interception and any chain of forced outside blocks. Its bound is O10,
 so all three starting domains inherit the same bound.
 
 ## Constructive interface

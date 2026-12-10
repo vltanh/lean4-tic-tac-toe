@@ -1,11 +1,11 @@
 # Ordinary defense from X2 = {1,121}, O2 = {31,62}
 
 **Theorem.** From `X2={1,121}, O2={31,62}`, with X to move, O can win or
-establish a permanent full-board defense by **O12**, against every later
+establish a permanent full-board defense by **O10**, against every later
 legal X move. The full default command below replays every constituent proof
 and verifies the opening composition.
 
-The game need not finish by O12. This is a continuation from the specified
+The game need not finish by O10. This is a continuation from the specified
 two-round position, and leaves the empty-board perfect-play outcome open.
 It uses independently replayed Python/C++ certificates and is not yet
 formalized in Lean. Cells use `25*x+5*y+z`, with coordinates from 0 to 4.
@@ -55,7 +55,7 @@ These replies are always legal and yield exactly three destinations:
 
 | Destination after O4 | Occupied sets, after normalization when needed | Ordered X3/X4 histories | Constituent bound |
 |---|---|---:|---:|
-| Normal | `X4` contains `{1,121}`; `O4={0,31,62,124}` | 14,042 | O12 |
+| Normal | `X4` contains `{1,121}`; `O4={0,31,62,124}` | 14,042 | O10 |
 | Early 124 | `X4={1,121,124,a}`; `O4={0,31,62,120}` | 355 | O8 |
 | Opposite corners | `X4={0,1,121,124}`; `O4={4,31,62,120}` | 2 | O7 |
 
@@ -90,7 +90,7 @@ still has at most four X marks, so X6 cannot have won. Partition by 91:
 
 | X6 condition | Exact roots | Complete constituent | Bound |
 |---|---:|---|---:|
-| 91 free | 253,460 | [Six-round continuation](../six_121/README.md) | O12 |
+| 91 free | 253,460 | [Six-round continuation](../six_121/README.md) | O10 |
 | 91 occupied by X | 6,670 | [Early-91 continuation](../early91_121/README.md) | O8 |
 
 These defenses handle immediate X fours before making their next scheduled
@@ -124,7 +124,7 @@ its moves and final certificates back to the actual board. A `handoff`
 node contains a checked permanent-defense certificate; an `OWIN` node has
 an actual completed O line.
 
-The round-twelve bound comes from the six-round constituent's bounded
-forced-block chains. All other routes reach their permanent defense by
+The round-ten bound comes from the [geometric triangle argument](../strategy_extensions/threat_closure_geometry.md)
+for the six-round constituent's forced-block chains. All other routes reach their permanent defense by
 round eight or earlier. No first-player restriction, greedy-move assumption,
 or maximum-potential assumption is used after the stated two-round root.

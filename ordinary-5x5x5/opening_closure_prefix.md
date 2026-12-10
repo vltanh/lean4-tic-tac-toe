@@ -259,12 +259,22 @@ of these lines and all three T cells. Choose its missing non-B cell:
 there are exactly `8*4 = 32` possibilities, with no duplicated roots
 and no simultaneous fours. O5 takes that missing cell.
 
-After the block, any other live line contains at most one B mark and
-at most one of the three T marks, so it has at most **two** X marks.
-Thus X6 cannot win or even create a four. Also, each of these T triples
+After the block, another live line through B contains none of the three
+T marks: the live B-stars are disjoint outside B. A line avoiding B meets
+the blocked line in at most one T mark. Thus every other live line has
+at most **one** X mark. Neither X6 nor X7 can create a four, leaving both
+O6 and O7 available for legal setup moves. The opponent may still intercept
+a planned setup cell. [General reset proof](strategy_extensions/threat_closure_geometry.md)
+
+Also, each of these T triples
 hits at most one remaining body diagonal; X6 can hit at most one more.
 Consequently O6 can safely start an unused remaining body diagonal.
-The precise permanent handoff after this one-turn delay is still open.
+The branch with X5=`{1,120,121,122,123}` and forced O5=124 now has a
+[complete continuation by O8](strategy_extensions/threat_closure_h124.md).
+The branch with X5=`{1,30,60,90,120}` and forced O5=0 has a second
+[complete continuation by O8](strategy_extensions/threat_closure_h0.md).
+The prefix reduction alone does not give permanent defenses for the other
+output families.
 
 ### The unused-diagonal partition and its 64 exceptions
 

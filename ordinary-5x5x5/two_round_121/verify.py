@@ -16,7 +16,7 @@ from two_round_121 import domains as d
 from two_round_121 import strategy as s
 
 DEPENDENCIES = {'early124_121': 8, 'opposite_121': 7, 'early33_121': 8,
-                'six_121': 12, 'early91_121': 8}
+                'six_121': 10, 'early91_121': 8}
 ROUTING = {
     'third_choices': 121, 'fourth_histories': 14399, 'normal_histories': 14042,
     'early124_histories': 355, 'opposite_histories': 2, 'reflected_early4': 1,
@@ -100,11 +100,11 @@ def exercise_continuations():
             _, node = s.advance(node, xp, family)
             used.append(xp)
         while node['mode'] not in ('handoff', 'OWIN'):
-            assert len(node['o']) < 12
+            assert len(node['o']) < 10
             xp = min(v.BOARD - set(node['x']) - set(node['o']))
             _, node = s.advance(node, xp, family)
             used.append(xp)
-        assert len(node['o']) <= 12
+        assert len(node['o']) <= 10
         if node['mode'] == 'handoff':
             v.check_cert(set(node['x']), set(node['o']), node['certificate'])
         else:
@@ -141,10 +141,10 @@ def verify(compiler='c++', routing_only=False):
             assert result['ordinary_maximum_round'] == bound
             report['dependencies'][name] = result
     report['continuation_adapter'] = exercise_continuations()
-    report.update(complete=True, ordinary_maximum_round=12)
+    report.update(complete=True, ordinary_maximum_round=10)
     print('VERIFIED complete ordinary defense from X2={1,121}, O2={31,62}: '
           'all 121 third X moves and 14,399 third/fourth histories, including '
-          'every early interception. O wins or establishes permanent defense by O12.', flush=True)
+          'every early interception. O wins or establishes permanent defense by O10.', flush=True)
     return report
 
 

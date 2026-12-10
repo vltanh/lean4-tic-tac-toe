@@ -293,7 +293,7 @@ def check_main_five():
             x = B2 | (line - B2 - {hole})
             assert len(x) == 5 and not x & O4
             assert [target for target in live if len(target & x) == 4] == [line]
-            assert live_max(x, O4 | {hole}) <= 2
+            assert live_max(x, O4 | {hole}) <= 1
             assert sum(bool(x & d) for d in DIAGONALS) <= 1
             k = next(i for i, d in enumerate(DIAGONALS) if not x & d)
             threat_diagonals[k] += 1
