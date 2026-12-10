@@ -7,6 +7,20 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [two new fourth-root policies](strategy_extensions/normal_double_fourth.md)
+close `X4={1,41,83,120}` and `{1,43,81,120}`, against
+O3=`{33,62,91}`, after O4=0. Their 116 fifth replies leaving 124 free
+enter the complete normal fifth theorem. The remaining X5=124 reply
+uses a new 6,441-position source and a complete 113-response collision
+book, both freshly replayed. Every continuation closes by O9. The
+exact combined inventory now has **45,809 fourth roots and 284 third
+roots**; no new complete third or second-move class is asserted.
+
+Seven further [owned-124 fifth policies](strategy_extensions/normal_owned124_reuse.md)
+use exact move-order exchanges into completed row and outer sources.
+They close three forced row cases and four quiet outer cases by O10.
+Their earlier fourth roots were already in the inventory.
+
 The [endpoint-zero controller](endpoint0_120/README.md) completes
 **X4=`{0,1,4,120}`, O3=`{33,62,91}`** after O4=3, by **O9**. Its default
 gate freshly checks every original source, 2,008,959 main-controller calls,
@@ -62,8 +76,8 @@ position inherits the O10 bound. Its fresh full gate checks all 119
 fourth moves, 13,455 exceptional setup histories and 25,990 actual new
 source handoffs. The empty-board outcome remains open.
 
-The [combined opening inventory](strategy_extensions/endpoint0_120_reuse.md)
-now contains **45,807 complete fourth roots and 284 complete third roots**,
+The [earlier combined opening inventory](strategy_extensions/endpoint0_120_reuse.md)
+contains **45,807 complete fourth roots and 284 complete third roots**,
 through O10. It preserves every policy in the prior 283-root union, whose
 274 and 267 input third sets overlap in 258 positions, and adds `{0,1,120}`.
 The 119 newly checked bindings plus 33,677 bindings in the pinned prior
