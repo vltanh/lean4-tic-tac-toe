@@ -264,7 +264,10 @@ def emit_solution(output, roots, graph, groups, by_position, offset):
             f'    (group{index}.result valid{index} ⟨{row}, by decide +kernel⟩).certifyAt (by decide +kernel)',
             f'  exact refute_opening (p := {p}) (r := opening{p}) (by decide +kernel) rest']
     lines += ['public theorem uniqueWinningOpening : ∀ p : Cell, winsOpening p ↔ p = 13 :=',
-        '  uniqueness_of_three reply0 reply1 reply4', f'end {output.name}']
+        '  uniqueness_of_three reply0 reply1 reply4',
+        'public theorem noncentralOpeningLoses (p : Cell) (h : p ≠ 13) :',
+        '    Outcome true empty (singleton p) :=',
+        '  noncentral_loses_of_three reply0 reply1 reply4 p h', f'end {output.name}']
     with (output / 'Solution.lean').open('x') as file:
         print('\n'.join(lines), file=file)
 

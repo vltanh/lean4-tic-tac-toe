@@ -75,6 +75,14 @@ theorem nodePacked {a b k : Nat} (p witness : Point) (forced : Bool)
     (proofs : linkProofs 4 3 k (put a p) b links) : Winning (k + 1) a b :=
   node p witness forced plans links ((Lanes.coverage_eq _ _ _ _ _ _ _ _) ▸ checked) proofs
 
+theorem openingPacked (p witness : Point)
+    (plans : List (Nat × Ordinary.Tactic 64)) (links : List Point)
+    (checked : Lanes.coverage 32 0 0 p witness false plans links = true)
+    (proofs : linkProofs 4 3 32 (put 0 p) 0 links) :
+    ∀ q : Point, q ≠ p → Winning 32 (put 0 p) (put 0 q) :=
+  Ordinary.play_opening (n := 4) (d := 3) width_pos p witness plans links
+    (target_geometry.symm ▸ (Lanes.coverage_eq _ _ _ _ _ _ _ _ ▸ checked)) proofs
+
 theorem transported {a b a' b' k : Nat} (g : Symmetry 4 3)
     (x : image g.forward a' = a) (o : image g.forward b' = b)
     (proven : Winning k a' b') : Winning k a b := by

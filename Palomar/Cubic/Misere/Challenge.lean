@@ -225,6 +225,11 @@ def Draw {α : Type u} (line : Marks α → Prop) : Prop :=
   (∃ p, ∀ n, survives line n (add empty p) empty) ∧
   (∀ n, survives line n empty empty)
 
+def DrawAfter {α : Type u} (line : Marks α → Prop) (p : α) : Prop :=
+  (∀ k, survives line k (add empty p) empty) ∧
+  (∀ k, ∃ r, legal (add empty p) empty r ∧
+    survives line k (record empty r) (add empty p))
+
 theorem odd_first_nonloss {n d : Nat} (hn : 2 ≤ n) (odd : n % 2 = 1) :
     ∃ (p : Cell n d), ∀ k, survives HasLine k (add empty p) empty := by
   sorry
@@ -236,6 +241,10 @@ theorem even_second_nonloss {n d : Nat} (hn : 2 ≤ n) (even : n % 2 = 0) (hd : 
 end Misere
 
 theorem large_cube_misere_draw (hn : 8 ≤ n) : Misere.Draw (@HasLine n 3) := by
+  sorry
+
+theorem large_cube_misere_opening_draw (hn : 8 ≤ n) (p : Cell n 3) :
+    Misere.DrawAfter (@HasLine n 3) p := by
   sorry
 
 def antipode (p : Cell n d) : Cell n d := fun i => (p i).rev

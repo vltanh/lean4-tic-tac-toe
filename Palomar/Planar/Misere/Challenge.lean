@@ -161,9 +161,18 @@ def Draw {α : Type u} (line : Marks α → Prop) : Prop :=
   (∃ p, ∀ n, survives line n (add empty p) empty) ∧
   (∀ n, survives line n empty empty)
 
+def DrawAfter {α : Type u} (line : Marks α → Prop) (p : α) : Prop :=
+  (∀ k, survives line k (add empty p) empty) ∧
+  (∀ k, ∃ r, legal (add empty p) empty r ∧
+    survives line k (record empty r) (add empty p))
+
 end Misere
 
 theorem misere_square_draw (hn : 4 ≤ n) : Misere.Draw (@HasLine n 2) := by
+  sorry
+
+theorem misere_square_opening_draw (hn : 4 ≤ n) (p : Cell n 2) :
+    Misere.DrawAfter (@HasLine n 2) p := by
   sorry
 
 end TicTacToe

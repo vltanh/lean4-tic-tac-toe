@@ -26,13 +26,13 @@ The **game value** is the outcome under optimal play from the empty board, where
 
 **Prior work.** Gardner gives the center strategy on the three-square, Cohen analyzes optimal play, and Levine computes the opening values. David Friedman reports the four-square draw. Cain et al. give line-covering pairings for ordinary play on larger squares. Gledel and Oijid give related strategies for splitting pairs in Avoider–Enforcer games. [Gardner](https://doi.org/10.1038/scientificamerican0871-102) · [Cohen](https://doi.org/10.2307/2688661) · [Levine, §5](https://erich-friedman.github.io/research/levine.pdf#page=32) · [Friedman](https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5) · [Gledel and Oijid, Lemma 6](https://drops.dagstuhl.de/storage/00lipics/lipics-vol254-stacs2023/LIPIcs.STACS.2023.34/LIPIcs.STACS.2023.34.pdf#page=4)
 
-**Our contribution.** Lean verifies every opening at $n=3$ and formalizes the four-square draw with a certified corner strategy. The formalization proves that a line-covering pairing gives each player a nonlosing strategy under misère rules, and applies that result to the known square pairings for $n\ge5$. [Misère square entry](Palomar/Planar/Misere/comparator.json) · [Formalized pairing argument](TicTacToe/Common/CompletePairing.lean#L75)
+**Our contribution.** Lean verifies every opening on misère squares of side at least three. It checks finite strategies on the three-square and four-square, and uses line-covering pairings for each opening at $n\ge5$. [Misère square entry](Palomar/Planar/Misere/comparator.json) · [Pairing argument](TicTacToe/Common/CompletePairing.lean)
 
 | Side length | Game value | Opening classification |
 | --- | --- | --- |
 | $n=3$ | Draw. | Lean proves that the center draws and every other opening loses. |
-| $n=4$ | Draw. | Every opening draws by [exhaustive search](#proofs-for-individual-openings). Lean certifies a corner draw. |
-| $n\ge5$ | Draw. | Every opening draws by the [pairing proof](#proofs-for-individual-openings) below. The Lean theorem gives the empty-board value. |
+| $n=4$ | Draw. | Lean proves that every opening draws. [Replay and symmetry](TicTacToe/2D/Misere/Four/Strategy.lean) |
+| $n\ge5$ | Draw. | Lean proves that every opening draws. [Pairing proof](#proofs-for-individual-openings) |
 
 ## Cubes (3D)
 
@@ -40,12 +40,12 @@ The **game value** is the outcome under optimal play from the empty board, where
 
 **Prior work.** Golomb and Hales describe how the first player wins by taking the center at side three and how the second player wins by taking it after any other opening. Patashnik solves Qubic, and Allis et al. independently verify its value. Cain, Raymond, and Källersjö prove the seven-cube draw and leave sides five and six open. Line-covering pairings were known from side eight onward. [Golomb and Hales, §3](https://library.slmath.org/books/Book42/files/golomb.pdf#page=6) · [§9(i)](https://library.slmath.org/books/Book42/files/golomb.pdf#page=15) · [Patashnik](https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/patashnik.pdf) · [Allis et al.](https://doi.org/10.1016/0004-3702(94)90004-3) · [Cain et al., Corollary 4.2](https://arxiv.org/html/2509.21494v1#S4) · [Open cases in Cain et al.](https://arxiv.org/html/2509.21494v1#S6.SS2) · [Larger pairings](https://arxiv.org/html/2509.21494v1#S2.SS5)
 
-**Our contribution.** The new game outcome is the ordinary six-cube draw after every opening. Lean checks an opening book that gives a defense in both move orders. For the known cases, Lean verifies every opening on the three-cube, a winning corner strategy in Qubic, and the draws at all sides from seven onward. [Six-cube manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf) · [Ordinary cube entries](Palomar/Cubic/Ordinary)
+**Our contribution.** Lean verifies the ordinary six-cube draw after every opening with an opening book that gives a defense in both move orders. For the known cases, Lean verifies every opening on the three-cube and in Qubic, and the draws at all sides from seven onward. [Six-cube manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf) · [Ordinary cube entries](Palomar/Cubic/Ordinary)
 
 | Side length | Game value | Opening classification |
 | --- | --- | --- |
 | $n=3$ | First-player win. | Lean proves that the center wins and every other opening loses. |
-| $n=4$ | First-player win. | Every opening wins by the published certificate. Lean verifies a corner strategy. [Qubic certificate](https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638) |
+| $n=4$ | First-player win. | Lean proves that every opening wins. [Qubic formalization](TicTacToe/3D/Normal/Four/README.md) |
 | $n=5$ | [Open](#open-questions). | [Open](#open-questions). |
 | $n=6$ | Draw. | Lean proves that every opening draws. |
 | $n\ge7$ | Draw. | Lean proves that every opening draws. |
@@ -56,13 +56,13 @@ The **game value** is the outcome under optimal play from the empty board, where
 
 **Our contribution.** On the three-cube, Lean verifies a winning non-antipodal reply after a center opening, refuting Gardner's claim about continuations. The antipodal coloring theorem strengthens the known existence result by giving a full line-free coloring with opposite colors on each antipodal pair for every cube of side at least four. Such a coloring gives a cooperative draw that follows central reflection. [Winning reply](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Antipodal colorings](TicTacToe/Common/DrawColoring.lean)
 
-Lean formalizes the center win and the odd-side reflection guarantee, extends the reflection argument to the second player on even sides, and derives the draws at $n\ge8$ from known line-covering pairings. For the three-cube opening classification, Lean's uniqueness theorem assumes minimax values checked by independent C++ replays. [Three-cube results](TicTacToe/3D/Misere/Three/README.md) · [Misère cube entry](Palomar/Cubic/Misere/comparator.json)
+Lean formalizes the center win and the odd-side reflection guarantee, extends the reflection argument to the second player on even sides, and proves that every opening draws at $n\ge8$. The three-cube has a separate Lean replay for the noncentral opening losses. [Three-cube results](TicTacToe/3D/Misere/Three/README.md) · [Misère cube entry](Palomar/Cubic/Misere/comparator.json)
 
 | Side length | Game value or guarantee | Opening classification |
 | --- | --- | --- |
-| $n=3$ | First-player win. | Lean proves the center win. Independent C++ replays supply the minimax values for the Lean theorem that every other opening loses. [Three-cube proof](TicTacToe/3D/Misere/Three/README.md) |
+| $n=3$ | First-player win. | The center wins. Every other opening loses. [Reflection and replay proofs](TicTacToe/3D/Misere/Three/README.md) |
 | $4\le n\le7$ | The first player can avoid losing on odd sides, and the second player can avoid losing on even sides. [Open game values](#open-questions). | [Open](#open-questions). |
-| $n\ge8$ | Draw. | Every opening draws by the [pairing proof](#proofs-for-individual-openings) below. The Lean theorem gives the empty-board value. |
+| $n\ge8$ | Draw. | Lean proves that every opening draws. [Pairing proof](#proofs-for-individual-openings) |
 
 ## Open questions
 
@@ -72,19 +72,19 @@ Lean formalizes the center win and the odd-side reflection guarantee, extends th
 
 ## Proofs for individual openings
 
-On the **misère four-square**, exhaustive search checks first-player nonloss after each opening and second-player nonloss from the empty board. [Search recurrence](TicTacToe/2D/Misere/Four/generate_certificate.py)
+On the **misère four-square**, Lean checks the corner and edge strategies and transports them to every opening using line-preserving symmetries. Central reflection gives the second player nonloss. [Lean theorem](TicTacToe/2D/Misere/Four/Strategy.lean) · [Replay generator](TicTacToe/2D/Misere/Four/generate_certificate.py)
 
-For **misère squares of side at least five and cubes of side at least eight**, the Lean draw theorems give the second player nonloss. The first player can also avoid losing after any prescribed opening by the following pairing argument. [Line-covering pairings](TicTacToe/Common/LargerBoards.lean) · [Pairing strategy](TicTacToe/Common/Pairing.lean)
+For **misère squares of side at least five and cubes of side at least eight**, a line-covering pairing gives the second player nonloss. The first player uses a pairing chosen for the prescribed opening. [Opening theorems](TicTacToe/Common/LargerBoards.lean) · [Pairing strategy](TicTacToe/Common/Pairing.lean)
 
 - On an even board, pair the unused cells to complete a line-covering pairing. Start at the prescribed cell. When the opponent opens a fresh pair, take its mate. Whenever the opponent closes the pair started by the first player, start a fresh pair if a move remains. The first player never owns both cells of a pair.
 - On an odd board, use a line-covering pairing that omits the prescribed cell. Pair any other unused cells, start at the omitted cell, and answer each opponent move with its mate. A finite matching check finds such pairings at side five in dimensions up to two and at side nine in dimensions up to three. Each matching assigns two distinct cells to every line and avoids the prescribed cell. On a larger board, choose a central interval of the base side length and group cells into slices by fixing their coordinates outside that interval. Give each slice one of the checked pairings, omitting the opening in the slice that contains it. The central segment of every full line is a full line in one slice and therefore contains a pair. [Slice construction](TicTacToe/Common/PairingExtension.lean)
 
-Run `python3 scripts/check_misere_openings.py` to reproduce the four-square search and the finite matching checks. [Checker](scripts/check_misere_openings.py)
+Lean checks the odd base pairings and their omissions. Run `python3 scripts/check_misere_openings.py` to reproduce the independent exhaustive search and matching checks. [Base certificates](TicTacToe/Common/OmittingPairings.lean) · [Checker and certificate generator](scripts/check_misere_openings.py)
 
 ## Proof outline
 
 - **Pairings and reflection.** In Maker–Breaker play, Maker tries to complete a line and Breaker tries to prevent every Maker line. Disjoint pairs that cover every line give Breaker a defense, which also gives a nonlosing strategy in ordinary play. On the ordinary seven-cube, an opening reduces the problem to assigning two free cells to each surviving line. On larger boards, pairings extend from even and odd base boards via slices. Central reflection gives the first player nonloss on odd misère boards and the second player nonloss on even misère boards. [Shared proofs](TicTacToe/Common) · [Manuscript](docs/paper/classical-outcomes/main.pdf)
-- **Qubic.** A corner opening gives the first player a strategy whose branches end in sequences of immediate threats. The certificate uses line-preserving symmetries and a shared check when several opponent replies admit the same forcing sequence. [Qubic formalization](TicTacToe/3D/Normal/Four/README.md)
+- **Qubic.** Corner and edge openings give the first player strategies whose branches end in sequences of immediate threats. Line-preserving symmetries give a winning strategy after every opening. The checker groups opponent replies that admit the same forcing sequence. [Qubic formalization](TicTacToe/3D/Normal/Four/README.md)
 - **Ordinary six-cube.** Symmetries reduce the opening cell. After Breaker’s second or third reply, the opening book assigns each surviving line to a component of free cells. Local defenses on disjoint components compose. For ordinary play, either player can use the defense, with the first player treating their opening mark as an extra defensive mark. [Defense composition](TicTacToe/Common/Positional.lean) · [Manuscript](TicTacToe/3D/Normal/Six/docs/paper/main.pdf)
 - **Misère three-cube.** Every full two-coloring has a monochromatic line. X takes the center and replies at the antipode of each O move. A line through the center uses a split antipodal pair. An X line off the center would reflect to an O line already on the board. Since the board cannot fill safely, O loses. Coordinate symmetries transport the computed replies to every noncentral opening. [Reflection proof](TicTacToe/3D/Misere/Three/CubicMisere.lean) · [Search specification](TicTacToe/3D/Misere/Three/KernelSearch.lean) · [Manuscript](TicTacToe/3D/Misere/Three/docs/paper/main.pdf)
 - **Three-square.** A finite recurrence asks whether the mover can force a win or can force at least a draw. After a safe move, forcing a win is equivalent to denying the opponent a draw or better. The proof reuses values from positions with fewer empty cells. [Opening theorems](TicTacToe/2D/Misere/Three/Planar.lean) · [Manuscript](TicTacToe/2D/Misere/Three/docs/paper/main.pdf)
@@ -105,7 +105,7 @@ Palomar/
 └── Cubic/
     ├── Ordinary/
     │   ├── Three/           three-cube opening classification
-    │   ├── Four/            Qubic corner win
+    │   ├── Four/            Qubic opening wins
     │   ├── Six/             six-cube draw
     │   └── AtLeastSeven/    draws for side seven and above
     └── Misere/              openings, reflection guarantees and large-board draws

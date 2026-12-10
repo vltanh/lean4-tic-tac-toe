@@ -22,6 +22,18 @@ def Draw {α : Type u} (line : Marks α → Prop) : Prop :=
   (∃ p, ∀ n, survives line n (add empty p) empty) ∧
   (∀ n, survives line n empty empty)
 
+/-- Both players can avoid a loss after the first player opens at `p`. -/
+def DrawAfter {α : Type u} (line : Marks α → Prop) (p : α) : Prop :=
+  (∀ k, survives line k (add empty p) empty) ∧
+  (∀ k, ∃ r, legal (add empty p) empty r ∧
+    survives line k (record empty r) (add empty p))
+
+theorem drawAfter_of_survives {α : Type u} {line : Marks α → Prop} {p : α}
+    (first : ∀ k, survives line k (add empty p) empty)
+    (second : ∀ k, survives line k empty empty) : DrawAfter line p := by
+  refine ⟨first, fun k => ?_⟩
+  exact ((second (k + 1)).2 p ⟨id, id⟩).resolve_left (first 0)
+
 private def Mirrors {α : Type u} (mate : α → α) (a b : Marks α) : Prop :=
   ∀ p, a p ↔ mate p = p ∨ b (mate p)
 

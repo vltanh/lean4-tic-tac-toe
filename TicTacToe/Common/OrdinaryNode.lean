@@ -167,22 +167,33 @@ private theorem available_on {size a b : Nat} (r : Fin size)
   simpa only [availableMask, missing_bit, Nat.testBit_two_pow_sub_one, r.isLt,
     decide_true, Bool.true_and, vacant] using h
 
+private theorem check_node (hn : 0 < n) {k a b : Nat} (p witness : Fin (n ^ d)) (forced : Bool)
+    (plans : List (Nat × Tactic (n ^ d))) (links : List (Fin (n ^ d)))
+    (checked : coversOrdinary (lineMasks n d) k a b p witness forced plans links = true)
+    (proofs : linkProofs n d k (put a p) b links) :
+    vacant a b p = true ∧ noReplyWin (lineMasks n d) (put a p) b = true ∧
+    vacant (put a p) b witness = true ∧
+    (!forced || hasLine (lineMasks n d) (put (put a p) witness)) = true ∧
+    (∀ r : Fin (n ^ d),
+      (if forced then bit witness else availableMask (n ^ d) (put a p) b).testBit r.val = true →
+      MaskWin n d k (put a p) (put b r)) := by
+  simp only [coversOrdinary_eq, Bool.and_eq_true_iff] at checked
+  obtain ⟨⟨⟨⟨⟨play, harmless⟩, canReply⟩, immediate⟩, coverage⟩, verified⟩ := checked
+  refine ⟨play, harmless, canReply, immediate, fun r covered => ?_⟩
+  have found := contains_bits.mp coverage r.val covered
+  rcases Bool.or_eq_true_iff.mp (Nat.testBit_or .. ▸ found) with recorded | linked
+  · obtain ⟨group, program, listed, applies⟩ := find_tactic recorded
+    exact Tactic.sound hn (List.all_eq_true.mp verified (group, program) listed) r applies
+  · obtain ⟨q, onList, eq⟩ := (Bitboard.mask_bit ..).mp linked
+    exact follow_link links proofs (Fin.ext eq ▸ onList)
+
 theorem play_node (hn : 0 < n) {k a b : Nat} (p witness : Fin (n ^ d)) (forced : Bool)
     (plans : List (Nat × Tactic (n ^ d))) (links : List (Fin (n ^ d)))
     (checked : coversOrdinary (lineMasks n d) k a b p witness forced plans links = true)
     (proofs : linkProofs n d k (put a p) b links) :
     MaskWin n d (k + 1) a b := by
-  simp only [coversOrdinary_eq, Bool.and_eq_true_iff] at checked
-  obtain ⟨⟨⟨⟨⟨play, harmless⟩, canReply⟩, immediate⟩, coverage⟩, verified⟩ := checked
-  have ready (r : Fin (n ^ d))
-      (covered : (if forced then bit witness else availableMask (n ^ d) (put a p) b).testBit r.val = true) :
-      MaskWin n d k (put a p) (put b r) := by
-    have found := contains_bits.mp coverage r.val covered
-    rcases Bool.or_eq_true_iff.mp (Nat.testBit_or .. ▸ found) with recorded | linked
-    · obtain ⟨group, program, listed, applies⟩ := find_tactic recorded
-      exact Tactic.sound hn (List.all_eq_true.mp verified (group, program) listed) r applies
-    · obtain ⟨q, onList, eq⟩ := (Bitboard.mask_bit ..).mp linked
-      exact follow_link links proofs (Fin.ext eq ▸ onList)
+  obtain ⟨play, harmless, canReply, immediate, ready⟩ :=
+    check_node hn p witness forced plans links checked proofs
   cases forced with
   | false =>
     exact play_replies hn p play harmless ⟨witness, canReply⟩
@@ -195,5 +206,16 @@ theorem play_node (hn : 0 < n) {k a b : Nat} (p witness : Fin (n ^ d)) (forced :
       simp only [Bool.not_true, Bool.false_or] at immediate
       exact play_threat_safe hn p witness play canReply
         (fun r => checked_reply_safe r harmless) immediate proceed
+
+/-- Check a prescribed opening by supplying a winning continuation against every reply. -/
+theorem play_opening (hn : 0 < n) {k : Nat} (p witness : Fin (n ^ d))
+    (plans : List (Nat × Tactic (n ^ d))) (links : List (Fin (n ^ d)))
+    (checked : coversOrdinary (lineMasks n d) k 0 0 p witness false plans links = true)
+    (proofs : linkProofs n d k (put 0 p) 0 links) :
+    ∀ q : Fin (n ^ d), q ≠ p → MaskWin n d k (put 0 p) (put 0 q) := by
+  obtain ⟨_, _, _, _, ready⟩ := check_node hn p witness false plans links checked proofs
+  intro q ne
+  have different : p.val ≠ q.val := fun h => ne (Fin.ext h.symm)
+  exact ready q (available_on q (by simp [vacant, put, bit, different]))
 
 end TicTacToe.Ordinary

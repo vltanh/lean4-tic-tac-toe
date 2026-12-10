@@ -68,7 +68,7 @@ sources:
   note: Lemma 6 gives related strategies for splitting pairs in Avoider–Enforcer games.
 related_formalizations: []
 status:
-  scope: All three-square opening values and the empty-board result for all larger squares.
+  scope: Opening values for all squares of side at least three.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -79,8 +79,8 @@ automation:
   spend_usd: not tracked
   notes: See CREDITS.md for the proof and verification workflow.
 fidelity:
-  divergences: The proof gives a corner opening that avoids loss at side four and derives the larger-square
-    draws from known line-covering pairings.
+  divergences: The four-square proof uses checked strategies and symmetry. The larger-square proof
+    uses completed pairings and, on odd sides, base pairings that omit the prescribed opening.
 review:
   status: self-assessed
   reviewers: []
@@ -123,5 +123,9 @@ alignment:
     note: Only the center permits a draw, and no misère opening permits a forced win.
   - source: Friedman, Optimal mnk-games; the manuscript, Misère play
     lean: TicTacToe.misere_square_draw
+    module: TicTacToe.«2D».Misere.Outcomes
+    status: proved
+  - source: The repository proof for individual openings
+    lean: TicTacToe.misere_square_opening_draw
     module: TicTacToe.«2D».Misere.Outcomes
     status: proved

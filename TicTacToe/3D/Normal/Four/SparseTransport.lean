@@ -39,7 +39,7 @@ private theorem Permutation.image_or (g : Permutation size) (a b : Nat) :
     simp only [Nat.testBit_or, image_bit_outside _ _ i outside]
     rfl
 
-private theorem Permutation.image_cell (g : Permutation size) (p : Fin size) :
+theorem Permutation.image_cell (g : Permutation size) (p : Fin size) :
     image g.forward (bit p) = bit (g.forward p) := by
   apply Nat.eq_of_testBit_eq
   intro i

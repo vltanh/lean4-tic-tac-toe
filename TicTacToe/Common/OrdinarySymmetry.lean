@@ -119,19 +119,23 @@ private theorem push_line (hn : 0 < n) (P : Permutation (n ^ d)) (perm : Preserv
     change m (cell hn (P.backward p))
     exact same ▸ owned s
 
+theorem Permutation.push_hasLine (hn : 0 < n) (P : Permutation (n ^ d))
+    (perm : Preserves n d P) (back : Preserves n d P.inverse) (m : Marks (Cell n d)) :
+    HasLine (P.push hn m) ↔ HasLine m := by
+  constructor
+  · intro h
+    have backLine := push_line hn P.inverse back h
+    have same : P.inverse.push hn (P.push hn m) = m := by
+      funext p
+      simp only [push, inverse, Bitboard.index_cell, P.back_forward, Bitboard.cell_index]
+    rwa [same] at backLine
+  · exact push_line hn P perm
+
 theorem Permutation.play (hn : 0 < n) (P : Permutation (n ^ d))
     (perm : Preserves n d P) (back : Preserves n d P.inverse)
     (k : Nat) {a b : Marks (Cell n d)} (h : Wins HasLine k a b) :
     Wins HasLine k (P.push hn a) (P.push hn b) := by
-  have line_iff (m : Marks (Cell n d)) : HasLine (P.push hn m) ↔ HasLine m := by
-    constructor
-    · intro h
-      have backLine := push_line hn P.inverse back h
-      have same : P.inverse.push hn (P.push hn m) = m := by
-        funext p
-        simp only [push, inverse, Bitboard.index_cell, P.back_forward, Bitboard.cell_index]
-      rwa [same] at backLine
-    · exact push_line hn P perm
+  have line_iff := P.push_hasLine hn perm back
   let forward (p : Cell n d) := cell hn (P.forward (index p))
   let backward (p : Cell n d) := cell hn (P.backward (index p))
   have inv₁ (p : Cell n d) : backward (forward p) = p := by

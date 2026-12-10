@@ -258,12 +258,12 @@ private theorem pack_shortLine (l : Line (k + 2 * pad) d) (t : Fin k) :
     rw [pack_interior _ _ _ h]
     simp [point, shortLine, shortAxis_eval]
 
-private def pairInside (pairs : ∀ m, m ≤ d → Pairing (Cell k m))
+private def pairInside (pairs : ∀ b : Slice k pad d, Pairing (Cell k b.dim))
     (p : Σ b : Slice k pad d, Cell k b.dim) : Σ b : Slice k pad d, Cell k b.dim :=
-  ⟨p.1, (pairs _ p.1.dim_le).mate p.2⟩
+  ⟨p.1, (pairs p.1).mate p.2⟩
 
 private noncomputable def pairSlices
-    (pairs : ∀ m, m ≤ d → Pairing (Cell k m)) : Pairing (Cell (k + 2 * pad) d) where
+    (pairs : ∀ b : Slice k pad d, Pairing (Cell k b.dim)) : Pairing (Cell (k + 2 * pad) d) where
   mate p := let q := pairInside pairs (unpack k pad p)
     pack q.1 q.2
   swap p := by
@@ -276,9 +276,9 @@ private noncomputable def pairSlices
     rw [h]
     exact pack_inside p
 
-private theorem pairSlices_pack (pairs : ∀ m, m ≤ d → Pairing (Cell k m))
+private theorem pairSlices_pack (pairs : ∀ b : Slice k pad d, Pairing (Cell k b.dim))
     (b : Slice k pad d) (q : Cell k b.dim) :
-    (pairSlices pairs).mate (pack b q) = pack b ((pairs _ b.dim_le).mate q) := by
+    (pairSlices pairs).mate (pack b q) = pack b ((pairs b).mate q) := by
   change pack (pairInside pairs (unpack k pad (pack b q))).1
     (pairInside pairs (unpack k pad (pack b q))).2 = _
   rw [unpack_pack]
@@ -291,29 +291,55 @@ private theorem pack_inj (b : Slice k pad d) (p q : Cell k b.dim) :
   apply Option.some.inj
   rw [← packed_trim b p j, ← packed_trim b q j, he]
 
-/-- Enlarge a cube by adding the same number of levels at each end of each axis.
-A line has its central segment in the slice determined by its fixed outer coordinates. -/
-public theorem extend_pairing {k d pad : Nat}
-    (base : ∀ m, m ≤ d → ∃ P : Pairing (Cell k m), P.Covers HasLine empty) :
-    ∃ P : Pairing (Cell (k + 2 * pad) d), P.Covers HasLine empty := by
-  classical
-  let pairs (m : Nat) (h : m ≤ d) := Classical.choose (base m h)
-  refine ⟨pairSlices pairs, ?_⟩
+private theorem pairSlices_cover (pairs : ∀ b : Slice k pad d, Pairing (Cell k b.dim))
+    (covers : ∀ b, (pairs b).Covers HasLine empty) :
+    (pairSlices pairs).Covers HasLine empty := by
   intro marks _ line
   obtain ⟨l, ⟨i, hi⟩, full⟩ := line
   let b := lineSlice k pad l
-  let Q := pairs b.dim b.dim_le
+  let Q := pairs b
   have short : HasLine (fun p => marks (pack b p)) :=
     ⟨shortLine k pad l, short_varies l hi, fun t => by
       change marks (pack (lineSlice k pad l) (point (shortLine k pad l) t))
       rw [pack_shortLine]
       exact full (inner pad t)⟩
-  have cover : Q.Covers HasLine empty := Classical.choose_spec (base b.dim b.dim_le)
+  have cover : Q.Covers HasLine empty := covers b
   obtain ⟨p, ne, own, both⟩ := cover _ (fun _ _ h => h) short
   refine ⟨pack b p, ?_, own, ?_⟩
   · rw [pairSlices_pack]
     exact fun eq => ne (pack_inj b _ _ eq)
   · rw [pairSlices_pack]
     exact both
+
+/-- Enlarge a cube by adding the same number of levels at each end of each axis.
+A line has its central segment in the slice determined by its fixed outer coordinates. -/
+public theorem extend_pairing {k d pad : Nat}
+    (base : ∀ m, m ≤ d → ∃ P : Pairing (Cell k m), P.Covers HasLine empty) :
+    ∃ P : Pairing (Cell (k + 2 * pad) d), P.Covers HasLine empty := by
+  let pairs (b : Slice k pad d) := Classical.choose (base b.dim b.dim_le)
+  exact ⟨pairSlices pairs, pairSlices_cover pairs (fun b => Classical.choose_spec (base b.dim b.dim_le))⟩
+
+/-- Keep the prescribed cell unpaired in the slice that contains it. -/
+public theorem extend_pairing_omitting {k d pad : Nat} (hk : 0 < k)
+    (base : ∀ m, m ≤ d → ∀ p : Cell k m,
+      ∃ P : Pairing (Cell k m), P.Covers HasLine empty ∧ P.mate p = p)
+    (p : Cell (k + 2 * pad) d) :
+    ∃ P : Pairing (Cell (k + 2 * pad) d), P.Covers HasLine empty ∧ P.mate p = p := by
+  classical
+  let target := unpack k pad p
+  let omitted (b : Slice k pad d) : Cell k b.dim :=
+    if h : target.1 = b then h ▸ target.2 else fun _ => ⟨0, hk⟩
+  let pairs (b : Slice k pad d) := Classical.choose (base b.dim b.dim_le (omitted b))
+  refine ⟨pairSlices pairs, pairSlices_cover pairs (fun b => (Classical.choose_spec
+    (base b.dim b.dim_le (omitted b))).1), ?_⟩
+  have fixed := (Classical.choose_spec (base target.1.dim target.1.dim_le (omitted target.1))).2
+  have same : omitted target.1 = target.2 := by simp [omitted]
+  change (pairs target.1).mate (omitted target.1) = omitted target.1 at fixed
+  rw [same] at fixed
+  calc
+    (pairSlices pairs).mate p = (pairSlices pairs).mate (pack target.1 target.2) :=
+      congrArg _ (pack_inside p).symm
+    _ = pack target.1 target.2 := by rw [pairSlices_pack, fixed]
+    _ = p := pack_inside p
 
 end TicTacToe

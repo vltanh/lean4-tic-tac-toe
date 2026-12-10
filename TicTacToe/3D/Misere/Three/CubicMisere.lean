@@ -636,13 +636,11 @@ private theorem incompatible {v a b} (h : Outcome v a b) :
 def singleton (p : Cell) : Marks := insert empty p
 def winsOpening (p : Cell) : Prop := Outcome false empty (singleton p)
 
-private theorem refute {p q : Cell} (ne : q ≠ p)
+private theorem reply_wins {p q : Cell} (ne : q ≠ p)
     (safe : ¬ hasLine (singleton q))
     (h : Outcome false (singleton p) (singleton q)) :
-    ¬ winsOpening p := by
-  have first : Outcome true empty (singleton p) :=
-    Outcome.win q ⟨fun e => e, fun e => e.elim ne False.elim⟩ safe h
-  exact incompatible first
+    Outcome true empty (singleton p) :=
+  Outcome.win q ⟨fun e => e, fun e => e.elim ne False.elim⟩ safe h
 
 theorem singleton_safe (p : Cell) : ¬ hasLine (singleton p) := by
   rintro ⟨l, hl, h1, h2, _⟩
@@ -654,7 +652,28 @@ private theorem orbits : ∀ p : Cell,
     representative p = 0 ∨ representative p = 1 ∨ representative p = 4 ∨
     p = 13 := by decide
 
-/-- These three exact refutations suffice for uniqueness on all 27 cells. -/
+/-- The winning replies at the noncentral representatives give a win against every
+noncentral opening. -/
+theorem noncentral_loses_of_three
+    (corner : Outcome false (singleton 0) (singleton 14))
+    (edge : Outcome false (singleton 1) (singleton 3))
+    (face : Outcome false (singleton 4) (singleton 14)) :
+    ∀ p : Cell, p ≠ 13 → Outcome true empty (singleton p) := by
+  intro p offCenter
+  have win : Outcome true empty (singleton (representative p)) := by
+    rcases orbits p with h0 | h1 | h4 | hc
+    · rw [h0]
+      exact reply_wins (by decide) (singleton_safe 14) corner
+    · rw [h1]
+      exact reply_wins (by decide) (singleton_safe 3) edge
+    · rw [h4]
+      exact reply_wins (by decide) (singleton_safe 14) face
+    · exact (offCenter hc).elim
+  have transported := moveOutcome p win
+  change Outcome true empty (rename p (insert empty (representative p))) at transported
+  rw [rename_insert, ← sym_first p, sym_invol] at transported
+  exact transported
+
 theorem uniqueness_of_three
     (corner : Outcome false (singleton 0) (singleton 14))
     (edge : Outcome false (singleton 1) (singleton 3))
@@ -663,18 +682,9 @@ theorem uniqueness_of_three
   intro p
   constructor
   · intro h
-    have hRep := moveOutcome p h
-    change Outcome false empty (rename p (insert empty p)) at hRep
-    rw [rename_insert, sym_first] at hRep
-    change winsOpening (representative p) at hRep
-    rcases orbits p with h0 | h1 | h4 | hc
-    · rw [h0] at hRep
-      exact False.elim ((refute (by decide) (singleton_safe 14) corner) hRep)
-    · rw [h1] at hRep
-      exact False.elim ((refute (by decide) (singleton_safe 3) edge) hRep)
-    · rw [h4] at hRep
-      exact False.elim ((refute (by decide) (singleton_safe 14) face) hRep)
-    · exact hc
+    apply Classical.byContradiction
+    intro offCenter
+    exact incompatible (noncentral_loses_of_three corner edge face p offCenter) h
   · rintro rfl
     exact centerWins
 

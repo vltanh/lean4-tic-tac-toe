@@ -1,7 +1,7 @@
 version: v0.4
 project:
-  name: A winning corner opening in Qubic
-  description: The first player wins on the ordinary four-cube by opening in a corner.
+  name: Opening wins in Qubic
+  description: Every opening wins for the first player on the ordinary four-cube.
   authors:
   - name: The-Anh Vu-Le
     github: vltanh
@@ -40,10 +40,10 @@ sources:
   location: https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638
   relationship: adapts
   author_endorsement: not-contacted
-  note: The proof checks the portion of the certificate reachable from a corner opening.
+  note: The proof checks the corner and edge strategies and transports them by symmetry.
 related_formalizations: []
 status:
-  scope: The value of the ordinary four-cube from the empty board.
+  scope: The value of the ordinary four-cube after every opening.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -60,5 +60,9 @@ alignment:
   statements:
   - source: Patashnik, Qubic; mjqxxxx, Qubic proof certificate
     lean: TicTacToe.ordinary_four_cube_win
+    module: TicTacToe.«3D».Normal.Four.Strategy
+    status: proved
+  - source: mjqxxxx, Qubic proof certificate
+    lean: TicTacToe.ordinary_four_cube_opening_win
     module: TicTacToe.«3D».Normal.Four.Strategy
     status: proved

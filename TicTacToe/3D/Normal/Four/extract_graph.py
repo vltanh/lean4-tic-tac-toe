@@ -6,10 +6,11 @@ import json
 from pathlib import Path
 import sys
 
-parser = argparse.ArgumentParser(description='Extract a corner-opening proof from the Qubic TSV.')
+parser = argparse.ArgumentParser(description='Extract an opening proof from the Qubic TSV.')
 parser.add_argument('certificate', type=Path)
 parser.add_argument('verifier', type=Path)
 parser.add_argument('output', type=Path)
+parser.add_argument('--opening', type=int, choices=(0, 1), default=0)
 args = parser.parse_args()
 spec = importlib.util.spec_from_file_location('qubic_source', args.verifier)
 source = importlib.util.module_from_spec(spec)
@@ -80,7 +81,7 @@ def explore(a, b):
     if (a, b) in positions:
         return
     if (a, b) == (0, 0):
-        move, sequences = 0, []
+        move, sequences = args.opening, []
     else:
         node = cert[a, b]
         move, sequences = node.move, sorted(node.refutations, key=len)
