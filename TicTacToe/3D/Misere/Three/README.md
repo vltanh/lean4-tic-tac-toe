@@ -1,6 +1,6 @@
 # The winning opening in $3×3×3$ misère tic-tac-toe
 
-The center is the unique winning opening. The first player takes the center and replies to each opposing move at its antipode. A noncentral opening allows a reply that wins for the second player. [Manuscript (PDF)](docs/paper/main.pdf) · [LaTeX source](docs/paper/main.tex)
+The center is the unique winning opening. After taking the center, the first player can force a win by replying to each opposing move at its antipode. A noncentral opening allows a reply that wins for the second player. [Manuscript (PDF)](docs/paper/main.pdf) · [LaTeX source](docs/paper/main.tex)
 
 ## Rules and opening values
 
