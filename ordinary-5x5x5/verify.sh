@@ -55,6 +55,8 @@ python3 -B forced_fifth_clean/verify.py --composition-only
 python3 -B normal_six/verify.py
 # This package freshly checks its three narrow corner sources and their controller.
 python3 -B corner_normal/verify.py
+# The larger corner family includes its complete sources and ordinary controller.
+python3 -B alternate_corner_normal/verify.py
 python3 -B strategy_extensions/global_quiet_double_complete.py
 # The extensions bind to the complete source theorems replayed above.
 python3 -B strategy_extensions/verify.py
