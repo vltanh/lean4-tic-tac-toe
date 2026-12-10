@@ -22,7 +22,8 @@ def build(directory, jobs):
         source = directory / f"{name}.lean"
         with TemporaryDirectory(dir=directory.parent) as staging:
             target = Path(staging) / f"{name}.olean"
-            subprocess.run([str(Path(prefix) / "bin/lean"), "-j1", f"--root={directory.parent}",
+            subprocess.run([str(Path(prefix) / "bin/lean"), "-j1", "-DElab.async=false",
+                            f"--root={directory.parent}",
                             "-o", target, source], env=env, check=True)
             for artifact in Path(staging).iterdir():
                 if artifact != target:
