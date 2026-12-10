@@ -7,9 +7,19 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [pair-24 opening extension](strategy_extensions/normal_pair24_openings.md)
+adds **eight fourth positions and eight third positions**, bringing the
+exact union to **45,827 fourths and 297 thirds**. Its four physical
+[fifth sources](normal_owned124_pair24/README.md) freshly replay all 676
+original certificates and every nonterminal ordinary branch. The earlier
+adapter checks all 936 fifth and 107,640 sixth replies, eight transported
+permanent handoffs with continued play, and all 952 new third-to-fourth
+bindings. The new fourth policies close by O9 and the thirds by O10.
+The fixed-O3=91 subfamily has 289 thirds; no earlier move class is closed.
+
 The [compact-fiber opening controller](strategy_extensions/normal_fiber_openings.md)
 adds **ten complete fourth positions and five complete third positions**,
-bringing the exact union to **45,819 fourths and 289 thirds**. The new
+bringing its earlier subunion to **45,819 fourths and 289 thirds**. Its
 fourth policies close by O9; their third-position corollaries retain the
 historical O10 bound. The new [fifth sources](normal_owned124_fibers/README.md)
 replay 1,344 pure virtual leaves, six double-endpoint leaves and 678
