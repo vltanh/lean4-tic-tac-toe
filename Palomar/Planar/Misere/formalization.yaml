@@ -58,6 +58,14 @@ sources:
   relationship: background
   author_endorsement: not-contacted
   note: Section 2.5 gives the line-covering square pairings used for the larger misère draws.
+- title: Avoidance Games Are PSPACE-Complete
+  authors:
+  - Valentin Gledel
+  - Nacim Oijid
+  type: conference paper
+  location: https://doi.org/10.4230/LIPIcs.STACS.2023.34
+  relationship: background
+  note: Lemma 6 gives related strategies for splitting pairs in Avoider–Enforcer games.
 related_formalizations: []
 status:
   scope: All three-square opening values and the empty-board result for all larger squares.

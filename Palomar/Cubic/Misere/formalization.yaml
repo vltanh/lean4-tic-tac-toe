@@ -48,6 +48,14 @@ sources:
   author_endorsement: not-contacted
   note: Section 2.5 gives ordinary pairings for these cubes. The misère proof derives nonloss in both
     move orders from such pairings.
+- title: Avoidance Games Are PSPACE-Complete
+  authors:
+  - Valentin Gledel
+  - Nacim Oijid
+  type: conference paper
+  location: https://doi.org/10.4230/LIPIcs.STACS.2023.34
+  relationship: background
+  note: Lemma 6 gives related strategies for splitting pairs in Avoider–Enforcer games.
 related_formalizations: []
 status:
   scope: Unconditional center win and non-antipodal winning reply on the three-cube. Uniqueness in

@@ -137,8 +137,11 @@ avoids loss. On an even hypercube of positive dimension the second
 player can avoid loss.
 \end{theorem}
 
-A line-covering pairing gives both players a nonlosing strategy after
-it is completed by pairing unused cells, leaving at most one singleton.
+Gledel and Oijid give strategies for forcing the opponent to take a
+cell in every reserved pair in Avoider--Enforcer games~\cite[Lemma~6]{gledel-oijid}.
+For misère tic-tac-toe, the Lean proof shows that a line-covering
+pairing gives both players a nonlosing strategy. It pairs the unused
+cells, leaving at most one singleton.
 The first player takes the singleton if it exists or opens a fresh pair.
 After an opponent move in a fresh pair, take its mate. When the
 opponent closes a pair or takes the singleton, open a fresh pair if
@@ -223,6 +226,12 @@ mjqxxxx.
 D.~Friedman.
 \newblock \href{https://dfriedman.org/ramblings/2020/12/31/optimal-mnk.html}
   {Optimal mnk-games}, 2020.
+
+\bibitem{gledel-oijid}
+V.~Gledel and N.~Oijid.
+\newblock Avoidance Games Are PSPACE-Complete.
+\newblock \emph{STACS 2023}, LIPIcs 254, article 34.
+\href{https://doi.org/10.4230/LIPIcs.STACS.2023.34}{DOI}.
 \end{thebibliography}
 
 \end{document}
