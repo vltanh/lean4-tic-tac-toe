@@ -115,7 +115,26 @@ Its missing-corner interception is handled by a counter pair. A common
 rank symmetry supplies both virtual completions from one 112-position
 book; a plane argument limits exterior forced blocks to one. All later
 play closes by O9. The new input is 3,738 bytes, with local games of at
-most 15 cells. The sibling mixed-endpoint prefix remains outside this theorem.
+most 15 cells.
+
+The [second endpoint predecessor](strategy_extensions/global_quiet_double_endpoint_second.md)
+closes X4=`{1,4,120,123}`, O4=`{0,33,62,91}` through O10.
+All fixed X marks lie in one plane. Only two lines in that plane can
+produce exterior forced blocks, and blocking both leaves every surviving
+line with at most one X mark. This limits the counter's delay to two
+blocks. Its 10,057-byte input has 158 allocations, certifying 779 static
+handoffs with local games of at most 17 cells. Every one of the 12,995
+ordered X6/X7 histories is checked. General fourth-move roots remain open.
+
+A [quiet-setup exchange](strategy_extensions/threat_closure_quiet_setup.md)
+handles many earlier forced blocks without adding any response table.
+When X leaves the second setup corner free, O can interchange that corner
+with the forced block and reach exactly the same completed source state.
+The same identity also binds 2,622 six-X roots to complete forced-fifth
+controllers, including 342 early interceptions of 124. The adapter's
+remaining obligations are explicit: 259,746 quiet early interceptions,
+16 early nonstar fours, and 762 delayed interceptions. These are open
+positions of this adapter, not evidence that X can force a win.
 
 Two [early X0 interceptions](strategy_extensions/threat_closure_x0.md) are
 also complete through O7: X6=0 after the forced blocks at h=6 or h=26.

@@ -1,0 +1,158 @@
+# Reorder setup moves around a forced block
+
+This reduction connects the main quiet opening branch to existing complete
+ordinary continuations. It adds **no response table**. Its two unresolved
+interception domains are stated below; it does not close the whole opening.
+
+Write
+
+```
+B  = {1,120}
+O4 = {4,33,62,91}
+C  = {0,4,33,62,91,124}.
+```
+
+Start after any quiet X5 containing B, disjoint from O4, with both 0 and 124
+free. There are exactly `choose(117,3)-26 = 260,104` such positions.
+The 26 subtracted positions are the literal four roots that avoid both
+corners. In particular, this includes the 246,879 quiet positions whose
+preferred body diagonal `{0,31,62,93,124}` is unused, and also allows X to
+have taken 31 or 93 already.
+
+Play **O5=0**. Because X5 was quiet, X6 cannot win.
+
+## Complete ordinary branches
+
+### Quiet X6 and an available 124
+
+If 124 is free and X6 has no four, play O6=124. The next X7 is nonwinning,
+contains B, and is disjoint from C. This is exactly the complete
+[normal_six](../normal_six/README.md) domain. Its actual response interface
+supplies O7 and all later replies, with a permanent defense or actual O win
+by O10. The same route applies when the sole current X four has hole 124:
+O6=124 also blocks it.
+
+### A forced O6 block can precede the setup corner
+
+Suppose X6 has a four on L, with hole h different from 124. Play O6=h.
+If the next X7 move is not 124, play **O7=124** and invoke normal_six at the
+virtual position `(X7,C)`. Its returned O7 move is necessarily h, so its
+post-reply state has exactly the actual occupied sets:
+
+```
+actual:   O5=0, O6=h,   O7=124
+virtual:  O5=0, O6=124, O7=h.
+```
+
+There is no additional move when the source state is adopted.
+
+Here are the geometric reasons the reordering is safe. Every O4-live line
+contains at most one mark of B. If L meets B, the four on L and the other
+B mark form a five-mark core F; X6 has just one further mark. Every other
+live line contains at most one mark of F, by the separated B-stars and
+linearity. Thus it contains at most two marks of X6. If L avoids B, X6 is
+exactly B together with the four marks of L; another live line meets each
+of these parts at most once, again giving at most two X marks. Blocking h
+therefore leaves the next X7 move unable to make a four or win.
+
+The virtual X7 is also nonwinning: L still has exactly four X marks, and
+every other C-live line has at most three. Its only current four has hole h.
+An O move from C cannot win immediately: the only line with four C marks
+is `{4,33,62,91,120}`, whose missing 120 is already X. Consequently every
+ordinary nonlosing response, including normal_six's response, must be h.
+
+The gate also checks directly that two distinct current fours against
+O4+{0} require at least **eight** X marks. Thus X6 never presents two
+incompatible blocking obligations.
+
+### Twenty complete forced-star controllers accept a preplayed 0
+
+For any of the 20 holes in
+[forced_fifth_clean](../forced_fifth_clean/README.md), let F be its exact
+five-X four-root. Consider any
+
+```
+X6 = F + {q},     O5 = O4 + {0},
+q outside F, O5 and {h}.
+```
+
+Play O6=h. In the complete source controller, the virtual order is
+O5=h, X6=q, O6=0: its priority list starts with 0, and 0 is free there.
+The two post-O6 positions are identical. Adopt that source state directly.
+This proves **2,280 complete six-X continuations**, 114 per hole, by O10.
+No assumption about the next X7 move is needed; its 124 interception is
+already part of the complete source theorem.
+
+This argument also covers the 342 early X6=124 star-fours. Their holes are
+121,122,123, and their existing complete
+[121](../forced_fifth121/README.md) and
+[122/123](../forced_fifth_neighbors/README.md) controllers also begin their
+setup priority with 0. Each has 114 possible extra marks. Exchanging O5=0
+and O6=h reaches the exact source post-O6 state and gives a permanent
+defense by O9.
+
+## Exact remaining domains
+
+These are open obligations of this adapter, not failed game positions.
+
+| Pending actual O turn | Exact unresolved domain | Positions |
+|---|---|---:|
+|O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots|259,746|
+|O6 after X6=124|A four on a line avoiding B|16|
+|O7 after O6=h and X7=124|h is 20, 24, 100 or 104; X7=F_h+{q,124}, q ranges over 113 cells|452|
+|O7 after O6=h and X7=124|L is one of 62 C-live lines avoiding B, h lies on L; X7=B+(L−{h})+{124}|310|
+
+The two delayed rows comprise **762 distinct X7 positions**. No move-order
+enumeration is needed. The nonstar count is62×5, rather than54×5: the eight
+lines meeting 31 or 93 also belong to this earlier domain, even though the
+normal_six dispatch places them in its endpoint-owned subfamilies.
+
+For each of the four corner-star holes, the existing corner controller was
+also tested for the alternative exchange O6=r followed by virtual O7=0.
+Its actual seventh replies are 43/81 or 83/41, so that particular shortcut
+does not supply these 452 states. This is only a limitation of that reply
+order.
+
+## Transport for the both-corner subdomain
+
+The independently checked maps
+
+```
+g(x,y,z) = (x,4-z,4-y)
+k(x,y,z) = (y,4-z,4-x)
+```
+
+preserve every winning line and O4. They map O4+{24,100} and O4+{20,104},
+respectively, to C. Both map the fixed X set `{0,1,120,124}` to
+`{19,24,100,120}`. Thus completing either available other body diagonal's
+two corners reaches the precise fixed-base domain of
+[corner_normal](../corner_normal/README.md), once the intervening ordinary
+safety and corner-interception obligations have been discharged. These
+identities do not assert that the earlier setup is already complete.
+
+## Checked interface and proof dependencies
+
+Run from the repository root:
+
+```sh
+python3 -B ordinary-5x5x5/strategy_extensions/threat_closure_quiet_setup.py
+```
+
+The gate regenerates all 109 lines, proves the incidence and forced-reply
+bounds, binds all 2,622 retimed source positions, reconstructs all 762 delayed
+residual states, and checks both corner-normal transport identities. Actual
+adapter fixtures exercise the quiet counter, its actual O win, a delayed
+corner-star block, a delayed nonstar block, and the late124 interception in
+the complete clean source. Three embedded literal certificates are freshly
+checked; a selected clean-source entry is also checked at its actual state.
+
+The complete normal_six, forced_fifth_clean, forced_fifth121, and
+forced_fifth_neighbors theorems are explicit prior dependencies. This small
+gate does not rerun their full archives or count them as newly proved data.
+
+`start(x5)` plays O5=0. `advance(node,xp,family)` returns each actual O move
+and the next state along a closed route. The delegated source never repeats
+an already played O move. A pending unresolved turn raises `OpenBranch`,
+whose `.state` records the exact X/O position and whether 124 was intercepted
+early or late; no reply or handoff is fabricated. The report explicitly
+sets `complete_opening_strategy` and `empty_board_solution_claimed` to false.
