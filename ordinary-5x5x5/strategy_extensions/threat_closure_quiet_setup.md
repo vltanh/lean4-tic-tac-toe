@@ -1,8 +1,9 @@
 # Reorder setup moves around a forced block
 
 This reduction connects the main quiet opening branch to existing complete
-ordinary continuations. The move exchanges add **no response table**; a
-separate small source now closes all sixteen early nonstar fours. Its two unresolved
+ordinary continuations. Published source tables and twelve extracted literal
+guards now also close 13,094 quiet early interceptions and 22 delayed cases.
+The separate early nonstar source still closes all sixteen fours. Its two unresolved
 interception domains are stated below; it does not close the whole opening.
 
 Write
@@ -110,7 +111,26 @@ adapter uses the theorem's permanent O6 cover directly; its other X6 moves
 already follow the normal route above. The roots are derived from the
 covers' unused cells and x/y symmetry, without an additional response book.
 These nine states reduce the unresolved quiet early-interception count
-from 259,746 to **259,737**.
+from 259,746 to 259,737 before the next reuse is applied.
+
+### Published outer and startup sources close 13,094 more early branches
+
+The [outer/startup reuse](opening_outer_reuse.md) applies after actual O5=0.
+For quiet X6 containing 124, play O6=24 when X owns 100 and 24 is free;
+otherwise play 104 when X owns 20 and 104 is free. The exact G/J coordinate
+maps send these boards to the complete outer H7 source. The two regions
+contain 12,979 distinct roots, each finishing by O8.
+
+The remaining 115 roots containing `{1,24,104,120,124}` adopt the complete
+startup source: play 100 unless X owns 100, then 20. They are disjoint from
+both outer regions and the prior nine roots. All 13,094 new entries have
+quiet X5 predecessors and legal replies for every subsequent X choice.
+
+The same source also exchanges an actual forced O6=h with a virtual corner
+move before delayed X7=124. Its 713-state domain overlaps 694 already-complete
+forced-star routes, adding 19 pending states. Twelve literal O7 guards add
+three more after their nine-state overlap is removed. The adapter therefore
+closes exactly 22 of the formerly pending 762 delayed states, through O8.
 
 ## Exact remaining domains
 
@@ -118,19 +138,20 @@ These are open obligations of this adapter, not failed game positions.
 
 | Pending actual O turn | Exact unresolved domain | Positions |
 |---|---|---:|
-|O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots, excluding the nine complete roots|259,737|
-|O7 after O6=h and X7=124|h is 20, 24, 100 or 104; X7=F_h+{q,124}, q ranges over 113 cells|452|
-|O7 after O6=h and X7=124|L is one of 62 C-live lines avoiding B, h lies on L; X7=B+(L−{h})+{124}|310|
+|O6 after X6=124|Quiet X6 from the stated 260,104 X5 roots, excluding the nine literal-cover and 13,094 outer/startup roots|246,643|
+|O7 after O6=h and X7=124|The former 452 corner-star positions, excluding six newly retimed states|446|
+|O7 after O6=h and X7=124|The former 310 nonstar positions, excluding sixteen newly closed states|294|
 
-The two delayed rows comprise **762 distinct X7 positions**. No move-order
-enumeration is needed. The nonstar count is62×5, rather than54×5: the eight
+The two delayed rows now comprise **740 distinct X7 positions**. The original
+762-state domain is reconstructed before subtracting the exact 22 new cases. No move-order
+enumeration is needed. The nonstar count is 62×5, rather than 54×5: the eight
 lines meeting 31 or 93 also belong to this earlier domain, even though the
 normal_six dispatch places them in its endpoint-owned subfamilies.
 
 For each of the four corner-star holes, the existing corner controller was
 also tested for the alternative exchange O6=r followed by virtual O7=0.
 Its actual seventh replies are 43/81 or 83/41, so that particular shortcut
-does not supply these 452 states. This is only a limitation of that reply
+does not supply the original 452 states. This is only a limitation of that reply
 order.
 
 ## Transport for the both-corner subdomain
@@ -160,16 +181,19 @@ python3 -B ordinary-5x5x5/strategy_extensions/threat_closure_quiet_setup.py
 
 The gate regenerates all 109 lines, proves the incidence and forced-reply
 bounds, binds all 2,622 retimed source positions and sixteen early nonstar
-roots plus nine quiet early interceptions, reconstructs all 762 delayed
-residual states, and checks both corner-normal transport identities. Actual
+roots plus nine quiet early interceptions, reconstructs the original 762
+delayed states and their exact 22-state subtraction, and checks both
+corner-normal transport identities. It also binds all 13,094 new early
+entries and exercises every newly closed delayed route. Actual
 adapter fixtures exercise the quiet counter, its actual O win, a delayed
-corner-star block, a delayed nonstar block, and the late124 interception in
+corner-star block, a delayed nonstar block, and the late 124 interception in
 the complete clean source. All sixteen new adapter routes also exercise
 their O7 permanent handoff and a later actual reply. Three embedded literal certificates are freshly
 checked; a selected clean-source entry is also checked at its actual state.
 
 The complete normal_six, forced_fifth_clean, forced_fifth121,
-forced_fifth_neighbors, early nonstar, and nine quiet-root theorems are explicit prior dependencies. This small
+forced_fifth_neighbors, early nonstar, nine quiet-root, and outer/startup reuse
+theorems are explicit prior dependencies. This small
 gate does not rerun their full archives or count them as newly proved data.
 
 `start(x5)` plays O5=0. `advance(node,xp,family)` returns each actual O move

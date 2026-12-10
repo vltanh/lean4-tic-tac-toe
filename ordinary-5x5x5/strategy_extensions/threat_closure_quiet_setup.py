@@ -24,6 +24,7 @@ from forced_fifth121 import strategy as row121
 from forced_fifth_neighbors import strategy as neighbors
 import threat_closure_early124_nonstar as early_nonstar
 import opening_transversal_roots as quiet_roots
+import opening_outer_reuse as outer_reuse
 
 BOARD = frozenset(range(125))
 B = frozenset((1, 120))
@@ -81,6 +82,7 @@ class Family:
         self.clean = {}
         self.rows = {}
         self._early_nonstar = None
+        self._outer_reuse = None
 
     @property
     def early_nonstar(self):
@@ -93,6 +95,12 @@ class Family:
         if self._normal is None:
             self._normal = normal.Family()
         return self._normal
+
+    @property
+    def outer_reuse(self):
+        if self._outer_reuse is None:
+            self._outer_reuse = outer_reuse.Family()
+        return self._outer_reuse
 
     def clean_family(self, h):
         if h not in self.clean:
@@ -177,6 +185,9 @@ def after_six(x6):
         if x-{124} in quiet_roots.book().roots:
             reply, child = quiet_roots.book().policy(x-{124})
             return reply, wrap('quiet_fifth_roots', child)
+        if outer_reuse.accepts_quiet(x):
+            reply, child = outer_reuse.start(x)
+            return reply, wrap('outer_reuse', child)
         raise OpenBranch('early_124', x, O5)
     if not current or current[0][0] == 124:
         assert not fours(x, C)
@@ -207,13 +218,17 @@ def advance(node, xp, family=None):
         h = node['hole']
         assert len(x) == 6 and o == O5 | {h} and h != 124
         if xp == 124:
-            raise OpenBranch('delayed_124', xx, o)
-        assert normal.d.position(xx) == xx
-        assert {q for q, _ in fours(xx, C)} == {h}
-        virtual_reply, source = normal.start(xx, family.normal)
-        assert virtual_reply == h
-        assert source['x'] == sorted(xx) and source['o'] == sorted(C | {h})
-        reply, child = 124, wrap('normal_six', source)
+            if not outer_reuse.accepts_delayed(x, h):
+                raise OpenBranch('delayed_124', xx, o)
+            reply, source = outer_reuse.delayed_start(x, h, family.outer_reuse)
+            child = wrap('outer_reuse', source)
+        else:
+            assert normal.d.position(xx) == xx
+            assert {q for q, _ in fours(xx, C)} == {h}
+            virtual_reply, source = normal.start(xx, family.normal)
+            assert virtual_reply == h
+            assert source['x'] == sorted(xx) and source['o'] == sorted(C | {h})
+            reply, child = 124, wrap('normal_six', source)
     else:
         assert mode == 'delegated'
         source = node['state']
@@ -227,6 +242,8 @@ def advance(node, xp, family=None):
             reply, source = early_nonstar.advance(source, xp, family.early_nonstar)
         elif node['source'] == 'quiet_fifth_roots':
             reply, source = quiet_roots.advance(source, xp)
+        elif node['source'] == 'outer_reuse':
+            reply, source = outer_reuse.advance(source, xp, family.outer_reuse)
         else:
             name = node['source']
             assert name in ('forced_fifth121', 'forced_fifth_neighbors')
@@ -255,7 +272,7 @@ FIXTURES = (
 )
 
 
-def verify():
+def _verify():
     assert all(len(line & B) <= 1 for line in LINES if not line & O4)
     assert all(len(a & b) <= 1 for a, b in combinations(LINES, 2))
     live = [line for line in LINES if not line & O5]
@@ -307,6 +324,7 @@ def verify():
                 assert len(extras) == 113
                 residual.update((core | {q, 124}, h) for q in extras)
     assert len(residual) == 452
+    prior_star_residual = set(residual)
     for line in nonstars:
         for h in line:
             core = B | (line-{h})
@@ -429,6 +447,53 @@ def verify():
         actual_replies += 2
         quiet_bindings += 1
     assert quiet_bindings == 9 and early_quiet-quiet_bindings == 259737
+
+    # The new quiet regions and delayed blocks adopt the exact published
+    # outer/startup sources. Their complete logical source replay is the
+    # separate opening_outer_reuse gate; these calls check this dispatcher.
+    reuse_counts, new_delayed, remaining = outer_reuse.d.residual_census()
+    reused_quiet = outer_reuse.d.quiet_domain()
+    reuse_modes, reuse_samples = {}, {}
+    for x6 in sorted(reused_quiet, key=lambda x: tuple(sorted(x))):
+        assert not fours(x6-{124}, O4) and not fours(x6, O5)
+        _, node = start(x6-{124})
+        q, node = advance(node, 124, family)
+        assert node['mode'] == 'delegated' and node['source'] == 'outer_reuse'
+        assert set(node['x']) == x6 and set(node['o']) == O5 | {q}
+        orientation = node['state']['orientation']
+        reuse_modes[orientation] = reuse_modes.get(orientation, 0)+1
+        reuse_samples.setdefault(orientation, node)
+        actual_replies += 1
+    assert reuse_modes == {'G': 6546, 'J': 6433, 'identity': 114, 'XY': 1}
+    for node in reuse_samples.values():
+        xp = min(BOARD-set(node['x'])-set(node['o']))
+        _, child = advance(node, xp, family)
+        assert child['mode'] == 'handoff'
+        actual_replies += 1
+    newly_closed = {(x6 | {124}, h) for x6, h in new_delayed}
+    assert len(newly_closed) == 22 and newly_closed <= residual
+    new_late_replies = 0
+    for x6, h in sorted(new_delayed, key=lambda row: (tuple(sorted(row[0])), row[1])):
+        last = next(p for p in sorted(x6-B) if not fours(x6-{p}, O4))
+        _, node = start(x6-{last})
+        q, node = advance(node, last, family)
+        assert q == h and node['mode'] == 'postponed'
+        q, node = advance(node, 124, family)
+        assert set(node['x']) == x6 | {124} and set(node['o']) == O5 | {h, q}
+        actual_replies += 2
+        if node['mode'] != 'handoff':
+            assert node['mode'] == 'delegated' and node['source'] == 'outer_reuse'
+            assert node['state']['mode'] == 'outer_reuse_later'
+            for p in BOARD-set(node['x'])-set(node['o']):
+                _, child = advance(node, p, family)
+                assert child['mode'] == 'handoff' and len(child['o']) == 8
+                new_late_replies += 1
+                actual_replies += 1
+    residual -= newly_closed
+    assert residual == {(x6 | {124}, h) for x6, h in remaining}
+    assert len(residual) == 740 and len(residual & prior_star_residual) == 446
+    assert len(residual-prior_star_residual) == 294
+    assert early_quiet-quiet_bindings-len(reused_quiet) == 246643
     for root, moves, label in (({1, 2, 3, 5, 120}, (124,), 'early_124'),
                                ({1, 32, 70, 95, 120}, (45, 124), 'delayed_124')):
         _, node = start(root)
@@ -444,12 +509,17 @@ def verify():
             'two_four_minimum_X_marks': two_four_minimum,
             'retimed_clean_sixth_roots': retimed,
             'retimed_early124_star_roots': row_retimed,
-            'closed_early124_quiet_roots': quiet_bindings,
-            'remaining_early124_quiet_roots': early_quiet-quiet_bindings,
+            'closed_early124_quiet_roots': quiet_bindings+len(reused_quiet),
+            'prior_nine_quiet_roots_preserved': quiet_bindings,
+            'new_early124_outer_roots': 12979,
+            'new_early124_startup_roots': 115,
+            'remaining_early124_quiet_roots': early_quiet-quiet_bindings-len(reused_quiet),
             'closed_early124_nonstar_roots': nonstar_bindings,
             'remaining_early124_nonstar_roots': 0,
-            'remaining_delayed_star_positions': 452,
-            'remaining_delayed_nonstar_positions': 310,
+            'new_delayed_positions': len(newly_closed),
+            'new_delayed_actual_later_replies': new_late_replies,
+            'remaining_delayed_star_positions': 446,
+            'remaining_delayed_nonstar_positions': 294,
             'remaining_delayed_positions': len(residual),
             'actual_source_adapter_replies': actual_replies,
             'normal_literal_fixture_handoffs': 3,
@@ -458,10 +528,16 @@ def verify():
             'prior_complete_sources': ['normal_six', 'forced_fifth_clean',
                                        'forced_fifth121', 'forced_fifth_neighbors',
                                        'threat_closure_early124_nonstar',
-                                       'opening_transversal_roots'],
+                                       'opening_transversal_roots', 'opening_outer_reuse'],
             'full_source_gates_replayed': False,
             'corner_normal_transport_identities': 2,
             'empty_board_solution_claimed': False}
+
+
+def verify():
+    from corner_normal.tables import bounded_runtime
+    with bounded_runtime():
+        return _verify()
 
 
 if __name__ == '__main__':

@@ -430,5 +430,13 @@ winning auxiliary sets are unreachable from the actual setup. No
 opponent reply in this fifth-move domain remains unresolved.
 
 Positions where physical O5=0 was already played are a different starting
-domain and require an explicit move-order or source-entry argument.
-The empty-board outcome and other earlier branches remain open.
+domain. The [explicit outer/startup source reuse](strategy_extensions/opening_outer_reuse.md)
+now closes 13,094 quiet early X6=124 roots in that domain and 22 additional
+delayed X7=124 roots, all by O8. Its 1,479,622 next-X bindings use the actual
+post-O6 occupied sets; delayed entries commute the actual forced block with
+the selected source corner and preserve the exact post-O7 board. Twelve
+literal guards handle the crossed-pair collisions. The complete prefix
+source replay is an explicit, hash-bound premise.
+
+The remaining O5=0 obligations are 246,643 quiet early and 740 delayed
+interceptions. The empty-board outcome and other earlier branches remain open.

@@ -148,9 +148,9 @@ and x/y symmetry cover all 1,808 next-X positions; their 17,591-byte data
 contains 329 planar allocations, with local games of at most 18 cells.
 Projecting existing defenses into a plane and repairing only damaged
 components avoided any additional ordinary search round. The adapter's
-remaining obligations, after the nine-root result below, are explicit:
-259,737 quiet early interceptions
-and 762 delayed interceptions. These are open
+remaining obligations, after the nine-root and source-reuse results below,
+are explicit: **246,643 quiet early interceptions and 740 delayed
+interceptions**. These are open
 positions of this adapter, not evidence that X can force a win.
 
 Two [literal covers now close nine complete quiet fifth roots](strategy_extensions/opening_transversal_roots.md),
@@ -160,6 +160,17 @@ only 1,723 bytes. Every one of their 1,035 X6 branches is checked: X6=124
 gets a permanent defense at O6, while every other reply enters the complete
 normal_six controller. All branches finish by O10. These roots are also
 integrated into the quiet-setup adapter.
+
+An [exact reuse of the completed outer and startup sources](strategy_extensions/opening_outer_reuse.md)
+now closes **13,094 additional quiet early interceptions** and **22 additional
+delayed interceptions** after actual O5=0. Each reaches a permanent defense
+by O8. The logical gate checks all 1,479,622 actual next-X bindings, all 716
+delayed entries in the broader reuse domain, twelve literal collision
+certificates, and every later-book continuation. It explicitly binds the
+previously completed full source replay. The integrated controller retains
+the nine quiet roots, all sixteen early nonstar fours, and its earlier
+forced-block routes; the remaining delayed domain is 446 corner-star and
+294 nonstar positions.
 
 A different [uniform counter construction](strategy_extensions/opening_transversal_screened.md)
 applies to **all 273,787 quiet main fifth-move positions**, including the
