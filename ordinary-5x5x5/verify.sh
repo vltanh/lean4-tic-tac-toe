@@ -35,6 +35,7 @@ python3 -B normal_expansion/verify.py
 python3 -B normal_diverse/verify.py
 python3 -B normal_transfer/verify.py
 python3 -B normal_seven/verify.py
+python3 -B normal_universal/verify.py
 # This composition replays all five constituents and the delayed-counter dependency.
 python3 -B two_round_121/verify.py
 python3 -B isolated_four/verify.py
