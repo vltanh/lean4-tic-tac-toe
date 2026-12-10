@@ -11,9 +11,10 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| 38,515 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/initial0_residual_reuse.md) chooses O4=4 or O4=120. Every continuation closes by O10. It extends the prior 4,504,851 checked fifth histories by 1,404 histories: 696 actual O wins and 708 exact source entries. |
+| 38,941 fourth-move roots containing 1, with O3=`{33,62,91}` | The [combined opening selector](strategy_extensions/initial0_square_reuse.md) closes every continuation by O10. The square source adds 426 roots with 49,842 checked fifth histories: 23,432 actual O wins and 26,410 exact source entries. |
 | Four specified third-move roots, with O2=`{33,62}` | Play O3=91. All 476 legal X4 children enter the [completed fourth-move family](strategy_extensions/opening_symmetry_reuse.md), through O10. |
-| 34,873 main fifth-move roots | The [combined source union and selector](strategy_extensions/initial0_residual_reuse.md) combines the complete outer-pair family with six new initially-owned-0 roots. Every selected root continues through O10. |
+| 35,083 main fifth-move roots | The [combined source union and selector](strategy_extensions/initial0_square_reuse.md) adds 210 distinct roots from the completed square-source prefix. Every selected root continues through O10. |
+| 228 specified square-prefix fifth roots | The [complete square-source controller](strategy_extensions/initial0_square_source.md) supplies all 6,441 source positions from 282 allocations in 14,536 bytes. A three-carrier proof and exact normal-source exchanges cover every earlier continuation through O10. |
 | 228 specified outer-pair fifth roots | The [complete outer-pair controller](initial0_outer_pair/README.md) checks all 6,441 new source positions, sixteen full later books and 2,962,860 actual X6/X7 histories. The normal-source theorem is an explicit premise; the ordinary bound is O10. |
 | Six specified initially-owned-0 fifth roots | Independent residual slice symmetries and a nine-cell row/column defense give a [2,779-byte interception certificate](strategy_extensions/initial0_residual_roots.md). All 339 anchor-bound source positions and 690 actual X6 branches are covered; the other route enters the completed normal source. |
 | Three specified initially-owned-0 corner fifth roots | The [complete corner controller](initial0_corner_roots/README.md) closes all three by O8. Its full gate checks all 12,882 source positions, complete later/interception books, and 38,985 actual X6/X7 histories. |
@@ -29,7 +30,7 @@ O4=`{4,33,62,91}`.
 | Larger normal corner family | All 7,160,125 nonwinning X7 positions containing `{19,100,120}`, against O6=`{0,4,33,62,91,124}`, close by O10. The [geometric strengthening](alternate_corner_normal/README.md) replaces a 5,461,512-case delay check with 78 direction checks, using unchanged source certificates. |
 | Distinct fixed-X24 normal family | All 7,160,125 nonwinning X7 positions containing `{19,24,120}`, against the same O6, close by O10. Its [independent sources and controller](initial0_normal/README.md) regenerate this domain directly; no symmetry with the fixed-X100 family is assumed. The earlier initially-owned-0 prefix remains separate. |
 | All eighteen current fours in the square outer source | With X7 containing `{19,20,24,120,124}` and O6=`{0,4,33,62,91,100}`, [sixteen direct defenses and two complete later books](strategy_extensions/initial0_outer_forced.md) close every current four by O8. Six carrier lines classify the entire domain. |
-| All four quiet forks in the same square source | The [two-diagonal argument](strategy_extensions/initial0_outer_forks.md) identifies exactly four roots. O7=72 supplies a permanent defense in each; all 444 next-X replies are checked. |
+| All six quiet forks in the larger fixed-four-X outer source | The [two-diagonal argument](strategy_extensions/initial0_outer_six_forks.md) identifies exactly six roots. O7=72 supplies a permanent defense in each, with local games of at most thirteen cells; all 666 next-X replies are checked. |
 
 The repository also retains its earlier complete normal, companion,
 corner, double-interception and fixed-prefix families. Their starting
@@ -49,8 +50,19 @@ allows each slice to use its own symmetry of its unblocked targets. For
 example, a center-and-corner slice has 4,608 active-cell symmetries, compared
 with 32 for the full plane. This gives more local allocations without
 rechecking a large ordinary game tree. The resulting full-board certificate
-still needs a fresh crossing matching. The lemma and the six completed
-roots above do not supply the entire missing outer source.
+still needs a fresh crossing matching. The lemma and completed square source above do not supply the entire
+missing outer source. Its quiet-fork subfamily is now complete, but the
+other quiet and current-four positions still require full coverage.
+
+The [crossing matching theorem](strategy_extensions/square_crossing_hall.md)
+reduces every available-cell instance after O7=72 to private cells, forced
+edges, and a theta graph. Its final condition has only one failing demand
+profile. The companion [O7=20 criterion](strategy_extensions/outer20_crossing_hall.md)
+has a subdivided K4 core; after the same reductions, total remaining demand
+not exceeding the number of shared cells is necessary and sufficient.
+The [ten-cell buffer lemma](strategy_extensions/square_buffer.md)
+gives explicit first replies and permanent pairs for a small local game.
+These are exact local tools, not complete outer-source policies.
 
 The [screened fork setup](strategy_extensions/opening_transversal_screened.md)
 works for all 273,787 quiet main fifth-move positions. Its two virtual
@@ -70,17 +82,20 @@ source adoption by O9. Those policies have not been supplied.
 
 ## Concrete remaining obligations
 
-The [combined source selector](strategy_extensions/initial0_residual_reuse.md)
-certifies 34,873 of the 273,819 main fifth-move roots. Its complement has
-238,946 roots. Within the 260,104 quiet roots with both setup corners free,
-27,674 are in this enlarged union. The six new initial0 roots close six
-former single-child gaps. The nearest 210 incomplete regular fourth roots
-each still have just one missing child, X5=0: 105 contain
-`{1,20,120}` and 105 are their coordinate-swap partners containing
-`{1,100,120}`. The report specifies the exact domains; those containment
-conditions alone do not define them. The larger initially-owned-0 source
-is still unfinished and is not used in these counts. Other roots have
-larger gaps. These counts permit different source controllers and O5 replies.
+The [combined source selector](strategy_extensions/initial0_square_reuse.md)
+certifies 35,083 of the 273,819 main fifth-move roots. Its complement has
+238,736 roots. Within the 260,104 quiet roots with both setup corners free,
+27,674 are in this enlarged union. The square source closes all 210 former
+single-child regular fourth gaps, and the updated census has no one- or
+two-child gaps in that frontier. Other fourth roots have larger gaps; the
+four completed third roots remain unchanged. The broader initially-owned-0
+source and earlier openings are still unfinished. These counts permit
+different source controllers and O5 replies.
+
+The two third roots `{1,20,120}` and `{1,100,120}`, against
+O2=`{33,62}` followed by O3=91, each now lack only the fourth move X4=4.
+Their missing fourth roots are coordinate-swap partners. A complete defense
+of either would close both earlier third roots; that defense is still missing.
 
 A separate move-order adoption supplies 32 further complete delayed
 continuations through O9, leaving 708 in that enlarged logical family.

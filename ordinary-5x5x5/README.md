@@ -7,19 +7,25 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-Independent [symmetries of residual slice targets](strategy_extensions/residual_slice_transport.md)
-now give a compact new defense. Each slice may use its own symmetry after
-O-blocked lines are removed; a fresh matching checks all crossing lines.
-A nine-cell row/column strategy supplies smaller local supports. Together
-these close [six full initially-owned-0 fifth roots](strategy_extensions/initial0_residual_roots.md)
-through O10 with **35 literal allocations in 2,779 bytes**, whose local
-games have at most thirteen cells. The updated [opening selector](strategy_extensions/initial0_residual_reuse.md)
-combines the complete outer-pair family with these sources, giving 34,873
-fifth roots and 38,515 fourth roots; four third roots remain
-complete. A separate [line-incidence reduction](strategy_extensions/initial0_prefix_reduction.md)
-reduces all 6,783 quiet initial0 fifth roots to one explicitly missing
-outer source. That source, earlier openings, and the empty-board outcome
-remain unresolved.
+The new [square-source argument](strategy_extensions/initial0_square_source.md)
+closes all 210 single-child gaps in the previous opening frontier. Only
+three live carriers can create an early four, so exact move-order exchanges
+reduce 228 complete fifth roots to **one 6,441-position source**. Its
+282 literal allocations occupy **14,536 bytes**; all source positions,
+including two complete later response books, pass fresh replay. The updated
+[opening selector](strategy_extensions/initial0_square_reuse.md) proves
+35,083 fifth roots and 38,941 fourth roots through O10. Four third roots
+remain complete.
+
+Three small logical tools make the local certificates simpler:
+[independent residual slice symmetries](strategy_extensions/residual_slice_transport.md),
+a [ten-cell buffered row/column defense](strategy_extensions/square_buffer.md),
+and an exact [theta-graph crossing criterion](strategy_extensions/square_crossing_hall.md).
+The latter reduces the remaining crossing assignment to three paths between
+two junctions. A separate [two-diagonal argument](strategy_extensions/initial0_outer_six_forks.md)
+classifies and closes all six quiet forks of the broader outer source.
+That broader source is still needed to close all 6,783 quiet initial0 fifth
+roots; earlier openings and the empty-board outcome remain unresolved.
 
 A new [geometric forced-block argument](strategy_extensions/threat_closure_geometry.md)
 replaces the delayed-counter verifier's **5,461,512 five-line checks** with
