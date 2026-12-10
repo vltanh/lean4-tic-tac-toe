@@ -1,0 +1,50 @@
+{
+  "format": "quiet-fifth-predecessor-logical-census-v1",
+  "source_commit": "5e059e206c88d0704a7e49c170f5e3fb8a80d98e",
+  "source_entry_git_blobs": {
+    "ordinary-5x5x5/strategy_extensions/threat_closure_quiet_setup.py": "153da4f1e480db0d7ead8d5b309bd0869d48f18d",
+    "ordinary-5x5x5/strategy_extensions/opening_outer_reuse_domains.py": "65004b345d70c9e5e55204c0af18f65fc57bf846",
+    "ordinary-5x5x5/strategy_extensions/opening_outer_reuse_verify.py": "f9a518fc7b4784f53f3f34aef09f87352885a9e9",
+    "ordinary-5x5x5/strategy_extensions/opening_outer_reuse_source.json": "50e2e3a045a3ce1a11875fe66c79e6d6a359423c",
+    "ordinary-5x5x5/strategy_extensions/opening_transversal_roots.py": "593d408b1a69ef6b08fbca14af194e7c58c685df",
+    "ordinary-5x5x5/strategy_extensions/opening_transversal_roots.json": "a82af1f194f92714faf89fab4662a41bc84d7868",
+    "ordinary-5x5x5/forced_fifth_clean/strategy.py": "9a0b152fd276df41322008ca65cd97ab1e318554",
+    "ordinary-5x5x5/normal_six/strategy.py": "9f4b7ce341cd3f775d9e6547a63ae2e3b9517546",
+    "ordinary-5x5x5/forced_fifth121/strategy.py": "1d090ff6004eeb9a10d305e8c82fc58b94246f03",
+    "ordinary-5x5x5/forced_fifth_neighbors/strategy.py": "0dfc0d19811f7b895cc2b0816f091c0f4e51676e",
+    "ordinary-5x5x5/strategy_extensions/threat_closure_early124_nonstar.py": "c26430255027c44e8f78b06ad259459b91ab17fa",
+    "ordinary-5x5x5/strategy_extensions/opening_outer_reuse.py": "955d34a7aba7c20c01ff7d5073d4c043e330b357"
+  },
+  "execution": {
+    "runtime": "JavaScript V8 via code execution",
+    "native_node_invocation_run": true,
+    "independent_census_agreed": true,
+    "full_source_archives_replayed": false,
+    "native_node_validation": "Called from main_prefix_reuse.cjs; standalone process exited0"
+  },
+  "result": {
+    "initial_quiet_roots": 260104,
+    "closed_whole_fifth_roots": 13461,
+    "prior_whole_fifth_roots": 9,
+    "new_whole_fifth_roots": 13452,
+    "closed_by_early_class": {
+      "row": 342,
+      "nonstar": 16,
+      "prior": 9,
+      "reuse": 13094
+    },
+    "unclosed_whole_fifth_roots": 246643,
+    "pending_delayed_states": 740,
+    "ordered_delayed_predecessors": 2514,
+    "distinct_delayed_predecessors": 1933,
+    "delayed_predecessor_multiplicities": {
+      "1": 1352,
+      "2": 581
+    },
+    "delayed_predecessors_outside_early_residual": 0,
+    "maximum_ordinary_round": 10,
+    "logical_dependency": "Published quiet_setup dispatcher and its complete source theorems",
+    "source_tables_replayed": false,
+    "empty_board_solution_claimed": false
+  }
+}

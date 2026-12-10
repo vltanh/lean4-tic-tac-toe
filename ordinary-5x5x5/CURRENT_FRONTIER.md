@@ -11,12 +11,15 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| 35,000 fourth-move roots containing1, with O3=`{33,62,91}` and4 free | Play O4=4. Every continuation reaches an O win or permanent defense by O10. The [exact source composition](strategy_extensions/main_prefix_reuse.md) classifies all 4,095,000 fifth-move histories, including 4,017,544 immediate O wins. |
+| 34,642 main fifth-move roots | The [source union and selector](strategy_extensions/main_prefix_reuse.md) combines completed predecessors and exact symmetry transports of the full generic-four and second two-round normal families; all continue through O10. |
 | All 32 main fifth-move fours | Every later opponent choice reaches an O win or permanent defense by O10. See the [prefix proof](opening_closure_prefix.md). |
-| Nine quiet main fifth-move roots | Two literal covers, unused cells and coordinate symmetry handle all 1,035 next-X branches. Three roots are body-diagonal transversals. See the [nine-root proof](strategy_extensions/opening_transversal_roots.md). |
+| 13,461 quiet main fifth-move roots with both 0 and 124 free | Every later choice is defended by O10. The [complete predecessor census](strategy_extensions/quiet_fifth_predecessors.md) proves that all pending delayed histories begin at already-pending early roots; it combines 342 row-four roots, sixteen nonstar-four roots, the prior nine literal roots, and 13,094 outer/startup roots. |
 | All 117 both-corner fifth-move roots | X5=`{0,1,120,124,t}` is completely defended for every legal t, through O10. See the [both-corner controller](corner_prefix/README.md). |
 | All 6,783 quiet fifth-move roots with 124 owned and 0 free | X5 contains `{1,120,124}`, with the main O4 and O5 not yet played. Every later legal X move is covered through O10. The [complete initially-owned-124 prefix](alternate_corner_prefix/README.md) handles all outer interceptions and four startup roots. |
 | All sixteen nonstar fours created by early X6=124 after O5=0 | A forced O6 block and one planar source reply give a permanent defense at O7, for all 1,808 next-X positions. See the [early-interception proof](strategy_extensions/threat_closure_early124_nonstar.md). |
 | 13,094 quiet early X6=124 interceptions and 22 additional delayed X7=124 interceptions after O5=0 | Exact entry into the completed outer/startup sources, with twelve literal collision guards, gives permanent defense by O8. The [source-reuse proof](strategy_extensions/opening_outer_reuse.md) checks all 1,479,622 next-X bindings and preserves the earlier controller branches. |
+| 44,630 specified row cuts after X7 | With O6=`K+{0,h}` for h=121,122,123 and the stated fixed-X predicates, every later move closes by O9. The [complete row-source composition](strategy_extensions/row_public_reuse.md) freshly replays the source games and matchings plus 31,627,890 actual response bindings. |
 | Screened inner body-diagonal source | With X7 containing `{1,31,120}` and O7=`{0,4,33,62,91,93,124}`, every legal next X move receives a permanent defense. Delayed forced blocks can be adopted without another move. See the [companion transport](strategy_extensions/threat_closure_inner_body.md). |
 | Larger normal corner family | All 7,160,125 nonwinning X7 positions containing `{19,100,120}`, against O6=`{0,4,33,62,91,124}`, close by O10. The [geometric strengthening](alternate_corner_normal/README.md) replaces a 5,461,512-case delay check with 78 direction checks, using unchanged source certificates. |
 | Distinct fixed-X24 normal family | All 7,160,125 nonwinning X7 positions containing `{19,24,120}`, against the same O6, close by O10. Its [independent sources and controller](initial0_normal/README.md) regenerate this domain directly; no symmetry with the fixed-X100 family is assumed. The earlier initially-owned-0 prefix remains separate. |
@@ -45,11 +48,25 @@ source adoption by O9. Those policies have not been supplied.
 
 ## Concrete remaining obligations
 
+The [combined source selector](strategy_extensions/main_prefix_reuse.md)
+certifies 34,642 of the 273,819 main fifth-move roots. Its complement has
+239,177 roots. Within the 260,104 quiet roots with both setup corners free,
+27,456 are in this enlarged union. These counts permit different source
+controllers and different O5 replies.
+
+A separate move-order adoption supplies 32 further complete delayed
+continuations through O9, leaving 708 in that enlarged logical family.
+The original Python quiet-setup adapter has not been changed to call this
+new source, so its own exact residual remains the following:
+
 The [O5=0 setup adapter](strategy_extensions/threat_closure_quiet_setup.md)
 now includes the nine quiet roots, all sixteen early nonstar fours, and the
 13,094 early/22 delayed source-reuse additions.
-Within its initial domain of 260,104 quiet positions with both setup
-corners free, it still has:
+The [predecessor census](strategy_extensions/quiet_fifth_predecessors.md)
+proves that exactly 13,461 of its 260,104 quiet fifth-move roots are
+complete. The 1,933 distinct predecessors of its delayed gaps already
+belong to the early residual; no additional fifth-move roots are lost.
+Within the remaining 246,643 roots, it still has:
 
 - **246,643** quiet early interceptions at X6=124;
 - **740** delayed interceptions at X7=124 after an exterior block, comprising
@@ -72,11 +89,18 @@ X wins. Passing a tactical screen does not show that O draws.
 
 ## Verification boundary
 
-The recent additions are mathematical arguments with independently
-replayed Python/C++ certificates. They are **not yet Lean formalizations**.
+The recent additions combine previously replayed Python/C++ source
+certificates with independently checked JavaScript source compositions. They are **not yet Lean formalizations**.
 Small source adapters explicitly depend on previously completed large
 source theorems; their fixture checks are not substitutes for those
-theorems. Conditional adapters label their missing policy hypotheses.
+theorems. Conditional adapters label their missing policy hypotheses. The existing
+Lean development, including the new [forced-counter reduction](FiveCube/PrefixCounter.lean),
+also passed its pinned Lean 4.36.0 build. That lemma keeps the continuation
+as an explicit hypothesis; it does not formalize the external source
+certificates or the 35,000-root census.
 
-The [extension verifier](strategy_extensions/verify.py) runs the small
-checks. Larger existing source replays retain their separate commands.
+The [extension verifier](strategy_extensions/verify.py) runs the Python
+checks. The independent predecessor census has its own standalone
+JavaScript command; it is a logical consequence of the pinned published
+sources, without another archive replay. Larger source replays retain
+their separate commands.

@@ -103,3 +103,24 @@ The two main workers exchange only original allocations and independently recons
 The paths in this note refer to unpublished restored-workspace artifacts, which are not supplied by this documentation commit. They are not reproducible public proof inputs yet. The published complete results remain those in CURRENT_FRONTIER.md.
 
 No new Lean formalization or full Lean build is claimed. The empty-board outcome and earlier opening side branches remain unresolved.
+
+
+## Recovery and subsequent logical results
+
+The execution environment later became available with a new filesystem.
+The published repository was restored from commit
+`5e059e206c88d0704a7e49c170f5e3fb8a80d98e`.
+The unpublished source files and partial search catalogs described above
+were not present in that filesystem. Their successful checks remain
+historical observations, not newly available public proof packages. The
+initially-owned-0 prefix must not be marked complete from this note alone.
+
+While native execution was unavailable, independent finite source
+compositions established the [complete quiet predecessor family](strategy_extensions/quiet_fifth_predecessors.md)
+and the [35,000-root fourth-move theorem](strategy_extensions/main_prefix_reuse.md).
+The latter uses 34,642 completed fifth-move roots and also proves32
+additional delayed continuations. Native Node subsequently reproduced its
+entire logical report after the repository was restored.
+
+These source-reuse results use only published premises. They do not depend
+on the missing initial0 or q121/q122 discovery files.

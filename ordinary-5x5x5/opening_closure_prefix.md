@@ -438,5 +438,18 @@ the selected source corner and preserve the exact post-O7 board. Twelve
 literal guards handle the crossed-pair collisions. The complete prefix
 source replay is an explicit, hash-bound premise.
 
-The remaining O5=0 obligations are 246,643 quiet early and 740 delayed
-interceptions. The empty-board outcome and other earlier branches remain open.
+The existing O5=0 Python adapter retains 246,643 quiet early and 740 delayed
+interceptions. The [complete predecessor census](strategy_extensions/quiet_fifth_predecessors.md)
+proves that it already closes 13,461 whole quiet fifth roots.
+
+A [larger exact source composition](strategy_extensions/main_prefix_reuse.md)
+now certifies 34,642 main fifth-move roots through O10. Taking every legal
+X5 extension closes 366 X4 roots containing `{1,120}`. For another 34,634
+X4 roots containing1 with120 free, every X5 other than120 loses immediately
+to O5=120; the forced X5=120 enters the certified fifth family. After
+excluding eight live-four predecessors, these give **35,000 complete
+fourth-move roots** with O3=`{33,62,91}` and O4=4.
+
+A separate first-diagonal source adoption closes 32 delayed states through
+O9; its logical residual is708. The old Python adapter remains unchanged.
+The empty-board outcome and other earlier branches remain open.

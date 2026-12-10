@@ -172,6 +172,37 @@ the nine quiet roots, all sixteen early nonstar fours, and its earlier
 forced-block routes; the remaining delayed domain is 446 corner-star and
 294 nonstar positions.
 
+An [exact predecessor census](strategy_extensions/quiet_fifth_predecessors.md)
+now proves that the existing quiet-setup controller closes **13,461 whole
+quiet fifth-move roots through O10**, including 13,452 beyond the previously
+recorded nine. The 740 pending delayed states have 1,933 distinct quiet X5
+predecessors, all already in the 246,643-root early residual. Thus the 342
+row-four predecessors, sixteen nonstar-four predecessors, nine literal
+roots, and 13,094 source-reuse predecessors are complete for every later
+opponent choice. The standalone JavaScript check regenerates the geometry
+and every predecessor; it uses the published source theorems and does not
+claim a new full archive replay.
+
+A [larger exact source composition](strategy_extensions/main_prefix_reuse.md)
+now covers **34,642 main fifth-move roots and 35,000 fourth-move roots
+through O10**. The full generic-four and second two-round normal theorems,
+transported through checked line symmetries, supply additional complete
+entries. The fourth-move counter classifies 4,095,000 legal X5 histories:
+4,017,544 actual O5 wins and 77,456 calls to completed fifth-move sources.
+A separate virtual-predecessor adoption proves 32 more delayed continuations
+through O9. Its 708-state logical residual is distinct from the unchanged
+Python adapter's 740-state residual. Native Node and independent censuses
+agree on the exact source union and all predecessor counts.
+
+A [complete row-source composition](strategy_extensions/row_public_reuse.md)
+also covers **44,630 specified post-X7 row cuts through O9**. It extends the
+published first-diagonal dispatch to the exact occupied-set domains and
+transports every certificate back to the actual board. The full gate
+freshly replays 75,917 allocation rows and 8,105,401 source-table positions,
+the complete forced-row dependencies, 31,627,890 response bindings, and all
+44,630 actual entry calls. This is a continuation from its stated cuts;
+the rest of the row frontier still needs strategies.
+
 A different [uniform counter construction](strategy_extensions/opening_transversal_screened.md)
 applies to **all 273,787 quiet main fifth-move positions**, including the
 64 body-diagonal transversals. Six pairs of lines through the existing
@@ -391,11 +422,13 @@ Even after any two complete rounds have been prescribed, some legal continuation
 
 ## Verification
 
-From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler and Python 3.10 or later.
+From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler, Python 3.10 or later, and Node.js.
 
 ```sh
 sh verify.sh
 ```
+
+The [reusable counter reduction](FiveCube/PrefixCounter.lean) is also kernel-checked: a supplied defense after X takes O's winning cell gives a defense one move earlier. Its fifth-position defense remains an explicit hypothesis; the external source certificates and the 35,000-root census are not thereby formalized.
 
 The Lean kernel checks the ordinary opening reduction, pure pairings, planar support bounds, explicit local response books, the center threat and the restricted potential strategy. To run the Lean portion alone, use `LEAN_NUM_THREADS=1 lake build`. The C++ checks reproduce the plane calculations for the eleven-move defense and the opening-specific capacity and matching obstructions. The Python checks replay the three-round strategy, the center frontier, the critical five-round branch, the swapped fourth-move branch, the third unused body-diagonal branch, the earlier four-round positions, the core incidence arguments, and the remaining noncentral six-round witnesses. The center-five, endpoint, eighth-round, and inner-diagonal families combine exact Python local-game checks with independent enumeration and exact transverse-pair checks. The shared bulk checker uses component Hall conditions derived once per support, with fresh matching as a fallback; the separate center-five checker retains fresh position matchings. These new response books and the bulk families are not yet formalized in Lean. The case notes give the mathematical arguments connecting these finite checks to ordinary play. [Complete replay](verify.sh) · [Three-round proof](THREE-ROUND.md) · [Five-round center defense](center_five/README.md) · [Center frontier](center_frontier/README.md) · [Endpoint continuation](endpoint_eight/README.md) · [Eighth-round family](normal_eight/README.md) · [Inner-diagonal family](inner_diagonal/README.md) · [Eleven-move proof](ELEVEN.md) · [Ordinary-game interpretation of a pairing](FiveCube/Positions.lean)
 

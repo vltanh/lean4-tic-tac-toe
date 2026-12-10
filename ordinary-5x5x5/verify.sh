@@ -1,5 +1,5 @@
 #!/bin/sh
-# Run from any directory with the pinned Lean toolchain, C++20 and Python 3.10+.
+# Run with the pinned Lean toolchain, C++20, Python 3.10+ and Node.js.
 set -eu
 cd "$(dirname "$0")"
 LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-1} lake build
@@ -68,6 +68,11 @@ python3 -B strategy_extensions/global_quiet_double_complete.py
 python3 -B strategy_extensions/verify.py
 # This composition replays all five constituents and the delayed-counter dependency.
 python3 -B two_round_121/verify.py
+# Exact source selection, fourth-move predecessors, and actual entry audit.
+node strategy_extensions/main_prefix_reuse.cjs
+python3 -B strategy_extensions/main_prefix_reuse_audit.py
+# Fresh source replay and the complete ordinary row-cut controller.
+python3 -B strategy_extensions/row_public_reuse_verify.py
 python3 -B isolated_four/verify.py
 python3 -B core_structure/verify.py
 python3 -B -m slices.noncenter_six

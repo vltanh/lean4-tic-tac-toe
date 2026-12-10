@@ -3,8 +3,11 @@
 This reduction connects the main quiet opening branch to existing complete
 ordinary continuations. Published source tables and twelve extracted literal
 guards now also close 13,094 quiet early interceptions and 22 delayed cases.
-The separate early nonstar source still closes all sixteen fours. Its two unresolved
-interception domains are stated below; it does not close the whole opening.
+The separate early nonstar source still closes all sixteen fours. The
+[complete predecessor census](quiet_fifth_predecessors.md) additionally
+proves that this controller closes **13,461 whole quiet fifth-move roots
+through O10**. Its two unresolved interception domains are stated below;
+it does not close the whole opening.
 
 Write
 
@@ -131,6 +134,25 @@ move before delayed X7=124. Its 713-state domain overlaps 694 already-complete
 forced-star routes, adding 19 pending states. Twelve literal O7 guards add
 three more after their nine-state overlap is removed. The adapter therefore
 closes exactly 22 of the formerly pending 762 delayed states, through O8.
+
+## Whole fifth-move predecessors
+
+The early-complete classes have 342 row-four predecessors, sixteen nonstar
+predecessors, nine prior literal roots, and 13,094 outer/startup roots.
+The [exact predecessor check](quiet_fifth_predecessors.md) regenerates every
+quiet X5 predecessor of the 740 pending delayed states: 2,514 histories,
+1,933 distinct roots, all already in the pending early-interception set.
+Consequently all **13,461** early-complete predecessors are complete whole
+fifth-move roots through O10. The existing `start` and `advance` methods
+already provide the strategy on this restricted domain.
+
+The [larger source selector](main_prefix_reuse.md) additionally uses whole
+published generic-four and second two-round families under exact symmetries.
+It proves 34,642 main fifth-move roots and 35,000 fourth-move roots through
+O10. A separate virtual-X-predecessor argument supplies 32 of this adapter's
+pending delayed states through O9, but the Python dispatcher below has not
+been changed to call that source. Its residual count therefore remains 740;
+708 is the count after the separate logical adoption is included.
 
 ## Exact remaining domains
 
