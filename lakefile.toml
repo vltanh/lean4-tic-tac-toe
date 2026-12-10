@@ -9,3 +9,7 @@ moreLeanArgs = ["-j1", "-DElab.async=false"]
 [[lean_lib]]
 name = "Palomar"
 globs = ["Palomar.+"]
+
+[[lean_lib]]
+name = "Audit"
+srcDir = "scripts"
