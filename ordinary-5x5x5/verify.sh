@@ -32,6 +32,8 @@ python3 -B matching_reduction/check_sixth.py
 python3 -B two_round/verify.py
 python3 -B normal_expansion/verify.py
 python3 -B normal_diverse/verify.py
+python3 -B normal_transfer/verify.py
+python3 -B delayed_counter/verify.py
 python3 -B isolated_four/verify.py
 python3 -B core_structure/verify.py
 python3 -B -m slices.noncenter_six
