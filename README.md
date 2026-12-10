@@ -31,7 +31,8 @@ The **game value** is the outcome under optimal play from the empty board, where
 | Side length | Game value | Opening classification |
 | --- | --- | --- |
 | $n=3$ | Draw. | Lean proves that the center draws and every other opening loses. |
-| $n\ge4$ | Draw. | Lean provides a drawing opening. [Full classification awaits a Lean proof](#opening-classifications-awaiting-lean-proofs). |
+| $n=4$ | Draw. | Every opening draws by [exhaustive search](#proofs-for-individual-openings). Lean certifies a corner draw. |
+| $n\ge5$ | Draw. | Every opening draws by the [pairing proof](#proofs-for-individual-openings) below. The Lean theorem gives the empty-board value. |
 
 ## Cubes (3D)
 
@@ -44,7 +45,7 @@ The **game value** is the outcome under optimal play from the empty board, where
 | Side length | Game value | Opening classification |
 | --- | --- | --- |
 | $n=3$ | First-player win. | Lean proves that the center wins and every other opening loses. |
-| $n=4$ | First-player win. | The published certificate covers every opening. Lean verifies a corner strategy. [Qubic certificate](https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638) |
+| $n=4$ | First-player win. | Every opening wins by the published certificate. Lean verifies a corner strategy. [Qubic certificate](https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638) |
 | $n=5$ | [Open](#open-questions). | [Open](#open-questions). |
 | $n=6$ | Draw. | Lean proves that every opening draws. |
 | $n\ge7$ | Draw. | Lean proves that every opening draws. |
@@ -59,9 +60,9 @@ Lean formalizes the center win and the odd-side reflection guarantee, extends th
 
 | Side length | Game value or guarantee | Opening classification |
 | --- | --- | --- |
-| $n=3$ | First-player win. | Lean proves the center win. C++ checks that every other opening loses. [Full Lean proof pending](#opening-classifications-awaiting-lean-proofs). |
+| $n=3$ | First-player win. | Lean proves the center win. Independent C++ replays supply the minimax values for the Lean theorem that every other opening loses. [Three-cube proof](TicTacToe/3D/Misere/Three/README.md) |
 | $4\le n\le7$ | The first player can avoid losing on odd sides, and the second player can avoid losing on even sides. [Open game values](#open-questions). | [Open](#open-questions). |
-| $n\ge8$ | Draw. | Lean provides a drawing opening. [Full classification awaits a Lean proof](#opening-classifications-awaiting-lean-proofs). |
+| $n\ge8$ | Draw. | Every opening draws by the [pairing proof](#proofs-for-individual-openings) below. The Lean theorem gives the empty-board value. |
 
 ## Open questions
 
@@ -69,11 +70,16 @@ Lean formalizes the center win and the odd-side reflection guarantee, extends th
 - **Misère cubes of side four through seven.** Which sizes draw under optimal play? Central reflection leaves a first-player win or a draw at odd sizes and a second-player win or a draw at even sizes. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Lean reflection theorems](TicTacToe/Common/Misere.lean)
 - **Opening classifications.** What is the optimal-play value after each first move on the ordinary five-cube and on misère cubes of side four through seven?
 
-### Opening classifications awaiting Lean proofs
+## Proofs for individual openings
 
-- **Ordinary four-cube.** Certify a winning opening on a cell that belongs to four lines, then use board symmetries to cover every opening from the representative strategies. [Current Lean proof](TicTacToe/3D/Normal/Four/Strategy.lean) · [Qubic certificate](https://github.com/mjquist/qubic-proof/tree/d95ef624694c6cfdcf00e11efcabee131ecb0638)
-- **Misère three-cube.** Verify the noncentral minimax values in Lean. The uniqueness theorem uses these values as hypotheses. [Search specification](TicTacToe/3D/Misere/Three/KernelSearch.lean)
-- **Misère squares from side four and cubes from side eight.** Prove the draw after each prescribed opening. The current draw theorems establish the value from the empty board by supplying a drawing first move. [Square draw theorem](TicTacToe/2D/Misere/Outcomes.lean) · [Large-cube draw theorem](TicTacToe/Common/LargerBoards.lean)
+On the **misère four-square**, exhaustive search checks first-player nonloss after each opening and second-player nonloss from the empty board. [Search recurrence](TicTacToe/2D/Misere/Four/generate_certificate.py)
+
+For **misère squares of side at least five and cubes of side at least eight**, the Lean draw theorems give the second player nonloss. The first player can also avoid losing after any prescribed opening by the following pairing argument. [Line-covering pairings](TicTacToe/Common/LargerBoards.lean) · [Pairing strategy](TicTacToe/Common/Pairing.lean)
+
+- On an even board, pair the unused cells to complete a line-covering pairing. Start at the prescribed cell. When the opponent opens a fresh pair, take its mate. Whenever the opponent closes the pair started by the first player, start a fresh pair if a move remains. The first player never owns both cells of a pair.
+- On an odd board, use a line-covering pairing that omits the prescribed cell. Pair any other unused cells, start at the omitted cell, and answer each opponent move with its mate. A finite matching check finds such pairings at side five in dimensions up to two and at side nine in dimensions up to three. Each matching assigns two distinct cells to every line and avoids the prescribed cell. On a larger board, choose a central interval of the base side length and group cells into slices by fixing their coordinates outside that interval. Give each slice one of the checked pairings, omitting the opening in the slice that contains it. The central segment of every full line is a full line in one slice and therefore contains a pair. [Slice construction](TicTacToe/Common/PairingExtension.lean)
+
+Run `python3 scripts/check_misere_openings.py` to reproduce the four-square search and the finite matching checks. [Checker](scripts/check_misere_openings.py)
 
 ## Proof outline
 
