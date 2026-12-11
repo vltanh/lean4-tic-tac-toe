@@ -1,0 +1,19 @@
+{
+  "actual_controller_verified": false,
+  "boards_by_O_round": {
+    "6": 6325,
+    "7": 366
+  },
+  "complete_sources_assumed": true,
+  "counter_boards": 6691,
+  "counts": {
+    "endpoints": 13382,
+    "entries_normal": 6325,
+    "entries_postblock": 330,
+    "forced_transitions": 768,
+    "quiet_arrivals": 741201
+  },
+  "format": "MARKER114-CONDITIONAL-HORIZON-V1",
+  "geometry_sha256": "1ba9d5e6a1a3f3fe7568b1b5d1b9890b100e1bd23667c11aa4117bb5719bb38f",
+  "maximum_counter_win_or_handoff_round": 9
+}

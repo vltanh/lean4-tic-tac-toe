@@ -13,6 +13,16 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [marker114 opening controller](marker114_guard/README.md) completes
+`{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4.
+The exact inventory is now **45,827 fourths and 303 thirds**, retaining
+the 289 fixed-O3=91 thirds and all earlier policies. Its new 116-root
+guard reaches an actual O win or permanent defense by O9. Four fresh
+source gates and 88,102 actual controller calls check that guard; the
+opening gate binds all 238 fourth and 27,846 fifth replies with an O10
+bound. These are independently checked Python certificates. No new
+complete second-move class or empty-board result follows.
+
 The [counter81 collision defense](counter81_collision/README.md) now closes
 X6=`{0,1,31,78,91,104}` against O5=`{4,20,33,43,62}`, by choosing O6=81.
 Its [Lean proof](FiveCube/Counter81Collision/README.md) establishes ordinary
@@ -24,8 +34,8 @@ This is a complete later-position result; earlier opening counts are unchanged.
 
 The [generalized43 opening controller](strategy_extensions/general43_openings.md)
 completes `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4.
-The exact inventory is now **45,827 fourths and 301 thirds**, with 289
-thirds in the fixed-O3=91 subfamily. The new [117-root guard](general43_guard/README.md)
+That earlier source union reached **45,827 fourths and 301 thirds**, with 289
+thirds in the fixed-O3=91 subfamily. Its [117-root guard](general43_guard/README.md)
 covers every fifth continuation after X4=`{0,1,43,91}` and
 O4=`{4,20,33,62}`, by O8. Its independent source and actual-play gates
 include 768,731 normal-controller calls; the opening composition binds

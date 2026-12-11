@@ -1,0 +1,89 @@
+{
+  "actual_reply_bindings": 6441,
+  "binding_sha256": "694bc055f87b3c9a66e65749588e186f163367f7ba63459d1c8583e574e1a492",
+  "complete": true,
+  "complete_H8_books": 3,
+  "direct_H7_replies": 6438,
+  "forced_parent_positions": 6,
+  "format": "RECOVERED-FIBER114-TAKE31-VERIFIED-V1",
+  "fresh_all_local_games": true,
+  "fresh_every_terminal_matching": true,
+  "maximum_source_round": 8,
+  "original_allocations": 828,
+  "prior_source_theorem_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/__init__.py": {
+      "bytes": 39,
+      "sha256": "c118556aa5f5a59619a17d05b954e3e27b5cbce9581d4e67d67e3c04d8817e26"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/domains.py": {
+      "bytes": 1992,
+      "sha256": "196cad5bd70fb1872faf09dd3552cdc2b73e38c2b096dd5e1d559cd59422ad06"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/source.coverage": {
+      "bytes": 25764,
+      "sha256": "b0fb39a98081f8a7486b771de8ad5f806382d58130fc2b87ab4a745b58919be0"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/source.json": {
+      "bytes": 59869,
+      "sha256": "37d33e5244b0099045e8772f284ddaa86f28ea58ff9a8878d6b4ad0dfd396e1c"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/source.py": {
+      "bytes": 3868,
+      "sha256": "9424806141e4cc0b99f5c3024f5fa36136c6590fda5d426ac7c9c3551b457228"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/source_late.json": {
+      "bytes": 20165,
+      "sha256": "4baf3e6b48ffbe145c98651012b28fc33b09b83e62e52a461f769fabaa85e3be"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/verify.py": {
+      "bytes": 3596,
+      "sha256": "d53a512724ec5c311c43d4db202b5b6ff3fbf8a7615ff75fa6d0338c10a77dbf"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "pure_H8_leaves": 333,
+  "pure_terminal_certificates_only": true,
+  "scope": "All6441 actual X7 states containing {0,1,91,104,114}, before O6={4,20,31,33,43,62}; no earlier controller claim.",
+  "source_positions": 6441,
+  "verifier_state_and_AS_restored": true
+}

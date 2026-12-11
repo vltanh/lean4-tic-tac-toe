@@ -9,6 +9,17 @@ permissions:
   contents: read
 
 jobs:
+  marker114:
+    name: Verify marker114 sources and openings
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Replay every marker114 source and the ordinary controller
+        run: python3 -B ordinary-5x5x5/marker114_guard/verify.py
+      - name: Replay both earlier opening positions
+        run: |
+          python3 -B ordinary-5x5x5/marker114_guard/openings.py --reuse-completed-sources --report /tmp/marker114-openings.json
+          diff -u ordinary-5x5x5/marker114_guard/openings_verified.json /tmp/marker114-openings.json
   build:
     runs-on: ubuntu-latest
     env:
