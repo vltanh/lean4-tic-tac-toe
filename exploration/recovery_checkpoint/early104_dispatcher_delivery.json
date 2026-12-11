@@ -1,0 +1,120 @@
+{
+  "format": "EARLY104-CANONICAL-DISPATCHER-CONDITIONAL-DELIVERY-V1",
+  "status": "implemented_and_independently_reviewed; completed_provider_gates_pending",
+  "frozen": true,
+  "complete_source": false,
+  "complete_third": false,
+  "public_copy_whitelist": [
+    "ordinary-5x5x5/last4_early104/__init__.py",
+    "ordinary-5x5x5/last4_early104/domains.py",
+    "ordinary-5x5x5/last4_early104/source.py",
+    "ordinary-5x5x5/last4_early104/verify.py",
+    "ordinary-5x5x5/last4_early104/README.md"
+  ],
+  "public_file_count": 5,
+  "public_bytes": 39018,
+  "files": {
+    "ordinary-5x5x5/last4_early104/__init__.py": {
+      "blob": "997556425841689dcb80e9b5266e8505f923caeb",
+      "bytes": 81,
+      "sha256": "fee16eca8312c3903b59ce5cc8ac135aff25ebbedbeeccb092d9fc3f4738c654"
+    },
+    "ordinary-5x5x5/last4_early104/domains.py": {
+      "blob": "4044dc40dafe1cd096e462e7e0366b4923a715f6",
+      "bytes": 5447,
+      "sha256": "41d1ab7ff31668c4a6d3a4c82c55b21a9fc6070029009a5917b1a2f65c277d79"
+    },
+    "ordinary-5x5x5/last4_early104/source.py": {
+      "blob": "7fb5d35098d06699e88b2a312a8ee8f13714c70b",
+      "bytes": 11993,
+      "sha256": "26c7fb08ff8c74c8939f8e03b6716909860511be4166b595f65c9920780ca498"
+    },
+    "ordinary-5x5x5/last4_early104/verify.py": {
+      "blob": "d80576e4313cbc770a722b67b447a8654f31d86d",
+      "bytes": 17148,
+      "sha256": "c34319c6a2b01b3b625e546ac1a414c758c3264c9c02fa859af4392a9e10a516"
+    },
+    "ordinary-5x5x5/last4_early104/README.md": {
+      "blob": "b910b7d48e4363314fb1d0789d2a149e8b4664ed",
+      "bytes": 4349,
+      "sha256": "1b75d0635cadf5d86a65dc61b85295b5e7517d584e5cc97d20730f2b877a6947"
+    },
+    "exploration/recovered_last4_early104/diagnosis/dispatcher63_geometry_release.json": {
+      "blob": "efcd222ddf43cef4f83476ed0da5781af909892a",
+      "bytes": 4014,
+      "sha256": "e36abec09da5cd6c92d78c8c2e66efcfffb219ea014f25f03c9269ca54fd3132"
+    },
+    "exploration/recovered_last4_early104/diagnosis/dispatcher123_geometry_release.json": {
+      "blob": "41f160374a5ff4e7564b716791528f0e3eb6965f",
+      "bytes": 4015,
+      "sha256": "0fb617de94a819908c079a9247d368ae3d5251d1a51730d2318d50a0873c069b"
+    },
+    "exploration/recovered_early104_h8/dispatcher_audit.json": {
+      "blob": "2d9919b80e6f626522286f6fa3c7ebb41009f77b",
+      "bytes": 1052,
+      "sha256": "bcb6ee117a2f9f18f2b0b3f120516f7038b4e1b4897baddb429511149bf60a5f"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/audits/early104_dispatcher_readonly.json": {
+      "blob": "28dd8278292c5da67fbd81770842ad2c8dc26bf9",
+      "bytes": 1189,
+      "sha256": "86961f95a9008063ca0034b3dcc9c19156f7ffd0b7ffdb327a4c4460bc88744f"
+    },
+    "exploration/recovered_last4_early104/diagnosis/guard_provider_readonly_audit.json": {
+      "blob": "8ab6ca64432132831866659b73511ac2d43f5316",
+      "bytes": 2236,
+      "sha256": "aa78912d2625147adbac3f5e4b07b6a4a12aade0be967e0e820fb1fcfeeb4f40"
+    }
+  },
+  "all_blob_readbacks_exact": true,
+  "native_checks": {
+    "python_syntax_passed": true,
+    "default_Family_fails_closed": true,
+    "SourceBoundFamily_requires_completed_providers": true,
+    "conditional_geometry": {
+      "ghosts": [
+        63,
+        123
+      ],
+      "H6_roots_per_frame": 114,
+      "H7_states_per_frame": 6441,
+      "ordered_H6_H7_bindings_per_frame": 12882,
+      "ordered_H7_H8_bindings_per_frame": 714951,
+      "forced_main_swaps_per_frame": 660,
+      "forced_guard_swaps_per_frame": 6,
+      "main_raw_domain": 234136,
+      "main_unreachable_X_wins": [
+        55796,
+        58307
+      ],
+      "main_required_domain": 234134,
+      "main_normal_multiplicity": {
+        "2": 660,
+        "3": 233474
+      },
+      "own100_pair_domain": 6216,
+      "own100_normal_multiplicity": 2,
+      "owned91_literal_arrivals": 111
+    },
+    "source_dependent_composition_gate_executed": false,
+    "source_archives_replayed": false
+  },
+  "independent_reviews": [
+    "exploration/recovered_early104_h8/dispatcher_audit.json",
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/audits/early104_dispatcher_readonly.json"
+  ],
+  "provider_API": {
+    "main": "last4_early104_main.source.Family(ghost).reply(x8)/step(node,xp)",
+    "guard": "last4_early104_guards.source.GuardFamily(ghost).reply(x7)/reply_own100_h8(x8)/step(node,xp)",
+    "receipts": [
+      "max_reply_remaining",
+      "max_own100_h8_remaining (guard only)"
+    ],
+    "pins": "module completed_receipt(ghost), module proof_inputs(ghost=None), family receipt/proof_inputs()/pin_check()"
+  },
+  "future_gate": [
+    "python3 -B ordinary-5x5x5/last4_early104/verify.py --ghost 63",
+    "python3 -B ordinary-5x5x5/last4_early104/verify.py --ghost 123"
+  ],
+  "prerequisites": "Both canonical providers must have complete matching receipts before either source-dependent gate. No complete early104 or opening result is asserted by this delivery.",
+  "no_git_refs_or_index_changed": true
+}

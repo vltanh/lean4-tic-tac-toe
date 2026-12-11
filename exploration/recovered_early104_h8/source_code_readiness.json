@@ -1,0 +1,94 @@
+{
+  "candidate_test_inputs": {
+    "exploration/recovered_early104_h8/h9/complete/catalog.json": {
+      "bytes": 25476,
+      "sha256": "ccf46c9675680c330099ac7b8e22d3acd85095ccc42df5084da34c0f06100558"
+    },
+    "exploration/recovered_early104_h8/native63/snapshots/fill001/table.coverage": {
+      "bytes": 936544,
+      "sha256": "5437b86dbd701f862417199acaef091bffc6bdc1b51f4b9fdcabe9096dc9c563"
+    },
+    "exploration/recovered_early104_h8/native63/snapshots/fill001/table.json": {
+      "bytes": 29487,
+      "sha256": "3ddd2322a236c06071fad6e135dd64fa2e26ca7181ae8302d6ab6b4a2d20f8e6"
+    }
+  },
+  "code_inputs": {
+    "ordinary-5x5x5/last4_early104_main/README.md": {
+      "bytes": 1356,
+      "sha256": "2a1437fc43866c4b2b4a196540764fa9debd37ce19a66e52ece4b791f8bbd8e0"
+    },
+    "ordinary-5x5x5/last4_early104_main/__init__.py": {
+      "bytes": 79,
+      "sha256": "6ce91fd68c08049015eab42278bec158c9ef15acab33d40638db97ea4ce27d13"
+    },
+    "ordinary-5x5x5/last4_early104_main/domains.py": {
+      "bytes": 4044,
+      "sha256": "6a333d0742ef7a35105dc75179edd5463c441b7b43a03b363a8ed2bdeee348dc"
+    },
+    "ordinary-5x5x5/last4_early104_main/finalize.py": {
+      "bytes": 3290,
+      "sha256": "54791c8c7b1918373e69046da4bfca2e16e8e90dce42c87decd409d000200caf"
+    },
+    "ordinary-5x5x5/last4_early104_main/source.py": {
+      "bytes": 11319,
+      "sha256": "fe933ad7efbd350d1f29a00e494a15cfc2d1dca04e06038705a8231727726e5e"
+    },
+    "ordinary-5x5x5/last4_early104_main/source_check.cpp": {
+      "bytes": 9279,
+      "sha256": "d1da6aedb8fa005dd2eb2a72be400f475b170cd5c28b2980de58967636f1b9d4"
+    },
+    "ordinary-5x5x5/last4_early104_main/verify.py": {
+      "bytes": 12007,
+      "sha256": "b8b9c9c1a45045b81b7071117b8c0af222b35d951f6b88b1923e6b2aa3ec99ee"
+    }
+  },
+  "complete_source": false,
+  "format": "EARLY104-MAIN-SOURCE-CODE-READINESS-V1",
+  "geometry": {
+    "123": {
+      "classification_sha256": "c2125da864530247c5d8537c9757f7fb1fb9324fcde0a1985edacdf6da884dc8",
+      "complete_source": false,
+      "excluded_indices": [
+        55796,
+        58307
+      ],
+      "forks": 6,
+      "fours": 712,
+      "geometry_only": true,
+      "ghost": 123,
+      "independent_flags_identical": true,
+      "positions": 234136,
+      "quiet": 233416,
+      "source_data_not_admitted": true,
+      "wins": 2
+    },
+    "63": {
+      "classification_sha256": "2e8b3730e2a56a52550b4fd61bbe377a58d752d840e9da4b88967f096898a642",
+      "complete_source": false,
+      "excluded_indices": [
+        55796,
+        58307
+      ],
+      "forks": 6,
+      "fours": 712,
+      "geometry_only": true,
+      "ghost": 63,
+      "independent_flags_identical": true,
+      "positions": 234136,
+      "quiet": 233416,
+      "source_data_not_admitted": true,
+      "wins": 2
+    }
+  },
+  "missing_receipts_rejected": {
+    "123": "missing completed receipt rejected",
+    "63": "missing completed receipt rejected"
+  },
+  "optimized_execution_rejected": true,
+  "partial_candidate_error": "AssertionError: ('Missing actual H8 policy', 0)",
+  "partial_candidate_rejected_before_output": true,
+  "partial_candidate_stdout": "",
+  "python_syntax": true,
+  "source_data_present": false
+}

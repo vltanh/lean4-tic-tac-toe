@@ -1,0 +1,129 @@
+{
+  "format": "EARLY104-MAIN-H9-RESERVES-RELEASE-V1",
+  "complete_reserve_catalog": true,
+  "whole_main_source_complete": false,
+  "scope": {
+    "ghosts": [
+      63,
+      123
+    ],
+    "H8_roots": 4,
+    "actual_H9_replies": 436,
+    "maximum_source_round": 9,
+    "remaining_after_O8": 1
+  },
+  "files": [
+    {
+      "name": "domains.py",
+      "path": "exploration/recovered_early104_h8/domains.py",
+      "blob": "86116da8893ab47fc86a58d6264b0c91e0c35ed6",
+      "bytes": 2873,
+      "sha256": "42d908ce445d9b5a785319d715feb9ce67c1cf29aae8b02beccedbb447ad4c05"
+    },
+    {
+      "name": "h9/README.md",
+      "path": "exploration/recovered_early104_h8/h9/README.md",
+      "blob": "3a46d020448fb386a0347f77d690e8e5bdddd927",
+      "bytes": 1032,
+      "sha256": "104181e67537f5002e02adfac25dda0ad21d8cc536925a612fff04bc9b635e3e"
+    },
+    {
+      "name": "h9/complete/catalog.json",
+      "path": "exploration/recovered_early104_h8/h9/complete/catalog.json",
+      "blob": "8eebb11660913e0e85455721969481e3efbd7031",
+      "bytes": 25476,
+      "sha256": "ccf46c9675680c330099ac7b8e22d3acd85095ccc42df5084da34c0f06100558"
+    },
+    {
+      "name": "h9/complete/verified.json",
+      "path": "exploration/recovered_early104_h8/h9/complete/verified.json",
+      "blob": "20b7ebc77d696cb8121a8086361eb402ff55713c",
+      "bytes": 3023,
+      "sha256": "4e68900d8a5ab097ae9313ef7560bd9d0e60cf15f01985a20495bdb3928404a4"
+    },
+    {
+      "name": "h9/ghost123_115686/book.json",
+      "path": "exploration/recovered_early104_h8/h9/ghost123_115686/book.json",
+      "blob": "987f496e7f46da5f1a76c66cc63e7f520688cd63",
+      "bytes": 6417,
+      "sha256": "fb4285bae47952085f86e6ba1ece8dff9001fef6f878381ce50b19dc8e4e96e5"
+    },
+    {
+      "name": "h9/ghost123_203733/book.json",
+      "path": "exploration/recovered_early104_h8/h9/ghost123_203733/book.json",
+      "blob": "0dde5c023e4378b537fcc4093c17bd588915ae22",
+      "bytes": 6131,
+      "sha256": "d015557808b865d8626e64d535653ca8077ee72d8583cd97dd0b8d56f9fb610e"
+    },
+    {
+      "name": "h9/ghost63_132578/book.json",
+      "path": "exploration/recovered_early104_h8/h9/ghost63_132578/book.json",
+      "blob": "42b5ed35ff53ee3c262deb54d13769633feea678",
+      "bytes": 6384,
+      "sha256": "63b635ee959d619f16cce9a342aac46ae695bfd0c7bddfde01e7c45d1c396161"
+    },
+    {
+      "name": "h9/ghost63_68209/book.json",
+      "path": "exploration/recovered_early104_h8/h9/ghost63_68209/book.json",
+      "blob": "590be96ed9e73d3c9275406ccc7476f6ea01528b",
+      "bytes": 6352,
+      "sha256": "5f6384da3ed64a737ea3ac45bf0d33af4adfb922ad9045c666b7a57b0b3906b3"
+    },
+    {
+      "name": "verify_h9_reserves.py",
+      "path": "exploration/recovered_early104_h8/verify_h9_reserves.py",
+      "blob": "1893e5b6bce025b2aa9124ddca9cc50c0eaa43ce",
+      "bytes": 5218,
+      "sha256": "92b247aeb4bfdca7acad7723eb1abcce05825b48ba50311b171086f0c4b40c4d"
+    }
+  ],
+  "public_dependencies": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "source_gate": {
+    "fresh_standalone_replay": true,
+    "all_flat_pure": true,
+    "discovery_or_bitmap_imported": false,
+    "no_virtual_OWIN_shortcuts": true
+  },
+  "command": "python3 exploration/recovered_early104_h8/verify_h9_reserves.py"
+}

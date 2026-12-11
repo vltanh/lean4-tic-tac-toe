@@ -15,7 +15,7 @@ jobs:
   main:
     name: Search early104 H8 ghost${{ matrix.ghost }} shard${{ matrix.shard }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -37,7 +37,7 @@ jobs:
           python3 -B exploration/recovered_early104_h8/test_resume_boundary.py
           diff -u exploration/recovery_checkpoint/receipts/early104_resume_v3.json exploration/recovered_early104_h8/tests/resume001/verified.json
       - name: Run bounded original-only discovery
-        run: python3 -B -u exploration/recovery_checkpoint/run_early104_h8_ci.py --ghost ${{ matrix.ghost }} --shard ${{ matrix.shard }} --passes 8
+        run: python3 -B -u exploration/recovery_checkpoint/run_early104_h8_ci.py --ghost ${{ matrix.ghost }} --shard ${{ matrix.shard }} --passes 12
       - uses: actions/upload-artifact@v4
         if: always()
         with:

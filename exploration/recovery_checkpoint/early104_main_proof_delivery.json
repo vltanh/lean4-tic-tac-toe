@@ -1,0 +1,133 @@
+{
+  "format": "EARLY104-MAIN100-H8-PROOF-CODE-DELIVERY-V1",
+  "complete_source": false,
+  "source_data_included": false,
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "scope": {
+    "ghosts": [
+      63,
+      123
+    ],
+    "raw_per_frame": 234136,
+    "nonwinning_required_per_frame": 234134,
+    "quiet_per_frame": 233416,
+    "fours_per_frame": 712,
+    "forks_per_frame": 6,
+    "unreachable_win_indices": [
+      55796,
+      58307
+    ]
+  },
+  "api": {
+    "module": "last4_early104_main.source",
+    "constructor": "Family(ghost) requires a complete current receipt",
+    "reply": "reply(x8) returns actual O8 and an exact pure/finite-book policy",
+    "step": "step(policy,xp) preserves exact x/o and finite remaining depth",
+    "receipt": "family.receipt.max_reply_remaining equals maximum remaining returned after O8",
+    "pins": "module proof_inputs(ghost) and family proof_inputs include source receipt"
+  },
+  "validation": {
+    "independent_geometry_both_frames": true,
+    "incomplete_receipts_rejected": true,
+    "partial_candidate_finalizer_rejected_before_writes": true,
+    "optimized_execution_rejected": true,
+    "static_review_passed": true,
+    "complete_source_replay_performed": false
+  },
+  "inputs": [
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/README.md",
+      "blob_sha": "20fe467507dcd7bf46e513bebdf46592af74ca76",
+      "bytes": 1356,
+      "sha256": "2a1437fc43866c4b2b4a196540764fa9debd37ce19a66e52ece4b791f8bbd8e0"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/__init__.py",
+      "blob_sha": "a7b52d74c473a8c7a1ad521b7f6d8861c811aaaa",
+      "bytes": 79,
+      "sha256": "6ce91fd68c08049015eab42278bec158c9ef15acab33d40638db97ea4ce27d13"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/domains.py",
+      "blob_sha": "8f5aa9b1fc406ba6cdc323bf08587041f2968994",
+      "bytes": 4044,
+      "sha256": "6a333d0742ef7a35105dc75179edd5463c441b7b43a03b363a8ed2bdeee348dc"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/finalize.py",
+      "blob_sha": "6604e4226dd46f20405c15010c99b49fd1307f20",
+      "bytes": 3290,
+      "sha256": "54791c8c7b1918373e69046da4bfca2e16e8e90dce42c87decd409d000200caf"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/source.py",
+      "blob_sha": "af4ec4cf1ccd64ce5c157805582c9e7d3d26e647",
+      "bytes": 11319,
+      "sha256": "fe933ad7efbd350d1f29a00e494a15cfc2d1dca04e06038705a8231727726e5e"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/source_check.cpp",
+      "blob_sha": "58877a7e2ba31e66134ea787af38a1c942d69452",
+      "bytes": 9279,
+      "sha256": "d1da6aedb8fa005dd2eb2a72be400f475b170cd5c28b2980de58967636f1b9d4"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_main/verify.py",
+      "blob_sha": "deaaa8cb4b8d79975958645e3243e61fbe6ed7cf",
+      "bytes": 12007,
+      "sha256": "b8b9c9c1a45045b81b7071117b8c0af222b35d951f6b88b1923e6b2aa3ec99ee"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/source_code_readiness.json",
+      "blob_sha": "8b72df056137db7cb5d2eeddc9e0934599a8c95f",
+      "bytes": 3200,
+      "sha256": "bad2ce2d8ab9f4c6f32334c05b66bc662894836d560f37d65768b7318adb1134"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/source_geometry63.log",
+      "blob_sha": "09b145b51590ed990d56a1230d967ee14069ba64",
+      "bytes": 338,
+      "sha256": "f2b134ab012e4a2b0daab4ed2a323abef92a3745474a4e9a83587ae9266a2ca3"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/source_geometry123.log",
+      "blob_sha": "ad2ff9a839954920e214b6f683dbcc1f00af5443",
+      "bytes": 339,
+      "sha256": "e94071aa04f1e108a50fbdd79e57750bd0aeeefedb4d7dc8a7108dda65e3befd"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/dispatcher_audit.json",
+      "blob_sha": "2d9919b80e6f626522286f6fa3c7ebb41009f77b",
+      "bytes": 1052,
+      "sha256": "bcb6ee117a2f9f18f2b0b3f120516f7038b4e1b4897baddb429511149bf60a5f"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/main_provider_readonly_audit.json",
+      "blob_sha": "96c34463388d3776a36e888bcd6273882d00d610",
+      "bytes": 1622,
+      "sha256": "53c01cb6dd7180a01f88e12704f45fb244d1ae34ec3be84d5dbc071758382f4e"
+    }
+  ],
+  "known_finite_reserves": {
+    "release_blob": "a616fd3710aade213b7b5c1ef3d8140050ca1c82",
+    "catalog_blob": "8eebb11660913e0e85455721969481e3efbd7031",
+    "four_books_freshly_verified": true,
+    "total_H9_flat_leaves": 436,
+    "maximum_remaining_after_O8": 1
+  },
+  "commands": {
+    "geometry": "python3 ordinary-5x5x5/last4_early104_main/verify.py --ghost G --geometry-only",
+    "finalize": "python3 ordinary-5x5x5/last4_early104_main/finalize.py --ghost G --table COMPLETE/table.json --coverage COMPLETE/table.coverage --late exploration/recovered_early104_h8/h9/complete/catalog.json",
+    "full_gate": "python3 -u ordinary-5x5x5/last4_early104_main/verify.py --ghost G",
+    "G": [
+      63,
+      123
+    ]
+  },
+  "notes": [
+    "Finalizer is candidate normalization only and refuses any unbound required zero.",
+    "Default full gate freshly replays all original local games, every direct actual matching, every finite-book leaf and every required source API call.",
+    "No H6 setup or whole-opening proof is supplied by this code delivery.",
+    "All source code and receipt files are exactly readback-verified unreferenced blobs."
+  ]
+}

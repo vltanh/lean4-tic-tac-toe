@@ -17,10 +17,10 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT/"exploration/recovered_early104_h8"
 SEEDS = (
-    ("main63/snapshots/fill001/table.json",
-     "1d6c611a82d31d56072f9a5d49b340592d1e006ca929725eda67a70a83dd09e7"),
-    ("main123/snapshots/fill001/table.json",
-     "5df01100d14e268b318a804e0741745e4d9c0f38206d7eb98e664d31e4676064"),
+    ("ci_seed002/originals63.json",
+     "36155d9bac4e0f586db5de350d1de7d7f63878144ab1f70bbbca78de5e03ec22"),
+    ("ci_seed002/originals123.json",
+     "571b4b6a7da4ca9e9a3ffab2935be0f0e34a0eee2c2e62a94c5e870c61a754b0"),
 )
 
 
@@ -84,7 +84,7 @@ def run(ghost, shard, passes):
                    "--snapshot", snapshot, "--skip-catalog", "--seconds", "170",
                    "--queries", "160", "--growth", "0", "--per-query", "5",
                    "--options", "128", "--alternatives", "2",
-                   "--seed", str(92630000+1000*ghost+100*shard+137*turn)]
+                   "--seed", str(192630000+1000*ghost+100*shard+137*turn)]
         for name, _ in SEEDS:
             command += ["--import-source", str((BASE/name).relative_to(ROOT))]
         timed_out = bounded(command)

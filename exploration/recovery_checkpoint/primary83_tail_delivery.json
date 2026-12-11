@@ -1,0 +1,112 @@
+{
+  "format": "LAST4-PRIMARY83-91214-PURE-REPAIR-RELEASE-V1",
+  "complete_exact_leaf": true,
+  "complete_source": false,
+  "ghost": 83,
+  "index": 91214,
+  "x": [
+    0,
+    1,
+    4,
+    31,
+    81,
+    83,
+    91
+  ],
+  "before_o6": [
+    3,
+    20,
+    33,
+    41,
+    62,
+    104
+  ],
+  "reply": 96,
+  "o": [
+    3,
+    20,
+    33,
+    41,
+    62,
+    96,
+    104
+  ],
+  "certificate": [
+    0,
+    [
+      19610432,
+      22074396,
+      12157754,
+      6059677,
+      14104993
+    ]
+  ],
+  "row": [
+    [
+      3,
+      20,
+      33,
+      41,
+      62,
+      96,
+      104
+    ],
+    0,
+    [
+      19610432,
+      22074396,
+      12157754,
+      6059677,
+      14104993
+    ]
+  ],
+  "fresh_public_replay": {
+    "local_games": 5,
+    "crossing_lines": 25,
+    "matched_slots": 50,
+    "local_reserved_cells": 60,
+    "cold_process": true,
+    "native_discovery_imported": false
+  },
+  "files": {
+    "exploration/recovered_last4_quiet/peer_tail83_91214/search.py": {
+      "blob": "9bc97c9978021239b492913a9e81eadf1dc58788",
+      "bytes": 3372,
+      "sha256": "f0c576667abd9dee2a1c3d7e54d91e2f42c4de6c0b21e691ed589dd54c36994e"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/verify.py": {
+      "blob": "7c84d438dbdd29a3688028d735f3bae6285b5b38",
+      "bytes": 3405,
+      "sha256": "69360a50a1f760f7ded18642bd640cec709f5c4f35605f63b5b61f690a17ed8c"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/verified.json": {
+      "blob": "df27dea9b2b97f41b2a831ff4d94ae95dbdaf3d9",
+      "bytes": 2174,
+      "sha256": "a3d4e7c462e940325670cf3f6c986b12b85b45695f78d9ac2bdc78638bedc366"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/pass01/inputs.json": {
+      "blob": "cb2c4ec84d7ef9ab5b00cbefe3ec71427e0cce0a",
+      "bytes": 1059,
+      "sha256": "3aa6b780315626351fe541b39a002c5a2715e1cf6ae03b655bcd2495fbb9581c"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/pass01/attempts.json": {
+      "blob": "3701208a926cae5d4954f4da29dd5fc94d3e0ac4",
+      "bytes": 1215,
+      "sha256": "b54b02ec03ebcf1bd3a3281e1c6970848eb78414be56daead03df0174ba641d1"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/pass01/positive.json": {
+      "blob": "b2d5fdf4c91f54642e5e3dc2aab2a10f43982fb3",
+      "bytes": 1140,
+      "sha256": "840b7ea6599074f78a0ecf56e52366af77b6dc82e943c023f591dfc517c0f317"
+    },
+    "exploration/recovered_last4_quiet/peer_tail83_91214/pass01/report.json": {
+      "blob": "d452b179a537abfcc2bdc3aeee9bedb842a47574",
+      "bytes": 80,
+      "sha256": "4464c42334082f879901067837c3def7a83b1b028452ce3019acf51ab47d3a93"
+    }
+  },
+  "all_blob_readbacks_exact": true,
+  "primary_files_modified": false,
+  "late_schema_changed": false,
+  "rerun": "python3 -B exploration/recovered_last4_quiet/peer_tail83_91214/verify.py"
+}

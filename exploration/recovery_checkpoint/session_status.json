@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Compressed early104 H8 discovery with corrected journal restart; primary quiet tail search",
+  "stage": "Primary83 full independent replay; early104 finite reserves and continued compressed H8 candidates",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
   "inventory": {
@@ -23,39 +23,42 @@
     "ci_conclusion": "success"
   },
   "foundation": {
-    "head": "4b09b9344352231e993e57d615f931a0f0fc9ff8",
-    "run_id": 48797184638,
+    "head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
+    "run_id": 48802969707,
     "all_eight_jobs_passed": true,
     "lean_build_passed": true,
     "broad_guard_peak_rss_kib": 198964,
-    "broad_opening_peak_rss_kib": 172136
+    "broad_opening_peak_rss_kib": 172136,
+    "all_thirteen_public_jobs_passed": true
   },
   "primary_quiet": {
     "41": {
-      "last_native_checkpoint_covered": 207030,
+      "candidate_covered": 246844,
       "required": 246849,
-      "originals": 2313,
-      "native_increment_records": 278
+      "remaining": 5,
+      "originals": 11161,
+      "snapshot": "finish41/snapshots/finish011"
     },
     "83": {
-      "last_CI_covered": 246117,
+      "candidate_covered": 246849,
       "required": 246849,
-      "CI_originals": 10541,
-      "CI_artifact_id": 16534738118,
-      "native_increment_records": 523,
-      "last_merged_native_covered": 246401,
-      "last_merged_native_gap": 448
+      "remaining": 0,
+      "originals": 11245,
+      "snapshot": "finish83/snapshots/complete001",
+      "exact_final_reply": 96
     },
     "candidate_only": true,
+    "complete_source": false,
     "continuation_run_id": 48793340762,
-    "continuation_in_progress": true,
-    "complete_source": false
+    "continuation_in_progress": false
   },
   "primary_gate": {
     "path": "ordinary-5x5x5/last4_sources",
     "independent_python_cpp_geometry_passed": true,
     "geometry_run_id": 48794388566,
-    "full_source_gate_executed": false
+    "full_source_gate_executed": false,
+    "ghost83_full_source_gate": "running",
+    "ghost41_full_source_gate": "awaiting five quiet positions"
   },
   "fibers": {
     "path": "ordinary-5x5x5/last4_fibers",
@@ -104,7 +107,44 @@
       "invalid_tail_rejected_on_resume": true,
       "valid_tail_freshly_checked": true
     },
-    "historical_flat_H7_workflow": "manual-only; that certificate format is excluded"
+    "historical_flat_H7_workflow": "manual-only; that certificate format is excluded",
+    "four_H9_reserves": {
+      "complete": true,
+      "leaves": 436,
+      "fresh_gate_passed": true,
+      "whole_main_source_complete": false
+    },
+    "canonical_main_source_proof_code": {
+      "path": "ordinary-5x5x5/last4_early104_main",
+      "peer_reviewed": true,
+      "geometry_both_frames_passed": true,
+      "complete_source_receipt_present": false
+    },
+    "canonical_H6_dispatcher": {
+      "path": "ordinary-5x5x5/last4_early104",
+      "geometry_both_frames_passed": true,
+      "peer_reviewed": true,
+      "source_dependent_gate_executed": false
+    },
+    "H8_CI_phase1": {
+      "run_id": 48809324885,
+      "all_four_jobs_passed": true,
+      "covered63": [
+        204894,
+        206233
+      ],
+      "covered123": [
+        194638,
+        198437
+      ],
+      "complete_source": false
+    },
+    "next_candidate_seeds": {
+      "path": "exploration/recovered_early104_h8/ci_seed002",
+      "originals63": 4831,
+      "originals123": 4661,
+      "fresh_admission_required": true
+    }
   },
   "forced112": {
     "path": "exploration/recovered_last4_forced/complete_native001",

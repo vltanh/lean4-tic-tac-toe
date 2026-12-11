@@ -1,0 +1,59 @@
+{
+  "CI_run": 48809324885,
+  "candidate_only": true,
+  "complete_source": false,
+  "input_tables": {
+    "exploration/recovered_early104_h8/ci_native001/early104-h8-123-0/ghost123_shard0/snapshots/ci48809324885_007/table.json": {
+      "bytes": 173620,
+      "originals": 2348,
+      "sha256": "4c0e1f59ff9532687f0befd5df2680eb0bb1129b322d16556adb86890682ad02"
+    },
+    "exploration/recovered_early104_h8/ci_native001/early104-h8-123-1/ghost123_shard1/snapshots/ci48809324885_007/table.json": {
+      "bytes": 177363,
+      "originals": 2399,
+      "sha256": "79311074e32147e4821cebdb740106ef9db950883c7d45f52091ec4ce6424e4c"
+    },
+    "exploration/recovered_early104_h8/ci_native001/early104-h8-63-0/ghost63_shard0/snapshots/ci48809324885_007/table.json": {
+      "bytes": 183565,
+      "originals": 2437,
+      "sha256": "26d383a41ad504303aaf22f7cdb9839d997d1a94a2005b999739a5fd0ef9d787"
+    },
+    "exploration/recovered_early104_h8/ci_native001/early104-h8-63-1/ghost63_shard1/snapshots/ci48809324885_007/table.json": {
+      "bytes": 193508,
+      "originals": 2569,
+      "sha256": "0d8cd6c2cff5c91f381f11aa98eee5023ac598a387a1317b65f2aa50bd532207"
+    },
+    "exploration/recovered_early104_h8/forced123/snapshots/fill001/table.json": {
+      "bytes": 2396,
+      "originals": 30,
+      "sha256": "9049ee4f789f11a80724f10fdc216d87e0cffae8eb7f8e9d8dac122691d15659"
+    },
+    "exploration/recovered_early104_h8/forced63/snapshots/fill001/table.json": {
+      "bytes": 1762,
+      "originals": 21,
+      "sha256": "468fff98bb2971292ff3a26b266d1e8f1ab6e17366abe1d4d1eab5116b234e76"
+    },
+    "exploration/recovered_early104_h8/native123/snapshots/fill001/table.json": {
+      "bytes": 24493,
+      "originals": 329,
+      "sha256": "b66661cdab185c81ddc82307d7effa41066049c647e933f7239052af758dd376"
+    },
+    "exploration/recovered_early104_h8/native63/snapshots/fill001/table.json": {
+      "bytes": 29487,
+      "originals": 390,
+      "sha256": "3ddd2322a236c06071fad6e135dd64fa2e26ca7181ae8302d6ab6b4a2d20f8e6"
+    }
+  },
+  "outputs": {
+    "exploration/recovered_early104_h8/ci_seed002/originals123.json": {
+      "bytes": 344442,
+      "originals": 4661,
+      "sha256": "571b4b6a7da4ca9e9a3ffab2935be0f0e34a0eee2c2e62a94c5e870c61a754b0"
+    },
+    "exploration/recovered_early104_h8/ci_seed002/originals63.json": {
+      "bytes": 363724,
+      "originals": 4831,
+      "sha256": "36155d9bac4e0f586db5de350d1de7d7f63878144ab1f70bbbca78de5e03ec22"
+    }
+  }
+}

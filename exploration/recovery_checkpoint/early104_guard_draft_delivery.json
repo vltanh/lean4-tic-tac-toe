@@ -1,0 +1,114 @@
+{
+  "format": "EARLY104-GUARD-PROOF-DRAFT-CHECKPOINT-V1",
+  "complete_source": false,
+  "complete_third": false,
+  "source_data_complete": false,
+  "native_syntax_checked": true,
+  "source_boundaries_peer_reviewed": true,
+  "files": [
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072cc7fef95b2b8dbc8e9877f80fc7d15c151fa1",
+      "bytes": 63,
+      "sha256": "22f373841fe85ada0316e5c144181483f3bae9533d9440425a17b262cd30fcc8"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/domains.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "796ef4cbbfc005beee65e6c52d8eac6b0401fa69",
+      "bytes": 6317,
+      "sha256": "99b5602f367891b71f21a1625f9a5d2604a2ee84e3e116f1fb66ecf97157a29c"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/finalize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d82da94b10c796a6f85c780ec03d302226452b35",
+      "bytes": 2297,
+      "sha256": "2338a7f96190c275f0c11f8d930198b99dea67b49a6bf13849d8f9fe1806c6c1"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/pair_finalize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6669cd3b6adc0fbb1de7f407cf826be6ed2a00c8",
+      "bytes": 4465,
+      "sha256": "ec195a76163085944a4b834d3169a9d4cbf74ef1eaeae3dc2aec586c408a5650"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/pair_source.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1272d2c474fa260020ae721aca039241342c193",
+      "bytes": 11062,
+      "sha256": "8064fc815bde2efa7001ecb4f5fd13eed83b125944e92924016af0dbe82a76b4"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/pair_verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "145e6d1c18810c1cf89fe47ffb4787eb774cf016",
+      "bytes": 15044,
+      "sha256": "15c807298ea08b442c064b30452e9226099d55951468a324432a987d8e306738"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/runtime.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "058b2b95fe4ccd7a05d419c95420a81daddf3d6b",
+      "bytes": 3892,
+      "sha256": "51f362b5927506ca5c04a4b098f8ff301e5c4023f9c232aaee0a06a91dee3aef"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/source.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba612d882379b75d92179224859a32cffb7ae0b5",
+      "bytes": 7555,
+      "sha256": "0f33ec837f36a5ba6136e84913c8e06eb789930057c13a98fea9204416d65287"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ef9886f6f82c23a0d97d6b9ff4ef7ededb833eb",
+      "bytes": 8803,
+      "sha256": "764d0da081ac8bc4ae9b6e6c31462db3b99263815a5180efcb31c97f9c0ea4b1"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/package/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49675731f15ed08bcbf00a642e2488cbf28ca924",
+      "bytes": 2691,
+      "sha256": "61df0bc828d3f21d76a71f57f457ffecc1da3c7fdede1c2e16202780d1fda950"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/guard_geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b97c572a60bfdc0885b3b8ebc2b4b17cc945139e",
+      "bytes": 8945,
+      "sha256": "a21e55f0a0990a407ec6d36a848ae334744fa1ef8f5af23ebad1d3f7e4447775"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/guard_geometry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7d28badc83f8c8f9cc17a3acac7dc97f81b4b98",
+      "bytes": 140884,
+      "sha256": "20c5204c31a6332e6bf6366e29c80bd5964c2e7c57876d737a79da0802396ca0"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/early104_guards/audits/early104_dispatcher_readonly.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28dd8278292c5da67fbd81770842ad2c8dc26bf9",
+      "bytes": 1189,
+      "sha256": "86961f95a9008063ca0034b3dcc9c19156f7ffd0b7ffdb327a4c4460bc88744f"
+    }
+  ]
+}
