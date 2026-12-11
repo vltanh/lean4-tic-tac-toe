@@ -1,6 +1,13 @@
 {
-  "base_commit": "0f21df739a17bd654d5d609c8ecee3c61ed92fe2",
-  "complete_guard": false,
+  "base_commit": "6717d1e6a07030a71733efd0bb073b7e88c93737",
+  "broad_ghost41_and_ghost83_complete": false,
+  "candidate_manifests": [
+    "exploration/recovered_broad/ghost41/snapshots/batch006/manifest.json",
+    "exploration/recovered_broad/ghost83/durable_batch004.json"
+  ],
+  "complete_marker114_guard": true,
+  "complete_new_marker114_thirds": 2,
+  "empty_board_claimed": false,
   "files": {
     "exploration/early81_recovered/P2.md": {
       "bytes": 3315,
@@ -94,9 +101,33 @@
       "bytes": 175,
       "sha256": "1b35ef024cc887688acfb539f731610b6dc7483fb93209aef43155e8fbd3425c"
     },
+    "exploration/early81_recovered/collective/special_guard/ready/README.md": {
+      "bytes": 1387,
+      "sha256": "6d47b72a5ea8c113d65c86fd7e68df5ce6346ee3a97e325d25d6248a53f77cae"
+    },
+    "exploration/early81_recovered/collective/special_guard/ready/book.json": {
+      "bytes": 19509,
+      "sha256": "24b1caab0d0c5e7a493db5fd4f824688cfbdb9561499210fe98ce4ff08c04a21"
+    },
+    "exploration/early81_recovered/collective/special_guard/ready/release.json": {
+      "bytes": 3862,
+      "sha256": "e54af5f80b8f0901703bb918c5f5c7cbe71a2bcd8e1edf7a1ff53aa8c9d357ae"
+    },
+    "exploration/early81_recovered/collective/special_guard/ready/verified.json": {
+      "bytes": 3632,
+      "sha256": "ebdd4b16b225038c9a3f4891a85b943fb467ef716388b69482e1acb32e2048c0"
+    },
+    "exploration/early81_recovered/collective/special_source.py": {
+      "bytes": 3182,
+      "sha256": "cfc8d4862df899389cd587bcd6c4edc4f34f0a0fa232156edf69f57229409bb9"
+    },
     "exploration/early81_recovered/collective/verify_source.py": {
       "bytes": 5165,
       "sha256": "14d5ecbf6727d878a2d549ac148ab4bf7f705f52689bead6c3b73837db5f27a7"
+    },
+    "exploration/early81_recovered/collective/verify_special.py": {
+      "bytes": 3433,
+      "sha256": "3660efc5aab57e6173a801095452c1f8f4eeffdea69e3dab3de4c8d437973e18"
     },
     "exploration/early81_recovered/geometry.py": {
       "bytes": 5471,
@@ -125,6 +156,118 @@
     "exploration/early81_recovered/verify_p2.py": {
       "bytes": 5064,
       "sha256": "eb5d701e93e1f43649a68139ec768119a2a94282782a6a6be7aad0f25be9cf95"
+    },
+    "exploration/recovered_broad/__init__.py": {
+      "bytes": 79,
+      "sha256": "bae7d5e27708c3b3826a788c0c6c480235dbbecebccc25433c59ed428cc64c2a"
+    },
+    "exploration/recovered_broad/coverage.py": {
+      "bytes": 4870,
+      "sha256": "4e088a9f8445a94945237cb07fcd665e493101a62bca7c5574c03bdca091d101"
+    },
+    "exploration/recovered_broad/domains.py": {
+      "bytes": 4396,
+      "sha256": "d18f7ee721be020b5aa8901416a912ad21f10bd58f11e5a5de94ef7559413fda"
+    },
+    "exploration/recovered_broad/fill.py": {
+      "bytes": 10190,
+      "sha256": "33ea95b46474dbfa2410636552e705971b68c7fda80be2f0ccb23f04ee9134f9"
+    },
+    "exploration/recovered_broad/ghost41/masks.json": {
+      "bytes": 7050,
+      "sha256": "d356cf9c3f9fa09ae22f5cd1d5c054d815c6dc5ec074a3a83f6b03f1f907db47"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/classification.bin": {
+      "bytes": 240464,
+      "sha256": "bf85e373439156f86af7a7eac7e01d64a9f24e0d2a54b3eb94e83b9ada5bad0d"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/geometry.json": {
+      "bytes": 17879,
+      "sha256": "c83b2ea30210b270bab89655247a71319f42251ef5b4013881020fb9c95437e2"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/input.txt": {
+      "bytes": 124375,
+      "sha256": "ed79b84f905b0a7f34d1e30642c0fc5d0e205221dbeaecea52fd7c62792c379d"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/manifest.json": {
+      "bytes": 3043,
+      "sha256": "dbe9add375adb055ed41cca710e4732dd2b5c170c556b083e4c008bf240668fd"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/table.coverage": {
+      "bytes": 961856,
+      "sha256": "4581a32b36db0de5b6cfab6052d430539142df4c101c1f558400e73b2570219f"
+    },
+    "exploration/recovered_broad/ghost41/snapshots/batch006/table.json": {
+      "bytes": 774585,
+      "sha256": "5c8621f7855985c95da1106df7655baa76c3f660b2d426315b14759bd94c6df6"
+    },
+    "exploration/recovered_broad/ghost83/DISCOVERY.md": {
+      "bytes": 2169,
+      "sha256": "cec86f7f8a35838f8936a16fe29f0554db02281c1afaeedada020df2605b553a"
+    },
+    "exploration/recovered_broad/ghost83/durable_batch004.json": {
+      "bytes": 4158,
+      "sha256": "956dea0aad67c606d4035dfea54ef35c1e55fd0640b59c1d0fe3a3fa76f2d099"
+    },
+    "exploration/recovered_broad/ghost83/fill.py": {
+      "bytes": 11057,
+      "sha256": "e9759f945367add35faa3b60cba27b5f3debb7ebe33feb9194819985e55922c2"
+    },
+    "exploration/recovered_broad/ghost83/fill_weighted.py": {
+      "bytes": 11096,
+      "sha256": "7623cce2e43ddfd2ffcbf46c84b780d26abef6fdb79c16dffdb8d9321909684d"
+    },
+    "exploration/recovered_broad/ghost83/known81.py": {
+      "bytes": 2084,
+      "sha256": "a572c3f9a71a70b374b30fb38ae01834a6e5ce58821ae2a5abdd0aa9c028bfc3"
+    },
+    "exploration/recovered_broad/ghost83/masks.json": {
+      "bytes": 5324,
+      "sha256": "2d2902101dc8b7c31960b12b35a7e4b093ac5f1c9831f53a6231f6c7ede305eb"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/classification.bin": {
+      "bytes": 240464,
+      "sha256": "4c73c712d06688f626ad8685b0749ea141e195a23cd0558bd8af478e924c77e2"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/geometry.json": {
+      "bytes": 17624,
+      "sha256": "2845c2c1061c113b497b4c66b8660cfe7fec821e1037e5e5cd1edcf867e6a8e0"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/input.txt": {
+      "bytes": 128398,
+      "sha256": "a7c3a89e323d4211471bfe0fc70542aebfad5b3f34f01cd963139412d64c2380"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/manifest.json": {
+      "bytes": 7056,
+      "sha256": "0d321c371d32938222ec132d2a615cdfac265dba3396cb6a68626690002e0045"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/table.coverage": {
+      "bytes": 961856,
+      "sha256": "f5ecc2932f25271ec3167ea91243ecb21d6559fd6aacf372b97834b92de9c7b4"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/batch004/table.json": {
+      "bytes": 811611,
+      "sha256": "ae2baa84cb7bd950fe0f0a3cf9b55943208f39fb4d0f452291fa2662677c66d1"
+    },
+    "exploration/recovered_broad/ghost83/snapshots/seed001/masks.json": {
+      "bytes": 5324,
+      "sha256": "2d2902101dc8b7c31960b12b35a7e4b093ac5f1c9831f53a6231f6c7ede305eb"
+    },
+    "exploration/recovered_broad/ghost83/weighted/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_broad/ghost83/weighted/native_finder.cpp": {
+      "bytes": 12247,
+      "sha256": "007a6834f1227965dab5d61a753a9b20e7a4d5571b3bc7c616471266d998c3ff"
+    },
+    "exploration/recovered_broad/ghost83/weighted/variant.json": {
+      "bytes": 519,
+      "sha256": "13f16f84eb392ee7c148021c6a4d2e9a416be3d531de75e01d8736fdad7e79f7"
+    },
+    "exploration/recovered_broad/seed.cpp": {
+      "bytes": 7030,
+      "sha256": "a826dce0cf1b43972bfbaaa9a6dbb5d82f015bf1dc02baddcc5b77c59f136f56"
     },
     "exploration/recovered_fiber114/geometry.json": {
       "bytes": 19316,
@@ -222,9 +365,13 @@
       "bytes": 11823,
       "sha256": "9c373cc016b4dda0d3023f0a428604db4d8f075e0ff4fffc30c13f362973ed5d"
     },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
     "ordinary-5x5x5/marker114_guard/README.md": {
-      "bytes": 6402,
-      "sha256": "75b50b1a1dd844295baac6e5a7fb43170473a3baaed465f9749f0113e59d1f16"
+      "bytes": 6628,
+      "sha256": "1a01132392b7de667309dc28906350cacefccfc5a33b75c38db80c75858978ab"
     },
     "ordinary-5x5x5/marker114_guard/__init__.py": {
       "bytes": 74,
@@ -294,6 +441,10 @@
       "bytes": 3114,
       "sha256": "20880ae2145dce3883b657d3c2909c2a258e5e3a173423fbf149c198262b1a46"
     },
+    "ordinary-5x5x5/marker114_guard/literals/README.md": {
+      "bytes": 3157,
+      "sha256": "7a28bf7ceb215e022acbafb05d73fb06b88c2b689be15c3735fea52ef9fae45b"
+    },
     "ordinary-5x5x5/marker114_guard/literals/__init__.py": {
       "bytes": 67,
       "sha256": "f456d1bba8c4ada26696c5c87e0d051c5149f3621e94f27c82ea762011e99fe2"
@@ -322,9 +473,21 @@
       "bytes": 11734,
       "sha256": "602ccef496b61f7be30f08fd171b10b25baa6d9d9df6efca5b7a3fb0de1d4239"
     },
+    "ordinary-5x5x5/marker114_guard/openings_verified.json": {
+      "bytes": 221170,
+      "sha256": "fc0650c35c3df09ae09cda1619f6ce0f386d92992375265a4282bf4c92132fcc"
+    },
+    "ordinary-5x5x5/marker114_guard/release.json": {
+      "bytes": 6817,
+      "sha256": "f5720e84c7cf7bab40c089b66cab1fda995f751c15bc67437478d4b1fab8dd33"
+    },
     "ordinary-5x5x5/marker114_guard/sources.py": {
       "bytes": 4032,
       "sha256": "900373cd5fa33020336caa15f228b1a68ea3c46b3b4221d8afeabc3ecbf350a0"
+    },
+    "ordinary-5x5x5/marker114_guard/take31/README.md": {
+      "bytes": 2503,
+      "sha256": "54fd8ca25e358905b50e37613e5d00928c38f8553a437b7d469c6ab45c760303"
     },
     "ordinary-5x5x5/marker114_guard/take31/__init__.py": {
       "bytes": 39,
@@ -358,10 +521,18 @@
       "bytes": 3596,
       "sha256": "d53a512724ec5c311c43d4db202b5b6ff3fbf8a7615ff75fa6d0338c10a77dbf"
     },
+    "ordinary-5x5x5/marker114_guard/verified.json": {
+      "bytes": 9170,
+      "sha256": "eaaa79afec73fe7e1217ee19e66862146316cc9ca678536b9262e24c2e569947"
+    },
     "ordinary-5x5x5/marker114_guard/verify.py": {
       "bytes": 2931,
       "sha256": "72ed9cb617dbc33e1e9e12a904b1c7d046826082b123372b7aa4fe07afee65f9"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
     }
   },
-  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1"
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V2"
 }
