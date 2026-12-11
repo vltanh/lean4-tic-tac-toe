@@ -1,0 +1,2256 @@
+{
+  "format": "LAST4-BODY-COUNTER-H7-PILOT-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_round": 7,
+  "source_contract": "A legal actual O7 and a flat pure certificate for the exact X7/O7. Never an ordinary OWIN shortcut.",
+  "full_domain_per_ghost": 246905,
+  "ordered_h6_x7_bindings_per_ghost": 740715,
+  "sampling": {
+    "per_ghost": 20,
+    "quiet": 12,
+    "current_four": 8,
+    "quiet_method": "Extend twelve of the earlier bounded-H6-pilot boards by one legal quiet X mark.",
+    "forced_method": "Three distinct forced holes with the largest elementary lower bound, then spread across colex order."
+  },
+  "cases": [
+    {
+      "id": "41:56",
+      "ghost": 41,
+      "index": 56,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        12,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 0,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:56",
+      "ghost": 83,
+      "index": 56,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        12,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 0,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:243",
+      "ghost": 41,
+      "index": 243,
+      "x7": [
+        0,
+        1,
+        4,
+        6,
+        11,
+        16,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 21,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 21,
+          "elementary_bounds": [
+            106,
+            107,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:243",
+      "ghost": 83,
+      "index": 243,
+      "x7": [
+        0,
+        1,
+        4,
+        6,
+        11,
+        16,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 21,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 21,
+          "elementary_bounds": [
+            107,
+            109,
+            110
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:583",
+      "ghost": 83,
+      "index": 583,
+      "x7": [
+        0,
+        1,
+        4,
+        6,
+        11,
+        21,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 16,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 16,
+          "elementary_bounds": [
+            109,
+            109,
+            109
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:999",
+      "ghost": 41,
+      "index": 999,
+      "x7": [
+        0,
+        1,
+        4,
+        6,
+        12,
+        24,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 18,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 18,
+          "elementary_bounds": [
+            108,
+            107,
+            108
+          ],
+          "axes": [
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:1019",
+      "ghost": 41,
+      "index": 1019,
+      "x7": [
+        0,
+        1,
+        4,
+        9,
+        14,
+        24,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 19,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 19,
+          "elementary_bounds": [
+            106,
+            107,
+            105
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:1019",
+      "ghost": 83,
+      "index": 1019,
+      "x7": [
+        0,
+        1,
+        4,
+        9,
+        14,
+        24,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 19,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 19,
+          "elementary_bounds": [
+            105,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:1079",
+      "ghost": 41,
+      "index": 1079,
+      "x7": [
+        0,
+        1,
+        4,
+        9,
+        19,
+        24,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 14,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 14,
+          "elementary_bounds": [
+            108,
+            108,
+            107
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:2628",
+      "ghost": 41,
+      "index": 2628,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        12,
+        31,
+        41
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 28,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:2628",
+      "ghost": 83,
+      "index": 2628,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        12,
+        31,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 28,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:6573",
+      "ghost": 41,
+      "index": 6573,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        12,
+        41,
+        42
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 595,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:6573",
+      "ghost": 83,
+      "index": 6573,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        12,
+        42,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 595,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:8434",
+      "ghost": 41,
+      "index": 8434,
+      "x7": [
+        0,
+        1,
+        4,
+        40,
+        41,
+        43,
+        44
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 42,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 42,
+          "elementary_bounds": [
+            108,
+            107,
+            107
+          ],
+          "axes": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:26883",
+      "ghost": 83,
+      "index": 26883,
+      "x7": [
+        0,
+        1,
+        4,
+        23,
+        43,
+        63,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 103,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 103,
+          "elementary_bounds": [
+            108,
+            109,
+            110
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:34356",
+      "ghost": 41,
+      "index": 34356,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        22,
+        41,
+        68
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 1787,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:34356",
+      "ghost": 83,
+      "index": 34356,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        22,
+        68,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 1787,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:51083",
+      "ghost": 83,
+      "index": 51083,
+      "x7": [
+        0,
+        1,
+        4,
+        26,
+        51,
+        76,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 101,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 101,
+          "elementary_bounds": [
+            108,
+            108,
+            110
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:53060",
+      "ghost": 41,
+      "index": 53060,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        41,
+        44,
+        77
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 2383,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:53060",
+      "ghost": 83,
+      "index": 53060,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        44,
+        77,
+        83
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 2383,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:63643",
+      "ghost": 41,
+      "index": 63643,
+      "x7": [
+        0,
+        1,
+        4,
+        21,
+        41,
+        61,
+        81
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 101,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 101,
+          "elementary_bounds": [
+            107,
+            106,
+            108
+          ],
+          "axes": [
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:74528",
+      "ghost": 41,
+      "index": 74528,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        41,
+        60,
+        86
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 2979,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:74528",
+      "ghost": 83,
+      "index": 74528,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        60,
+        83,
+        86
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 2979,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:91634",
+      "ghost": 83,
+      "index": 91634,
+      "x7": [
+        0,
+        1,
+        4,
+        79,
+        83,
+        87,
+        91
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 95,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 95,
+          "elementary_bounds": [
+            108,
+            107,
+            107
+          ],
+          "axes": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:117129",
+      "ghost": 83,
+      "index": 117129,
+      "x7": [
+        0,
+        1,
+        4,
+        83,
+        88,
+        93,
+        98
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 78,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 78,
+          "elementary_bounds": [
+            108,
+            108,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:121656",
+      "ghost": 41,
+      "index": 121656,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        24,
+        41,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4114,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:121656",
+      "ghost": 83,
+      "index": 121656,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        24,
+        83,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4114,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:123716",
+      "ghost": 41,
+      "index": 123716,
+      "x7": [
+        0,
+        1,
+        4,
+        25,
+        41,
+        75,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 50,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 50,
+          "elementary_bounds": [
+            108,
+            108,
+            107
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:123808",
+      "ghost": 41,
+      "index": 123808,
+      "x7": [
+        0,
+        1,
+        4,
+        41,
+        52,
+        76,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 28,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 28,
+          "elementary_bounds": [
+            109,
+            110,
+            108
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:124260",
+      "ghost": 41,
+      "index": 124260,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        41,
+        84,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4170,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:124260",
+      "ghost": 83,
+      "index": 124260,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        83,
+        84,
+        100
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4170,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:127879",
+      "ghost": 83,
+      "index": 127879,
+      "x7": [
+        0,
+        1,
+        4,
+        26,
+        76,
+        83,
+        101
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "four",
+      "forced_reply": 51,
+      "predecessor_h6_index": null,
+      "replies": [
+        {
+          "reply": 51,
+          "elementary_bounds": [
+            107,
+            108,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:152174",
+      "ghost": 41,
+      "index": 152174,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        17,
+        41,
+        108
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4766,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:152174",
+      "ghost": 83,
+      "index": 152174,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        17,
+        83,
+        108
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 4766,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:212490",
+      "ghost": 41,
+      "index": 212490,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        41,
+        80,
+        119
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 5958,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:212490",
+      "ghost": 83,
+      "index": 212490,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        80,
+        83,
+        119
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 5958,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:222140",
+      "ghost": 41,
+      "index": 222140,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        31,
+        41,
+        121
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 6131,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 61,
+          "elementary_bounds": [
+            105,
+            105,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:222140",
+      "ghost": 83,
+      "index": 222140,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        31,
+        83,
+        121
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 6131,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 61,
+          "elementary_bounds": [
+            106,
+            107,
+            110
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41:246792",
+      "ghost": 41,
+      "index": 246792,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        41,
+        123,
+        124
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 6554,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            104
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 6,
+          "elementary_bounds": [
+            108,
+            105,
+            104
+          ],
+          "axes": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "reply": 67,
+          "elementary_bounds": [
+            105,
+            109,
+            104
+          ],
+          "axes": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83:246792",
+      "ghost": 83,
+      "index": 246792,
+      "x7": [
+        0,
+        1,
+        2,
+        4,
+        83,
+        123,
+        124
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "kind": "quiet",
+      "forced_reply": null,
+      "predecessor_h6_index": 6554,
+      "replies": [
+        {
+          "reply": 91,
+          "elementary_bounds": [
+            104,
+            105,
+            105
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 76,
+          "elementary_bounds": [
+            104,
+            108,
+            106
+          ],
+          "axes": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "reply": 90,
+          "elementary_bounds": [
+            104,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "max_native_queries": 88,
+  "budget": {
+    "seconds": 170,
+    "per_query_seconds": 1.5,
+    "local_calls": 200000,
+    "options": 384,
+    "growth": 4,
+    "packing_nodes": 300000,
+    "mask_cap": 150000,
+    "rss_MiB": 240,
+    "address_MiB": 512
+  },
+  "acceptance": "Fresh public literal local-game recurrence and crossing matching on every actual positive; resume replays every retained positive. A bounded miss stays UNKNOWN.",
+  "unproved": "No completion of either 246905-position H7 source, any6555-position H6 source, the third root, or earlier opening is claimed."
+}

@@ -1,0 +1,54 @@
+name: Five-cube take31 proof smoke
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_take31_proof.yml
+      - exploration/recovered_broad/take31/proof/**
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Compile proof modules and independent native checker
+        run: |
+          python3 -B - <<'PY'
+          from pathlib import Path
+          folder=Path('exploration/recovered_broad/take31/proof')
+          for path in sorted(folder.glob('*.py')):
+              compile(path.read_bytes(),str(path),'exec')
+          PY
+          g++ -std=c++20 -O3 -DNDEBUG -I ordinary-5x5x5 exploration/recovered_broad/take31/proof/source_check.cpp -o /tmp/take31_source_check
+      - name: Check imports, exact domain and unavailable-source rejection
+        run: |
+          python3 -B - <<'PY'
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          import json, subprocess
+          from exploration.recovered_broad.take31.proof import domains as d, source, controller
+          flags=d.classify()
+          assert [flags.count(i) for i in range(4)]==[246510,1,388,6]
+          assert sum(1 for _ in d.initial_x6())==6551
+          for constructor in (source.Family,controller.Family):
+              try: constructor()
+              except FileNotFoundError: pass
+              else: raise AssertionError('Unavailable completed source was accepted')
+          with TemporaryDirectory() as temporary:
+              root=Path(temporary)
+              (root/'normalized').write_text('4 6 0\n0 1 91 104\n4 20 31 33 43 62\n')
+              (root/'coverage').write_bytes(bytes(4*d.TOTAL))
+              (root/'late').write_text(str(d.REQUIRED)+'\n'+'\n'.join(str(i) for i in range(d.TOTAL) if i not in d.EXCLUDED)+'\n')
+              result=subprocess.run(['/tmp/take31_source_check',str(root/'normalized'),str(root/'coverage'),str(root/'late'),str(root/'flags')],check=True,text=True,capture_output=True)
+              result=json.loads(result.stdout)
+              assert result['direct_positions']==0 and result['late_positions']==246904
+              assert (root/'flags').read_bytes()==flags
+          print(json.dumps({'code_smoke_passed':True,'fresh_python_native_geometry_match':True,'complete_source':False,'all_certificate_obligations_remain':True},sort_keys=True))
+          PY

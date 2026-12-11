@@ -1,5 +1,5 @@
 """Restore only pinned candidate data; never a source-completeness receipt."""
-import argparse, base64, gzip, hashlib, json, os
+import argparse, base64, gzip, hashlib, json, os, re
 from pathlib import Path
 
 def unique(pairs):
@@ -15,6 +15,8 @@ def main():
     parser.add_argument("--bundle", type=Path, required=True)
     parser.add_argument("--sha256", required=True)
     parser.add_argument("--root", type=Path, required=True)
+    parser.add_argument("--groups-json", default=None,
+                        help="Select owned run002 groups from a small-source checkpoint")
     args = parser.parse_args()
     repo = next(p for p in Path(__file__).resolve().parents
                 if (p/"ordinary-5x5x5/FiveCube/Board.lean").is_file())
@@ -23,6 +25,15 @@ def main():
     if relative not in ("exploration/recovered_broad/take31",
                         "exploration/recovered_opening_global/small_h8"):
         raise ValueError("Unexpected candidate destination")
+    groups = None
+    if args.groups_json is not None:
+        supplied = json.loads(args.groups_json)
+        if (relative != "exploration/recovered_opening_global/small_h8"
+                or not isinstance(supplied, list) or not supplied
+                or any(type(q) is not int or not 0 <= q < 125 for q in supplied)
+                or len(supplied) != len(set(supplied))):
+            raise ValueError("Invalid small-source group selection")
+        groups = set(supplied)
     raw = args.bundle.read_bytes()
     if hashlib.sha256(raw).hexdigest() != args.sha256:
         raise ValueError("Candidate bundle hash mismatch")
@@ -39,6 +50,9 @@ def main():
     prepared = []
     total = 0
     for name, encoded in sorted(rows.items()):
+        owner = re.match(r"^(?:run002/q(\d{3})/|verified003/q(\d{3})\.json$)", name)
+        if groups is not None and owner and int(next(x for x in owner.groups() if x is not None)) not in groups:
+            continue
         rel = Path(name)
         if rel.is_absolute() or ".." in rel.parts or any(p.startswith(".") for p in rel.parts):
             raise ValueError("Unsafe candidate path")

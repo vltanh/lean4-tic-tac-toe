@@ -1,0 +1,76 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "records": [
+    {
+      "target_group": 46,
+      "target_index": 50,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        36,
+        41,
+        61,
+        91
+      ],
+      "row": [
+        [
+          4,
+          20,
+          33,
+          43,
+          46,
+          62,
+          104,
+          121
+        ],
+        0,
+        [
+          8876868,
+          22040605,
+          12353913,
+          24436636,
+          1488288
+        ]
+      ],
+      "hint": "Targeted three-layer repair; mandatory fresh actual local-game and matching replay."
+    },
+    {
+      "target_group": 121,
+      "target_index": 3357,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        36,
+        41,
+        61,
+        91
+      ],
+      "row": [
+        [
+          4,
+          20,
+          33,
+          43,
+          46,
+          62,
+          104,
+          121
+        ],
+        0,
+        [
+          8876868,
+          22040605,
+          12353913,
+          24436636,
+          1488288
+        ]
+      ],
+      "hint": "Targeted three-layer repair; mandatory fresh actual local-game and matching replay."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "format": "SMALL-H8-EXACT-POSITIVE-V1",
+  "scope": "One actual post-O8 pure allocation; neither a complete small source nor a whole guard.",
+  "actual_x8": [
+    0,
+    1,
+    26,
+    31,
+    36,
+    41,
+    61,
+    91
+  ],
+  "actual_o7": [
+    4,
+    20,
+    33,
+    43,
+    46,
+    62,
+    104
+  ],
+  "reply_o8": 121,
+  "actual_o8": [
+    4,
+    20,
+    33,
+    43,
+    46,
+    62,
+    104,
+    121
+  ],
+  "certificate": [
+    0,
+    [
+      8876868,
+      22040605,
+      12353913,
+      24436636,
+      1488288
+    ]
+  ],
+  "row": [
+    [
+      4,
+      20,
+      33,
+      43,
+      46,
+      62,
+      104,
+      121
+    ],
+    0,
+    [
+      8876868,
+      22040605,
+      12353913,
+      24436636,
+      1488288
+    ]
+  ],
+  "exact_equivalent_entries": [
+    {
+      "group": 46,
+      "index": 50,
+      "reply_o8": 121
+    },
+    {
+      "group": 121,
+      "index": 3357,
+      "reply_o8": 46
+    }
+  ],
+  "check": {
+    "format": "SMALL-Q46-INDEPENDENT-JS-CHECK-V1",
+    "actual_x8": [
+      0,
+      1,
+      26,
+      31,
+      36,
+      41,
+      61,
+      91
+    ],
+    "actual_o8": [
+      4,
+      20,
+      33,
+      43,
+      46,
+      62,
+      104,
+      121
+    ],
+    "certificate": [
+      0,
+      [
+        8876868,
+        22040605,
+        12353913,
+        24436636,
+        1488288
+      ]
+    ],
+    "local_games": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "matching": {
+      "matched": 48,
+      "required": 48,
+      "available": 51
+    },
+    "pure_flat_certificate_checked": true,
+    "complete_small_source": false,
+    "public_python_replay_still_required": true
+  },
+  "checker": {
+    "path": "q46_repair_check.cjs",
+    "git_blob": "7f16328588f0badc99fcd00af8fb0325e84c8fc3",
+    "bytes": 3981,
+    "sha256": "5a7921526d1b3d636ebcda0fa52ca78d70b0351a0b7a507d3f0cae5351a8af34"
+  },
+  "discovery": "Changed axis0 layers0,1,4 and released crossing cells11 and111; layers2,3 unchanged. Fresh exact planar minimax and fresh crossing matching were regenerated at the actual occupied sets.",
+  "public_python_replay_required": true,
+  "complete_small_source": false
+}

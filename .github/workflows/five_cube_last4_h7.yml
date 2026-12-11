@@ -1,0 +1,68 @@
+name: Five-cube last third H7 pilot
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_last4_h7.yml
+      - exploration/recovered_opening_global/last4/h7_pilot/**
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    name: Last third H7 ghost ${{ matrix.ghost }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [41, 83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Regenerate exact H7 geometry and pilot specification
+        run: |
+          node exploration/recovered_opening_global/last4/h7_pilot/last4_h7_geometry.js > /tmp/last4-h7-geometry.json
+          cmp exploration/recovered_opening_global/last4/h7_pilot/last4_h7_geometry.json /tmp/last4-h7-geometry.json
+          node exploration/recovered_opening_global/last4/h7_pilot/last4_h7_pilot_builder.js > /tmp/last4-h7-pilot.json
+          cmp exploration/recovered_opening_global/last4/h7_pilot/last4_h7_pilot.json /tmp/last4-h7-pilot.json
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import json
+          path=Path('exploration/recovered_opening_global/last4/h7_pilot/pilot_h7.py')
+          compile(path.read_bytes(),str(path),'exec')
+          masks=set()
+          for ghost in (41,83):
+              masks.update(json.loads(Path(f'exploration/recovered_broad/ghost{ghost}/masks.json').read_text())['masks'])
+          assert masks and all(type(m) is int and 0<=m<1<<25 for m in masks)
+          (path.parent/'mask_hints.json').write_text(json.dumps(sorted(masks),separators=(',',':'))+'\n')
+          PY
+      - name: Bounded twenty-position H7 pilot
+        run: >-
+          python3 -B -u exploration/recovered_opening_global/last4/h7_pilot/pilot_h7.py
+          --ghost ${{ matrix.ghost }}
+          --destination exploration/recovered_opening_global/last4/h7_pilot/results/ghost${{ matrix.ghost }}
+          --mask-file exploration/recovered_opening_global/last4/h7_pilot/mask_hints.json
+          --seconds 170 --queries 44
+      - name: Print exact candidate checkpoint
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path('exploration/recovered_opening_global/last4/h7_pilot/results')
+          files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for p in sorted(root.rglob('*')) if p.is_file() and p.suffix in ('.json','.jsonl')}
+          raw=(json.dumps({'candidate_only':True,'complete_source':False,'files':files},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('LAST4_H7_CHECKPOINT_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: last4-h7-ghost${{ matrix.ghost }}-${{ github.run_id }}
+          path: exploration/recovered_opening_global/last4/h7_pilot/results/
+          if-no-files-found: warn
+          retention-days: 30
