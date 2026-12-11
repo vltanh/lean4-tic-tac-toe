@@ -11,6 +11,7 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Three broad defensive sources and two forced subfamilies | The [complete source package](broad_counter_sources/README.md) defends all 239,738 admissible primary41 roots and all 239,750 admissible primary83 roots by O8. The owns31 controller covers all 112 quiet initial X6 moves and 6,440 required X7 positions, with both 6,216-position forced subfamilies freshly replayed. These are Python/C++ certificate proofs; broad83 retains the explicitly pinned completed early81 premise. The corresponding broad opening controller still needs the separate take31 and small-interception sources and actual composition checks. The fourth/third inventories remain 45,827/303. |
 | Two marker114 third positions, bringing the exact inventory to 45,827 fourths and 303 thirds | The [marker114 opening controller](marker114_guard/README.md) defends `{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4, by O10. All 238 fourth and 27,846 fifth replies are bound, with 702 nonterminal entry traces continued to proved terminal cuts. Its 116-root guard is complete by O9: four freshly replayed source families and 88,102 actual controller calls check every initial and interception reply. Quiet counter replies use the pure-source theorem and exhaustive geometry; the receipt distinguishes these bindings from executed callbacks. All prior policies and the 289 fixed-O3=91 thirds are preserved. No new complete second-move class is claimed. |
 | One counter81 collision source, fully formalized in Lean | The [Lean proof](FiveCube/Counter81Collision/README.md) establishes ordinary nonloss from X6=`{0,1,31,78,91,104}`, O5=`{4,20,33,43,62}`, by O6=81, and at four exact retimed entries. It supplies 413 local-game lemmas and 18 endpoint books; all 2,944 declarations pass the axiom audit. The [executable finite gate](counter81_collision/README.md) separately checks nine common-block boards, 981 pure handoffs and 103,362 actual counter wins, with an O10 bound. The Lean theorem proves nonloss for every fuel; the bounded handoff is checked by JavaScript. No earlier opening class is added. |
 | One take31 post-block source, fully formalized in Lean | The [complete 113-response book](FiveCube/Take31Postblock/README.md) proves nonloss from X6=`{0,1,61,91,104,121}`, O5=`{4,20,33,43,62}`, by the forced block O6=31. Every X7 reply reaches a permanent O7 defense. The kernel checks 3,498 local-game proofs and every actual component cover, with no external source-policy premise. The larger take31 family, the remaining post-block composition, and earlier opening coverage are separate obligations. |
@@ -78,6 +79,15 @@ large archives. The new four-root package supplies its own complete player
 and freshly replays all of its new source certificates.
 
 ## Logical reductions and local tools
+
+The kernel-checked [general two-endpoint counter theorem](FiveCube/CounterDefenseGeneral.lean)
+proves ordinary nonloss for every fuel from two `LocalBook` defenses and an
+O counter-line. It removes the older additional two-move safety hypothesis:
+equal source replies recurse, while different source replies justify the
+endpoint counter. Full-board handling and source-local passes are included.
+Its 21 shared/general declarations pass the standard-axiom audit. Concrete
+source books remain explicit hypotheses; the theorem supplies no uniform
+handoff-round bound and does not formalize the external broad certificates.
 
 The [Lean local-defense interface](FiveCube/LocalDefense.md) proves that
 a Lean-proved local book excludes an ordinary X win at every finite horizon,

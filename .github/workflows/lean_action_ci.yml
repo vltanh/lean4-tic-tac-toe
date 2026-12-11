@@ -9,6 +9,33 @@ permissions:
   contents: read
 
 jobs:
+  broad_sources:
+    name: Verify broad ${{ matrix.source }} source
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [ghost41, ghost83, owns31]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay primary41
+        if: matrix.source == 'ghost41'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost41/extension/verify.py
+      - name: Replay primary83 core and extension
+        if: matrix.source == 'ghost83'
+        run: |
+          python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify_core.py --report ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_verified.json
+          python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify.py
+      - name: Replay owns31 and both forced families
+        if: matrix.source == 'owns31'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/owns31/verify.py
+      - name: Compare deterministic proof receipts
+        run: git diff --exit-code -- ordinary-5x5x5/broad_counter_sources
   marker114:
     name: Verify marker114 sources and openings
     runs-on: ubuntu-latest
@@ -38,6 +65,8 @@ jobs:
       - run: lake env lean scripts/AuditGuard.lean
         working-directory: ordinary-5x5x5
       - run: lake env lean scripts/AuditCounterGuard.lean
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditCounterGeneral.lean
         working-directory: ordinary-5x5x5
       - run: lake env lean scripts/AuditTake31Postblock.lean
         working-directory: ordinary-5x5x5

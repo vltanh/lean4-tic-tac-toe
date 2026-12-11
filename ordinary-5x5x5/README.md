@@ -13,6 +13,19 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [broad defensive source package](broad_counter_sources/README.md) now supplies
+complete primary41, primary83 and owns31 defenses, including both forced owns31
+subfamilies. Its final-path gates freshly replay the local games, actual crossing
+matchings and required response callbacks. These later-position results leave
+the opening inventory at **45,827 fourths and 303 thirds**. The broad opening
+composition still requires complete take31 and small-interception sources.
+
+The [general counter theorem](FiveCube/CounterDefenseGeneral.lean) compiles in
+Lean and passes its axiom audit. Two finite `LocalBook` defenses now suffice for
+ordinary nonloss at the corresponding two-endpoint counter; the older extra
+safety hypothesis is derived in the proof. The source books remain hypotheses,
+and no finite handoff bound is asserted by this generic theorem.
+
 The [marker114 opening controller](marker114_guard/README.md) completes
 `{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4.
 The exact inventory is now **45,827 fourths and 303 thirds**, retaining
