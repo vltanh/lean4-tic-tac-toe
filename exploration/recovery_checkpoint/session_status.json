@@ -1,9 +1,9 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
-  "stage": "Early104 source independently complete; whole6903 composition and symmetry lifts running",
+  "stage": "Whole6903 research composition complete; canonical composition and exact opening lifts running",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
-  "prior_research_checkpoint": "fbd0972fe78396a4b47370fbfcba22873796bb2d",
+  "prior_research_checkpoint": "538450b5fada614c58576d34362fe33a478980c2",
   "inventory": {
     "fourths": 45827,
     "thirds": 409,
@@ -147,7 +147,7 @@
       62,
       91
     ],
-    "whole_family_complete": false,
+    "whole_family_complete": true,
     "main_frames": {
       "41": {
         "complete_source": true,
@@ -216,11 +216,24 @@
       "ordinary_H7_entries": 492808,
       "forced_H8_callbacks": 82362,
       "selected104_callbacks": 4860,
-      "whole_fifth_family_complete": false
+      "whole_fifth_family_complete": true
+    },
+    "composition": {
+      "complete_fifths": 6903,
+      "canonical_X5_X6": 751755,
+      "distinct_X6": 259977,
+      "known_X6_interfaces": 16675,
+      "early104_runtime_interfaces": 246901,
+      "forced_X7_interfaces": 41471,
+      "selected_counter_calls": 3616,
+      "fresh_actual_pure_checks": 42458,
+      "receipt_sha256": "b2085c4cdba40561bd378d6d4111f90452d46163224f26af41860013334564d5",
+      "external_certificate_proof": true,
+      "concrete_Lean_instance": false
     }
   },
   "pending": [
-    "Complete whole6903 composition gate, canonical replay and exact transported opening lifts.",
+    "Complete canonical whole6903 replay and independently validate all transported opening lifts.",
     "Publish completed owned124 packages and run all PR checks.",
     "Resolve the separate {1,91,120} third and remaining second-move and first-move classes.",
     "Formalize remaining concrete external archives in Lean."
