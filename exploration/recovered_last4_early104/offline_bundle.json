@@ -1,0 +1,87 @@
+{
+  "format": "LAST4-EARLY104-OFFLINE-DRAFT-BUNDLE-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "complete_third": false,
+  "geometry_executed": true,
+  "python_cpp_executed": false,
+  "required_next_gate": "Python AST/compile and bounded native smoke before discovery; full source verifier only after all 6,441 entries per frame are materialized.",
+  "destination": "exploration/recovered_last4_early104",
+  "frames": [
+    63,
+    123
+  ],
+  "positions_per_frame": 6441,
+  "quiet_per_frame": 6435,
+  "forced_per_frame": 6,
+  "mandatory_H8_book_index": 1056,
+  "mandatory_O7_reply": 78,
+  "dependencies": [
+    "exploration/recovered_last4_quiet/hall_engine/engine.py",
+    "exploration/recovered_last4_quiet/hall_engine/native_finder.cpp",
+    "ordinary-5x5x5/early81_guard/proof.py and SHARED public primitives",
+    "an immutable rich mask JSON supplied by --masks"
+  ],
+  "files": {
+    "early104_geometry.cjs": {
+      "blob": "57bb8ff686cb6bc21797a3c2cde0ee7d7c0e6192",
+      "bytes": 4266,
+      "sha256": "52ace82c2e0bb328a83804f1c449ce92da1d86e423a6876e666b5b466127adae"
+    },
+    "early104_geometry.json": {
+      "blob": "758ea7e9a78ecfc4818916ffcae529f8187e76d6",
+      "bytes": 12542,
+      "sha256": "2f385dc0389b5614561a3e82806f7f7d83abc5cd29729930a15c3f1d1a46e185"
+    },
+    "__init__.py": {
+      "blob": "0bc5506b1255986c9fd3cd56cbadf4733c6b6eb0",
+      "bytes": 84,
+      "sha256": "333fa93260a6136649a6dbc000a2bd8151585308bc51c16c1b387c7dec287e75"
+    },
+    "domains.py": {
+      "blob": "6b7b6ea0394ef3597f8096b57d32197fbec014b3",
+      "bytes": 4600,
+      "sha256": "89f0ff93155c3c84f20ce0c9035ee5d03228e2cd2fdf97d02b8e973f9e289b2d"
+    },
+    "common.py": {
+      "blob": "58889992d5671af2157f1dd124cd791cdbd57488",
+      "bytes": 744,
+      "sha256": "962ba7261a79d9680ba0dc8f47631ed8ca027731e52b564e92c1cdeb5aae063f"
+    },
+    "coverage.cpp": {
+      "blob": "c6c2efae673e4712bdeeeb7c76b34cbb11028387",
+      "bytes": 6576,
+      "sha256": "118eaec1e40a630ed4f2594b6fe96121335fabdffc4b3b72ab72e0d485a458b6"
+    },
+    "marking.py": {
+      "blob": "fae70cac876f1f8ecf5f5efe885823b441a8199c",
+      "bytes": 6139,
+      "sha256": "cb35116b55233d2da73dd5e8a3bfad63eab7a806f3f8a5ee6b18d1df0fc138a0"
+    },
+    "fill.py": {
+      "blob": "4c19aca9084b527bc0e5e35645044bc4daf9e2ec",
+      "bytes": 12616,
+      "sha256": "040f2bbfef6c61ae0b3534e648826ca31724a1bfb03a11ef09c77945f9cc8f64"
+    },
+    "finalize.py": {
+      "blob": "b8c5c4978eddaf1502b9ffae300e668818c85d76",
+      "bytes": 3686,
+      "sha256": "419dda748b435ae61721058f00b900ac6e60580c1517942ecbd22deef78a7262"
+    },
+    "source.py": {
+      "blob": "8831f9d9430d5d686e19f330856d451438fca17c",
+      "bytes": 7089,
+      "sha256": "c91edbfc23621c56786aa79f022a2f49b8dd43bf891d9da59b6cea551687b5a8"
+    },
+    "verify.py": {
+      "blob": "6d73e24be9cd3fa8300a56dfafabedd106ac6f97",
+      "bytes": 4386,
+      "sha256": "1b426c246d3071bdc0591ede37e2538fc075f77bb8649f8a86c1ff24335786d4"
+    },
+    "README.md": {
+      "blob": "e470da5901c53d3e50ed8887eb9bca4fe5eff872",
+      "bytes": 5959,
+      "sha256": "d094de8736da7a7806b6737b45a2d43be9f8c855b29e799803a4129fcaea049b"
+    }
+  }
+}

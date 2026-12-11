@@ -2,6 +2,7 @@ name: Lean Action CI
 
 on:
   push:
+    branches-ignore: [research/five-cube-recovery-checkpoint]
   pull_request:
   workflow_dispatch:
 

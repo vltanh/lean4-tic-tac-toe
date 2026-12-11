@@ -1,0 +1,745 @@
+{
+  "format": "LAST4-EARLY104-GEOMETRY-V1",
+  "complete_source": false,
+  "source_certificates_proved": false,
+  "lines": 109,
+  "contract": "H6 dispatch remaining2; each H7 chooses actual O7 and a pure policy or a complete111-response pure H8 book. Virtual OWIN is not terminal.",
+  "frames": [
+    {
+      "ghost": 63,
+      "base_x": [
+        0,
+        1,
+        4,
+        63,
+        104
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        93,
+        123
+      ],
+      "variables": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        124
+      ],
+      "counts": {
+        "roots": 6441,
+        "quiet": 6435,
+        "fours": 6,
+        "wins": 0,
+        "forks": 0,
+        "multiple_holes": 0
+      },
+      "H6_roots": 114,
+      "ordered_H6_H7_bindings": 12882,
+      "forced": [
+        {
+          "index": 1056,
+          "x7": [
+            0,
+            1,
+            4,
+            26,
+            52,
+            63,
+            104
+          ],
+          "reply7": 78,
+          "o7": [
+            3,
+            20,
+            33,
+            62,
+            78,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            113,
+            115,
+            113
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 1152,
+          "x7": [
+            0,
+            1,
+            4,
+            29,
+            54,
+            63,
+            104
+          ],
+          "reply7": 79,
+          "o7": [
+            3,
+            20,
+            33,
+            62,
+            79,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            112,
+            110,
+            109
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2436,
+          "x7": [
+            0,
+            1,
+            4,
+            26,
+            63,
+            78,
+            104
+          ],
+          "reply7": 52,
+          "o7": [
+            3,
+            20,
+            33,
+            52,
+            62,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            109,
+            114,
+            109
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2461,
+          "x7": [
+            0,
+            1,
+            4,
+            52,
+            63,
+            78,
+            104
+          ],
+          "reply7": 26,
+          "o7": [
+            3,
+            20,
+            26,
+            33,
+            62,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            110,
+            112,
+            109
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2509,
+          "x7": [
+            0,
+            1,
+            4,
+            29,
+            63,
+            79,
+            104
+          ],
+          "reply7": 54,
+          "o7": [
+            3,
+            20,
+            33,
+            54,
+            62,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            112,
+            112,
+            111
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2533,
+          "x7": [
+            0,
+            1,
+            4,
+            54,
+            63,
+            79,
+            104
+          ],
+          "reply7": 29,
+          "o7": [
+            3,
+            20,
+            29,
+            33,
+            62,
+            93,
+            123
+          ],
+          "elementary_H7_bounds": [
+            112,
+            112,
+            111
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        }
+      ]
+    },
+    {
+      "ghost": 123,
+      "base_x": [
+        0,
+        1,
+        4,
+        104,
+        123
+      ],
+      "before_o6": [
+        3,
+        20,
+        33,
+        62,
+        63,
+        93
+      ],
+      "variables": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        124
+      ],
+      "counts": {
+        "roots": 6441,
+        "quiet": 6435,
+        "fours": 6,
+        "wins": 0,
+        "forks": 0,
+        "multiple_holes": 0
+      },
+      "H6_roots": 114,
+      "ordered_H6_H7_bindings": 12882,
+      "forced": [
+        {
+          "index": 1056,
+          "x7": [
+            0,
+            1,
+            4,
+            26,
+            52,
+            104,
+            123
+          ],
+          "reply7": 78,
+          "o7": [
+            3,
+            20,
+            33,
+            62,
+            63,
+            78,
+            93
+          ],
+          "elementary_H7_bounds": [
+            113,
+            114,
+            115
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 1152,
+          "x7": [
+            0,
+            1,
+            4,
+            29,
+            54,
+            104,
+            123
+          ],
+          "reply7": 79,
+          "o7": [
+            3,
+            20,
+            33,
+            62,
+            63,
+            79,
+            93
+          ],
+          "elementary_H7_bounds": [
+            112,
+            109,
+            111
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2436,
+          "x7": [
+            0,
+            1,
+            4,
+            26,
+            78,
+            104,
+            123
+          ],
+          "reply7": 52,
+          "o7": [
+            3,
+            20,
+            33,
+            52,
+            62,
+            63,
+            93
+          ],
+          "elementary_H7_bounds": [
+            110,
+            113,
+            111
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2461,
+          "x7": [
+            0,
+            1,
+            4,
+            52,
+            78,
+            104,
+            123
+          ],
+          "reply7": 26,
+          "o7": [
+            3,
+            20,
+            26,
+            33,
+            62,
+            63,
+            93
+          ],
+          "elementary_H7_bounds": [
+            110,
+            111,
+            111
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2509,
+          "x7": [
+            0,
+            1,
+            4,
+            29,
+            79,
+            104,
+            123
+          ],
+          "reply7": 54,
+          "o7": [
+            3,
+            20,
+            33,
+            54,
+            62,
+            63,
+            93
+          ],
+          "elementary_H7_bounds": [
+            111,
+            111,
+            113
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        },
+        {
+          "index": 2533,
+          "x7": [
+            0,
+            1,
+            4,
+            54,
+            79,
+            104,
+            123
+          ],
+          "reply7": 29,
+          "o7": [
+            3,
+            20,
+            29,
+            33,
+            62,
+            63,
+            93
+          ],
+          "elementary_H7_bounds": [
+            112,
+            111,
+            113
+          ],
+          "free_after_O7": 111,
+          "H8_children": 111,
+          "H8_geometry": {
+            "quiet": 111,
+            "fours": 0,
+            "forks": 0,
+            "wins": 0,
+            "multiple_holes": 0,
+            "maximum": 3
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "format": "LAST4-LITERAL-A-JS-RELEASE-V1",
+  "status": "all113 pure leaves independently replayed in JavaScript; public Python admission pending",
+  "actual_x6": [
+    0,
+    1,
+    4,
+    41,
+    83,
+    93
+  ],
+  "actual_o6": [
+    3,
+    20,
+    33,
+    62,
+    91,
+    104
+  ],
+  "chosen_o6": 91,
+  "positions": 113,
+  "max_response_round": 7,
+  "unknown": [],
+  "complete_earlier_opening": false,
+  "files": [
+    {
+      "path": "book_A.json",
+      "blob": "ace95dcd9e89a2641862c57fa2e9042fa015b466",
+      "bytes": 19704,
+      "sha256": "ba0b774e29e3db7b137ccfd3743cb499c3bc342f1da5fcb21cc04b6da51c0002"
+    },
+    {
+      "path": "verify_A.cjs",
+      "blob": "d08c310d8ddaa83663af1adbf11e53023423b33a",
+      "bytes": 5438,
+      "sha256": "9ce3eca0cf7b4008c4c68c5586662285bf64476ca9ab7814fd4aca52ad12fc19"
+    },
+    {
+      "path": "verified_A.json",
+      "blob": "e9425858a8766951b00e3b1f8a980cbdeb132fda",
+      "bytes": 30450,
+      "sha256": "f5ff6ee09fbc5f4314791c998d51f96f91d679405810edafc92bb3e469bcbdfc"
+    },
+    {
+      "path": "learned_packing.js",
+      "blob": "50ed7a283586c15f0cab67c5195fb78b05a99ec0",
+      "bytes": 4800,
+      "sha256": "83accb816cbe50e491332ac0486203ab00af6a5425707d2839134971ba1d32dc"
+    },
+    {
+      "path": "profile_finder.js",
+      "blob": "0dd01d97a7ebe10bb88b96e2712f89c6b424074a",
+      "bytes": 8101,
+      "sha256": "3b41b71ffbbb3975ca567f1a2728c410b338c97098800e3cbfa04be0d6fabf0f"
+    },
+    {
+      "path": "pool_seed.json",
+      "blob": "a05d37e51034e7dc37906d96cf782b1bbddb47e8",
+      "bytes": 246581,
+      "sha256": "2c503e76afebe3389855d1550e1217c3e4e7c7cadd6fc4e98bc21561d0d6cf84"
+    },
+    {
+      "path": "README.md",
+      "blob": "2fee2a51232dbe281ba275ad7fe0548f7b0c6df0",
+      "bytes": 2094,
+      "sha256": "a8c905c207cbde781155162a428d78058e284cb71e947805a82d68477ed865aa"
+    }
+  ]
+}

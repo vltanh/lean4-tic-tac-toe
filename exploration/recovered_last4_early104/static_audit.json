@@ -1,0 +1,95 @@
+{
+  "format": "LAST4-EARLY104-STATIC-BOUNDARY-AUDIT-V1",
+  "reviewer": "components",
+  "input_manifest_blob": "e7de6366ac0ee86437d83edf96572d6c57a75392",
+  "pins": {
+    "source.py": {
+      "blob": "8831f9d9430d5d686e19f330856d451438fca17c",
+      "bytes": 7089,
+      "sha256": "c91edbfc23621c56786aa79f022a2f49b8dd43bf891d9da59b6cea551687b5a8"
+    },
+    "verify.py": {
+      "blob": "6d73e24be9cd3fa8300a56dfafabedd106ac6f97",
+      "bytes": 4386,
+      "sha256": "1b426c246d3071bdc0591ede37e2538fc075f77bb8649f8a86c1ff24335786d4"
+    },
+    "fill.py": {
+      "blob": "4c19aca9084b527bc0e5e35645044bc4daf9e2ec",
+      "bytes": 12616,
+      "sha256": "040f2bbfef6c61ae0b3534e648826ca31724a1bfb03a11ef09c77945f9cc8f64"
+    },
+    "domains.py": {
+      "blob": "6b7b6ea0394ef3597f8096b57d32197fbec014b3",
+      "bytes": 4600,
+      "sha256": "89f0ff93155c3c84f20ce0c9035ee5d03228e2cd2fdf97d02b8e973f9e289b2d"
+    },
+    "common.py": {
+      "blob": "58889992d5671af2157f1dd124cd791cdbd57488",
+      "bytes": 744,
+      "sha256": "962ba7261a79d9680ba0dc8f47631ed8ca027731e52b564e92c1cdeb5aae063f"
+    },
+    "marking.py": {
+      "blob": "fae70cac876f1f8ecf5f5efe885823b441a8199c",
+      "bytes": 6139,
+      "sha256": "cb35116b55233d2da73dd5e8a3bfad63eab7a806f3f8a5ee6b18d1df0fc138a0"
+    },
+    "finalize.py": {
+      "blob": "b8c5c4978eddaf1502b9ffae300e668818c85d76",
+      "bytes": 3686,
+      "sha256": "419dda748b435ae61721058f00b900ac6e60580c1517942ecbd22deef78a7262"
+    }
+  },
+  "geometry": [
+    {
+      "ghost": 63,
+      "roots": 6441,
+      "H6_roots": 114,
+      "H6_H7_bindings": 12882,
+      "forced": {
+        "1056": 78,
+        "1152": 79,
+        "2436": 52,
+        "2461": 26,
+        "2509": 54,
+        "2533": 29
+      },
+      "reserve_H8_children": 666,
+      "all_reserve_children_quiet": true
+    },
+    {
+      "ghost": 123,
+      "roots": 6441,
+      "H6_roots": 114,
+      "H6_H7_bindings": 12882,
+      "forced": {
+        "1056": 78,
+        "1152": 79,
+        "2436": 52,
+        "2461": 26,
+        "2509": 54,
+        "2533": 29
+      },
+      "reserve_H8_children": 666,
+      "all_reserve_children_quiet": true
+    }
+  ],
+  "findings": {
+    "no_static_proof_boundary_blocker": true,
+    "complete_source_claim": false,
+    "full_gate_executed": false,
+    "native_or_python_executed": false,
+    "fresh_JS_geometry_executed": true,
+    "raw_zero_registry_exact": true,
+    "mandatory_1056_book_enforced": true,
+    "all_111_actual_book_children_bound": true,
+    "H6_dispatch2_to_H7_pure0_or_book1_to_H8_pure0": true,
+    "virtual_O_win_never_terminates_pure_source": true,
+    "final_full_board_DRAW_checked": true,
+    "fresh_public_actual_admission_precedes_positive_journal_and_native_commit": true,
+    "resumed_trusted_originals_candidate_only": true,
+    "final_gate_replays_every_direct_and_book_terminal": true,
+    "fail_closed_default_constructor": true,
+    "proof_pins_checked_before_and_after": true
+  },
+  "operational_scope": "The worker's wall timer starts after file loading and compilation. Interrupted reconstruction cannot publish a new completed snapshot unless the approved journal prefix reaches the full journal. No source completeness follows from this audit."
+}

@@ -1,0 +1,60 @@
+name: Last4 recovery candidates
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - 'exploration/recovered_last4_early104/**'
+      - 'exploration/recovered_last4_literals/offline/**'
+      - '.github/workflows/last4_recovery.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  literal_admission:
+    name: Replay recovered last4 literals
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay independent JavaScript book
+        run: node exploration/recovered_last4_literals/offline/verify_A.cjs exploration/recovered_last4_literals/offline/book_A.json
+      - name: Admit every literal with the public exact checker
+        run: python3 -B -u exploration/recovered_last4_literals/offline/verify_public.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-literal-public-replay
+          path: exploration/recovered_last4_literals/offline/public_verified.json
+          if-no-files-found: error
+  early104:
+    name: Search early104 ghost${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        ghost: [63, 123]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CI_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore hash-checked candidate dependencies
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Compile, cross-check geometry, search and replay if complete
+        run: python3 -B -u exploration/recovered_last4_early104/run_ci.py --ghost ${{ matrix.ghost }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: early104-ghost${{ matrix.ghost }}-candidates
+          path: exploration/recovered_last4_early104/ghost${{ matrix.ghost }}/
+          if-no-files-found: error
+          retention-days: 30

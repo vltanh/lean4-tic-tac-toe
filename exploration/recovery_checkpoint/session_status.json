@@ -1,82 +1,139 @@
 {
-  "agents": {
-    "adversarial": "Last4 H7 source and H8 forced-book geometry; compare earlier counter",
-    "components": "Native late-book pipeline for308 take31 parents /22462 H8 entries",
-    "winning_attack": "Reusable learned-Hall packing tool after solving A/B"
+  "goal": "Resolve ordinary 5x5x5 and update PR3; empty-board game remains unresolved",
+  "confirmed_opening_inventory": {
+    "fourths": 45827,
+    "thirds": 408,
+    "fixed_O3_91_thirds": 289,
+    "new_first_move_classes": 0,
+    "new_second_move_classes": 0
   },
-  "confirmed_opening_inventory_thirds": 303,
-  "current_ci_run": 48774603178,
-  "current_pr_head": "8343e6697b21e246975a915ed7d6e5ae799d84c5",
-  "current_pr_tree": "f4f9ff85bcf42be0e5891b1e73466ea3fedfa785",
+  "current_pr_head": "6391659ba919a113275e6aaad1ede74b8c23d6d7",
+  "current_pr_tree": "f7dacaf0ed748600ff2f01792a3a1bab59fcc3f7",
+  "current_pr_run": 48786500970,
   "full_game_complete": false,
-  "full_guard_agent": "components",
-  "full_openings_code": "exploration/recovered_opening_global/full_openings",
-  "full_openings_conditional_inventory_thirds": 408,
-  "full_openings_conditional_new_thirds": 105,
-  "full_openings_conditional_target_count": 120,
-  "full_openings_conditional_third_digest": "6c79c04a651ea9007082b2646905213a1ec57ea5e14d5b01331af4597d6d7058",
-  "full_openings_status": "Authored, AST parsed, no full binding replay; requires completed broad_counter_guard receipt. Adversarial static review requested.",
-  "goal": "Resolve ordinary5x5x5 and update PR3; empty-board game remains open",
-  "important": "All functions.store state vanished again; native checkout and Git are authoritative.",
-  "last4": {
-    "forcedSamples": "0/16 positive; all misses UNKNOWN",
-    "quietSamples": "22/24 positive",
-    "resultBlob": "7804d37cc087aca59f41e6d2ec11fa66e1dd63f3",
-    "richPilotRun": 48762885840
+  "workspace": "Native compute offline; existing local files are inaccessible, not confirmed lost.",
+  "broad_guard": {
+    "original_full_gate_passed": true,
+    "original_receipt_sha256": "2efd295a5b46c6c2ba85a9750e32a20108a7e501d7b533d8cdc8e34cc9b31670",
+    "cache_only_revision": "6391659ba919a113275e6aaad1ede74b8c23d6d7",
+    "expected_receipt_sha256": "7d0060bacc999c583a20338bfe32451f3bce52ae3715362903220fcc23e068bc",
+    "ci_replay": "pending",
+    "non_pin_fields_unchanged": true
   },
-  "last4_forced_agent": "adversarial",
-  "last4_quiet_agent": "winning_attack",
-  "opening_fourths": 45827,
-  "opening_thirds": 303,
-  "optional_old_merge_note": "Redundant after native union and upcoming complete source replay; per-command PID namespaces prevented process interruption. Safe immutable/journal checkpoints remain. Do not use its partial status to understate the newer union034.",
-  "optional_old_witness_merge_session": 44281,
-  "partial_small_binding_sha256": "2e49c2a3cc92f7422585cede336ecd0f3e6bd66bd550c270768c034468a92f6d",
-  "partial_with_small_binding_session": null,
-  "prHead": "1576bf5896e34161fe12f4ac8aacd10a576f40a2",
-  "prior_ci_run_48769328478_all_six_passed": true,
-  "publication": "/workspace/scratch/039dbd639a90/lean4-publication",
-  "recoveryHead": "75659fa739844e5edb2b6ea86e0938351cb38b5a",
-  "repo": "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe",
-  "smallSource": {
-    "bindingFailure": "RSS264712KiB exceeds240MiB; local_setup cache reduced8192to2048 for rerun",
-    "candidateComplete": true,
-    "fullReplayPassed": true,
-    "fullReplayRun": 48765074904,
-    "publicFinalChange": "Pin all existing package initializers; repeat fresh replay",
-    "publicFinalGateSession": 59003,
-    "publicFirstGate": {
-      "RSSKiB": 141412,
-      "seconds": 349,
-      "sha256": "593f3bf8044d9b910689def3dbf0fdcd06d4c5accf4819c5632e7b2d96a09779"
+  "broad_openings": {
+    "complete_target_thirds": 120,
+    "new_thirds": 105,
+    "remaining_route_third": [
+      0,
+      1,
+      4
+    ],
+    "original_full_gate_passed": true,
+    "expected_receipt_sha256": "6f12baa53fd032e0fe1eeffdc976d261faa570343e51fa8ab8b712bf633d4b68",
+    "ci_replay": "pending",
+    "non_pin_fields_unchanged": true
+  },
+  "last4": {
+    "quiet": {
+      "required_per_frame": 246849,
+      "forced_separate_per_frame": 56,
+      "latest_native_read": {
+        "ghost41": {
+          "snapshot": "fill010",
+          "covered": 203868,
+          "originals": 2089
+        },
+        "ghost83": {
+          "snapshot": "fill010",
+          "covered": 216958,
+          "originals": 3492
+        },
+        "ghost41_peer01": {
+          "snapshot": "fill001",
+          "covered": 204513,
+          "originals": 2052
+        }
+      },
+      "latest_native_payload_remotely_saved": false,
+      "remotely_available_partial001": {
+        "ghost41": 81815,
+        "ghost83": 88889
+      },
+      "resume_rule": "Rebuild coverage from pinned original journals; bounded misses are UNKNOWN."
+    },
+    "forced": {
+      "full_native_gate_passed": true,
+      "parents": 112,
+      "leaves": 12432,
+      "source_sha256": "533da2fd7cae5d575944e875073b768b94c25b3e9e66716a1b57a26864165e7c",
+      "receipt_sha256": "d2f4ab20e3f079b04e1f4b3cea3e42621fe5628ae6266a43499210186c3410c3",
+      "native_directory": "exploration/recovered_opening_global/last4/forced_family/exports/complete001",
+      "payload_remotely_saved": false,
+      "checkpoint005_manifest_sha256": "a6669f2a4af25c19a9df44123438c31b8dc7ebfbdb70c8359f3a2f007fcecf41"
+    },
+    "literal_A": {
+      "x6": [
+        0,
+        1,
+        4,
+        41,
+        83,
+        93
+      ],
+      "o6": [
+        3,
+        20,
+        33,
+        62,
+        91,
+        104
+      ],
+      "chosen_o6": 91,
+      "independent_JS_complete": true,
+      "leaves": 113,
+      "public_python_admission": "pending",
+      "book": "exploration/recovered_last4_literals/offline/book_A.json"
+    },
+    "two_H7_literals": {
+      "independent_JS_replay_passed": true,
+      "public_python_admission": "pending",
+      "data": "exploration/recovered_last4_literals/offline/literal_pairs.json"
+    },
+    "early104": {
+      "frames": [
+        63,
+        123
+      ],
+      "positions_per_frame": 6441,
+      "geometry_checked": true,
+      "python_cpp_execution": "pending",
+      "driver": "exploration/recovered_last4_early104/run_ci.py"
+    },
+    "compact_fibers": {
+      "frames": 4,
+      "source_complete": false,
+      "native_positive_payload_remotely_saved": false
+    },
+    "source_gate_draft": {
+      "native_path": "ordinary-5x5x5/last4_sources",
+      "remotely_saved": false,
+      "source_sha256": "56566d02272673976ddc7d27848c8b48b6db89524176893262e26034a69a210f",
+      "actual_sha256": "b9c934712c6893d7fc291e1c87ec046d53884784db31a2f599bcca17d5c03b9b"
     }
   },
-  "small_public_ci_passed": true,
-  "small_public_receipt_sha256": "9118c807558add17f70112c42d30938c32a8eb1c73f2443592f8515a9f858c1e",
-  "take31": {
-    "baseline": 231397,
-    "cycles": 12,
-    "jobs": [
-      149907076325,
-      149907076987,
-      149907077066
-    ],
-    "originals": 6617,
-    "required": 246904,
-    "shardedRun": 48762885264,
-    "shards": 3,
-    "snapshot": "pass021"
+  "agents": {
+    "adversarial": "Literal B offline search; early104 driver ready for CI",
+    "components": "Compact fiber sources/controller and cache audit",
+    "winning_attack": "Literal C offline search; literal A complete independent JS",
+    "root": "PR CI, public literal admission, remote candidate execution and checkpoint refs"
   },
-  "take31_candidate": "exploration/recovered_broad/take31/union034",
-  "take31_candidate_direct": 246888,
-  "take31_complete_source": true,
-  "take31_late_books": 16,
-  "take31_late_leaf_count": 1776,
-  "take31_late_receipt_sha256": "ff35d3d72b7da2168901c50cdc904bdd3d689a0a79f3a1ad6faaea9dc9f3e4c3",
-  "take31_originals": 11240,
-  "take31_peak_rss_kib": 130364,
-  "take31_public_receipt_sha256": "d2ea359bc353a6331633b58f63ac3df1f25de6af7f196a7c8c388f0ba1a05b5e",
-  "take31_public_replay_cwd": "/workspace/scratch/039dbd639a90/lean4-publication",
-  "take31_public_replay_session": null,
-  "take31_published": true,
-  "take31_replay_seconds": 1260.2671128319998
+  "recovery_parent": "f416e0a139b1cc6ae4ed88643ec51e229c0bc8d0",
+  "native_sync_note": "Native research/publication worktrees lag remote commits. Fetch and compare before aligning; preserve the unstaged combined_source.py initializer-pin edit and untracked last4 candidate files. No reset --hard.",
+  "next": [
+    "Get the PR cache-only complete replay green.",
+    "Admit literal A and both H7 literals with the unchanged public checker.",
+    "Compile and run both early104 source searches; complete source gates remain mandatory.",
+    "Complete literal B/C, four compact fibers, primary quiet sources and last4 controller.",
+    "Then compose selected second move and continue other first/second-move obligations; do not close PR as solved."
+  ]
 }

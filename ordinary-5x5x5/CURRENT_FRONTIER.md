@@ -3,6 +3,9 @@
 **The ordinary 5×5×5 game from the empty board remains unsolved.** No entire
 first-move class has been closed. The certificates below prove their stated
 continuations; later-position counts are not a percentage of the full game.
+The exact completed inventory is now **45,827 fourth positions and 408
+third positions**. The new 120-third route leaves `{0,1,4}` open and adds
+no complete second-move class.
 
 ## Complete continuations
 
@@ -11,9 +14,15 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| One counter81 collision source, with a complete executable finite verifier | The [counter81 collision defense](counter81_collision/README.md) starts at X6=`{0,1,31,78,91,104}`, O5=`{4,20,33,43,62}`, and chooses O6=81. Nine common-block boards, 981 pure handoffs and 103,362 actual counter wins are checked; every branch reaches a win or permanent defense by O10. Four exact reversed-order entries are also bound. This JavaScript certificate adds no earlier opening class; Lean formalization of this helper remains separate. |
-| One take31 post-block source, fully formalized in Lean | The [complete 113-response book](FiveCube/Take31Postblock/README.md) proves nonloss from X6=`{0,1,61,91,104,121}`, O5=`{4,20,33,43,62}`, by the forced block O6=31. Every X7 reply reaches a permanent O7 defense. The kernel checks 3,498 local-game proofs and every actual component cover, with no external source-policy premise. The larger take31 family, the remaining post-block composition, and earlier opening coverage are separate obligations. |
-| Two new third positions, bringing the exact inventory to 45,827 fourths and 301 thirds | The [generalized43 opening controller](strategy_extensions/general43_openings.md) defends `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4, by O10. All 238 fourth and 27,846 fifth replies are bound. The new [117-root guard](general43_guard/README.md) closes every fifth reply after X4=`{0,1,43,91}`, O4=`{4,20,33,62}`, by O8, with complete independent source and actual-play gates. The standard-O3 fourth inventory and its 289 fixed-O3=91 thirds are unchanged. No new earlier move class is closed. |
+| All 120 thirds `X3={0,1,t}`, against O2=`{33,62}`, except `t=4` | The [broad opening route](broad_counter_openings/README.md) plays O3=4 and binds all 14,280 fourth and 1,670,760 fifth replies. It checks 1,380 retimed sixth bindings from the three exceptional forced fifths. Of the 120 thirds, 15 were already complete; the other 105 raise the exact inventory from 303 to **408 thirds**, preserving all 45,827 fourths and the 289 fixed-O3=91 thirds. Earlier source theorems remain explicit premises. There is no uniform early permanent-handoff claim and no new concrete Lean theorem for these external archives. `{0,1,4}` remains open. |
+| All 6,783 quiet fifth positions containing `{0,1,91}`, before O5=43 against `{4,20,33,62}` | The [complete broad counter guard](broad_counter_guard/README.md) proves ordinary nonloss using all five completed source providers. Its gate binds 260,129 reachable X6 sets and all 780,045 ordered X5/X6 histories; all forced and one-sided continuations and all 7,877 small-source entries are checked. It executes 318,742 actual transitions with zero missing contracts. Every two-sided state satisfies the published generic LocalBook theorem; equal preview replies recurse with a strictly decreasing finite-board rank. This theorem covers future play without claiming an exhaustive Cartesian callback replay or an early O10 bound. Concrete external source books are not newly formalized in Lean. |
+| All 246,904 nonwinning take31 X7 positions | The [complete take31 source](broad_counter_sources/take31/README.md) gives actual O7 replies and a permanent pure defense by O8. Its gate freshly checks 11,240 original allocations, all 246,888 direct occupied-board matchings, and all 1,776 leaves of 16 complete response books. Every one of the 6,551 quiet X6 starts and 740,263 X6/X7 histories is bound, with 742,039 actual controller calls. This is an executable Python/C++ source proof, without a prior source-theorem premise. The completed broad guard above now supplies its ordinary composition. |
+| All 7,877 small-interception X7 positions against O6=`{4,20,33,43,62,104}` | The [complete small source](broad_counter_sources/small7877/README.md) gives a permanent pure defense by O8. It has 7,239 direct O7 entries and 638 complete one-response books. Fresh replay checks 54,386 assigned certificates, 47,147 distinct X8/O7 boards and all 70,818 actual response bindings. It supplies the shared-endpoint and unsafe-primary obligations of the broad counter construction. This is a Python source proof, with no prior source-theorem premise; opening counts and the empty-board status are unchanged. |
+| Three broad defensive sources and two forced subfamilies | The [complete source package](broad_counter_sources/README.md) defends all 239,738 admissible primary41 roots and all 239,750 admissible primary83 roots by O8. The owns31 controller covers all 112 quiet initial X6 moves and 6,440 required X7 positions, with both 6,216-position forced subfamilies freshly replayed. These are Python/C++ certificate proofs; broad83 retains the explicitly pinned completed early81 premise. Their actual broad-controller composition is completed above. |
+| Two marker114 third positions, bringing the exact inventory to 45,827 fourths and 303 thirds | The [marker114 opening controller](marker114_guard/README.md) defends `{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4, by O10. All 238 fourth and 27,846 fifth replies are bound, with 702 nonterminal entry traces continued to proved terminal cuts. Its 116-root guard is complete by O9: four freshly replayed source families and 88,102 actual controller calls check every initial and interception reply. Quiet counter replies use the pure-source theorem and exhaustive geometry; the receipt distinguishes these bindings from executed callbacks. All prior policies and the 289 fixed-O3=91 thirds are preserved. No new complete second-move class is claimed. |
+| One counter81 collision source, fully formalized in Lean | The [Lean proof](FiveCube/Counter81Collision/README.md) establishes ordinary nonloss from X6=`{0,1,31,78,91,104}`, O5=`{4,20,33,43,62}`, by O6=81, and at four exact retimed entries. It supplies 413 local-game lemmas and 18 endpoint books; all 2,944 declarations pass the axiom audit. The [executable finite gate](counter81_collision/README.md) separately checks nine common-block boards, 981 pure handoffs and 103,362 actual counter wins, with an O10 bound. The Lean theorem proves nonloss for every fuel; the bounded handoff is checked by JavaScript. No earlier opening class is added. |
+| One take31 post-block source, fully formalized in Lean | The [complete 113-response book](FiveCube/Take31Postblock/README.md) proves nonloss from X6=`{0,1,61,91,104,121}`, O5=`{4,20,33,43,62}`, by the forced block O6=31. Every X7 reply reaches a permanent O7 defense. The kernel checks 3,498 local-game proofs and every actual component cover, with no external source-policy premise. The larger take31 family now has its separate executable source proof above; the remaining post-block composition and earlier openings are separate obligations. |
+| Two generalized43 third positions, bringing their source union to 45,827 fourths and 301 thirds | The [generalized43 opening controller](strategy_extensions/general43_openings.md) defends `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4, by O10. All 238 fourth and 27,846 fifth replies are bound. The new [117-root guard](general43_guard/README.md) closes every fifth reply after X4=`{0,1,43,91}`, O4=`{4,20,33,62}`, by O8, with complete independent source and actual-play gates. The standard-O3 fourth inventory and its 289 fixed-O3=91 thirds are unchanged. No new earlier move class is closed. |
 | Two earlier third positions, bringing their source union to 45,827 fourths and 299 thirds | The [early81 opening controller](strategy_extensions/early81_openings.md) defends `{0,1,81}` and `{0,1,41}` against O2=`{33,62}`, after O3=4, by O10. All 238 fourth and 27,846 fifth replies are bound. Reversing O4/O5 enters the complete [116-root guard](early81_guard/README.md) and leaves one [O7 exception](early81_swapped43/README.md) with 226 freshly checked certificates. The standard-O3 fourth inventory and its 289 fixed-O3=91 thirds are unchanged. No new earlier move class is closed. |
 | Eight earlier fourths and eight earlier thirds, bringing their source union to 45,827 fourths and 297 thirds | The [pair-24 opening extension](strategy_extensions/normal_pair24_openings.md) supplies eight O9 fourth policies and eight O10 third corollaries, with all prior policies preserved. Its [new fifth package](normal_owned124_pair24/README.md) freshly checks 676 source certificates and every nonterminal actual branch. The opening gate checks all 936 fifth and 107,640 sixth replies, eight transported permanent handoffs with continued play, and all 952 new third-to-fourth bindings. The fixed-O3=91 subfamily has 289 thirds. |
 | Ten earlier fourths and five earlier thirds, bringing their source subunion to 45,819 fourths and 289 thirds | The [compact-fiber opening controller](strategy_extensions/normal_fiber_openings.md) supplies ten O9 fourth policies with actual O4 replies 0, 20 or 100, and five O10 third corollaries after O3=91. Its [fifth package](normal_owned124_fibers/README.md) freshly proves every original leaf and nonterminal ordinary branch. The opening gate checks all 1,170 fifth and 134,550 sixth replies, ten transported permanent handoffs with continued play, and all 595 new third-to-fourth bindings. Its fixed-O3=91 subfamily has 281 thirds. |
@@ -77,6 +86,15 @@ large archives. The new four-root package supplies its own complete player
 and freshly replays all of its new source certificates.
 
 ## Logical reductions and local tools
+
+The kernel-checked [general two-endpoint counter theorem](FiveCube/CounterDefenseGeneral.lean)
+proves ordinary nonloss for every fuel from two `LocalBook` defenses and an
+O counter-line. It removes the older additional two-move safety hypothesis:
+equal source replies recurse, while different source replies justify the
+endpoint counter. Full-board handling and source-local passes are included.
+Its 21 shared/general declarations pass the standard-axiom audit. Concrete
+source books remain explicit hypotheses; the theorem supplies no uniform
+handoff-round bound and does not formalize the external broad certificates.
 
 The [Lean local-defense interface](FiveCube/LocalDefense.md) proves that
 a Lean-proved local book excludes an ordinary X win at every finite horizon,
@@ -216,6 +234,14 @@ give no additional opening count by themselves.
 
 ## Concrete remaining obligations
 
+The newly completed O3=4 route handles every third `{0,1,t}` except
+`{0,1,4}` against O2=`{33,62}`. The latter's proposed O3=3 strategy still
+needs its complete two primary sources, early setup interceptions and
+shared-endpoint continuations. Candidate search coverage does not discharge
+those obligations. Completing that third would close the selected
+X2=0/O2=33 continuation, but other second moves and first-move classes
+would still remain.
+
 The [cumulative source selector](strategy_extensions/uniform_endpoint_prefix_reuse.md)
 certifies 41,821 of the 273,819 main fifth-move roots. Its exact complement
 has 231,998 roots, all quiet and with both setup corners free. Every main
@@ -268,8 +294,13 @@ X wins. Passing a tactical screen does not show that O draws.
 
 ## Verification boundary
 
-The recent additions combine previously replayed Python/C++ source
-certificates with independently checked JavaScript source compositions. They are **not yet Lean formalizations**.
+The opening inventories and their large source families combine replayed
+Python/C++ certificates with independently checked Python or JavaScript
+compositions. These opening results are **not yet Lean formalizations**.
+The H20/H100, H24/H104, Take31Postblock and Counter81Collision continuations
+listed above do have complete kernel-checked Lean proofs, with no external
+source-policy premise. Their axiom audits and the combined `FiveCube` build
+are separate CI targets.
 Small source adapters explicitly depend on previously completed large
 source theorems; their fixture checks are not substitutes for those
 theorems. Conditional adapters label their missing policy hypotheses. The existing

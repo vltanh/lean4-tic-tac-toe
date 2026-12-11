@@ -1,0 +1,1963 @@
+{
+  "format": "LAST4-LITERAL-A-INDEPENDENT-JS-REPLAY-V1",
+  "actual_x6": [
+    0,
+    1,
+    4,
+    41,
+    83,
+    93
+  ],
+  "actual_o6": [
+    3,
+    20,
+    33,
+    62,
+    91,
+    104
+  ],
+  "complete_literal_book": true,
+  "pure_flat_leaves": 113,
+  "maximum_response_round": 7,
+  "reply_histogram": {
+    "31": 1,
+    "43": 112
+  },
+  "matching_clones": 5650,
+  "exact_local_recursion_calls": 4400116,
+  "seconds": 6.499,
+  "public_python_replay_still_required": true,
+  "complete_earlier_opening": false,
+  "records": [
+    {
+      "x7": 2,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 5,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 6,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 7,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 8,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 9,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 10,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 11,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 12,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 13,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 14,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 15,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 16,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 17,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 18,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 19,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 21,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 22,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 23,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 24,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 25,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 26,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 27,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 28,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 29,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 30,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 31,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 32,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 34,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 35,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 36,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 37,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 38,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 39,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 40,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 42,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 43,
+      "o7": 31,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 44,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 45,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 46,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 47,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 48,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 49,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 50,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 51,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 52,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 53,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 54,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 55,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 56,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 57,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 58,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 59,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 60,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 61,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 63,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 64,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 65,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 66,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 67,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 68,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 69,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 70,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 71,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 72,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 73,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 74,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 75,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 76,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 77,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 78,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 79,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 80,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 81,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 82,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 84,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 85,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 86,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 87,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 88,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 89,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 90,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 92,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 94,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 95,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 96,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 97,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 98,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 99,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 100,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 101,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 102,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 103,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 105,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 106,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 107,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 108,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 109,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 110,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 111,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 112,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 113,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 114,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 115,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 116,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 117,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 118,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 119,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 120,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 121,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 122,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    },
+    {
+      "x7": 123,
+      "o7": 43,
+      "axis": 2,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      }
+    },
+    {
+      "x7": 124,
+      "o7": 43,
+      "axis": 0,
+      "local_games": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 52
+      }
+    }
+  ],
+  "book": {
+    "bytes": 19704,
+    "sha256": "ba0b774e29e3db7b137ccfd3743cb499c3bc342f1da5fcb21cc04b6da51c0002",
+    "blob": "ace95dcd9e89a2641862c57fa2e9042fa015b466"
+  },
+  "checker": {
+    "bytes": 5438,
+    "sha256": "9ce3eca0cf7b4008c4c68c5586662285bf64476ca9ab7814fd4aca52ad12fc19"
+  }
+}
