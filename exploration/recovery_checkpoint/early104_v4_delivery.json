@@ -1,0 +1,86 @@
+{
+  "format": "EARLY104-H8-IMPORT-CURSOR-WORKER-V4",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": [
+    {
+      "path": "exploration/recovered_early104_h8/run_v4.py",
+      "blob_sha": "436b097e922125dfad1877485c3b5c2835a81aa3",
+      "bytes": 16580,
+      "sha256": "5e0a79244bcf55241067dc3099edfcadf6d677369d23b9ab72b86af18a15515b"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/test_import_boundary.py",
+      "blob_sha": "1aded594f924a04c1b080032b276de60e7c8c5ff",
+      "bytes": 6281,
+      "sha256": "91b541e13ae77c5d4a0c397a40dc21ee959c19a73bba4f714b21b137c3aaaccd"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/test_resume_boundary_v4.py",
+      "blob_sha": "2847b1c670246c336e159914dcf6e016498c2155",
+      "bytes": 3956,
+      "sha256": "6e02870c899349a18d637dae320863048fd04e9d389f45a6a95260a16f9e9dd5"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/resume_fixture.json",
+      "blob_sha": "752880a7b65e026d5bd23ce31154254eb2e25f26",
+      "bytes": 616,
+      "sha256": "90858a410fe6206011323c7158eecda9bfffda433c200086750965084c979464"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/tests/import_v4001/left.json",
+      "blob_sha": "d50da5baeea983131f7ac713c7f6ad4708c8b325",
+      "bytes": 245,
+      "sha256": "4ddc6a8e8ec72ce56bd9a07280fa0906749c700c59cd06de8dfbef5429acd139"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/tests/import_v4001/right.json",
+      "blob_sha": "0d0c503e09df0d6a6aa54d9bd1ef9333f5ac043f",
+      "bytes": 170,
+      "sha256": "65e115743bcbc4c091e554d7939359750799cfb6e25995b9c6cd462e4c2f8ded"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/tests/import_v4001/verified.json",
+      "blob_sha": "bf9f680cde75f6bb2e15786fd44a8818963c94ef",
+      "bytes": 4072,
+      "sha256": "1caa41b8894e6a0d70a2d81c8834223ff43cf6ac8a63d22ba59457eee6b88bbd"
+    },
+    {
+      "path": "exploration/recovered_early104_h8/tests/resume_v4001/verified.json",
+      "blob_sha": "8144e66c6fb494818f8dbd97944fe0ddc0f405a2",
+      "bytes": 3539,
+      "sha256": "726bcd93bd99e5b82a6fe0184c1012b3abe20f4fc73c8aa50aca72719db94df9"
+    }
+  ],
+  "dependency_bundle_v3": "b9dceec2a99532626bc3bd419ac5fb6b702b16f6",
+  "driver_blob": "436b097e922125dfad1877485c3b5c2835a81aa3",
+  "changes": [
+    "Hash-bound ordered import list and exact source/row cursor.",
+    "Advance only after complete candidate processing; interrupted current row remains pending.",
+    "Completed rejection/no-gain/illegal-fixed-reply candidates may be skipped without a source or loss claim.",
+    "V3 original-journal checked-prefix behavior preserved exactly.",
+    "imports_done derived from cursor after disabling alarm to avoid a final-row interruption inconsistency."
+  ],
+  "restart": {
+    "fresh_destination_required": true,
+    "V3_state_trust_inherited": false,
+    "import_order_and_bytes_immutable": true,
+    "original_only_reconstruction": true,
+    "saved_bitmap_read": false
+  },
+  "validation": {
+    "interrupted_import_real_native_and_public_check_passed": true,
+    "valid_tail_freshly_accepted": true,
+    "rejected_candidates_not_repeated": true,
+    "changed_import_order_rejected": true,
+    "changed_import_hash_rejected": true,
+    "interrupted_untrusted_journal_prefix_test_passed": true
+  },
+  "commands": {
+    "worker": "python3 -u exploration/recovered_early104_h8/run_v4.py [same V3 options; use a fresh destination]",
+    "import_regression": "python3 exploration/recovered_early104_h8/test_import_boundary.py",
+    "journal_regression": "python3 exploration/recovered_early104_h8/test_resume_boundary_v4.py"
+  },
+  "test_rerun_note": "The test programs require absent tests/import_v4001 and tests/resume_v4001 directories. When installing this bundle for a fresh regression, install the test scripts/fixture first and keep the delivered historical receipts outside those destinations.",
+  "all_blobs_exact_readback": true
+}

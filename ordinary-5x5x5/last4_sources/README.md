@@ -1,9 +1,15 @@
-# Last4 primary source gate — reconstruction draft
+# Last4 primary sources
 
 This package checks the two primary source families for the separate
-X3={0,1,4} route. It does not claim either source complete, nor a completed
-third position or empty-board strategy. Source data and completed receipts are
-intentionally absent until their independent gates succeed.
+X3={0,1,4} route. Ghost83 has passed its complete independent gate: all
+246,905 source positions, 56 forced-response books, 6,216 fresh H8 leaves,
+and 746,931 actual API calls. Its deterministic receipt is
+`eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7`.
+
+Ghost41 now has candidate certificates for every required position; its
+complete independent replay is running. No completed ghost41 receipt is
+asserted before that gate succeeds. Neither result closes the earlier third
+position or the empty-board game without the remaining source composition.
 
 For ghost g in {41,83}, the fixed X cells are {0,1,4,g}, and the six fixed O
 cells are {3,20,33,62,104,124-g}. Three additional X cells range over the 115
@@ -71,5 +77,5 @@ actual O reply and a depth-one book or permanent pure source. A pure source
 continues until the full-board DRAW. Family.proof_inputs() includes its
 completed receipt; module proof_inputs(ghost) lists the gate's direct inputs.
 
-The current files reconstruct the inaccessible native draft. They do not
-assert byte identity with that draft or inherit its unrecorded execution.
+The completed source claims use the fresh gates described above. Search
+progress and successful candidate normalization are not source proofs.

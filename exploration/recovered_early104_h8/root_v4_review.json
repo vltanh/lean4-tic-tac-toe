@@ -1,0 +1,21 @@
+{
+  "format": "EARLY104-H8-V4-ROOT-REVIEW-V1",
+  "complete_source": false,
+  "driver_sha256": "5e0a79244bcf55241067dc3099edfcadf6d677369d23b9ab72b86af18a15515b",
+  "static_review_passed": true,
+  "reviewed_invariants": [
+    "Only hash-bound ordered original inputs are resumed.",
+    "Import cursor advances after completed processing, including a completed candidate rejection.",
+    "Interrupted current input stays pending; completed journal records reconstruct before later imports.",
+    "V3 checked-prefix boundary remains unchanged.",
+    "The imports_done summary is derived after disabling the timer.",
+    "A fresh V4 destination is required."
+  ],
+  "regression_evidence": {
+    "independent_rerun_by_root": false,
+    "real_native_and_public_checks_read_from_frozen_receipts": true,
+    "interrupted_import_receipt_sha256": "1caa41b8894e6a0d70a2d81c8834223ff43cf6ac8a63d22ba59457eee6b88bbd",
+    "interrupted_journal_receipt_sha256": "726bcd93bd99e5b82a6fe0184c1012b3abe20f4fc73c8aa50aca72719db94df9"
+  },
+  "acceptance_boundary": "Discovery only. Full all-position source gates remain mandatory."
+}

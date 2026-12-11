@@ -1,0 +1,32 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "source.coverage": {
+      "bytes": 987620,
+      "sha256": "3bccaf39560aa0bea58c5a50077ff50fd41714b09c279463326a61424080f02d"
+    },
+    "source.json": {
+      "bytes": 2537517,
+      "sha256": "a9a5b56f798560b48a00ef21814328908b1516c1b3aeb9a8cb2fadba3683a416"
+    },
+    "source_late.json": {
+      "bytes": 1419475,
+      "sha256": "da28b398399d8462734effa447e622409629c8b2e15dc337031377984620fe26"
+    }
+  },
+  "forced_book_input": {
+    "bytes": 749912,
+    "sha256": "ab60e6891992b74258dacdb283545ed806f0ab27ad825d021b157ac6fadfcb72"
+  },
+  "forced_books": 56,
+  "format": "LAST4-PRIMARY-NORMALIZED-EXPORT-V1",
+  "ghost": 83,
+  "note": "Only the separate complete verifier can produce verified.json.",
+  "quiet_positions": 246849,
+  "retained_originals": 11245,
+  "snapshot_manifest": {
+    "bytes": 3441,
+    "sha256": "9c96def88df73ac02233bd30b71ef812e1ed8270abba6b0cc03d725529f04a72"
+  }
+}

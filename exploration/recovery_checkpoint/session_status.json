@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Primary83 full independent replay; early104 finite reserves and continued compressed H8 candidates",
+  "stage": "Primary83 complete; primary41 full gate; compressed early104 source and guard discovery",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
   "inventory": {
@@ -33,11 +33,11 @@
   },
   "primary_quiet": {
     "41": {
-      "candidate_covered": 246844,
+      "candidate_covered": 246849,
       "required": 246849,
-      "remaining": 5,
-      "originals": 11161,
-      "snapshot": "finish41/snapshots/finish011"
+      "remaining": 0,
+      "originals": 11165,
+      "snapshot": "finish41/snapshots/complete001"
     },
     "83": {
       "candidate_covered": 246849,
@@ -57,8 +57,12 @@
     "independent_python_cpp_geometry_passed": true,
     "geometry_run_id": 48794388566,
     "full_source_gate_executed": false,
-    "ghost83_full_source_gate": "running",
-    "ghost41_full_source_gate": "awaiting five quiet positions"
+    "ghost83_full_source_gate": "passed",
+    "ghost41_full_source_gate": "running",
+    "ghost83_receipt_sha256": "eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7",
+    "ghost83_actual_calls": 746931,
+    "ghost83_seconds": 1224.5162599389996,
+    "ghost83_peak_rss_kib": 108604
   },
   "fibers": {
     "path": "ordinary-5x5x5/last4_fibers",
@@ -105,7 +109,12 @@
       "driver": "run_v3.py",
       "unvisited_untrusted_bytes_remain_unapproved": true,
       "invalid_tail_rejected_on_resume": true,
-      "valid_tail_freshly_checked": true
+      "valid_tail_freshly_checked": true,
+      "import_cursor_v4": {
+        "reviewed": true,
+        "actual_interrupted_import_and_journal_regressions_passed": true,
+        "fresh_destination_required": true
+      }
     },
     "historical_flat_H7_workflow": "manual-only; that certificate format is excluded",
     "four_H9_reserves": {
@@ -144,6 +153,12 @@
       "originals63": 4831,
       "originals123": 4661,
       "fresh_admission_required": true
+    },
+    "H8_CI_phase2": {
+      "run_id": 48814407494,
+      "head": "b79afed2266cd92c4d26c77565b29eeb4de09134",
+      "status": "in_progress",
+      "worker": "run_v3.py"
     }
   },
   "forced112": {
@@ -168,7 +183,9 @@
     "static_review_passed": true,
     "complete_source_dependent_gate_executed": false,
     "complete_third": false,
-    "early_handoff_round_claimed": false
+    "early_handoff_round_claimed": false,
+    "canonical_path": "ordinary-5x5x5/last4_controller",
+    "canonical_geometry_sha256": "959039ad8af2ecca0b6ec4d17030808c4018e109d7ea09e577f14f2900c2cfcc"
   },
   "pending": [
     "Finish both primary quiet sources and run their complete independent source gates.",

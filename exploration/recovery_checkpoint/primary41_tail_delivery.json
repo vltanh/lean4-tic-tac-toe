@@ -1,0 +1,355 @@
+{
+  "schema": "primary41-peer-tail-release-v1",
+  "complete_exact_leaves": true,
+  "complete_source": false,
+  "ghost": 41,
+  "indices": [
+    90366,
+    90081,
+    90071,
+    127013,
+    89216,
+    90307,
+    207513
+  ],
+  "count": 7,
+  "proof_files": {
+    "exploration/recovered_last4_quiet/peer_tail41/verify_v2.py": {
+      "blob": "dc3d6a51107ce9c29c03d7a343b9dddf220d0ace",
+      "bytes": 3048,
+      "sha256": "28054ad868e8f29ae2c0a4173ddb7721293d791229c96ca05e41ea6075c68445"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/admission003.jsonl": {
+      "blob": "60421a038d443cb5b76797ac5706c949364ff617",
+      "bytes": 1674,
+      "sha256": "d36c1f8660a0b61e649d6d96da00b8c2178f35fa4180d242c26943cf22603173"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/verified003.json": {
+      "blob": "dbe987ef7bf855884c467bd2c0de9f97c6effa90",
+      "bytes": 3253,
+      "sha256": "eb6027b3ed6d168c97a9a69139076c10ccac562eaeddea08398dfd7909f0de51"
+    }
+  },
+  "discovery_files": {
+    "exploration/recovered_last4_quiet/peer_tail41/search.py": {
+      "blob": "0749e39fec7b59b2fe7444f9202ca3843b1fe9e2",
+      "bytes": 6126,
+      "sha256": "6f4a0cf01b2eb72a1865e0fffbf11aabe0f0f3b34c2a9d6f73589d30cb6c9ae5"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/search_diverse.py": {
+      "blob": "0c734349b1ba81330d52b523fe49f33db9a98d85",
+      "bytes": 6249,
+      "sha256": "6f530ff153b46d80d1cab3116ac9a0eb66331dc500041e3cb4330a5dca4e40a8"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/search_extra.py": {
+      "blob": "96a71d5c3eaad3d1e8fe6efb15b2c5a669474a08",
+      "bytes": 6220,
+      "sha256": "fa83f2ebeda3c1e62c95524e41712551e0b3d1101529ba800c5152b13fb0febc"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/search_final.py": {
+      "blob": "351034589da31d927007fa804dd7f6a4fc5a4162",
+      "bytes": 6214,
+      "sha256": "84482584059c8878df39aa1967e2bdad0cf044ad9938dc38fc9a7221ff8840b9"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/engine_diverse/engine.py": {
+      "blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/engine_diverse/native_finder.cpp": {
+      "blob": "9f8f39238e93e4fb846c138257f5750bf38844f6",
+      "bytes": 15747,
+      "sha256": "99d1b27d7cdde955d1a989a4ffe3af0a1005d356cc2e4cbbcec4a9e064817418"
+    },
+    "exploration/recovered_last4_quiet/peer_tail41/engine_diverse/variant.json": {
+      "blob": "2894e1216ad4485dc9e05387a7147ef9efca6222",
+      "bytes": 733,
+      "sha256": "6656f400527eb844f0fdd4d8ebf6f3334e327556ddb9f18ff95ae0d615b1f048"
+    }
+  },
+  "all_blob_readbacks_exact": true,
+  "verifier": "Cold public local games and fresh crossing matching on every actual X7/O7. No discovery truth or saved matching is accepted.",
+  "scope": "Seven flat H7 leaves only. Root independently merges and verifies the complete primary source.",
+  "rerun": "python3 -B exploration/recovered_last4_quiet/peer_tail41/verify_v2.py --journal exploration/recovered_last4_quiet/peer_tail41/admission003.jsonl --report exploration/recovered_last4_quiet/peer_tail41/verified003.json",
+  "repository_mutations": "No refs, index, primary source, or finisher inputs changed.",
+  "rows": [
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "axis": 1,
+        "kind": "native",
+        "reply": 31,
+        "tag": "pass02"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          31,
+          33,
+          62,
+          83,
+          104
+        ],
+        1,
+        [
+          1514944,
+          22049293,
+          27033963,
+          25616063,
+          15561664
+        ]
+      ],
+      "witness": 90366,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        43,
+        68,
+        91
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "from": 90366,
+        "kind": "fresh_actual_reuse",
+        "tag": "pass02"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          31,
+          33,
+          62,
+          83,
+          104
+        ],
+        1,
+        [
+          1514944,
+          22049293,
+          27033963,
+          25616063,
+          15561664
+        ]
+      ],
+      "witness": 90081,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        43,
+        63,
+        91
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "axis": 2,
+        "kind": "native",
+        "reply": 43,
+        "tag": "pass03"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          33,
+          43,
+          62,
+          83,
+          104
+        ],
+        2,
+        [
+          16463200,
+          26983614,
+          26575699,
+          24135824,
+          875470
+        ]
+      ],
+      "witness": 90071,
+      "x": [
+        0,
+        1,
+        4,
+        31,
+        41,
+        63,
+        91
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "axis": 2,
+        "kind": "native",
+        "reply": 43,
+        "tag": "pass03"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          33,
+          43,
+          62,
+          83,
+          104
+        ],
+        2,
+        [
+          7716288,
+          30403324,
+          12157299,
+          22041616,
+          474070
+        ]
+      ],
+      "witness": 127013,
+      "x": [
+        0,
+        1,
+        4,
+        6,
+        41,
+        61,
+        101
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "axis": 2,
+        "kind": "native",
+        "reply": 93,
+        "tag": "pass04"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          33,
+          62,
+          83,
+          93,
+          104
+        ],
+        2,
+        [
+          12040292,
+          33242298,
+          11895411,
+          22565888,
+          1006038
+        ]
+      ],
+      "witness": 89216,
+      "x": [
+        0,
+        1,
+        4,
+        31,
+        41,
+        43,
+        91
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "axis": 2,
+        "kind": "native",
+        "reply": 93,
+        "tag": "pass04"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          33,
+          62,
+          83,
+          93,
+          104
+        ],
+        2,
+        [
+          8239328,
+          28565150,
+          11895411,
+          22171664,
+          1014598
+        ]
+      ],
+      "witness": 90307,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        43,
+        67,
+        91
+      ]
+    },
+    {
+      "candidate_only": true,
+      "ghost": 41,
+      "origin": {
+        "from": 90307,
+        "kind": "fresh_actual_reuse",
+        "tag": "pass04"
+      },
+      "public_checked": true,
+      "row": [
+        [
+          3,
+          20,
+          33,
+          62,
+          83,
+          93,
+          104
+        ],
+        2,
+        [
+          8239328,
+          28565150,
+          11895411,
+          22171664,
+          1014598
+        ]
+      ],
+      "witness": 207513,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        43,
+        91,
+        118
+      ]
+    }
+  ]
+}
