@@ -269,5 +269,6 @@ class Family(SourceBoundFamily):
         assert receipt['complete_fifth_entries'] == 145
         assert receipt['actual_X6_entry_bindings'] == 16675
         assert receipt['uniform_sixth_entries'] == 6670
+        assert receipt['loaded_repository_python_inputs_bound'] is True
         assert receipt['proof_inputs'] == self.inputs
         self.inputs[str(receipt_path.relative_to(ROOT))] = d.meta(receipt_path)

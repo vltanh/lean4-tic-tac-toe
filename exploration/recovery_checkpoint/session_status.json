@@ -1,9 +1,9 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
-  "stage": "All22 public CI checks pass; owned124 known-entry adapter complete and all47 forced H8 repairs found",
+  "stage": "All22 public checks pass; known145 transitive gate and forced55 books complete; final quiet candidates advancing",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
-  "prior_research_checkpoint": "065c55cf37498cfeb6326fe22c9fadccec95b6cf",
+  "prior_research_checkpoint": "d3ba62c03b1808b90532d272a1d4cd0ec7579626",
   "inventory": {
     "fourths": 45827,
     "thirds": 409,
@@ -187,15 +187,22 @@
     "early104": {
       "required": 246901,
       "whole_source_complete": false,
-      "checkpoint_candidates_covered": 241782,
-      "retained_originals": 7307,
+      "checkpoint_candidates_covered": 244394,
+      "retained_originals": 8773,
       "pilot_additional_originals": 23,
       "bounded_misses_mean": "UNKNOWN",
-      "quiet_gaps": 5065,
+      "quiet_gaps": 2453,
       "four_gaps": 55,
       "forced_H8_repairs_found": 47,
       "forced_H8_repair_targets": 47,
-      "forced_parent_books_pending": true
+      "forced_parent_books_pending": false,
+      "forced_parent_books_complete": 55,
+      "forced_book_H8_leaves_checked": 6105,
+      "additional_root_worker_originals": [
+        809,
+        801
+      ],
+      "additional_workers_not_yet_unioned": true
     },
     "known_entry_adapter": {
       "complete": true,
@@ -205,9 +212,10 @@
       "quiet_prefix_X6_entries": 460,
       "receipt": {
         "path": "exploration/recovered_next_global/owned124_work/root_known_entries/verified.json",
-        "bytes": 95319,
-        "sha256": "ff2990730524c052112232f4d79c1e4655b215ee2806f23250fed835f034e1b1"
-      }
+        "bytes": 104918,
+        "sha256": "7ece310502fed1e11a6a78cf263f7124a9854ea825644b8fa5a54ac015e48823"
+      },
+      "transitive_python_imports_bound": true
     },
     "provider_interfaces": {
       "complete": true,

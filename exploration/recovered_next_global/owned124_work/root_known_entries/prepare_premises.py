@@ -57,7 +57,9 @@ def main():
     folders=['strategy_extensions','fourth_24_45','two_round_121','early91_121',
              'forced_fifth_clean','normal_six','delayed_counter','three_round',
              'four_round','matching_reduction','bulk_verify','endpoint0_120',
-             'early81_guard','last4_early104_guards','second0_openings']
+             'early81_guard','last4_early104_guards','second0_openings',
+             'clean_forced_companions','initial0_corner_roots',
+             'initial0_normal','normal_seventh']
     names=subprocess.check_output(['git','ls-files',*[str((CASE/n).relative_to(ROOT)) for n in folders]],cwd=ROOT,text=True).splitlines()
     for n in names:
         p=ROOT/n

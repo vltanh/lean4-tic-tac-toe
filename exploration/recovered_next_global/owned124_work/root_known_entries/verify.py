@@ -129,6 +129,15 @@ def verify():
             else:
                 raise AssertionError('Invalid source boundary accepted')
         assert rejected == 4
+        loaded = set()
+        for module in tuple(sys.modules.values()):
+            name = getattr(module, '__file__', None)
+            if name is None:
+                continue
+            path = Path(name).resolve()
+            if path.is_file() and path.is_relative_to(s.ROOT):
+                loaded.add(str(path.relative_to(s.ROOT)))
+        assert loaded <= set(inputs), ('Unbound imported Python files', sorted(loaded-set(inputs)))
         family.pin_check()
         calls = dict(sorted(family.calls.items()))
         del family
@@ -147,6 +156,8 @@ def verify():
         'earlier_completed_source_theorems_are_explicit_premises': True,
         'source_archives_replayed': False, 'whole_owned124_family_proved': False,
         'runtime_restored': True, 'call_counts': calls, 'proof_inputs': inputs}
+    report['loaded_repository_python_inputs_bound'] = True
+    report['loaded_repository_python_files'] = sorted(loaded)
     (s.HERE/'verified.json').write_bytes(s.d.encoded(report))
     print(json.dumps({'complete': True, 'seconds': time.monotonic()-started,
                       'peak_rss_kib': resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
