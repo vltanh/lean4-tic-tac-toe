@@ -1,0 +1,48 @@
+{
+  "format": "OWN100-123-FORCED-FINITE-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "complete_listed_sources": true,
+  "complete_pair_source": false,
+  "complete_early104_source": false,
+  "maximum_terminal_round": 13,
+  "pure_terminal_occurrences": 16229,
+  "all_blob_readbacks_exact": true,
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/README.md": {
+      "blob": "2b9fc9bb20fec977367c799755540909e31159d1",
+      "bytes": 2879,
+      "sha256": "ad319083f57ac593aa7945b7d9333aba9a3ccbb80773f872e9bbb5dc2f4398cc"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/assembly.json": {
+      "blob": "2cec7f6e8e4a179cf1452b6351144a9f69d34e0e",
+      "bytes": 46718,
+      "sha256": "cd6a91d261fbb4fe3e1a7b0a5e0ee7180dfb700845441d317ec0562708918da0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/catalog.json": {
+      "blob": "9f61e5db21892f1bd341a7b25d1bc0660c5e8fc0",
+      "bytes": 966273,
+      "sha256": "6b1bf66a87983b6f47bb2c9e20a0440f94ddb56793bb9340694e5ed1dd4630e6"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/performance.json": {
+      "blob": "37821a6e8f05a7d67416e046713ea2d6ec61bb01",
+      "bytes": 52,
+      "sha256": "58b6653cbda61f85b13958e2e59e32b474a2ba3ebba06ea3d158410c1d1ce054"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/release.json": {
+      "blob": "6f7c526e804798d26090e200cfc0427a32f94b32",
+      "bytes": 3155,
+      "sha256": "f7d9b1d373dcec69329041f3f7b51fe1095395b67238f7072d6fa93bb3661552"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/verified.json": {
+      "blob": "36980822d318dd99de1196d7186fdf78798ac349",
+      "bytes": 27211,
+      "sha256": "db812ca1657362a1c3ae2f4f444aad4b9ec2054dd60cb0b3dd01d1b8afe930e7"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/verify.py": {
+      "blob": "c180f59f8504f0e6c89ff7c21532425e2ad2c704",
+      "bytes": 8713,
+      "sha256": "60e1096d2ee174ffd1c86f50a429329da2e04855e0bda5a39065fb28a5c04a7e"
+    }
+  },
+  "release": "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_forced123/complete001/release.json"
+}

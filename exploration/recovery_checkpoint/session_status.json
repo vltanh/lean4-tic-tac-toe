@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Both primary sources public with fifteen green CI jobs; first early104 main source normalized and replaying; remaining guards in progress",
+  "stage": "Both early104 main sources fully replayed; ghost63 guard and H6 composition complete; ghost123 guards in progress",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
   "inventory": {
@@ -89,7 +89,7 @@
     "ci_conclusion": "success"
   },
   "early104": {
-    "main_sources_complete": false,
+    "main_sources_complete": true,
     "original_H7_frames_flat_format_impossible": true,
     "minimum_cells_required": 112,
     "available_cells": 111,
@@ -133,13 +133,17 @@
       "path": "ordinary-5x5x5/last4_early104_main",
       "peer_reviewed": true,
       "geometry_both_frames_passed": true,
-      "complete_source_receipt_present": false
+      "complete_source_receipt_present": true
     },
     "canonical_H6_dispatcher": {
       "path": "ordinary-5x5x5/last4_early104",
       "geometry_both_frames_passed": true,
       "peer_reviewed": true,
-      "source_dependent_gate_executed": false
+      "source_dependent_gate_executed": false,
+      "ghost63_full_gate_passed": true,
+      "ghost123_full_gate_pending": true,
+      "ghost63_receipt_sha256": "4558ba582efacdfd0a4a30fa81cdd438891d24cdf0d9828eecf33d9f3b322758",
+      "ghost63_seconds": 302.277847106001
     },
     "H8_CI_phase1": {
       "run_id": 48809324885,
@@ -325,22 +329,25 @@
       "whole_main_source_complete": false
     },
     "main63_normalized": {
+      "complete_source": true,
       "required": 234134,
       "direct": 234017,
       "finite_books": 117,
       "pure_H9_leaves": 12753,
       "originals": 10106,
-      "full_gate": "running",
-      "complete_source": false
+      "full_gate": "passed",
+      "receipt_sha256": "006b710bbfa97b14c61908a27ff7a1c03a077c44fa2c30122b0acd181c108377",
+      "seconds": 1084.8268626280005,
+      "peak_rss_kib": 116320
     },
     "quiet_H9": {
       "pilot_cold_books": 8,
       "final63_cold_books": 24,
       "final123_root_cold_books": 58,
       "final123_peer_cold_books": 20,
-      "combined123_targets_covered": 59,
+      "combined123_targets_covered": 60,
       "combined123_targets_required": 60,
-      "remaining_root_index": 90008
+      "remaining_root_index": null
     },
     "guard63": {
       "v4_final_path_full_gate_passed": true,
@@ -354,8 +361,32 @@
       "shared_H10_occurrences": 2,
       "pure_H10_leaves_counting_occurrences": 214,
       "maximum_round": 10,
-      "publication_held_for_generic_v5_review": true,
-      "v5_replay_pending": true
+      "publication_held_for_generic_v5_review": false,
+      "v5_replay_pending": false,
+      "v5_final_path_full_gate_passed": true,
+      "v5_receipt_sha256": "3783717d814272f9aa2266d124fed92e8b3e058b6ac1668d945b16f8bd760e03",
+      "generic_finite_schema": true
+    },
+    "main123_normalized": {
+      "complete_source": true,
+      "required": 234134,
+      "direct": 233970,
+      "finite_books": 164,
+      "pure_H9_leaves": 17876,
+      "originals": 11407,
+      "full_gate": "passed",
+      "receipt_sha256": "9c01d7bd38a0775c18c0cfeb84122c68475a4437e24eace0baa3c8c7461dd9de",
+      "seconds": 1221.1985142859994,
+      "peak_rss_kib": 118244
+    },
+    "forced123_guards": {
+      "complete_listed_sources": true,
+      "parents": 15,
+      "pure_terminal_occurrences": 16229,
+      "maximum_round": 13,
+      "cold_gate_seconds": 100.739,
+      "cold_receipt_sha256": "db812ca1657362a1c3ae2f4f444aad4b9ec2054dd60cb0b3dd01d1b8afe930e7",
+      "complete_guard_source": false
     }
   },
   "forced112": {
@@ -385,9 +416,9 @@
     "canonical_geometry_sha256": "959039ad8af2ecca0b6ec4d17030808c4018e109d7ea09e577f14f2900c2cfcc"
   },
   "pending": [
-    "Complete early104 compressed later-response families and all interception guards.",
-    "Run the full source-dependent last4 third-position gate, then the conditional second-position adapter gate.",
-    "Resolve remaining global second/first branches and remaining concrete Lean source proofs."
+    "Complete and cold-replay ghost123 interception guards, then its H6 composition.",
+    "Run the full last4 third-position gate and canonical second0 adapter gate; update exact opening inventory only afterward.",
+    "Resolve remaining global second/first branches and concrete Lean source proofs."
   ],
   "second0_adapter": {
     "path": "exploration/recovered_second0",
@@ -396,7 +427,8 @@
     "complete_second_positions": false,
     "missing_marker114_dependency_restored_exactly_from_public": true,
     "broad_opening_completed_receipt_loaded": true,
-    "last4_complete_provider_still_required": true
+    "last4_complete_provider_still_required": true,
+    "canonical_path": "ordinary-5x5x5/second0_openings"
   },
   "recovery_progress004": {
     "archive": "exploration/recovery_checkpoint/progress004/sources.tar.gz",
@@ -408,5 +440,25 @@
     "historical_guard63_v4_included": true,
     "main63_receipt_not_yet_included": true,
     "active_quiet123_candidates_excluded": true
+  },
+  "recovery_progress005": {
+    "archive": {
+      "bytes": 1204526,
+      "git_blob": "b80f9d6e03046c5e65fd96b000063a0aa4a7a159",
+      "sha256": "fb9af234b2d08331c7236fb6cea8dd13239b83022d64eea65f5dfb78e3c8d6d1"
+    },
+    "completed_sources": [
+      "main63",
+      "guard63_v5",
+      "early10463"
+    ],
+    "empty_board_solved": false,
+    "file_count": 170,
+    "format": "FIVE-CUBE-PROGRESS-ARCHIVE-V1",
+    "guard123_complete": false,
+    "main123_full_gate_pending": true,
+    "main123_normalized_complete_data": true,
+    "second0_full_gate_pending": true,
+    "uncompressed_file_bytes": 7331248
   }
 }

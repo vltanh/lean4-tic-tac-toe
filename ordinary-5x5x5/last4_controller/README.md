@@ -4,8 +4,8 @@ This package implements the ordinary continuation from X3=`{0,1,4}`,
 before O3, against O2=`{33,62}`. It plays O3=3 and dispatches every
 subsequent setup and interception to the separately completed sources.
 
-**The complete source-dependent gate is still pending.** The conditional
-geometry replay supplies no completed third-position theorem. Both public
+A complete third-position theorem requires the full source-dependent gate.
+Conditional geometry alone supplies no completed third theorem. Both public
 `Family()` and the verifier's source-bound constructor require the exact
 completed provider receipts; incomplete discovery snapshots are rejected.
 
