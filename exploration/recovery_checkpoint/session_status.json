@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "All early104 source candidates assembled; canonical guard123 full cold gate running",
+  "stage": "Canonical123 pair source fully proved; final guard wrapper replay running",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
   "inventory": {
@@ -391,7 +391,7 @@
     "guard123": {
       "candidate_complete": true,
       "complete_guard_source": false,
-      "full_cold_gate": "running",
+      "full_cold_gate": "pair_passed_wrapper_running",
       "source_bytes": 10359445,
       "source_sha256": "52ae34380b019b3372681be7d6a319b3d88ac65c575ce6446e11e224ad25dfed",
       "direct_H8": 5442,
@@ -402,7 +402,10 @@
         "11": 16108,
         "12": 6362,
         "13": 2424
-      }
+      },
+      "pair_source_full_gate": "passed",
+      "pair_source_actual_calls": 363027,
+      "source_uploaded_git_blob": "2cbc2fade5de73333a6c2cef6bf3b8302686df63"
     },
     "h078_four": {
       "complete_listed_sources": true,
