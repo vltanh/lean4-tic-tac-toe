@@ -1,0 +1,5060 @@
+{
+  "format": "SELECTED104-ELIMINATION-CONDITIONAL-GEOMETRY-V2",
+  "finite_geometry_complete": true,
+  "whole_guard_complete": false,
+  "source_certificates_replayed": false,
+  "fixed_x": [
+    0,
+    1,
+    91
+  ],
+  "base_o5": [
+    4,
+    20,
+    33,
+    43,
+    62
+  ],
+  "counter": [
+    20,
+    41,
+    62,
+    83,
+    104
+  ],
+  "assumptions": [
+    "The two broad primary families at fixed ghost41/83 are complete on exactly their safe post-O7 domains, with pure or one-response-pure policies.",
+    "Completion of the exact 7877 small post-X7 roots against O6=D+104 is required: a legal reply followed by pure or complete one-response-pure continuation. Current discovery candidates are not a complete source theorem.",
+    "Completion of the broad take31 contract is required, including the stated forced exchanges; that source remains unproved and this checker does not establish it.",
+    "The separately verified owns31 source and four published counter81 retimed entries are used only at their exact declared domains.",
+    "Every shadow response is a pure Maker-Breaker response; virtual O wins are never terminal substitutes."
+  ],
+  "required_source_status": {
+    "broad41": "separately verified premise; not replayed here",
+    "broad83": "separately verified premise; not replayed here",
+    "owns31": "separately verified premise; not replayed here",
+    "counter81": "published exact four-entry premise; not replayed here",
+    "take31": "required complete contract; unproved",
+    "small7877": "required complete contract; unproved"
+  },
+  "selected104_policy_used": false,
+  "small_groups": {
+    "shared": 6441,
+    "ghost41": {
+      "raw": 240464,
+      "wins": 2,
+      "fours": 706,
+      "forks": 18,
+      "inserted": 724,
+      "initialBad": 363
+    },
+    "ghost83": {
+      "raw": 240464,
+      "wins": 2,
+      "fours": 706,
+      "forks": 6,
+      "inserted": 712,
+      "initialBad": 351
+    }
+  },
+  "small_classes": {
+    "total": 7877,
+    "current_four": 1421,
+    "quiet_without_fork": 6432,
+    "quiet_fork": 24,
+    "x_wins": 0,
+    "multiple_holes": 0
+  },
+  "small_legal_quiet_predecessors": 7877,
+  "sixth_domain": {
+    "raw": 260130,
+    "wins": 1,
+    "fours": 382,
+    "doubles": 0,
+    "quietForks": 0
+  },
+  "postblock": {
+    "forced": 382,
+    "maxPostLive": 2,
+    "allRfree": 40043,
+    "owned104": 1053,
+    "ownedPair": 2070,
+    "h104": 111,
+    "hPair": 222,
+    "bothPrimary": 39612,
+    "onePrimary": 98,
+    "noPrimary": 0
+  },
+  "retained_owned_routes": {
+    "owned104_take31_same": 226,
+    "owned104_take31_exchange": 372,
+    "owned104_owns31_same": 1,
+    "owned104_owns31_exchange": 448,
+    "owned104_published_counter81": 6,
+    "ownedPair_small_exchange": 2066,
+    "ownedPair_safe_primary": 4
+  },
+  "one_sided": {
+    "nodes": 767,
+    "forced": 114,
+    "unsafe_endpoint_calls": 767,
+    "unsafe_endpoint_retimed": 767,
+    "safe_endpoint_calls": 767,
+    "quiet_counter": 84185,
+    "counter_on_forced_unsafe": 732,
+    "max_blocks": 1
+  },
+  "one_sided_obstructions": [],
+  "initial_forced_h_in_R": {
+    "format": "SELECTED104-H-IN-R-CONDITIONAL-ADAPTER-V1",
+    "finite_geometry_complete": true,
+    "source_certificates_replayed": false,
+    "whole_guard_complete": false,
+    "counts": {
+      "root_states": 3,
+      "actual_X7": 339,
+      "primary_endpoint_adoptions": 4,
+      "unsafe104_take31_exchanges": 2,
+      "quiet_counters": 333,
+      "forced_primary_bindings": 333,
+      "actual_decline_wins": 36630,
+      "possible_common_blocks_before_O7": 0,
+      "possible_X8_104": 0
+    },
+    "entries": [
+      {
+        "hole": 104,
+        "x6": [
+          0,
+          1,
+          26,
+          52,
+          78,
+          91
+        ],
+        "actual_o6": [
+          4,
+          20,
+          33,
+          43,
+          62,
+          104
+        ],
+        "safe_primary_x7": [
+          0,
+          1,
+          26,
+          41,
+          52,
+          78,
+          91
+        ],
+        "safe_primary_o7": [
+          4,
+          20,
+          33,
+          43,
+          62,
+          83,
+          104
+        ],
+        "postblock_max_live_X": 2
+      },
+      {
+        "hole": 41,
+        "x6": [
+          0,
+          1,
+          16,
+          66,
+          91,
+          116
+        ],
+        "actual_o6": [
+          4,
+          20,
+          33,
+          41,
+          43,
+          62
+        ],
+        "safe_primary_x7": [
+          0,
+          1,
+          16,
+          66,
+          83,
+          91,
+          116
+        ],
+        "safe_primary_o7": [
+          4,
+          20,
+          33,
+          41,
+          43,
+          62,
+          104
+        ],
+        "postblock_max_live_X": 2
+      },
+      {
+        "hole": 83,
+        "x6": [
+          0,
+          1,
+          79,
+          87,
+          91,
+          95
+        ],
+        "actual_o6": [
+          4,
+          20,
+          33,
+          43,
+          62,
+          83
+        ],
+        "safe_primary_x7": [
+          0,
+          1,
+          41,
+          79,
+          87,
+          91,
+          95
+        ],
+        "safe_primary_o7": [
+          4,
+          20,
+          33,
+          43,
+          62,
+          83,
+          104
+        ],
+        "postblock_max_live_X": 2
+      }
+    ],
+    "take31_exchanges": [
+      {
+        "x7": [
+          0,
+          1,
+          16,
+          66,
+          91,
+          104,
+          116
+        ],
+        "source_before_o6": [
+          4,
+          20,
+          31,
+          33,
+          43,
+          62
+        ],
+        "source_reply": 41,
+        "actual_reply": 31
+      },
+      {
+        "x7": [
+          0,
+          1,
+          79,
+          87,
+          91,
+          95,
+          104
+        ],
+        "source_before_o6": [
+          4,
+          20,
+          31,
+          33,
+          43,
+          62
+        ],
+        "source_reply": 83,
+        "actual_reply": 31
+      }
+    ],
+    "source_hypotheses": [
+      "The exact safe primary41/83 entries have pure or one-response-pure continuations.",
+      "Completion of the two stated current-four take31 entries is required: they must return their forced holes and provide pure or one-response-pure continuations. Their proof is not supplied here."
+    ],
+    "reason_no_two_block_adapter": "The actual X6 live maximum is2 after the initial forced block. Every next X7 is quiet. A nonendpoint X7 immediately gets the actual counter at104, so104 is occupied before X8; no common block can precede a new X8=104 interception. Source replies computed for the pending shadow are not played early."
+  },
+  "initial_one_sided_sha256": "9b9bc3a4ad8fd753ab97a4f9b8f64c0b1efe759e08e5f918a6d97b17e7d2ce9e",
+  "small_domain_sha256": "d14b2ba8c7639e945413308bc50ee8c4f21f28c583814a7eb8e6d1632342def6",
+  "small_predecessor_bindings_sha256": "5d05dd2cf7059b24baaf02224dc977be90283a249463f03909405d3ab66702b1",
+  "all_one_sided_endpoint_bindings_sha256": "7afad17c88913ca72d358171461f233dd8f81fd8e96c605e76843173569c57db",
+  "delayed_small_retimings": [
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        41,
+        66,
+        91
+      ],
+      "o": [
+        4,
+        6,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        6
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          11,
+          16,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          6
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        6,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        6
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          11,
+          16,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          116
+        ],
+        "replies": [
+          6
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        31,
+        41,
+        61,
+        66,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          66,
+          91
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        31,
+        41,
+        61,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          91,
+          116
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        31,
+        41,
+        66,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          66,
+          91,
+          121
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        31,
+        41,
+        91,
+        116,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          91,
+          116,
+          121
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        41,
+        61,
+        66,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          66,
+          91,
+          121
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        16,
+        41,
+        61,
+        91,
+        116,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          91,
+          116,
+          121
+        ],
+        "erased": [
+          16
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        31,
+        41,
+        61,
+        81,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          81,
+          91
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        31,
+        41,
+        61,
+        91,
+        101
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          91,
+          101
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        31,
+        41,
+        81,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          81,
+          91,
+          121
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        31,
+        41,
+        91,
+        101,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          91,
+          101,
+          121
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        41,
+        61,
+        81,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          81,
+          91,
+          121
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        21,
+        41,
+        61,
+        91,
+        101,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          91,
+          101,
+          121
+        ],
+        "erased": [
+          21
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        36,
+        41,
+        61,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          36,
+          41,
+          61,
+          91
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        36,
+        41,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          36,
+          41,
+          91,
+          121
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        41,
+        46,
+        61,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          46,
+          61,
+          91
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        41,
+        46,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          46,
+          91,
+          121
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        36,
+        41,
+        61,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          36,
+          41,
+          61,
+          91,
+          121
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        26,
+        41,
+        46,
+        61,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          46,
+          61,
+          91,
+          121
+        ],
+        "erased": [
+          26
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        36,
+        41,
+        46,
+        61,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          46,
+          61,
+          91
+        ],
+        "erased": [
+          36
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        36,
+        41,
+        46,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          46,
+          91,
+          121
+        ],
+        "erased": [
+          36
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        41,
+        61,
+        66,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          91,
+          116
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        41,
+        61,
+        81,
+        91,
+        101
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          61,
+          91,
+          101
+        ],
+        "erased": [
+          81
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        41,
+        66,
+        91,
+        116,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          91,
+          116,
+          121
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        31,
+        41,
+        81,
+        91,
+        101,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          41,
+          91,
+          101,
+          121
+        ],
+        "erased": [
+          81
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        36,
+        41,
+        46,
+        61,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          46,
+          61,
+          91,
+          121
+        ],
+        "erased": [
+          36
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        41,
+        61,
+        66,
+        91,
+        116,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          91,
+          116,
+          121
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        41,
+        61,
+        81,
+        91,
+        101,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          41,
+          61,
+          91,
+          101,
+          121
+        ],
+        "erased": [
+          81
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        41,
+        66,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        21,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        21
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          11,
+          16,
+          41,
+          91
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          21
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        41,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        20,
+        21,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        21
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          11,
+          16,
+          41,
+          91
+        ],
+        "erased": [
+          116
+        ],
+        "replies": [
+          21
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        21,
+        41,
+        66,
+        91
+      ],
+      "o": [
+        4,
+        16,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        16
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          11,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          16
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        21,
+        41,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        16,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        16
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          11,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          116
+        ],
+        "replies": [
+          16
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        66,
+        91
+      ],
+      "o": [
+        4,
+        11,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        11
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          16,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          66
+        ],
+        "replies": [
+          11
+        ]
+      }
+    },
+    {
+      "u": 41,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "o": [
+        4,
+        11,
+        20,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        11
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          6,
+          16,
+          21,
+          41,
+          91
+        ],
+        "erased": [
+          116
+        ],
+        "replies": [
+          11
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        57,
+        61,
+        83,
+        91,
+        109
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          61,
+          83,
+          91,
+          109
+        ],
+        "erased": [
+          57
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        57,
+        83,
+        91,
+        109,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          83,
+          91,
+          109,
+          121
+        ],
+        "erased": [
+          57
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        61,
+        79,
+        83,
+        87,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          61,
+          83,
+          87,
+          91
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        61,
+        79,
+        83,
+        91,
+        95
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          61,
+          83,
+          91,
+          95
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        61,
+        83,
+        87,
+        91,
+        95
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          61,
+          83,
+          91,
+          95
+        ],
+        "erased": [
+          87
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        79,
+        83,
+        87,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          83,
+          87,
+          91,
+          121
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        79,
+        83,
+        91,
+        95,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          83,
+          91,
+          95,
+          121
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        31,
+        83,
+        87,
+        91,
+        95,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          83,
+          91,
+          95,
+          121
+        ],
+        "erased": [
+          87
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        31,
+        57,
+        61,
+        83,
+        91
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          57,
+          61,
+          83,
+          91
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        31,
+        57,
+        83,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          57,
+          83,
+          91,
+          121
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        31,
+        61,
+        83,
+        91,
+        109
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        104,
+        121
+      ],
+      "blocks": [
+        121
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          61,
+          83,
+          91,
+          109
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          121
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        31,
+        83,
+        91,
+        109,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        104
+      ],
+      "blocks": [
+        61
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          31,
+          83,
+          91,
+          109,
+          121
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          61
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        57,
+        61,
+        83,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          57,
+          61,
+          83,
+          91,
+          121
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        5,
+        61,
+        83,
+        91,
+        109,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          61,
+          83,
+          91,
+          109,
+          121
+        ],
+        "erased": [
+          5
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        57,
+        61,
+        83,
+        91,
+        109,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          61,
+          83,
+          91,
+          109,
+          121
+        ],
+        "erased": [
+          57
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        61,
+        79,
+        83,
+        87,
+        91,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          61,
+          83,
+          87,
+          91,
+          121
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        61,
+        79,
+        83,
+        91,
+        95,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          61,
+          83,
+          91,
+          95,
+          121
+        ],
+        "erased": [
+          79
+        ],
+        "replies": [
+          31
+        ]
+      }
+    },
+    {
+      "u": 83,
+      "x": [
+        0,
+        1,
+        61,
+        83,
+        87,
+        91,
+        95,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62,
+        104
+      ],
+      "blocks": [
+        31
+      ],
+      "witness": {
+        "root": [
+          0,
+          1,
+          61,
+          83,
+          91,
+          95,
+          121
+        ],
+        "erased": [
+          87
+        ],
+        "replies": [
+          31
+        ]
+      }
+    }
+  ],
+  "postblock_single_primary_bindings": [
+    {
+      "x6": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        91
+      ],
+      "h": 6,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 11,
+        "source": [
+          0,
+          1,
+          16,
+          21,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        91
+      ],
+      "h": 6,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 11,
+        "source": [
+          0,
+          1,
+          16,
+          21,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          61,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          61,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          66,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          16,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        16,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          16,
+          66,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          61,
+          83,
+          91,
+          101
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          61,
+          81,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          81,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          21,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        21,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          21,
+          81,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        26,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        36,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        36,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        36,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        36,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        46,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        46,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          61,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        46,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        46,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        57,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          61,
+          91,
+          109
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        57,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          61,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        57,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        57,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        66,
+        91
+      ],
+      "h": 121,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          61,
+          66,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        66,
+        91
+      ],
+      "h": 121,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          61,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        79,
+        91
+      ],
+      "h": 121,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          79,
+          87,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        79,
+        91
+      ],
+      "h": 121,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          79,
+          91,
+          95
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        81,
+        91
+      ],
+      "h": 121,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          61,
+          81,
+          83,
+          91,
+          101
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        81,
+        91
+      ],
+      "h": 121,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          61,
+          81,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        87,
+        91
+      ],
+      "h": 121,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          79,
+          87,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        87,
+        91
+      ],
+      "h": 121,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          87,
+          91,
+          95
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        101
+      ],
+      "h": 121,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          61,
+          83,
+          91,
+          101
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        101
+      ],
+      "h": 121,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          61,
+          81,
+          83,
+          91,
+          101
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        109
+      ],
+      "h": 121,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          61,
+          91,
+          109
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        109
+      ],
+      "h": 121,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          61,
+          91,
+          109
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        116
+      ],
+      "h": 121,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          61,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        116
+      ],
+      "h": 121,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          61,
+          66,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        95
+      ],
+      "h": 121,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          79,
+          91,
+          95
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        61,
+        91,
+        95
+      ],
+      "h": 121,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          61,
+          87,
+          91,
+          95
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        66,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          66,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        66,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          66,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        79,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          87,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        79,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        81,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          81,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        81,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          81,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        87,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          87,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        87,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          87,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        101,
+        121
+      ],
+      "h": 61,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          21,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        101,
+        121
+      ],
+      "h": 61,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          81,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        109,
+        121
+      ],
+      "h": 61,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        109,
+        121
+      ],
+      "h": 61,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        116,
+        121
+      ],
+      "h": 61,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          16,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        116,
+        121
+      ],
+      "h": 61,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          66,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        95,
+        121
+      ],
+      "h": 61,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        31,
+        91,
+        95,
+        121
+      ],
+      "h": 61,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          41,
+          87,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        36,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          26,
+          36,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        36,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 46,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        46,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 26,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          26,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        46,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 36,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          36,
+          46,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          61,
+          91,
+          109
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        31,
+        61,
+        91
+      ],
+      "h": 121,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          61,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        31,
+        91,
+        121
+      ],
+      "h": 61,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 31,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        5,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        57,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 109,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        57,
+        61,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          57,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        91
+      ],
+      "h": 21,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          11,
+          16,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        91
+      ],
+      "h": 21,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          11,
+          16,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        11,
+        21,
+        91
+      ],
+      "h": 16,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          11,
+          21,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        11,
+        21,
+        91
+      ],
+      "h": 16,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          11,
+          21,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        91
+      ],
+      "h": 11,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          16,
+          21,
+          83,
+          91,
+          116
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        91
+      ],
+      "h": 11,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 6,
+        "source": [
+          0,
+          1,
+          16,
+          21,
+          66,
+          83,
+          91
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        66,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 116,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          66,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        66,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          16,
+          66,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        79,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          87,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        79,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        81,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 101,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          81,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        81,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          21,
+          81,
+          83,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        87,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          87,
+          91,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        87,
+        91,
+        121
+      ],
+      "h": 31,
+      "x7": 95,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          87,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        101,
+        121
+      ],
+      "h": 31,
+      "x7": 21,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          21,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        101,
+        121
+      ],
+      "h": 31,
+      "x7": 81,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          81,
+          83,
+          91,
+          101,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        109,
+        121
+      ],
+      "h": 31,
+      "x7": 5,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          5,
+          41,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        109,
+        121
+      ],
+      "h": 31,
+      "x7": 57,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          57,
+          91,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        116,
+        121
+      ],
+      "h": 31,
+      "x7": 16,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          16,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        116,
+        121
+      ],
+      "h": 31,
+      "x7": 66,
+      "available": {
+        "u": 83,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          66,
+          83,
+          91,
+          116,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        95,
+        121
+      ],
+      "h": 31,
+      "x7": 79,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          79,
+          91,
+          95,
+          121
+        ]
+      }
+    },
+    {
+      "x6": [
+        0,
+        1,
+        61,
+        91,
+        95,
+        121
+      ],
+      "h": 31,
+      "x7": 87,
+      "available": {
+        "u": 41,
+        "erased": 61,
+        "source": [
+          0,
+          1,
+          41,
+          87,
+          91,
+          95,
+          121
+        ]
+      }
+    }
+  ],
+  "published_counter81_retimings": [
+    {
+      "x7": [
+        0,
+        1,
+        26,
+        31,
+        78,
+        91,
+        104
+      ],
+      "hole": 52
+    },
+    {
+      "x7": [
+        0,
+        1,
+        31,
+        52,
+        78,
+        91,
+        104
+      ],
+      "hole": 26
+    },
+    {
+      "x7": [
+        0,
+        1,
+        31,
+        61,
+        78,
+        91,
+        104
+      ],
+      "hole": 121
+    },
+    {
+      "x7": [
+        0,
+        1,
+        31,
+        61,
+        78,
+        91,
+        104
+      ],
+      "hole": 121
+    },
+    {
+      "x7": [
+        0,
+        1,
+        31,
+        78,
+        91,
+        104,
+        121
+      ],
+      "hole": 61
+    },
+    {
+      "x7": [
+        0,
+        1,
+        31,
+        78,
+        91,
+        104,
+        121
+      ],
+      "hole": 61
+    }
+  ],
+  "timing_proof": {
+    "safe_endpoint": "Play the other endpoint and adopt the exact primary shadow.",
+    "unsafe_endpoint": "Use the exact small source; after a common block delete the recorded X cell, force that already-played block in the small root, then consume the deleted cell.",
+    "forced_unsafe_endpoint": "Playing that forced endpoint is also the actual counter. The other endpoint's shadow supplies its pending pure response.",
+    "other_forced_hole": "The hole remains uniquely forced in the primary shadow. Consume the actual X move there, play its identical reply, and retain the updated pure shadow.",
+    "quiet_choice": "Play the unsafe endpoint; the resulting actual board has no X four. Any declined forced endpoint gives a genuine O win on the stated line.",
+    "max_common_blocks": 1,
+    "new_one_sided_max_O_round": 9,
+    "two_sided_global_round_bound_claimed": false,
+    "virtual_OWIN_used": false,
+    "actual_source_callback_execution_claimed": false
+  }
+}
