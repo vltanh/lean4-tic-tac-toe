@@ -1,0 +1,119 @@
+{
+  "base_commit": "0f21df739a17bd654d5d609c8ecee3c61ed92fe2",
+  "complete_guard": false,
+  "files": {
+    "exploration/early81_recovered/P2.md": {
+      "bytes": 3147,
+      "sha256": "68590080107f38c4672c6a1f7cc63219f78025b672020e35f1b6f513543f5c09"
+    },
+    "exploration/early81_recovered/books/actual_guard87_q83/book.json": {
+      "bytes": 6555,
+      "sha256": "1863bd781f514194447fdd0af346846316e6f7e01a191f0db9db50a47ee105e7"
+    },
+    "exploration/early81_recovered/books/actual_guard87_q83/release.json": {
+      "bytes": 2394,
+      "sha256": "443301fef36ed8fcef5c5cb24640bed78389bfcc621ce20307ed4b96a398d73a"
+    },
+    "exploration/early81_recovered/books/actual_guard87_q83/verified.json": {
+      "bytes": 2253,
+      "sha256": "ee16ee635c11d7e820804729ea652d94f9797d869ee8e86ca224c73371fba080"
+    },
+    "exploration/early81_recovered/books/ghost8_p2_secondary37/book.json": {
+      "bytes": 6391,
+      "sha256": "9d2dcb807246c9fcc44354dc8cc1c0b228b881450414d4dfe45840276a85981b"
+    },
+    "exploration/early81_recovered/books/ghost8_p2_secondary37/release.json": {
+      "bytes": 2399,
+      "sha256": "fd65481f4fb4efceedbbd35235ca72527ca7f3b447b40a8899a02f9918b00bed"
+    },
+    "exploration/early81_recovered/books/ghost8_p2_secondary37/verified.json": {
+      "bytes": 2252,
+      "sha256": "585ec30d07208827319663f66d8666fd8e13c1997b61fa4e5be2ee8ff5629abb"
+    },
+    "exploration/early81_recovered/geometry.py": {
+      "bytes": 5471,
+      "sha256": "cf068625ec15dc31d0a5404ebf1ceed4ced819a5fad85db7b14175e9a147f45c"
+    },
+    "exploration/early81_recovered/p2_release.json": {
+      "bytes": 4569,
+      "sha256": "44906de31cab40b5c91e7e7bc886fe99b3f9c1495a3efcb917efaada0bd984cc"
+    },
+    "exploration/early81_recovered/p2_strategy.py": {
+      "bytes": 4861,
+      "sha256": "13a543633050f6f8d2455d78eeeaf9448cb759709371ce4550772811d1905a6e"
+    },
+    "exploration/early81_recovered/p2_verified.json": {
+      "bytes": 3901,
+      "sha256": "cea21ccb6d229fd012d9358db3549b9ea438ad79f77d235614880be437442c50"
+    },
+    "exploration/early81_recovered/verify_book.py": {
+      "bytes": 2691,
+      "sha256": "5c48f6ec24c71154dafa026bc9f4344b389e9955b9f563909e060cdc6aa6a24c"
+    },
+    "exploration/early81_recovered/verify_guard.py": {
+      "bytes": 2680,
+      "sha256": "5ee76c31ef82893ae04e3847e968f82b07f1b173bb21772e95d488b946a093fc"
+    },
+    "exploration/early81_recovered/verify_p2.py": {
+      "bytes": 5064,
+      "sha256": "eb5d701e93e1f43649a68139ec768119a2a94282782a6a6be7aad0f25be9cf95"
+    },
+    "exploration/recovered_fiber114/geometry.json": {
+      "bytes": 19316,
+      "sha256": "5a3787411e71c58c73c90833eac0a968e74f10ba1456e6953dfc9bee0705b109"
+    },
+    "exploration/recovered_fiber114/geometry.py": {
+      "bytes": 3796,
+      "sha256": "ad0733cc7dcb956cd252666d6d6cf2dc4cba8991367c2ab848764c10ea88129e"
+    },
+    "exploration/recovered_fiber114/ghost41/README.md": {
+      "bytes": 2016,
+      "sha256": "87ce6b60872f29b292a01810ebb677dd82a914c4f2977a52414dfa0481c0144e"
+    },
+    "exploration/recovered_fiber114/ghost41/release.json": {
+      "bytes": 3314,
+      "sha256": "3c64a20dae5068b159ae6498a3906a4eb0dc5fb97f8fb71d98ce59f4f0ec92d4"
+    },
+    "exploration/recovered_fiber114/ghost41/source.coverage": {
+      "bytes": 25312,
+      "sha256": "4be21fe9a11c49a3042b24d3fcc097c5dd67eea8864ae007802824b172fe2b73"
+    },
+    "exploration/recovered_fiber114/ghost41/source.json": {
+      "bytes": 36712,
+      "sha256": "7d5234ecae5eb4bc8d0b729ab19354ed8a5d128bf9e1dffa10143593f69a8d6d"
+    },
+    "exploration/recovered_fiber114/ghost41/source.py": {
+      "bytes": 3623,
+      "sha256": "06c3dbb1a139e1d5d085fedd7329f7ad45cdd08a6c9536e21bb21ef2f46a71f5"
+    },
+    "exploration/recovered_fiber114/ghost41/verified.json": {
+      "bytes": 2977,
+      "sha256": "aea23fe685f293d0aa09382baea7521a8b2474507263c4c38041b196cfc26337"
+    },
+    "exploration/recovered_fiber114/ghost41/verify.py": {
+      "bytes": 4422,
+      "sha256": "d54c7cd7f83bdb7f7b5767054c770809260e6810079aa457dfd00bb3b83d0379"
+    },
+    "exploration/recovered_source_tools/collect.py": {
+      "bytes": 8678,
+      "sha256": "9d22e3f060d794b46c6d992afb8b6399359df94f79832de9b11b09a4a671ea94"
+    },
+    "exploration/recovered_source_tools/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_source_tools/ghost41_exact_masks.json": {
+      "bytes": 7029,
+      "sha256": "bd36a0626ff291eba8dcdc43de41479159c376d00124e05a9ce4216e0a423535"
+    },
+    "exploration/recovered_source_tools/ghost83_exact_masks.json": {
+      "bytes": 3793,
+      "sha256": "3006367aae25298fe4a92cc1c9037ff5fa3f9d8e809879d577e3a22a9041a03c"
+    },
+    "exploration/recovered_source_tools/native_finder.cpp": {
+      "bytes": 11823,
+      "sha256": "9c373cc016b4dda0d3023f0a428604db4d8f075e0ff4fffc30c13f362973ed5d"
+    }
+  },
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1"
+}
