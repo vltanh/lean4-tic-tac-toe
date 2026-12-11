@@ -268,6 +268,10 @@ def run():
         plays,play_calls,flat_checks = full_plays(family,lines)
         family.pin_check()
         calls = dict(sorted(family.calls.items()))
+        # All provider checks and play fixtures are complete. The report keeps
+        # their exact summaries; retaining the source-bound family would keep
+        # its large provider tables and derived entry sets alive unnecessarily.
+        del family
         progress("last4_composition_complete",dual_roots=dual_count)
     assert c.runtime.state() == before and c.proof_inputs() == pins
     class Exit(Exception):
