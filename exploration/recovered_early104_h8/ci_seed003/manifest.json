@@ -1,0 +1,98 @@
+{
+  "archive": {
+    "bytes": 1155637,
+    "sha256": "bc447ef4418de7389e052f6ca77d99dfbdbe52d304e347a0810af80d171218c3"
+  },
+  "base_checkpoint": "3e175a829f4057564994de10daddaa1aec4f488b",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "ghost123/bootstrap.json": {
+      "bytes": 1139,
+      "sha256": "1ad8df20259d4e00230aa3edc8cbdb8f65b38d4ab2de0eb5bb65e1a42ade176f"
+    },
+    "ghost123/positive.jsonl": {
+      "bytes": 2491176,
+      "sha256": "da848286a339c8e1193a90e2600d743d2427634a49b6b73afd8d23a4df391865"
+    },
+    "ghost123/snapshots/union003/manifest.json": {
+      "bytes": 3736,
+      "sha256": "e6a756fd599c2b8a594823536bbb45227f21fc6b708f20348d93ed88310b7aed"
+    },
+    "ghost123/snapshots/union003/report.json": {
+      "bytes": 637,
+      "sha256": "5f9b9dc8c6f2dbedea88d378697ade080d6decc8f020885a847c385873cd0bd6"
+    },
+    "ghost123/snapshots/union003/state.json": {
+      "bytes": 3650,
+      "sha256": "035e7a9406ce744f6401938cfeb41ece31451442c3543b4d6553748fd8a7737b"
+    },
+    "ghost123/snapshots/union003/table.coverage": {
+      "bytes": 936544,
+      "sha256": "9a1f646d9a6bc3b10b13efbc5a9e0c7bdbde74eab979e478626e0b715d4c86f9"
+    },
+    "ghost123/snapshots/union003/table.json": {
+      "bytes": 595815,
+      "sha256": "a7e51c13321956e715647e34524504af45ce836a98bb4f8852792486d901c26e"
+    },
+    "ghost123/state.json": {
+      "bytes": 3650,
+      "sha256": "035e7a9406ce744f6401938cfeb41ece31451442c3543b4d6553748fd8a7737b"
+    },
+    "ghost63/bootstrap.json": {
+      "bytes": 1315,
+      "sha256": "f50cf288bca41de81b90439d548cbb5c8fa9ce4983efb3efe39e7b29ba2c7be7"
+    },
+    "ghost63/positive.jsonl": {
+      "bytes": 2531519,
+      "sha256": "ea36810fedce71368fd88f07b33ff3305aa7a2033502b1aa80c68b6056eb694a"
+    },
+    "ghost63/snapshots/union003/manifest.json": {
+      "bytes": 3736,
+      "sha256": "70ff08f6b0add448e304bd51eabfc1c1466cc619dc17147e3d48c1ca4c7228de"
+    },
+    "ghost63/snapshots/union003/report.json": {
+      "bytes": 663,
+      "sha256": "3517bf3f36c5ad75cebc911fe785801c454c96d43cc4af6ea7600dd0c4c38f18"
+    },
+    "ghost63/snapshots/union003/state.json": {
+      "bytes": 3676,
+      "sha256": "3288a16997359aaf452e85c42a10046ace1c7b06375b7a8257cfc016ddd15042"
+    },
+    "ghost63/snapshots/union003/table.coverage": {
+      "bytes": 936544,
+      "sha256": "2a8fc4e34d7f4cf9e6732866643448fe41c4aa199572eb7f3a54a7f78728b74c"
+    },
+    "ghost63/snapshots/union003/table.json": {
+      "bytes": 602297,
+      "sha256": "32c53510ba9765b15994c63b32541680b8b3b40be8a5ebffb7afacbe6e78b2aa"
+    },
+    "ghost63/state.json": {
+      "bytes": 3676,
+      "sha256": "3288a16997359aaf452e85c42a10046ace1c7b06375b7a8257cfc016ddd15042"
+    }
+  },
+  "format": "EARLY104-H8-CHECKED-DISCOVERY-BASELINES-V1",
+  "frames": {
+    "123": {
+      "candidate_covered": 229783,
+      "covered_by_kind": {
+        "0": 229256,
+        "2": 521,
+        "3": 6
+      },
+      "retained_originals": 8070,
+      "uncovered": 4351
+    },
+    "63": {
+      "candidate_covered": 231483,
+      "covered_by_kind": {
+        "0": 230939,
+        "2": 538,
+        "3": 6
+      },
+      "retained_originals": 8001,
+      "uncovered": 2651
+    }
+  }
+}
