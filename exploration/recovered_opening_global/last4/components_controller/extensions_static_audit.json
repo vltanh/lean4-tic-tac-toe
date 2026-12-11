@@ -1,0 +1,40 @@
+{
+  "format": "LAST4-FIBER-H8-DISCOVERY-BOUNDARY-READONLY-V1",
+  "status": "pass",
+  "reviewer": "adversarial",
+  "scope": "admission and resume only",
+  "inputs": {
+    "fill_extensions.py": {
+      "blob": "bbb860e3cb3cfb25aac8b0f2e1ba0515a46cfc90",
+      "bytes": 17171,
+      "sha256": "d39cb2e4aea904629137724fcd058beb917519632b84ea147ed4c5d99f3806ea"
+    },
+    "marking_extensions.py": {
+      "blob": "f7e7143873491212e3d7a6ad01760532d9469cb4",
+      "bytes": 6611,
+      "sha256": "9a546a31d38e9fc5eb011f12f502af1650a23ed2717572ca158e75d9908236a6"
+    },
+    "fiber_domains.py": {
+      "blob": "a1ad6af3742db049dbd0008fcc9c34a3a8098a01",
+      "bytes": 5701,
+      "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba"
+    },
+    "fiber_common.py": {
+      "blob": "c62803df0fdd046c6f94e1778002c925bd8eb685",
+      "bytes": 763,
+      "sha256": "ab90d894d2641acafaf3abde960592cabb8f7b8c5366a82ddc80bd237d45b01f"
+    }
+  },
+  "checks": [
+    "New seed and native rows receive public actual local-game and matching checks before their fsynced journal record and nonce-bound native commit.",
+    "Both queried actual roots and the native gain witness are checked for new native rows. Row hashes are rechecked immediately before commit.",
+    "A trusted replay prefix requires exact input pins, immutable snapshot hashes, byte length on a newline boundary and the exact journal-prefix hash. Interrupted untrusted suffix rows are freshly checked.",
+    "Native coverage is reconstructed from originals only; no saved bitmap is imported. Interrupted reconstruction preserves the previous immutable snapshot and does not export partial reconstruction as coverage.",
+    "All 6216-position candidate tables and manifests explicitly remain incomplete source claims. Bounded misses and capacity-excluded flat shapes remain unresolved.",
+    "Signal/timer state, finder/coverage handles and public runtime contexts are restored; compiler and input-loading time precedes the separately stated search budget."
+  ],
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "edits": false,
+  "complete_source": false
+}

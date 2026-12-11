@@ -1,0 +1,41 @@
+name: Last4 compact fiber recovery
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_fiber_recovery.yml'
+      - 'exploration/recovery_checkpoint/run_fibers_ci.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fiber:
+    name: Fill ${{ matrix.frame }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        frame: [both_primary_63, both_primary_123, early93_43, early93_81]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CI_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore pinned mask input
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Compile, smoke and fill candidate H8 sources
+        run: python3 -B -u exploration/recovery_checkpoint/run_fibers_ci.py --frame ${{ matrix.frame }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-fiber-${{ matrix.frame }}-candidates
+          path: exploration/recovered_opening_global/last4/components_controller/extensions/${{ matrix.frame }}/
+          if-no-files-found: error
+          retention-days: 30

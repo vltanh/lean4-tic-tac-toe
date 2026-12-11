@@ -1,0 +1,187 @@
+{
+  "attempts": [
+    {
+      "q": 101,
+      "statistics": {
+        "budget_cutoffs": 3,
+        "candidate_profiles": 5,
+        "completed_local_roots": 44234,
+        "local_calls_total": 3280815,
+        "memo_states": 150000,
+        "native_seconds": 3.0031341680000025,
+        "packing_nodes": 1354,
+        "solved_local_games": 44234,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 112,
+      "statistics": {
+        "budget_cutoffs": 5,
+        "candidate_profiles": 10,
+        "completed_local_roots": 38886,
+        "local_calls_total": 6257481,
+        "memo_states": 150000,
+        "native_seconds": 3.000099867000003,
+        "packing_nodes": 5207,
+        "solved_local_games": 88886,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 119,
+      "statistics": {
+        "budget_cutoffs": 7,
+        "candidate_profiles": 17,
+        "completed_local_roots": 31872,
+        "local_calls_total": 8943317,
+        "memo_states": 150000,
+        "native_seconds": 2.5234824030000027,
+        "packing_nodes": 1027,
+        "solved_local_games": 131872,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 109,
+      "statistics": {
+        "budget_cutoffs": 7,
+        "candidate_profiles": 20,
+        "completed_local_roots": 13887,
+        "local_calls_total": 10384095,
+        "memo_states": 150000,
+        "native_seconds": 1.640971995000001,
+        "packing_nodes": 1401,
+        "solved_local_games": 163887,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 43,
+      "statistics": {
+        "budget_cutoffs": 8,
+        "candidate_profiles": 24,
+        "completed_local_roots": 46506,
+        "local_calls_total": 12176652,
+        "memo_states": 150000,
+        "native_seconds": 1.9775261539999889,
+        "packing_nodes": 3524,
+        "solved_local_games": 196506,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 41,
+      "statistics": {
+        "budget_cutoffs": 9,
+        "candidate_profiles": 27,
+        "completed_local_roots": 19472,
+        "local_calls_total": 13936840,
+        "memo_states": 150000,
+        "native_seconds": 1.7870109449999916,
+        "packing_nodes": 1326,
+        "solved_local_games": 219472,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 81,
+      "statistics": {
+        "budget_cutoffs": 10,
+        "candidate_profiles": 28,
+        "completed_local_roots": 41619,
+        "local_calls_total": 15460697,
+        "memo_states": 150000,
+        "native_seconds": 1.7055918519999977,
+        "packing_nodes": 1445,
+        "solved_local_games": 241619,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 83,
+      "statistics": {
+        "budget_cutoffs": 11,
+        "candidate_profiles": 29,
+        "completed_local_roots": 3978,
+        "local_calls_total": 16903505,
+        "memo_states": 150000,
+        "native_seconds": 1.5752445340000065,
+        "packing_nodes": 3425,
+        "solved_local_games": 253978,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 52
+    },
+    {
+      "q": 75,
+      "statistics": {
+        "budget_cutoffs": 12,
+        "candidate_profiles": 30,
+        "completed_local_roots": 22244,
+        "local_calls_total": 18191365,
+        "memo_states": 150000,
+        "native_seconds": 1.4176767069999983,
+        "packing_nodes": 1360,
+        "solved_local_games": 272244,
+        "status": 1
+      },
+      "status": "positive",
+      "x7": 52
+    },
+    {
+      "q": 101,
+      "statistics": {
+        "budget_cutoffs": 13,
+        "candidate_profiles": 31,
+        "completed_local_roots": 32051,
+        "local_calls_total": 18647913,
+        "memo_states": 150000,
+        "native_seconds": 3.0001048519999927,
+        "packing_nodes": 58515,
+        "solved_local_games": 282051,
+        "status": 0
+      },
+      "status": "UNKNOWN",
+      "x7": 112
+    },
+    {
+      "q": 52,
+      "statistics": {
+        "budget_cutoffs": 13,
+        "candidate_profiles": 33,
+        "completed_local_roots": 42470,
+        "local_calls_total": 20094347,
+        "memo_states": 150000,
+        "native_seconds": 1.506613423999994,
+        "packing_nodes": 5769,
+        "solved_local_games": 292470,
+        "status": 1
+      },
+      "status": "positive",
+      "x7": 112
+    }
+  ],
+  "candidate_only": false,
+  "complete_literal_book": true,
+  "complete_third": false,
+  "positions": 113,
+  "public_replayed": true,
+  "source_sha256": "466749bad826326abc95d90c18c281f29f236e343700d9ff1121bcd4e8a67619",
+  "unknown": []
+}

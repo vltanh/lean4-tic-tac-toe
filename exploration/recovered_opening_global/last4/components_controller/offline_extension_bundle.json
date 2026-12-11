@@ -1,0 +1,194 @@
+{
+  "format": "LAST4-FOUR-FIBER-OFFLINE-RECOVERY-V1",
+  "destination": "exploration/recovered_opening_global/last4/components_controller",
+  "candidate_only": true,
+  "complete_source": false,
+  "complete_third": false,
+  "files": {
+    "fiber_domains.py": {
+      "blob": "a1ad6af3742db049dbd0008fcc9c34a3a8098a01",
+      "bytes": 5701,
+      "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba",
+      "exact_readback": true
+    },
+    "fiber_common.py": {
+      "blob": "c62803df0fdd046c6f94e1778002c925bd8eb685",
+      "bytes": 763,
+      "sha256": "ab90d894d2641acafaf3abde960592cabb8f7b8c5366a82ddc80bd237d45b01f",
+      "exact_readback": true
+    },
+    "marking_extensions.py": {
+      "blob": "f7e7143873491212e3d7a6ad01760532d9469cb4",
+      "bytes": 6611,
+      "sha256": "9a546a31d38e9fc5eb011f12f502af1650a23ed2717572ca158e75d9908236a6",
+      "exact_readback": true
+    },
+    "fill_extensions.py": {
+      "blob": "bbb860e3cb3cfb25aac8b0f2e1ba0515a46cfc90",
+      "bytes": 17171,
+      "sha256": "d39cb2e4aea904629137724fcd058beb917519632b84ea147ed4c5d99f3806ea",
+      "exact_readback": true
+    },
+    "coverage.cpp": {
+      "blob": "73471b2289ec0b2cea2a3128216f90dfdc08b6db",
+      "bytes": 6572,
+      "sha256": "bdd48dc8c23fc0bdfbbbab4ed2aba71248207f0c13738895e1d9c5ad238b704d",
+      "exact_readback": true
+    },
+    "extension_seeds.json": {
+      "blob": "65aefe07e91775351d85b6ff8fa05c867f8d3e32",
+      "bytes": 41617,
+      "sha256": "72034ca46f4ceed66abbebf116d5ad04dbc1f9510ffa122cd669a62a54578de8",
+      "exact_readback": true
+    },
+    "engine/engine.py": {
+      "blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024",
+      "exact_readback": true
+    },
+    "engine/native_finder.cpp": {
+      "blob": "c93a1d0a0d18d71098a9e441c28913cc82d63a87",
+      "bytes": 15446,
+      "sha256": "e0b3eb7c4e8df94fa12d14a3a9edb15b7bd20f8116e5b42c3ddbc88cbf25df3d",
+      "exact_readback": true
+    },
+    "README_extensions.md": {
+      "blob": "1fd14dbcc7819e836305ff4f193893909ea1504d",
+      "bytes": 3008,
+      "sha256": "39e04c2bd01216f8b53e5c9c2677ac1c8cd17562c60fe7c117ecdcf6cb5bfbed",
+      "exact_readback": true
+    },
+    "geometry.py": {
+      "blob": "5b99fe40b270dcc0c336dbde02ee5a2db5c349f6",
+      "bytes": 8195,
+      "sha256": "f2220a27d61d63ef0716418b75c59121b5011c324d8bc6bfbd23793b205b8809",
+      "exact_readback": true
+    },
+    "counter.py": {
+      "blob": "d9ebd7b2264f617ea8d00b29c5597e0e4e581dff",
+      "bytes": 7835,
+      "sha256": "bffa97480ca16c4eb1798ce14dd93b1e310c0119d69b77b07cbcc1e3e1ab1ed1",
+      "exact_readback": true
+    },
+    "fill_fibers.py": {
+      "blob": "5e9a3de20dcae910eedeedc6e5b28983981aec8d",
+      "bytes": 333,
+      "sha256": "6fbca1645c161cbecb615d94ac74a3b9331cf8fc01d709ca423ff76d0a8b154e",
+      "exact_readback": true
+    }
+  },
+  "tree_entries": [
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_domains.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1ad6af3742db049dbd0008fcc9c34a3a8098a01"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_common.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c62803df0fdd046c6f94e1778002c925bd8eb685"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/marking_extensions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7e7143873491212e3d7a6ad01760532d9469cb4"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fill_extensions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb860e3cb3cfb25aac8b0f2e1ba0515a46cfc90"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/coverage.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73471b2289ec0b2cea2a3128216f90dfdc08b6db"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/extension_seeds.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65aefe07e91775351d85b6ff8fa05c867f8d3e32"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/engine/engine.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2b603291b16b2869f425b4d30687e743d2b26ec"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/engine/native_finder.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c93a1d0a0d18d71098a9e441c28913cc82d63a87"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/README_extensions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fd14dbcc7819e836305ff4f193893909ea1504d"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b99fe40b270dcc0c336dbde02ee5a2db5c349f6"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/counter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9ebd7b2264f617ea8d00b29c5597e0e4e581dff"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fill_fibers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e9a3de20dcae910eedeedc6e5b28983981aec8d"
+    }
+  ],
+  "recovered_counter_exact_native_identity": {
+    "bytes": 7835,
+    "sha256": "bffa97480ca16c4eb1798ce14dd93b1e310c0119d69b77b07cbcc1e3e1ab1ed1",
+    "reconstructed_peer_audit_sha256": "73e1bad368a88483187674ef60aa40c7f6c726bf314edfe0550767a02d1d6943"
+  },
+  "old_native_payload_scope": "Old 77 H7 positives and 15/18 H8 pilot certificates were not recovered; none is a claimed input here. fill_fibers.py is a newly authored helper-interface shim, not the lost driver.",
+  "current_seed": {
+    "originals": 7,
+    "distinct_actual_H8_boards": 1356,
+    "per_frame": {
+      "both_primary_63": 355,
+      "both_primary_123": 15,
+      "early93_43": 585,
+      "early93_81": 401
+    },
+    "independent_JS_literal_and_matching_replay": true,
+    "public_Python_replay_pending": true
+  },
+  "pending_execution": {
+    "new_Python_worker": false,
+    "new_Python_geometry": false,
+    "preserved_native_kernel_previously_compiled": true,
+    "preserved_native_engine_previously_executed": true
+  },
+  "mask_input": {
+    "path": "exploration/recovered_opening_global/last4/h7_pilot/rich_masks001.json",
+    "bytes": 773984,
+    "sha256": "3517583ce4a7be780e8e1ef32ef9abf0efe3cdac25ae671970fe59a9fa96ed48",
+    "recovery_ref": "f416e0a",
+    "archive_path": "exploration/recovered_last4_quiet/checkpoints/partial001/sources.tar.gz",
+    "archive_sha256": "e5bfdae4bf60a7c7cfa846ea8abbac85c35c1871e98c3bd404f7982d74d6d1e0"
+  },
+  "commands": {
+    "geometry": "python3 -B exploration/recovered_opening_global/last4/components_controller/fiber_domains.py",
+    "engine_build": "python3 -B exploration/recovered_opening_global/last4/components_controller/engine/engine.py",
+    "smoke": "python3 -B -u exploration/recovered_opening_global/last4/components_controller/fill_extensions.py --frame both_primary_63 --masks exploration/recovered_opening_global/last4/h7_pilot/rich_masks001.json --snapshot smoke001 --seconds 20 --queries 2 --query-seconds 2 --log-positives",
+    "bounded": "python3 -B -u exploration/recovered_opening_global/last4/components_controller/fill_extensions.py --frame FRAME --masks exploration/recovered_opening_global/last4/h7_pilot/rich_masks001.json --snapshot batch001 --seconds 170 --queries 160 --log-positives"
+  },
+  "scope": "No refs, trees, commits, workflows or frozen public proof inputs were changed. The separate root-owned literal guards and peer-owned early104 frames remain outside this worker."
+}
