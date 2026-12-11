@@ -252,7 +252,39 @@
       "candidate_only": true,
       "complete_source": false,
       "four_shards": true,
-      "rounds_per_shard": 6
+      "rounds_per_shard": 6,
+      "failed_setup_run": 48825598539,
+      "setup_fix": "Create the native build directory before linking.",
+      "clean_checkout_fix_checked": true,
+      "run_id": 48826283304,
+      "head": "d3e6872faa538d136c8ff7c6d09b0335a2b62567",
+      "status": "in_progress"
+    },
+    "owned91_123": {
+      "complete_111_reply_mixed_book": true,
+      "direct_H8_leaves": 106,
+      "complete_H9_books": 5,
+      "pure_H9_leaves": 545,
+      "fresh_actual_terminal_checks": 651,
+      "maximum_round": 9,
+      "remaining": 2,
+      "book_sha256": "a728196dea017227c2fc4f327eb5bfffbe92f5b8021baa5318a974ea6eb4367c",
+      "receipt_sha256": "ea182ee35f98d3c25b2c943c6296f06a89e26cb21f632107ec150d6dacbbb648",
+      "complete_guard": false
+    },
+    "native_after_first_neighbor_merge": {
+      "63": {
+        "candidate_covered": 232225,
+        "remaining": 1909,
+        "originals": 8552
+      },
+      "123": {
+        "candidate_covered": 230591,
+        "remaining": 3543,
+        "originals": 8623
+      },
+      "candidate_only": true,
+      "complete_source": false
     }
   },
   "forced112": {

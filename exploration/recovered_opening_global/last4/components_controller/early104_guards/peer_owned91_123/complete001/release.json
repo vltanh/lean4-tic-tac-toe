@@ -1,0 +1,83 @@
+{
+  "format": "OWNED91-123-COMPLETE-MIXED-RELEASE-V1",
+  "complete_literal_source": true,
+  "complete_early104_source": false,
+  "complete_opening": false,
+  "x": [
+    0,
+    1,
+    4,
+    91,
+    100,
+    104,
+    123
+  ],
+  "o": [
+    3,
+    20,
+    31,
+    33,
+    62,
+    63,
+    93
+  ],
+  "initial_children": 111,
+  "direct_H8_leaves": 106,
+  "complete_H9_books": 5,
+  "pure_H9_leaves": 545,
+  "fresh_actual_terminal_checks": 651,
+  "maximum_round": 9,
+  "remaining": 2,
+  "performance": {
+    "seconds": 39.59038824600066,
+    "peak_rss_kib": 32664
+  },
+  "immutable_files": 8,
+  "total_bytes": 60136,
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/verify_complete.py": {
+      "blob": "3ef2e74d19e67fa9043a65e2c80e8858c345616e",
+      "bytes": 6355,
+      "sha256": "1a4d15574f50490d21282700d1562b93fa04038d5bc99d15d50d77857973b21d"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/verify_nested.py": {
+      "blob": "ebaf71a401554d9216a028a4bbfef0a687209a37",
+      "bytes": 6702,
+      "sha256": "38f64f05f5cf4ce1595b593b4438262ab994d27abe8ced56bc117020d5bf110d"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/complete001/owned91.json": {
+      "blob": "dcdc6da8900411cf692aa5b32d646d012bfaa44b",
+      "bytes": 39052,
+      "sha256": "a728196dea017227c2fc4f327eb5bfffbe92f5b8021baa5318a974ea6eb4367c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/complete001/verified.json": {
+      "blob": "29473af3fc2cbb6527386f0aaf52255f51809ce2",
+      "bytes": 2750,
+      "sha256": "ea182ee35f98d3c25b2c943c6296f06a89e26cb21f632107ec150d6dacbbb648"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/complete001/README.md": {
+      "blob": "2dbba0cc61375b5498af5c89a3f19dac6529ac54",
+      "bytes": 2627,
+      "sha256": "139a6b880b0e5b026974c14f52c5049e3bbcfc252c8b180a8eeb31493d1ccafc"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/complete001/performance.json": {
+      "blob": "9939ea85dee4c3a5fab80b01ea494a1366f52881",
+      "bytes": 176,
+      "sha256": "b403ce09e1b19ba8b8f0a958cdb6d6da3f479613bf7d0acd4e56072ab1e9fd17"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned91_123/complete001/provenance.json": {
+      "blob": "a8365846a4ede6e38a6b0df7b1488c88eb848861",
+      "bytes": 1444,
+      "sha256": "734e14e85a945c7c92d1a5fc00a18d0a83419071fbe0a56dcecca3467b7e4964"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/audits/owned91_123_nested_readonly.json": {
+      "blob": "4a332c00c1de8586d49a22668466969262516243",
+      "bytes": 1030,
+      "sha256": "d7819f108d48ab51a9908bef7431f29c5492f72a0fa7c66ae654aa7b450cb760"
+    }
+  },
+  "exact_blob_readback": true,
+  "semantics": "Pure finite book; virtual O wins do not terminate. All111 initial choices and all109 children in each nested book are exact.",
+  "integration": "Copy complete001/owned91.json unchanged into canonical guard package_v2 ghost123/owned91.json and run its full interface gate. No provider or public files were modified.",
+  "proof": "Cold Python replay imports only published literal proof/runtime primitives. Every flat terminal local game and actual crossing matching is freshly checked."
+}
