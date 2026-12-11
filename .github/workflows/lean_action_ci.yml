@@ -9,6 +9,22 @@ permissions:
   contents: read
 
 jobs:
+  broad_controller:
+    name: Verify broad controller and 120-third route
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay complete broad counter composition
+        run: python3 -B -u ordinary-5x5x5/broad_counter_guard/verify.py
+      - name: Replay every new third-to-source binding
+        run: python3 -B -u ordinary-5x5x5/broad_counter_openings/verify.py
+      - name: Compare deterministic composition receipts
+        run: git diff --exit-code -- ordinary-5x5x5/broad_counter_guard ordinary-5x5x5/broad_counter_openings
   broad_sources:
     name: Verify broad ${{ matrix.source }} source
     runs-on: ubuntu-latest

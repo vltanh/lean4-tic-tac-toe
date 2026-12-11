@@ -106,6 +106,8 @@ import all TicTacToe.Common.MatchingDefense
 import all TicTacToe.Common.MatchingPatch
 import all TicTacToe.Common.Misere
 import all TicTacToe.Common.MisereBook
+import all TicTacToe.Common.MisereSymmetry
+import all TicTacToe.Common.OmittingPairings
 import all TicTacToe.Common.Ordinary
 import all TicTacToe.Common.OrdinaryAcross
 import all TicTacToe.Common.OrdinaryMoves
@@ -116,6 +118,7 @@ import all TicTacToe.Common.PairingExtension
 import all TicTacToe.Common.PairingSmallDimensions
 import all TicTacToe.Common.PairingTable
 import all TicTacToe.«2D».Misere.Four.Rules
+import all TicTacToe.«2D».Misere.Four.Opening
 import all TicTacToe.«2D».Misere.Four.Strategy
 import all TicTacToe.«2D».Normal.Four.Strategy
 import all TicTacToe.«2D».PairingTables

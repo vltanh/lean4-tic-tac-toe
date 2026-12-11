@@ -11,7 +11,8 @@
     "TicTacToe.Misere.odd_first_nonloss",
     "TicTacToe.Misere.even_second_nonloss",
     "TicTacToe.cube_antipodal_draw_coloring",
-    "TicTacToe.large_cube_misere_draw"
+    "TicTacToe.large_cube_misere_draw",
+    "TicTacToe.large_cube_misere_opening_draw"
   ],
   "definition_names": [],
   "permitted_axioms": [

@@ -77,4 +77,8 @@ end Ordinary
 theorem ordinary_four_cube_win : Ordinary.Wins (@HasLine 4 3) 33 empty empty := by
   sorry
 
+theorem ordinary_four_cube_opening_win (p q : Cell 4 3) (different : q ≠ p) :
+    ¬ HasLine (add empty q) ∧ Ordinary.Wins (@HasLine 4 3) 32 (add empty p) (add empty q) := by
+  sorry
+
 end TicTacToe

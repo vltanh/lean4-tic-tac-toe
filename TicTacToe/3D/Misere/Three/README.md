@@ -24,8 +24,10 @@ The cell number for $(x,y,z)$ is $x+3y+9z$. Coordinate permutations and reversal
 | `CubicMisere.centerWins` | The second player loses when moving after the first player has taken the center. |
 | `CubicMisere.nonAntipodalReply` | Cell `2` is a winning reply to cell `21` in a position reached by antipodal play. |
 | `CubicMisere.uniqueness_of_evaluations` | The center is the only winning opening given the finite search values for the noncentral representatives. |
+| `CubeReplay.uniqueWinningOpening` | The center is the only winning opening. |
+| `CubeReplay.noncentralOpeningLoses` | A noncentral opening gives the second player a forced win. |
 
-Lean proves the reduction from the minimax values to uniqueness. The C++ replays check the values in the table. [Challenge](../../../../Palomar/Cubic/Misere/Challenge.lean) · [Solution](../../../../Palomar/Cubic/Misere/Solution.lean) · [Reflection and symmetry](CubicMisere.lean) · [Search specification](KernelSearch.lean) · [Comparator](../../../../Palomar/Cubic/Misere/comparator.json) · [Metadata](../../../../Palomar/Cubic/Misere/formalization.yaml)
+The regular Lean build and Palomar entry include the reduction from the minimax values to uniqueness. The generated `CubeReplay` library supplies the noncentral proofs for a separate kernel build. The C++ replays independently check the values in the table. [Challenge](../../../../Palomar/Cubic/Misere/Challenge.lean) · [Solution](../../../../Palomar/Cubic/Misere/Solution.lean) · [Reflection and symmetry](CubicMisere.lean) · [Search specification](KernelSearch.lean)
 
 ## Reproduce the minimax checks
 
@@ -40,7 +42,7 @@ c++ -O3 -std=c++20 independent.cpp -o independent
 
 The first executable also accepts an opening cell `0`, `1`, `4` or `13` to check in isolation. The second builds its line list from displacements and independently checks the full-coloring obstruction and the noncentral replies.
 
-## Generate replay tables
+## Build the Lean replay
 
 The strategy extractor uses nauty 2.9.3 to label the incidence graph of each residual position. The graph distinguishes the cells and the target families of both players. With nauty built, set `nauty` to the directory containing `nauty.h` and `nauty.a`, then run these commands from this directory.
 
@@ -53,10 +55,23 @@ c++ -O3 -std=c++20 certificate_graph.cpp "$scratch/canonical_labeling.o" \
   "$nauty/nauty.a" -o "$scratch/certificate_graph"
 "$scratch/certificate_graph" all "$scratch/cube"
 python3 generate_certificate.py "$scratch/cube_graph.txt" "$scratch/cube_roots.txt" \
-  "$scratch/CubeReplay"
+  "$scratch/CubeReplay" --stock-plans
 ```
 
-The output contains Lean modules and a manifest of their dependencies. The modules check the replies and maps between residual positions against the target masks. [Extractor](certificate_graph.cpp) · [Table generator](generate_certificate.py) · [Lean replay checker](GroupedReplay.lean)
+From the repository root, build the replay checker and compile the generated proof modules. The generator can record explicit replies within the reserves to speed up kernel checking. The build uses disk scratch space and may take hours. The job limit controls memory use.
+
+```sh
+lake build 'TicTacToe.«3D».Misere.Three.PackedNumeral' \
+  'TicTacToe.«3D».Misere.Three.DependencyTable' \
+  'TicTacToe.«3D».Misere.Three.CoveredReplay'
+python3 TicTacToe/3D/Misere/Three/build_certificate.py "$scratch/CubeReplay"
+```
+
+The kernel checks the replies and the cell maps between residual positions against their target masks. The generated `Solution.lean` derives the opening theorems from the checked strategies. [Extractor](certificate_graph.cpp) · [Table generator](generate_certificate.py) · [Lean replay checker](GroupedReplay.lean)
+
+Use `--opening 0`, `--opening 1` or `--opening 4` with the generator to build an individual representative's proof. The output contains the positions reachable in that proof and a theorem that the representative opening loses. The full replay combines the representative replies with the symmetry theorem.
+
+The edge opening also loses against the corner reply at cell `0`. To generate its shorter strategy, pass `0` as the final argument to the extractor, for example `"$scratch/certificate_graph" 1 "$scratch/edge" 0`. The symmetry theorem uses the outcome at each representative opening, so the extractor can use either edge reply.
 
 ## Related work
 

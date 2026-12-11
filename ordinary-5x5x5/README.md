@@ -13,11 +13,28 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [broad counter opening route](broad_counter_openings/README.md) now completes
+all 120 thirds `X3={0,1,t}`, against `O2={33,62}`, except `t=4`, by playing
+O3=4. It adds 105 previously absent thirds, giving the exact current inventory
+of **45,827 fourths and 408 thirds**. Its gate executes all 14,280 fourth and
+1,670,760 fifth replies, plus 1,380 exact forced-reply exchanges. The third
+`{0,1,4}` remains outside the route; no whole second-move or first-move class
+is newly closed, and the empty-board result remains open.
+
+The [complete broad counter guard](broad_counter_guard/README.md) supplies
+the new route's 6,783 quiet fifth-source positions. Its gate binds all
+260,129 reachable X6 sets, the complete one-sided continuation graph and
+every small-source entry, with 318,742 actual calls and zero unresolved
+source requests. Future two-sided play follows the published generic Lean
+LocalBook theorem with equal-preview recursion and finite-board termination.
+The concrete completed source books remain explicit external premises.
+This route makes no uniform early permanent-handoff claim.
+
 The [broad defensive source package](broad_counter_sources/README.md) now supplies
 complete primary41, primary83 and owns31 defenses, including both forced owns31
 subfamilies. Its final-path gates freshly replay the local games, actual crossing
-matchings and required response callbacks. These later-position results leave
-the opening inventory at **45,827 fourths and 303 thirds**.
+matchings and required response callbacks. These are later-position source
+theorems used by the complete composition above.
 
 The [small-interception source](broad_counter_sources/small7877/README.md)
 now completes all 7,877 required X7 positions by O8. Its gate freshly checks
@@ -28,8 +45,8 @@ The [take31 source](broad_counter_sources/take31/README.md) also completes all
 246,904 required X7 positions by O8, using 246,888 direct certificates and
 16 complete response books. Its fresh gate checks every direct matching,
 all 1,776 book leaves, and 742,039 actual setup/controller calls. The broad
-opening composition still requires its remaining controller checks; the
-opening inventory is unchanged.
+opening composition above now binds this completed source to its exact
+ordinary-game requests.
 
 The [general counter theorem](FiveCube/CounterDefenseGeneral.lean) compiles in
 Lean and passes its axiom audit. Two finite `LocalBook` defenses now suffice for
@@ -39,7 +56,7 @@ and no finite handoff bound is asserted by this generic theorem.
 
 The [marker114 opening controller](marker114_guard/README.md) completes
 `{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4.
-The exact inventory is now **45,827 fourths and 303 thirds**, retaining
+That earlier inventory had **45,827 fourths and 303 thirds**, retaining
 the 289 fixed-O3=91 thirds and all earlier policies. Its new 116-root
 guard reaches an actual O win or permanent defense by O9. Four fresh
 source gates and 88,102 actual controller calls check that guard; the

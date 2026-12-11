@@ -2,6 +2,13 @@
 
 This package supplies finite defense sources for the exact occupied boards below. It makes no earlier-opening or empty-board claim. All public family constructors require completion receipts bound to their executable and certificate inputs.
 
+The separate [complete broad guard](../broad_counter_guard/README.md) now
+composes these sources into an ordinary strategy. Its
+[opening adapter](../broad_counter_openings/README.md) completes 120 specified
+third positions and raises the combined inventory to 408 thirds. The
+source bounds in this package do not imply a uniform early bound for that
+ordinary two-sided composition.
+
 Let
 `F = {0,1,91}`, `D = {4,20,33,43,62}`, and `R = {41,83,104}`.
 Every X set is disjoint from the stated O set.

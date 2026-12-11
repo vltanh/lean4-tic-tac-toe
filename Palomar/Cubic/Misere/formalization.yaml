@@ -61,8 +61,7 @@ status:
   scope: Unconditional center win and non-antipodal winning reply on the three-cube. Uniqueness in
     Lean assumes the minimax values checked by independent C++ replays. On sides four through seven,
     parity determines which player can force nonloss by reflection. Line-free colorings that split
-    every antipodal pair exist from side four onward. Both players can force nonloss from side eight
-    onward.
+    every antipodal pair exist from side four onward. Every opening draws from side eight onward.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -127,5 +126,9 @@ alignment:
     note: The exhibited full colorings are line-free and split all antipodal pairs.
   - source: The accompanying manuscript, Misère play
     lean: TicTacToe.large_cube_misere_draw
+    module: TicTacToe.Common.LargerBoards
+    status: proved
+  - source: The repository proof for individual openings
+    lean: TicTacToe.large_cube_misere_opening_draw
     module: TicTacToe.Common.LargerBoards
     status: proved

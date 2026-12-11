@@ -9,7 +9,8 @@
     "Plane.misere_can_draw",
     "Plane.misere_cannot_win",
     "Plane.misere_opening_draw",
-    "TicTacToe.misere_square_draw"
+    "TicTacToe.misere_square_draw",
+    "TicTacToe.misere_square_opening_draw"
   ],
   "definition_names": [],
   "permitted_axioms": [

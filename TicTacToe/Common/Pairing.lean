@@ -228,26 +228,40 @@ private theorem pair_survives {win : Marks α → Prop} (cover : ∀ m, win m �
     obtain ⟨r, hr, next⟩ := P.reply h single hp
     exact .inr ⟨r, hr, ih next (next_consistent dis hp hr)⟩
 
-/-- A pairing that covers every line and leaves at most one unpaired cell gives a misère draw. -/
-theorem misere_draw [Nonempty α] {win : Marks α → Prop} (cover : ∀ m, win m → P.HasPair m)
-    (single : ∀ p q, P.mate p = p → P.mate q = q → p = q) : Misere.Draw win := by
+/-- An opening is safe when it occupies every unpaired cell of the completed pairing. -/
+theorem misere_draw_after {win : Marks α → Prop} (cover : ∀ m, win m → P.HasPair m)
+    (p : α) (fixed : ∀ q, P.mate q = q → q = p) : Misere.DrawAfter win p := by
   classical
   have balanced : P.Balanced empty empty := fun _ _ => Iff.rfl
-  refine ⟨?_, fun n => P.pair_survives cover single n (.balanced balanced) (fun _ h => False.elim h)⟩
-  by_cases fixed : ∃ p, P.mate p = p
-  · obtain ⟨p, e⟩ := fixed
+  have single q r hq hr := (fixed q hq).trans (fixed r hr).symm
+  apply Misere.drawAfter_of_survives _ (fun k =>
+    P.pair_survives cover single k (.balanced balanced) (fun _ h => False.elim h))
+  by_cases e : P.mate p = p
+  · -- The opening uses the only unpaired cell.
     have paired : P.Balanced (add empty p) empty := by
       intro q ne
       change (q = p ∨ False) ↔ False
       simp only [or_false, iff_false]
       intro eq
       exact ne (eq ▸ e)
-    exact ⟨p, fun n => P.pair_survives cover single n (.balanced paired) (fun _ _ => id)⟩
-  · obtain ⟨p⟩ := ‹Nonempty α›
-    have init : P.Ready (add empty p) empty :=
-      .outstanding rfl balanced (fun e => fixed ⟨p, e⟩)
-        ⟨id, id⟩ ⟨id, id⟩ (fun q e => False.elim (fixed ⟨q, e⟩))
-    exact ⟨p, fun n => P.pair_survives cover single n init (fun _ _ => id)⟩
+    exact fun k => P.pair_survives cover single k (.balanced paired) (fun _ _ => id)
+  · have init : P.Ready (add empty p) empty :=
+      .outstanding rfl balanced e ⟨id, id⟩ ⟨id, id⟩ (fun q eq => .inl (.inl (fixed q eq)))
+    exact fun k => P.pair_survives cover single k init (fun _ _ => id)
+
+/-- A pairing that covers every line and leaves at most one unpaired cell gives a misère draw. -/
+theorem misere_draw [Nonempty α] {win : Marks α → Prop} (cover : ∀ m, win m → P.HasPair m)
+    (single : ∀ p q, P.mate p = p → P.mate q = q → p = q) : Misere.Draw win := by
+  classical
+  have first : ∃ p, Misere.DrawAfter win p := by
+    by_cases fixed : ∃ p, P.mate p = p
+    · obtain ⟨p, e⟩ := fixed
+      exact ⟨p, P.misere_draw_after cover p (fun q eq => single q p eq e)⟩
+    · obtain ⟨p⟩ := ‹Nonempty α›
+      exact ⟨p, P.misere_draw_after cover p (fun q eq => (fixed ⟨q, eq⟩).elim)⟩
+  obtain ⟨p, after⟩ := first
+  exact ⟨⟨p, after.1⟩, fun k =>
+    P.pair_survives cover single k (.balanced (fun _ _ => Iff.rfl)) (fun _ h => False.elim h)⟩
 
 end Pairing
 

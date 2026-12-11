@@ -5,6 +5,7 @@ from collections import defaultdict, deque
 from itertools import product
 import json
 from pathlib import Path
+import re
 
 
 SIZE = 64
@@ -132,11 +133,15 @@ def tactic(path):
     return result
 
 
-def emit_row(row, symmetries, sym_index):
+def emit_row(row, symmetries, sym_index, opening=False):
     a, b, p, threats, branches = row
     checked = "(by decide +kernel)"
     remaining = TURNS - a.bit_count()
     head = f"public theorem {win_name(a, b)} : Winning {remaining} {a:#x} {b:#x} :="
+    if opening:
+        assert a == b == 0 and not threats and branches
+        head = (f"public theorem opening_{p} (q : Point) (ne : q ≠ {p}) :\n"
+                f"    Winning 32 (Bitboard.put 0 ({p} : Point)) (Bitboard.put 0 q) :=")
     if not branches:
         if len(threats) >= 2:
             q, r = threats
@@ -163,7 +168,8 @@ def emit_row(row, symmetries, sym_index):
     selected = next(points(FULL ^ (a | b | 1 << p))) if not threats else threats[0]
     forced = "true" if threats else "false"
     group_rows = ",\n    ".join(f"({group:#x}, {tactic(path)})" for path, group in options.items())
-    code = [head, f"  nodePacked {p} {selected} {forced}"]
+    checker = f"openingPacked {p} {selected}" if opening else f"nodePacked {p} {selected} {forced}"
+    code = [head, f"  {checker}"]
     code.append(f"    [{group_rows}]" if options else "    []")
     code.append(f"    {list(bridges)} {checked}")
     if bridges:
@@ -171,32 +177,66 @@ def emit_row(row, symmetries, sym_index):
         code.append(f"    ⟨{terms}⟩")
     else:
         code.append("    True.intro")
+    if opening:
+        code.append("    q ne")
     return code + [""]
 
 
-def emit_all(rows, only=None):
+def edge_rows(rows):
+    existing = set()
+    for path in (DIRECTORY / "Certificate").glob("Rank*Part*.lean"):
+        existing.update((int(a, 16), int(b, 16)) for a, b in
+                        re.findall(r"theorem win_([\da-f]+)_([\da-f]+)", path.read_text()))
+    by_position = {(row[0], row[1]): row for row in rows}
+    assert by_position[0, 0][2] == 1
+    needed = {(0, 0)}
+    waiting = [(0, 0)]
+    while waiting:
+        for _, _, target, _ in by_position[waiting.pop()][4]:
+            if target is not None:
+                child = tuple(target[0])
+                if child not in needed and child not in existing:
+                    needed.add(child)
+                    waiting.append(child)
+    return [by_position[position] for position in needed]
+
+
+def emit_all(rows, only=None, edge_output=None):
     symmetries = list(syms_in_source_order())
-    sym_index = write_symmetries(symmetries)
+    output = edge_output or DIRECTORY / "Certificate"
+    output.mkdir(parents=True, exist_ok=True)
+    module = f"{MODULE}.Certificate"
+    requirement = f"{MODULE}.Symmetries"
+    if edge_output:
+        rows = edge_rows(rows)
+        module += ".Edge"
+        requirement = f"{MODULE}.Certificate.Rank1"
+        sym_index = {p: i for i, p in enumerate(symmetries)}
+    else:
+        sym_index = write_symmetries(symmetries)
     groups = defaultdict(list)
     for row in sorted(rows):
         groups[row[0].bit_count()].append(row)
     for rank, states in sorted(groups.items(), reverse=True):
         files = []
-        requirement = (f"{MODULE}.Certificate.Rank{rank + 1}" if rank + 1 in groups
-                       else f"{MODULE}.Symmetries")
+        higher = min((group for group in groups if group > rank), default=None)
+        dependency = f"{module}.Rank{higher}" if higher is not None else requirement
         if only is not None and rank != only:
             continue
         for offset in range(0, len(states), ROWS_PER_FILE):
             file = f"Rank{rank}Part{offset // ROWS_PER_FILE}"
             files.append(file)
-            code = ["module", f"public import {requirement}", "", "namespace TicTacToe.Qubic", "",
+            code = ["module", f"public import {dependency}", "", "namespace TicTacToe.Qubic", "",
                     "set_option maxRecDepth 12000", "set_option maxHeartbeats 0", ""]
             for row in states[offset:offset + ROWS_PER_FILE]:
-                code.extend(emit_row(row, symmetries, sym_index))
+                if not edge_output or rank != 0:
+                    code.extend(emit_row(row, symmetries, sym_index))
+                if rank == 0:
+                    code.extend(emit_row(row, symmetries, sym_index, opening=True))
             code.append("end TicTacToe.Qubic")
-            (DIRECTORY / "Certificate" / f"{file}.lean").write_text("\n".join(code) + "\n")
-        imports = [f"public import {MODULE}.Certificate.{file}" for file in files]
-        (DIRECTORY / "Certificate" / f"Rank{rank}.lean").write_text(
+            (output / f"{file}.lean").write_text("\n".join(code) + "\n")
+        imports = [f"public import {module}.{file}" for file in files]
+        (output / f"Rank{rank}.lean").write_text(
             "\n".join(["module", "", *imports]) + "\n")
 
 
@@ -204,6 +244,7 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("graph", type=Path)
     cli.add_argument("--rank", type=int)
+    cli.add_argument("--edge-output", type=Path)
     args = cli.parse_args()
     with args.graph.open() as stream:
-        emit_all(json.load(stream), args.rank)
+        emit_all(json.load(stream), args.rank, args.edge_output)
