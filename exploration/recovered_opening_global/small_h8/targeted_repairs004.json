@@ -1,0 +1,251 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "records": [
+    {
+      "target_group": 116,
+      "target_index": 2587,
+      "x": [
+        0,
+        1,
+        16,
+        31,
+        41,
+        61,
+        66,
+        91
+      ],
+      "row": [
+        [
+          4,
+          20,
+          33,
+          43,
+          62,
+          104,
+          116,
+          121
+        ],
+        2,
+        [
+          15900128,
+          3362486,
+          28640113,
+          22582421,
+          4813646
+        ]
+      ],
+      "origin": "Retimed exact q121/index2158 final board; q121 passed full public replay."
+    },
+    {
+      "target_group": 11,
+      "target_index": 134,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "row": [
+        [
+          4,
+          11,
+          20,
+          33,
+          43,
+          62,
+          66,
+          104
+        ],
+        0,
+        [
+          438572,
+          5790743,
+          27001656,
+          24436636,
+          13023713
+        ]
+      ],
+      "origin": "Literal JS repair90bd2c4fa356d0fa0048ec172792130d1b7a904e; fresh public replay required."
+    },
+    {
+      "target_group": 66,
+      "target_index": 342,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "row": [
+        [
+          4,
+          11,
+          20,
+          33,
+          43,
+          62,
+          66,
+          104
+        ],
+        0,
+        [
+          438572,
+          5790743,
+          27001656,
+          24436636,
+          13023713
+        ]
+      ],
+      "origin": "Literal JS repair90bd2c4fa356d0fa0048ec172792130d1b7a904e; fresh public replay required."
+    },
+    {
+      "target_group": 6,
+      "target_index": 150,
+      "x": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "row": [
+        [
+          4,
+          6,
+          20,
+          33,
+          43,
+          62,
+          66,
+          104
+        ],
+        2,
+        [
+          15907296,
+          24335968,
+          18155483,
+          20494359,
+          227302
+        ]
+      ],
+      "origin": "Targeted learned-Hall packing repair; independent literal JS replay passed; fresh public replay required."
+    },
+    {
+      "target_group": 66,
+      "target_index": 867,
+      "x": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        41,
+        91,
+        116
+      ],
+      "row": [
+        [
+          4,
+          6,
+          20,
+          33,
+          43,
+          62,
+          66,
+          104
+        ],
+        2,
+        [
+          15907296,
+          24335968,
+          18155483,
+          20494359,
+          227302
+        ]
+      ],
+      "origin": "Targeted learned-Hall packing repair; independent literal JS replay passed; fresh public replay required."
+    },
+    {
+      "target_group": 11,
+      "target_index": 86,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        66,
+        91
+      ],
+      "row": [
+        [
+          4,
+          11,
+          20,
+          33,
+          43,
+          62,
+          104,
+          116
+        ],
+        2,
+        [
+          15900128,
+          20045408,
+          10027899,
+          18502805,
+          5012416
+        ]
+      ],
+      "origin": "Bounded learned-Hall packing; literal positive blob7a9a20474340de6c421cec65d53458546df38897; fresh public replay required."
+    },
+    {
+      "target_group": 116,
+      "target_index": 342,
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        41,
+        66,
+        91
+      ],
+      "row": [
+        [
+          4,
+          11,
+          20,
+          33,
+          43,
+          62,
+          104,
+          116
+        ],
+        2,
+        [
+          15900128,
+          20045408,
+          10027899,
+          18502805,
+          5012416
+        ]
+      ],
+      "origin": "Bounded learned-Hall packing; literal positive blob7a9a20474340de6c421cec65d53458546df38897; fresh public replay required."
+    }
+  ]
+}

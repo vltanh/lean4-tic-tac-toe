@@ -79,7 +79,8 @@ class Family:
             assert all(type(t)is int and 1<=t<=len(rows) for t in tokens)
             assert set(tokens)==set(range(1,len(rows)+1))
             compiled=[allocation(row,before) for row in rows]
-            lookup={frozenset(x):i for i,x in enumerate(g["roots"])}
+            # Canonical tuples keep all47,147 lookup keys within the replay memory bound.
+            lookup={tuple(x):i for i,x in enumerate(g["roots"])}
             assert len(lookup)==len(g["roots"])
             self.groups[q]={"geometry":g,"table":table,"rows":compiled,"lookup":lookup}
             for parent in g["parents"]:
@@ -136,7 +137,7 @@ class Family:
             xx=x|{xp};assert len(xx)==8 and not v.won(xx)
             group=self.groups[node["group"]]
             assert o==frozenset(group["geometry"]["before"])
-            i=group["lookup"][xx];token=group["table"]["coverage"][i]
+            i=group["lookup"][tuple(sorted(xx))];token=group["table"]["coverage"][i]
             oo,q,cert=group["rows"][token-1]
             assert o<oo and oo-o=={q} and q in d.BOARD-xx-o
             return pure_node(xx,oo,cert,q)

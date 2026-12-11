@@ -1,0 +1,97 @@
+{
+  "format": "SMALL-H8-EXACT-POSITIVE-V1",
+  "label": "A",
+  "actual_x8": [
+    0,
+    1,
+    11,
+    16,
+    21,
+    41,
+    91,
+    116
+  ],
+  "actual_o8": [
+    4,
+    6,
+    20,
+    33,
+    43,
+    62,
+    66,
+    104
+  ],
+  "certificate": [
+    2,
+    [
+      15907296,
+      24335968,
+      18155483,
+      20494359,
+      227302
+    ]
+  ],
+  "row": [
+    [
+      4,
+      6,
+      20,
+      33,
+      43,
+      62,
+      66,
+      104
+    ],
+    2,
+    [
+      15907296,
+      24335968,
+      18155483,
+      20494359,
+      227302
+    ]
+  ],
+  "equivalent_entries": [
+    {
+      "group": 6,
+      "index": 150,
+      "reply_o8": 66
+    },
+    {
+      "group": 66,
+      "index": 867,
+      "reply_o8": 6
+    }
+  ],
+  "fresh_check": {
+    "candidate": [
+      2,
+      [
+        15907296,
+        24335968,
+        18155483,
+        20494359,
+        227302
+      ]
+    ],
+    "matching": {
+      "matched": 46,
+      "required": 46,
+      "available": 46
+    },
+    "local": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "solver_calls": 30696,
+    "seconds": 0.037,
+    "status": "checked",
+    "passed": true,
+    "public_replay_still_required": true
+  },
+  "public_python_replay_required": true,
+  "complete_small_source": false
+}

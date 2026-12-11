@@ -1,0 +1,74 @@
+name: Five-cube complete small-source replay
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_small_complete.yml
+      - exploration/recovered_opening_global/small_h8/targeted_repairs004.json
+      - exploration/recovered_opening_global/small_h8/combined_source.py
+      - exploration/recovered_opening_global/small_h8/verify_combined.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Freshly admit targeted repairs
+        run: >-
+          python3 -B -u exploration/recovered_opening_global/small_h8/admit_repairs.py
+          --input-root exploration/recovered_opening_global/small_h8/frozen004
+          --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json
+          --repairs exploration/recovered_opening_global/small_h8/targeted_repairs004.json
+          --destination exploration/recovered_opening_global/small_h8/repaired004
+      - name: Assemble complete source candidate
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess,sys
+          root=Path('exploration/recovered_opening_global/small_h8')
+          command=[sys.executable,'-B','-u',str(root/'assemble_combined.py'),
+                   '--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json',
+                   '--domain',str(root/'frozen004/domain.json'),'--destination',str(root/'complete')]
+          for path in sorted((root/'repaired004').glob('q*.json')):
+              command.extend(('--table',str(int(path.stem[1:]))+'='+str(path)))
+          subprocess.run(command,check=True)
+          PY
+      - name: Fresh replay of all H7 and H8 entries and actual response bindings
+        run: python3 -B -u exploration/recovered_opening_global/small_h8/verify_combined.py --root exploration/recovered_opening_global/small_h8/complete
+      - name: Bind completed small source to actual broad-controller entries
+        run: >-
+          python3 -B -u exploration/recovered_opening_global/partial_controller/verify.py
+          --mode bindings
+          --small-module exploration.recovered_opening_global.small_h8.combined_contract
+          --report exploration/recovered_opening_global/partial_controller/small_bindings_verified.json
+      - name: Print exact completed-source data and receipts
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64,gzip,json
+          root=Path('exploration/recovered_opening_global/small_h8')
+          files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for folder in ('complete','repaired004') for p in sorted((root/folder).glob('*.json'))}
+          extra=Path('exploration/recovered_opening_global/partial_controller/small_bindings_verified.json')
+          bindings=base64.b64encode(extra.read_bytes()).decode() if extra.exists() else None
+          raw=(json.dumps({'files':files,'partial_controller_bindings_b64':bindings,'full_guard_claim':False},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('SMALL_COMPLETE_REPLAY_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: small-complete-replay-${{ github.run_id }}
+          path: |
+            exploration/recovered_opening_global/small_h8/complete/
+            exploration/recovered_opening_global/small_h8/repaired004/
+            exploration/recovered_opening_global/partial_controller/small_bindings_verified.json
+          if-no-files-found: warn
+          retention-days: 30

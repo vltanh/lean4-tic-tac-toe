@@ -129,7 +129,7 @@ def main(a):
                 assert book["x"]==node["x"] and book["o"]==node["o"]
                 assert set(book["book"])=={str(p) for p in legal}
                 for xp in sorted(legal):
-                    xx=x|{xp};i=group["lookup"][xx]
+                    xx=x|{xp};i=group["lookup"][tuple(sorted(xx))]
                     oo,qq,cert=group["rows"][group["table"]["coverage"][i]-1]
                     child=family.advance(node,xp)
                     # These exact actual leaves were all freshly checked above.
