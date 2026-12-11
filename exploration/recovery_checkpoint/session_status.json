@@ -1,8 +1,8 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Primary83 complete; primary41 full gate; compressed early104 source and guard discovery",
+  "stage": "Both primary sources complete and public; early104 continuation discovery",
   "public_branch": "research/ordinary-five-cube",
-  "public_head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
+  "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
   "inventory": {
     "fourths": 45827,
     "thirds": 408,
@@ -47,8 +47,8 @@
       "snapshot": "finish83/snapshots/complete001",
       "exact_final_reply": 96
     },
-    "candidate_only": true,
-    "complete_source": false,
+    "candidate_only": false,
+    "complete_source": true,
     "continuation_run_id": 48793340762,
     "continuation_in_progress": false
   },
@@ -56,13 +56,19 @@
     "path": "ordinary-5x5x5/last4_sources",
     "independent_python_cpp_geometry_passed": true,
     "geometry_run_id": 48794388566,
-    "full_source_gate_executed": false,
+    "full_source_gate_executed": true,
     "ghost83_full_source_gate": "passed",
-    "ghost41_full_source_gate": "running",
+    "ghost41_full_source_gate": "passed",
     "ghost83_receipt_sha256": "eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7",
     "ghost83_actual_calls": 746931,
     "ghost83_seconds": 1224.5162599389996,
-    "ghost83_peak_rss_kib": 108604
+    "ghost83_peak_rss_kib": 108604,
+    "ghost41_receipt_sha256": "373c26d2a357a1f3e6bf5e0e5deab299665ded3d33af2ee33f1a4d444f1b16b6",
+    "ghost41_actual_calls": 746931,
+    "ghost41_seconds": 1186.719394583,
+    "ghost41_peak_rss_kib": 110584,
+    "public_ci_run_id": 48820964483,
+    "public_both_jobs_passed": true
   },
   "fibers": {
     "path": "ordinary-5x5x5/last4_fibers",
@@ -157,8 +163,34 @@
     "H8_CI_phase2": {
       "run_id": 48814407494,
       "head": "b79afed2266cd92c4d26c77565b29eeb4de09134",
-      "status": "in_progress",
-      "worker": "run_v3.py"
+      "status": "completed",
+      "worker": "run_v3.py",
+      "conclusion": "success",
+      "all_four_jobs_passed": true,
+      "covered63": [
+        228357,
+        227763
+      ],
+      "covered123": [
+        225603,
+        225368
+      ],
+      "complete_source": false
+    },
+    "owned91_63": {
+      "complete_111_reply_flat_book": true,
+      "book": "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned91_63_complete/book.json",
+      "book_sha256": "ddbf7ea726e9bffe3dd2fa8baa762383aa2a847c1cb2992104a4bbd158dbe683",
+      "fresh_actual_certificates": 111,
+      "receipt_sha256": "24b967d010ccf33b8b36a8b75bc12cfbc9b9d3a28072f5d143b0591186fc6f0e",
+      "complete_guard": false
+    },
+    "main_neighbor_discovery": {
+      "worker": "exploration/recovered_early104_h8/repair_main_neighbors.py",
+      "readonly_boundary_review_passed": true,
+      "proposal_filter_only": true,
+      "every_new_original_requires_fresh_actual_public_certificate": true,
+      "complete_source": false
     }
   },
   "forced112": {
@@ -188,9 +220,17 @@
     "canonical_geometry_sha256": "959039ad8af2ecca0b6ec4d17030808c4018e109d7ea09e577f14f2900c2cfcc"
   },
   "pending": [
-    "Finish both primary quiet sources and run their complete independent source gates.",
-    "Complete early104 compressed later-response families and all guards.",
-    "Run the full source-dependent last4 opening composition gate.",
+    "Complete early104 compressed later-response families and all interception guards.",
+    "Run the full source-dependent last4 third-position gate, then the conditional second-position adapter gate.",
     "Resolve remaining global second/first branches and remaining concrete Lean source proofs."
-  ]
+  ],
+  "second0_adapter": {
+    "path": "exploration/recovered_second0",
+    "conditional_entry_bindings": 242,
+    "physical_second_positions_with_first_X_fixed": 2,
+    "complete_second_positions": false,
+    "missing_marker114_dependency_restored_exactly_from_public": true,
+    "broad_opening_completed_receipt_loaded": true,
+    "last4_complete_provider_still_required": true
+  }
 }

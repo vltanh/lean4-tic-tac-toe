@@ -1,0 +1,112 @@
+{
+  "format": "SECOND0-CONDITIONAL-ADAPTER-DELIVERY-V1",
+  "complete_second_positions": false,
+  "source_archive_replayed": false,
+  "canonical_last4_readonly_audit_passed": true,
+  "conditional_geometry_passed": true,
+  "independent_transport_review_passed": true,
+  "code_copy_whitelist": [
+    "exploration/recovered_second0/__init__.py",
+    "exploration/recovered_second0/domains.py",
+    "exploration/recovered_second0/strategy.py",
+    "exploration/recovered_second0/verify.py",
+    "exploration/recovered_second0/README.md"
+  ],
+  "files": {
+    "exploration/recovered_second0/__init__.py": {
+      "blob": "c2e32f26ca4ad2c92cca77b127532ad683a179c4",
+      "bytes": 87,
+      "sha256": "250cfd227c5fac06c1e62e08dc13b5bc9383fe4c19bee3da70c818391d2c4d4a"
+    },
+    "exploration/recovered_second0/domains.py": {
+      "blob": "ea0c9644d3212fb47d76930bdbde55dce99a3e04",
+      "bytes": 5893,
+      "sha256": "7e708163c470146651543a1b5489bffac55778e5e5d73c90feca83ee8ef0fa47"
+    },
+    "exploration/recovered_second0/strategy.py": {
+      "blob": "8c3fd55cb1feea2ca82eca0274ee68b0ba5190db",
+      "bytes": 9033,
+      "sha256": "0377e3084bb78f255df69c8f73ab424bf71af5af4207f7250f3fc9f3dd9e67d0"
+    },
+    "exploration/recovered_second0/verify.py": {
+      "blob": "bee6bd90956f363847d6940e364e3621a7376b83",
+      "bytes": 12144,
+      "sha256": "ad09dc49fd928612bc22972c85a0611eadedce640a471b68fa1d7495d77e2fcd"
+    },
+    "exploration/recovered_second0/README.md": {
+      "blob": "60a8ee133705dcc5bc71a8cf7847b35d0b6d67d4",
+      "bytes": 3093,
+      "sha256": "f8b5d4a3f7426147351cf41f4196f3c0565a8aca1f99d780e30259553b7649cd"
+    },
+    "exploration/recovered_second0/conditional_geometry.json": {
+      "blob": "a4f576be0a38e45c9b24dcc6f1cf57548942a4b3",
+      "bytes": 2425,
+      "sha256": "52659be2c9ad817ddba208b80f761c269276908170046604aca685b98f9aa643"
+    },
+    "exploration/recovered_second0/boundary_checked.json": {
+      "blob": "0bc5e065c029b2cd0e0f9be252791d8b5c762639",
+      "bytes": 1278,
+      "sha256": "37634e5f99a3f3986a43d8cbffaaa16e0acd65ac63282f41600f3e2cfba3bb3f"
+    },
+    "exploration/recovered_second0/audit_last4.py": {
+      "blob": "01eef593780c09da3acdcb8af6b7e4fc666feca3",
+      "bytes": 4485,
+      "sha256": "426ba8c25c9176830cd8bc8079df0673348f6d475f862c38752f000f43122189"
+    },
+    "exploration/recovered_second0/canonical_last4_readonly_audit.json": {
+      "blob": "d7e2af76773c4f812fcb9f229703d61560234c7b",
+      "bytes": 5076,
+      "sha256": "196f4904c19b87532117587edf5734895af7d388042ef8e0af569f1663921a6d"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/audits/second0_readonly_audit.json": {
+      "blob": "e8621ebcf7e8bb853f06b38ccefd8a983d3205f0",
+      "bytes": 1524,
+      "sha256": "50adfa09a77b542eb4e0d7f8a0a43abe9c06ba956322cca259742bfb871b9a23"
+    }
+  },
+  "all_blobs_read_back_exact": true,
+  "physical_domain": {
+    "first_X": 1,
+    "before_O1": [
+      62
+    ],
+    "x2_and_actual_reply": [
+      [
+        [
+          0,
+          1
+        ],
+        33
+      ],
+      [
+        [
+          1,
+          4
+        ],
+        93
+      ]
+    ]
+  },
+  "symmetry": {
+    "verified_motion_group": 192,
+    "first_X_stabilizer": 4,
+    "physical_second_positions_with_first_X_fixed": 2,
+    "unrestricted_pair_orbit_in_verified_group": 96
+  },
+  "conditional_entry_bindings": 242,
+  "planned_full_fourth_interface_bindings": 28798,
+  "pending_prerequisites": [
+    "The canonical last4_controller completed receipt is not yet present.",
+    "This native recovery checkout lacks ordinary-5x5x5/marker114_guard, a transitive dependency of the published broad_counter_openings provider. Restore its exact published bytes before the source-dependent gate.",
+    "Run the default second-position composition gate only after both real third providers and their transitive receipts load successfully."
+  ],
+  "fail_closed": {
+    "public_constructor": "Rejects missing own completed composition receipt",
+    "source_bound_constructor": "Rejects missing canonical/transitive provider import; no incomplete provider defense is constructed"
+  },
+  "runtime": "Preserves each complete third provider's opaque state. Transports only outer cells and moves. No virtual win, source-data shortcut, or early handoff bound.",
+  "rerun_conditional": "python3 -B exploration/recovered_second0/verify.py --geometry-only --report exploration/recovered_second0/conditional_geometry.json",
+  "future_full_gate": "python3 -B -u exploration/recovered_second0/verify.py",
+  "relocation": "ROOT is discovered by FiveCube/Board.lean; copy the five code files into one package, then regenerate path-bound geometry and complete receipts.",
+  "no_refs_index_or_peer_source_mutations": true
+}

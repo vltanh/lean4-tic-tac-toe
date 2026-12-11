@@ -1,15 +1,25 @@
 # Last4 primary sources
 
-This package checks the two primary source families for the separate
-X3={0,1,4} route. Ghost83 has passed its complete independent gate: all
-246,905 source positions, 56 forced-response books, 6,216 fresh H8 leaves,
-and 746,931 actual API calls. Its deterministic receipt is
-`eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7`.
+Both primary source families for the separate X3={0,1,4} route are complete.
+Each independent gate checks all 246,905 source positions, 56 forced-response
+books, 6,216 fresh H8 leaves, and 746,931 actual API calls. The sources supply
+permanent pure defense by O8. The earlier third position and empty-board game
+remain open pending the other sources and their ordinary composition.
 
-Ghost41 now has candidate certificates for every required position; its
-complete independent replay is running. No completed ghost41 receipt is
-asserted before that gate succeeds. Neither result closes the earlier third
-position or the empty-board game without the remaining source composition.
+| Family | Retained originals | Source positions | Fresh H8 leaves | Native replay | Peak RSS |
+|---|---:|---:|---:|---:|---:|
+| Ghost41 | 11,165 | 246,905 | 6,216 | 1,186.72 s | 110,584 KiB |
+| Ghost83 | 11,245 | 246,905 | 6,216 | 1,224.52 s | 108,604 KiB |
+
+Completed deterministic receipt SHA-256 values:
+
+- Ghost41: `373c26d2a357a1f3e6bf5e0e5deab299665ded3d33af2ee33f1a4d444f1b16b6`.
+- Ghost83: `eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7`.
+
+Across both families, the gates check 493,698 direct occupied-board matchings,
+all 12,432 book leaves, and 1,493,862 actual pre-handoff API calls. Sixteen
+sample pure continuations reach full-board draws. These samples exercise
+the interface; future pure play relies on the defensive-response theorem.
 
 For ghost g in {41,83}, the fixed X cells are {0,1,4,g}, and the six fixed O
 cells are {3,20,33,62,104,124-g}. Three additional X cells range over the 115

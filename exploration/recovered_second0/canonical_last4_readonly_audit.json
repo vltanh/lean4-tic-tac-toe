@@ -1,0 +1,127 @@
+{
+  "blockers": [],
+  "canonical_modules": {
+    "early104": "ordinary-5x5x5/last4_early104/source.py",
+    "fibers": "ordinary-5x5x5/last4_fibers/fiber_source.py",
+    "literals": "ordinary-5x5x5/last4_literals/source.py",
+    "primary": "ordinary-5x5x5/last4_sources/source.py"
+  },
+  "complete_third_claimed": false,
+  "default_missing_composition_receipt_rejection_exercised": true,
+  "eight_proof_files_byte_identical_to_reviewed_private_package": {
+    "controller.py": true,
+    "controller_endpoint_premise.json": true,
+    "controller_geometry.py": true,
+    "controller_verify.py": true,
+    "counter.py": true,
+    "fiber_domains.py": true,
+    "fiber_runtime.py": true,
+    "geometry.py": true
+  },
+  "endpoint_premise_pins_checked": 47,
+  "findings": [
+    "ROOT discovery and package-relative imports resolve at canonical public paths.",
+    "Primary, early104, fiber and literal receipt paths match their published APIs.",
+    "Source-input union includes every completed provider receipt and transitive pins.",
+    "Endpoint startup keeps the historical inner reply while recording the actual outer reply.",
+    "XY transport keeps opaque provider payloads, exact occupied sets and legal replies.",
+    "The equal-preview counter retains arbitrary finite child policies; actual O wins and exact full-board draws are classified separately.",
+    "Bounded literal aliases, caches and address-space state restore on normal and exceptional exit.",
+    "The geometry report is conditional; it cannot satisfy the complete actual-controller receipt."
+  ],
+  "format": "LAST4-CANONICAL-RELOCATION-READONLY-AUDIT-V1",
+  "observed_api_signatures": {
+    "early104": {
+      "Family": "(ghost)",
+      "Family.start": "(self, x6)",
+      "Family.step": "(self, policy, xp)",
+      "completed_receipt": "(ghost, root=None)",
+      "proof_inputs": "(root=None)"
+    },
+    "fibers": {
+      "Family": "(frame, root=None)",
+      "Family.start": "(self, x7)",
+      "Family.step": "(self, policy, xp)",
+      "completed_receipt": "(frame, root=None)",
+      "proof_inputs": "(frame, root=None)"
+    },
+    "literals": {
+      "Family": "()",
+      "Family.start": "(self, name)",
+      "Family.step": "(self, policy, xp)",
+      "completed_receipt": "()",
+      "proof_inputs": "()"
+    },
+    "primary": {
+      "Family": "(ghost)",
+      "Family.start": "(self, raw)",
+      "Family.step": "(self, policy, xp)",
+      "completed_receipt": "(ghost)",
+      "proof_inputs": "(ghost)"
+    }
+  },
+  "passed": true,
+  "proof_inputs": {
+    "exploration/recovered_second0/audit_last4.py": {
+      "bytes": 4485,
+      "sha256": "426ba8c25c9176830cd8bc8079df0673348f6d475f862c38752f000f43122189"
+    },
+    "ordinary-5x5x5/last4_controller/README.md": {
+      "bytes": 2444,
+      "sha256": "66a493727297830e69434d30d145cfc6985ef920a2447aab3845266db1972a6d"
+    },
+    "ordinary-5x5x5/last4_controller/__init__.py": {
+      "bytes": 81,
+      "sha256": "201f4405c897a5bda83f2f972fd8a860b1f0106fe1181d2f13cdc44d24776df5"
+    },
+    "ordinary-5x5x5/last4_controller/controller.py": {
+      "bytes": 18245,
+      "sha256": "04980bfd35acb5bc15cbdb71cc6e26dcba46ef0e4c3d27b968f0d98b91b07238"
+    },
+    "ordinary-5x5x5/last4_controller/controller_endpoint_premise.json": {
+      "bytes": 8557,
+      "sha256": "84d2c375bddea8eb3f6513d391fe3242c05a50110a5d2eb40ef2133c5c6abf7c"
+    },
+    "ordinary-5x5x5/last4_controller/controller_geometry.py": {
+      "bytes": 8887,
+      "sha256": "44c4736184f0455d48c8cadf17cb70cd56eac019ef48c132a521cadf06b457f8"
+    },
+    "ordinary-5x5x5/last4_controller/controller_verify.py": {
+      "bytes": 14275,
+      "sha256": "e971bf5ae310c785f1cde29ce3c8ebdea7f653786496efcdbbb360f0fec01305"
+    },
+    "ordinary-5x5x5/last4_controller/counter.py": {
+      "bytes": 7835,
+      "sha256": "bffa97480ca16c4eb1798ce14dd93b1e310c0119d69b77b07cbcc1e3e1ab1ed1"
+    },
+    "ordinary-5x5x5/last4_controller/fiber_domains.py": {
+      "bytes": 5701,
+      "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba"
+    },
+    "ordinary-5x5x5/last4_controller/fiber_runtime.py": {
+      "bytes": 3903,
+      "sha256": "19332749288a1aefdc2974435656463cded8450ee670bc821a680098a200eb50"
+    },
+    "ordinary-5x5x5/last4_controller/geometry.py": {
+      "bytes": 8195,
+      "sha256": "f2220a27d61d63ef0716418b75c59121b5011c324d8bc6bfbd23793b205b8809"
+    },
+    "ordinary-5x5x5/last4_early104/source.py": {
+      "bytes": 11993,
+      "sha256": "26c7fb08ff8c74c8939f8e03b6716909860511be4166b595f65c9920780ca498"
+    },
+    "ordinary-5x5x5/last4_fibers/fiber_source.py": {
+      "bytes": 11019,
+      "sha256": "672a8604b4094dc5a21157acd517b473d99f281f6799801a5cb2ffd1573491d0"
+    },
+    "ordinary-5x5x5/last4_literals/source.py": {
+      "bytes": 7432,
+      "sha256": "4e1fcb7900888cbfb89d9b37f01df1e7b2eabf18afde6f1a5330e6dd34430d83"
+    },
+    "ordinary-5x5x5/last4_sources/source.py": {
+      "bytes": 9984,
+      "sha256": "1359c624325149d4c092b0804d3dbec021396f8ac70b518c0a98ef757fd34eb9"
+    }
+  },
+  "source_archive_replayed": false
+}

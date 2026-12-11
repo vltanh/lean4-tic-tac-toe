@@ -1,0 +1,7 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "reviewer": "winning_attack",
+  "target": "exploration/recovered_early104_h8/repair_main_neighbors.py",
+  "review": "Read-only admission and resume boundary review passed. Exact checked V3 journal prefix and pins establish restored originals; no coverage tokens imported. New swaps pass a proposal-only local filter then a fresh actual public certificate before protected journal fsync and coverage commit. Baseline writer must remain stopped because its journal is pinned."
+}

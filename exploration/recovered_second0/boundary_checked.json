@@ -1,0 +1,38 @@
+{
+  "complete_second_positions": false,
+  "constructors": {
+    "public": {
+      "reason": "The completed second-position composition receipt is missing.",
+      "rejected": true
+    },
+    "source_bound": {
+      "reason": "Missing canonical third provider: broad_counter_openings.strategy",
+      "rejected": true
+    }
+  },
+  "format": "SECOND0-FAIL-CLOSED-BOUNDARY-V1",
+  "proof_inputs": {
+    "exploration/recovered_second0/README.md": {
+      "bytes": 3093,
+      "sha256": "f8b5d4a3f7426147351cf41f4196f3c0565a8aca1f99d780e30259553b7649cd"
+    },
+    "exploration/recovered_second0/__init__.py": {
+      "bytes": 87,
+      "sha256": "250cfd227c5fac06c1e62e08dc13b5bc9383fe4c19bee3da70c818391d2c4d4a"
+    },
+    "exploration/recovered_second0/domains.py": {
+      "bytes": 5893,
+      "sha256": "7e708163c470146651543a1b5489bffac55778e5e5d73c90feca83ee8ef0fa47"
+    },
+    "exploration/recovered_second0/strategy.py": {
+      "bytes": 9033,
+      "sha256": "0377e3084bb78f255df69c8f73ab424bf71af5af4207f7250f3fc9f3dd9e67d0"
+    },
+    "exploration/recovered_second0/verify.py": {
+      "bytes": 12144,
+      "sha256": "ad09dc49fd928612bc22972c85a0611eadedce640a471b68fa1d7495d77e2fcd"
+    }
+  },
+  "source_Family_constructed": false,
+  "source_archive_replayed": false
+}
