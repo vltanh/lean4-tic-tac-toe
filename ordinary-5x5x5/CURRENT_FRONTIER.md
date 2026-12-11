@@ -3,8 +3,8 @@
 **The ordinary 5×5×5 game from the empty board remains unsolved.** No entire
 first-move class has been closed. The certificates below prove their stated
 continuations; later-position counts are not a percentage of the full game.
-The exact completed inventory is now **45,827 fourth positions and 409
-third positions**. The completed `{0,1,4}` route also closes X2=0 and
+The exact completed inventory is now **52,749 fourth positions and 544
+third positions**, including 425 thirds with fixed O3=91. The completed `{0,1,4}` route also closes X2=0 and
 X2=4 after X1=1 and O1=62. Together with five earlier choices, seven
 second-X choices are now complete in that fixed first-move frame;
 the other 116 remain outside the completed second-position inventory.
@@ -16,6 +16,8 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Complete owned124 opening lifts | The [opening controller](owned124_openings/README.md) combines the 266,916 free-124 fifths and all 6,903 owned-124 fifths. It binds 273,819 canonical starts, 902,304 transported fourth/fifth histories, 226,980 histories through earlier fourth sources, and 16,065 new third/fourth histories. Exact line-preserving symmetry closure adds **6,922 fourths and 135 thirds**, producing **52,749 fourths and 544 thirds**, with 425 fixed-O3=91 thirds. It preserves every earlier policy and adds no complete second or first-move class. |
+| All 6,903 fifths containing `{1,120,124}`, against O4=`{0,33,62,91}` | The [owned124 controller](owned124_controller/README.md) binds all physical starts, 751,755 canonical fifth/sixth histories, 259,977 distinct sixth boards and 41,471 forced continuations. The [primary sources](owned124_sources/README.md) supply two pure families of 233,764 positions each; [early104](owned124_early104/README.md) supplies 246,902 nonwinning arrivals, including 55 complete finite books. The publication replay freshly checks 42,458 distinct actual or virtual pure certificates and matches the research semantics exactly. The source books and generic Lean counter theorem are explicit premises; the concrete archives are external certificate proofs. |
 | Two second positions after X1=1, O1=62 | The [completed second-position adapter](second0_openings/README.md) defends X2=0 with O2=33 and X2=4 with O2=93. It binds all 242 third entries and 28,798 fourth interfaces, preserves source states under the exact line-preserving symmetry, and checks ordinary terminal handling. The [exact census](second0_openings/inventory.py) adds the formerly absent `{0,1,4}` third to give **45,827 fourths and 409 thirds**, retaining the 289 fixed-O3=91 thirds. These two continuations join the five earlier second-X choices; no entire first-move class is closed. |
 | Third position `X3={0,1,4}`, against O2=`{33,62}` | The [complete last4 controller](last4_controller/README.md) plays O3=3. Its fresh gate binds all 119 physical fourth replies, 13,923 ordered fourth/fifth histories, 6,902 canonical fifth states and 6,892 distinct two-endpoint counter roots. All 26,910 waiting X6 bindings, 452 waiting X7 bindings and required source interfaces are checked. Earlier complete sources are explicit premises; future counter play follows the generic Lean LocalBook theorem. Eleven complete ordinary-play fixtures exercise the implementation. No uniform early-handoff bound or new concrete Lean archive theorem is claimed. |
 | Both last4 early104 main and interception families | The [main sources](last4_early104_main/README.md) complete 468,268 H8 positions: 467,987 direct defenses and 281 complete H9 books with 30,629 fresh leaves. The [guards](last4_early104_guards/README.md) cover both 6,216-root pair families and separate owned91 entries, reaching permanent pure defense by O10 for ghost63 and O13 for ghost123. Each [dispatcher](last4_early104/README.md) checks 114 H6 roots, 12,882 ordered H6/H7 bindings and all 714,951 H7/H8 bindings. Full gates replay the concrete certificates, finite child books and actual source interfaces; these external source proofs now feed the completed last4 composition. |
@@ -249,12 +251,12 @@ X2=4/O2=93 after X1=1, O1=62. The seven known complete second-X
 choices are `{0,4,37,57,67,87,121}`. The other 116 legal second choices
 and all full first-move classes still need completed strategies.
 
-The next source target is the complementary family of **6,903 fifth
-positions containing `{1,120,124}` against O4=`{0,33,62,91}`**.
-Some entries already reuse completed sources, but the entire family is
-not complete. Its source candidates and conditional reductions do not
-increase the completed opening census. This O4 frame differs from the
-completed initially-owned-124 family with O4=`{4,33,62,91}` above.
+The complementary family of **6,903 fifth positions containing
+`{1,120,124}` against O4=`{0,33,62,91}`** is now complete. Its completed
+opening lifts raise the exact union to 52,749 fourths and 544 thirds.
+This O4 frame differs from the earlier initially-owned-124 family with
+O4=`{4,33,62,91}`. The separate third `X3={1,91,120}`, before O3 against
+O2=`{33,62}`, remains an obstruction to completing the second-X=120 route.
 
 The earlier [cumulative source selector](strategy_extensions/uniform_endpoint_prefix_reuse.md)
 certifies 41,821 of the 273,819 main fifth-move roots. Its exact complement
@@ -270,7 +272,7 @@ After retaining the older alternate O3 policies, the
 **468** unresolved nearest third positions: 452 lack a completed child
 at X4=4 and 16 at X4=120 in that fixed frame.
 These are historical limitations of those selected opening policies, not
-the current 409-third union. Earlier side
+the current 544-third union. Earlier side
 branches remain, and no entire first-move class is closed.
 
 A separate move-order adoption supplies 32 further complete delayed

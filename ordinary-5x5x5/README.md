@@ -13,6 +13,27 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The completed [owned124 opening lifts](owned124_openings/README.md) add
+**6,922 fourth positions and 135 third positions**, giving an exact union
+of **52,749 fourths and 544 thirds**. The replay binds all 273,819 canonical
+fifth starts, 902,304 transported fourth/fifth histories, 226,980 histories
+through earlier fourth sources, and 16,065 new third/fourth histories.
+All 24 stabilizers of O3=`{33,62,91}` are checked against the 109 winning
+lines. The fixed-O3=91 subfamily now has 425 thirds. These additions leave
+the seven complete second-X choices unchanged; the third `{1,91,120}`
+is still needed for the second-X=120 route.
+
+The [owned124 controller](owned124_controller/README.md) now defends all
+**6,903 fifth positions** containing `{1,120,124}`, before O5 against
+O4=`{0,33,62,91}`. Its independent publication replay checks every starting
+position, all 751,755 canonical fifth/sixth histories and 259,977 distinct
+sixth boards, including every required forced continuation. It combines
+two new [primary source families](owned124_sources/README.md), the complete
+[early104 source](owned124_early104/README.md), finite selected104 books,
+and exact adapters for 145 earlier fifths. These are external Python/C++
+certificate proofs using the generic Lean counter theorem; no uniform
+early permanent-handoff bound is claimed.
+
 The [complete last4 controller](last4_controller/README.md) now defends
 `X3={0,1,4}` against `O2={33,62}`, by playing O3=3. Its fresh composition
 gate binds all 119 fourth replies, 13,923 fourth/fifth histories, and
@@ -21,7 +42,7 @@ Together with the earlier 120-third route, the
 [second-position adapter](second0_openings/README.md) completes two
 continuations after X1=1 and O1=62: X2=0 with O2=33, and X2=4 with O2=93.
 All 242 third entries and 28,798 immediate fourth interfaces are checked.
-The exact completed inventory is **45,827 fourths and 409 thirds**, with
+That earlier completed inventory contained **45,827 fourths and 409 thirds**, with
 seven known second-X choices in this fixed first-move frame. No entire
 first-move class or empty-board result follows.
 
@@ -190,7 +211,7 @@ now covers **all 266,916 fifth roots** containing `{1,120}`, against
 O4=`{0,33,62,91}`, with 124 free. The 24 forced fifth replies use exact
 source exchanges and four new small corner guards; all continuations
 reach an O win or permanent defense by O10. The 6,903 roots already owning
-124 remain outside this theorem. Its default gate freshly replays all
+124 use the separate completed owned124 controller above. Its default gate freshly replays all
 335 new original certificates and every new ordinary boundary.
 
 The underlying [generalized normal controller](strategy_extensions/general_normal_prefix.md)
@@ -750,11 +771,23 @@ Even after any two complete rounds have been prescribed, some legal continuation
 
 ## Verification
 
+The [owned124 composition workflow](../.github/workflows/owned124_composition.yml)
+freshly replays both primary sources, the early104 family, selected finite
+books, earlier-entry adapters, ordinary providers, the full fifth controller,
+and the opening lifts. Each job byte-compares its deterministic receipt.
+The full current opening gate, including the exact union census, runs from
+the repository root:
+
+```sh
+python3 -B -u ordinary-5x5x5/owned124_openings/verify.py --report /tmp/owned124-openings.json
+diff -u ordinary-5x5x5/owned124_openings/verified.json /tmp/owned124-openings.json
+```
+
 The [last4 composition workflow](../.github/workflows/last4_composition.yml)
 freshly replays both main sources, both complete interception guards, both
 dispatchers, the ordinary controller, and the second-position adapter.
-It regenerates and byte-compares their deterministic receipts. The final
-opening-set census has its own command:
+It regenerates and byte-compares their deterministic receipts. Its earlier
+opening-set subunion has its own command:
 
 ```sh
 python3 -B ordinary-5x5x5/second0_openings/inventory.py
