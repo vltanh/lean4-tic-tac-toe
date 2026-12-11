@@ -1,0 +1,33 @@
+name: Five-cube general counter lemma
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_counter_lemma.yml
+      - ordinary-5x5x5/FiveCube/CounterDefenseGeneral.lean
+      - ordinary-5x5x5/scripts/AuditCounterGeneral.lean
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LEAN_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: ordinary-5x5x5
+          auto-config: "false"
+          build: "true"
+          build-args: FiveCube.CounterDefenseGeneral
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+      - name: Audit all new and shared counter declarations
+        working-directory: ordinary-5x5x5
+        run: lake env lean scripts/AuditCounterGeneral.lean

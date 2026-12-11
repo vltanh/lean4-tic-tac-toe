@@ -1,0 +1,50 @@
+name: Five-cube take31 pilot
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_take31.yml
+      - exploration/recovered_broad/take31/domains.py
+      - exploration/recovered_broad/take31/remote.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Generate the exact census and finite task
+        run: |
+          python3 -B exploration/recovered_broad/take31/remote.py census
+          python3 -B exploration/recovered_broad/take31/remote.py task --output exploration/recovered_broad/take31/task001.json --count 16 --kind quiet
+      - name: Bounded native smoke run
+        run: python3 -B -u exploration/recovered_broad/take31/remote.py run exploration/recovered_broad/take31/task001.json --destination exploration/recovered_broad/take31/pilot001 --seconds 20 --queries 2 --query-seconds 2 --seed-trials 8 --max-replies 2
+      - name: Print recoverable candidate checkpoint
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path("exploration/recovered_broad/take31")
+          files={}
+          for path in sorted(root.rglob("*.json"))+sorted(root.rglob("*.jsonl")):
+              files[str(path.relative_to(root))]=base64.b64encode(path.read_bytes()).decode()
+          raw=(json.dumps({"candidate_only":True,"files":files},sort_keys=True,separators=(",",":"))+"\n").encode()
+          print("TAKE31_CHECKPOINT_GZIP_B64 "+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: take31-pilot-${{ github.run_id }}
+          path: |
+            exploration/recovered_broad/take31/task001.json
+            exploration/recovered_broad/take31/pilot001/
+          if-no-files-found: warn
+          retention-days: 30
