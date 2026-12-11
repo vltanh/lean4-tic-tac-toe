@@ -17,8 +17,13 @@ The [broad defensive source package](broad_counter_sources/README.md) now suppli
 complete primary41, primary83 and owns31 defenses, including both forced owns31
 subfamilies. Its final-path gates freshly replay the local games, actual crossing
 matchings and required response callbacks. These later-position results leave
-the opening inventory at **45,827 fourths and 303 thirds**. The broad opening
-composition still requires complete take31 and small-interception sources.
+the opening inventory at **45,827 fourths and 303 thirds**.
+
+The [small-interception source](broad_counter_sources/small7877/README.md)
+now completes all 7,877 required X7 positions by O8. Its gate freshly checks
+54,386 assigned certificates, all 47,147 distinct follow-up boards, and
+70,818 actual response bindings. The broad opening composition still
+requires the complete take31 source and the remaining controller checks.
 
 The [general counter theorem](FiveCube/CounterDefenseGeneral.lean) compiles in
 Lean and passes its axiom audit. Two finite `LocalBook` defenses now suffice for

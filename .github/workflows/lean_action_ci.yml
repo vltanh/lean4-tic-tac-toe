@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        source: [ghost41, ghost83, owns31]
+        source: [ghost41, ghost83, owns31, small7877]
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -34,6 +34,9 @@ jobs:
       - name: Replay owns31 and both forced families
         if: matrix.source == 'owns31'
         run: python3 -B -u ordinary-5x5x5/broad_counter_sources/owns31/verify.py
+      - name: Replay all small-interception source positions and books
+        if: matrix.source == 'small7877'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/small7877/verify_combined.py --root ordinary-5x5x5/broad_counter_sources/small7877/complete
       - name: Compare deterministic proof receipts
         run: git diff --exit-code -- ordinary-5x5x5/broad_counter_sources
   marker114:
