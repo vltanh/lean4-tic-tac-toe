@@ -71,8 +71,8 @@ theorem two_endpoint_nonloss_of_books :
       ¬XWins fuel true x o := by
   classical
   intro fuel
-  induction fuel using Nat.strong_induction_on with
-  | h fuel ih =>
+  induction fuel using Nat.strongRecOn with
+  | ind fuel ih =>
     intro x o a b different freeA freeB counter left right
     have safe : ¬HasLine x := by
       intro win
