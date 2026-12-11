@@ -1,0 +1,84 @@
+{
+  "format": "OWN100-63-SHARED-H10-RELEASE-V1",
+  "complete_listed_source": true,
+  "complete_pair_source": false,
+  "complete_early104_source": false,
+  "actual_x": [
+    0,
+    1,
+    4,
+    26,
+    28,
+    52,
+    63,
+    100,
+    104
+  ],
+  "actual_o": [
+    3,
+    20,
+    33,
+    62,
+    76,
+    78,
+    91,
+    93,
+    123
+  ],
+  "entries": [
+    {
+      "parent_index": 1056,
+      "xp9": 28,
+      "reply9": 76
+    },
+    {
+      "parent_index": 1058,
+      "xp9": 26,
+      "reply9": 78
+    }
+  ],
+  "fresh_actual_pure_leaves": 107,
+  "maximum_round": 10,
+  "remaining_after_O9": 1,
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/book.json": {
+      "bytes": 6507,
+      "sha256": "b2c303c06ce42e2c4187d83cdd42624d638a0a054167fa2cec10cd23074c76dc",
+      "blob": "d3276f7e6515faa14ef5db3786a9a7557148faa9"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/verified.json": {
+      "bytes": 2627,
+      "sha256": "8dfc85f5c23caf718dada53e911f88304ae09c95479dc8577e86eed106908592",
+      "blob": "3ca0a1e92e2f8cf4a19a811df8c484ea78310423"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/performance.json": {
+      "bytes": 51,
+      "sha256": "478b555f476a5f4d797292bc984c260b7e3f38dc2d523e31172da84369afa94d",
+      "blob": "007e8cb660c94c625e0e6ac055178f36cce7eba4"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/README.md": {
+      "bytes": 1886,
+      "sha256": "c978ca1e2e1f06409bcf442ace2ed64b74d5fcbf14867b1241fdaa3e8f8f75f8",
+      "blob": "c1f526bfec926069e4b0a2babd1a7731fc3d7e6b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/provenance.json": {
+      "bytes": 3441,
+      "sha256": "2919214e95a12462c3b822b3137ea06f1d66c7435f843aa06c7d207919a3f4e6",
+      "blob": "f4a635efbc9b1db23ef455086a453ea5e7da4c08"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/shared_h10_complete001/capacity.json": {
+      "bytes": 1714,
+      "sha256": "bfa5b7a40b332e32c5c3185465cee60fb783b7f7b732114841279f191f8f4edc",
+      "blob": "96aabcecc8eba0c7f1286a959b7e9112ba1ce5ab"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/verify_shared_h10.py": {
+      "bytes": 5929,
+      "sha256": "9b6ca274391e021016e178bb00c5487398d72961dc396f3f69240ac4063c0cd6",
+      "blob": "22e7ed56280ba3138612e630da932f20b54dc78a"
+    }
+  },
+  "exact_blob_readbacks": 7,
+  "total_bytes": 22155,
+  "native_discovery_is_not_a_proof_premise": true,
+  "refs_modified": false
+}

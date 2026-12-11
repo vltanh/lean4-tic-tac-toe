@@ -1,0 +1,58 @@
+{
+  "format": "OWN100-63-TWO-QUIET-H9-RELEASE-V1",
+  "complete_listed_sources": true,
+  "complete_pair_source": false,
+  "complete_early104_source": false,
+  "parent_indices": [
+    1531,
+    6207
+  ],
+  "chosen_O8": {
+    "1531": 124,
+    "6207": 52
+  },
+  "children_per_parent": 109,
+  "fresh_pure_terminal_checks": 218,
+  "remaining_after_O8": 1,
+  "maximum_round": 9,
+  "performance": {
+    "seconds": 4.152124993999678,
+    "peak_rss_kib": 28156
+  },
+  "immutable_files": 6,
+  "total_bytes": 26318,
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/verify.py": {
+      "blob": "c68b57aa0c0b148d102980ee5ec48f9325784279",
+      "bytes": 6730,
+      "sha256": "24706c4ebf441ea7bf28c473a68d74c11e8ec75ff013220c3c33041c57d7bfe1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/complete001/catalog.json": {
+      "blob": "19bf666254382bfa517b620afd97652f2832be5a",
+      "bytes": 13074,
+      "sha256": "56481a1a031856cf5506805d0e376e57bf15833a5ad35b8f2662f285220d55a1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/complete001/verified.json": {
+      "blob": "37197dab210621022ea4e89a7901ff77ea46bf7b",
+      "bytes": 2532,
+      "sha256": "ae1911fe485632789ad0a774a7a78abba6fe27ff2984a12ee3dd31275420e28a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/complete001/README.md": {
+      "blob": "7ff6a4960b8cd999e763d9f64a65a9ce91787db5",
+      "bytes": 1968,
+      "sha256": "474b1fbc1842d2706ac791b6d9362464368818880c1f3244a7bff2789c937c4e"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/complete001/performance.json": {
+      "blob": "c83e1fbe6f40ad2cc69cc561698e0672254c9b72",
+      "bytes": 176,
+      "sha256": "da1cab6d778daaf81f9afe10df598ac2cb7dcbf48795003b2fae9c43877350cb"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_own10063/package_v3_readonly.json": {
+      "blob": "02bd4c3021117be2e20e9fc79282ef83229d586c",
+      "bytes": 1838,
+      "sha256": "2d80a596c91ee74c495b20b44c02f25d286c977faa91d7e7c016d6da462b367d"
+    }
+  },
+  "exact_blob_readback": true,
+  "integration": "Register exactly the two quiet late indices in package_v3, copy catalog.entries as standard {reply,node} payloads, and replay the complete pair/interface gate. No peer/public source data or Git refs were modified."
+}

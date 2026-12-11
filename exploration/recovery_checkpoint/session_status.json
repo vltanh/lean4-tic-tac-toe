@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Both primary sources complete and public; early104 continuation discovery",
+  "stage": "Both primary sources public with fifteen green CI jobs; first early104 main source normalized and replaying; remaining guards in progress",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
   "inventory": {
@@ -19,17 +19,17 @@
     "full_play_calls": 566,
     "receipt_sha256": "62bb5be27a511b2023a6c82df25edc3278be5a288bc5d56430ba9f25acb060a0",
     "public_path": "ordinary-5x5x5/last4_literals",
-    "ci_run_id": 48802964904,
+    "ci_run_id": 48820964327,
     "ci_conclusion": "success"
   },
   "foundation": {
-    "head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
-    "run_id": 48802969707,
+    "head": "2eadc089474a629b44da7eb092822472826a3c1b",
+    "run_id": 48820964420,
     "all_eight_jobs_passed": true,
     "lean_build_passed": true,
     "broad_guard_peak_rss_kib": 198964,
     "broad_opening_peak_rss_kib": 172136,
-    "all_thirteen_public_jobs_passed": true
+    "all_fifteen_public_jobs_passed": true
   },
   "primary_quiet": {
     "41": {
@@ -85,7 +85,7 @@
     "full_board_fixtures": 12,
     "maximum_source_handoff_round": 9,
     "complete_earlier_opening": false,
-    "ci_run_id": 48802970693,
+    "ci_run_id": 48820964035,
     "ci_conclusion": "success"
   },
   "early104": {
@@ -258,7 +258,17 @@
       "clean_checkout_fix_checked": true,
       "run_id": 48826283304,
       "head": "d3e6872faa538d136c8ff7c6d09b0335a2b62567",
-      "status": "in_progress"
+      "status": "completed",
+      "conclusion": "success",
+      "all_four_jobs_passed": true,
+      "covered63": [
+        233946,
+        233962
+      ],
+      "covered123": [
+        233862,
+        233902
+      ]
     },
     "owned91_123": {
       "complete_111_reply_mixed_book": true,
@@ -285,6 +295,67 @@
       },
       "candidate_only": true,
       "complete_source": false
+    },
+    "lastmile_snapshots": {
+      "candidate_only": true,
+      "63": {
+        "covered": 234023,
+        "remaining": 111,
+        "quiet_remaining": 24,
+        "forced_remaining": 87,
+        "originals": 10111
+      },
+      "123": {
+        "covered": 233981,
+        "remaining": 153,
+        "quiet_remaining": 60,
+        "forced_remaining": 93,
+        "originals": 11415
+      }
+    },
+    "forced_H9_tail": {
+      "path": "exploration/recovered_early104_h8/h9_tail/exports/complete001/catalog.json",
+      "sha256": "bd6a08ea1ff0ce5900dd4a82694f3fb08282f79ac083900f144edfb815c681cb",
+      "new_cold_books": 185,
+      "new_pure_H9_leaves": 20165,
+      "forced_cases_covered_per_frame": 712,
+      "new_books63": 87,
+      "new_books123": 98,
+      "original_reserve_books": 4,
+      "whole_main_source_complete": false
+    },
+    "main63_normalized": {
+      "required": 234134,
+      "direct": 234017,
+      "finite_books": 117,
+      "pure_H9_leaves": 12753,
+      "originals": 10106,
+      "full_gate": "running",
+      "complete_source": false
+    },
+    "quiet_H9": {
+      "pilot_cold_books": 8,
+      "final63_cold_books": 24,
+      "final123_root_cold_books": 58,
+      "final123_peer_cold_books": 20,
+      "combined123_targets_covered": 59,
+      "combined123_targets_required": 60,
+      "remaining_root_index": 90008
+    },
+    "guard63": {
+      "v4_final_path_full_gate_passed": true,
+      "receipt_sha256": "f2ea4c9b9bdb72a1fbd0b13f3b208a581e52b565d4d39f4793df11e371ed170f",
+      "pair_calls": 22411,
+      "wrapper_calls": 28736,
+      "pair_roots": 6216,
+      "direct_H8": 6202,
+      "finite_H8_books": 14,
+      "pure_H9_leaves": 1524,
+      "shared_H10_occurrences": 2,
+      "pure_H10_leaves_counting_occurrences": 214,
+      "maximum_round": 10,
+      "publication_held_for_generic_v5_review": true,
+      "v5_replay_pending": true
     }
   },
   "forced112": {
@@ -326,5 +397,16 @@
     "missing_marker114_dependency_restored_exactly_from_public": true,
     "broad_opening_completed_receipt_loaded": true,
     "last4_complete_provider_still_required": true
+  },
+  "recovery_progress004": {
+    "archive": "exploration/recovery_checkpoint/progress004/sources.tar.gz",
+    "bytes": 1309860,
+    "sha256": "2e5bac5ad6b147876494041d37550eaa420df2f05d71fb6c6611fc9397a40a56",
+    "git_blob": "54ed88ecd7012214d3604a30b1ede054374baea7",
+    "files": 112,
+    "uncompressed_bytes": 6873566,
+    "historical_guard63_v4_included": true,
+    "main63_receipt_not_yet_included": true,
+    "active_quiet123_candidates_excluded": true
   }
 }
