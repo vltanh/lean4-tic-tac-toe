@@ -1,0 +1,49 @@
+name: Five-cube recovery verification
+
+on:
+  push:
+    branches:
+      - research/five-cube-recovery-checkpoint
+    paths:
+      - .github/workflows/five_cube_recovery.yml
+      - exploration/recovery_checkpoint/restore_remote.py
+      - exploration/recovery_checkpoint/run_remote_gate.py
+      - exploration/recovered_broad/__init__.py
+      - exploration/recovered_broad/ghost41/__init__.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: five-cube-recovery-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Fresh ${{ matrix.source }} replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        source: [ghost41, ghost83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore and audit all 270 checkpoint files
+        run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Fresh local games, actual matchings, and all response bindings
+        run: python3 -B -u exploration/recovery_checkpoint/run_remote_gate.py ${{ matrix.source }}
+      - name: Preserve receipts and logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: recovery-${{ matrix.source }}-${{ github.run_id }}
+          path: exploration/recovery_checkpoint/remote_results/
+          if-no-files-found: warn
+          retention-days: 30
