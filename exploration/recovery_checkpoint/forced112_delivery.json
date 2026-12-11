@@ -1,0 +1,109 @@
+{
+  "format": "LAST4-FORCED112-RECOVERY-BUNDLE-V1",
+  "destination": "exploration/recovered_last4_forced",
+  "candidate_only": true,
+  "complete_source": false,
+  "complete_earlier_opening": false,
+  "geometry_executed_in_independent_javascript": true,
+  "python_cpp_executed": false,
+  "required_next_gate": "Python syntax, exact geometry fixture agreement, and native operational smoke before large discovery. Complete export requires all112 books; final independent verifier checks12432 actual leaves.",
+  "obligation": {
+    "ghosts": [
+      41,
+      83
+    ],
+    "forced_parents_per_frame": 56,
+    "children_per_parent": 111,
+    "total_parents": 112,
+    "total_H8": 12432,
+    "O7_groups": 95,
+    "all_H8_quiet": true,
+    "maximum_source_round_if_complete": 8
+  },
+  "normalized_export_format": "LAST4-FORCED-H8-BOOKS-V1",
+  "staged_kernel_provenance": {
+    "early104_bundle": "e7de6366ac0ee86437d83edf96572d6c57a75392",
+    "coverage_cpp_unchanged": true,
+    "marking_py_unchanged": true
+  },
+  "dependencies": {
+    "engine_paths": [
+      "exploration/recovered_last4_quiet/hall_engine/engine.py",
+      "exploration/recovered_last4_quiet/hall_engine/native_finder.cpp"
+    ],
+    "public_checker": "ordinary-5x5x5/early81_guard/proof.py and SHARED dependencies",
+    "rich_mask_blob": "bffdc34d0936ed02dfda4872e9a9487b14be0415",
+    "rich_mask_sha256": "3517583ce4a7be780e8e1ef32ef9abf0efe3cdac25ae671970fe59a9fa96ed48"
+  },
+  "commands": {
+    "syntax": "python -m py_compile exploration/recovered_last4_forced/domains.py exploration/recovered_last4_forced/common.py exploration/recovered_last4_forced/marking.py exploration/recovered_last4_forced/worker.py exploration/recovered_last4_forced/export.py exploration/recovered_last4_forced/verify.py",
+    "geometry": "python exploration/recovered_last4_forced/domains.py",
+    "compile": "cd exploration/recovered_last4_forced && python -c \"import common,marking; common.engine.build(); marking.build()\"",
+    "smoke": "python exploration/recovered_last4_forced/worker.py --ghost 41 --indices 243 --output exploration/recovered_last4_forced/smoke --masks exploration/recovered_last4_forced/inputs/rich_masks.json --originals exploration/recovered_last4_forced/recovered_tail_rows.json --snapshot smoke001 --seconds 20 --queries 2 --per-parent-queries 2 --log-positives",
+    "example_bounded_pass": "python exploration/recovered_last4_forced/worker.py --ghost 41 --modulus 4 --residue 0 --output exploration/recovered_last4_forced/work --masks exploration/recovered_last4_forced/inputs/rich_masks.json --originals exploration/recovered_last4_forced/recovered_tail_rows.json --snapshot pass001 --seconds 170 --queries 200 --log-positives",
+    "export": "python exploration/recovered_last4_forced/export.py --work exploration/recovered_last4_forced/work --output exploration/recovered_last4_forced/complete001",
+    "fresh_gate": "python exploration/recovered_last4_forced/verify.py --source exploration/recovered_last4_forced/complete001/source.json --report exploration/recovered_last4_forced/complete001/verified.json"
+  },
+  "files": {
+    "__init__.py": {
+      "blob": "2e3203858a572be120232aa2033d86ef4d8528de",
+      "bytes": 83,
+      "sha256": "7dced1c352dc4d080e21ba1fd6c9e7f4f77b6200d29d1316b38041c716369cdb"
+    },
+    "domains.py": {
+      "blob": "eb2d97336dde944deafdbf09a33fec05678ba505",
+      "bytes": 6860,
+      "sha256": "db5f45f9709a446f59c9a45fc8e2b3b3412eda535e5be22d873cf48b5471ba21"
+    },
+    "common.py": {
+      "blob": "4646abb47a599d605bc722a115eb84e64da7f4b0",
+      "bytes": 745,
+      "sha256": "e59718bee4b3d372aeb53d1312e2905929169a045daf9d8fd34766721f9d2023"
+    },
+    "coverage.cpp": {
+      "blob": "c6c2efae673e4712bdeeeb7c76b34cbb11028387",
+      "bytes": 6576,
+      "sha256": "118eaec1e40a630ed4f2594b6fe96121335fabdffc4b3b72ab72e0d485a458b6"
+    },
+    "marking.py": {
+      "blob": "fae70cac876f1f8ecf5f5efe885823b441a8199c",
+      "bytes": 6139,
+      "sha256": "cb35116b55233d2da73dd5e8a3bfad63eab7a806f3f8a5ee6b18d1df0fc138a0"
+    },
+    "worker.py": {
+      "blob": "c419b991aae9cc8e5dc81540d086faf20505ac40",
+      "bytes": 27963,
+      "sha256": "33461ecae5a6f2e53a33a8d38c85f6115321f3d95540bfaf770973ef15884743"
+    },
+    "export.py": {
+      "blob": "3a769b5a1349216dbb5160de1d2cb5f799b165c5",
+      "bytes": 3750,
+      "sha256": "1ec1920b00181206ab90580d832cce67f625d9527ef993d6345db0e3d3e15efe"
+    },
+    "verify.py": {
+      "blob": "ad1c98250c180c7d7ea7cc9bc7298f80e28fc3d8",
+      "bytes": 4653,
+      "sha256": "22645d8481f0d1fd6907bfa71a4e7df8b62102c7fec6be44a0ab4861a7599cbd"
+    },
+    "geometry.cjs": {
+      "blob": "c225bbd3ddb3db2cfd112b49f53f8ff1bfab6b35",
+      "bytes": 3045,
+      "sha256": "9b2d0fdfc9f2c099f1566774e63279b1c456d01bd7a7f65143149db6c391c0f2"
+    },
+    "geometry.json": {
+      "blob": "3f31f35644bc92f9a1c6b9916996dd7299b2352e",
+      "bytes": 49619,
+      "sha256": "9260ec70d47829e50b7194559a8f7458749dc5381a8502b0eac6763aad0a7bbb"
+    },
+    "recovered_tail_rows.json": {
+      "blob": "f0787a4a5836b71a0a156a5722a3a20c57ba1860",
+      "bytes": 9662,
+      "sha256": "e6176bc7a68f17576aa54855745e86f7c3d44a1da73ac86c06ace2944bf3473c"
+    },
+    "README.md": {
+      "blob": "d05c5a151841ec8aea05e4a85d622644492f89f6",
+      "bytes": 6147,
+      "sha256": "fca71f6f5066334f23d9e0bdfc96d781a4d24b07f0d260db32bcbec1867e53cd"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+name: Last4 forced 112-book recovery
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_forced_recovery.yml'
+      - 'exploration/recovery_checkpoint/run_forced112_ci.py'
+      - 'exploration/recovered_last4_forced/worker.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  forced:
+    name: Recover forced ghost${{ matrix.ghost }} shard${{ matrix.residue }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ghost: [41, 83]
+        residue: [0, 1, 2, 3]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CI_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore exact native dependencies and quiet hints
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Compile, smoke and fill bounded forced shard
+        run: python3 -B -u exploration/recovery_checkpoint/run_forced112_ci.py --ghost ${{ matrix.ghost }} --residue ${{ matrix.residue }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-forced-candidates-${{ matrix.ghost }}-${{ matrix.residue }}
+          path: exploration/recovered_last4_forced/work/
+          if-no-files-found: error
+          retention-days: 30
+
+  aggregate:
+    name: Inspect all 112 books and replay if complete
+    needs: forced
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: last4-forced-candidates-*
+          path: exploration/recovered_last4_forced/work/
+          merge-multiple: true
+      - name: Export only a complete source and perform fresh public admission
+        run: python3 -B -u exploration/recovery_checkpoint/run_forced112_ci.py --aggregate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-forced-aggregate
+          path: |
+            exploration/recovered_last4_forced/aggregate_summary.json
+            exploration/recovered_last4_forced/complete_native001/
+          if-no-files-found: error
+          retention-days: 30

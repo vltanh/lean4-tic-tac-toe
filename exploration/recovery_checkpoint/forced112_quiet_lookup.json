@@ -1,0 +1,31 @@
+{
+  "format": "LAST4-FORCED-QUIET-LOOKUP-V1",
+  "frames": {
+    "41": {
+      "table": "exploration/recovered_last4_quiet/ghost41/snapshots/fill003/table.json",
+      "coverage": "exploration/recovered_last4_quiet/ghost41/snapshots/fill003/table.coverage",
+      "encoding": "little-u32",
+      "table_pin": {
+        "bytes": 45381,
+        "sha256": "a62b1d47addeb9b8b0f4587f82e804eaaed17d1923412412dbda44420915f5ce"
+      },
+      "coverage_pin": {
+        "bytes": 987620,
+        "sha256": "480648b27d10dd2a6c2f89578e3c48b5127c3bd2860c5d6441c3adc9e242f83b"
+      }
+    },
+    "83": {
+      "table": "exploration/recovered_last4_quiet/ghost83/snapshots/fill003/table.json",
+      "coverage": "exploration/recovered_last4_quiet/ghost83/snapshots/fill003/table.coverage",
+      "encoding": "little-u32",
+      "table_pin": {
+        "bytes": 23145,
+        "sha256": "c574980d278968b132d88d91723b708b6d59d06ed5db552470402f2de878d166"
+      },
+      "coverage_pin": {
+        "bytes": 987620,
+        "sha256": "60c93f4ade5170dc1d9bcd7a21193b51418c64480e0f62653d09cdc276b4ca34"
+      }
+    }
+  }
+}

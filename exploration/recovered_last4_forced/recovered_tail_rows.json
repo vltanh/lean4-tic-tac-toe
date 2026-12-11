@@ -1,0 +1,593 @@
+{
+  "format": "LAST4-FORCED-RECOVERED-FINAL-ORIGINALS-V1",
+  "scope": "Eight exact flat H8 originals recovered from prior completed final-gate transcript",
+  "complete_forced_family": false,
+  "original_complete_source_sha256": "533da2fd7cae5d575944e875073b768b94c25b3e9e66716a1b57a26864165e7c",
+  "original_complete_payload_available": false,
+  "public_python_replay_required": true,
+  "rows": [
+    {
+      "group": 83012,
+      "x": [
+        0,
+        1,
+        4,
+        6,
+        18,
+        24,
+        71,
+        83
+      ],
+      "before": [
+        3,
+        12,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        2,
+        [
+          11910592,
+          24157340,
+          29131585,
+          6189328,
+          949070
+        ]
+      ],
+      "o": [
+        3,
+        12,
+        20,
+        33,
+        41,
+        62,
+        91,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            11910592,
+            24157340,
+            29131585,
+            6189328,
+            949070
+          ]
+        ],
+        "matching": {
+          "matched": 46,
+          "required": 46,
+          "available": 50
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 29074,
+        "seconds": 0.049,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41030,
+      "index": 2,
+      "x": [
+        0,
+        1,
+        4,
+        6,
+        41,
+        60,
+        90,
+        120
+      ],
+      "before": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        2,
+        [
+          13870464,
+          7429748,
+          3933051,
+          26376208,
+          899798
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        91,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            13870464,
+            7429748,
+            3933051,
+            26376208,
+            899798
+          ]
+        ],
+        "matching": {
+          "matched": 50,
+          "required": 50,
+          "available": 52
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 37047,
+        "seconds": 0.067,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41030,
+      "index": 69,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        60,
+        79,
+        90,
+        120
+      ],
+      "before": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        2,
+        [
+          13872384,
+          20012214,
+          4031352,
+          14301200,
+          2978518
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        91,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            13872384,
+            20012214,
+            4031352,
+            14301200,
+            2978518
+          ]
+        ],
+        "matching": {
+          "matched": 50,
+          "required": 50,
+          "available": 52
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 39247,
+        "seconds": 0.059,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41030,
+      "index": 78,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        60,
+        89,
+        90,
+        120
+      ],
+      "before": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        2,
+        [
+          13872256,
+          17882358,
+          12157785,
+          30439440,
+          2978518
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        91,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            13872256,
+            17882358,
+            12157785,
+            30439440,
+            2978518
+          ]
+        ],
+        "matching": {
+          "matched": 50,
+          "required": 50,
+          "available": 52
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 41560,
+        "seconds": 0.066,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41030,
+      "index": 105,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        60,
+        90,
+        118,
+        120
+      ],
+      "before": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        2,
+        [
+          13872384,
+          20029108,
+          3933051,
+          7370904,
+          520798
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        30,
+        33,
+        62,
+        83,
+        91,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            13872384,
+            20029108,
+            3933051,
+            7370904,
+            520798
+          ]
+        ],
+        "matching": {
+          "matched": 50,
+          "required": 50,
+          "available": 51
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 32012,
+        "seconds": 0.056,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41025,
+      "index": 79,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        50,
+        75,
+        91,
+        100
+      ],
+      "before": [
+        3,
+        20,
+        25,
+        33,
+        62,
+        83,
+        104
+      ],
+      "reply": 43,
+      "certificate": [
+        2,
+        [
+          23665100,
+          26459386,
+          10322802,
+          23089296,
+          490318
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        25,
+        33,
+        43,
+        62,
+        83,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            23665100,
+            26459386,
+            10322802,
+            23089296,
+            490318
+          ]
+        ],
+        "matching": {
+          "matched": 46,
+          "required": 46,
+          "available": 49
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 348753,
+        "seconds": 0.589,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41034,
+      "index": 80,
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        64,
+        91,
+        94,
+        124
+      ],
+      "before": [
+        3,
+        20,
+        33,
+        34,
+        62,
+        83,
+        104
+      ],
+      "reply": 43,
+      "certificate": [
+        2,
+        [
+          12269024,
+          26475130,
+          20775763,
+          5265556,
+          4304790
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        33,
+        34,
+        43,
+        62,
+        83,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            12269024,
+            26475130,
+            20775763,
+            5265556,
+            4304790
+          ]
+        ],
+        "matching": {
+          "matched": 48,
+          "required": 48,
+          "available": 48
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 190471,
+        "seconds": 0.323,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    },
+    {
+      "group": 41052,
+      "index": 79,
+      "x": [
+        0,
+        1,
+        4,
+        28,
+        41,
+        76,
+        91,
+        100
+      ],
+      "before": [
+        3,
+        20,
+        33,
+        52,
+        62,
+        83,
+        104
+      ],
+      "reply": 43,
+      "certificate": [
+        2,
+        [
+          10960352,
+          31159414,
+          3769179,
+          20994688,
+          875470
+        ]
+      ],
+      "o": [
+        3,
+        20,
+        33,
+        43,
+        52,
+        62,
+        83,
+        104
+      ],
+      "fresh_js_check": {
+        "candidate": [
+          2,
+          [
+            10960352,
+            31159414,
+            3769179,
+            20994688,
+            875470
+          ]
+        ],
+        "matching": {
+          "matched": 44,
+          "required": 44,
+          "available": 48
+        },
+        "local": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "solver_calls": 198943,
+        "seconds": 0.276,
+        "status": "checked",
+        "passed": true,
+        "public_replay_still_required": true
+      }
+    }
+  ]
+}
