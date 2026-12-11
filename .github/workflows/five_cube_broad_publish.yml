@@ -1,0 +1,54 @@
+name: Five-cube broad sources publication replay
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths: [.github/workflows/five_cube_broad_publish.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    name: Replay ${{ matrix.source }} at final paths
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        source: [ghost41, ghost83, owns31]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay primary41
+        if: matrix.source == 'ghost41'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost41/extension/verify.py
+      - name: Replay primary83 core
+        if: matrix.source == 'ghost83'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify_core.py --report ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_verified.json
+      - name: Replay primary83 extension
+        if: matrix.source == 'ghost83'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify.py
+      - name: Replay owns31 and both forced families
+        if: matrix.source == 'owns31'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/owns31/verify.py
+      - name: Print exact fresh receipts
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path('ordinary-5x5x5/broad_counter_sources')
+          files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for p in sorted(root.rglob('*verified.json')) if p.is_file()}
+          assert files
+          raw=(json.dumps({'receipts':files},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('BROAD_FINAL_RECEIPTS_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: broad-${{ matrix.source }}-${{ github.run_id }}
+          path: ordinary-5x5x5/broad_counter_sources/**/*verified.json
+          if-no-files-found: warn
+          retention-days: 30
