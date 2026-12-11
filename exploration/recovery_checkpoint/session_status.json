@@ -1,9 +1,9 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
-  "stage": "Completed last4 and second0 published with CI memory fix; next owned124 sources advancing",
+  "stage": "All22 public CI checks pass; owned124 known-entry adapter complete and all47 forced H8 repairs found",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
-  "prior_research_checkpoint": "a95e5f0c92a1c5a7bb34cf8d391a5287eecc75df",
+  "prior_research_checkpoint": "065c55cf37498cfeb6326fe22c9fadccec95b6cf",
   "inventory": {
     "fourths": 45827,
     "thirds": 409,
@@ -108,7 +108,7 @@
   "public_CI": {
     "head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
     "expected_jobs": 22,
-    "complete": false,
+    "complete": true,
     "known_failure": {
       "job_id": 150252206876,
       "reason": "Final current RSS 248672 KiB exceeded 240 MiB after all ordinary fixtures; final source family was unnecessarily retained.",
@@ -124,6 +124,14 @@
       48861182630,
       48861182784,
       48861182678
+    ],
+    "successful_jobs": 22,
+    "current_run_ids": [
+      48862452130,
+      48862451202,
+      48862451252,
+      48862451248,
+      48862451145
     ]
   },
   "owned124_next": {
@@ -179,16 +187,39 @@
     "early104": {
       "required": 246901,
       "whole_source_complete": false,
-      "checkpoint_candidates_covered": 195663,
-      "retained_originals": 1818,
+      "checkpoint_candidates_covered": 241782,
+      "retained_originals": 7307,
       "pilot_additional_originals": 23,
-      "bounded_misses_mean": "UNKNOWN"
+      "bounded_misses_mean": "UNKNOWN",
+      "quiet_gaps": 5065,
+      "four_gaps": 55,
+      "forced_H8_repairs_found": 47,
+      "forced_H8_repair_targets": 47,
+      "forced_parent_books_pending": true
+    },
+    "known_entry_adapter": {
+      "complete": true,
+      "fifth_entries": 145,
+      "X6_bindings": 16675,
+      "uniform_sixth_entries": 6670,
+      "quiet_prefix_X6_entries": 460,
+      "receipt": {
+        "path": "exploration/recovered_next_global/owned124_work/root_known_entries/verified.json",
+        "bytes": 95319,
+        "sha256": "ff2990730524c052112232f4d79c1e4655b215ee2806f23250fed835f034e1b1"
+      }
+    },
+    "provider_interfaces": {
+      "complete": true,
+      "ordinary_H7_entries": 492808,
+      "forced_H8_callbacks": 82362,
+      "selected104_callbacks": 4860,
+      "whole_fifth_family_complete": false
     }
   },
   "pending": [
-    "Monitor all22 CI checks at the updated public head; repair concrete failures.",
-    "Complete owned124 early104 source and independent full source gate.",
-    "Complete owned124 provider/forced-reply layer, ordinary fifth composition and opening lifts.",
+    "Complete owned124 early104 quiet coverage and cold source gate, including all55 forced parent books.",
+    "Compose the6903 owned124 fifths and validate all opening lifts.",
     "Resolve other second-move and first-move classes, including the separate {1,91,120} third exception.",
     "Formalize remaining concrete external archives in Lean."
   ]
