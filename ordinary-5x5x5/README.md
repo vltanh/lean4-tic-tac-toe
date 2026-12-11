@@ -13,6 +13,15 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [five last4 literal sources](last4_literals/README.md) now supply the three
+complete 113-reply books and two direct certificates for the isolated setup
+collisions in the remaining `{0,1,4}` route. Fresh replay checks 341 terminal
+certificates, all 339 book callbacks, and ten complete pure-defense playouts.
+The source API continues after virtual O wins and reaches a permanent pure
+defense by O7. These local continuations leave the earlier opening inventory
+unchanged; the large primary sources and remaining setup families are still
+required to close that third position.
+
 The [broad counter opening route](broad_counter_openings/README.md) now completes
 all 120 thirds `X3={0,1,t}`, against `O2={33,62}`, except `t=4`, by playing
 O3=4. It adds 105 previously absent thirds, giving the exact current inventory

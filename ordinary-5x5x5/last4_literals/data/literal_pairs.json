@@ -1,0 +1,68 @@
+{
+  "format": "LAST4-TWO-H7-LITERAL-CERTIFICATES-V1",
+  "earlier_opening_claimed": false,
+  "positions": [
+    {
+      "name": "both_primary_both_secondary",
+      "x": [
+        0,
+        1,
+        4,
+        41,
+        63,
+        83,
+        123
+      ],
+      "before": [
+        3,
+        20,
+        33,
+        62,
+        93,
+        104
+      ],
+      "reply": 91,
+      "certificate": [
+        0,
+        [
+          17258944,
+          20634645,
+          10322802,
+          22033973,
+          7813600
+        ]
+      ]
+    },
+    {
+      "name": "early93_both_secondary",
+      "x": [
+        0,
+        1,
+        4,
+        43,
+        81,
+        93,
+        104
+      ],
+      "before": [
+        3,
+        20,
+        24,
+        33,
+        62,
+        100
+      ],
+      "reply": 91,
+      "certificate": [
+        0,
+        [
+          211392,
+          22271495,
+          20775723,
+          22558133,
+          15956800
+        ]
+      ]
+    }
+  ]
+}
