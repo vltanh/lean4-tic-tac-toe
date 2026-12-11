@@ -1,0 +1,10 @@
+{
+  "sha": "b3235f69dbb52980ada0d676a7147573210c5155",
+  "tree_sha": "6035d711ed07541ab97d16eb466d85c34d6728fe",
+  "parent_sha": "6fcc970d977053c6e37cc9ea4b3bf9dbb2557674",
+  "branch_name": "research/five-cube-recovery-checkpoint",
+  "files": 122,
+  "bytes": 6095372,
+  "empty_board_solved": false,
+  "whole_third_complete": false
+}
