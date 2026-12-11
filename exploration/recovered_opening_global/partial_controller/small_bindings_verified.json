@@ -1,0 +1,10797 @@
+{
+  "all_executed_transitions_checked_on_actual_sets": true,
+  "binding_sha256": "6ba428516cadcaeb9de48a7937f27879b1a61ce27d852c36681829d2bea24b45",
+  "complete_guard": false,
+  "completed_source_interfaces_used": [
+    "broad41",
+    "broad83",
+    "owns31"
+  ],
+  "counts": {
+    "X6_entries_bound": 260129,
+    "absent_contract_rejections": 1,
+    "actual_calls": 320002,
+    "actual_declination_fixture": 89380,
+    "continued_policy_fixture": 6,
+    "counter81_actual_block_boards": 9,
+    "counter81_common_block": 12,
+    "counter81_endpoint_adoption": 18,
+    "counter81_policy_block_states": 9,
+    "counter81_quiet_arrival": 963,
+    "declinations_covered_by_no_four_and_real_line": 9812664,
+    "dual_common_blocks_exercised": 6,
+    "dual_first_arrival_fixture": 791,
+    "earlier_fifth_four_rejections": 3,
+    "entry_dual": 239387,
+    "entry_forced": 379,
+    "entry_inner_interception": 12984,
+    "entry_one_sided": 716,
+    "entry_reply_source": 6663,
+    "excluded_X6_wins": 1,
+    "first_block_binding": 42231,
+    "first_block_binding_missing": 596,
+    "forced_counter_arrival": 89380,
+    "full_board_draw": 1,
+    "full_board_pending": 1,
+    "h_in_R_X7_examined": 339,
+    "one_sided_binding": 89342,
+    "one_sided_binding_missing": 2,
+    "raw_X6_examined": 260130,
+    "small_actual_entry": 7877,
+    "small_predecessor_bindings": 7877,
+    "unresolved_calls": 598
+  },
+  "declination_rule": "Exact no-four and real-line proof for every counted choice; one actual API fixture per counter.",
+  "distinct_one_sided_actual_boards": 769,
+  "distinct_one_sided_policy_states": 792,
+  "earlier_opening_claimed": false,
+  "format": "BROAD-PARTIAL-CONTROLLER-BINDINGS-V1",
+  "maximum_observed_O_marks": 62,
+  "mode": "bindings",
+  "new_one_sided_round_bound_is_conditional_O9": true,
+  "optional_reply_contracts": {
+    "small7877": "broad_counter_sources.small7877.combined_contract",
+    "take31": null
+  },
+  "proof_inputs": {
+    "exploration/recovered_opening_global/partial_controller/__init__.py": {
+      "bytes": 72,
+      "sha256": "78d103f955737ea0dc78491b1f91c12ce643498a04e21df16fbafdbf8ba3aafa"
+    },
+    "exploration/recovered_opening_global/partial_controller/controller.py": {
+      "bytes": 25512,
+      "sha256": "775c326c0b439fc34b0d7adac822e0b9217c7e3b0fbd1baeb823f8388415386e"
+    },
+    "exploration/recovered_opening_global/partial_controller/verify.py": {
+      "bytes": 24527,
+      "sha256": "924a64ddd00970ad85f70265773023b817603fb59f6df2d5c04b9eb99d225b07"
+    },
+    "ordinary-5x5x5/broad_counter_sources/__init__.py": {
+      "bytes": 81,
+      "sha256": "f7ddd363e9f07d1face5f9901d184213dfae07681de2a84cb01aed8cfa2236de"
+    },
+    "ordinary-5x5x5/broad_counter_sources/domains.py": {
+      "bytes": 4396,
+      "sha256": "d18f7ee721be020b5aa8901416a912ad21f10bd58f11e5a5de94ef7559413fda"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/__init__.py": {
+      "bytes": 49,
+      "sha256": "ae62c34e3a14c2e7cfbc40c566080bf7c2eb55c9cde3bc376156ef73b3b71ad7"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/__init__.py": {
+      "bytes": 81,
+      "sha256": "ee6ec92dcc36e331c0b93694023d1bdbe910a31a1437503c02ba1c1d80435739"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/core.coverage": {
+      "bytes": 961856,
+      "sha256": "e51fadebc4c14e4fa7d54fa0dbc3cbf75971b88abfdb4f40c87ee412d2e53cfa"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/core_check.cpp": {
+      "bytes": 9358,
+      "sha256": "e21fc1d0ecded30317ef045dca8b95a7a2e3f1c573b95b44b04c32398ab797dc"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/h8.coverage": {
+      "bytes": 2000,
+      "sha256": "0f2ec8876a7107dad9e714906485068d9a52594e56a89a6159b91cbbd1c602c9"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/source.json": {
+      "bytes": 379855,
+      "sha256": "b76fc7ff54779e9f31001015a246a82fe5ace5f64e26a529f87dd5984cf1b5a7"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/source.py": {
+      "bytes": 9078,
+      "sha256": "dd9825a7a2065b326bd4fe104e702125a6200f261339bed7552a8cd80c5379dd"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/verified.json": {
+      "bytes": 36828,
+      "sha256": "c5a164995e6f5a7074bd77d4bca209ad2d483d6b0cc437a8a52f66e18d3bc69f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost41/extension/verify.py": {
+      "bytes": 12250,
+      "sha256": "564032b91cab9a37c1494de717ed18f89beef892689a03dcdb96eabbdc2505dd"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/__init__.py": {
+      "bytes": 71,
+      "sha256": "76d5f396d008fefc83634ced6f6991b9d1fb3ac5ece878dcf3af5640e02c4873"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.coverage": {
+      "bytes": 961856,
+      "sha256": "19898713f459bb61b044e79f3a080973777a061626c261fff18b9e8e0d09bd59"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.json": {
+      "bytes": 287185,
+      "sha256": "bcef1ea744db2cd6da7d98f4775e6b281635dd5a8978b46cc71b70f96fd2b89f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.py": {
+      "bytes": 3072,
+      "sha256": "06b6ad250b24519285c347873668005512957f742df6ae22e3a5f6b344dd369e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_check.cpp": {
+      "bytes": 5548,
+      "sha256": "5a9a90e6c7ab460c43a0306a480591edd9aca8fd08bcaf24113b2fd9556ca921"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_verified.json": {
+      "bytes": 4128,
+      "sha256": "67150eb64ca0f261230c76a25169a841cd7175fc5f778a95c5321f351e87d0c9"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/domains.py": {
+      "bytes": 4464,
+      "sha256": "a9ee7e836d5676b487e725fd23df0e33723b2639efb97cd4b5d103eebe7261eb"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/extension_check.cpp": {
+      "bytes": 6917,
+      "sha256": "7a14a5fe5a6c5adb0364541e7a298a6ac05a0e936653d1f02979f39669408900"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/h8.coverage": {
+      "bytes": 68712,
+      "sha256": "f0db73d7bb0f5b72bfb5e17671c29e0041bc52ea6d7c523d970aed19bd07cd3a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/h8.json": {
+      "bytes": 520451,
+      "sha256": "6f7fd0d4512d8d9f9fb4825efa894244e777f5bd7475de629dafa0b5881fff41"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/source.py": {
+      "bytes": 7807,
+      "sha256": "fd6a7f48c436b5685946a056f2d9fe61b477bc991877cef8abff2c7a0437cef0"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/verified.json": {
+      "bytes": 9133,
+      "sha256": "8155e9326c4ebea5d7645eadfb55dde7cf14f5c55acd67cd3546be6482812246"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify.py": {
+      "bytes": 13480,
+      "sha256": "f3082a59e5b63a5f31506d2b8567d8ad8b9bd26165fde8e06edc9ba9b99cbe78"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify_core.py": {
+      "bytes": 3076,
+      "sha256": "7a24ef84628dfd816f4d97ce1b3f40d0062f04fd974ab365f34163dcbafbc211"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/__init__.py": {
+      "bytes": 63,
+      "sha256": "784efbb898d80f36a8df9c608c2d3a18e4192c3a8b43ac6a259913a2447954e3"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/actual.py": {
+      "bytes": 5906,
+      "sha256": "fe3c1e64898e7d033cf19cf355b56566eb8be97eb27f85514c529664ff46824f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/controller.py": {
+      "bytes": 2440,
+      "sha256": "9cc8efb5b696df08e12a83fe7fb6ef3ae6f9938c06b719d9c93ec80b9a888e53"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/domains.py": {
+      "bytes": 1975,
+      "sha256": "3b26ec37d2ca84ecd77874b8ef9e6b021770a3f1b72606c7eb49dc10e244c46a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.coverage": {
+      "bytes": 25764,
+      "sha256": "87c1425737573e4b525506448b52cdeb522ecfaae4b43a1cdb15adfeca718d8f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.json": {
+      "bytes": 38283,
+      "sha256": "904440ca2ce0a796f65c75cb06ff3418a08f9a0bbd8d5831ac9d2c770df5b7f2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.py": {
+      "bytes": 5475,
+      "sha256": "f5adf11718e0a95ec2bcd6d054ebfd5912a9b28071784c6a74c2c6367b9f8329"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source_late.json": {
+      "bytes": 647525,
+      "sha256": "826bdc8633340f7140abde90624b256096a6f8f2190b87b438743db3f3ae58c2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/verified.json": {
+      "bytes": 9132,
+      "sha256": "1fdd881c9800d8202ed4aa34807921aa0d14350a58660e0aabd64767f4cb7ebc"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/verify.py": {
+      "bytes": 6303,
+      "sha256": "0db31c17dedbd8fb57bfa523e92ac791a23561e3be954c5c0f81622679fc67d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/__init__.py": {
+      "bytes": 63,
+      "sha256": "02216d789ce9a37546e2fe2b4f6c1a817f209ad1851084f5ce57291cafaea85f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/domains.py": {
+      "bytes": 1845,
+      "sha256": "9ce5ea3e8a36d3cbb960c2987fc5c0377e13427f9ac05abde80b691e51f01b10"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.coverage": {
+      "bytes": 24864,
+      "sha256": "75f850cb56309dc8b428a3b848a1cd5d08f24c427406b60fa3dd334dc98ff48a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.json": {
+      "bytes": 34647,
+      "sha256": "36818aa6fade747a09a8f9ce9f53719d5732d6af61002b80935344d3b7d991a4"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.py": {
+      "bytes": 2950,
+      "sha256": "fe3cad4e185259f366bd78efd1ec4514d26bfde0a8a9dfeb4fea03a78e54e4d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/verified.json": {
+      "bytes": 3477,
+      "sha256": "95037b986fefe62bdbcee5fba6881eb05d08d2cfe5de15662a84394cb6b194db"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/verify.py": {
+      "bytes": 3027,
+      "sha256": "8b1dadcf9201f78e2f9e98aaf00bd3bce5f57efad83aadf84d60386aac5af25e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/__init__.py": {
+      "bytes": 63,
+      "sha256": "02216d789ce9a37546e2fe2b4f6c1a817f209ad1851084f5ce57291cafaea85f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/domains.py": {
+      "bytes": 1845,
+      "sha256": "9ce5ea3e8a36d3cbb960c2987fc5c0377e13427f9ac05abde80b691e51f01b10"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.coverage": {
+      "bytes": 24864,
+      "sha256": "c493644595562434e63c77aa0b91d689b12f31e0285e749da78f986d974a2589"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.json": {
+      "bytes": 50728,
+      "sha256": "309ba918bc6d1c4ae9947a6116fc8723a6be924b4bbdc0d8df6115f2edde054b"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.py": {
+      "bytes": 2950,
+      "sha256": "fe3cad4e185259f366bd78efd1ec4514d26bfde0a8a9dfeb4fea03a78e54e4d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/verified.json": {
+      "bytes": 3470,
+      "sha256": "4b088e88bb5ca79a1211d5e4b8436b6f9010edc638b6584a8f980497a3e35b5c"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/verify.py": {
+      "bytes": 3027,
+      "sha256": "8b1dadcf9201f78e2f9e98aaf00bd3bce5f57efad83aadf84d60386aac5af25e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/combined_contract.py": {
+      "bytes": 2558,
+      "sha256": "032a2e4c73d2018df1ca9fcbf53c51307b580bbee7b38fe851706986eebc11f5"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/combined_source.py": {
+      "bytes": 8834,
+      "sha256": "8b0f14bff3a36a886cb33a38697ddf04134bb34e440470a9253692141ae99f09"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/domain.json": {
+      "bytes": 1203244,
+      "sha256": "882ac1b6ff3a6f55b4d09ab1c0c23f2c79a250b455fb6f466e801e9692934534"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_005.json": {
+      "bytes": 2327,
+      "sha256": "3c5b6ea9dd647fd205226d5a2d876498fb94d4351cfde4a72c8fdcc6b5496f69"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_006.json": {
+      "bytes": 9103,
+      "sha256": "c4bf8e65071dff7ee212681a83424b3865651e67c46687057bdabf86e8834ed5"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_011.json": {
+      "bytes": 5222,
+      "sha256": "398596491e197e360f3b59c4dc30109ee0ecae78aaeeb8bcee08ac177733402c"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_012.json": {
+      "bytes": 4615,
+      "sha256": "9f8667b89fdba252c4cd7adef7b820f9b5afa76b8a9cf070b67962df7d246fd3"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_015.json": {
+      "bytes": 2793,
+      "sha256": "bac8e0f8386b5cacaf7015e96c1dbcef3f3d8aa726c5f67492540b9657c0b319"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_016.json": {
+      "bytes": 49700,
+      "sha256": "bb3cf4c47702fce3021bbb822b8534c127b3822c6573926bc1fd0bda359fbc11"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_018.json": {
+      "bytes": 4751,
+      "sha256": "595dce82fce95342da82161e7e57b4ca0eaf7fe02607b6268769759fc99cbe55"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_021.json": {
+      "bytes": 7748,
+      "sha256": "60e236e2fec33f314b2490c28b0c2b52f69fbf48dcd3f92c9225aab865e53c93"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_024.json": {
+      "bytes": 4244,
+      "sha256": "60e33c7bb0f5192cf5c52cfc3cf1960d6ae6ff8cfa35c571ccf3836177c9f522"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_025.json": {
+      "bytes": 4821,
+      "sha256": "f20903189222a8a0d50075e40059d2a9e9f76d623db4738885232a2f1ccb28f3"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_026.json": {
+      "bytes": 7270,
+      "sha256": "3bfddf02fe43715bb55d5d23f5f4a0c363728c42cc307f7c434e10778fe93e45"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_030.json": {
+      "bytes": 4827,
+      "sha256": "902924d810def292392012367581e416b79494e634757da773dada84be64a213"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_031.json": {
+      "bytes": 68236,
+      "sha256": "b9c429bfdb950181128a04003760240039092c359103b961794c1c9d43d3ea73"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_036.json": {
+      "bytes": 2906,
+      "sha256": "dfc7cde8a7bd3c2f4cb50ce149c098b9f57ec627fa1ad93875bb45021686cdf1"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_046.json": {
+      "bytes": 2969,
+      "sha256": "a9a816a181fad7f22d08a660db2686011c0d500483f1be6a30cb01d7b0860c6e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_050.json": {
+      "bytes": 5164,
+      "sha256": "0fe122004592753df4a2483280fc7300dc0c31683021a77f803f980d845f7fb7"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_051.json": {
+      "bytes": 5258,
+      "sha256": "6b76595c04a2a839b22bbd34b35691e50dc9e51730bfdd667679faf0cac7e79b"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_057.json": {
+      "bytes": 2904,
+      "sha256": "771a9433b98cc4ced07947fe527165c50b17c671b515a2ec1a1cbff47dcbba74"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_060.json": {
+      "bytes": 4392,
+      "sha256": "188dc00bc05cfc59cc5789d2d68fc01628bcfe06396331f2f129d039adf70646"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_061.json": {
+      "bytes": 16375,
+      "sha256": "9f940f4acea8f91f9ade3eea98f1f1afecf84d648521d969c410fb1b7d709644"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_066.json": {
+      "bytes": 43940,
+      "sha256": "a050039ac7c343be3d9e47d6d25a80b169d484246ea2b3d5cea2ebfd8a0ea293"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_067.json": {
+      "bytes": 2729,
+      "sha256": "df1be80d174e27fe7e13d2c80065a48dd2435ba55d03a549816953af96888abe"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_076.json": {
+      "bytes": 8674,
+      "sha256": "d783ce0c3ec831d8c76264a639ddcd30e9ec4f07be7ad45f977b8dd24e8f8a99"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_078.json": {
+      "bytes": 2882,
+      "sha256": "af1e36c3cc173ae19f035683623c39aabbc40328916300beac0b852f033e2eb6"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_079.json": {
+      "bytes": 47787,
+      "sha256": "776fececfb82394d36e48c8bad953ae4da989248ce959be9c712b8d195876023"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_080.json": {
+      "bytes": 2567,
+      "sha256": "1710a9700b9377ab3e137c38e026fd03422eb725f6bc09b931aed5489f61e924"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_082.json": {
+      "bytes": 2808,
+      "sha256": "0127409ee52738a7804a4449838aa5324be0121403a6d3e4d5ad1b9d34a0e47f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_084.json": {
+      "bytes": 2863,
+      "sha256": "0cd90d29a976e176d1026c383c8aa0eb4117dff2f820bad72667d3d090ab9421"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_086.json": {
+      "bytes": 5293,
+      "sha256": "f74384d7d03cce6ce10e375692c67d14ac80dc53b06c0af6e809bafa60c4f814"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_087.json": {
+      "bytes": 2194,
+      "sha256": "d6addce0a805e93abd7fb0dba980fa7edc1b3f1106581067f47b72e2d3091abd"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_088.json": {
+      "bytes": 2568,
+      "sha256": "4a1d878e3b837358b7a6132ff5d92730f608f3d4a7a00cf48348243e99163cf2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_090.json": {
+      "bytes": 2416,
+      "sha256": "361ab677405904db87108b999efd081015725e8185b4959a0dfb4246d5c1f5c1"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_092.json": {
+      "bytes": 4972,
+      "sha256": "24ff3cdbc18ae5b86e33bbb37330342f5c9b9e8e20a3e7afb93e732dc9d51b57"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_093.json": {
+      "bytes": 2276,
+      "sha256": "2bf9be1ea43c0812a073518d6977615b5224c924f80d719ff7ac2a2300559e9e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_094.json": {
+      "bytes": 4503,
+      "sha256": "4d7168e08bd9921bd1b9da9ec60a14b6d225074eafb9da745a85a596a970cdb0"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_095.json": {
+      "bytes": 30088,
+      "sha256": "07bfb5c3c7e07a5e30cf948a042ade667625775f9066cc4c21a9c1494345a99e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_096.json": {
+      "bytes": 2651,
+      "sha256": "ce8182cba06cd71988ea75ac0a2193149eeb63907a6698d01cf89f2dcfa50782"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_098.json": {
+      "bytes": 2408,
+      "sha256": "ac5e83f498b039a02f8aa6b5abe19002c70a359fa357b736158e2c29d6b16dca"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_100.json": {
+      "bytes": 4712,
+      "sha256": "632d2298977d4b03cd97ae0e7b07bfc2020bd95c46ad2854f9b2f328f14a869d"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_101.json": {
+      "bytes": 7392,
+      "sha256": "f95d26fb3731038b65f0e58e32d3b044126e23b254e69508f1e2dad3f462ee95"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_109.json": {
+      "bytes": 2913,
+      "sha256": "0ed84af08647da2b1fbd96686105b6d9e3e2ab2f5c5e428f0a23a2c1bd60d2b9"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_116.json": {
+      "bytes": 42312,
+      "sha256": "2ac95aaa78568d7b0c991bacfa1f0341b6df70d0fe5f0402ba3c2d29c2c4adb2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_119.json": {
+      "bytes": 2836,
+      "sha256": "fc08cdd1c4e2bcc6cf004f62b547d001b181947e40bf0ea0554377c3b101c573"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_120.json": {
+      "bytes": 4779,
+      "sha256": "289d5dcad6da59f3fce9ce6bbe0a17360b15115c82f6cc87b9e15bccc39bd74e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/group_121.json": {
+      "bytes": 95084,
+      "sha256": "a98341d1abf4e69b74f41c2896166dd93cce34c6b756ec9081877c83fe3a36d4"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/main.json": {
+      "bytes": 235162,
+      "sha256": "c2a195006ffb18eb5bedb1bdf975c5aa6a1278230beb3bb7d2535a78410c6b01"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/manifest.json": {
+      "bytes": 14032,
+      "sha256": "031cdfaca41307c0b21b95e9c89af312eccc3b1145edaf516ea3b51693bb7678"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/complete/verified.json": {
+      "bytes": 10903,
+      "sha256": "9118c807558add17f70112c42d30938c32a8eb1c73f2443592f8515a9f858c1e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/domains.py": {
+      "bytes": 7247,
+      "sha256": "d1f010de880a3d5e54a50d949693d59935b9744ef1b0f66d8c82940a1901311c"
+    },
+    "ordinary-5x5x5/broad_counter_sources/small7877/verify_combined.py": {
+      "bytes": 8893,
+      "sha256": "8c47eb080c625c53b885e8ca2da917c6ab7987e1fa6ab07a2cf8d7913cf423a5"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/actual.py": {
+      "bytes": 10960,
+      "sha256": "c2609514b8e2667297822651bbc1d5b53d87a2a5f7d3679f7d06f9b323689539"
+    },
+    "ordinary-5x5x5/early81_guard/base_strategy.py": {
+      "bytes": 8531,
+      "sha256": "fe9c04f7defb7fd4a6fdffae634ccdc275a310ce802b9cdf4e328648ec22d1c3"
+    },
+    "ordinary-5x5x5/early81_guard/data.py": {
+      "bytes": 2768,
+      "sha256": "d0578f249d96715cdee692bb0f7bb59749fa155c0f88a267dce0eb5c1c446b0f"
+    },
+    "ordinary-5x5x5/early81_guard/data.tar.gz": {
+      "bytes": 147865,
+      "sha256": "ebe35e5c913304acffa633b8a540fc8ae78c2edf85826fd387a11e6d39a1e11d"
+    },
+    "ordinary-5x5x5/early81_guard/extended.py": {
+      "bytes": 6001,
+      "sha256": "175f30ceb259656dae4abba5ba8cc33d9609e9c4dd696051130abba6cafe7f57"
+    },
+    "ordinary-5x5x5/early81_guard/manifest.json": {
+      "bytes": 4466,
+      "sha256": "b9cec2155b1406f8d29b634b5fcdfc49c56e0db1bf830ff0c99d93e02b1b101f"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/early81_guard/source_ghost41.py": {
+      "bytes": 5796,
+      "sha256": "c3e39be7e47ccdb794f485c6c7424843cf7d6ff9d876ef74c702209852f0c7bc"
+    },
+    "ordinary-5x5x5/early81_guard/source_ghost83.py": {
+      "bytes": 7025,
+      "sha256": "aa1b5e1eab6df6ed2dbb2ef4390af2fc14e92bae29ca2c0fc21f3db5f5516123"
+    },
+    "ordinary-5x5x5/early81_guard/source_owns31.py": {
+      "bytes": 3135,
+      "sha256": "5658b9e3a637a57b839df6c2ad776d4813989c12a46063cec456f4e5435c4d8d"
+    },
+    "ordinary-5x5x5/early81_guard/source_small.py": {
+      "bytes": 4953,
+      "sha256": "368d47940cecf362a9ad53cf0f9db05eb189b3bf196a50604679bf79a4f58ae5"
+    },
+    "ordinary-5x5x5/early81_guard/source_special104.py": {
+      "bytes": 5868,
+      "sha256": "e6c31069d5714dd047d4774e4182261cb7e6ce8a64f94714e39d7c5be9d7cfab"
+    },
+    "ordinary-5x5x5/early81_guard/source_take31.py": {
+      "bytes": 4958,
+      "sha256": "4513313633428bea6956be3e793752cf7d57cb4f558f31247c0539c3b9b37c5c"
+    },
+    "ordinary-5x5x5/early81_guard/sources.py": {
+      "bytes": 7342,
+      "sha256": "e4bdcdc3cce251ba807efa964e08f6bbb4644a6ef3419a56824902be6007ed74"
+    },
+    "ordinary-5x5x5/early81_guard/strategy.py": {
+      "bytes": 2518,
+      "sha256": "3ea9428535677bcef7df043c7815a1ad66ad1e9c9eada787c1f07ce2958b8379"
+    },
+    "ordinary-5x5x5/early81_guard/verified.json": {
+      "bytes": 12815,
+      "sha256": "0b6f5849ed1256614362e9bf7355553079c4b3cb1e34efb119b6eabddc4ab165"
+    },
+    "ordinary-5x5x5/early81_guard/verify.py": {
+      "bytes": 4738,
+      "sha256": "7d7ccfc3099b715b51d3c9ad47e57d25176492342e6f46f637f5aa0532638850"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "runtime_aliases_counters_and_address_limit_restored": true,
+  "small_domain_groups": {
+    "41": 724,
+    "83": 712,
+    "shared": 6441
+  },
+  "source_archives_replayed": false,
+  "two_sided_full_X7_domain_replayed": false,
+  "two_sided_runtime_fixture_classes": 7,
+  "unavailable_calls_counted_as_success": false,
+  "uniform_two_sided_handoff_bound_claimed": false,
+  "unresolved_contract_requests": [
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        10,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        10,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        10,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        10,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        11,
+        16,
+        21,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        11,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        11,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        11,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        11,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        12,
+        18,
+        24,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        12,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        12,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        12,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        12,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        13,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        13,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        13,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        13,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        14,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        14,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        14,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        14,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        15,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        15,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        15,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        15,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        41,
+        66,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        41,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        16,
+        66,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        17,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        17,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        17,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        17,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        18,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        18,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        18,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        18,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        19,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        19,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        19,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        19,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        2,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        2,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        2,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        2,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        21,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        21,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        21,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        21,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        22,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        22,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        22,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        22,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        23,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        23,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        23,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        23,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        24,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        24,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        24,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        24,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        50,
+        75,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        50,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        25,
+        75,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        27,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        27,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        28,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        28,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        29,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        29,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        30,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        30,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        32,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        32,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        34,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        34,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        35,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        35,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        36,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        36,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        37,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        37,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        38,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        38,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        39,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        39,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        40,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        40,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        41,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        41,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        42,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        42,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        44,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        44,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        45,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        45,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        46,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        46,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        47,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        47,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        48,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        48,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        49,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        49,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        50,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        50,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        51,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        51,
+        76,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        51,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        51,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        53,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        54,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        55,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        56,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        57,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        58,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        59,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        60,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        61,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        63,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        64,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        65,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        66,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        67,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        68,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        69,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        70,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        71,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        72,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        73,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        74,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        75,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        76,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        77,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        79,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        80,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        81,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        82,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        83,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        84,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        85,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        86,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        87,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        88,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        89,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        90,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        102,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        103,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        105
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        106
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        107
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        108
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        109
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        110
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        111
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        112
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        113
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        114
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        115
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        117
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        118
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        119
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        122
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        123
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        104,
+        124
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        92,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        93,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        94,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        97,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        98,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        52,
+        91,
+        99,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        53,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        54,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        55,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        56,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        57,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        58,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        59,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        60,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        61,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        63,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        64,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        65,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        66,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        67,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        68,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        69,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        70,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        71,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        72,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        73,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        74,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        75,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        76,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        76,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        77,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        79,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        80,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        81,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        82,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        83,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        84,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        85,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        86,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        87,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        88,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        89,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        90,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        102,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        103,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        105
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        106
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        107
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        108
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        109
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        110
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        111
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        112
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        113
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        114
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        115
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        117
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        118
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        119
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        122
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        123
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        104,
+        124
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        92,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        93,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        94,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        97,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        98,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        26,
+        78,
+        91,
+        99,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        27,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        27,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        28,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        28,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        29,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        29,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        3,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        3,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        3,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        3,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        30,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        30,
+        60,
+        90,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        30,
+        60,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        30,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        30,
+        90,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        32,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        32,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        34,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        34,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        35,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        35,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        36,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        36,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        37,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        37,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        38,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        38,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        39,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        39,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        40,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        40,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        41,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        41,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        41,
+        66,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        42,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        42,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        44,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        44,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        45,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        45,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        46,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        46,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        47,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        47,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        48,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        48,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        49,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        49,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        5,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        5,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        5,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        5,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        50,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        50,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        50,
+        75,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        51,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        51,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        51,
+        76,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        53,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        54,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        55,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        56,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        57,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        58,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        59,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        60,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        61,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        63,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        64,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        65,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        66,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        67,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        68,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        69,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        70,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        71,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        72,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        73,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        74,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        75,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        76,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        77,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        79,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        80,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        81,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        82,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        83,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        84,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        85,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        86,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        87,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        88,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        89,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        90,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        100,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        101,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        102,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        103,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        105
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        106
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        107
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        108
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        109
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        110
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        111
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        112
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        113
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        114
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        115
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        116
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        117
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        118
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        119
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        122
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        123
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        104,
+        124
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        92,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        93,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        94,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        97,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        98,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        52,
+        78,
+        91,
+        99,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        53,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        54,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        55,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        56,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        57,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        58,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        59,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        11,
+        21,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        12,
+        18,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        12,
+        24,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        16,
+        21,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        18,
+        24,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        6,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        60,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        60,
+        90,
+        91,
+        104,
+        120
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        63,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        64,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        65,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        66,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        67,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        68,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        69,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        70,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        71,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        72,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        73,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        74,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        75,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        76,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        77,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        78,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        79,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        80,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        81,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        82,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        83,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        84,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        85,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        86,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        87,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        88,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        89,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        90,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        100,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        101,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        102,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        103,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        105,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        106,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        107,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        108,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        109,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        110,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        111,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        112,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        113,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        114,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        115,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        116,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        117,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        118,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        119,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        120,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        121,
+        122
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        121,
+        123
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        104,
+        121,
+        124
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        92,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        93,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        94,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        95,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        96,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        97,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        98,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        61,
+        91,
+        99,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        7,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        7,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        7,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        7,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        76,
+        81,
+        86,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        76,
+        81,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        76,
+        86,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        79,
+        83,
+        87,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        79,
+        83,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        79,
+        87,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        8,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        8,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        8,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        8,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        81,
+        86,
+        91,
+        96,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        83,
+        87,
+        91,
+        95,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        9,
+        26,
+        52,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        9,
+        26,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        9,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        9,
+        61,
+        91,
+        104,
+        121
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        90,
+        91,
+        92,
+        93,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        90,
+        91,
+        92,
+        94,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        90,
+        91,
+        93,
+        94,
+        104
+      ]
+    },
+    {
+      "before_o": [
+        4,
+        20,
+        31,
+        33,
+        43,
+        62
+      ],
+      "contract": "take31",
+      "reason": "Complete source not supplied",
+      "x": [
+        0,
+        1,
+        91,
+        92,
+        93,
+        94,
+        104
+      ]
+    }
+  ],
+  "virtual_O_wins_accepted": false
+}

@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "adversarial": "Last4 H7 source and H8 forced-book geometry; compare earlier counter",
+    "components": "Native late-book pipeline for308 take31 parents /22462 H8 entries",
+    "winning_attack": "Reusable learned-Hall packing tool after solving A/B"
+  },
+  "confirmed_opening_inventory_thirds": 303,
+  "current_ci_run": 48774603178,
+  "current_pr_head": "8343e6697b21e246975a915ed7d6e5ae799d84c5",
+  "current_pr_tree": "f4f9ff85bcf42be0e5891b1e73466ea3fedfa785",
+  "full_game_complete": false,
+  "full_guard_agent": "components",
+  "full_openings_code": "exploration/recovered_opening_global/full_openings",
+  "full_openings_conditional_inventory_thirds": 408,
+  "full_openings_conditional_new_thirds": 105,
+  "full_openings_conditional_target_count": 120,
+  "full_openings_conditional_third_digest": "6c79c04a651ea9007082b2646905213a1ec57ea5e14d5b01331af4597d6d7058",
+  "full_openings_status": "Authored, AST parsed, no full binding replay; requires completed broad_counter_guard receipt. Adversarial static review requested.",
+  "goal": "Resolve ordinary5x5x5 and update PR3; empty-board game remains open",
+  "important": "All functions.store state vanished again; native checkout and Git are authoritative.",
+  "last4": {
+    "forcedSamples": "0/16 positive; all misses UNKNOWN",
+    "quietSamples": "22/24 positive",
+    "resultBlob": "7804d37cc087aca59f41e6d2ec11fa66e1dd63f3",
+    "richPilotRun": 48762885840
+  },
+  "last4_forced_agent": "adversarial",
+  "last4_quiet_agent": "winning_attack",
+  "opening_fourths": 45827,
+  "opening_thirds": 303,
+  "optional_old_merge_note": "Redundant after native union and upcoming complete source replay; per-command PID namespaces prevented process interruption. Safe immutable/journal checkpoints remain. Do not use its partial status to understate the newer union034.",
+  "optional_old_witness_merge_session": 44281,
+  "partial_small_binding_sha256": "2e49c2a3cc92f7422585cede336ecd0f3e6bd66bd550c270768c034468a92f6d",
+  "partial_with_small_binding_session": null,
+  "prHead": "1576bf5896e34161fe12f4ac8aacd10a576f40a2",
+  "prior_ci_run_48769328478_all_six_passed": true,
+  "publication": "/workspace/scratch/039dbd639a90/lean4-publication",
+  "recoveryHead": "75659fa739844e5edb2b6ea86e0938351cb38b5a",
+  "repo": "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe",
+  "smallSource": {
+    "bindingFailure": "RSS264712KiB exceeds240MiB; local_setup cache reduced8192to2048 for rerun",
+    "candidateComplete": true,
+    "fullReplayPassed": true,
+    "fullReplayRun": 48765074904,
+    "publicFinalChange": "Pin all existing package initializers; repeat fresh replay",
+    "publicFinalGateSession": 59003,
+    "publicFirstGate": {
+      "RSSKiB": 141412,
+      "seconds": 349,
+      "sha256": "593f3bf8044d9b910689def3dbf0fdcd06d4c5accf4819c5632e7b2d96a09779"
+    }
+  },
+  "small_public_ci_passed": true,
+  "small_public_receipt_sha256": "9118c807558add17f70112c42d30938c32a8eb1c73f2443592f8515a9f858c1e",
+  "take31": {
+    "baseline": 231397,
+    "cycles": 12,
+    "jobs": [
+      149907076325,
+      149907076987,
+      149907077066
+    ],
+    "originals": 6617,
+    "required": 246904,
+    "shardedRun": 48762885264,
+    "shards": 3,
+    "snapshot": "pass021"
+  },
+  "take31_candidate": "exploration/recovered_broad/take31/union034",
+  "take31_candidate_direct": 246888,
+  "take31_complete_source": true,
+  "take31_late_books": 16,
+  "take31_late_leaf_count": 1776,
+  "take31_late_receipt_sha256": "ff35d3d72b7da2168901c50cdc904bdd3d689a0a79f3a1ad6faaea9dc9f3e4c3",
+  "take31_originals": 11240,
+  "take31_peak_rss_kib": 130364,
+  "take31_public_receipt_sha256": "d2ea359bc353a6331633b58f63ac3df1f25de6af7f196a7c8c388f0ba1a05b5e",
+  "take31_public_replay_cwd": "/workspace/scratch/039dbd639a90/lean4-publication",
+  "take31_public_replay_session": null,
+  "take31_published": true,
+  "take31_replay_seconds": 1260.2671128319998
+}
