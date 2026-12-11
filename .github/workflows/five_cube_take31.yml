@@ -15,7 +15,7 @@ permissions:
 jobs:
   propagation:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 22
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -23,8 +23,12 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
-      - name: Rebuild from original allocations with fresh witness checks
-        run: python3 -B -u exploration/recovered_broad/take31/propagate.py --destination exploration/recovered_broad/take31/propagation001 --source exploration/recovered_broad/take31/pilot001/snapshots/pass001/allocations.json --seconds 170 --rows 4096 --task-count 64
+      - name: Reframed original allocations, bounded pass 1
+        run: python3 -B -u exploration/recovered_broad/take31/propagate.py --destination exploration/recovered_broad/take31/propagation001 --source exploration/recovered_broad/take31/reframed_catalog001.json --source exploration/recovered_broad/take31/pilot001/snapshots/pass001/allocations.json --seconds 170 --rows 4096 --task-count 64
+      - name: Reframed original allocations, bounded pass 2
+        run: python3 -B -u exploration/recovered_broad/take31/propagate.py --destination exploration/recovered_broad/take31/propagation001 --source exploration/recovered_broad/take31/reframed_catalog001.json --source exploration/recovered_broad/take31/pilot001/snapshots/pass001/allocations.json --seconds 170 --rows 4096 --task-count 64
+      - name: Reframed original allocations, bounded pass 3
+        run: python3 -B -u exploration/recovered_broad/take31/propagate.py --destination exploration/recovered_broad/take31/propagation001 --source exploration/recovered_broad/take31/reframed_catalog001.json --source exploration/recovered_broad/take31/pilot001/snapshots/pass001/allocations.json --seconds 170 --rows 4096 --task-count 64
       - name: Print recoverable candidate checkpoint
         if: always()
         run: |

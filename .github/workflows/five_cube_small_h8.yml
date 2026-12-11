@@ -1,0 +1,56 @@
+name: Five-cube bounded H8 reconstruction
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_small_h8.yml
+      - exploration/recovered_opening_global/small_h8/*.py
+      - exploration/recovered_opening_global/small_h8/*.cpp
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: five-cube-small-h8-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Regenerate exact parent and child domains
+        run: python3 -B exploration/recovered_opening_global/small_h8/domains.py --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --output exploration/recovered_opening_global/small_h8/domain.json
+      - name: Extract original allocation hints
+        run: python3 -B exploration/recovered_opening_global/small_h8/catalog.py --domain exploration/recovered_opening_global/small_h8/domain.json --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --output exploration/recovered_opening_global/small_h8/catalog.json
+      - name: Compile and exercise exact candidate acceptance
+        run: python3 -B -u exploration/recovered_opening_global/small_h8/remote.py --domain exploration/recovered_opening_global/small_h8/domain.json --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --catalog exploration/recovered_opening_global/small_h8/catalog.json --destination exploration/recovered_opening_global/small_h8/run001 --groups 5 --seconds 20 --group-seconds 15 --seed-seconds 3 --queries 8
+      - name: Bounded H8 pass 1
+        run: python3 -B -u exploration/recovered_opening_global/small_h8/remote.py --domain exploration/recovered_opening_global/small_h8/domain.json --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --catalog exploration/recovered_opening_global/small_h8/catalog.json --destination exploration/recovered_opening_global/small_h8/run001 --seconds 170 --group-seconds 35 --seed-seconds 8 --queries 256
+      - name: Bounded H8 pass 2
+        run: python3 -B -u exploration/recovered_opening_global/small_h8/remote.py --domain exploration/recovered_opening_global/small_h8/domain.json --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --catalog exploration/recovered_opening_global/small_h8/catalog.json --destination exploration/recovered_opening_global/small_h8/run001 --seconds 170 --group-seconds 35 --seed-seconds 8 --queries 256
+      - name: Print recoverable candidates
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path('exploration/recovered_opening_global/small_h8')
+          files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for p in sorted(root.rglob('*')) if p.is_file() and p.suffix in ('.json','.jsonl','.coverage','.bin')}
+          raw=(json.dumps({'candidate_only':True,'complete_source':False,'files':files},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('SMALL_H8_CHECKPOINT_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: small-h8-${{ github.run_id }}
+          path: |
+            exploration/recovered_opening_global/small_h8/domain.json
+            exploration/recovered_opening_global/small_h8/catalog.json
+            exploration/recovered_opening_global/small_h8/run001/
+          if-no-files-found: warn
+          retention-days: 30
