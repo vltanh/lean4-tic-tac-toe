@@ -1,0 +1,43 @@
+name: Five-cube bounded discovery
+
+on:
+  push:
+    branches:
+      - research/five-cube-recovery-checkpoint
+    paths:
+      - .github/workflows/five_cube_discovery.yml
+      - exploration/recovered_opening_global/small_remote/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: five-cube-small-discovery-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  small:
+    name: Rebuild interception candidates
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore exact discovery inputs
+        run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Bounded candidate reconstruction
+        run: python3 -B -u exploration/recovered_opening_global/small_remote/recover.py --seconds 600 --queries 5000 --seed 83101
+      - name: Preserve candidates and status
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: small-candidates-${{ github.run_id }}
+          path: |
+            exploration/recovered_opening_global/small_remote/candidates.json
+            exploration/recovered_opening_global/small_remote/progress.json
+          if-no-files-found: warn
+          retention-days: 30
