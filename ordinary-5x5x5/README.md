@@ -7,9 +7,19 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [generalized43 opening controller](strategy_extensions/general43_openings.md)
+completes `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4.
+The exact inventory is now **45,827 fourths and 301 thirds**, with 289
+thirds in the fixed-O3=91 subfamily. The new [117-root guard](general43_guard/README.md)
+covers every fifth continuation after X4=`{0,1,43,91}` and
+O4=`{4,20,33,62}`, by O8. Its independent source and actual-play gates
+include 768,731 normal-controller calls; the opening composition binds
+all 238 fourth and 27,846 fifth replies across both new roots. Inherited
+branches keep the O10 bound. No entire second-move class is newly closed.
+
 The [reordered early81 guard](strategy_extensions/early81_openings.md)
 closes the third positions `{0,1,81}` and `{0,1,41}` against O2=`{33,62}`,
-using O3=4 and an O10 bound. The exact inventory is now **45,827 fourths
+using O3=4 and an O10 bound. That earlier union reached **45,827 fourths
 and 299 thirds**; the fixed-O3=91 subfamily remains 289. All 27,846
 X4/X5 histories across the two roots bind to actual O wins, complete old
 fifth continuations, the new [116-root guard](early81_guard/README.md), or
