@@ -1,497 +1,195 @@
 {
-  "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Canonical123 pair source fully proved; final guard wrapper replay running",
+  "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
+  "stage": "Completed last4 and second0 published with CI memory fix; next owned124 sources advancing",
   "public_branch": "research/ordinary-five-cube",
-  "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
+  "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
+  "prior_research_checkpoint": "a95e5f0c92a1c5a7bb34cf8d391a5287eecc75df",
   "inventory": {
     "fourths": 45827,
-    "thirds": 408,
-    "new_complete_first_classes": 0,
-    "new_complete_second_classes": 0,
-    "empty_board_solved": false,
-    "last4_third_complete": false
-  },
-  "literal_sources": {
-    "five_entries_complete": true,
-    "terminal_certificates": 341,
-    "actual_book_callbacks": 339,
-    "full_board_fixtures": 10,
-    "full_play_calls": 566,
-    "receipt_sha256": "62bb5be27a511b2023a6c82df25edc3278be5a288bc5d56430ba9f25acb060a0",
-    "public_path": "ordinary-5x5x5/last4_literals",
-    "ci_run_id": 48820964327,
-    "ci_conclusion": "success"
-  },
-  "foundation": {
-    "head": "2eadc089474a629b44da7eb092822472826a3c1b",
-    "run_id": 48820964420,
-    "all_eight_jobs_passed": true,
-    "lean_build_passed": true,
-    "broad_guard_peak_rss_kib": 198964,
-    "broad_opening_peak_rss_kib": 172136,
-    "all_fifteen_public_jobs_passed": true
-  },
-  "primary_quiet": {
-    "41": {
-      "candidate_covered": 246849,
-      "required": 246849,
-      "remaining": 0,
-      "originals": 11165,
-      "snapshot": "finish41/snapshots/complete001"
-    },
-    "83": {
-      "candidate_covered": 246849,
-      "required": 246849,
-      "remaining": 0,
-      "originals": 11245,
-      "snapshot": "finish83/snapshots/complete001",
-      "exact_final_reply": 96
-    },
-    "candidate_only": false,
-    "complete_source": true,
-    "continuation_run_id": 48793340762,
-    "continuation_in_progress": false
-  },
-  "primary_gate": {
-    "path": "ordinary-5x5x5/last4_sources",
-    "independent_python_cpp_geometry_passed": true,
-    "geometry_run_id": 48794388566,
-    "full_source_gate_executed": true,
-    "ghost83_full_source_gate": "passed",
-    "ghost41_full_source_gate": "passed",
-    "ghost83_receipt_sha256": "eee9b4883f04408d8282df0e757c093bdc5c6232b3319a4333766c92ba5b03d7",
-    "ghost83_actual_calls": 746931,
-    "ghost83_seconds": 1224.5162599389996,
-    "ghost83_peak_rss_kib": 108604,
-    "ghost41_receipt_sha256": "373c26d2a357a1f3e6bf5e0e5deab299665ded3d33af2ee33f1a4d444f1b16b6",
-    "ghost41_actual_calls": 746931,
-    "ghost41_seconds": 1186.719394583,
-    "ghost41_peak_rss_kib": 110584,
-    "public_ci_run_id": 48820964483,
-    "public_both_jobs_passed": true
-  },
-  "fibers": {
-    "path": "ordinary-5x5x5/last4_fibers",
-    "complete_sources": 4,
-    "independent_final_path_gates_passed": true,
-    "H7_parents": 448,
-    "H8_states": 24864,
-    "direct_H8_certificates": 24852,
-    "complete_H9_books": 12,
-    "flat_H9_leaves": 1308,
-    "ordered_H7_H8_bindings": 49728,
-    "ordered_H8_H9_bindings": 2616,
-    "actual_API_calls": 78340,
-    "full_board_fixtures": 12,
-    "maximum_source_handoff_round": 9,
-    "complete_earlier_opening": false,
-    "ci_run_id": 48820964035,
-    "ci_conclusion": "success"
-  },
-  "early104": {
-    "main_sources_complete": true,
-    "original_H7_frames_flat_format_impossible": true,
-    "minimum_cells_required": 112,
-    "available_cells": 111,
-    "alternative_ghost93_minimum": 114,
-    "obstruction_scope": "Five parallel slices plus disjoint transverse pairs only; no ordinary-game loss claim.",
-    "fresh_finite_bound_gate_passed": true,
-    "development": "Compressed H8 families with common O7=100; own100 and forced guards are separate.",
-    "compressed_H8_domain_per_frame": {
-      "raw": 234136,
-      "required": 234134,
-      "real_X_win_exclusions": 2,
-      "quiet": 233416,
-      "single_fours": 712,
-      "quiet_forks": 6
-    },
-    "forced_H7_swap_bindings": 1332,
-    "shared_H8_candidate_seed_counts": {
-      "63": 111813,
-      "123": 74164
-    },
-    "native_candidate_only": true,
-    "restart_fix": {
-      "driver": "run_v3.py",
-      "unvisited_untrusted_bytes_remain_unapproved": true,
-      "invalid_tail_rejected_on_resume": true,
-      "valid_tail_freshly_checked": true,
-      "import_cursor_v4": {
-        "reviewed": true,
-        "actual_interrupted_import_and_journal_regressions_passed": true,
-        "fresh_destination_required": true
-      }
-    },
-    "historical_flat_H7_workflow": "manual-only; that certificate format is excluded",
-    "four_H9_reserves": {
-      "complete": true,
-      "leaves": 436,
-      "fresh_gate_passed": true,
-      "whole_main_source_complete": false
-    },
-    "canonical_main_source_proof_code": {
-      "path": "ordinary-5x5x5/last4_early104_main",
-      "peer_reviewed": true,
-      "geometry_both_frames_passed": true,
-      "complete_source_receipt_present": true
-    },
-    "canonical_H6_dispatcher": {
-      "path": "ordinary-5x5x5/last4_early104",
-      "geometry_both_frames_passed": true,
-      "peer_reviewed": true,
-      "source_dependent_gate_executed": false,
-      "ghost63_full_gate_passed": true,
-      "ghost123_full_gate_pending": true,
-      "ghost63_receipt_sha256": "4558ba582efacdfd0a4a30fa81cdd438891d24cdf0d9828eecf33d9f3b322758",
-      "ghost63_seconds": 302.277847106001
-    },
-    "H8_CI_phase1": {
-      "run_id": 48809324885,
-      "all_four_jobs_passed": true,
-      "covered63": [
-        204894,
-        206233
+    "thirds": 409,
+    "fixed_O3_91_thirds": 289,
+    "new_complete_second_positions": [
+      [
+        0,
+        1
       ],
-      "covered123": [
-        194638,
-        198437
-      ],
-      "complete_source": false
-    },
-    "next_candidate_seeds": {
-      "path": "exploration/recovered_early104_h8/ci_seed002",
-      "originals63": 4831,
-      "originals123": 4661,
-      "fresh_admission_required": true
-    },
-    "H8_CI_phase2": {
-      "run_id": 48814407494,
-      "head": "b79afed2266cd92c4d26c77565b29eeb4de09134",
-      "status": "completed",
-      "worker": "run_v3.py",
-      "conclusion": "success",
-      "all_four_jobs_passed": true,
-      "covered63": [
-        228357,
-        227763
-      ],
-      "covered123": [
-        225603,
-        225368
-      ],
-      "complete_source": false
-    },
-    "owned91_63": {
-      "complete_111_reply_flat_book": true,
-      "book": "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned91_63_complete/book.json",
-      "book_sha256": "ddbf7ea726e9bffe3dd2fa8baa762383aa2a847c1cb2992104a4bbd158dbe683",
-      "fresh_actual_certificates": 111,
-      "receipt_sha256": "24b967d010ccf33b8b36a8b75bc12cfbc9b9d3a28072f5d143b0591186fc6f0e",
-      "complete_guard": false
-    },
-    "main_neighbor_discovery": {
-      "worker": "exploration/recovered_early104_h8/repair_main_neighbors.py",
-      "readonly_boundary_review_passed": true,
-      "proposal_filter_only": true,
-      "every_new_original_requires_fresh_actual_public_certificate": true,
-      "complete_source": false
-    },
-    "merged_baselines": {
-      "123": {
-        "candidate_covered": 229783,
-        "covered_by_kind": {
-          "0": 229256,
-          "2": 521,
-          "3": 6
-        },
-        "retained_originals": 8070,
-        "uncovered": 4351
-      },
-      "63": {
-        "candidate_covered": 231483,
-        "covered_by_kind": {
-          "0": 230939,
-          "2": 538,
-          "3": 6
-        },
-        "retained_originals": 8001,
-        "uncovered": 2651
-      }
-    },
-    "main_neighbor_pilots": {
-      "63": {
-        "initial": 231483,
-        "candidate_covered": 232126,
-        "stats": {
-          "gained_positions": 643,
-          "local_UNKNOWN": 120,
-          "local_rejected": 84134,
-          "native_local_positive": 8805,
-          "new_originals": 499,
-          "no_new_witness": 8306,
-          "proposals": 93059
-        },
-        "seconds": 170.21712893999938
-      },
-      "123": {
-        "initial": 229783,
-        "candidate_covered": 230591,
-        "stats": {
-          "gained_positions": 808,
-          "local_UNKNOWN": 113,
-          "local_rejected": 79084,
-          "native_local_positive": 8500,
-          "new_originals": 553,
-          "no_new_witness": 7947,
-          "proposals": 87697
-        },
-        "seconds": 171.0445934069994
-      }
-    },
-    "H8_CI_phase3": {
-      "workflow": ".github/workflows/early104_neighbors.yml",
-      "baselines": "exploration/recovered_early104_h8/ci_seed003",
-      "archive_sha256": "bc447ef4418de7389e052f6ca77d99dfbdbe52d304e347a0810af80d171218c3",
-      "native_exact_archive_restore_passed": true,
-      "candidate_only": true,
-      "complete_source": false,
-      "four_shards": true,
-      "rounds_per_shard": 6,
-      "failed_setup_run": 48825598539,
-      "setup_fix": "Create the native build directory before linking.",
-      "clean_checkout_fix_checked": true,
-      "run_id": 48826283304,
-      "head": "d3e6872faa538d136c8ff7c6d09b0335a2b62567",
-      "status": "completed",
-      "conclusion": "success",
-      "all_four_jobs_passed": true,
-      "covered63": [
-        233946,
-        233962
-      ],
-      "covered123": [
-        233862,
-        233902
+      [
+        1,
+        4
       ]
+    ],
+    "first_X": 1,
+    "first_O": 62,
+    "all_known_complete_second_X": [
+      0,
+      4,
+      37,
+      57,
+      67,
+      87,
+      121
+    ],
+    "remaining_second_choices": 116,
+    "new_complete_first_classes": 0,
+    "empty_board_solved": false
+  },
+  "completed_last4": {
+    "main_both_complete": true,
+    "guard_both_complete": true,
+    "dispatchers_both_complete": true,
+    "third_complete": true,
+    "physical_X4": 119,
+    "physical_X4_X5": 13923,
+    "canonical_fifths": 6902,
+    "distinct_dual_roots": 6892,
+    "waiting_X6": 26910,
+    "waiting_X7": 452,
+    "ordinary_full_play_fixtures": 11,
+    "external_certificate_proofs": true,
+    "generic_Lean_counter_theorem": "FiveCube.CounterDefense.two_endpoint_nonloss_of_books",
+    "concrete_archives_Lean_formalized": false,
+    "uniform_early_handoff_claimed": false,
+    "final_replay_seconds": 59.689401644998725,
+    "final_current_rss_kib": 154536,
+    "final_peak_rss_kib": 242228
+  },
+  "second0": {
+    "complete": true,
+    "third_bindings": 242,
+    "fourth_bindings": 28798,
+    "new_physical_positions": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "O2": [
+      33,
+      93
+    ],
+    "current_and_peak_RSS_limit_MiB": 384,
+    "shared_address_space_limit_MiB": 512,
+    "public_dependency_replay_seconds": 103.31910078800138,
+    "public_dependency_replay_peak_rss_kib": 287432,
+    "all_semantic_results_identical_after_public_dependency_refresh": true,
+    "latest_replay_seconds": 75.11694947499927
+  },
+  "final_receipts": [
+    {
+      "path": "ordinary-5x5x5/last4_controller/verified.json",
+      "bytes": 25342,
+      "sha256": "c6e0014c05c84de21fc195a9209095dab3a967ffd40f8d31367effba21478aa9"
     },
-    "owned91_123": {
-      "complete_111_reply_mixed_book": true,
-      "direct_H8_leaves": 106,
-      "complete_H9_books": 5,
-      "pure_H9_leaves": 545,
-      "fresh_actual_terminal_checks": 651,
-      "maximum_round": 9,
-      "remaining": 2,
-      "book_sha256": "a728196dea017227c2fc4f327eb5bfffbe92f5b8021baa5318a974ea6eb4367c",
-      "receipt_sha256": "ea182ee35f98d3c25b2c943c6296f06a89e26cb21f632107ec150d6dacbbb648",
-      "complete_guard": false
+    {
+      "path": "ordinary-5x5x5/second0_openings/verified.json",
+      "bytes": 91951,
+      "sha256": "cc82bc761afc14b55d71ca956732c0038154505cda15125c746dcdef43339d4a"
     },
-    "native_after_first_neighbor_merge": {
-      "63": {
-        "candidate_covered": 232225,
-        "remaining": 1909,
-        "originals": 8552
-      },
-      "123": {
-        "candidate_covered": 230591,
-        "remaining": 3543,
-        "originals": 8623
-      },
-      "candidate_only": true,
-      "complete_source": false
+    {
+      "path": "ordinary-5x5x5/second0_openings/inventory_verified.json",
+      "bytes": 89790,
+      "sha256": "8bcbcedecdc88f2e563a7c33f20d304200fe40bea1dda264fd08cc6e8bd1f87b"
     },
-    "lastmile_snapshots": {
-      "candidate_only": true,
-      "63": {
-        "covered": 234023,
-        "remaining": 111,
-        "quiet_remaining": 24,
-        "forced_remaining": 87,
-        "originals": 10111
+    {
+      "path": "ordinary-5x5x5/last4_early104/ghost123/complete/verified.json",
+      "bytes": 8963,
+      "sha256": "c8e2b7a21996423b6100d728950a3764c5d87b6c7396332febc990866c9aa28b"
+    },
+    {
+      "path": "ordinary-5x5x5/last4_early104_guards/ghost123/verified.json",
+      "bytes": 4525,
+      "sha256": "b4550896d74efb2022d4b59a69d6ee836991b5fd68015ae536e7d6739ef14226"
+    }
+  ],
+  "public_CI": {
+    "head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
+    "expected_jobs": 22,
+    "complete": false,
+    "known_failure": {
+      "job_id": 150252206876,
+      "reason": "Final current RSS 248672 KiB exceeded 240 MiB after all ordinary fixtures; final source family was unnecessarily retained.",
+      "repair": "Published one-line lifetime fix; full local last4, second0 and inventory gates passed with identical semantic results.",
+      "semantic_checks_removed": false,
+      "RSS_limit_changed": false,
+      "fixed_in_head": "674a0fc1a22e794c22da783d7bd14440086a08f0"
+    },
+    "previous_head": "63e11b2a28233f056f0ca785c260e3f0bd56687f",
+    "previous_runs": [
+      48861182668,
+      48861182613,
+      48861182630,
+      48861182784,
+      48861182678
+    ]
+  },
+  "owned124_next": {
+    "target_fifths": 6903,
+    "X5_contains": [
+      1,
+      120,
+      124
+    ],
+    "before_O4": [
+      0,
+      33,
+      62,
+      91
+    ],
+    "whole_family_complete": false,
+    "main_frames": {
+      "41": {
+        "complete_source": true,
+        "safe_positions": 233764,
+        "originals": 7022,
+        "excluded_fours": 371,
+        "excluded_X_wins": 1,
+        "receipt": {
+          "path": "exploration/recovered_next_global/owned124_work/main_proof/ghost41/verified.json",
+          "bytes": 4488,
+          "sha256": "7729cf6ea4081ae1cc5c718d3c82d3e0d3366bd69f04b87e700d259e9465bffd"
+        }
       },
-      "123": {
-        "covered": 233981,
-        "remaining": 153,
-        "quiet_remaining": 60,
-        "forced_remaining": 93,
-        "originals": 11415
+      "83": {
+        "complete_source": true,
+        "safe_positions": 233764,
+        "originals": 6592,
+        "excluded_fours": 371,
+        "excluded_X_wins": 1,
+        "receipt": {
+          "path": "exploration/recovered_next_global/owned124_work/main_proof/ghost83/verified.json",
+          "bytes": 4487,
+          "sha256": "65f0fcf738e4258e83392defc8a5254c6611969858f9e92b870f59637c4e5a35"
+        }
       }
     },
-    "forced_H9_tail": {
-      "path": "exploration/recovered_early104_h8/h9_tail/exports/complete001/catalog.json",
-      "sha256": "bd6a08ea1ff0ce5900dd4a82694f3fb08282f79ac083900f144edfb815c681cb",
-      "new_cold_books": 185,
-      "new_pure_H9_leaves": 20165,
-      "forced_cases_covered_per_frame": 712,
-      "new_books63": 87,
-      "new_books123": 98,
-      "original_reserve_books": 4,
-      "whole_main_source_complete": false
+    "special104": {
+      "complete_exact_sources": 32,
+      "maximum_pure_round": 9,
+      "fresh_terminal_checks": 4848,
+      "receipt": {
+        "path": "exploration/recovered_next_global/owned124_work/peer_special104/complete002/verified.json",
+        "bytes": 3113,
+        "sha256": "f6cfe4fb23a9d1b1f2d009eb54059289e44d812851e3ed554b5a3ab76d9dc68a"
+      }
     },
-    "main63_normalized": {
-      "complete_source": true,
-      "required": 234134,
-      "direct": 234017,
-      "finite_books": 117,
-      "pure_H9_leaves": 12753,
-      "originals": 10106,
-      "full_gate": "passed",
-      "receipt_sha256": "006b710bbfa97b14c61908a27ff7a1c03a077c44fa2c30122b0acd181c108377",
-      "seconds": 1084.8268626280005,
-      "peak_rss_kib": 116320
-    },
-    "quiet_H9": {
-      "pilot_cold_books": 8,
-      "final63_cold_books": 24,
-      "final123_root_cold_books": 58,
-      "final123_peer_cold_books": 20,
-      "combined123_targets_covered": 60,
-      "combined123_targets_required": 60,
-      "remaining_root_index": null
-    },
-    "guard63": {
-      "v4_final_path_full_gate_passed": true,
-      "receipt_sha256": "f2ea4c9b9bdb72a1fbd0b13f3b208a581e52b565d4d39f4793df11e371ed170f",
-      "pair_calls": 22411,
-      "wrapper_calls": 28736,
-      "pair_roots": 6216,
-      "direct_H8": 6202,
-      "finite_H8_books": 14,
-      "pure_H9_leaves": 1524,
-      "shared_H10_occurrences": 2,
-      "pure_H10_leaves_counting_occurrences": 214,
-      "maximum_round": 10,
-      "publication_held_for_generic_v5_review": false,
-      "v5_replay_pending": false,
-      "v5_final_path_full_gate_passed": true,
-      "v5_receipt_sha256": "3783717d814272f9aa2266d124fed92e8b3e058b6ac1668d945b16f8bd760e03",
-      "generic_finite_schema": true
-    },
-    "main123_normalized": {
-      "complete_source": true,
-      "required": 234134,
-      "direct": 233970,
-      "finite_books": 164,
-      "pure_H9_leaves": 17876,
-      "originals": 11407,
-      "full_gate": "passed",
-      "receipt_sha256": "9c01d7bd38a0775c18c0cfeb84122c68475a4437e24eace0baa3c8c7461dd9de",
-      "seconds": 1221.1985142859994,
-      "peak_rss_kib": 118244
-    },
-    "forced123_guards": {
-      "complete_listed_sources": true,
-      "parents": 15,
-      "pure_terminal_occurrences": 16229,
-      "maximum_round": 13,
-      "cold_gate_seconds": 100.739,
-      "cold_receipt_sha256": "db812ca1657362a1c3ae2f4f444aad4b9ec2054dd60cb0b3dd01d1b8afe930e7",
-      "complete_guard_source": false
-    },
-    "guard123": {
-      "candidate_complete": true,
-      "complete_guard_source": false,
-      "full_cold_gate": "pair_passed_wrapper_running",
-      "source_bytes": 10359445,
-      "source_sha256": "52ae34380b019b3372681be7d6a319b3d88ac65c575ce6446e11e224ad25dfed",
-      "direct_H8": 5442,
-      "finite_H8_roots": 774,
-      "candidate_pure_terminals_by_round": {
-        "9": 83780,
-        "10": 62548,
-        "11": 16108,
-        "12": 6362,
-        "13": 2424
-      },
-      "pair_source_full_gate": "passed",
-      "pair_source_actual_calls": 363027,
-      "source_uploaded_git_blob": "2cbc2fade5de73333a6c2cef6bf3b8302686df63"
-    },
-    "h078_four": {
-      "complete_listed_sources": true,
-      "indices": [
-        394,
-        439,
-        565,
-        1168
-      ],
-      "O10": 76,
-      "pure_O11_occurrences": 420,
-      "distinct_X11": 417,
-      "cold_receipt_sha256": "7feb263cdf88c1053858c73ff5ce307edeb981ebd3a67e3fbfffb13e057d1888"
+    "early104": {
+      "required": 246901,
+      "whole_source_complete": false,
+      "checkpoint_candidates_covered": 195663,
+      "retained_originals": 1818,
+      "pilot_additional_originals": 23,
+      "bounded_misses_mean": "UNKNOWN"
     }
   },
-  "forced112": {
-    "path": "exploration/recovered_last4_forced/complete_native001",
-    "complete_source": true,
-    "books": 112,
-    "H8_leaves": 12432,
-    "maximum_source_handoff_round": 8,
-    "fresh_gate_run_id": 48795471032,
-    "fresh_gate_job_id": 150034110258,
-    "source_sha256": "ab60e6891992b74258dacdb283545ed806f0ab27ad825d021b157ac6fadfcb72",
-    "receipt_sha256": "272dd3b3c9fbd13c27a066be3975b8a5704a74a4c049a26423570ff81629abfa"
-  },
-  "controller": {
-    "path": "exploration/recovered_opening_global/last4/components_controller",
-    "conditional_geometry_passed": true,
-    "physical_X4": 119,
-    "ordered_X4_X5": 13923,
-    "waiting_X6_bindings": 26910,
-    "waiting_X7_bindings": 452,
-    "initial_dual_states": 6892,
-    "static_review_passed": true,
-    "complete_source_dependent_gate_executed": false,
-    "complete_third": false,
-    "early_handoff_round_claimed": false,
-    "canonical_path": "ordinary-5x5x5/last4_controller",
-    "canonical_geometry_sha256": "959039ad8af2ecca0b6ec4d17030808c4018e109d7ea09e577f14f2900c2cfcc"
-  },
   "pending": [
-    "Finish canonical guard123 cold replay and its H6 dispatcher gate.",
-    "Run last4 third-position and canonical second0 adapter gates; update opening inventory only after completion.",
-    "Continue the complementary6903 owned124 fifth roots and remaining global opening classes.",
-    "Concrete external source archives remain separate Lean formalization work."
-  ],
-  "second0_adapter": {
-    "path": "exploration/recovered_second0",
-    "conditional_entry_bindings": 242,
-    "physical_second_positions_with_first_X_fixed": 2,
-    "complete_second_positions": false,
-    "missing_marker114_dependency_restored_exactly_from_public": true,
-    "broad_opening_completed_receipt_loaded": true,
-    "last4_complete_provider_still_required": true,
-    "canonical_path": "ordinary-5x5x5/second0_openings"
-  },
-  "recovery_progress004": {
-    "archive": "exploration/recovery_checkpoint/progress004/sources.tar.gz",
-    "bytes": 1309860,
-    "sha256": "2e5bac5ad6b147876494041d37550eaa420df2f05d71fb6c6611fc9397a40a56",
-    "git_blob": "54ed88ecd7012214d3604a30b1ede054374baea7",
-    "files": 112,
-    "uncompressed_bytes": 6873566,
-    "historical_guard63_v4_included": true,
-    "main63_receipt_not_yet_included": true,
-    "active_quiet123_candidates_excluded": true
-  },
-  "recovery_progress005": {
-    "archive": {
-      "bytes": 1204526,
-      "git_blob": "b80f9d6e03046c5e65fd96b000063a0aa4a7a159",
-      "sha256": "fb9af234b2d08331c7236fb6cea8dd13239b83022d64eea65f5dfb78e3c8d6d1"
-    },
-    "completed_sources": [
-      "main63",
-      "guard63_v5",
-      "early10463"
-    ],
-    "empty_board_solved": false,
-    "file_count": 170,
-    "format": "FIVE-CUBE-PROGRESS-ARCHIVE-V1",
-    "guard123_complete": false,
-    "main123_full_gate_pending": true,
-    "main123_normalized_complete_data": true,
-    "second0_full_gate_pending": true,
-    "uncompressed_file_bytes": 7331248
-  }
+    "Monitor all22 CI checks at the updated public head; repair concrete failures.",
+    "Complete owned124 early104 source and independent full source gate.",
+    "Complete owned124 provider/forced-reply layer, ordinary fifth composition and opening lifts.",
+    "Resolve other second-move and first-move classes, including the separate {1,91,120} third exception.",
+    "Formalize remaining concrete external archives in Lean."
+  ]
 }

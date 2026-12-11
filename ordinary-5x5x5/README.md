@@ -13,16 +13,118 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [complete last4 controller](last4_controller/README.md) now defends
+`X3={0,1,4}` against `O2={33,62}`, by playing O3=3. Its fresh composition
+gate binds all 119 fourth replies, 13,923 fourth/fifth histories, and
+6,892 distinct two-endpoint counter roots to the completed source books.
+Together with the earlier 120-third route, the
+[second-position adapter](second0_openings/README.md) completes two
+continuations after X1=1 and O1=62: X2=0 with O2=33, and X2=4 with O2=93.
+All 242 third entries and 28,798 immediate fourth interfaces are checked.
+The exact completed inventory is **45,827 fourths and 409 thirds**, with
+seven known second-X choices in this fixed first-move frame. No entire
+first-move class or empty-board result follows.
+
+The remaining early104 sources are now complete. The
+[two main families](last4_early104_main/README.md) supply all 468,268 H8
+positions, including 467,987 direct defenses and 281 complete H9 books
+with 30,629 freshly checked leaves. The
+[interception guards](last4_early104_guards/README.md) cover both sets of
+6,216 pair roots and the separate owned91 entries; their finite books
+reach permanent pure defense by O10 and O13 respectively. Each
+[early104 dispatcher](last4_early104/README.md) binds all 714,951 ordered
+H7/H8 histories to those sources. These are external Python/C++ certificate
+proofs. The ordinary counter composition uses the generic Lean LocalBook
+theorem with explicit source premises and makes no uniform early-handoff claim.
+
+The [two complete last4 primary sources](last4_sources/README.md) cover all
+493,810 specified X7 positions. Fresh gates replay 22,410 original allocations,
+493,698 direct occupied-board matchings and all 12,432 leaves in 112 complete
+forced-response books. They execute 1,493,862 actual pre-handoff API calls and
+sixteen full-board pure-defense fixtures. Each source reaches a permanent pure
+defense by O8 and continues after virtual O wins. These external Python/C++
+certificate proofs are now bound by the completed `{0,1,4}` composition above.
+
+The [four complete last4 fiber sources](last4_fibers/README.md) now cover all
+24,864 H8 positions in the compact interception families. Fresh replay checks
+24,852 direct pure certificates and 1,308 leaves in twelve complete later
+response books, then all 49,728 ordered H7/H8 bindings and 2,616 H8/H9 bindings.
+The gates execute 78,340 source calls and twelve full-board continuations.
+These sources reach permanent pure defenses by O8 or O9 and are included
+in the completed ordinary composition above.
+
+The [five last4 literal sources](last4_literals/README.md) now supply the three
+complete 113-reply books and two direct certificates for the isolated setup
+collisions in the `{0,1,4}` route. Fresh replay checks 341 terminal
+certificates, all 339 book callbacks, and ten complete pure-defense playouts.
+The source API continues after virtual O wins and reaches a permanent pure
+defense by O7. Their exact source interfaces are included in the completed
+ordinary composition above.
+
+The [broad counter opening route](broad_counter_openings/README.md) now completes
+all 120 thirds `X3={0,1,t}`, against `O2={33,62}`, except `t=4`, by playing
+O3=4. It added 105 previously absent thirds, bringing that source union to
+**45,827 fourths and 408 thirds**. Its gate executes all 14,280 fourth and
+1,670,760 fifth replies, plus 1,380 exact forced-reply exchanges. The third
+`{0,1,4}` is supplied separately by the completed O3=3 controller above.
+The empty-board result remains open.
+
+The [complete broad counter guard](broad_counter_guard/README.md) supplies
+the new route's 6,783 quiet fifth-source positions. Its gate binds all
+260,129 reachable X6 sets, the complete one-sided continuation graph and
+every small-source entry, with 318,742 actual calls and zero unresolved
+source requests. Future two-sided play follows the published generic Lean
+LocalBook theorem with equal-preview recursion and finite-board termination.
+The concrete completed source books remain explicit external premises.
+This route makes no uniform early permanent-handoff claim.
+
+The [broad defensive source package](broad_counter_sources/README.md) now supplies
+complete primary41, primary83 and owns31 defenses, including both forced owns31
+subfamilies. Its final-path gates freshly replay the local games, actual crossing
+matchings and required response callbacks. These are later-position source
+theorems used by the complete composition above.
+
+The [small-interception source](broad_counter_sources/small7877/README.md)
+now completes all 7,877 required X7 positions by O8. Its gate freshly checks
+54,386 assigned certificates, all 47,147 distinct follow-up boards, and
+70,818 actual response bindings.
+
+The [take31 source](broad_counter_sources/take31/README.md) also completes all
+246,904 required X7 positions by O8, using 246,888 direct certificates and
+16 complete response books. Its fresh gate checks every direct matching,
+all 1,776 book leaves, and 742,039 actual setup/controller calls. The broad
+opening composition above now binds this completed source to its exact
+ordinary-game requests.
+
+The [general counter theorem](FiveCube/CounterDefenseGeneral.lean) compiles in
+Lean and passes its axiom audit. Two finite `LocalBook` defenses now suffice for
+ordinary nonloss at the corresponding two-endpoint counter; the older extra
+safety hypothesis is derived in the proof. The source books remain hypotheses,
+and no finite handoff bound is asserted by this generic theorem.
+
+The [marker114 opening controller](marker114_guard/README.md) completes
+`{0,1,74}` and `{0,1,114}` against O2=`{33,62}`, after O3=4.
+That earlier inventory had **45,827 fourths and 303 thirds**, retaining
+the 289 fixed-O3=91 thirds and all earlier policies. Its new 116-root
+guard reaches an actual O win or permanent defense by O9. Four fresh
+source gates and 88,102 actual controller calls check that guard; the
+opening gate binds all 238 fourth and 27,846 fifth replies with an O10
+bound. These are independently checked Python certificates. No new
+complete second-move class or empty-board result follows.
+
 The [counter81 collision defense](counter81_collision/README.md) now closes
 X6=`{0,1,31,78,91,104}` against O5=`{4,20,33,43,62}`, by choosing O6=81.
-Its executable JavaScript gate checks all nine forced-block states, 981 pure
-handoffs and 103,362 actual counter wins, with an O10 bound. This is a
-complete later-position certificate; earlier opening counts are unchanged.
+Its [Lean proof](FiveCube/Counter81Collision/README.md) establishes ordinary
+nonloss at the root and four retimed entries, using 413 explicit local-game
+lemmas and 18 endpoint books. All 2,944 declarations pass the axiom audit.
+The executable JavaScript gate separately checks all nine forced-block states,
+981 pure handoffs and 103,362 actual counter wins, with an O10 bound.
+This is a complete later-position result; earlier opening counts are unchanged.
 
 The [generalized43 opening controller](strategy_extensions/general43_openings.md)
 completes `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4.
-The exact inventory is now **45,827 fourths and 301 thirds**, with 289
-thirds in the fixed-O3=91 subfamily. The new [117-root guard](general43_guard/README.md)
+That earlier source union reached **45,827 fourths and 301 thirds**, with 289
+thirds in the fixed-O3=91 subfamily. Its [117-root guard](general43_guard/README.md)
 covers every fifth continuation after X4=`{0,1,43,91}` and
 O4=`{4,20,33,62}`, by O8. Its independent source and actual-play gates
 include 768,731 normal-controller calls; the opening composition binds
@@ -647,6 +749,19 @@ Even after any two complete rounds have been prescribed, some legal continuation
 **The game with all 75 axes and any two prescribed body diagonals is a draw.** After a center opening, O can block the two chosen diagonals in the first two replies and then defend every axis. After any of the 124 noncentral openings, taking the center defends all 75 axes and all ten nonaxial lines through the center simultaneously. That leaves 24 diagonals on which X could still win. The proof uses disjoint twelve-cell local games and matched pairs after two rounds. Strategy stealing rules out an O win from the empty board under the restricted ordinary rules. [Axis defense](AXES.md)
 
 ## Verification
+
+The [last4 composition workflow](../.github/workflows/last4_composition.yml)
+freshly replays both main sources, both complete interception guards, both
+dispatchers, the ordinary controller, and the second-position adapter.
+It regenerates and byte-compares their deterministic receipts. The final
+opening-set census has its own command:
+
+```sh
+python3 -B ordinary-5x5x5/second0_openings/inventory.py
+```
+
+Run that command from the repository root. Package READMEs give each full
+source replay command and its explicit earlier-source premises.
 
 From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler, Python 3.10 or later, and Node.js.
 

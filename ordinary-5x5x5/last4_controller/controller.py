@@ -403,7 +403,9 @@ class _Endpoint:
     def start(self):
         return self.module.start()
     def advance(self,state,xp):
-        if self.family is None:
+        # The pinned endpoint's after_four branch computes its setup reply
+        # without reading a provider. Load its archives at the first use.
+        if self.family is None and state["kind"] != "after_four":
             self.family = self.module.Family()
         return self.module.advance(state,xp,self.family)
 

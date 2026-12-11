@@ -3,9 +3,11 @@
 **The ordinary 5×5×5 game from the empty board remains unsolved.** No entire
 first-move class has been closed. The certificates below prove their stated
 continuations; later-position counts are not a percentage of the full game.
-The exact completed inventory is now **45,827 fourth positions and 408
-third positions**. The new 120-third route leaves `{0,1,4}` open and adds
-no complete second-move class.
+The exact completed inventory is now **45,827 fourth positions and 409
+third positions**. The completed `{0,1,4}` route also closes X2=0 and
+X2=4 after X1=1 and O1=62. Together with five earlier choices, seven
+second-X choices are now complete in that fixed first-move frame;
+the other 116 remain outside the completed second-position inventory.
 
 ## Complete continuations
 
@@ -14,7 +16,13 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
-| All 120 thirds `X3={0,1,t}`, against O2=`{33,62}`, except `t=4` | The [broad opening route](broad_counter_openings/README.md) plays O3=4 and binds all 14,280 fourth and 1,670,760 fifth replies. It checks 1,380 retimed sixth bindings from the three exceptional forced fifths. Of the 120 thirds, 15 were already complete; the other 105 raise the exact inventory from 303 to **408 thirds**, preserving all 45,827 fourths and the 289 fixed-O3=91 thirds. Earlier source theorems remain explicit premises. There is no uniform early permanent-handoff claim and no new concrete Lean theorem for these external archives. `{0,1,4}` remains open. |
+| Two second positions after X1=1, O1=62 | The [completed second-position adapter](second0_openings/README.md) defends X2=0 with O2=33 and X2=4 with O2=93. It binds all 242 third entries and 28,798 fourth interfaces, preserves source states under the exact line-preserving symmetry, and checks ordinary terminal handling. The [exact census](second0_openings/inventory.py) adds the formerly absent `{0,1,4}` third to give **45,827 fourths and 409 thirds**, retaining the 289 fixed-O3=91 thirds. These two continuations join the five earlier second-X choices; no entire first-move class is closed. |
+| Third position `X3={0,1,4}`, against O2=`{33,62}` | The [complete last4 controller](last4_controller/README.md) plays O3=3. Its fresh gate binds all 119 physical fourth replies, 13,923 ordered fourth/fifth histories, 6,902 canonical fifth states and 6,892 distinct two-endpoint counter roots. All 26,910 waiting X6 bindings, 452 waiting X7 bindings and required source interfaces are checked. Earlier complete sources are explicit premises; future counter play follows the generic Lean LocalBook theorem. Eleven complete ordinary-play fixtures exercise the implementation. No uniform early-handoff bound or new concrete Lean archive theorem is claimed. |
+| Both last4 early104 main and interception families | The [main sources](last4_early104_main/README.md) complete 468,268 H8 positions: 467,987 direct defenses and 281 complete H9 books with 30,629 fresh leaves. The [guards](last4_early104_guards/README.md) cover both 6,216-root pair families and separate owned91 entries, reaching permanent pure defense by O10 for ghost63 and O13 for ghost123. Each [dispatcher](last4_early104/README.md) checks 114 H6 roots, 12,882 ordered H6/H7 bindings and all 714,951 H7/H8 bindings. Full gates replay the concrete certificates, finite child books and actual source interfaces; these external source proofs now feed the completed last4 composition. |
+| Both primary source families in the `{0,1,4}` route | The [complete last4 primary package](last4_sources/README.md) supplies all 493,810 X7 positions: 493,698 direct pure defenses and 112 complete 111-reply H8 books. Its fresh gates replay 22,410 original allocations, every direct occupied-board matching, all 12,432 book leaves and 1,493,862 actual source calls. Sixteen pure-defense fixtures continue to full-board draws; the sources reach permanent defense by O8. These external Python/C++ source proofs are now bound by the completed last4 composition above. |
+| Four compact interception families in the `{0,1,4}` route | The [complete last4 fiber package](last4_fibers/README.md) covers all 24,864 H8 positions: 24,852 direct pure defenses and twelve complete 109-reply H9 books. Its fresh gates check all 49,728 ordered H7/H8 bindings, 2,616 H8/H9 bindings, 78,340 actual source calls and twelve full-board pure continuations. Each of the 448 H7 parents reaches permanent pure defense by O8 or O9. The source contracts preserve finite depth and continue after virtual O wins. These external Python source proofs are now bound by the completed last4 composition above. |
+| Five exact setup collisions in the `{0,1,4}` route | The [last4 literal package](last4_literals/README.md) supplies three complete 113-reply H6 books and two direct H7 certificates. Its fresh public gate checks all 341 terminal certificates, 339 actual book callbacks, and 566 continuation calls across ten full-board pure-defense fixtures. Every source reaches a permanent pure defense by O7 and continues through virtual O wins. All 22 code/data inputs are pinned. This external Python source proof is now bound by the completed last4 composition above. |
+| All 120 thirds `X3={0,1,t}`, against O2=`{33,62}`, except `t=4` | The [broad opening route](broad_counter_openings/README.md) plays O3=4 and binds all 14,280 fourth and 1,670,760 fifth replies. It checks 1,380 retimed sixth bindings from the three exceptional forced fifths. Of the 120 thirds, 15 were already complete; the other 105 raised that source union from 303 to **408 thirds**, preserving all 45,827 fourths and the 289 fixed-O3=91 thirds. Earlier source theorems remain explicit premises. There is no uniform early permanent-handoff claim and no new concrete Lean theorem for these external archives. The excluded `{0,1,4}` root is now supplied by the separate O3=3 controller above. |
 | All 6,783 quiet fifth positions containing `{0,1,91}`, before O5=43 against `{4,20,33,62}` | The [complete broad counter guard](broad_counter_guard/README.md) proves ordinary nonloss using all five completed source providers. Its gate binds 260,129 reachable X6 sets and all 780,045 ordered X5/X6 histories; all forced and one-sided continuations and all 7,877 small-source entries are checked. It executes 318,742 actual transitions with zero missing contracts. Every two-sided state satisfies the published generic LocalBook theorem; equal preview replies recurse with a strictly decreasing finite-board rank. This theorem covers future play without claiming an exhaustive Cartesian callback replay or an early O10 bound. Concrete external source books are not newly formalized in Lean. |
 | All 246,904 nonwinning take31 X7 positions | The [complete take31 source](broad_counter_sources/take31/README.md) gives actual O7 replies and a permanent pure defense by O8. Its gate freshly checks 11,240 original allocations, all 246,888 direct occupied-board matchings, and all 1,776 leaves of 16 complete response books. Every one of the 6,551 quiet X6 starts and 740,263 X6/X7 histories is bound, with 742,039 actual controller calls. This is an executable Python/C++ source proof, without a prior source-theorem premise. The completed broad guard above now supplies its ordinary composition. |
 | All 7,877 small-interception X7 positions against O6=`{4,20,33,43,62,104}` | The [complete small source](broad_counter_sources/small7877/README.md) gives a permanent pure defense by O8. It has 7,239 direct O7 entries and 638 complete one-response books. Fresh replay checks 54,386 assigned certificates, 47,147 distinct X8/O7 boards and all 70,818 actual response bindings. It supplies the shared-endpoint and unsafe-primary obligations of the broad counter construction. This is a Python source proof, with no prior source-theorem premise; opening counts and the empty-board status are unchanged. |
@@ -32,7 +40,7 @@ O4=`{4,33,62,91}`.
 | All 266,916 fifth roots containing `{1,120}`, against O4=`{0,33,62,91}`, with 124 free | The [complete normal fifth controller](strategy_extensions/normal_fifth_complete.md) adds the 24 forced O5 replies to the earlier 266,892 safe starts. All 2,736 ordinary block exchanges and 20 clean-source interceptions are checked; four new corner guards freshly replay 335 original certificates. The uniform bound is O10. The 6,903 roots already owning 124 and all earlier opening obligations remain separate. |
 | Normal source with only two fixed X marks | The [generalized normal controller](strategy_extensions/general_normal_prefix.md) covers all 7,673,829 nonwinning X6 sets containing `{1,120}` against O5=`{0,33,62,91,124}`, by O9. It also closes 266,892 fifth roots where O5=124 is safe. All 3,066 current fours reset the live incidence to at most two; 346,458 subsequent bindings and the new finite interfaces are checked. The three completed source theorems remain explicit premises; no earlier opening count changes. |
 | Two inner X7 sources with only three fixed X marks | The [generalized inner sources](strategy_extensions/inner_counter_extension.md) each cover all 7,160,235 nonwinning positions: X7 contains `{1,u,120}`, O6=`{0,33,62,91,124}` plus the other cell of `{31,93}`. The bounds are O8 for u=93 and O9 for u=31. Reordering forced replies, deleting seven redundant pairs, and ten small fork allocations replace a new large response archive. These are source theorems; earlier opening coverage is unchanged. |
-| Five second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. This does not cover all 123 legal second-X moves. |
+| Five earlier second-X choices after X1=1, O1=62 | The complete [two-round source](two_round/README.md), its line-preserving images, and the [second two-round source](two_round_121/README.md) cover X2=37 or 57 with O2=33, X2=67 or 87 with O2=93, and X2=121 with O2=31 or 91. The two new choices above bring the known total to seven of the 123 legal second-X moves. |
 | Earlier 284 specified third roots containing 1, with O2=`{33,62}` | The [endpoint-zero source union](strategy_extensions/endpoint0_120_reuse.md) preserves all 283 previous policies and adds `{0,1,120}` after O3=91. Its 119 new X4 bindings, together with the 33,677 bindings in the pinned prior theorem, cover all 33,796 obligations. The older `{1,4,120}` policy still has priority O3=0. |
 | X3=`{1,4,120}`, with O2=`{33,62}` | The [complete move-order bypass](strategy_extensions/endpoint_third_bypass.md) plays O3=0. All 118 nonexceptional X4 replies transpose exactly into the uniform endpoint family; X4=91 enters two complete one-block sources. Every continuation closes by O10, and the exceptional branch closes by O7. The full gate checks all 119 X4 replies and 25,990 actual new-source handoffs. |
 | 45,807 fourth-move roots containing 1, with O3=`{33,62,91}` | The [latest source union](strategy_extensions/endpoint0_120_reuse.md) retains the entire 45,806-root inventory and adds `{0,1,4,120}`. Every stated continuation reaches an O win or permanent defense by O10. |
@@ -69,7 +77,7 @@ The repository also retains its earlier complete normal, companion,
 corner, double-interception and fixed-prefix families. Their starting
 conditions must be established before invoking them.
 
-The five second-move entries above follow from two explicit symmetries:
+The five earlier second-move entries above follow from two explicit symmetries:
 swap x and y; or apply the common rank permutation exchanging 1 and 3,
 then reflect z. Both fix cells 1 and 62 and preserve every winning line.
 They transport the two complete two-round source policies without adding
@@ -234,15 +242,21 @@ give no additional opening count by themselves.
 
 ## Concrete remaining obligations
 
-The newly completed O3=4 route handles every third `{0,1,t}` except
-`{0,1,4}` against O2=`{33,62}`. The latter's proposed O3=3 strategy still
-needs its complete two primary sources, early setup interceptions and
-shared-endpoint continuations. Candidate search coverage does not discharge
-those obligations. Completing that third would close the selected
-X2=0/O2=33 continuation, but other second moves and first-move classes
-would still remain.
+The O3=4 route handles 120 thirds `{0,1,t}` against O2=`{33,62}`;
+the remaining `{0,1,4}` third now has its complete O3=3 strategy.
+The second-position adapter and exact census close X2=0/O2=33 and
+X2=4/O2=93 after X1=1, O1=62. The seven known complete second-X
+choices are `{0,4,37,57,67,87,121}`. The other 116 legal second choices
+and all full first-move classes still need completed strategies.
 
-The [cumulative source selector](strategy_extensions/uniform_endpoint_prefix_reuse.md)
+The next source target is the complementary family of **6,903 fifth
+positions containing `{1,120,124}` against O4=`{0,33,62,91}`**.
+Some entries already reuse completed sources, but the entire family is
+not complete. Its source candidates and conditional reductions do not
+increase the completed opening census. This O4 frame differs from the
+completed initially-owned-124 family with O4=`{4,33,62,91}` above.
+
+The earlier [cumulative source selector](strategy_extensions/uniform_endpoint_prefix_reuse.md)
 certifies 41,821 of the 273,819 main fifth-move roots. Its exact complement
 has 231,998 roots, all quiet and with both setup corners free. Every main
 root containing any additional cell in `{0,20,37,57,100,124}` is complete.
@@ -250,12 +264,13 @@ Within the 260,104 quiet roots with both setup corners free, 28,106 belong
 to the enlarged union. No incomplete regular fourth root has only one or
 two missing fifth children. All 119 endpoint fourth roots are now included:
 118 use O4=0, and the final a=0 entry uses O4=3.
-The latest fixed-O3=91 frontier has 472 roots with one missing fourth child.
+That earlier fixed-O3=91 selector has 472 roots with one missing fourth child.
 After retaining the older alternate O3 policies, the
 [combined selector](strategy_extensions/endpoint0_120_reuse.md) leaves
 **468** unresolved nearest third positions: 452 lack a completed child
 at X4=4 and 16 at X4=120 in that fixed frame.
-These are limitations of the selected opening policies. Earlier side
+These are historical limitations of those selected opening policies, not
+the current 409-third union. Earlier side
 branches remain, and no entire first-move class is closed.
 
 A separate move-order adoption supplies 32 further complete delayed

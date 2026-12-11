@@ -1,0 +1,66 @@
+{
+  "format": "OWNED124-SPECIAL104-DELIVERY-V1",
+  "complete_exact_32_sources": true,
+  "maximum_round": 9,
+  "fresh_pure_terminal_checks": 4848,
+  "no_whole_fifth_or_opening_claim": true,
+  "files": {
+    "exploration/recovered_next_global/owned124_work/peer_special104/domains.py": {
+      "blob": "7f722ba3c5e73f311c8e66d4637eebeb563c1225",
+      "bytes": 5189,
+      "sha256": "1219d2d87a3bfc74d09f172294d24bccc82ada285b0c7b5a0e3a59d54b916281"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/verify.py": {
+      "blob": "36a51de9f98907cf63eadb8d0e10e29c34543bdf",
+      "bytes": 5189,
+      "sha256": "79352ee6d499be7526674fdeb85bf5a611131cf5dde15293fedaebfade026d47"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/assemble.py": {
+      "blob": "aadb6d318eef4245c5d865ef72d4a236654c6eb0",
+      "bytes": 2252,
+      "sha256": "9c39437ed616d8894c37d3450b05a3ec5f2d4a3ebce81d748ef8371346929a04"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/complete002/catalog.json": {
+      "blob": "0dbb485e5f746b80151ce86c09f95c0b4a45ecfa",
+      "bytes": 286706,
+      "sha256": "34236fb31e65d3bbd20bf3da034647c341af936d3b423e383a4a141198d4d496"
+    },
+    "exploration/recovered_next_global/owned124_work/selected104_tasks.json": {
+      "blob": "33347d628738583234b44c01d9190fbe70ee55cc",
+      "bytes": 6761,
+      "sha256": "49677764a4aa58f2224a9bf2bca4f9d7634e6d1dbef949d185b21420c1b1f3c7"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/complete002/verified.json": {
+      "blob": "d1fdd78b14dbf2f1bd229e7791e93a247a4bb884",
+      "bytes": 3113,
+      "sha256": "f6cfe4fb23a9d1b1f2d009eb54059289e44d812851e3ed554b5a3ab76d9dc68a"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/complete002/performance.json": {
+      "blob": "5ab2ecd273b3052295bd024d7eb5ecd54f38e8cc",
+      "bytes": 55,
+      "sha256": "d663d185664938e42e2111e3bf6767e1116b349b9213774aa855f80b3930f642"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/complete002/README.md": {
+      "blob": "d1a424171cee369128d52b9dee51704118fe2691",
+      "bytes": 2891,
+      "sha256": "a125b0df8581223bf7ae262905ac8de2a7179509eb8c58e6df4154f9e4390801"
+    },
+    "exploration/recovered_next_global/owned124_work/peer_special104/complete002/release.json": {
+      "blob": "806c295a8b0e0e8d42405d2560674dc36ebce450",
+      "bytes": 2059,
+      "sha256": "1d80c9ec06eafad96a179c1f9378534cc35f4b281a0436c6271b2c53c5be61b6"
+    }
+  },
+  "readonly_audits": {
+    "exploration/recovered_next_global/owned124_work/peer_special104/second0_inventory_readonly.json": {
+      "blob": "6be4f1487349e703e4f5c65594f9ddf80ca95789",
+      "bytes": 1394,
+      "sha256": "a7098bd2f51c1a4a8f40c3510412fc5c9f56133aacd23ffae3bf883067b7b45a"
+    },
+    "exploration/recovered_next_global/owned124_work/reviews/special104_cold_readonly.json": {
+      "blob": "8b25e8c57785ab592aadc379e7261f9f1f0ef5e2",
+      "bytes": 1669,
+      "sha256": "0459ff2a5381637822097b875d71c640b8e69e61c548c177107a4ac99573d217"
+    }
+  }
+}

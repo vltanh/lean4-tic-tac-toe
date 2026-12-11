@@ -1,0 +1,101 @@
+name: Last4 early104 sources and opening composition
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_composition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_composition.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  main:
+    name: Replay early104 main${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [63, 123]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Fresh local games, actual matchings and every finite book leaf
+        run: python3 -B -u ordinary-5x5x5/last4_early104_main/verify.py --ghost "${{ matrix.ghost }}"
+
+  guards:
+    name: Replay early104 guard${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [63, 123]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Save deterministic guard and pair receipts
+        run: |
+          cp "ordinary-5x5x5/last4_early104_guards/ghost${{ matrix.ghost }}/verified.json" /tmp/guard-expected.json
+          cp "ordinary-5x5x5/last4_early104_guards/ghost${{ matrix.ghost }}/own100/verified.json" /tmp/pair-expected.json
+      - name: Replay every guard source and all finite descendants
+        run: python3 -B -u ordinary-5x5x5/last4_early104_guards/verify.py --ghost "${{ matrix.ghost }}"
+      - name: Compare deterministic completed receipts
+        run: |
+          diff -u /tmp/guard-expected.json "ordinary-5x5x5/last4_early104_guards/ghost${{ matrix.ghost }}/verified.json"
+          diff -u /tmp/pair-expected.json "ordinary-5x5x5/last4_early104_guards/ghost${{ matrix.ghost }}/own100/verified.json"
+
+  dispatcher:
+    name: Replay early104 dispatcher${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [63, 123]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Bind both completed providers to every actual dispatcher entry
+        run: python3 -B -u ordinary-5x5x5/last4_early104/verify.py --ghost "${{ matrix.ghost }}" --report /tmp/early104-verified.json
+      - name: Compare deterministic completed dispatcher receipt
+        run: diff -u "ordinary-5x5x5/last4_early104/ghost${{ matrix.ghost }}/complete/verified.json" /tmp/early104-verified.json
+
+  openings:
+    name: Replay last4 and both second-position adapters
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay last4 source-dependent ordinary composition
+        run: python3 -B -u ordinary-5x5x5/last4_controller/controller_verify.py --report /tmp/last4-verified.json
+      - name: Compare deterministic completed third-position receipt
+        run: diff -u ordinary-5x5x5/last4_controller/verified.json /tmp/last4-verified.json
+      - name: Replay both second-position adapters and their symmetries
+        run: python3 -B -u ordinary-5x5x5/second0_openings/verify.py --report /tmp/second0-verified.json
+      - name: Compare deterministic completed second-position receipt
+        run: diff -u ordinary-5x5x5/second0_openings/verified.json /tmp/second0-verified.json
+      - name: Rebuild the exact completed opening inventory
+        run: python3 -B ordinary-5x5x5/second0_openings/inventory.py --report /tmp/opening-inventory.json
+      - name: Compare the deterministic opening inventory
+        run: diff -u ordinary-5x5x5/second0_openings/inventory_verified.json /tmp/opening-inventory.json

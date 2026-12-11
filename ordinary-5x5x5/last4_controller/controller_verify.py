@@ -60,10 +60,20 @@ def fresh_actual_policy(family,state):
     inner,flip = c.unwrap(state)
     if inner["kind"] == "policy":
         bound = inner["policy"]
-        check_bound(bound)
+        occupied = check_bound(bound)
         payload = bound["payload"]
         if payload["mode"] != "pure":
             return 0
+        seen = set()
+        while "certificate" not in payload:
+            assert id(payload) not in seen
+            seen.add(id(payload))
+            assert payload["mode"] == "pure" and payload["remaining"] == 0
+            assert c.c.policy_shape(payload) == occupied
+            payload = payload["payload"]
+            assert isinstance(payload,dict)
+        assert payload["mode"] == "pure" and payload["remaining"] == 0
+        assert c.c.policy_shape(payload) == occupied
         cert = family.endpoint.module.transport_certificate(payload["certificate"],flip)
         c.proof.v.check_cert(set(state["x"]),set(state["o"]),cert)
         return 1
@@ -226,19 +236,30 @@ def run():
         lines = independent_lines()
         family = c._SourceBoundFamily()
         assert family.inputs == pins
-        summary,duals = binding.bindings(family,True,progress)
-        assert summary["distinct_initial_dual_states"] == 6892
-        assert summary["counts"]["canonical_wait_X6_bindings"] == 26910
-        assert summary["counts"]["canonical_wait_X7_bindings"] == 452
-        for n,(_,state) in enumerate(sorted(duals.items()),1):
+        checked_duals = 0
+        def check_dual(state):
+            nonlocal checked_duals
             x,o = c.cells(state["x"]),c.cells(state["o"])
             a,b = state["endpoints"]
             assert {a,b} <= c.BOARD-x-o and len(x) == len(o)
             assert any({a,b} <= line <= o|{a,b} for line in lines)
             assert check_bound(state["left"]) == (x|{a},o|{b})
             assert check_bound(state["right"]) == (x|{b},o|{a})
-            if n%512 == 0:
-                progress("two_LocalBook_bindings",roots=n)
+            checked_duals += 1
+            if checked_duals%512 == 0:
+                progress("two_LocalBook_bindings",roots=checked_duals)
+        summary,duals = binding.bindings(family,True,progress,check_dual=check_dual)
+        dual_count = len(duals)
+        assert summary["distinct_initial_dual_states"] == checked_duals == dual_count == 6892
+        assert summary["counts"]["canonical_wait_X6_bindings"] == 26910
+        assert summary["counts"]["canonical_wait_X7_bindings"] == 452
+        # Every exact distinct payload has already received the same complete
+        # LocalBook boundary check; the deduplication keys are no longer needed.
+        duals.clear()
+        # These are deterministic derived books, not source data or checked
+        # results. The source's start() rebuilds them from its pinned rows.
+        for frame in c.FIBERS:
+            family.providers[frame]._books.clear()
         # The generic theorem applies to all these actual roots. Its exact
         # equality/inequality dispatch is implemented by the pinned counter.py.
         # It needs no safeTwo premise or uniform early handoff bound.
@@ -247,7 +268,11 @@ def run():
         plays,play_calls,flat_checks = full_plays(family,lines)
         family.pin_check()
         calls = dict(sorted(family.calls.items()))
-        progress("last4_composition_complete",dual_roots=len(duals))
+        # All provider checks and play fixtures are complete. The report keeps
+        # their exact summaries; retaining the source-bound family would keep
+        # its large provider tables and derived entry sets alive unnecessarily.
+        del family
+        progress("last4_composition_complete",dual_roots=dual_count)
     assert c.runtime.state() == before and c.proof_inputs() == pins
     class Exit(Exception):
         pass
@@ -267,7 +292,7 @@ def run():
         "completed_source_receipts_and_exact_pins_checked":True,
         "prior_endpoint_source_is_explicit_pinned_premise":True,
         "finite_setup_and_interception_bindings":summary,
-        "two_LocalBook_roots":len(duals),
+        "two_LocalBook_roots":dual_count,
         "generic_counter_theorem":"FiveCube.CounterDefense.two_endpoint_nonloss_of_books",
         "counter_theorem_file":"ordinary-5x5x5/FiveCube/CounterDefenseGeneral.lean",
         "all_remaining_counter_callbacks_executed":False,

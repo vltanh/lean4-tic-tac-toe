@@ -50,6 +50,10 @@ and terminal-shape fixtures. The completed source contracts supply every
 later history; the sample playouts are interface checks. No uniform early
 handoff round or concrete Lean theorem for this adapter is claimed.
 
+The combined replay checks both current and peak resident memory against a
+384 MiB budget. The shared exact runtime keeps its existing 512 MiB address-space
+limit, and each earlier source gate retains its own resource limits.
+
 Independent conditional geometry:
 
 ```sh

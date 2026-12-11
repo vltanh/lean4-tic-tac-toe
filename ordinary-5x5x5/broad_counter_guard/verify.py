@@ -13,6 +13,7 @@ from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 import argparse
+import gc
 import hashlib
 import json
 import os
@@ -97,10 +98,16 @@ def progress(phase, **kw):
         return {"hits": value.hits, "misses": value.misses,
                 "maxsize": value.maxsize, "currsize": value.currsize}
 
+    before_gc = rss()
+    # Recursive augmenting-path closures form unreachable reference cycles.
+    # Collect between batches so interpreter GC scheduling cannot retain them.
+    collected = gc.collect()
     current = rss()
     exact = c.proof.v.defender
     diagnostics = {
         "rss_kib": current,
+        "rss_before_gc_kib": before_gc,
+        "garbage_collected": collected,
         "local_setup": cache_info(c.proof.v.local_setup),
         "response_setup": cache_info(c.proof.response.setup),
         "completed_games": cache_info(exact),

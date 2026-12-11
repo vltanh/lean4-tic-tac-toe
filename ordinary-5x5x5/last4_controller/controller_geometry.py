@@ -12,6 +12,7 @@ from pathlib import Path
 import argparse
 import hashlib
 import json
+import zlib
 if __package__:
     from . import controller as c
 else:
@@ -85,12 +86,28 @@ def exact_entries(router):
     counts["literals"] = len(LITERALS)
     return counts,digests
 
-def bindings(router,actual_old_endpoint=False,progress=None):
+def bindings(router,actual_old_endpoint=False,progress=None,check_dual=None):
     digest = hashlib.sha256()
     counts = Counter()
     fifths = {}
+    seen_fifths = set()
     sixth_waits = {}
     first_duals = {}
+    def exact_key(state):
+        raw = c.encoded(state)
+        if check_dual is None:
+            return raw
+        # Lossless compression keeps exact payload equality, without a hash
+        # collision assumption or a retained copy of each large finite book.
+        packed = zlib.compress(raw,1)
+        assert zlib.decompress(packed) == raw
+        return packed
+    def remember_dual(state):
+        key = exact_key(state)
+        if key not in first_duals:
+            if check_dual is not None:
+                check_dual(state)
+            first_duals[key] = state if check_dual is None else None
     def record(phase,arrivals,state):
         digest.update(c.encoded([phase,arrivals,state["reply"],state["x"],state["o"],
                                  state.get("phase",state["kind"])]))
@@ -116,22 +133,25 @@ def bindings(router,actual_old_endpoint=False,progress=None):
             assert fifth["kind"] == "mapped"
             inner,flip = c.unwrap(fifth)
             assert len(inner["x"]) == len(inner["o"]) == 5
-            key = c.encoded(inner)
-            fifths.setdefault(key,inner)
+            key = exact_key(inner)
+            if key not in seen_fifths:
+                seen_fifths.add(key)
+                counts["canonical_X5_phase_"+inner["kind"]] += 1
+                if inner["kind"] == "dual":
+                    remember_dual(inner)
+                else:
+                    fifths[c.encoded(inner)] = inner
             counts["physical_new_X4_X5"] += 1
             counts["physical_X5_phase_"+inner["kind"]] += 1
             record("new_X5",[p,xp],fifth)
         if progress and n%16 == 0:
-            progress("initial_fifths",fourths=n,canonical_fifths=len(fifths))
+            progress("initial_fifths",fourths=n,canonical_fifths=len(seen_fifths))
     assert counts["physical_X4"] == 119
     assert counts["physical_new_X4_X5"] == 13806 and counts["prior_endpoint_X5_bindings"] == 117
-    assert len(fifths) == 6902
+    assert len(seen_fifths) == 6902
+    assert len(fifths)+counts["canonical_X5_phase_dual"] == 6902
     for n,(_,inner) in enumerate(sorted(fifths.items()),1):
         kind = inner["kind"]
-        counts["canonical_X5_phase_"+kind] += 1
-        if kind == "dual":
-            first_duals[c.encoded(inner)] = inner
-            continue
         assert kind in c.WAIT and kind != "one_fiber6"
         x,o = c.cells(inner["x"]),c.cells(inner["o"])
         for xp in sorted(c.BOARD-x-o):
@@ -145,11 +165,11 @@ def bindings(router,actual_old_endpoint=False,progress=None):
             if sixth["kind"] == "one_fiber6":
                 sixth_waits.setdefault(c.encoded(sixth),sixth)
             elif sixth["kind"] == "dual":
-                first_duals.setdefault(c.encoded(sixth),sixth)
+                remember_dual(sixth)
             else:
                 assert sixth["kind"] in ("policy","OWIN")
-        if progress and n%256 == 0:
-            progress("waiting_fifths",canonical_fifths=n,
+        if progress and n%64 == 0:
+            progress("waiting_fifths",canonical_waiting_fifths=n,
                      X6_bindings=counts["canonical_wait_X6_bindings"])
     assert len(sixth_waits) == 4
     for _,inner in sorted(sixth_waits.items()):
@@ -168,7 +188,7 @@ def bindings(router,actual_old_endpoint=False,progress=None):
     summary = {
         "physical_X4":counts["physical_X4"],
         "physical_X4_X5":counts["physical_new_X4_X5"]+counts["prior_endpoint_X5_bindings"],
-        "canonical_fifths":len(fifths),"distinct_waiting_X6_states":len(sixth_waits),
+        "canonical_fifths":len(seen_fifths),"distinct_waiting_X6_states":len(sixth_waits),
         "distinct_initial_dual_states":len(first_duals),
         "counts":dict(sorted(counts.items())),
         "exact_source_entry_counts":entry_counts,"source_entry_digests":entry_digests,

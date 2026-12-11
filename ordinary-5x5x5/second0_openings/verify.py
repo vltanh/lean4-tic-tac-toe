@@ -9,6 +9,7 @@ from collections import Counter
 from itertools import combinations
 from pathlib import Path
 import argparse
+import gc
 import hashlib
 import json
 import resource
@@ -18,6 +19,20 @@ if __package__:
 else:
     import strategy as s
 d = s.d
+
+COMPOSITION_RSS_KIB = 384*1024
+
+def composition_memory(runtime):
+    # This process imports and exercises both complete third providers. Their
+    # own source gates retain their existing budgets. The shared exact runtime
+    # still applies and restores its unchanged 512 MiB address-space limit.
+    collected = gc.collect()
+    current = runtime.current_rss()
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    assert max(current,peak) <= COMPOSITION_RSS_KIB, (current,peak)
+    return {"current_rss_kib":current,"peak_rss_kib":peak,
+            "composition_rss_budget_kib":COMPOSITION_RSS_KIB,
+            "cyclic_objects_collected":collected}
 
 def independent_lines():
     answer = set()
@@ -202,7 +217,7 @@ def run():
         family = s._SourceBoundFamily()
         assert family.inputs == pins
         bindings = entry_bindings(family,True)
-        runtime.collect_and_check()
+        composition_memory(runtime)
         plays = full_plays(family)
         draws = draw_interfaces()
         family.pin_check()
@@ -231,7 +246,7 @@ def run():
     }
     performance = {"seconds":time.monotonic()-started,
                    "peak_rss_kib":resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-                   **runtime.collect_and_check()}
+                   **composition_memory(runtime)}
     return report,performance
 
 if __name__ == "__main__":
