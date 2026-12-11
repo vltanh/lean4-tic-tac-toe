@@ -73,6 +73,7 @@ def main(a):
     lease=(out/'writer.lock').open('a+b');fcntl.flock(lease,fcntl.LOCK_EX|fcntl.LOCK_NB)
     assert not(out/'positive.jsonl').exists() and not(out/'report.json').exists()
     libpath=d.HERE/'build/main_neighbor_api.so';pinpath=libpath.with_suffix('.sha256')
+    libpath.parent.mkdir(parents=True,exist_ok=True)
     fingerprint=c.meta(NEIGHBORS/'neighbor_api.cpp')['sha256']+c.meta(NEIGHBORS/'engine/native_finder.cpp')['sha256']
     if not libpath.exists() or not pinpath.exists() or pinpath.read_text().strip()!=fingerprint:
         tmp=libpath.with_suffix('.next.so')

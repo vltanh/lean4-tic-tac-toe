@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/early104_neighbors.yml'
       - 'exploration/recovery_checkpoint/run_early104_neighbors_ci.py'
+      - 'exploration/recovered_early104_h8/repair_main_neighbors.py'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,12 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "base_checkpoint": "2ba969e8f4636fd2153913e96358037d54ea9a13",
+  "clean_detached_worktree": true,
+  "missing_build_directory_reproduced_in_CI": true,
+  "mkdir_before_native_link": true,
+  "archive_hashes_and_proof_pins_passed": true,
+  "both_native_libraries_built": true,
+  "one_second_bounded_reconstruction_exited_cleanly": true,
+  "source_gate_claimed": false
+}
