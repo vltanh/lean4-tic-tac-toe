@@ -13,13 +13,22 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [two complete last4 primary sources](last4_sources/README.md) cover all
+493,810 specified X7 positions. Fresh gates replay 22,410 original allocations,
+493,698 direct occupied-board matchings and all 12,432 leaves in 112 complete
+forced-response books. They execute 1,493,862 actual pre-handoff API calls and
+sixteen full-board pure-defense fixtures. Each source reaches a permanent pure
+defense by O8 and continues after virtual O wins. These are external Python/C++
+certificate proofs. The earlier `{0,1,4}` third still needs the early104
+families and the complete ordinary composition; opening counts are unchanged.
+
 The [four complete last4 fiber sources](last4_fibers/README.md) now cover all
 24,864 H8 positions in the compact interception families. Fresh replay checks
 24,852 direct pure certificates and 1,308 leaves in twelve complete later
 response books, then all 49,728 ordered H7/H8 bindings and 2,616 H8/H9 bindings.
 The gates execute 78,340 source calls and twelve full-board continuations.
 These sources reach permanent pure defenses by O8 or O9. The `{0,1,4}` third
-position still needs both primary sources, early104 continuations, and their
+position still needs the early104 continuations and the complete
 ordinary composition; the completed opening inventory is unchanged.
 
 The [five last4 literal sources](last4_literals/README.md) now supply the three
@@ -28,8 +37,8 @@ collisions in the remaining `{0,1,4}` route. Fresh replay checks 341 terminal
 certificates, all 339 book callbacks, and ten complete pure-defense playouts.
 The source API continues after virtual O wins and reaches a permanent pure
 defense by O7. These local continuations leave the earlier opening inventory
-unchanged; the large primary sources and remaining setup families are still
-required to close that third position.
+unchanged; the remaining early104 setup families and complete ordinary
+composition are still required to close that third position.
 
 The [broad counter opening route](broad_counter_openings/README.md) now completes
 all 120 thirds `X3={0,1,t}`, against `O2={33,62}`, except `t=4`, by playing
