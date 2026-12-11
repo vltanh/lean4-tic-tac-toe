@@ -1,0 +1,144 @@
+{
+  "format": "SMALL-C-EXACT-POSITIVE-V1",
+  "scope": "One actual post-O8 pure allocation and two exact equivalent source entries; no complete small-source claim.",
+  "name": "C",
+  "actual_x8": [
+    0,
+    1,
+    6,
+    16,
+    21,
+    41,
+    91,
+    116
+  ],
+  "actual_o8": [
+    4,
+    11,
+    20,
+    33,
+    43,
+    62,
+    66,
+    104
+  ],
+  "certificate": [
+    0,
+    [
+      438572,
+      5790743,
+      27001656,
+      24436636,
+      13023713
+    ]
+  ],
+  "equivalent_entries": [
+    {
+      "group": 11,
+      "index": 134,
+      "reply_o8": 66
+    },
+    {
+      "group": 66,
+      "index": 342,
+      "reply_o8": 11
+    }
+  ],
+  "row": [
+    [
+      4,
+      11,
+      20,
+      33,
+      43,
+      62,
+      66,
+      104
+    ],
+    0,
+    [
+      438572,
+      5790743,
+      27001656,
+      24436636,
+      13023713
+    ]
+  ],
+  "check": {
+    "format": "SMALL-C-INDEPENDENT-JS-CHECK-V1",
+    "name": "C",
+    "actual_x8": [
+      0,
+      1,
+      6,
+      16,
+      21,
+      41,
+      91,
+      116
+    ],
+    "actual_o8": [
+      4,
+      11,
+      20,
+      33,
+      43,
+      62,
+      66,
+      104
+    ],
+    "certificate": [
+      0,
+      [
+        438572,
+        5790743,
+        27001656,
+        24436636,
+        13023713
+      ]
+    ],
+    "equivalent_entries": [
+      {
+        "group": 11,
+        "index": 134,
+        "reply_o8": 66
+      },
+      {
+        "group": 66,
+        "index": 342,
+        "reply_o8": 11
+      }
+    ],
+    "local_games": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "matching": {
+      "matched": 48,
+      "required": 48,
+      "available": 50
+    },
+    "postblock_max_live": 2,
+    "pure_flat_certificate_checked": true,
+    "complete_small_source": false,
+    "public_python_replay_still_required": true
+  },
+  "checker": {
+    "path": "c_repair_check.cjs",
+    "git_blob": "90bd2c4fa356d0fa0048ec172792130d1b7a904e",
+    "bytes": 4742,
+    "sha256": "980d9bbcc2f2148a09ae8790eb0d21fcc18b62d48821f231b282f57e8f184752"
+  },
+  "discovery": {
+    "mask_hint_blob": "cf6849c894c7291d6b6fda63f3e551377d709d30",
+    "expanded_pool_blob": "a05d37e51034e7dc37906d96cf782b1bbddb47e8",
+    "q46_seed_delivery": "9a8b8be1e601303813e2250b25c1d62be7e90543",
+    "method": "Actual cropped local profiles, winning mask alternatives, and fresh crossing matching. Final acceptance uses the literal local recurrence independently of the discovery solver."
+  },
+  "independent_js_certificate_check": true,
+  "public_python_replay_required": true,
+  "complete_small_source": false
+}

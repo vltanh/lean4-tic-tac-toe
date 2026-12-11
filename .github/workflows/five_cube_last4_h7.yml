@@ -45,16 +45,16 @@ jobs:
         run: >-
           python3 -B -u exploration/recovered_opening_global/last4/h7_pilot/pilot_h7.py
           --ghost ${{ matrix.ghost }}
-          --destination exploration/recovered_opening_global/last4/h7_pilot/results/ghost${{ matrix.ghost }}
-          --mask-file exploration/recovered_opening_global/last4/h7_pilot/mask_hints.json
-          --seconds 170 --queries 44
+          --destination exploration/recovered_opening_global/last4/h7_pilot/results002/ghost${{ matrix.ghost }}
+          --mask-file exploration/recovered_opening_global/last4/h7_pilot/rich_masks001.json
+          --seconds 170 --queries 44 --growth 16 --nodes 1000000 --options 1024 --query-seconds 4 --seed 314120105
       - name: Print exact candidate checkpoint
         if: always()
         run: |
           python3 - <<'PY'
           from pathlib import Path
           import base64, gzip, json
-          root=Path('exploration/recovered_opening_global/last4/h7_pilot/results')
+          root=Path('exploration/recovered_opening_global/last4/h7_pilot/results002')
           files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for p in sorted(root.rglob('*')) if p.is_file() and p.suffix in ('.json','.jsonl')}
           raw=(json.dumps({'candidate_only':True,'complete_source':False,'files':files},sort_keys=True,separators=(',',':'))+'\n').encode()
           print('LAST4_H7_CHECKPOINT_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
@@ -63,6 +63,6 @@ jobs:
         if: always()
         with:
           name: last4-h7-ghost${{ matrix.ghost }}-${{ github.run_id }}
-          path: exploration/recovered_opening_global/last4/h7_pilot/results/
+          path: exploration/recovered_opening_global/last4/h7_pilot/results002/
           if-no-files-found: warn
           retention-days: 30

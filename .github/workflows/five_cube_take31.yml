@@ -15,7 +15,12 @@ permissions:
 jobs:
   propagation:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        shard: [0, 1, 2]
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -24,9 +29,11 @@ jobs:
           persist-credentials: false
       - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
       - name: Restore pinned propagation checkpoint
-        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass013.json.gz --sha256 8ff9d2aafa7fc25eed4be039abab6bc510c06c8c1e428168da5021d989a9cf2e --root exploration/recovered_broad/take31
-      - name: Eight bounded adaptive searches and fresh propagation
-        run: python3 -B -u exploration/recovered_broad/take31/adaptive.py --destination exploration/recovered_broad/take31/adaptive003 --cycles 8 --task-count 384
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass021.json.gz --sha256 5507cefda57a24cd0b99b60540c8eb41efa5323c007da58ed405634849780c18 --root exploration/recovered_broad/take31
+      - name: Compile bounded sharded driver
+        run: python3 -B -c "from pathlib import Path; p=Path('exploration/recovered_broad/take31/adaptive_sharded.py'); compile(p.read_bytes(),str(p),'exec')"
+      - name: Twelve bounded adaptive searches and fresh propagation
+        run: python3 -B -u exploration/recovered_broad/take31/adaptive_sharded.py --destination exploration/recovered_broad/take31/adaptive_sharded001/shard${{ matrix.shard }} --cycles 12 --task-count 384 --shard ${{ matrix.shard }} --shards 3
       - name: Print recoverable candidate checkpoint
         if: always()
         run: |
@@ -46,9 +53,9 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: take31-candidates-${{ github.run_id }}
+          name: take31-candidates-shard${{ matrix.shard }}-${{ github.run_id }}
           path: |
             exploration/recovered_broad/take31/propagation001/
-            exploration/recovered_broad/take31/adaptive003/
+            exploration/recovered_broad/take31/adaptive_sharded001/
           if-no-files-found: warn
           retention-days: 30
