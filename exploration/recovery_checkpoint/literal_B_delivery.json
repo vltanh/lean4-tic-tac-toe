@@ -1,0 +1,53 @@
+{
+  "format": "LAST4-LITERAL-B-COMPLETE-JS-DELIVERY-V1",
+  "complete_isolated_book_js_replay": true,
+  "public_python_replay_still_required": true,
+  "complete_last4_opening": false,
+  "actual_x6": [
+    0,
+    1,
+    4,
+    63,
+    104,
+    123
+  ],
+  "before_o5": [
+    3,
+    20,
+    33,
+    62,
+    93
+  ],
+  "reply6": 124,
+  "children": 113,
+  "pure_H7_leaves": 113,
+  "maximum_source_handoff_round": 7,
+  "no_H8_fallback": true,
+  "files": {
+    "book.json": {
+      "blob": "a0075e963c296422839a781fe4e9ea5c0b919977",
+      "bytes": 19650,
+      "sha256": "9e6c68b0f837d2d1cacd3a732761bed476aa15a672a95b93cb4b63975c5cfc4d"
+    },
+    "verify.cjs": {
+      "blob": "428f90a1c4a393b85dc255d6697e99391761e6ba",
+      "bytes": 5729,
+      "sha256": "62f66f1821567accdf2874599646df64d9112a93dff3b7c58cbc471d13a79b92"
+    },
+    "js_verified.json": {
+      "blob": "c6d2c5ac7e0c8d67a7012c9d96284c7616b44e64",
+      "bytes": 32991,
+      "sha256": "dfdc089043677cddb3772e05d90029f2823da8c5f7d6b982626bc9a7f49dfaae"
+    },
+    "verify.py": {
+      "blob": "61d8081e7dc73793c9dd5465f21f6bce8a3ec53c",
+      "bytes": 3691,
+      "sha256": "2c7267298d59164802805b5291e49de7475f5c9ce8b7a19ddcc8e83231242fe9"
+    },
+    "README.md": {
+      "blob": "d2e60240157ac4e87de47c6d6d6ff3df8e3e91bc",
+      "bytes": 2043,
+      "sha256": "c131053fa1a16de8ebe862363057754525dc5698cf51b3bedf89d185ef015106"
+    }
+  }
+}

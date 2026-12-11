@@ -1,0 +1,111 @@
+{
+  "format": "LAST4-FOUR-FIBER-PROOF-DRAFT-V1",
+  "destination": "exploration/recovered_opening_global/last4/components_controller",
+  "files": {
+    "fiber_runtime.py": {
+      "blob": "722e0652ec1dc61207d208155fba115a60c97b36",
+      "bytes": 3903,
+      "sha256": "19332749288a1aefdc2974435656463cded8450ee670bc821a680098a200eb50",
+      "exact_readback": true
+    },
+    "fiber_source.py": {
+      "blob": "55cbb4330c234b364cf52ccbaea26b6c2c987349",
+      "bytes": 8076,
+      "sha256": "0616a162ab2e3aed6baaf842cadc2335f979a0efe6d8278ab908e4ec0b961c40",
+      "exact_readback": true
+    },
+    "fiber_finalize.py": {
+      "blob": "29ccd67982492293f502f948b5207f400be5ba5c",
+      "bytes": 3685,
+      "sha256": "033c5e13061c6cbda486a5ad26d2b3b71729cb86b87356c5aa9ddda4323ab7eb",
+      "exact_readback": true
+    },
+    "fiber_verify.py": {
+      "blob": "29a3a171639c7ff7ec52d234178e01b593a62d50",
+      "bytes": 10813,
+      "sha256": "70417d8f60aa1c1f8108dec9b94b3f8e9cdbb189db86b7c301e01221ed02f617",
+      "exact_readback": true
+    },
+    "README_sources.md": {
+      "blob": "3d3178c2f8bcfac2360938fc21b2d8ab4d3b43f9",
+      "bytes": 2550,
+      "sha256": "c16f00b9566642c1083893e5e38b5cafe39857d80b8e8f1c8aa810b4835611ed",
+      "exact_readback": true
+    }
+  },
+  "tree_entries": [
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_runtime.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "722e0652ec1dc61207d208155fba115a60c97b36"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_source.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55cbb4330c234b364cf52ccbaea26b6c2c987349"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_finalize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29ccd67982492293f502f948b5207f400be5ba5c"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/fiber_verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29a3a171639c7ff7ec52d234178e01b593a62d50"
+    },
+    {
+      "path": "exploration/recovered_opening_global/last4/components_controller/README_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d3178c2f8bcfac2360938fc21b2d8ab4d3b43f9"
+    }
+  ],
+  "requires_existing_domain": {
+    "path": "exploration/recovered_opening_global/last4/components_controller/fiber_domains.py",
+    "blob": "a1ad6af3742db049dbd0008fcc9c34a3a8098a01",
+    "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba"
+  },
+  "source_API": {
+    "Family": "fiber_source.Family(frame, root=None)",
+    "start": "family.start(x7) -> standard mode=book,remaining=1 policy at exact X7/O7",
+    "step": "family.step(policy,xp) -> (actual O reply, pure remaining0 policy); None only at full board",
+    "completed_receipt": "fiber_source.completed_receipt(frame,root=None)",
+    "proof_inputs": "fiber_source.proof_inputs(frame,root=None); family.proof_inputs() includes its completed receipt",
+    "folder": "extensions/FRAME/complete relative to this directory"
+  },
+  "required_scope": {
+    "H7_parents_per_frame": 112,
+    "H8_positions_per_frame": 6216,
+    "ordered_bindings_per_frame": 12432,
+    "pure_O8_only": true,
+    "virtual_O_wins_ignored": true
+  },
+  "proof_contract": {
+    "no_discovery_code_imported": true,
+    "no_native_bitmap_truth": true,
+    "every_H8_actual_certificate_fresh_matching": true,
+    "every_original_cold_local_setup": true,
+    "every_H7_H8_ordered_step_executed": true,
+    "future_pure_response_primitive_pinned": true,
+    "three_pure_full_board_plays": true,
+    "normal_and_nested_exception_runtime_restoration": true,
+    "deterministic_receipt": true
+  },
+  "execution_status": {
+    "Python_executed": false,
+    "native_gate_executed": false,
+    "completed_source_claim": false,
+    "completed_third_claim": false
+  },
+  "commands": {
+    "finalize": "python3 -B exploration/recovered_opening_global/last4/components_controller/fiber_finalize.py --frame FRAME --snapshot PATH_TO_COMPLETE_SNAPSHOT",
+    "verify": "python3 -B -u exploration/recovered_opening_global/last4/components_controller/fiber_verify.py --frame FRAME",
+    "alternate_output": "Both commands accept an explicit source folder (--output for finalizer, --root for verifier); --report may write a separate proof receipt."
+  },
+  "note": "These five new files do not alter any code or input pinned by the currently running candidate workers. The unchanged exact domain file is shared. Final constructor fails closed until its complete receipt exists."
+}

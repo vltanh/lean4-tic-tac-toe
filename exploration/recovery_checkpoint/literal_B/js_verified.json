@@ -1,0 +1,2078 @@
+{
+  "format": "LAST4-LITERAL-B-INDEPENDENT-JS-VERIFIED-V1",
+  "complete_book": true,
+  "complete_last4_prefix": false,
+  "initial_x6": [
+    0,
+    1,
+    4,
+    63,
+    104,
+    123
+  ],
+  "before_o5": [
+    3,
+    20,
+    33,
+    62,
+    93
+  ],
+  "reply6": 124,
+  "actual_o6": [
+    3,
+    20,
+    33,
+    62,
+    93,
+    124
+  ],
+  "required_children": 113,
+  "actual_leaves_checked": 113,
+  "pure_flat_H7_leaves": 113,
+  "maximum_source_handoff_round": 7,
+  "all_local_games_fresh": true,
+  "all_actual_crossing_matchings_fresh": true,
+  "pure_virtual_OWIN_shortcut": false,
+  "reply_counts": {
+    "31": 36,
+    "61": 76,
+    "91": 1
+  },
+  "checks": [
+    {
+      "x7": 2,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 5,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 109989
+    },
+    {
+      "x7": 6,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 7,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 87678
+    },
+    {
+      "x7": 8,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 90478
+    },
+    {
+      "x7": 9,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 10,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 100694
+    },
+    {
+      "x7": 11,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 12,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 13,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101437
+    },
+    {
+      "x7": 14,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 15,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 117847
+    },
+    {
+      "x7": 16,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 90889
+    },
+    {
+      "x7": 17,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 87824
+    },
+    {
+      "x7": 18,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 19,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 71226
+    },
+    {
+      "x7": 21,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 22,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121082
+    },
+    {
+      "x7": 23,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 24,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 25,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 65417
+    },
+    {
+      "x7": 26,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 96893
+    },
+    {
+      "x7": 27,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91631
+    },
+    {
+      "x7": 28,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 40915
+    },
+    {
+      "x7": 29,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 62126
+    },
+    {
+      "x7": 30,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 100857
+    },
+    {
+      "x7": 31,
+      "o7": 91,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 80511
+    },
+    {
+      "x7": 32,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91631
+    },
+    {
+      "x7": 34,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 122250
+    },
+    {
+      "x7": 35,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 100857
+    },
+    {
+      "x7": 36,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 90577
+    },
+    {
+      "x7": 37,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91631
+    },
+    {
+      "x7": 38,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 86911
+    },
+    {
+      "x7": 39,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 122250
+    },
+    {
+      "x7": 40,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 65417
+    },
+    {
+      "x7": 41,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 85790
+    },
+    {
+      "x7": 42,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 37457
+    },
+    {
+      "x7": 43,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 86938
+    },
+    {
+      "x7": 44,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 122250
+    },
+    {
+      "x7": 45,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 100857
+    },
+    {
+      "x7": 46,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 87422
+    },
+    {
+      "x7": 47,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 87390
+    },
+    {
+      "x7": 48,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 34989
+    },
+    {
+      "x7": 49,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 62126
+    },
+    {
+      "x7": 50,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 38294
+    },
+    {
+      "x7": 51,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 50745
+    },
+    {
+      "x7": 52,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 38550
+    },
+    {
+      "x7": 53,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 98972
+    },
+    {
+      "x7": 54,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 42455
+    },
+    {
+      "x7": 55,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 100857
+    },
+    {
+      "x7": 56,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 96127
+    },
+    {
+      "x7": 57,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 87756
+    },
+    {
+      "x7": 58,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 98972
+    },
+    {
+      "x7": 59,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 118125
+    },
+    {
+      "x7": 60,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 61,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 85790
+    },
+    {
+      "x7": 64,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 65,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 66,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 89432
+    },
+    {
+      "x7": 67,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 52075
+    },
+    {
+      "x7": 68,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 98972
+    },
+    {
+      "x7": 69,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 70,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 71,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 95355
+    },
+    {
+      "x7": 72,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 103809
+    },
+    {
+      "x7": 73,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 88038
+    },
+    {
+      "x7": 74,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 75,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 76,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 45385
+    },
+    {
+      "x7": 77,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 78,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 41839
+    },
+    {
+      "x7": 79,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 38294
+    },
+    {
+      "x7": 80,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91922
+    },
+    {
+      "x7": 81,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 82,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91065
+    },
+    {
+      "x7": 83,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 84,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 85,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 86,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 87,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 88,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 87525
+    },
+    {
+      "x7": 89,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 122001
+    },
+    {
+      "x7": 90,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 91,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 92,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 94,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 95,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101100
+    },
+    {
+      "x7": 96,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 97,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 82902
+    },
+    {
+      "x7": 98,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 92521
+    },
+    {
+      "x7": 99,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 101421
+    },
+    {
+      "x7": 100,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 50745
+    },
+    {
+      "x7": 101,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 102,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 68919
+    },
+    {
+      "x7": 103,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 105,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 106,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91236
+    },
+    {
+      "x7": 107,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 108,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 109,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 84181
+    },
+    {
+      "x7": 110,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 111,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 91236
+    },
+    {
+      "x7": 112,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 113,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 51
+      },
+      "solver_calls": 38294
+    },
+    {
+      "x7": 114,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121983
+    },
+    {
+      "x7": 115,
+      "o7": 31,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 50745
+    },
+    {
+      "x7": 116,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 117,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 92300
+    },
+    {
+      "x7": 118,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 119,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 93835
+    },
+    {
+      "x7": 120,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121309
+    },
+    {
+      "x7": 121,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    },
+    {
+      "x7": 122,
+      "o7": 61,
+      "axis": 1,
+      "local": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "matching": {
+        "matched": 50,
+        "required": 50,
+        "available": 50
+      },
+      "solver_calls": 121091
+    }
+  ],
+  "public_python_replay_still_required": true
+}

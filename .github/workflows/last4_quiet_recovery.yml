@@ -15,7 +15,7 @@ jobs:
   quiet:
     name: Continue last4 ghost${{ matrix.ghost }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 65
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -31,7 +31,7 @@ jobs:
       - name: Restore exact original journals and search inputs
         run: python3 -B exploration/recovery_checkpoint/restore_search.py
       - name: Continue bounded checked discovery
-        run: python3 -B -u exploration/recovery_checkpoint/run_quiet_ci.py --ghost ${{ matrix.ghost }} --passes 16
+        run: python3 -B -u exploration/recovery_checkpoint/run_quiet_ci.py --ghost ${{ matrix.ghost }} --passes 32
       - uses: actions/upload-artifact@v4
         if: always()
         with:

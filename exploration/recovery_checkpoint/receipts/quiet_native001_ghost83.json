@@ -1,0 +1,43 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "ghost": 83,
+  "latest": "exploration/recovered_last4_quiet/ghost83/snapshots/ci48790019783_015",
+  "note": "All forced roots remain separate. Complete independent source replay is still required.",
+  "report": {
+    "candidate_only": true,
+    "catalog_cursor": 11481,
+    "catalog_total": 11481,
+    "complete_source": false,
+    "forced_separate": 56,
+    "ghost": 83,
+    "peak_rss_kib": 139032,
+    "quiet_candidate_covered": 195999,
+    "quiet_domain": 246849,
+    "quiet_uncovered": 50850,
+    "retained_originals": 1986,
+    "seconds": 32.778843252,
+    "stats": {
+      "alternate_positive": 63,
+      "imported": 0,
+      "native_positive": 40,
+      "native_queries": 120,
+      "rejected_candidates": 0,
+      "restored": 1883
+    },
+    "stop": "completed bounded work",
+    "unknowns": [
+      30220,
+      155460,
+      164917,
+      185641,
+      188830,
+      218639,
+      220286,
+      223536,
+      225598,
+      225648,
+      225838
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+name: Last4 literal B public replay
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_literal_b.yml'
+      - 'exploration/recovery_checkpoint/literal_B/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  literal:
+    name: Replay complete literal B
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Cold independent JavaScript replay
+        run: node exploration/recovery_checkpoint/literal_B/verify.cjs exploration/recovery_checkpoint/literal_B/book.json
+      - name: Admit every actual H7 leaf with public exact checker
+        run: python3 -B -u exploration/recovery_checkpoint/literal_B/verify.py --report exploration/recovery_checkpoint/literal_B/public_verified.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-literal-B-public-replay
+          path: exploration/recovery_checkpoint/literal_B/
+          retention-days: 30
