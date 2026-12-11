@@ -7,9 +7,12 @@ This package closes the exact ordinary-game position
 - O plays **81** on move six.
 
 Cells use `25*x + 5*y + z`. Every legal continuation reaches an actual O
-win or a permanent Maker–Breaker defense by **O10**. This is a standalone
-JavaScript certificate and executable strategy, not a Lean kernel theorem.
-The larger opening family and the empty-board game remain open. The published
+win or a permanent Maker–Breaker defense by **O10**. This package provides
+the executable strategy and finite bound. A separate
+[Lean proof](../FiveCube/Counter81Collision/README.md) establishes ordinary
+nonloss from the same root and four retimed entries for every fuel; its
+2,944 declarations pass the axiom audit. The O10 bound remains a JavaScript
+finite check. The larger opening family and the empty-board game remain open. The published
 opening inventory is unchanged at **45,827 fourths and 301 thirds**.
 
 ## Why the counter needs forced blocks
