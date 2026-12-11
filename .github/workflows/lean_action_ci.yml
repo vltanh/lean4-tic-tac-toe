@@ -15,6 +15,10 @@ jobs:
       LEAN_NUM_THREADS: 1
     steps:
       - uses: actions/checkout@v7
+      - name: Verify counter81 collision
+        run: |
+          node ordinary-5x5x5/counter81_collision/strategy.js > /tmp/counter81-verified.json
+          diff -u ordinary-5x5x5/counter81_collision/verified.json /tmp/counter81-verified.json
       - uses: leanprover/lean-action@v1
       - run: lake build Palomar
       - run: lake build Audit

@@ -13,6 +13,12 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [counter81 collision defense](counter81_collision/README.md) now closes
+X6=`{0,1,31,78,91,104}` against O5=`{4,20,33,43,62}`, by choosing O6=81.
+Its executable JavaScript gate checks all nine forced-block states, 981 pure
+handoffs and 103,362 actual counter wins, with an O10 bound. This is a
+complete later-position certificate; earlier opening counts are unchanged.
+
 The [generalized43 opening controller](strategy_extensions/general43_openings.md)
 completes `{0,1,43}` and `{0,1,83}` against O2=`{33,62}`, after O3=4.
 The exact inventory is now **45,827 fourths and 301 thirds**, with 289
