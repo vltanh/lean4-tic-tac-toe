@@ -1,0 +1,14 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "normalized_book": {
+    "bytes": 6304,
+    "sha256": "0301d98f821f17ecea7ea38ce2466762537b16b27bd69570160893f9d5b651a2"
+  },
+  "source_report": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_shared076079_123/fill001/report.json": {
+      "bytes": 15629,
+      "sha256": "a52370ccf8cb06c3749b4a1f25ad6c16392eaa5c5478a255725a738f3a9dbf63"
+    }
+  }
+}

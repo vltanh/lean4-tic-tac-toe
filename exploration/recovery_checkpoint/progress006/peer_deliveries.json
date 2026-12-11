@@ -1,0 +1,139 @@
+{
+  "format": "FIVE-CUBE-COMPLETE-PEER-DELIVERIES-V1",
+  "deliveries": [
+    {
+      "format": "OWN100-123-ALTERNATE-FINITE-DELIVERY-V1",
+      "complete_listed_sources": true,
+      "complete_pair_source": false,
+      "complete_early104_source": false,
+      "root": "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001",
+      "files": {
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/README.md": {
+          "blob": "d1c798236669179aa37324a4c3261348c06fda72",
+          "bytes": 2553,
+          "sha256": "0066320acf9ca9bdff0a676c1c1a3dce1272a6bb658fbf86087f74f3fc0eceb1"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/assembly.json": {
+          "blob": "f438a9ae6d3776d41d0782c2f1dcd7110d0c6bd7",
+          "bytes": 13924,
+          "sha256": "c009bd63ce39a2ac11f06c5ed4709652ff63f6799adb4bfeb8835e68d9987dda"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/catalog.json": {
+          "blob": "a110b42a0f93aecf7519ea506f00a6d897d6c183",
+          "bytes": 524245,
+          "sha256": "b777aaf8a134491e7e755a3ec120fe59fe0f991f6e9c673aeed2b2d6a2c30669"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/performance.json": {
+          "blob": "3724a2d6104a22aab0a27fdaa81ab48117ea7e4b",
+          "bytes": 51,
+          "sha256": "a6ad4f529770635597161fa58eecdbf28d529903c50d8cc2b8733e93449a121c"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/release.json": {
+          "blob": "18c4837938dd573d45eb6406ed7d2c70863500c1",
+          "bytes": 1679,
+          "sha256": "f8063a01ed5244cf464742d173369fd9626b953575a512e4ff09d6e840a12125"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/verified.json": {
+          "blob": "62cd47222d4a5cfb69a8771ae284db5122b501b9",
+          "bytes": 14917,
+          "sha256": "bf6b9ff1a452ce32d6c59423da858aefa53118f5a6cdc90778239cb399393552"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_quiet_alternates123/complete001/verify.py": {
+          "blob": "7d7be679f834a85b6e1bff04ca34f4f12a8d5c15",
+          "bytes": 9322,
+          "sha256": "c626a8bd0125af7a0b959c1bd131ccbd1ee3dc26765b1740903a864d661ff000"
+        }
+      }
+    },
+    {
+      "format": "OWN12452-24-FINITE-DELIVERY-V1",
+      "complete_listed_sources": true,
+      "complete_own124_source": false,
+      "complete_pair_source": false,
+      "complete_early104_source": false,
+      "root": "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001",
+      "files": {
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/README.md": {
+          "blob": "55da90bf885750b620109675ac75ac36495c6502",
+          "bytes": 2704,
+          "sha256": "db22603026951bb905eb045e5dc47ab50da82dd66c840ed66752ff647cc0db7f"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/assembly.json": {
+          "blob": "fa5ebf8abcd55bfb7973d4158629aa36cca0ca86",
+          "bytes": 10311,
+          "sha256": "2228bce3b40ea810282f5020009ab17ee9873e73c4f1f336107a1a1b75da0499"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/catalog.json": {
+          "blob": "e2a7b67fe404acb5c8eec7b88779e3373cd798ef",
+          "bytes": 114261,
+          "sha256": "bec29364acfabfa3338f1ae4b150f4795a9f76be5c0fa36782ed5fad3cf9a588"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/performance.json": {
+          "blob": "9cdcc59025b8e65c40af0b245067166f8177bd0b",
+          "bytes": 51,
+          "sha256": "d55514348727ab70087999e92bf0e9fa380c7ad3b883cdc812f210b9945505b1"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/release.json": {
+          "blob": "7a74623311dc724b1df6e4cb0f038ff57e4415c1",
+          "bytes": 1686,
+          "sha256": "c906b95905072b55e72763e0580b5d4ae4f558fe4581ad028b70c3d650379363"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/verified.json": {
+          "blob": "6444e74803856c77099dd10b2600ef65660626a7",
+          "bytes": 3512,
+          "sha256": "bda8a0de50bcc3a2a0cfb38331d1987b4826772d273695364e965f822f43e508"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_owned12452/complete001/verify.py": {
+          "blob": "9f8d500cb8f08bb84653a1b1f2d4935e9c68a376",
+          "bytes": 8641,
+          "sha256": "9f8149687ce991d8e412b77b4626d3d6010cddc2c4ffc2c9478b6da19dbab748"
+        }
+      }
+    },
+    {
+      "format": "H028-72-PURE-DELIVERY-V1",
+      "complete_listed_sources": true,
+      "complete_h028_source": false,
+      "complete_pair_source": false,
+      "complete_early104_source": false,
+      "root": "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001",
+      "files": {
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/README.md": {
+          "blob": "2e7e1c7bd2652aaf271bb5d398235605550be77c",
+          "bytes": 2347,
+          "sha256": "09b9d7f0912a7cc86a3250633a5b1ce6ee6efba6bda42d2b74398ba5c7702254"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/assembly.json": {
+          "blob": "92cc9729baa5f9e17d5654e48f8b0bc99a4db9f1",
+          "bytes": 718,
+          "sha256": "5dc9fd5411852e83a951b0c89b0a1ad95a298bb0fcacf686ef2cf9d8eaaf32fc"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/catalog.json": {
+          "blob": "3f494122a206e068ae4f9c47ae16ab2b93d0d147",
+          "bytes": 7481,
+          "sha256": "8788ee92fcf14927633ef670512ac395ddec9fa770af3ce10f2981ee6b3b5d7c"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/performance.json": {
+          "blob": "ca2c0a5739e554a3e42136698cd79c63ab2afe93",
+          "bytes": 52,
+          "sha256": "269c0df4f6b8e1e0e7f23c3d9339261c6b288f99cf6ad9b45900a2ce97811668"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/release.json": {
+          "blob": "55d9f5550373c3980e63f1446e2ced317159ff21",
+          "bytes": 1314,
+          "sha256": "d53d55502525d1aa04e659a31f2a55a15145d66dbf75d240e587b508bb83adbb"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/verified.json": {
+          "blob": "0e874c678b06c7cd21279d053779e14f94552655",
+          "bytes": 4095,
+          "sha256": "ebe2c9995a912bd7b2bdbdbca979444ec07105e3f959bfb4cbd85edb5b4c55fd"
+        },
+        "exploration/recovered_opening_global/last4/components_controller/early104_guards/peer_normal_h028/complete001/verify.py": {
+          "blob": "aec7f77b874649696cdefc1b11c7b6bfba80da74",
+          "bytes": 7034,
+          "sha256": "045520b4db58f3c6b0b9682983786b3a194776c24f98b4a2f6fbab59adefb8d3"
+        }
+      }
+    }
+  ]
+}

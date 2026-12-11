@@ -1,0 +1,37 @@
+{
+  "complete_guard_source": false,
+  "complete_listed_source": true,
+  "complete_third": false,
+  "file_count": 6,
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/README.md": {
+      "bytes": 1806,
+      "sha256": "fc5d81864530520d9e43aed9ab9bb8eb2c03ab9d2367e31607b360cfb0c032d3"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/assembly.json": {
+      "bytes": 28991,
+      "sha256": "b2643856051f87c7747aaa4691fe1a2d6092ddedd1ec3e239fc3c3e02f536e7e"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/book.json": {
+      "bytes": 735577,
+      "sha256": "3edc0494e4c926ba9986f59a26ae0b33886aa65a9c3a387b4c8615051be94549"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/performance.json": {
+      "bytes": 55,
+      "sha256": "9f4dd0ce054aa3a15814ea72c03c848e3d3a3e4027943cc39992d3dcaddf02fd"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/verified.json": {
+      "bytes": 3259,
+      "sha256": "4fdd08e053e7bec6334a085eb12f10e87af73637e0e486363d5f9c768093a040"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/complete001/verify.py": {
+      "bytes": 3952,
+      "sha256": "eb7dfb79c251fe1734f41bd9d3d441246955f3d7cbc85e10130a8888e660f640"
+    }
+  },
+  "format": "EARLY104-MARKER112-SHARED-RELEASE-V1",
+  "maximum_round": 11,
+  "pure_terminal_occurrences": 12287,
+  "remaining": 3,
+  "total_bytes": 773640
+}

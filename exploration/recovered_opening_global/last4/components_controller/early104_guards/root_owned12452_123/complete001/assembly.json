@@ -1,0 +1,26 @@
+{
+  "book": {
+    "bytes": 31182,
+    "sha256": "f7f03bbbb2a8e8968ff25fd813986d025f46e157a89af8dfd824fc4500ece347"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned12452_123/deep26_001/book.json": {
+      "bytes": 6255,
+      "sha256": "3ef836a62d1f7776d74c5421390c4ff769868daaa270b0d12a8864d8162c0d6b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned12452_123/deep76_001/book.json": {
+      "bytes": 6252,
+      "sha256": "82e029b45d38066aa140b179d17fcc9e65552cc49ef59cf174a9771896c396bd"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned12452_123/fill001/book.json": {
+      "bytes": 6307,
+      "sha256": "0fa575cd3080fd04e5e4b7084e56fe7e3e2adac84ee16ba934b9679f8a393fee"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_owned12452_123/shared2676_001/book.json": {
+      "bytes": 6201,
+      "sha256": "93bf4d68a3b772429e3fe659188ae3376b3fda4f1af1b2d686f7f45fb85ddcdd"
+    }
+  }
+}

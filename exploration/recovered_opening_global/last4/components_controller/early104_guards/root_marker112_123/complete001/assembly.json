@@ -1,0 +1,462 @@
+{
+  "book": {
+    "bytes": 735577,
+    "sha256": "3edc0494e4c926ba9986f59a26ae0b33886aa65a9c3a387b4c8615051be94549"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/assembly.json": {
+      "bytes": 20821,
+      "sha256": "9c3dbc0c2f5b768a2475b6e7a264c24f7d1e0d786d250b1fe5de4dd6fe9ab8e0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp101_q24.json": {
+      "bytes": 6350,
+      "sha256": "5b5c0c4bc0f26cc40cd9a12f2457e4c18c464354f4eb1fc668e6ca1f95aac421"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp102_q24.json": {
+      "bytes": 6360,
+      "sha256": "a402a88a309144cc3b9ccb0d64a0766547c2dd3d28f7ea84bd91f7cf3d490b42"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp103_q24.json": {
+      "bytes": 6415,
+      "sha256": "03bc6e7c103b0700f66cde9b3065a76c5ab15eeb247bdb6e28a7c095264c0c35"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp105_q24.json": {
+      "bytes": 6413,
+      "sha256": "ffba34aa1a6d0e9f03b73f628839860a0c5b39fb53296ccc1cb2760011bd1a05"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp106_q118.json": {
+      "bytes": 6248,
+      "sha256": "9f4e33c7d8bd5ba1a52b3fbc13b3fd0f1ee89ba29187ad2c749d24a5017e8558"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp107_q24.json": {
+      "bytes": 6416,
+      "sha256": "63e464b9971f86369d9b841cb7573461cd7b5e4285b4fe815fbaf945adbab7c8"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp108_q24.json": {
+      "bytes": 6415,
+      "sha256": "fc666fc63706e5f91f6d354648938cb128e8b04e81021a36e3212b79aabd8017"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp109_q24.json": {
+      "bytes": 6415,
+      "sha256": "6b2ee0239747035b8c29d6a672479f01ca0c3a6df72d29c779ebea04a963b70c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp10_q24.json": {
+      "bytes": 6412,
+      "sha256": "6fc3ec878f2ea6542b54d8cdd099b62189ecef61fe5c9a40f0e71831e3eb5715"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp110_q24.json": {
+      "bytes": 6413,
+      "sha256": "05e24dcc9b13e8558ceb4d4dc312521690f27cfcf96ac40c7437594ec85ead7e"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp111_q24.json": {
+      "bytes": 6416,
+      "sha256": "06a385a3b8ae1593dc9025902470b2258d2a797af256c927e2811db5fa19c62a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp113_q24.json": {
+      "bytes": 6418,
+      "sha256": "368fc43c25e5021d148d05e299532af912ff529406adad90dfad93e662120e9a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp114_q24.json": {
+      "bytes": 6412,
+      "sha256": "a3b348d9994ddf8c4b3652a4ef3062ee5daa4b639c27d764b9191cccfbf86492"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp115_q24.json": {
+      "bytes": 6413,
+      "sha256": "8c9f7096b499b2a99d86117946a7bf5090424bb2e636661da6a431f0dd6f0040"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp116_q24.json": {
+      "bytes": 6360,
+      "sha256": "39a54628d06d0b1868aada88a68d4f9299e61a0786c6ec72d9556e0925a6ccbc"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp117_q24.json": {
+      "bytes": 6419,
+      "sha256": "aa932edd1d7d5aea3367ea014a70e2eaa65b52ed37ccdd7f825d2735f4cb029f"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp118_q106.json": {
+      "bytes": 6286,
+      "sha256": "f34e8921ffc5a9c976a683ba869589a7d9298dac2f3fd8b4749873cdb6b20cc0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp119_q24.json": {
+      "bytes": 6412,
+      "sha256": "e74f7dcb4e778a5f7b7e911e29bfb479fe0c31f5e75c2bb24a3e808b13053585"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp11_q24.json": {
+      "bytes": 6422,
+      "sha256": "eb5f76c585ea9a436bf588e05c77fed219d894cbb5730583c76046cde840fe02"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp120_q24.json": {
+      "bytes": 6302,
+      "sha256": "004112b491360e6709de94e363f5e61882423996b5555ad9da2f8eb5debfb7c1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp121_q24.json": {
+      "bytes": 6410,
+      "sha256": "35115b64d63765da7508ce52d29e081138ef958c800dfd072995580d74e700a7"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp122_q24.json": {
+      "bytes": 6415,
+      "sha256": "2f426b412aa47e69bfdbcbd623f0964b6dfb7acf504d9424481a2f0ee0da71bd"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp12_q24.json": {
+      "bytes": 6425,
+      "sha256": "b49ec8456ffe80514e966334e1d5d184563e32deb98ba5f3fad2c950bf0a8747"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp13_q24.json": {
+      "bytes": 6417,
+      "sha256": "9a7cafd09c734026ab2d3450a82a4b4da4c7bb58f6dedef88f97d8ff2dd10e38"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp14_q24.json": {
+      "bytes": 6414,
+      "sha256": "d8b2010fb54c4ddd240c9cc31054d36d2a9c79ecfc01623ade250ae0091e185e"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp15_q24.json": {
+      "bytes": 6412,
+      "sha256": "f6e1853732db512713a37d055b3d2be833277020ff71b2f9acd6fa03c50c38fa"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp16_q24.json": {
+      "bytes": 6429,
+      "sha256": "100be36f6706205ae713f5060c6361ced06211adbabb058945efc002ae39fa51"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp17_q24.json": {
+      "bytes": 6423,
+      "sha256": "2c76c8904cbdad8e6ea0bc94383e28b4d725c05f78678ade560c6d8a59a24dd1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp18_q24.json": {
+      "bytes": 6417,
+      "sha256": "9fb826c4da5e5c99a0b9a161b20568478610f1721131d6435e4da88550c809d3"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp19_q24.json": {
+      "bytes": 6416,
+      "sha256": "c20138ec43474a9e54c39849626b0714aa4af7124ead99b7c75c59f29dd1916c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp21_q24.json": {
+      "bytes": 6407,
+      "sha256": "81f62520d3ef65c61e95fb3c9cffa2bef5d8c43e77cdd2bc078955786c86e469"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp22_q24.json": {
+      "bytes": 6415,
+      "sha256": "01dff4341549f7bd326b2a76bb9e22b4a0a5f010f37b4b37c2a2eaf735be9335"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp23_q24.json": {
+      "bytes": 6410,
+      "sha256": "f174edfd74b629c55256d03f1495f2e40bd955f56c8f3f3881ba8f1121dd7d12"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp24_q101.json": {
+      "bytes": 6267,
+      "sha256": "468503d528820509d8e653d738ddb3a4a185e78fcb9b12880343c523c322744f"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp25_q24.json": {
+      "bytes": 6410,
+      "sha256": "8aaaa3685fa0e93a9bec517818dc393b59e6472d66ae07de0ccea63034b4f783"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp26_q24.json": {
+      "bytes": 6408,
+      "sha256": "72f838e029a62b6b7f36635162e53bb82947e3d91cd77b4e94094980c9974c97"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp27_q24.json": {
+      "bytes": 6388,
+      "sha256": "f153142a487c891a951107516cf55ff78e022c12f3e258bca57b38e7903e22cf"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp28_q24.json": {
+      "bytes": 6415,
+      "sha256": "bd6777034da678852c2387cd5864fe403b5eb8011f84ca844a572f383dd17923"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp29_q24.json": {
+      "bytes": 6409,
+      "sha256": "18433f42acccf732e72886688d542a946584736e4d552b6f176c65e10782c6fd"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp2_q24.json": {
+      "bytes": 6421,
+      "sha256": "056f5f681ded3ef2d3f18e546c1849955083241eb56b6b6ba2bdb98e63347f10"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp30_q24.json": {
+      "bytes": 6413,
+      "sha256": "f5c20ae30638a6c220b46c16237e42ecb4d6635d4ddfbaa4b6f9ebda19437845"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp31_q24.json": {
+      "bytes": 6416,
+      "sha256": "b9be900addade8a4876fb399e7394ed3d91cf4c129f96c2ebe9cbb936c77c693"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp32_q24.json": {
+      "bytes": 6415,
+      "sha256": "2fcb4764b4893a218493d2662b8010f0a26423d92535debc0b36634a60903e66"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp34_q24.json": {
+      "bytes": 6413,
+      "sha256": "4e6b9959928047787a8607b4ccfd399d966cd115b8b37c81be6e219e038f6623"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp35_q24.json": {
+      "bytes": 6414,
+      "sha256": "f9a8403a5dc49d6c4f3d203d586588275e055dad1dc3ad0c8cc8f88c736e2631"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp36_q24.json": {
+      "bytes": 6410,
+      "sha256": "2c3935fea615a4b305b356d8a594feda53c7ca17477fc7ebee36e27e45568b09"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp37_q24.json": {
+      "bytes": 6367,
+      "sha256": "9bcce8eebf60a95ddec51f0ff5d92fc18c198ed63b82bec50851f46276c7539c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp38_q24.json": {
+      "bytes": 6414,
+      "sha256": "eda704f9502515fc315a2d80c225ee623ccfff03fb65955d87f024f2cbf18478"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp39_q24.json": {
+      "bytes": 6417,
+      "sha256": "82615cf76ee5a1856f92d6425848744748677a032fbe5dd749ca7a5814f8156c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp40_q24.json": {
+      "bytes": 6413,
+      "sha256": "596d25e49d7cb194c14b99eb8ee5e2b67790caffb5648c2c066239b6a237c835"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp41_q24.json": {
+      "bytes": 6412,
+      "sha256": "ab4af4714b35f1a406293e6e6ebb82d1a29cc39305bd755b1947452f3ef1c4bf"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp42_q24.json": {
+      "bytes": 6407,
+      "sha256": "d1331ce9a86ceba87afa85d348fc92bdf82251838568d923dbaf7e8d5b17fc14"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp43_q24.json": {
+      "bytes": 6416,
+      "sha256": "8592aeb67631442cb5d69ebd88fa30f5709010a06604d5711393ea9a914913a8"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp44_q24.json": {
+      "bytes": 6413,
+      "sha256": "bb3d4a9b5299c67bac666491822cca055a0c2266c797f1bd6ee89197f6d15748"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp45_q24.json": {
+      "bytes": 6411,
+      "sha256": "5529df5a6ac1c171e0a95b0accd7631e6afe74c205c1a5999d13f51c6531fb6b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp46_q24.json": {
+      "bytes": 6375,
+      "sha256": "2598aac6aa5b29f2e97d5c97b4217c02ba3b39b61572933eafed887f71c68aae"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp47_q24.json": {
+      "bytes": 6415,
+      "sha256": "3755b36a082ea45b190ab74ac93390a11e63f6fc709f2e5aa94b20ff5fd656c7"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp48_q24.json": {
+      "bytes": 6410,
+      "sha256": "0c8d9fbcc6f546c26885c8f81817a7c72187d349c5e0ee896186edebf560a938"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp49_q24.json": {
+      "bytes": 6314,
+      "sha256": "4e8b6c6afa25d294e4dc04e09a327f49fd7b625edfe449113eeaccdd1c559a62"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp50_q24.json": {
+      "bytes": 6410,
+      "sha256": "2025da841d26098d6194e1fa2a695e60eeb40d63e9c29c3b31171ce4a57f4e5b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp51_q24.json": {
+      "bytes": 6416,
+      "sha256": "d4931e6303792e5e27e42a5c36606d1552cbd00b54876c6251d66cb55fbd4aab"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp53_q24.json": {
+      "bytes": 6411,
+      "sha256": "8b3618bb817e3a604679c1e98939707308ac750f73800a96dc6cf9d00b3dd0fc"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp54_q24.json": {
+      "bytes": 6408,
+      "sha256": "6381e3e5989a5b5d3cb5e51cafcb2340973a146eef1122672a9a7f82f9da93e8"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp55_q24.json": {
+      "bytes": 6415,
+      "sha256": "7a5e3497fd8b7ea93e651b69241dae9f10d66fdf7faa38244487f20eb5c67542"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp56_q24.json": {
+      "bytes": 6409,
+      "sha256": "908e913754684619ad467c7506e654a83edb2640f4197a18b4a9cd46f6711cf6"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp57_q24.json": {
+      "bytes": 6415,
+      "sha256": "0d1593627c210a54b10ae44d654d605a2c07ce7dbce3edaa0470931648c6277a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp58_q24.json": {
+      "bytes": 6413,
+      "sha256": "4734b3b7ae92682bd7192bd9b3132a17cf5cc2ef2d4ade678aef00c33b2634ab"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp59_q24.json": {
+      "bytes": 6414,
+      "sha256": "707ad258095e9a7cc31e206dd1c48058d7d9a6c620d4f495084b6d9504234420"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp5_q24.json": {
+      "bytes": 6414,
+      "sha256": "3c20ceaac484bf1b86e9e3ff77c608dfe92e07082b49faf6218b1be7bfc5a6d0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp60_q24.json": {
+      "bytes": 6413,
+      "sha256": "daf37336e4906125854acdeac88b66b76534a3727f4646dac161a620d5da67b1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp61_q24.json": {
+      "bytes": 6409,
+      "sha256": "ef2afa63f1452a708bd6a3844ca3e274f6c59a232ae2c3423f813888297b2c4c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp64_q24.json": {
+      "bytes": 6413,
+      "sha256": "d110421d87c553c705d799928bacb95639e57b3c67d66eb32771404bde8ceddf"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp65_q24.json": {
+      "bytes": 6395,
+      "sha256": "4c1a19054dd5d22129cd53991b00c6cfb2ed8a9880acf350b3fbba37e8d884f0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp66_q24.json": {
+      "bytes": 6413,
+      "sha256": "7d30c25a2bd082c562e8137f8685f6d349e86fbb9addb77c26de074a18fafad6"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp67_q24.json": {
+      "bytes": 6416,
+      "sha256": "8e07ffe0d0e17840bd81d4c21ef5a51cefd06f65d02555292e862146089870ec"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp68_q24.json": {
+      "bytes": 6416,
+      "sha256": "f953dcf31cda2d3669c078ebb8c98d0bf1f86e43bcbe9c5a59e30c1359204df2"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp69_q24.json": {
+      "bytes": 6415,
+      "sha256": "22cd5ec85426935e724ea8ec790f1ab991c4e0719c56123e5a2a47eacc98c14b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp6_q24.json": {
+      "bytes": 6412,
+      "sha256": "29be949f6cd824f61297f5b1e6e137b0da66585cb42b685d522710eb293c7c9e"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp70_q24.json": {
+      "bytes": 6407,
+      "sha256": "18c055a974c362ea4c2e282ef8e16023a65296c506cdf30cfc784da0de1eab2c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp71_q24.json": {
+      "bytes": 6413,
+      "sha256": "a637fced50658eca022db5158e959b8a1e214b743a5d3cbfa01bf7b82e31cb9f"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp72_q24.json": {
+      "bytes": 6415,
+      "sha256": "c1dd903aa0181b9715c1094bb291c58ca2bcde92bcd3bcf2427578f1da1680b0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp73_q24.json": {
+      "bytes": 6410,
+      "sha256": "6ca93084860fec6424e6e029c2120d9417cd124d3e31a4b181421d88216b3123"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp74_q24.json": {
+      "bytes": 6389,
+      "sha256": "a4b981f97becb6b7989f4ecbbfd82f571ac6147cf8b67d7146f10d0281706bab"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp75_q24.json": {
+      "bytes": 6411,
+      "sha256": "d157a7bcb2b874e2c5b45e6a5721efe7c1feed649a4236991e25e2a34b7aedc8"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp76_q24.json": {
+      "bytes": 6407,
+      "sha256": "978148b4c5998590dc6369334f25090752e74b85b55edff32cb8ae046e6687d5"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp77_q24.json": {
+      "bytes": 6411,
+      "sha256": "19d288771b0d8f8f3c459c9a545466d69b82593e5e7524bce1ebeb77ab5f0222"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp78_q24.json": {
+      "bytes": 6405,
+      "sha256": "0428435b98c9442508bc5358e49789941e77fc65bd38028a2466d312a4a640e6"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp79_q24.json": {
+      "bytes": 6409,
+      "sha256": "2da24939d8b4b94d6aadc388789850034ec0c361fbc977a76e2f674ab83f6f2b"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp7_q24.json": {
+      "bytes": 6424,
+      "sha256": "13e81c3e4fe620f3b8d104cd46c2670f1e8a9e041fdc5c5c853f8e5770976b33"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp80_q24.json": {
+      "bytes": 6412,
+      "sha256": "3c05f63aa4e1e42669b87a6c5db6bdb32687777914e85f5a0c4a169838666087"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp81_q24.json": {
+      "bytes": 6410,
+      "sha256": "79331a8c61c4cc86fc5e82e7bd84fb909a16006ec80055068b391f97fd057ff4"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp82_q24.json": {
+      "bytes": 6410,
+      "sha256": "d3cda2d4b5be824a258fd9c6c8a80bf0e125be5e31b53db35c677dba6467cf9f"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp83_q24.json": {
+      "bytes": 6415,
+      "sha256": "8b3ed03ed471a2c88c288ca5b7b8830a24a8986461f4f58177f078cffd0536d1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp84_q24.json": {
+      "bytes": 6407,
+      "sha256": "eb196d06115eb17adf60fa655fffb634e8007c9d4326a71a368af2118c3d3a85"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp85_q24.json": {
+      "bytes": 6416,
+      "sha256": "3b123279abad16814f34214c7983ed2c6a9290830bc07398514a12618708f1d7"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp86_q24.json": {
+      "bytes": 6409,
+      "sha256": "8c511ab508eb2330a3891c3e0b085405515bcca00bf91cd2d939513b5c363008"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp87_q24.json": {
+      "bytes": 6418,
+      "sha256": "3f5eea106f31ac974523aeaaa872e699dcd1cfacabeffbcab7a7d39c9b355382"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp88_q24.json": {
+      "bytes": 6412,
+      "sha256": "6693fa6f3d1aab4ef1c802ce27bd06cc6a4fb241389b420c3ff25957c007efc9"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp89_q24.json": {
+      "bytes": 6413,
+      "sha256": "d43c3f323b398f9eb2376ea681b0fa6f221bb68ef73fc8763aa7c6ffdcd38083"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp8_q24.json": {
+      "bytes": 6419,
+      "sha256": "90e06ddbbf647bf390a7b0fa94f5cc1d2477e2192da5e91debe0814ec68cd152"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp90_q24.json": {
+      "bytes": 6414,
+      "sha256": "a4a9975f29803c88fffc2672548ec4d4f28b19708f82c371b4703068adad93ab"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp92_q24.json": {
+      "bytes": 6416,
+      "sha256": "efb01300eb51237fe223a995adddbd7266895a1b13c1b4b3ce4df7f405830259"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp94_q24.json": {
+      "bytes": 6413,
+      "sha256": "6756e7bc22736c1b894fb18ebf1fcad5736ad73c81096f6684adc969f230b47a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp95_q24.json": {
+      "bytes": 6416,
+      "sha256": "1fb7fbfb6cf61b893e043fdd89196b78b226e5a80eec6a20aebedf35bbd4ecb5"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp96_q24.json": {
+      "bytes": 6406,
+      "sha256": "ee7b7b1e25eb3e2a84d88d64405044ce24d03acdcf081685765f18e4423baffa"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp97_q24.json": {
+      "bytes": 6415,
+      "sha256": "a650d478c38e9667e4d3129a4361d71c3313c0255e03991cdca14f28b8ac4114"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp98_q24.json": {
+      "bytes": 6410,
+      "sha256": "25a4f09ebe2d1ea7c16d778096fa3a9ad69aec59c5758adcf865bc41a02661ad"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp99_q24.json": {
+      "bytes": 6372,
+      "sha256": "07df58dcd2c07c4c8b3a297b777875cdb7ad007255081e4a1bbd0fce6897f9cc"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/assembled_partial001/xp9_q24.json": {
+      "bytes": 6414,
+      "sha256": "d0604e0d16b85e52895ea382a5fe575a975f6c65be8398be06f243a9f5701371"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/deep4004_001/book.json": {
+      "bytes": 6295,
+      "sha256": "e1de17f084f1e64dd772bb3b45a0394fa7dfbceb2090b2b91957078f5aa9d2a9"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/deep5551_001/book.json": {
+      "bytes": 6294,
+      "sha256": "4bf0eb6037d3420ccdf8fc0cfd62d967e69b36c3ccac5748c3aafc462f38f82a"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/early104_guards/root_marker112_123/deep5560_001/book.json": {
+      "bytes": 6304,
+      "sha256": "d06e56529e53053ca7fe69a19f5cef1d63c0d920b68e2d715dcfd597dc77e862"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "complete_guard_source": false,
+  "complete_listed_sources": true,
+  "files": {
+    "README.md": {
+      "bytes": 806,
+      "sha256": "f9851c61d98c0324e178d986eadb2b5291787dbd3ac435e0b3fd1df8c08b84dc"
+    },
+    "assembly.json": {
+      "bytes": 1608,
+      "sha256": "4cd5489fedadae66be21f3755df6583d58ecbf16f4c1cf26c394b15014f844c5"
+    },
+    "catalog.json": {
+      "bytes": 25296,
+      "sha256": "a16d234d68d757ec04cdcd41b81677fe9a8536a5be26b09dc777a3048192878e"
+    },
+    "performance.json": {
+      "bytes": 52,
+      "sha256": "c8076a36ce7713c0a3e1265f3cf7701d45156e2439cc3508a4d51372dc550ec8"
+    },
+    "verified.json": {
+      "bytes": 2615,
+      "sha256": "7feb263cdf88c1053858c73ff5ce307edeb981ebd3a67e3fbfffb13e057d1888"
+    },
+    "verify.py": {
+      "bytes": 5110,
+      "sha256": "f5ad543566d67a1fa82afa345fb4e305e027dccf9ff98a6a2a096fba3c6e1bca"
+    }
+  },
+  "format": "H078-FOUR-FINITE-RELEASE-V1"
+}

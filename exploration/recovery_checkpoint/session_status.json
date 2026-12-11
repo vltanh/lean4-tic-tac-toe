@@ -1,6 +1,6 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Both early104 main sources fully replayed; ghost63 guard and H6 composition complete; ghost123 guards in progress",
+  "stage": "All early104 source candidates assembled; canonical guard123 full cold gate running",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "2eadc089474a629b44da7eb092822472826a3c1b",
   "inventory": {
@@ -387,6 +387,35 @@
       "cold_gate_seconds": 100.739,
       "cold_receipt_sha256": "db812ca1657362a1c3ae2f4f444aad4b9ec2054dd60cb0b3dd01d1b8afe930e7",
       "complete_guard_source": false
+    },
+    "guard123": {
+      "candidate_complete": true,
+      "complete_guard_source": false,
+      "full_cold_gate": "running",
+      "source_bytes": 10359445,
+      "source_sha256": "52ae34380b019b3372681be7d6a319b3d88ac65c575ce6446e11e224ad25dfed",
+      "direct_H8": 5442,
+      "finite_H8_roots": 774,
+      "candidate_pure_terminals_by_round": {
+        "9": 83780,
+        "10": 62548,
+        "11": 16108,
+        "12": 6362,
+        "13": 2424
+      }
+    },
+    "h078_four": {
+      "complete_listed_sources": true,
+      "indices": [
+        394,
+        439,
+        565,
+        1168
+      ],
+      "O10": 76,
+      "pure_O11_occurrences": 420,
+      "distinct_X11": 417,
+      "cold_receipt_sha256": "7feb263cdf88c1053858c73ff5ce307edeb981ebd3a67e3fbfffb13e057d1888"
     }
   },
   "forced112": {
@@ -416,9 +445,10 @@
     "canonical_geometry_sha256": "959039ad8af2ecca0b6ec4d17030808c4018e109d7ea09e577f14f2900c2cfcc"
   },
   "pending": [
-    "Complete and cold-replay ghost123 interception guards, then its H6 composition.",
-    "Run the full last4 third-position gate and canonical second0 adapter gate; update exact opening inventory only afterward.",
-    "Resolve remaining global second/first branches and concrete Lean source proofs."
+    "Finish canonical guard123 cold replay and its H6 dispatcher gate.",
+    "Run last4 third-position and canonical second0 adapter gates; update opening inventory only after completion.",
+    "Continue the complementary6903 owned124 fifth roots and remaining global opening classes.",
+    "Concrete external source archives remain separate Lean formalization work."
   ],
   "second0_adapter": {
     "path": "exploration/recovered_second0",
