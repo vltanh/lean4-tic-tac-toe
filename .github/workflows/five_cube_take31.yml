@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
       - name: Restore pinned propagation checkpoint
-        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass005.json.gz --sha256 766b7f31045649394333879e1f6c249022fb6c8646dadf79648bc0165cb3ca30 --root exploration/recovered_broad/take31
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass013.json.gz --sha256 8ff9d2aafa7fc25eed4be039abab6bc510c06c8c1e428168da5021d989a9cf2e --root exploration/recovered_broad/take31
       - name: Eight bounded adaptive searches and fresh propagation
         run: python3 -B -u exploration/recovered_broad/take31/adaptive.py --destination exploration/recovered_broad/take31/adaptive003 --cycles 8 --task-count 384
       - name: Print recoverable candidate checkpoint

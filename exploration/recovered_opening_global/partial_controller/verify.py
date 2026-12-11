@@ -443,7 +443,7 @@ class Gate:
         assert child["kind"] == "pending" and child["pending_reply"] is None
         end = self.call("full_board_draw", child, a)
         assert end["kind"] == "DRAW" and len(end["x"]) == 63 and len(end["o"]) == 62
-        assert not c.proof.v.won(end["x"]) and not c.proof.v.won(end["o"])
+        assert not c.proof.v.won(set(end["x"])) and not c.proof.v.won(set(end["o"]))
 
     def run(self):
         self.rejection_tests()
