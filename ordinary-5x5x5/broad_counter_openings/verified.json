@@ -241,11 +241,11 @@
     },
     "ordinary-5x5x5/broad_counter_guard/verified.json": {
       "bytes": 35682,
-      "sha256": "7d0060bacc999c583a20338bfe32451f3bce52ae3715362903220fcc23e068bc"
+      "sha256": "140bb868c42886d222ac47733a902939838d4ab6fe62d7963206e11f976c7745"
     },
     "ordinary-5x5x5/broad_counter_guard/verify.py": {
-      "bytes": 34313,
-      "sha256": "c41f85e740c0e743cc807cda461176eb1c2f30607524f1d6f6b3b2c77992b583"
+      "bytes": 34609,
+      "sha256": "d442dc10314fed8540af1fb4239deccd295c2f402aba587b82e5366f69397a6e"
     },
     "ordinary-5x5x5/broad_counter_openings/__init__.py": {
       "bytes": 74,

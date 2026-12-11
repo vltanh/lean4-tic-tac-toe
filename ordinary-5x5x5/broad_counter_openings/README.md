@@ -85,7 +85,7 @@ It executed 1,686,433 actual calls and checked 14,381 distinct source
 boundaries. Its 510 pinned proof inputs match the completed guard and
 all named earlier premises. The cache-only guard revision changes its
 transitive code/receipt pins; every other opening receipt field is unchanged. Receipt SHA-256:
-`6f12baa53fd032e0fe1eeffdc976d261faa570343e51fa8ab8b712bf633d4b68`.
+`ec2432897ef78eacfc6f76f3b45cfe11b8650a4b1dcb473dcdb66329ed6c1960`.
 
 ```python
 from broad_counter_openings.strategy import Family

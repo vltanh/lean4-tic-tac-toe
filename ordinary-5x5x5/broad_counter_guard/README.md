@@ -160,7 +160,7 @@ There are also 21 complete legal play fixtures and the exact pending-draw
 boundary. These supplement the universal LocalBook argument above.
 
 Receipt SHA-256:
-`7d0060bacc999c583a20338bfe32451f3bce52ae3715362903220fcc23e068bc`.
+`140bb868c42886d222ac47733a902939838d4ab6fe62d7963206e11f976c7745`.
 The receipt pins 160 proof inputs. Its cache-only revision bounds the
 verifier's independent line filters to 128 entries, recursive games to
 32,768, completed root games to 8,192, local setups to 512 and response
@@ -168,7 +168,9 @@ setups to 256. The recursive function is a literal copy of the public
 minimax recurrence, with its own bounded recursive closure; only memo
 retention differs. All defender/setup aliases and runtime limits are
 restored, including on exceptions. Log-only phase diagnostics expose RSS
-and the live cache sizes. Only the proof-code pins change: the binding digest, source
+and the live cache sizes. Phase-boundary garbage collection releases the
+unreachable cycles created by recursive matching closures; the 240 MiB
+RSS ceiling remains unchanged. Only the proof-code pins change: the binding digest, source
 certificates, checked positions, and mathematical counters are unchanged.
 CI must replay the complete gates and compare these expected receipt bytes. It explicitly records that source
 archives are completed prior premises and that their concrete data have
