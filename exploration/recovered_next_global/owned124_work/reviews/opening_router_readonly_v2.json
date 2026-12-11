@@ -1,0 +1,45 @@
+{
+  "all_16065_new_third_histories_still_exhausted": true,
+  "all_226980_legacy_fourth_histories_still_exhausted": true,
+  "all_902304_actual_transports_still_exhausted": true,
+  "child_and_parent_input_maps_identical": true,
+  "each_child_checks_runtime_restoration_and_loaded_modules": true,
+  "format": "OWNED124-LIFT-ROUTER-READONLY-REVIEW-V2",
+  "fresh_child_exec_required": true,
+  "full_gate_completion_claimed": false,
+  "legacy_NormalFamily_API_corrected": true,
+  "legacy_continuation_preflights_required_and_reported_passed": 9,
+  "no_additional_blocker_found": true,
+  "per_process_resource_limits_unchanged": true,
+  "phase_isolation_preserves_every_source_call": true,
+  "potential_transport_frames": 12,
+  "prior_router_review": "opening_router_readonly.json",
+  "proof_inputs": {
+    "exploration/recovered_next_global/owned124_lifts/domains.py": {
+      "bytes": 8008,
+      "sha256": "c5b3ceb6322b55cac51cdb372e20fa964a3b739be37bbfdc53bdfce15475527e"
+    },
+    "exploration/recovered_next_global/owned124_lifts/legacy.py": {
+      "bytes": 10996,
+      "sha256": "940eb89908927f6866de281483cf65fe8283a6adfde06da0d2d000d9458f277d"
+    },
+    "exploration/recovered_next_global/owned124_lifts/source.py": {
+      "bytes": 9254,
+      "sha256": "e323f026e8fb5bb3c1599ef448ff8c484fd2b405c7a8b753476fa6c444ae0902"
+    },
+    "exploration/recovered_next_global/owned124_lifts/verify.py": {
+      "bytes": 17488,
+      "sha256": "76da0f3d8e9d48eb26b5723a74ded525d5040a364d2da3e0dcf4366567161ac5"
+    }
+  },
+  "redundant_frame": {
+    "O4": 0,
+    "pair": [
+      3,
+      120
+    ]
+  },
+  "reply_bytes_bound_by_hash_and_complete_domain": true,
+  "selected_transport_frames": 11,
+  "variable_resource_measurements_excluded_from_deterministic_receipt": true
+}

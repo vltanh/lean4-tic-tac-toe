@@ -1,0 +1,15 @@
+{
+  "bounded_misses_mean": "UNKNOWN",
+  "candidate_only": true,
+  "complete_source": false,
+  "early100": "ready_inputs001/early100.json",
+  "early100_finite_books": 0,
+  "early100_initial_entries": 113,
+  "expected_pure_terminal_occurrences": 448,
+  "literal": "literal_candidates001/report.json",
+  "literal_initial_entries": 1,
+  "virtual81_late": "ready_inputs001/book81_x18.json",
+  "virtual_H8_leaves": 111,
+  "virtual_catalog": "expanded002/catalog.json",
+  "virtual_initial_entries": 224
+}
