@@ -13,6 +13,15 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [four complete last4 fiber sources](last4_fibers/README.md) now cover all
+24,864 H8 positions in the compact interception families. Fresh replay checks
+24,852 direct pure certificates and 1,308 leaves in twelve complete later
+response books, then all 49,728 ordered H7/H8 bindings and 2,616 H8/H9 bindings.
+The gates execute 78,340 source calls and twelve full-board continuations.
+These sources reach permanent pure defenses by O8 or O9. The `{0,1,4}` third
+position still needs both primary sources, early104 continuations, and their
+ordinary composition; the completed opening inventory is unchanged.
+
 The [five last4 literal sources](last4_literals/README.md) now supply the three
 complete 113-reply books and two direct certificates for the isolated setup
 collisions in the remaining `{0,1,4}` route. Fresh replay checks 341 terminal
