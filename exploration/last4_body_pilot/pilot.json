@@ -1,0 +1,637 @@
+{
+  "format": "LAST4-BODY-COUNTER-H6-PILOT-V1",
+  "complete": false,
+  "source_certificates_proved": false,
+  "prefix": {
+    "x3": [
+      0,
+      1,
+      4
+    ],
+    "before_o2": [
+      33,
+      62
+    ],
+    "o3": 3,
+    "normal_o4": 20,
+    "normal_o5": 104,
+    "counter_endpoints": [
+      41,
+      83
+    ]
+  },
+  "frames": [
+    {
+      "ghost": 41,
+      "mate": 83,
+      "base_x": [
+        0,
+        1,
+        4,
+        41
+      ],
+      "final_o6": [
+        3,
+        20,
+        33,
+        62,
+        83,
+        104
+      ],
+      "variables": 115,
+      "counts": {
+        "total": 6555,
+        "wins": 0,
+        "fours": 0,
+        "doubleFours": 0,
+        "quietForks": 0,
+        "withLiveTriple": 84,
+        "maxLive": 3
+      },
+      "base_live_max": 1,
+      "elementary_capacity": [
+        113,
+        113,
+        112
+      ],
+      "preferred_axes": [
+        2,
+        0,
+        1
+      ],
+      "pilot": [
+        {
+          "index": 0,
+          "pair": [
+            2,
+            5
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            41
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 28,
+          "pair": [
+            2,
+            12
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            12,
+            41
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 595,
+          "pair": [
+            2,
+            42
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            41,
+            42
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 1191,
+          "pair": [
+            19,
+            56
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            19,
+            41,
+            56
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 1787,
+          "pair": [
+            22,
+            68
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            22,
+            41,
+            68
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 2383,
+          "pair": [
+            44,
+            77
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            44,
+            77
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 2979,
+          "pair": [
+            60,
+            86
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            60,
+            86
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 3574,
+          "pair": [
+            8,
+            94
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            8,
+            41,
+            94
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4114,
+          "pair": [
+            24,
+            100
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            24,
+            41,
+            100
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4170,
+          "pair": [
+            84,
+            100
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            84,
+            100
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4766,
+          "pair": [
+            17,
+            108
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            17,
+            41,
+            108
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 5362,
+          "pair": [
+            10,
+            114
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            10,
+            41,
+            114
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 5958,
+          "pair": [
+            80,
+            119
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            80,
+            119
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 6131,
+          "pair": [
+            31,
+            121
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            31,
+            41,
+            121
+          ],
+          "liveTriple": true
+        },
+        {
+          "index": 6383,
+          "pair": [
+            63,
+            123
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            63,
+            123
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 6554,
+          "pair": [
+            123,
+            124
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            41,
+            123,
+            124
+          ],
+          "liveTriple": false
+        }
+      ]
+    },
+    {
+      "ghost": 83,
+      "mate": 41,
+      "base_x": [
+        0,
+        1,
+        4,
+        83
+      ],
+      "final_o6": [
+        3,
+        20,
+        33,
+        41,
+        62,
+        104
+      ],
+      "variables": 115,
+      "counts": {
+        "total": 6555,
+        "wins": 0,
+        "fours": 0,
+        "doubleFours": 0,
+        "quietForks": 0,
+        "withLiveTriple": 84,
+        "maxLive": 3
+      },
+      "base_live_max": 1,
+      "elementary_capacity": [
+        112,
+        113,
+        113
+      ],
+      "preferred_axes": [
+        0,
+        1,
+        2
+      ],
+      "pilot": [
+        {
+          "index": 0,
+          "pair": [
+            2,
+            5
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 28,
+          "pair": [
+            2,
+            12
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            12,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 595,
+          "pair": [
+            2,
+            42
+          ],
+          "x6": [
+            0,
+            1,
+            2,
+            4,
+            42,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 1191,
+          "pair": [
+            19,
+            56
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            19,
+            56,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 1787,
+          "pair": [
+            22,
+            68
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            22,
+            68,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 2383,
+          "pair": [
+            44,
+            77
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            44,
+            77,
+            83
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 2979,
+          "pair": [
+            60,
+            86
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            60,
+            83,
+            86
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 3574,
+          "pair": [
+            8,
+            94
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            8,
+            83,
+            94
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4114,
+          "pair": [
+            24,
+            100
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            24,
+            83,
+            100
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4170,
+          "pair": [
+            84,
+            100
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            83,
+            84,
+            100
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 4766,
+          "pair": [
+            17,
+            108
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            17,
+            83,
+            108
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 5362,
+          "pair": [
+            10,
+            114
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            10,
+            83,
+            114
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 5958,
+          "pair": [
+            80,
+            119
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            80,
+            83,
+            119
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 6131,
+          "pair": [
+            31,
+            121
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            31,
+            83,
+            121
+          ],
+          "liveTriple": true
+        },
+        {
+          "index": 6383,
+          "pair": [
+            63,
+            123
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            63,
+            83,
+            123
+          ],
+          "liveTriple": false
+        },
+        {
+          "index": 6554,
+          "pair": [
+            123,
+            124
+          ],
+          "x6": [
+            0,
+            1,
+            4,
+            83,
+            123,
+            124
+          ],
+          "liveTriple": false
+        }
+      ]
+    }
+  ],
+  "discovery_budget": {
+    "whole_batch_seconds": 170,
+    "per_query_seconds": 4,
+    "queries": 32,
+    "local_call_cap": 200000,
+    "options": 256,
+    "growth": 2,
+    "packing_nodes": 300000,
+    "peak_rss_target_MiB": 240,
+    "address_limit_MiB": 512
+  },
+  "acceptance": "Every positive must independently pass the public literal local-game recurrence and fresh crossing matching at the actual X6/O6. UNKNOWN remains unproved.",
+  "candidate_hints": "Exact public original supports and reconstructed recovery pool; no copied success or matching status.",
+  "unproved_other_branches": [
+    "early104 setup interception",
+    "both primary counter endpoints already X-owned",
+    "early outer setup branches not discharged merely by this pilot"
+  ]
+}

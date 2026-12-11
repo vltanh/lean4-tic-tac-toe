@@ -15,7 +15,7 @@ permissions:
 jobs:
   propagation:
     runs-on: ubuntu-latest
-    timeout-minutes: 22
+    timeout-minutes: 55
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -24,13 +24,9 @@ jobs:
           persist-credentials: false
       - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
       - name: Restore pinned propagation checkpoint
-        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass004.json.gz --sha256 ed26ecec21a314b8abfe31a34d8d46522cdcd8587b4ee2d000d5dec4771c61f7 --root exploration/recovered_broad/take31
-      - name: Search uncovered actual positions, pass 1
-        run: python3 -B -u exploration/recovered_broad/take31/remote.py run exploration/recovered_broad/take31/propagation001/snapshots/pass004/next_task.json --destination exploration/recovered_broad/take31/native002 --seconds 170 --queries 128 --query-seconds 1 --seed-trials 0 --nodes 100000 --max-replies 6 --mask-file exploration/recovered_broad/take31/reframed_catalog001.json --mask-file exploration/recovered_broad/take31/propagation001/snapshots/pass004/table.json --growth 2 --seed 31002
-      - name: Search uncovered actual positions, pass 2
-        run: python3 -B -u exploration/recovered_broad/take31/remote.py run exploration/recovered_broad/take31/propagation001/snapshots/pass004/next_task.json --destination exploration/recovered_broad/take31/native002 --seconds 170 --queries 128 --query-seconds 1 --seed-trials 0 --nodes 100000 --max-replies 6 --mask-file exploration/recovered_broad/take31/reframed_catalog001.json --mask-file exploration/recovered_broad/take31/propagation001/snapshots/pass004/table.json --growth 4 --seed 31003
-      - name: Propagate freshly checked native originals
-        run: python3 -B -u exploration/recovered_broad/take31/propagate.py --destination exploration/recovered_broad/take31/propagation001 --source exploration/recovered_broad/take31/native002/snapshots/pass002/allocations.json --source exploration/recovered_broad/take31/reframed_catalog001.json --source exploration/recovered_broad/take31/pilot001/snapshots/pass001/allocations.json --seconds 170 --rows 16384 --task-count 64
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/take31_pass005.json.gz --sha256 766b7f31045649394333879e1f6c249022fb6c8646dadf79648bc0165cb3ca30 --root exploration/recovered_broad/take31
+      - name: Eight bounded adaptive searches and fresh propagation
+        run: python3 -B -u exploration/recovered_broad/take31/adaptive.py --destination exploration/recovered_broad/take31/adaptive003 --cycles 8 --task-count 384
       - name: Print recoverable candidate checkpoint
         if: always()
         run: |
@@ -38,11 +34,13 @@ jobs:
           from pathlib import Path
           import base64, gzip, json
           root=Path("exploration/recovered_broad/take31")
+          latest=json.loads((root/"propagation001/latest.json").read_text())
+          latest_folder=Path(latest["snapshot"])
           files={}
           for path in sorted(root.rglob("*")):
-              if path.is_file() and path.suffix in (".json",".jsonl",".coverage",".bin"):
+              if path.is_file() and (path.suffix in (".json",".jsonl") or (path.suffix in (".coverage",".bin") and path.parent==latest_folder)):
                   files[str(path.relative_to(root))]=base64.b64encode(path.read_bytes()).decode()
-          raw=(json.dumps({"candidate_only":True,"complete_source_claim":False,"files":files},sort_keys=True,separators=(",",":"))+"\n").encode()
+          raw=(json.dumps({"candidate_only":True,"complete_source_claim":False,"omitted_intermediate_candidate_arrays":True,"files":files},sort_keys=True,separators=(",",":"))+"\n").encode()
           print("TAKE31_CHECKPOINT_GZIP_B64 "+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -51,6 +49,6 @@ jobs:
           name: take31-candidates-${{ github.run_id }}
           path: |
             exploration/recovered_broad/take31/propagation001/
-            exploration/recovered_broad/take31/native002/
+            exploration/recovered_broad/take31/adaptive003/
           if-no-files-found: warn
           retention-days: 30

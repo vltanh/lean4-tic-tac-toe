@@ -1,0 +1,51 @@
+name: Five-cube last third bounded pilot
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_last4.yml
+      - exploration/last4_body_pilot/pilot.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    name: Last third ghost ${{ matrix.ghost }} pilot
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [41, 83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Regenerate exact finite geometry
+        run: |
+          node exploration/last4_body_pilot/geometry.cjs > /tmp/last4-pilot.json
+          diff -u exploration/last4_body_pilot/pilot.json /tmp/last4-pilot.json
+      - name: Native operational smoke
+        run: python3 -B -u exploration/last4_body_pilot/pilot.py --ghost ${{ matrix.ghost }} --seconds 20 --queries 2
+      - name: Bounded sixteen-position pilot
+        run: python3 -B -u exploration/last4_body_pilot/pilot.py --ghost ${{ matrix.ghost }} --seconds 170 --queries 32
+      - name: Print exact pilot checkpoint
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path('exploration/last4_body_pilot/results')
+          files={str(p.relative_to(root)):base64.b64encode(p.read_bytes()).decode() for p in sorted(root.rglob('*')) if p.is_file() and p.suffix in ('.json','.jsonl')}
+          raw=(json.dumps({'candidate_only':True,'complete_source':False,'files':files},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('LAST4_PILOT_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: last4-ghost${{ matrix.ghost }}-${{ github.run_id }}
+          path: exploration/last4_body_pilot/results/
+          if-no-files-found: warn
+          retention-days: 30
