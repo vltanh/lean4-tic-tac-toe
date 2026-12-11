@@ -1,0 +1,49 @@
+{
+  "complete_capacity_check": true,
+  "files": {
+    "README.md": {
+      "bytes": 3550,
+      "sha256": "f557ba5d4be02272e484c38adab071844cc007789ad830ad243e4e227bfaffac"
+    },
+    "actual_plane_bound.cpp": {
+      "bytes": 807,
+      "sha256": "1bb6fe7c5993f8fc3da5f3615bafc52c615ff9e0f0c892618b6bcacd7fdd0f33"
+    },
+    "bounds.py": {
+      "bytes": 3937,
+      "sha256": "a016321e9c44cc1de0e50213387dc12d6d9cc209a4ff5e5a73ea135038a7fbf1"
+    },
+    "planar_bounds.json": {
+      "bytes": 9598,
+      "sha256": "975228bf58e6747b492c7b49260e4de8ca830639dcbaac351ad224a06d15c036"
+    },
+    "rank_examples.json": {
+      "bytes": 15733,
+      "sha256": "adfa30bd5cd53f63c2fcda31a893fd615678d7da67da3cd1ee7da5b32150d38f"
+    },
+    "strong_capacity.cpp": {
+      "bytes": 3515,
+      "sha256": "8df673fb50f066efb0b112fc9d9cf90bd24d56cc66cb9493ad8a2c45f2d01502"
+    },
+    "verified_bounds.json": {
+      "bytes": 39325,
+      "sha256": "ab8e4b4ec394c3fdfb29d6b8fefec25ff3fa29c957561db1bbe90db362931ad6"
+    },
+    "verify_bounds.py": {
+      "bytes": 3659,
+      "sha256": "a04f85d3f4c0a8f55dfbd89f5b671d15a190d42884791d69a8259f75315f3081"
+    }
+  },
+  "format": "EARLY104-SLICE-CAPACITY-RELEASE-V1",
+  "ordinary_strategy_impossibility_claimed": false,
+  "premises": {
+    "ordinary-5x5x5/slices/noncentral_bound.cpp": {
+      "bytes": 6238,
+      "sha256": "7acaa04305615ceb77bbe2c0744bd994b9f2dad346b737af183f0f8c09242950"
+    },
+    "ordinary-5x5x5/slices/square_game.hpp": {
+      "bytes": 2501,
+      "sha256": "1a8f557375e02a01733b0ebf3fbec421ef17ebb364cca816e5af57a0f4e71932"
+    }
+  }
+}

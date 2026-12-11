@@ -1,0 +1,209 @@
+{
+  "format": "LAST4-ENDPOINT0-COMPLETED-PREMISE-V1",
+  "completed_source_premise": true,
+  "x4": [
+    0,
+    1,
+    4,
+    120
+  ],
+  "source_o3": [
+    33,
+    62,
+    91
+  ],
+  "source_O4": 3,
+  "actual_O4": 91,
+  "scope": "Previously completed endpoint0_120 ordinary continuation, maximum O9. The informational historical receipt is not substituted for the source proof. This composition uses the exact published code/data theorem as an explicit premise; it does not replay that source archive.",
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/collision.py": {
+      "bytes": 2077,
+      "sha256": "16d04379054572f38759fc797e90ebb001524b15be11a7c48d9c5bb56aff9913"
+    },
+    "ordinary-5x5x5/endpoint0_120/data.py": {
+      "bytes": 3329,
+      "sha256": "d019c487c6db60ba35df4da4f65e8a719697c8d170980c36f8a32b6ae528b1b6"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/both_inner.json.gz": {
+      "bytes": 994,
+      "sha256": "fce787115ffd9f94fada0dcd18fdbc637b164bc38fcce1936954ddad4dc591a9"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/collision.json.gz": {
+      "bytes": 40789,
+      "sha256": "a450534818f86a09fa34a6f1a2e114db464dfe361067b251dd6f03ed21b1b1ce"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_1058.json.gz": {
+      "bytes": 1046,
+      "sha256": "7218281411e5629fe620e20d3ca3abb1d5b9d427532a5d797208ce8d2e25c664"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_1456.json.gz": {
+      "bytes": 1117,
+      "sha256": "b10499928305d0045dbff1076f5631596467fa32800afc4ae1678b66668bceb7"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_2298.json.gz": {
+      "bytes": 1016,
+      "sha256": "71da9b7880650103c73a8765b53fd820ae06f1fa2d18f4baf24fbc33c4057607"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_2322.json.gz": {
+      "bytes": 1077,
+      "sha256": "7b9866e090be50b271c3808bc47237e7dc007486e87fdb6201dec235234c71d4"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_2369.json.gz": {
+      "bytes": 1043,
+      "sha256": "f12860f6e1766216d640e8aa1ebcbfdff2b884fb8f8e1b8a8149103a9efbf713"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_2392.json.gz": {
+      "bytes": 1034,
+      "sha256": "c0e70d19c7c2cde08b0f6cf57eb9e45f2b5a915251a86bc66ac56caf159b2774"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_3428.json.gz": {
+      "bytes": 1125,
+      "sha256": "61e284567dc1f2125defe04ebe55a4732a66a3bcb61851745fdbd10268637e8c"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_3457.json.gz": {
+      "bytes": 1159,
+      "sha256": "b753c14020cf68d852b0760003e18cb4717dd44c7836b9e29d59d10297d56297"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_5045.json.gz": {
+      "bytes": 1220,
+      "sha256": "afe0431c4e3d37d0756eadffb2cf0ba967cb3890a054c40b08d34330f2b07fcd"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_5555.json.gz": {
+      "bytes": 987,
+      "sha256": "711b55e3c81cdd019acc89258d8d0e559a7566bd1b2627bf1828f92395643923"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_5560.json.gz": {
+      "bytes": 963,
+      "sha256": "3f13a33aa2c26d205ad0a864d50dd25bd49a68aca4b6dfd80a7bb7874dd0775c"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100_late_966.json.gz": {
+      "bytes": 1115,
+      "sha256": "f4861a044c0b5b19e52254db370cc170db80f9dd0e4e410f116101cfe5422b3d"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100.coverage.gz": {
+      "bytes": 7090,
+      "sha256": "faefe178ee405aec9fea2f7b855c803b9a443c1e7775415993e8aa68822f3e5d"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/early100.json.gz": {
+      "bytes": 9407,
+      "sha256": "77a7238010af3e15135ebdc72e5b0b1ad75c6a3f5e054875a93934e2f75b1eff"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main43.coverage.gz": {
+      "bytes": 225243,
+      "sha256": "eb204c8d4e5e54d6e7e6d0096cd1a846240d6a5bb3d7e7ae8239ddddeb912c3b"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main43.json.gz": {
+      "bytes": 41372,
+      "sha256": "6b62768ef2601db1cb8fec82799938133d3758643110959e163b9620cdafa5ab"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81_late_118447.json.gz": {
+      "bytes": 1283,
+      "sha256": "239f2994f83d12bbf67c2b943a7a8cfc9bf2ea923ccd12420a5f28122aeb26a8"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81_late_120745.json.gz": {
+      "bytes": 1075,
+      "sha256": "dbf049e21e8afc4f00ba9662ba61f67bed74d719b7f306782542459333c03d5b"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81_late_85621.json.gz": {
+      "bytes": 1097,
+      "sha256": "a14e3b80ff49808b42c0f00c5796262977a5a3c655bb3225b9d1bb28412618c1"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81_late_86473.json.gz": {
+      "bytes": 1048,
+      "sha256": "0793b2aa9c750fe75c700aa2cce7137b534b917a1b10eb6cad0623a723ce9adc"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81.coverage.gz": {
+      "bytes": 248123,
+      "sha256": "59da8e060bdcbdbf0f4cef57ee928c8c41be31dc4a625fb804c93179b2d54b75"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/main81.json.gz": {
+      "bytes": 60088,
+      "sha256": "df55dd0e831fcc6247f3dd26d2e1017717ab08081360c79133e6d39386128b5e"
+    },
+    "ordinary-5x5x5/endpoint0_120/data/owned_collisions.json.gz": {
+      "bytes": 461,
+      "sha256": "20a15547c6a912d34bc0134d6826510cf210a47efe930b0a7aa4c76198dafeba"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/guard.py": {
+      "bytes": 5698,
+      "sha256": "b70ca522c395082ea7dbe461dafcb680d4fc0d5b9c612fc65c1b1e6fa1b08e5a"
+    },
+    "ordinary-5x5x5/endpoint0_120/main.py": {
+      "bytes": 12092,
+      "sha256": "6c3e0233b9f695f78e95c4b6ff0b1a04c17862fb1526210f476f367a54ab7b1b"
+    },
+    "ordinary-5x5x5/endpoint0_120/manifest.json": {
+      "bytes": 5826,
+      "sha256": "d26672f51903a217c0601371d85a53f092f438d9a2616bbbc7a7c82c1eec25bc"
+    },
+    "ordinary-5x5x5/endpoint0_120/normal_verify.py": {
+      "bytes": 8854,
+      "sha256": "4d3a73e4b25f7859e89df5648c1984a3c5a2b62781bcf1101aa4d35319fc069d"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/endpoint0_120/README.md": {
+      "bytes": 5078,
+      "sha256": "d6dfd70ad825deac03c66011cd640d412a6471f5e8e72c775cfdb854b8fb51c0"
+    },
+    "ordinary-5x5x5/endpoint0_120/receipt.json": {
+      "bytes": 838,
+      "sha256": "95028f75e4eb38b410fa9a7b0d7f727a8ed311d2679f341ee068b95120bc1ec1"
+    },
+    "ordinary-5x5x5/endpoint0_120/setup_verify.py": {
+      "bytes": 9092,
+      "sha256": "84b7362eddf2fbca74ad56d1af8b80e34ef0b4b9afea50247f9f67d3904e41eb"
+    },
+    "ordinary-5x5x5/endpoint0_120/source_verify.py": {
+      "bytes": 7127,
+      "sha256": "a69ee23f92c957667a3ecc8c08a942030d0ac06d1159460719813b3689eb2124"
+    },
+    "ordinary-5x5x5/endpoint0_120/strategy.py": {
+      "bytes": 6928,
+      "sha256": "e3549411da5f69d92446f1d895a679dac47b0e550311867c4f707f365320ab0d"
+    },
+    "ordinary-5x5x5/endpoint0_120/verify.py": {
+      "bytes": 4605,
+      "sha256": "bba88ebe23d2bbf1ed0ce0cd6cfe2e3f245c50e44f44ec0eb331f3717de0aa63"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  }
+}
+

@@ -1,0 +1,38 @@
+{
+  "complete_source_claimed_by_this_audit": false,
+  "findings": [
+    "Exact raw zero keys equal the late registry, restricted to regenerated forced indices with the actual forced reply.",
+    "Every late node has all109 distinct legal X9 children with legal replies and flat pure certificates; the full gate freshly checks every actual leaf.",
+    "Affected H7 markers receive dispatch remaining2; all unaffected markers receive complete111-child book remaining1. Both ordered occurrences of every H8 and H9 child are bound.",
+    "All finite responses strictly reduce remaining depth; virtual O wins remain pure and full63X/62O alone permits DRAW/None.",
+    "The default constructor checks exact complete receipt and proof pins. Assembly is explicitly candidate-only.",
+    "The literal recurrence is unchanged; bounded recursive/root/local/setup caches and all aliases, counters and AS limits restore on normal/nested-exception exit."
+  ],
+  "format": "LAST4-MIXED-FIBERS-STATIC-AUDIT-V1",
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_domains.py": {
+      "bytes": 5702,
+      "sha256": "4708d71b003a1d4f05ca045646ac33b13cbb3ffd5113f7c936534a6385316eb9"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_finalize.py": {
+      "bytes": 4479,
+      "sha256": "a0c840aa8e56fa7b899286885144327675a029a1293adcb52eca2b7296182785"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_runtime.py": {
+      "bytes": 3904,
+      "sha256": "658b5704b53c988a901be1d6a340bdbb9d31af1bcfb1d647cf38210d9575c5b3"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_source.py": {
+      "bytes": 11019,
+      "sha256": "672a8604b4094dc5a21157acd517b473d99f281f6799801a5cb2ffd1573491d0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_verify.py": {
+      "bytes": 14741,
+      "sha256": "5cc8d55894aa8531ee84d836a3991122f84870d6018788efc8dcc28f0843fd48"
+    }
+  },
+  "scope": "Four H7 fibers, each112 parents and6216 unordered H8 states; forced H8 zeros may have complete109-child pure H9 books.",
+  "source_replayed": false,
+  "static_review_passed": true
+}

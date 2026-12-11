@@ -1,0 +1,36 @@
+name: Four last4 fiber sources
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_fibers.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_fibers.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fibers:
+    name: Replay last4 ${{ matrix.frame }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        frame: [both_primary_63, both_primary_123, early93_43, early93_81]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Fresh source certificates, actual replies and full-board continuations
+        run: python3 -B -u ordinary-5x5x5/last4_fibers/fiber_verify.py --frame "${{ matrix.frame }}" --report /tmp/last4-fiber-verified.json
+      - name: Compare the deterministic completed-source receipt
+        run: diff -u "ordinary-5x5x5/last4_fibers/extensions/${{ matrix.frame }}/complete/verified.json" /tmp/last4-fiber-verified.json

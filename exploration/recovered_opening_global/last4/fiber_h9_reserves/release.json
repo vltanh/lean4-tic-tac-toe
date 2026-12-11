@@ -1,0 +1,163 @@
+{
+  "format": "LAST4-FIBER-H9-COMPLETE-RELEASE-V1",
+  "destination": "exploration/recovered_opening_global/last4/fiber_h9_reserves",
+  "complete_reserve_source": true,
+  "complete_four_fiber_source": false,
+  "complete_earlier_opening": false,
+  "parents": 12,
+  "flat_H9_leaves": 1308,
+  "maximum_source_handoff_round": 9,
+  "native_search_queries": 0,
+  "independent_fresh_public_replay": true,
+  "normalized_registry_format": "LAST4-FIBER-H9-LATE-CANDIDATES-V1",
+  "per_frame": {
+    "both_primary_63": 218,
+    "early93_43": 654,
+    "early93_81": 436
+  },
+  "files": {
+    "README.md": {
+      "blob": "71751e28b13b9ebe1954f1714e2a815172738f0e",
+      "bytes": 3106,
+      "sha256": "73478811b205afc40df63387fab78174d7333fbf174d0f41fbab16b63a76ebf7"
+    },
+    "domains.py": {
+      "blob": "57f460c478d2e9929932949517da76e54b89cd3c",
+      "bytes": 5460,
+      "sha256": "40dad008507a0f867cdab55af7961d8f48620b947374ed0fa5cf24313074c460"
+    },
+    "verify.py": {
+      "blob": "a876e5d80707625c276de21f8ddcdc4aa7375d22",
+      "bytes": 5121,
+      "sha256": "ec273595cd44d9de6005e334ac3915d500f237b6853c709f16f63713e10286ea"
+    },
+    "fill.py": {
+      "blob": "b442c0dc443815f8ddbc4cf4d34755e4a1b07204",
+      "bytes": 17790,
+      "sha256": "287e48e95b90b647fe306334ab09ff152fda658849bb7ea5d4d1a87aeae9e183"
+    },
+    "common.py": {
+      "blob": "5511fbca9de561ce02f8406a1ff3c14dca6d7bbe",
+      "bytes": 653,
+      "sha256": "0a6a239521130f197913e20574b6c292787c6c26e50f87e3ac82aac6da3d580f"
+    },
+    "marking.py": {
+      "blob": "fae70cac876f1f8ecf5f5efe885823b441a8199c",
+      "bytes": 6139,
+      "sha256": "cb35116b55233d2da73dd5e8a3bfad63eab7a806f3f8a5ee6b18d1df0fc138a0"
+    },
+    "coverage.cpp": {
+      "blob": "c6c2efae673e4712bdeeeb7c76b34cbb11028387",
+      "bytes": 6576,
+      "sha256": "118eaec1e40a630ed4f2594b6fe96121335fabdffc4b3b72ab72e0d485a458b6"
+    },
+    "export.py": {
+      "blob": "90448e274370a00d983b12b45b951bd1af503f96",
+      "bytes": 2163,
+      "sha256": "e208f2019cca596397ab9be157c153fed92436da49ffbeffab505c8b29a228fd"
+    },
+    "complete001/both_primary_63.json": {
+      "blob": "dde6b683bb303f5b3651c42cf48b962bb3f25253",
+      "bytes": 13136,
+      "sha256": "e2df65c5acd0d73510e2c11faf8d40eb4748e9e9cc7a9f531a815594ea9836a5"
+    },
+    "complete001/early93_43.json": {
+      "blob": "fc916744a078188e45eb4c58f2f8d9030cf6b40c",
+      "bytes": 39506,
+      "sha256": "418d770c06e2a3290c560d24997f3fa340c53b85573c06b342ec5d176437ca0e"
+    },
+    "complete001/early93_81.json": {
+      "blob": "8fb7906583a4c4be13b3693146bcc01e625f1adb",
+      "bytes": 26320,
+      "sha256": "dc0790ee205682bc60d349db4e5210f17bf475f7edaa414dbb86cae24e4cb6cd"
+    },
+    "complete001/verified.json": {
+      "blob": "aa4accfd06d66d48c4ea16cb6cfa9f849a8f02f2",
+      "bytes": 3168,
+      "sha256": "33e5f59bfefb066a1bec5f9364b09b7c904cc792be65c857fa8d2acc100925f2"
+    }
+  },
+  "proof_files": [
+    "README.md",
+    "domains.py",
+    "verify.py",
+    "complete001/both_primary_63.json",
+    "complete001/early93_43.json",
+    "complete001/early93_81.json",
+    "complete001/verified.json"
+  ],
+  "optional_discovery_files": [
+    "fill.py",
+    "common.py",
+    "marking.py",
+    "coverage.cpp",
+    "export.py"
+  ],
+  "external_proof_inputs": {
+    "exploration/recovered_opening_global/last4/components_controller/fiber_domains.py": {
+      "bytes": 5701,
+      "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/fiber_h9_tasks.json": {
+      "bytes": 21947,
+      "sha256": "55eee2990189da470d869e70dd759dac8f5e4e1d8101e93e564a7ceb39bfcc89"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "verification_command": "python exploration/recovered_opening_global/last4/fiber_h9_reserves/verify.py --root exploration/recovered_opening_global/last4/fiber_h9_reserves/complete001",
+  "performance_only": {
+    "seconds": 11.57238590899999,
+    "peak_rss_kib": 74052
+  },
+  "all_writers_stopped": true,
+  "notes": [
+    "Every actual H9 leaf is flat and pure; no OWIN or nested shortcut.",
+    "The old H8 originals were discovery hints only and are not proof premises.",
+    "The separate mixed-source/controller gates are still needed for any earlier opening claim."
+  ],
+  "independent_readonly_review": {
+    "path": "exploration/recovered_opening_global/last4/components_controller/audits/fiber_h9_boundary.json",
+    "sha256": "c1943c25ecd12bb8dee196670e6161676f808360eed3263b686bac0abb900270",
+    "source_replayed": false,
+    "result": "PASS"
+  }
+}

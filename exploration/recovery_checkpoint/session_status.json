@@ -1,6 +1,6 @@
 {
-  "format": "FIVE-CUBE-RECOVERY-STATUS-V2",
-  "stage": "Native execution restored in a new checkout",
+  "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
+  "stage": "Four compact source families and all 112 forced books complete",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "4b09b9344352231e993e57d615f931a0f0fc9ff8",
   "inventory": {
@@ -19,32 +19,31 @@
     "full_play_calls": 566,
     "receipt_sha256": "62bb5be27a511b2023a6c82df25edc3278be5a288bc5d56430ba9f25acb060a0",
     "public_path": "ordinary-5x5x5/last4_literals",
-    "local_seconds": 31.218485509,
-    "local_peak_rss_kib": 33480
+    "ci_run_id": 48797184760,
+    "ci_conclusion": "success"
   },
-  "composition_memory_fix": {
-    "public_head": "1eaaf51b15ae8587a76807314ad183371b899fae",
-    "all_seven_certificate_jobs_passed": true,
-    "lean_build_pending": true,
-    "run_id": 48789081526,
-    "guard_seconds": 862.728574866,
-    "guard_peak_rss_kib": 198964,
-    "opening_seconds": 201.694391784,
-    "opening_peak_rss_kib": 172136
+  "foundation": {
+    "head": "4b09b9344352231e993e57d615f931a0f0fc9ff8",
+    "run_id": 48797184638,
+    "all_eight_jobs_passed": true,
+    "lean_build_passed": true,
+    "broad_guard_peak_rss_kib": 198964,
+    "broad_opening_peak_rss_kib": 172136
   },
   "primary_quiet": {
     "41": {
-      "covered": 186542,
+      "last_checkpoint_covered": 186542,
       "required": 246849,
       "originals": 2035
     },
     "83": {
-      "covered": 195999,
+      "last_checkpoint_covered": 195999,
       "required": 246849,
       "originals": 1986
     },
     "candidate_only": true,
     "continuation_run_id": 48793340762,
+    "continuation_in_progress": true,
     "complete_source": false
   },
   "primary_gate": {
@@ -54,76 +53,59 @@
     "full_source_gate_executed": false
   },
   "fibers": {
-    "required_per_frame": 6216,
-    "candidate_only": true,
-    "both_primary_63": {
-      "covered": 6214,
-      "missing": [
-        648,
-        4222
-      ]
-    },
-    "early93_43": {
-      "covered": 6210,
-      "missing": [
-        966,
-        2366,
-        2390,
-        2438,
-        2461,
-        5519
-      ]
-    },
-    "early93_81": {
-      "covered": 6212,
-      "missing": [
-        966,
-        2366,
-        2438,
-        2461
-      ]
-    },
-    "both_primary_123": {
-      "covered": 5596,
-      "missing_count": 620
-    },
-    "stronger_flat_search_gained": 0,
-    "H9_fallback_development": true,
-    "complete_sources": 0
+    "path": "ordinary-5x5x5/last4_fibers",
+    "complete_sources": 4,
+    "independent_final_path_gates_passed": true,
+    "H7_parents": 448,
+    "H8_states": 24864,
+    "direct_H8_certificates": 24852,
+    "complete_H9_books": 12,
+    "flat_H9_leaves": 1308,
+    "ordered_H7_H8_bindings": 49728,
+    "ordered_H8_H9_bindings": 2616,
+    "actual_API_calls": 78340,
+    "full_board_fixtures": 12,
+    "maximum_source_handoff_round": 9,
+    "complete_earlier_opening": false
   },
   "early104": {
     "main_sources_complete": false,
-    "main_direct_covered": {
-      "63": 0,
-      "123": 0
-    },
-    "retained_reserve_originals": {
-      "63": 162,
-      "123": 0
-    },
-    "search_profile_timeout_issue_under_diagnosis": true
+    "original_H7_frames_flat_format_impossible": true,
+    "minimum_cells_required": 112,
+    "available_cells": 111,
+    "alternative_ghost93_minimum": 114,
+    "obstruction_scope": "Five parallel slices plus disjoint transverse pairs only; no ordinary-game loss claim.",
+    "fresh_finite_bound_gate_passed": true,
+    "development": "Compressed H8 families with common O7=100; own100 and forced guards are separate."
   },
   "forced112": {
-    "required_books": 112,
-    "required_H8_leaves": 12432,
-    "old_complete_native_bytes_unavailable": true,
-    "recovered_hard_originals": 8,
-    "new_worker_geometry_verified": true,
-    "run_id": 48795471032,
-    "recomputed_full_source_pending": true
+    "path": "exploration/recovered_last4_forced/complete_native001",
+    "complete_source": true,
+    "books": 112,
+    "H8_leaves": 12432,
+    "maximum_source_handoff_round": 8,
+    "fresh_gate_run_id": 48795471032,
+    "fresh_gate_job_id": 150034110258,
+    "source_sha256": "ab60e6891992b74258dacdb283545ed806f0ab27ad825d021b157ac6fadfcb72",
+    "receipt_sha256": "272dd3b3c9fbd13c27a066be3975b8a5704a74a4c049a26423570ff81629abfa"
   },
-  "native_workspace": {
-    "available": true,
-    "path": "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe",
-    "old_checkout_present": false,
-    "old_unpublished_payload_not_recovered": true,
-    "durable_archives_restored": true
+  "controller": {
+    "path": "exploration/recovered_opening_global/last4/components_controller",
+    "conditional_geometry_passed": true,
+    "physical_X4": 119,
+    "ordered_X4_X5": 13923,
+    "waiting_X6_bindings": 26910,
+    "waiting_X7_bindings": 452,
+    "initial_dual_states": 6892,
+    "static_review_passed": true,
+    "complete_source_dependent_gate_executed": false,
+    "complete_third": false,
+    "early_handoff_round_claimed": false
   },
   "pending": [
-    "Complete both quiet source tables and reconstruct all forced books; run independent full gates.",
-    "Finish early104 direct/reserve families after candidate-search diagnostics.",
-    "Close compact families, including exact H9 fallback books if needed.",
-    "Verify and compose the actual last4 opening controller.",
+    "Finish both primary quiet sources and run their complete independent source gates.",
+    "Complete early104 compressed later-response families and all guards.",
+    "Run the full source-dependent last4 opening composition gate.",
     "Resolve remaining global second/first branches and remaining concrete Lean source proofs."
   ]
 }

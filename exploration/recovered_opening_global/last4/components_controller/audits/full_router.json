@@ -1,0 +1,60 @@
+{
+  "complete_third_claimed_by_this_audit": false,
+  "findings": [
+    "XY normalization preserves the root/previous O set and transports every later actual mark/reply through the same involution.",
+    "The X4=120 retiming exposes actual O4=91 while preserving the endpoint0 start node including its historical reply3 unchanged.",
+    "All one-owned, both-owned, early104, and early93 interception branches reach the exact declared source or literal occupied sets.",
+    "Origin-tagged payloads are deep-copied and preserved unchanged; source.step is called on its own payload. Finite children are retained through pending rather than flattened.",
+    "Equal source previews reduce the actual free-board rank; unequal previews use the actual endpoint counter. This is the pinned generic LocalBook theorem with no early-handoff-round claim.",
+    "Actual OWIN is classified only from the actual O set; DRAW requires the full board.",
+    "Geometry-only hypotheses cannot respond or emit a complete receipt. Default construction checks every source and endpoint premise plus the exact actual composition receipt.",
+    "The source-gate premise is separate from finite setup enumeration and continuation fixtures; the report explicitly says sources are not Lean-checked concrete certificates."
+  ],
+  "format": "LAST4-CONTROLLER-STATIC-AUDIT-V1",
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_opening_global/last4/components_controller/controller.py": {
+      "bytes": 18245,
+      "sha256": "04980bfd35acb5bc15cbdb71cc6e26dcba46ef0e4c3d27b968f0d98b91b07238"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/controller_endpoint_premise.json": {
+      "bytes": 8557,
+      "sha256": "84d2c375bddea8eb3f6513d391fe3242c05a50110a5d2eb40ef2133c5c6abf7c"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/controller_geometry.py": {
+      "bytes": 8887,
+      "sha256": "44c4736184f0455d48c8cadf17cb70cd56eac019ef48c132a521cadf06b457f8"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/controller_verify.py": {
+      "bytes": 14275,
+      "sha256": "e971bf5ae310c785f1cde29ce3c8ebdea7f653786496efcdbbb360f0fec01305"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/counter.py": {
+      "bytes": 7835,
+      "sha256": "bffa97480ca16c4eb1798ce14dd93b1e310c0119d69b77b07cbcc1e3e1ab1ed1"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/fiber_domains.py": {
+      "bytes": 5701,
+      "sha256": "4ae70046cc3759a3d2f68a5bbd7f186565ca65b4d074679067674eb3f4a2cdba"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/fiber_runtime.py": {
+      "bytes": 3903,
+      "sha256": "19332749288a1aefdc2974435656463cded8450ee670bc821a680098a200eb50"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/geometry.py": {
+      "bytes": 8195,
+      "sha256": "f2220a27d61d63ef0716418b75c59121b5011c324d8bc6bfbd23793b205b8809"
+    },
+    "ordinary-5x5x5/FiveCube/CounterDefense.lean": {
+      "bytes": 6787,
+      "sha256": "6c170cc783ff040dafb0a18d075890fb47baa31ff29f4673bdf5bdef6be7ddb2"
+    },
+    "ordinary-5x5x5/FiveCube/CounterDefenseGeneral.lean": {
+      "bytes": 9637,
+      "sha256": "d5bd787ea813de76d3f0a46d5f3167d6f46f3885dc0cfa319dd9abc61810af16"
+    }
+  },
+  "scope": "Conditional whole-third routing for X3={0,1,4}, O2={33,62}, O3=3. Every source receipt remains required before the complete composition gate.",
+  "source_replayed": false,
+  "static_review_passed": true
+}

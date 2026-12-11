@@ -1,0 +1,10 @@
+{
+  "candidate_only": false,
+  "complete_parents": 112,
+  "complete_source": true,
+  "complete_third": false,
+  "covered_leaves": 12432,
+  "required_leaves": 12432,
+  "required_parents": 112,
+  "unresolved_parents": {}
+}

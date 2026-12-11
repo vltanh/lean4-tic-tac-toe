@@ -1,0 +1,77 @@
+{
+  "complete_four_fiber_source": false,
+  "complete_source_frames": [
+    "both_primary_63",
+    "early93_43",
+    "early93_81"
+  ],
+  "complete_third": false,
+  "excluded_pending_frame": "both_primary_123",
+  "files": {
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/README.md": {
+      "bytes": 2770,
+      "sha256": "0d073b1c15f0d38bf098d810fb1ddf9015112fdb89b5879a2630067034e33c67"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/__init__.py": {
+      "bytes": 63,
+      "sha256": "59d91d146f07e310db45c174231dc22fa22d60721f2186b27bad147ab67291df"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/both_primary_63/complete/source.json": {
+      "bytes": 67966,
+      "sha256": "daa8f141c66ba77bc1e97e7cdb6086801ff396c12b29f6e32a47070439e5c895"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/both_primary_63/complete/verified.json": {
+      "bytes": 4709,
+      "sha256": "7e74d965d5f155a76043a0491e12f7a2756550e3b0d1d514035bbc2411808591"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/early93_43/complete/source.json": {
+      "bytes": 93543,
+      "sha256": "1808c281252cc57203ba21ea6bfb0479e5ebd6051fbb9fecdfae16da17aa91f4"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/early93_43/complete/verified.json": {
+      "bytes": 4780,
+      "sha256": "073469de60061b3dca8a994b02d9a56fe7fdd44c6b374e6bd84c847706efa418"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/early93_81/complete/source.json": {
+      "bytes": 83339,
+      "sha256": "b9965933def482b5c1dc3c12bb77377edcb28e9d34f5ea398ebafb171e4e7a83"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/extensions/early93_81/complete/verified.json": {
+      "bytes": 4768,
+      "sha256": "21a188a5ad1ca551308f8a8ebc61c1a7904bbed27b7ebb5208476e06c86e4297"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_domains.py": {
+      "bytes": 5702,
+      "sha256": "4708d71b003a1d4f05ca045646ac33b13cbb3ffd5113f7c936534a6385316eb9"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_finalize.py": {
+      "bytes": 4479,
+      "sha256": "a0c840aa8e56fa7b899286885144327675a029a1293adcb52eca2b7296182785"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_runtime.py": {
+      "bytes": 3904,
+      "sha256": "658b5704b53c988a901be1d6a340bdbb9d31af1bcfb1d647cf38210d9575c5b3"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_source.py": {
+      "bytes": 11019,
+      "sha256": "672a8604b4094dc5a21157acd517b473d99f281f6799801a5cb2ffd1573491d0"
+    },
+    "exploration/recovered_opening_global/last4/components_controller/mixed_fibers/fiber_verify.py": {
+      "bytes": 14741,
+      "sha256": "5cc8d55894aa8531ee84d836a3991122f84870d6018788efc8dcc28f0843fd48"
+    }
+  },
+  "format": "LAST4-THREE-MIXED-FIBERS-RELEASE-V1",
+  "maximum_source_handoff_round": 9,
+  "native_fresh_gates_passed": true,
+  "totals": {
+    "H7_parents": 336,
+    "H8_states": 18648,
+    "actual_source_calls": 59409,
+    "complete_H9_books": 12,
+    "fresh_actual_H8_certificates": 18636,
+    "fresh_actual_H9_certificates": 1308,
+    "ordered_H7_H8_bindings": 37296,
+    "ordered_H8_H9_bindings": 2616
+  }
+}
