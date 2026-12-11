@@ -1,0 +1,48 @@
+{
+  "format": "LAST4-PRIMARY-PROOF-RECONSTRUCTION-DRAFT-V1",
+  "files": {
+    "__init__.py": {
+      "blob": "1d01e38d685d14e7a80ef825e8861efde97acf37",
+      "bytes": 90,
+      "sha256": "d3828c92f486f4e91be5300a2d3ff8541a6cad0c13cfee335797a9b5d3a43d19"
+    },
+    "domains.py": {
+      "blob": "ed3a98bf4fec013af38d492d32e2703ddd2caf14",
+      "bytes": 3760,
+      "sha256": "5b4755bd8ca5457bf69bad241796faffe922d5dbcf27728248978fb55ea05db9"
+    },
+    "source.py": {
+      "blob": "9433651e164d33e65ed6cfe6f13fcac43bb74aba",
+      "bytes": 9984,
+      "sha256": "1359c624325149d4c092b0804d3dbec021396f8ac70b518c0a98ef757fd34eb9"
+    },
+    "actual.py": {
+      "blob": "9b5c5508963b4fabbd06fa93990dc5e34dc1385b",
+      "bytes": 4894,
+      "sha256": "fd070568615727d9cbab1ee71f0e377266ce4d68b2911a139fba20b5d7c7df15"
+    },
+    "source_check.cpp": {
+      "blob": "45d41e93c2c1ffb96510f952e26bf2155867c145",
+      "bytes": 9157,
+      "sha256": "dd96bb4d5bf24c7394c26acdfe47c4b4f4be19b837cbe47fe4b05183bd51911d"
+    },
+    "verify.py": {
+      "blob": "140999a93f74e53c09267ee94480a0ad2e4ec7d0",
+      "bytes": 10993,
+      "sha256": "bbb1b330634380be3bc882f31fb433e2dedd9ff8f5ae6d191d379a8ce4e8d0d9"
+    },
+    "finalize.py": {
+      "blob": "f329b7b26c5be670fca94c35506fe2a4f19cedde",
+      "bytes": 4850,
+      "sha256": "3cf4c6d49efd5a39a1da5c8acb73d31a1510cf2a19a82b6814b3fd5e655c67cc"
+    },
+    "README.md": {
+      "blob": "3da64c85c099a82e50f52dac96289a38a8b2de49",
+      "bytes": 3754,
+      "sha256": "aa580045ca58ace0309b99c7d054a0c18ad21fe55b51b1f49bc1e13ff5760833"
+    }
+  },
+  "complete_source": false,
+  "python_executed": false,
+  "geometry_CI_pending": true
+}

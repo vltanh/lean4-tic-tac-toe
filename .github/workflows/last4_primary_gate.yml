@@ -1,0 +1,30 @@
+name: Last4 primary gate reconstruction
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_primary_gate.yml'
+      - 'ordinary-5x5x5/last4_sources/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  geometry:
+    name: Cross-check primary${{ matrix.ghost }} geometry
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [41, 83]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Parse all reconstructed proof code
+        run: python3 -B -c 'import ast,pathlib; [ast.parse(p.read_text(),filename=str(p)) for p in pathlib.Path("ordinary-5x5x5/last4_sources").glob("*.py")]'
+      - name: Compile native checker and compare independent complete censuses
+        run: python3 -B -u ordinary-5x5x5/last4_sources/verify.py --ghost ${{ matrix.ghost }} --geometry-only

@@ -1,0 +1,42 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "frame": "early93_43",
+  "latest": "exploration/recovered_opening_global/last4/components_controller/extensions/early93_43/snapshots/ci48791458537_08",
+  "note": "Every source position and all ordered bindings still require the independent full gate.",
+  "progress": {
+    "candidate_only": true,
+    "complete_source": false,
+    "covered": 6210,
+    "forced": {
+      "966": 78,
+      "1058": 79,
+      "1725": 118,
+      "2366": 52,
+      "2390": 26,
+      "2438": 54,
+      "2461": 29,
+      "5474": 68,
+      "5519": 18
+    },
+    "frame": "early93_43",
+    "initial": 6210,
+    "peak_rss_kib": 64916,
+    "remaining": [
+      966,
+      2366,
+      2390,
+      2438,
+      2461,
+      5519
+    ],
+    "required": 6216,
+    "seconds": 12.339886121000006,
+    "stats": {
+      "UNKNOWN": 6,
+      "native_queries": 6,
+      "prior_originals_only": 466
+    },
+    "stop": "visited planned roots"
+  }
+}
