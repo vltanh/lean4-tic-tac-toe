@@ -138,7 +138,7 @@ def bounded_runtime():
     """Exact public recurrences, with restored bounded local-game caches."""
     with proof.response_runtime():
         old = proof.v.local_setup
-        bounded = lru_cache(maxsize=8192)(getattr(old, "__wrapped__", old))
+        bounded = lru_cache(maxsize=2048)(getattr(old, "__wrapped__", old))
         proof.v.local_setup = bounded
         try:
             yield

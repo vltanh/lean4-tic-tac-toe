@@ -9,6 +9,7 @@ if not __debug__:
     raise RuntimeError("Assertions are required.")
 
 from collections import Counter
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 import argparse
@@ -44,16 +45,19 @@ def independent_lines():
 
 LS = independent_lines()
 LB = tuple(sum(1 << p for p in e) for e in LS)
-LIVE = {}
+
+
+@lru_cache(maxsize=128)
+def live_lines(ob):
+    """Retain bounded independent line filters, not every visited O set."""
+    return tuple(e for e in LB if not e & ob)
 
 
 def classify(raw, before):
     xb = sum(1 << p for p in raw)
     ob = sum(1 << p for p in before)
-    if ob not in LIVE:
-        LIVE[ob] = tuple(e for e in LB if not e & ob)
     hs, tails, maximum = set(), [], 0
-    for e in LIVE[ob]:
+    for e in live_lines(ob):
         n = (e & xb).bit_count()
         maximum = max(maximum, n)
         if n == 5:

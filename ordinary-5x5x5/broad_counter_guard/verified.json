@@ -298,11 +298,11 @@
     },
     "ordinary-5x5x5/broad_counter_guard/controller.py": {
       "bytes": 30051,
-      "sha256": "018216b2bd6e59f2daccb7a562afff73691d118d5b574ff791fddc2f9802cc34"
+      "sha256": "c5a8e085f9f1eb3bd7fb4c93f688cccf0cb67449280712ce6e6cadd0373715f4"
     },
     "ordinary-5x5x5/broad_counter_guard/verify.py": {
-      "bytes": 33406,
-      "sha256": "42c4b5174046a9f22ddc554311c24c960ed8aafea9e2a753435baf11f3fed61d"
+      "bytes": 33525,
+      "sha256": "fec5f3698a588a0540c2045e08f63fd2ca5ed5416c28cd97b5c6d29013232ed3"
     },
     "ordinary-5x5x5/broad_counter_sources/__init__.py": {
       "bytes": 81,

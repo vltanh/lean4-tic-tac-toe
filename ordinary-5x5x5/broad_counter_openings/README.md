@@ -80,11 +80,12 @@ match exactly. Timing and memory are printed separately. All source
 receipts, proof code, certificate data and transitive premises are pinned
 and checked again at the end.
 
-The final-path replay passed in 295.70 seconds with 186,740 KiB peak RSS.
+The original final-path replay passed in 295.70 seconds with 186,740 KiB peak RSS.
 It executed 1,686,433 actual calls and checked 14,381 distinct source
 boundaries. Its 510 pinned proof inputs match the completed guard and
-all named earlier premises. Receipt SHA-256:
-`808d3f2efcefdb4b17b751569d26f92ff0f9006218163436108b1e2a73d97012`.
+all named earlier premises. The cache-only guard revision changes its
+transitive code/receipt pins; every other opening receipt field is unchanged. Receipt SHA-256:
+`d424a742a9f3782d15dcf6e8f98c47ad7a539dc9d05667ecadfcf63833e1d90d`.
 
 ```python
 from broad_counter_openings.strategy import Family

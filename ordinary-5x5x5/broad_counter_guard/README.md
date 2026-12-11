@@ -147,8 +147,8 @@ oracle or discovery bitmap is imported by this gate.
 
 ## Completed replay
 
-The full final-path replay passed in 1,358.99 seconds with 209,348 KiB peak
-RSS. It executed 318,742 actual transitions, with zero unresolved source
+The original full final-path replay passed in 1,358.99 seconds with
+209,348 KiB peak RSS. It executed 318,742 actual transitions, with zero unresolved source
 requests. All 260,129 initial X6 entries, 42,827 first-block arrivals,
 89,344 one-sided arrivals and 7,877 small-source entries were bound.
 The complete one-sided graph has 769 distinct occupied boards and 792
@@ -160,7 +160,12 @@ There are also 21 complete legal play fixtures and the exact pending-draw
 boundary. These supplement the universal LocalBook argument above.
 
 Receipt SHA-256:
-`2efd295a5b46c6c2ba85a9750e32a20108a7e501d7b533d8cdc8e34cc9b31670`.
-The receipt pins 160 proof inputs. It explicitly records that source
+`dd07402b0e220c76a084cb4f5a1c9c186d38b65493142675b0bd65a1a7a3c32c`.
+The receipt pins 160 proof inputs. Its cache-only revision bounds the
+verifier's independent line filters to 128 entries and local setups to
+2,048 entries. Both use the same exact functions; eviction recomputes a
+value. Only the proof-code pins change: the binding digest, source
+certificates, checked positions, and mathematical counters are unchanged.
+CI must replay the complete gates and compare these expected receipt bytes. It explicitly records that source
 archives are completed prior premises and that their concrete data have
 not been formalized in Lean by this package.
