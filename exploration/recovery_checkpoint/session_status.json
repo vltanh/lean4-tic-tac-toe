@@ -1,9 +1,9 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
-  "stage": "Whole6903 research composition complete; canonical composition and exact opening lifts running",
+  "stage": "Canonical whole6903 complete; opening lifts replaying with isolated resource phases; next-third source construction active",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
-  "prior_research_checkpoint": "538450b5fada614c58576d34362fe33a478980c2",
+  "prior_research_checkpoint": "720336a68022f13867c34d86ca6fc009dcf87cf8",
   "inventory": {
     "fourths": 45827,
     "thirds": 409,
@@ -229,13 +229,37 @@
       "fresh_actual_pure_checks": 42458,
       "receipt_sha256": "b2085c4cdba40561bd378d6d4111f90452d46163224f26af41860013334564d5",
       "external_certificate_proof": true,
-      "concrete_Lean_instance": false
+      "concrete_Lean_instance": false,
+      "canonical_receipt_sha256": "8f26899db68fb8d0bd77c74b0b27d22cc1d8e472199a0949e1e9ea77dcb85528",
+      "canonical_semantic_match": true
     }
   },
   "pending": [
-    "Complete canonical whole6903 replay and independently validate all transported opening lifts.",
+    "Finish research and canonical owned124 opening lifts, then publish all completed packages and current census.",
     "Publish completed owned124 packages and run all PR checks.",
     "Resolve the separate {1,91,120} third and remaining second-move and first-move classes.",
     "Formalize remaining concrete external archives in Lean."
-  ]
+  ],
+  "owned124_lifts": {
+    "complete": false,
+    "expected_fourths": 52749,
+    "expected_thirds": 544,
+    "source_and_router_reviewed": true,
+    "full_gate_running": true,
+    "resource_limits_not_increased": true
+  },
+  "next_third_1_91_120": {
+    "complete": false,
+    "main_candidate_checkpoint": 184430,
+    "main_total": 246905,
+    "small_sources_complete": {
+      "early90": 6441,
+      "owned94": 113
+    },
+    "owned32_literal_complete": false,
+    "owned32_direct_triad_candidates": 317,
+    "owned32_direct_triad_total": 336,
+    "owned32_two_actual_literals_found": true,
+    "bounded_misses_mean": "UNKNOWN"
+  }
 }

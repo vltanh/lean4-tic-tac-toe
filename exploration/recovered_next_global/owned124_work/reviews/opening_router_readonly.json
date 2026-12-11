@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "Every symmetry is a permutation of all125 cells and exactly preserves all109 winning lines.",
+    "The24 O3 stabilizers are used only with explicit actual-state transport witnesses.",
+    "All273819 canonical fifths call completed free124/owned124 source constructors; all902304 transported fourth histories retain exact source state.",
+    "Every new third exhausts119 legal nextX moves; older fourth callbacks are separately bound to actual source APIs.",
+    "Published Family requires exact complete receipt and transitive current pins.",
+    "Virtual source state remains opaque; only actual OWIN/DRAW terminals end the transported ordinary game.",
+    "Each provider is released before switching heavy families; source archives remain explicit completed premises.",
+    "The node_check correction accepts opaque provider kinds while retaining exact X, exact O, integer legal reply and board-addition assertions."
+  ],
+  "conditional_expected_inventory": {
+    "fourths": 52749,
+    "new_fourths": 6922,
+    "new_seconds": 0,
+    "new_thirds": 135,
+    "thirds": 544
+  },
+  "format": "OWNED124-LIFT-ROUTER-READONLY-REVIEW-V1",
+  "full_gate_completion_claimed": false,
+  "legacy_custom_continuations_reviewed_separately": true,
+  "no_blocker_found": true,
+  "proof_inputs": {
+    "exploration/recovered_next_global/owned124_lifts/domains.py": {
+      "bytes": 8008,
+      "sha256": "c5b3ceb6322b55cac51cdb372e20fa964a3b739be37bbfdc53bdfce15475527e"
+    },
+    "exploration/recovered_next_global/owned124_lifts/source.py": {
+      "bytes": 9254,
+      "sha256": "e323f026e8fb5bb3c1599ef448ff8c484fd2b405c7a8b753476fa6c444ae0902"
+    },
+    "exploration/recovered_next_global/owned124_lifts/verify.py": {
+      "bytes": 12739,
+      "sha256": "4dd196cc398a278e186960a70a32160e8e464fbc05535e078a9b8e7c51a97acf"
+    }
+  },
+  "reviewed_router_and_census": true
+}

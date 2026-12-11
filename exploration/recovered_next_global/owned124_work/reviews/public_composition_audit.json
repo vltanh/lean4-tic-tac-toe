@@ -1,0 +1,12 @@
+{
+  "default_family_usable": true,
+  "format": "OWNED124-PUBLIC-COMPOSITION-RELOCATION-AUDIT-V1",
+  "one_actual_ordinary_step_checked": true,
+  "public_receipt": {
+    "bytes": 102137,
+    "sha256": "8f26899db68fb8d0bd77c74b0b27d22cc1d8e472199a0949e1e9ea77dcb85528"
+  },
+  "runtime_restored": true,
+  "semantic_receipt_exact_match": true,
+  "transitive_pins_including_receipt": 672
+}
