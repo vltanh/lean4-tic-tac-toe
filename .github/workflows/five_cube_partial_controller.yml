@@ -1,0 +1,51 @@
+name: Five-cube partial controller bindings
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/five_cube_partial_controller.yml
+      - exploration/recovered_opening_global/partial_controller/*.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bindings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
+      - name: Import combined-source interfaces
+        run: |
+          python3 -B - <<'PY'
+          import sys
+          sys.path.insert(0,'exploration/recovered_opening_global/small_h8')
+          import combined_source, combined_contract, assemble_combined, verify_combined
+          print('Combined interfaces imported; source completion is not asserted.')
+          PY
+      - name: Exercise actual partial-controller boundaries
+        run: python3 -B -u exploration/recovered_opening_global/partial_controller/verify.py --mode smoke --report exploration/recovered_opening_global/partial_controller/smoke_verified.json
+      - name: Replay finite source bindings and record missing contracts
+        run: python3 -B -u exploration/recovered_opening_global/partial_controller/verify.py --mode bindings --report exploration/recovered_opening_global/partial_controller/bindings_verified.json
+      - name: Print exact partial receipts
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, json
+          root=Path('exploration/recovered_opening_global/partial_controller')
+          files={p.name:base64.b64encode(p.read_bytes()).decode() for p in sorted(root.glob('*_verified.json'))}
+          raw=(json.dumps({'complete_guard':False,'files':files},sort_keys=True,separators=(',',':'))+'\n').encode()
+          print('PARTIAL_CONTROLLER_GZIP_B64 '+base64.b64encode(gzip.compress(raw,mtime=0)).decode())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: partial-controller-${{ github.run_id }}
+          path: exploration/recovered_opening_global/partial_controller/*_verified.json
+          if-no-files-found: warn
+          retention-days: 30

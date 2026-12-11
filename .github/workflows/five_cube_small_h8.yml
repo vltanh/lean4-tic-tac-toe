@@ -4,8 +4,9 @@ on:
     branches: [research/five-cube-recovery-checkpoint]
     paths:
       - .github/workflows/five_cube_small_h8.yml
-      - exploration/recovered_opening_global/small_h8/*.py
-      - exploration/recovered_opening_global/small_h8/*.cpp
+      - exploration/recovered_opening_global/small_h8/remote.py
+      - exploration/recovered_opening_global/small_h8/coverage.cpp
+      - exploration/recovered_opening_global/small_h8/marking.py
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   candidates:
-    name: Interception H8 batch ${{ matrix.batch }}
+    name: Remaining H8 batch ${{ matrix.batch }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     strategy:
@@ -23,71 +24,63 @@ jobs:
       matrix:
         include:
           - batch: a
-            groups: '[121,79,76,101,51,92,120,46]'
+            groups: '[66]'
           - batch: b
-            groups: '[16,31,95,26,12,86,100,36]'
+            groups: '[31,116,6,36,57]'
           - batch: c
-            groups: '[66,116,61,6,21,11,60,94,5,57]'
+            groups: '[121,16,11,21,46]'
     env:
       PYTHONDONTWRITEBYTECODE: "1"
       H8_GROUPS_JSON: ${{ matrix.groups }}
-      H8_BATCH: ${{ matrix.batch }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - run: python3 -B exploration/recovery_checkpoint/restore_remote.py
-      - name: Restore pinned discovery checkpoint
-        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/small_h8_batch001.json.gz --sha256 87765f5c47a399180a900f63ab6fbde077700dad73cc84fb1fd1060aa6221483 --root exploration/recovered_opening_global/small_h8
-      - name: Regenerate exact domains
-        run: python3 -B exploration/recovered_opening_global/small_h8/domains.py --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --output exploration/recovered_opening_global/small_h8/domain002.json
-      - name: Add completed-source originals and candidate hints
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import subprocess, sys
-          root=Path('exploration/recovered_opening_global/small_h8')
-          args=[sys.executable,'-B',str(root/'catalog.py'),'--domain',str(root/'domain002.json'),'--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json','--output',str(root/'catalog002.json')]
-          sources=[Path('exploration/recovered_broad/ghost41/extension/source.json'),Path('exploration/recovered_broad/ghost83/extension/core.json'),Path('exploration/recovered_broad/ghost83/extension/h8.json'),root/'reframed_hints001.json']
-          sources+=sorted(root.glob('run001/q*/snapshots/pass*/candidates.json'))
-          for path in sources: args+=['--source',str(path)]
-          subprocess.run(args,check=True)
-          PY
-      - name: Three bounded passes over assigned groups
+      - name: Restore small_h8_batch002a.json.gz
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/small_h8_batch002a.json.gz --sha256 95cfc0fec2e87f14e6d16cb2b04d50098b796a1c487d418d77e38f440562ecee --root exploration/recovered_opening_global/small_h8
+      - name: Restore small_h8_batch002b.json.gz
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/small_h8_batch002b.json.gz --sha256 4ed7a01a99d268959e87113c2094c2c24311f3f3239526134a25e541aeade114 --root exploration/recovered_opening_global/small_h8
+      - name: Restore small_h8_batch002c.json.gz
+        run: python3 -B exploration/recovery_checkpoint/restore_candidates.py --bundle exploration/recovery_checkpoint/candidates/small_h8_batch002c.json.gz --sha256 21be0620344ab70f39690062ea60ac1046f468181813aae8a503155c5ef2416d --root exploration/recovered_opening_global/small_h8
+      - name: Fresh actual-board checks for retimed hints
+        run: python3 -B -u exploration/recovered_opening_global/small_h8/transfer.py --destination exploration/recovered_opening_global/small_h8/run002 --domain exploration/recovered_opening_global/small_h8/domain002.json --candidate exploration/recovery_checkpoint/candidates/small_remote_batch001.json --hints exploration/recovered_opening_global/small_h8/retiming_hints001.json --groups-json "$H8_GROUPS_JSON"
+      - name: Resume unresolved groups with larger search budgets
         run: |
           python3 - <<'PY'
           from pathlib import Path
           import json, os, subprocess, sys
           root=Path('exploration/recovered_opening_global/small_h8')
-          groups=json.loads(os.environ['H8_GROUPS_JSON'])
+          assigned=json.loads(os.environ['H8_GROUPS_JSON'])
           for iteration in range(3):
-              offset=(3*iteration)%len(groups)
-              ordered=groups[offset:]+groups[:offset]
-              args=[sys.executable,'-B','-u',str(root/'remote.py'),'--domain',str(root/'domain002.json'),'--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json','--catalog',str(root/'catalog002.json'),'--destination',str(root/'run002'),'--seconds','170','--group-seconds','60','--seed-seconds','12','--queries','256','--seed',str(88201+iteration),'--groups',*map(str,ordered)]
-              subprocess.run(args,check=True)
+              remaining=[]
+              for group in assigned:
+                  state=json.loads((root/'run002'/f'q{group:03d}'/'latest.json').read_text())
+                  missing=state['required']-state['candidate_covered']
+                  if missing: remaining.append((missing,group))
+              if not remaining: break
+              ordered=[group for _,group in sorted(remaining)]
+              command=[sys.executable,'-B','-u',str(root/'remote.py'),'--domain',str(root/'domain002.json'),'--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json','--catalog',str(root/'catalog002.json'),'--destination',str(root/'run002'),'--seconds','170','--group-seconds','150','--seed-seconds','0','--queries','1024','--query-seconds','2','--shadow-trials','64','--max-replies','12','--growth','4','--nodes','300000','--options','512','--seed',str(88301+iteration),'--groups',*map(str,ordered)]
+              subprocess.run(command,check=True)
           PY
-      - name: Freshly verify every completed finite group
+      - name: Freshly verify completed assigned groups
         run: |
           python3 - <<'PY'
           from pathlib import Path
           import json, os, subprocess, sys
           root=Path('exploration/recovered_opening_global/small_h8')
-          folders=[root/'run002']
-          if os.environ['H8_BATCH']=='a': folders.insert(0,root/'run001')
           verified=0
-          for folder in folders:
-              for latest in sorted(folder.glob('q*/latest.json')):
-                  state=json.loads(latest.read_text())
-                  if state['candidate_covered']!=state['required']: continue
-                  table=latest.parent/state['snapshot']/'candidates.json'
-                  group=int(latest.parent.name[1:])
-                  output=root/'verified002'/folder.name/(latest.parent.name+'.json')
-                  output.parent.mkdir(parents=True,exist_ok=True)
-                  subprocess.run([sys.executable,'-B','-u',str(root/'verify_group.py'),'--domain',str(root/'domain002.json'),'--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json','--table',str(table),'--group',str(group),'--output',str(output)],check=True)
-                  verified+=1
+          for group in json.loads(os.environ['H8_GROUPS_JSON']):
+              folder=root/'run002'/f'q{group:03d}'
+              state=json.loads((folder/'latest.json').read_text())
+              if state['candidate_covered']!=state['required']: continue
+              output=root/'verified003'/f'q{group:03d}.json'
+              output.parent.mkdir(parents=True,exist_ok=True)
+              subprocess.run([sys.executable,'-B','-u',str(root/'verify_group.py'),'--domain',str(root/'domain002.json'),'--candidate','exploration/recovery_checkpoint/candidates/small_remote_batch001.json','--table',str(folder/state['snapshot']/'candidates.json'),'--group',str(group),'--output',str(output)],check=True)
+              verified+=1
           print(json.dumps({'fresh_complete_group_receipts':verified,'complete_initial_guard':False}),flush=True)
           PY
-      - name: Print recoverable candidate and finite-group checkpoint
+      - name: Print recoverable checkpoint
         if: always()
         run: |
           python3 - <<'PY'
@@ -101,11 +94,9 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: small-h8-${{ matrix.batch }}-${{ github.run_id }}
+          name: small-h8-remaining-${{ matrix.batch }}-${{ github.run_id }}
           path: |
-            exploration/recovered_opening_global/small_h8/domain002.json
-            exploration/recovered_opening_global/small_h8/catalog002.json
             exploration/recovered_opening_global/small_h8/run002/
-            exploration/recovered_opening_global/small_h8/verified002/
+            exploration/recovered_opening_global/small_h8/verified003/
           if-no-files-found: warn
           retention-days: 30

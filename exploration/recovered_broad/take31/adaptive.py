@@ -75,9 +75,11 @@ def main(args):
                    "--mask-file",str(HERE/"reframed_catalog001.json"),
                    "--mask-file",str(snapshot/"table.json")]
         subprocess.run(command,check=True,cwd=ROOT)
-        for line in (output/"attempts.jsonl").read_bytes().splitlines(keepends=True):
-            if line.endswith(b"\n"):
-                attempted[json.loads(line)["index"]] += 1
+        attempt_path = output/"attempts.jsonl"
+        if attempt_path.exists():
+            for line in attempt_path.read_bytes().splitlines(keepends=True):
+                if line.endswith(b"\n"):
+                    attempted[json.loads(line)["index"]] += 1
         original_snapshot = ROOT/read(output/"latest.json")["snapshot"]
         command = [sys.executable,"-B","-u",str(HERE/"propagate.py"),
                    "--destination",str(baseline),"--source",str(original_snapshot/"allocations.json"),

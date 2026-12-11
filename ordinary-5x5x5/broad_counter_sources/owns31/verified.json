@@ -1,0 +1,242 @@
+{
+  "actual": {
+    "actual_O6_starts": 112,
+    "all_future_play_histories_executed": false,
+    "all_pre_handoff_moves_executed": true,
+    "complete": true,
+    "complete_sample_binding_sha256": "e3e858eaddc28b5d8b25005e233cda3b9f28d3849ba286952d4e553332e03a41",
+    "counts": {
+      "actual_O10": 12,
+      "actual_O11": 12,
+      "actual_O12": 12,
+      "actual_O13": 12,
+      "actual_O14": 12,
+      "actual_O15": 12,
+      "actual_O16": 12,
+      "actual_O17": 12,
+      "actual_O18": 12,
+      "actual_O19": 12,
+      "actual_O20": 12,
+      "actual_O21": 12,
+      "actual_O22": 12,
+      "actual_O23": 12,
+      "actual_O24": 12,
+      "actual_O25": 12,
+      "actual_O26": 12,
+      "actual_O27": 12,
+      "actual_O28": 12,
+      "actual_O29": 12,
+      "actual_O30": 12,
+      "actual_O31": 12,
+      "actual_O32": 12,
+      "actual_O33": 12,
+      "actual_O34": 12,
+      "actual_O35": 12,
+      "actual_O36": 12,
+      "actual_O37": 12,
+      "actual_O38": 12,
+      "actual_O39": 12,
+      "actual_O40": 12,
+      "actual_O41": 12,
+      "actual_O42": 12,
+      "actual_O43": 12,
+      "actual_O44": 12,
+      "actual_O45": 12,
+      "actual_O46": 12,
+      "actual_O47": 12,
+      "actual_O48": 12,
+      "actual_O49": 12,
+      "actual_O50": 12,
+      "actual_O51": 12,
+      "actual_O52": 12,
+      "actual_O53": 11,
+      "actual_O54": 11,
+      "actual_O55": 11,
+      "actual_O56": 11,
+      "actual_O57": 10,
+      "actual_O58": 10,
+      "actual_O59": 10,
+      "actual_O60": 10,
+      "actual_O61": 10,
+      "actual_O62": 19,
+      "actual_O6_starts": 112,
+      "actual_O7": 12656,
+      "actual_O8": 27309,
+      "actual_O9": 12,
+      "actual_book_leaves": 27306,
+      "actual_calls": 40606,
+      "book_handoff": 27306,
+      "complete_actual_O8_books": 246,
+      "direct_handoff": 6194,
+      "ordered_X6_X7_histories": 12656,
+      "repeated_X7_paths_checked": 6216,
+      "sample_complete_plays": 12,
+      "sample_permanent_replies": 644,
+      "sample_terminal_DRAW": 9,
+      "sample_terminal_OWIN": 3
+    },
+    "finite_binding_sha256": "d456a3a4798de458d211be72e8688af34efcce07bc5a869a1374152ea7e40454",
+    "format": "BROAD-OWNS31-ACTUAL-VERIFIED-V1",
+    "maximum_finite_handoff_round": 8,
+    "permanent_continuation_uses_pure_defense_theorem": true,
+    "unique_X7_states": 6440
+  },
+  "complete": true,
+  "complete_actual_controller_gate": true,
+  "counts": {
+    "book_O8_books": 96,
+    "book_pure_O8_leaves": 10656,
+    "direct_pure_O7": 6194,
+    "forced_O8_books": 150,
+    "forced_pure_O8_leaves": 16650,
+    "single_four_roots": 224
+  },
+  "discovery_code_imported": false,
+  "earlier_opening_claimed": false,
+  "format": "BROAD-OWNS31-VERIFIED-V1",
+  "fresh_all_local_games": true,
+  "fresh_both_forced_subgates": true,
+  "fresh_every_terminal_matching": true,
+  "maximum_source_round": 8,
+  "original_allocations": 526,
+  "proof_inputs": {
+    "ordinary-5x5x5/broad_counter_sources/owns31/__init__.py": {
+      "bytes": 63,
+      "sha256": "784efbb898d80f36a8df9c608c2d3a18e4192c3a8b43ac6a259913a2447954e3"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/actual.py": {
+      "bytes": 5906,
+      "sha256": "fe3c1e64898e7d033cf19cf355b56566eb8be97eb27f85514c529664ff46824f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/controller.py": {
+      "bytes": 2440,
+      "sha256": "9cc8efb5b696df08e12a83fe7fb6ef3ae6f9938c06b719d9c93ec80b9a888e53"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/domains.py": {
+      "bytes": 1975,
+      "sha256": "3b26ec37d2ca84ecd77874b8ef9e6b021770a3f1b72606c7eb49dc10e244c46a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.coverage": {
+      "bytes": 25764,
+      "sha256": "87c1425737573e4b525506448b52cdeb522ecfaae4b43a1cdb15adfeca718d8f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.json": {
+      "bytes": 38283,
+      "sha256": "904440ca2ce0a796f65c75cb06ff3418a08f9a0bbd8d5831ac9d2c770df5b7f2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source.py": {
+      "bytes": 5475,
+      "sha256": "f5adf11718e0a95ec2bcd6d054ebfd5912a9b28071784c6a74c2c6367b9f8329"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/source_late.json": {
+      "bytes": 647525,
+      "sha256": "826bdc8633340f7140abde90624b256096a6f8f2190b87b438743db3f3ae58c2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31/verify.py": {
+      "bytes": 6303,
+      "sha256": "0db31c17dedbd8fb57bfa523e92ac791a23561e3be954c5c0f81622679fc67d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/__init__.py": {
+      "bytes": 63,
+      "sha256": "02216d789ce9a37546e2fe2b4f6c1a817f209ad1851084f5ce57291cafaea85f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/domains.py": {
+      "bytes": 1845,
+      "sha256": "9ce5ea3e8a36d3cbb960c2987fc5c0377e13427f9ac05abde80b691e51f01b10"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.coverage": {
+      "bytes": 24864,
+      "sha256": "75f850cb56309dc8b428a3b848a1cd5d08f24c427406b60fa3dd334dc98ff48a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.json": {
+      "bytes": 34647,
+      "sha256": "36818aa6fade747a09a8f9ce9f53719d5732d6af61002b80935344d3b7d991a4"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/source.py": {
+      "bytes": 2950,
+      "sha256": "fe3cad4e185259f366bd78efd1ec4514d26bfde0a8a9dfeb4fea03a78e54e4d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/verified.json": {
+      "bytes": 3477,
+      "sha256": "95037b986fefe62bdbcee5fba6881eb05d08d2cfe5de15662a84394cb6b194db"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced121/verify.py": {
+      "bytes": 3027,
+      "sha256": "8b1dadcf9201f78e2f9e98aaf00bd3bce5f57efad83aadf84d60386aac5af25e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/__init__.py": {
+      "bytes": 63,
+      "sha256": "02216d789ce9a37546e2fe2b4f6c1a817f209ad1851084f5ce57291cafaea85f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/domains.py": {
+      "bytes": 1845,
+      "sha256": "9ce5ea3e8a36d3cbb960c2987fc5c0377e13427f9ac05abde80b691e51f01b10"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.coverage": {
+      "bytes": 24864,
+      "sha256": "c493644595562434e63c77aa0b91d689b12f31e0285e749da78f986d974a2589"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.json": {
+      "bytes": 50728,
+      "sha256": "309ba918bc6d1c4ae9947a6116fc8723a6be924b4bbdc0d8df6115f2edde054b"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.py": {
+      "bytes": 2950,
+      "sha256": "fe3cad4e185259f366bd78efd1ec4514d26bfde0a8a9dfeb4fea03a78e54e4d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/verified.json": {
+      "bytes": 3470,
+      "sha256": "4b088e88bb5ca79a1211d5e4b8436b6f9010edc638b6584a8f980497a3e35b5c"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/verify.py": {
+      "bytes": 3027,
+      "sha256": "8b1dadcf9201f78e2f9e98aaf00bd3bce5f57efad83aadf84d60386aac5af25e"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "pure_terminal_certificates_only": true,
+  "runtime_state_restored": true,
+  "saved_matching_imported": false,
+  "scope": "All6440 nonwinning X7 containing {0,1,31,91,104}, before O6={4,20,33,43,62,78}; actual O6=78 controller for112 quiet X6 starts. No earlier opening claim.",
+  "source_binding_sha256": "37954e595bf90755b5127d270ab346682e8d6945c1f98c4970235b8f9da31c18",
+  "source_positions": 6440
+}
