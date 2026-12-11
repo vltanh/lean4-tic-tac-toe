@@ -1,9 +1,9 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V4",
-  "stage": "All22 public checks pass; known145 transitive gate and forced55 books complete; final quiet candidates advancing",
+  "stage": "Early104 source independently complete; whole6903 composition and symmetry lifts running",
   "public_branch": "research/ordinary-five-cube",
   "public_head": "674a0fc1a22e794c22da783d7bd14440086a08f0",
-  "prior_research_checkpoint": "d3ba62c03b1808b90532d272a1d4cd0ec7579626",
+  "prior_research_checkpoint": "fbd0972fe78396a4b47370fbfcba22873796bb2d",
   "inventory": {
     "fourths": 45827,
     "thirds": 409,
@@ -186,23 +186,17 @@
     },
     "early104": {
       "required": 246901,
-      "whole_source_complete": false,
-      "checkpoint_candidates_covered": 244394,
-      "retained_originals": 8773,
-      "pilot_additional_originals": 23,
-      "bounded_misses_mean": "UNKNOWN",
-      "quiet_gaps": 2453,
-      "four_gaps": 55,
-      "forced_H8_repairs_found": 47,
-      "forced_H8_repair_targets": 47,
-      "forced_parent_books_pending": false,
-      "forced_parent_books_complete": 55,
-      "forced_book_H8_leaves_checked": 6105,
-      "additional_root_worker_originals": [
-        809,
-        801
-      ],
-      "additional_workers_not_yet_unioned": true
+      "nonwinning_proved": 246902,
+      "whole_source_complete": true,
+      "direct_positions": 246847,
+      "finite_books": 55,
+      "local_originals_replayed": 10838,
+      "finite_H8_leaves_replayed": 6105,
+      "forced_initial_replies": 1040,
+      "quiet_forks_checked": 6,
+      "max_reply_remaining": 1,
+      "receipt_sha256": "3c0aa2530b23dd39bf08031ed07e03b762f7c64c25ae92c20ad24099b68ee2c0",
+      "source_only_no_whole_fifth_claim": true
     },
     "known_entry_adapter": {
       "complete": true,
@@ -226,9 +220,9 @@
     }
   },
   "pending": [
-    "Complete owned124 early104 quiet coverage and cold source gate, including all55 forced parent books.",
-    "Compose the6903 owned124 fifths and validate all opening lifts.",
-    "Resolve other second-move and first-move classes, including the separate {1,91,120} third exception.",
+    "Complete whole6903 composition gate, canonical replay and exact transported opening lifts.",
+    "Publish completed owned124 packages and run all PR checks.",
+    "Resolve the separate {1,91,120} third and remaining second-move and first-move classes.",
     "Formalize remaining concrete external archives in Lean."
   ]
 }
