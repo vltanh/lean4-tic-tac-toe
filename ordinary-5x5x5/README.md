@@ -22,8 +22,14 @@ the opening inventory at **45,827 fourths and 303 thirds**.
 The [small-interception source](broad_counter_sources/small7877/README.md)
 now completes all 7,877 required X7 positions by O8. Its gate freshly checks
 54,386 assigned certificates, all 47,147 distinct follow-up boards, and
-70,818 actual response bindings. The broad opening composition still
-requires the complete take31 source and the remaining controller checks.
+70,818 actual response bindings.
+
+The [take31 source](broad_counter_sources/take31/README.md) also completes all
+246,904 required X7 positions by O8, using 246,888 direct certificates and
+16 complete response books. Its fresh gate checks every direct matching,
+all 1,776 book leaves, and 742,039 actual setup/controller calls. The broad
+opening composition still requires its remaining controller checks; the
+opening inventory is unchanged.
 
 The [general counter theorem](FiveCube/CounterDefenseGeneral.lean) compiles in
 Lean and passes its axiom audit. Two finite `LocalBook` defenses now suffice for
