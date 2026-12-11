@@ -135,16 +135,66 @@ def add_pins(result, module):
 
 @contextmanager
 def bounded_runtime():
-    """Exact public recurrences, with restored bounded local-game caches."""
-    with proof.response_runtime():
-        old = proof.v.local_setup
-        bounded = lru_cache(maxsize=2048)(getattr(old, "__wrapped__", old))
-        proof.v.local_setup = bounded
-        try:
-            yield
-        finally:
-            bounded.cache_clear()
-            proof.v.local_setup = old
+    """Identical exact recurrence; only memo retention and setup caches differ."""
+    from four_round import verify as four
+    import threat_closure_replay as replay
+
+    v, lift, response = proof.v, proof.lift_response, proof.response
+
+    def aliases():
+        return (v.defender, v.local_setup, four.defender, replay.defender,
+                lift.defender, response.defender, lift.setup, response.setup)
+
+    before = aliases()
+    try:
+        with proof.response_runtime():
+            saved = aliases()
+            original_local = getattr(v.local_setup, "__wrapped__", v.local_setup)
+            original_setup = getattr(lift.setup, "__wrapped__", lift.setup)
+
+            @lru_cache(maxsize=32768)
+            def recursive(edges):
+                if not edges:
+                    return True
+                if any(e.bit_count() < 2 for e in edges):
+                    return False
+                active = 0
+                for e in edges:
+                    active |= e
+                for x in four.points(active):
+                    short = [e & ~x for e in edges]
+                    threats = {e for e in short if e.bit_count() == 1}
+                    if len(threats) > 1:
+                        return False
+                    replies = threats if threats else four.points(active & ~x)
+                    if not any(recursive(tuple(sorted({e for e in short if not e & y})))
+                               for y in replies):
+                        return False
+                return True
+
+            @lru_cache(maxsize=8192)
+            def exact(edges):
+                return recursive(edges)
+
+            exact.recursive_solver = recursive
+            local = lru_cache(maxsize=512)(original_local)
+            setup = lru_cache(maxsize=256)(original_setup)
+            v.defender = four.defender = replay.defender = exact
+            lift.defender = response.defender = exact
+            v.local_setup = local
+            lift.setup = response.setup = setup
+            try:
+                yield
+            finally:
+                setup.cache_clear()
+                local.cache_clear()
+                exact.cache_clear()
+                recursive.cache_clear()
+                (v.defender, v.local_setup, four.defender, replay.defender,
+                 lift.defender, response.defender, lift.setup, response.setup) = saved
+                assert aliases() == saved
+    finally:
+        assert aliases() == before
 
 
 class ReplyContract:

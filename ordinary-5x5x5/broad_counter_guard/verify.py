@@ -89,8 +89,27 @@ def rss():
 
 
 def progress(phase, **kw):
-    assert rss() <= 240*1024, ("RSS target exceeded", rss())
-    print(json.dumps({"phase": phase, **kw}, sort_keys=True), file=sys.stderr, flush=True)
+    def cache_info(function):
+        method = getattr(function, "cache_info", None)
+        if method is None:
+            return None
+        value = method()
+        return {"hits": value.hits, "misses": value.misses,
+                "maxsize": value.maxsize, "currsize": value.currsize}
+
+    current = rss()
+    exact = c.proof.v.defender
+    diagnostics = {
+        "rss_kib": current,
+        "local_setup": cache_info(c.proof.v.local_setup),
+        "response_setup": cache_info(c.proof.response.setup),
+        "completed_games": cache_info(exact),
+        "recursive_games": cache_info(getattr(exact, "recursive_solver", exact)),
+    }
+    # Diagnostics are log-only: no timings, RSS, or cache counts enter receipts.
+    print(json.dumps({"phase": phase, **kw, "runtime": diagnostics},
+                     sort_keys=True), file=sys.stderr, flush=True)
+    assert current <= 240*1024, ("RSS target exceeded", current, diagnostics)
 
 
 def small_domain():
