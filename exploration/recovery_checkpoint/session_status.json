@@ -1,8 +1,8 @@
 {
   "format": "FIVE-CUBE-RECOVERY-STATUS-V3",
-  "stage": "Four compact source families and all 112 forced books complete",
+  "stage": "Compressed early104 H8 discovery with corrected journal restart; primary quiet tail search",
   "public_branch": "research/ordinary-five-cube",
-  "public_head": "4b09b9344352231e993e57d615f931a0f0fc9ff8",
+  "public_head": "4d3e87905b28d369f6491a28dec89fee6c0ac8d6",
   "inventory": {
     "fourths": 45827,
     "thirds": 408,
@@ -19,7 +19,7 @@
     "full_play_calls": 566,
     "receipt_sha256": "62bb5be27a511b2023a6c82df25edc3278be5a288bc5d56430ba9f25acb060a0",
     "public_path": "ordinary-5x5x5/last4_literals",
-    "ci_run_id": 48797184760,
+    "ci_run_id": 48802964904,
     "ci_conclusion": "success"
   },
   "foundation": {
@@ -32,14 +32,19 @@
   },
   "primary_quiet": {
     "41": {
-      "last_checkpoint_covered": 186542,
+      "last_native_checkpoint_covered": 207030,
       "required": 246849,
-      "originals": 2035
+      "originals": 2313,
+      "native_increment_records": 278
     },
     "83": {
-      "last_checkpoint_covered": 195999,
+      "last_CI_covered": 246117,
       "required": 246849,
-      "originals": 1986
+      "CI_originals": 10541,
+      "CI_artifact_id": 16534738118,
+      "native_increment_records": 523,
+      "last_merged_native_covered": 246401,
+      "last_merged_native_gap": 448
     },
     "candidate_only": true,
     "continuation_run_id": 48793340762,
@@ -66,7 +71,9 @@
     "actual_API_calls": 78340,
     "full_board_fixtures": 12,
     "maximum_source_handoff_round": 9,
-    "complete_earlier_opening": false
+    "complete_earlier_opening": false,
+    "ci_run_id": 48802970693,
+    "ci_conclusion": "success"
   },
   "early104": {
     "main_sources_complete": false,
@@ -76,7 +83,28 @@
     "alternative_ghost93_minimum": 114,
     "obstruction_scope": "Five parallel slices plus disjoint transverse pairs only; no ordinary-game loss claim.",
     "fresh_finite_bound_gate_passed": true,
-    "development": "Compressed H8 families with common O7=100; own100 and forced guards are separate."
+    "development": "Compressed H8 families with common O7=100; own100 and forced guards are separate.",
+    "compressed_H8_domain_per_frame": {
+      "raw": 234136,
+      "required": 234134,
+      "real_X_win_exclusions": 2,
+      "quiet": 233416,
+      "single_fours": 712,
+      "quiet_forks": 6
+    },
+    "forced_H7_swap_bindings": 1332,
+    "shared_H8_candidate_seed_counts": {
+      "63": 111813,
+      "123": 74164
+    },
+    "native_candidate_only": true,
+    "restart_fix": {
+      "driver": "run_v3.py",
+      "unvisited_untrusted_bytes_remain_unapproved": true,
+      "invalid_tail_rejected_on_resume": true,
+      "valid_tail_freshly_checked": true
+    },
+    "historical_flat_H7_workflow": "manual-only; that certificate format is excluded"
   },
   "forced112": {
     "path": "exploration/recovered_last4_forced/complete_native001",

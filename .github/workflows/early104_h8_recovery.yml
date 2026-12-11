@@ -1,0 +1,47 @@
+name: Early104 compressed H8 candidates
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/early104_h8_recovery.yml'
+      - 'exploration/recovery_checkpoint/run_early104_h8_ci.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  main:
+    name: Search early104 H8 ghost${{ matrix.ghost }} shard${{ matrix.shard }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ghost: [63, 123]
+        shard: [0, 1]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CI_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore exact mask and native checker dependencies
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Check interrupted journal reconstruction
+        run: |
+          python3 -B exploration/recovered_early104_h8/prepare.py --ghost 63
+          python3 -B exploration/recovered_early104_h8/test_resume_boundary.py
+          diff -u exploration/recovery_checkpoint/receipts/early104_resume_v3.json exploration/recovered_early104_h8/tests/resume001/verified.json
+      - name: Run bounded original-only discovery
+        run: python3 -B -u exploration/recovery_checkpoint/run_early104_h8_ci.py --ghost ${{ matrix.ghost }} --shard ${{ matrix.shard }} --passes 8
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: early104-h8-${{ matrix.ghost }}-${{ matrix.shard }}
+          path: exploration/recovered_early104_h8/ciwork/
+          if-no-files-found: error
+          retention-days: 30

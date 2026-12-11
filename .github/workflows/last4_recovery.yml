@@ -1,12 +1,9 @@
-name: Last4 recovery candidates
+name: Historical last4 recovery candidates
 
 on:
-  push:
-    branches: [research/five-cube-recovery-checkpoint]
-    paths:
-      - 'exploration/recovered_last4_early104/**'
-      - 'exploration/recovered_last4_literals/offline/**'
-      - '.github/workflows/last4_recovery.yml'
+  # The original flat early104 H7 search is now excluded by the independently
+  # checked format bound in diagnosis/verified_bounds.json. Keep this historical
+  # experiment reproducible without restarting it for every diagnosis update.
   workflow_dispatch:
 
 permissions:

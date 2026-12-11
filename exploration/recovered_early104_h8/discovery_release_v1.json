@@ -1,0 +1,120 @@
+{
+  "format": "EARLY104-MAIN-H8-DISCOVERY-BUNDLE-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "scope": {
+    "ghosts": [
+      63,
+      123
+    ],
+    "raw_per_frame": 234136,
+    "required_per_frame": 234134,
+    "counts": [
+      233416,
+      2,
+      712,
+      6
+    ],
+    "excluded": [
+      55796,
+      58307
+    ]
+  },
+  "files": [
+    {
+      "name": "coverage.cpp",
+      "blob": "80e1a5c68608f6b5dfea4d96128c8360cb7d70bd",
+      "bytes": 6495,
+      "sha256": "3a0d9caf90e43fa6e0ab1bb8be8cab17666b850313aef1ca5f8fd015ccff6299",
+      "path": "exploration/recovered_early104_h8/coverage.cpp"
+    },
+    {
+      "name": "domains.py",
+      "blob": "86116da8893ab47fc86a58d6264b0c91e0c35ed6",
+      "bytes": 2873,
+      "sha256": "42d908ce445d9b5a785319d715feb9ce67c1cf29aae8b02beccedbb447ad4c05",
+      "path": "exploration/recovered_early104_h8/domains.py"
+    },
+    {
+      "name": "engine_partial/engine.py",
+      "blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024",
+      "path": "exploration/recovered_last4_early104/diagnosis/engine_partial/engine.py"
+    },
+    {
+      "name": "engine_partial/native_finder.cpp",
+      "blob": "1a55b22c138f08b624486884eeb6563e68e3410f",
+      "bytes": 15706,
+      "sha256": "9e3958f83a303a6190c6a995b23a0916b208cd4613b3b8e259ff71dd0230fc13",
+      "path": "exploration/recovered_last4_early104/diagnosis/engine_partial/native_finder.cpp"
+    },
+    {
+      "name": "marking.py",
+      "blob": "d52d823d42325afd590541ce3377c338b5cd37e9",
+      "bytes": 5670,
+      "sha256": "25792f8835516c9a704a52227f354ddf9690e1ed9b506afc2106fe5bd52a68ce",
+      "path": "exploration/recovered_early104_h8/marking.py"
+    },
+    {
+      "name": "prepare.py",
+      "blob": "db5042345b7d94c3b727b56d40e2c15cde1f1e53",
+      "bytes": 2582,
+      "sha256": "6cd9ba1fadf8faf0de70ef42f88b0e6a255d93b2c2907d6e75f263357ded3e5a",
+      "path": "exploration/recovered_early104_h8/prepare.py"
+    },
+    {
+      "name": "run.py",
+      "blob": "f1c874d37ed4f807b703c559c06ee53d643478d2",
+      "bytes": 10609,
+      "sha256": "90ee2f60e0c9c2b933530eda76df2d32b0c0e2f537779ec7d2d0616e9dc44bad",
+      "path": "exploration/recovered_early104_h8/run.py"
+    }
+  ],
+  "pilot": [
+    {
+      "name": "pilot001/table.json",
+      "blob": "9c80cb29bc25ba05c7e3051af3b4e9dc0643b03b",
+      "bytes": 867,
+      "sha256": "57bb5bfe5180cfedc260720c25ac44e28b4294eabe69dc074ffd0336397c584e"
+    },
+    {
+      "name": "pilot001/report.json",
+      "blob": "6e8f2f9e3d204d8c011aaf5624804ed82136e94c",
+      "bytes": 469,
+      "sha256": "cb8cc1c039de9172cd02fc5f601414de9278e27325a94dfaf9fc0e67d1eb617a"
+    }
+  ],
+  "source_catalog_inputs": {
+    "ordinary-5x5x5/last4_fibers/extensions/both_primary_123/complete/source.json": {
+      "bytes": 66568,
+      "sha256": "a852d50f61e3fffb384a15d9361850f0d1d27a7c048b1c62c2bc2a66b5cbd984"
+    },
+    "ordinary-5x5x5/last4_fibers/extensions/both_primary_63/complete/source.json": {
+      "bytes": 67966,
+      "sha256": "daa8f141c66ba77bc1e97e7cdb6086801ff396c12b29f6e32a47070439e5c895"
+    }
+  },
+  "mask_pool": {
+    "path": "exploration/recovered_opening_global/last4/h7_pilot/rich_masks001.json",
+    "blob": "bffdc34d0936ed02dfda4872e9a9487b14be0415",
+    "sha256": "3517583ce4a7be780e8e1ef32ef9abf0efe3cdac25ae671970fe59a9fa96ed48",
+    "bytes": 773984
+  },
+  "audit": {
+    "blob": "9b76edd9e972621f92f47725e14b05cd90b29f49",
+    "sha256": "d4049cce80901f78de7e68ec11b64eddc188214b58c41ca5d5843bd3189b52e9"
+  },
+  "commands": [
+    "python3 exploration/recovered_early104_h8/prepare.py --ghost 63",
+    "python3 exploration/recovered_early104_h8/prepare.py --ghost 123",
+    "timeout 180s python3 -u exploration/recovered_early104_h8/run.py --ghost 63 --seconds 170 --queries 75 --growth 0 --per-query 5 --options 128 --snapshot fill001"
+  ],
+  "limitations": [
+    "Positive-only candidate discovery; no complete source theorem.",
+    "Catalog O104 to O100 reassignment is accepted only after fresh actual public checking.",
+    "Source proof still requires independent fresh replay of every original and every required actual matching.",
+    "External timeout bounds initialization; journal and completed snapshots support restart.",
+    "The pilot contains nine checked original allocations and candidate propagation count15991, no saved bitmap premise."
+  ]
+}

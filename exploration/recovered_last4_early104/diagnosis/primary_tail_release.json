@@ -1,0 +1,25 @@
+{
+  "all_checked_minimum_required": 108,
+  "capacity_premise_delivery_blob": "dc27697a19e7804f7339b2c3d154dc035764b0e2",
+  "complete_source": false,
+  "files": {
+    "common100_worker_readonly_audit.json": {
+      "bytes": 3455,
+      "sha256": "d4049cce80901f78de7e68ec11b64eddc188214b58c41ca5d5843bd3189b52e9"
+    },
+    "primary_tail_capacity.json": {
+      "bytes": 246660,
+      "sha256": "f93c592ea68cb6bd8dc19065079399f3a8ba4453cc4c4adb87ab9fe37627adfb"
+    },
+    "primary_tail_capacity.py": {
+      "bytes": 6194,
+      "sha256": "e53ee6030c56a3240ecfd80f8f519e4a4c5f867beead9ffdc8dad3657465e291"
+    }
+  },
+  "format": "PRIMARY-TAIL-SCREEN-AND-COMMON100-AUDIT-RELEASE-V1",
+  "format_excluded_positions": 0,
+  "free_after_O7": 111,
+  "prior_UNKNOWN_checked": 35,
+  "sampled_uncovered_quiet_checked": 128,
+  "whole_domain_feasibility_claimed": false
+}

@@ -1,0 +1,90 @@
+{
+  "format": "EARLY104-MAIN-H8-DISCOVERY-V3-BUNDLE",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": [
+    {
+      "name": "main123/snapshots/fill001/report.json",
+      "path": "exploration/recovered_early104_h8/main123/snapshots/fill001/report.json",
+      "blob": "3475ed9bfdb6877a1639d6cf2e875b947f65f020",
+      "bytes": 535,
+      "sha256": "137c7b4b4b6988fffd17fa48129a0bae95dac237edb80a152591ea6edef31d18"
+    },
+    {
+      "name": "main123/snapshots/fill001/table.json",
+      "path": "exploration/recovered_early104_h8/main123/snapshots/fill001/table.json",
+      "blob": "d2a862ba432f653c8376c31f981092e9567de179",
+      "bytes": 14222,
+      "sha256": "5df01100d14e268b318a804e0741745e4d9c0f38206d7eb98e664d31e4676064"
+    },
+    {
+      "name": "main63/snapshots/fill001/report.json",
+      "path": "exploration/recovered_early104_h8/main63/snapshots/fill001/report.json",
+      "blob": "c77ee12fee9d2f74625fbc0eb65a37d039b202ed",
+      "bytes": 549,
+      "sha256": "f2541dd02d4a787f4f4fd3ca538c80da8a63fc1edd2d460bd77d4d1db1fc2c22"
+    },
+    {
+      "name": "main63/snapshots/fill001/table.json",
+      "path": "exploration/recovered_early104_h8/main63/snapshots/fill001/table.json",
+      "blob": "4b859dd5f5ae89e7cf94f74b5dfec797899452e0",
+      "bytes": 21150,
+      "sha256": "1d6c611a82d31d56072f9a5d49b340592d1e006ca929725eda67a70a83dd09e7"
+    },
+    {
+      "name": "resume_fixture.json",
+      "path": "exploration/recovered_early104_h8/resume_fixture.json",
+      "blob": "752880a7b65e026d5bd23ce31154254eb2e25f26",
+      "bytes": 616,
+      "sha256": "90858a410fe6206011323c7158eecda9bfffda433c200086750965084c979464"
+    },
+    {
+      "name": "run_v3.py",
+      "path": "exploration/recovered_early104_h8/run_v3.py",
+      "blob": "c78297891082e66d0574287bb6e6962b74ac9ff6",
+      "bytes": 14369,
+      "sha256": "901e57febd77c71dfd3795a0601fc2817c89b09b1b54c2cf48a86f56d705575c"
+    },
+    {
+      "name": "test_resume_boundary.py",
+      "path": "exploration/recovered_early104_h8/test_resume_boundary.py",
+      "blob": "f9010478d181a3cbfd5be2dcbf547d69697e05b8",
+      "bytes": 3953,
+      "sha256": "f60745b2a57a4f173838d7a6301da2f442825980a42a5f93aec7aad88fab6bbd"
+    },
+    {
+      "name": "tests/resume001/verified.json",
+      "path": "exploration/recovered_early104_h8/tests/resume001/verified.json",
+      "blob": "94caf122dff4e529761d46460303ee95fec50d4e",
+      "bytes": 3536,
+      "sha256": "fc62f94a9d6ca8ff413b74bde38d05da742b468936ddef11c93d70bcff78c990"
+    }
+  ],
+  "dependencies": {
+    "worker_v1_bundle": "907075291abad5852d1ca49ff21d4e20585ee0b5"
+  },
+  "replaces_driver_only": "run_v2.py; v2 remains frozen and is not selected",
+  "resume_boundary": {
+    "records_retain_exact_end_offsets": true,
+    "new_checked_offset_advances_only_after_actual_check_and_cover_add": true,
+    "interrupted_prefix": "max(old_trusted_bytes,last_completed_record_end)",
+    "full_prefix_only_after_complete_reconstruction": true,
+    "appended_rows_checked_before_fsync": true
+  },
+  "regression": {
+    "passed": true,
+    "first_checked_prefix_bytes": 308,
+    "unvisited_invalid_tail_bytes": 274,
+    "invalid_tail_rejected_on_next_actual_resume": true,
+    "valid_replacement_tail_checked": true,
+    "receipt": "tests/resume001/verified.json"
+  },
+  "command": "timeout 180s python3 -u exploration/recovered_early104_h8/run_v3.py --ghost 63 --destination exploration/recovered_early104_h8/ci63_shard0 --import-source exploration/recovered_early104_h8/main63/snapshots/fill001/table.json --import-source exploration/recovered_early104_h8/main123/snapshots/fill001/table.json --skip-catalog --seconds 170 --queries 120 --growth 0 --per-query 5 --options 128 --alternatives 2 --seed 101 --snapshot pass001",
+  "notes": [
+    "Use a fresh output destination for v3; do not carry a v2 state.json approved prefix across code versions.",
+    "Keep ordered import-source arguments and exact data bytes fixed on resume.",
+    "Latest seed originals:279 forghost63 (111813 candidates),190 forghost123 (74164); no saved bitmap needed.",
+    "Vary seed/snapshot per bounded pass. External180s timeout also bounds constructor/compile preparation.",
+    "UNKNOWN remains explicit. Final source requires independent all-position fresh replay."
+  ]
+}

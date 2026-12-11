@@ -1,0 +1,21 @@
+{
+  "complete_geometry": true,
+  "complete_source": false,
+  "files": {
+    "continuation_README.md": {
+      "bytes": 3863,
+      "sha256": "366ae4f04b60ed503b023510dc7476d528989f0b768db23863e3e6557dd158b5"
+    },
+    "continuation_geometry.json": {
+      "bytes": 293975,
+      "sha256": "52a9f04ff56eb52fa230ea424155cb3987e9b9b30452931fed82eb6b40707a7b"
+    },
+    "continuation_geometry.py": {
+      "bytes": 13753,
+      "sha256": "8055602d6b3ebf4e33a936582327e1dd0f0048e3a4a04b64ebeb32d9fcfec9ef"
+    }
+  },
+  "format": "EARLY104-H8-GEOMETRY-RELEASE-V1",
+  "ordered_bindings_per_frame": 714951,
+  "required_H8_per_frame": 241127
+}

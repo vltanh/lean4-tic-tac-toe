@@ -1,0 +1,59 @@
+{
+  "findings": [
+    "Python and native domains use the exact113-variable colex frame and retain all712 single fours plus6 quiet forks.",
+    "The O104-to-O100 operation is candidate generation only. Cropped allocations are admitted only after a native matched actual witness and a fresh public local-game/matching check.",
+    "Hall deletion degree3 is exact when supported; unsupported components use actual matching. The first gain also receives a fresh native matching.",
+    "The original is publicly checked, journaled and fsynced before nonce-bound coverage commit. Interrupted/untrusted journal suffixes receive fresh checks; a trusted prefix requires exact worker/engine/catalog/mask pins and prefix hash. No saved bitmap is imported.",
+    "Native fixed positives are also checked on their queried actual X8/O8 board, and propagation cannot mark either actual X-win exclusion.",
+    "UNKNOWN remains unresolved. Finite candidate snapshots and code-pin checks do not claim complete source truth.",
+    "The per-query finder preserves completed local profiles only; public acceptance is unchanged. Resource contexts restore aliases and address limits; the SIGALRM handler is intentionally process-local to this standalone CLI."
+  ],
+  "format": "EARLY104-COMMON100-WORKER-STATIC-AUDIT-V1",
+  "native_source_replayed": false,
+  "operational_notes": [
+    "The CLI sets its alarm after finite library/domain/original reconstruction; initialization is not a strict interruptible wall-time region.",
+    "This is a discovery boundary review. A later independent full source gate must freshly bind all required states and any explicit late books."
+  ],
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_early104_h8/coverage.cpp": {
+      "bytes": 6495,
+      "sha256": "3a0d9caf90e43fa6e0ab1bb8be8cab17666b850313aef1ca5f8fd015ccff6299"
+    },
+    "exploration/recovered_early104_h8/domains.py": {
+      "bytes": 2873,
+      "sha256": "42d908ce445d9b5a785319d715feb9ce67c1cf29aae8b02beccedbb447ad4c05"
+    },
+    "exploration/recovered_early104_h8/marking.py": {
+      "bytes": 5670,
+      "sha256": "25792f8835516c9a704a52227f354ddf9690e1ed9b506afc2106fe5bd52a68ce"
+    },
+    "exploration/recovered_early104_h8/prepare.py": {
+      "bytes": 2582,
+      "sha256": "6cd9ba1fadf8faf0de70ef42f88b0e6a255d93b2c2907d6e75f263357ded3e5a"
+    },
+    "exploration/recovered_early104_h8/run.py": {
+      "bytes": 10609,
+      "sha256": "90ee2f60e0c9c2b933530eda76df2d32b0c0e2f537779ec7d2d0616e9dc44bad"
+    },
+    "exploration/recovered_last4_early104/diagnosis/engine_partial/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_last4_early104/diagnosis/engine_partial/native_finder.cpp": {
+      "bytes": 15706,
+      "sha256": "9e3958f83a303a6190c6a995b23a0916b208cd4613b3b8e259ff71dd0230fc13"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    }
+  },
+  "scope": "Candidate-only degree3 common-O7=100 H8 source, ghosts63/123, raw234136; exactly WIN55796/58307 excluded.",
+  "source_completeness_claimed": false,
+  "static_review_passed": true
+}

@@ -1,0 +1,41 @@
+{
+  "candidate_only": true,
+  "catalog_cursor": 11481,
+  "catalog_total": 11481,
+  "complete_source": false,
+  "durable_increment": {
+    "bytes": 122656,
+    "candidate_only": true,
+    "path": "exploration/recovery_checkpoint/quiet_native002_ghost83.jsonl",
+    "records": 523,
+    "sha256": "12db47bebd24760ee56403ffcac2ddda8c8e86b8e2068651944269647e777894"
+  },
+  "forced_separate": 56,
+  "ghost": 83,
+  "peak_rss_kib": 133304,
+  "quiet_candidate_covered": 207106,
+  "quiet_domain": 246849,
+  "quiet_uncovered": 39743,
+  "retained_originals": 2509,
+  "seconds": 169.26876000499988,
+  "stats": {
+    "alternate_positive": 0,
+    "imported": 0,
+    "native_positive": 48,
+    "native_queries": 132,
+    "rejected_candidates": 0,
+    "restored": 2461
+  },
+  "stop": "wall budget",
+  "unknowns": [
+    89214,
+    113104,
+    155460,
+    164917,
+    218639,
+    223536,
+    225598,
+    225648,
+    225838
+  ]
+}
