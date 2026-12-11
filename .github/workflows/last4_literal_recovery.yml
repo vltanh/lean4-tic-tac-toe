@@ -1,0 +1,35 @@
+name: Last4 literal C recovery
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_literal_recovery.yml'
+      - 'exploration/recovery_checkpoint/search_literal_c.py'
+      - 'exploration/recovery_checkpoint/literal_C_partial111.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  literal:
+    name: Fill and replay the last two C replies
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore exact native search inputs
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Fill the two leaves and replay the complete book if supplied
+        run: python3 -B -u exploration/recovery_checkpoint/search_literal_c.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-literal-C-native
+          path: |
+            exploration/recovery_checkpoint/literal_C_native.json
+            exploration/recovery_checkpoint/literal_C_native_report.json
+          if-no-files-found: error

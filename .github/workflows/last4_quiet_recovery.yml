@@ -1,0 +1,41 @@
+name: Last4 quiet recovery
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/last4_quiet_recovery.yml'
+      - 'exploration/recovery_checkpoint/run_quiet_ci.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quiet:
+    name: Continue last4 ghost${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        ghost: [41, 83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CI_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Restore exact original journals and search inputs
+        run: python3 -B exploration/recovery_checkpoint/restore_search.py
+      - name: Continue bounded checked discovery
+        run: python3 -B -u exploration/recovery_checkpoint/run_quiet_ci.py --ghost ${{ matrix.ghost }} --passes 16
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last4-quiet-ghost${{ matrix.ghost }}-candidates
+          path: exploration/recovered_last4_quiet/ghost${{ matrix.ghost }}/
+          if-no-files-found: error
+          retention-days: 30
