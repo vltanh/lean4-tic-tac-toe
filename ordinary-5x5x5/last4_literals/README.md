@@ -4,6 +4,13 @@ This package supplies exactly five named source entries. It does not establish
 the whole last4 prefix or an earlier opening. Default `Family()` construction
 requires a complete, byte-bound `verified.json` from this package's fresh gate.
 
+The unified gate has passed: **341 terminal certificates**, **339 actual book
+callbacks**, and **566 continuation calls** across ten full-board fixtures.
+It completed in 31.22 seconds with 33,480 KiB peak RSS. The deterministic
+receipt is `62bb5be27a511b2023a6c82df25edc3278be5a288bc5d56430ba9f25acb060a0`
+and binds all 22 code/data inputs. The completed opening inventory remains
+45,827 fourth positions and 408 third positions.
+
 | Name | X at entry | O before reply | Reply | Continuation |
 |---|---|---|---|---|
 | both_primary_early93 | 0,1,4,41,83,93 | 3,20,33,62,104 | 91 | 113 flat H7 children |
@@ -37,7 +44,7 @@ The runtime preserves supplied policies; callers may retain the source node.
 From the repository root:
 
 ```sh
-python3 -B ordinary-5x5x5/last4_literals/verify.py --report ordinary-5x5x5/last4_literals/verified.json
+python3 -B ordinary-5x5x5/last4_literals/verify.py
 ```
 
 The report target must be new. Without `--report`, the gate is read-only and
