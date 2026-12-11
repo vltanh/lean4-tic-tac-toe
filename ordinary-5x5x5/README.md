@@ -2,6 +2,12 @@
 
 X and O alternately mark one empty cell. The first to own five collinear cells wins. There are 109 winning lines, comprising 75 coordinate-axis lines, 30 diagonals in coordinate planes, and four body diagonals. **The perfect-play outcome from the empty board remains open.** The results below concern the ordinary game and, where indicated, the stronger defensive task in which only X can win.
 
+The [take31 post-block book](FiveCube/Take31Postblock/README.md) is now
+kernel-checked in Lean. From X6=`{0,1,61,91,104,121}` and
+O5=`{4,20,33,43,62}`, O6=31 blocks the current four and all 113 X7 replies
+receive permanent defenses. The proof supplies 3,498 explicit local games
+and has no external source-policy premise. Earlier opening counts are unchanged.
+
 The [current proof frontier](CURRENT_FRONTIER.md) separates completed
 continuations, conditional reductions, and the remaining opening obligations.
 

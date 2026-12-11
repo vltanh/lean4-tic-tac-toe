@@ -18,3 +18,4 @@ import FiveCube.BitboardDefense
 import FiveCube.H20Guard.Strategy
 import FiveCube.CounterDefense
 import FiveCube.H24Guard.Strategy
+import FiveCube.Take31Postblock.Strategy
