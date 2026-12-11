@@ -1,0 +1,14 @@
+{
+  "all_opening_pins_in_new_tree_or_exact_base": true,
+  "base": "674a0fc1a22e794c22da783d7bd14440086a08f0",
+  "canonical_opening_receipt": {
+    "bytes": 225997,
+    "sha256": "360c52c5bd88841fc8f7d9a18ff76347e400ade086de61ccebd031f9726035a1"
+  },
+  "expected_total_ci_jobs": 29,
+  "format": "OWNED124-PUBLICATION-TREE-AUDIT-V1",
+  "new_ci_jobs": 7,
+  "no_empty_board_claim": true,
+  "opening_pins": 1425,
+  "planned_files": 71
+}

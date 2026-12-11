@@ -1,0 +1,252 @@
+﻿2026-12-11T22:34:55.2307652Z Current runner version: '2.338.2'
+2026-12-11T22:34:55.2379324Z ##[group]Runner Image Provisioner
+2026-12-11T22:34:55.2380861Z Hosted Compute Agent
+2026-12-11T22:34:55.2381680Z Version: 20261111.635
+2026-12-11T22:34:55.2382633Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-11T22:34:55.2383654Z Build Date: 2026-11-11T01:49:01Z
+2026-12-11T22:34:55.2384604Z Worker ID: {fde0bed8-d7b1-4950-ac0b-7a58639df89a}
+2026-12-11T22:34:55.2385709Z Region: eastus3
+2026-12-11T22:34:55.2386476Z Cloud: Azure
+2026-12-11T22:34:55.2387200Z ##[endgroup]
+2026-12-11T22:34:55.2389392Z ##[group]Operating System
+2026-12-11T22:34:55.2390548Z Ubuntu
+2026-12-11T22:34:55.2391389Z 24.04.5
+2026-12-11T22:34:55.2392090Z LTS
+2026-12-11T22:34:55.2392818Z ##[endgroup]
+2026-12-11T22:34:55.2393843Z ##[group]Runner Image
+2026-12-11T22:34:55.2394744Z Image: ubuntu-24.04
+2026-12-11T22:34:55.2395609Z Version: 20261129.29.1
+2026-12-11T22:34:55.2397556Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-11T22:34:55.2399744Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-11T22:34:55.2401343Z ##[endgroup]
+2026-12-11T22:34:55.2402959Z ##[group]GITHUB_TOKEN Permissions
+2026-12-11T22:34:55.2406078Z Contents: read
+2026-12-11T22:34:55.2406943Z Metadata: read
+2026-12-11T22:34:55.2407690Z ##[endgroup]
+2026-12-11T22:34:55.2410795Z Secret source: Actions
+2026-12-11T22:34:55.2412197Z Cache mode: write
+2026-12-11T22:34:55.2413153Z Prepare workflow directory
+2026-12-11T22:34:55.2812319Z Prepare all required actions
+2026-12-11T22:34:55.2882431Z Getting action download info
+2026-12-11T22:34:55.5936108Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-11T22:34:55.7747086Z Complete job name: Replay owned124 ordinary providers
+2026-12-11T22:34:55.8627077Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-11T22:34:55.8628929Z with:
+2026-12-11T22:34:55.8629517Z   persist-credentials: false
+2026-12-11T22:34:55.8630685Z   repository: vltanh/lean4-tic-tac-toe
+2026-12-11T22:34:55.8635073Z   token: ***
+2026-12-11T22:34:55.8635695Z   ssh-strict: true
+2026-12-11T22:34:55.8636308Z   ssh-user: git
+2026-12-11T22:34:55.8637719Z   clean: true
+2026-12-11T22:34:55.8638316Z   sparse-checkout-cone-mode: true
+2026-12-11T22:34:55.8638971Z   fetch-depth: 1
+2026-12-11T22:34:55.8639609Z   fetch-tags: false
+2026-12-11T22:34:55.8640353Z   show-progress: true
+2026-12-11T22:34:55.8640971Z   lfs: false
+2026-12-11T22:34:55.8641533Z   submodules: false
+2026-12-11T22:34:55.8642115Z   set-safe-directory: true
+2026-12-11T22:34:55.8642796Z   allow-unsafe-pr-checkout: false
+2026-12-11T22:34:55.8643768Z env:
+2026-12-11T22:34:55.8644302Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T22:34:55.8644941Z ##[endgroup]
+2026-12-11T22:34:56.1539413Z Syncing repository: vltanh/lean4-tic-tac-toe
+2026-12-11T22:34:56.1542754Z ##[group]Getting Git version info
+2026-12-11T22:34:56.1544417Z Working directory is '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-11T22:34:56.1546849Z [command]/usr/bin/git version
+2026-12-11T22:34:56.1610706Z git version 2.56.1
+2026-12-11T22:34:56.1630489Z ##[endgroup]
+2026-12-11T22:34:56.1641342Z Temporarily overriding HOME='/home/runner/work/_temp/18604186-71db-4511-a550-1b0f61913d24' before making global git config changes
+2026-12-11T22:34:56.1645545Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T22:34:56.1649528Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-11T22:34:56.1697276Z Deleting the contents of '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-11T22:34:56.1701910Z ##[group]Determining repository object format
+2026-12-11T22:34:56.1705375Z ##[endgroup]
+2026-12-11T22:34:56.1708398Z ##[group]Initializing the repository
+2026-12-11T22:34:56.1711485Z [command]/usr/bin/git init /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-11T22:34:56.1991057Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T22:34:56.1994543Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T22:34:56.1998344Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T22:34:56.2001418Z hint: call:
+2026-12-11T22:34:56.2003313Z hint:
+2026-12-11T22:34:56.2005173Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T22:34:56.2007456Z hint:
+2026-12-11T22:34:56.2009776Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T22:34:56.2013960Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T22:34:56.2016847Z hint:
+2026-12-11T22:34:56.2018667Z hint: 	git branch -m <name>
+2026-12-11T22:34:56.2021978Z hint:
+2026-12-11T22:34:56.2024516Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T22:34:56.2028451Z Initialized empty Git repository in /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/
+2026-12-11T22:34:56.2035528Z [command]/usr/bin/git remote add origin https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-11T22:34:56.2087211Z ##[endgroup]
+2026-12-11T22:34:56.2089792Z ##[group]Disabling automatic garbage collection
+2026-12-11T22:34:56.2092996Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T22:34:56.2138974Z ##[endgroup]
+2026-12-11T22:34:56.2141945Z ##[group]Setting up auth
+2026-12-11T22:34:56.2143843Z Removing SSH command configuration
+2026-12-11T22:34:56.2146287Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T22:34:56.2184921Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T22:34:56.2551243Z Removing HTTP extra header
+2026-12-11T22:34:56.2556989Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T22:34:56.2615733Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T22:34:56.2834229Z Removing includeIf entries pointing to credentials config files
+2026-12-11T22:34:56.2838029Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T22:34:56.2871952Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T22:34:56.3079636Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T22:34:56.3121924Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path /home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:34:56.3156331Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:34:56.3190934Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:34:56.3224410Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:34:56.3257351Z ##[endgroup]
+2026-12-11T22:34:56.3260205Z ##[group]Fetching the repository
+2026-12-11T22:34:56.3265306Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +df1fb2c17425d2117d01fdb7bcecfd9fc63c563f:refs/remotes/pull/3/merge
+2026-12-11T22:35:17.9188064Z From https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-11T22:35:17.9189057Z  * [new ref]         df1fb2c17425d2117d01fdb7bcecfd9fc63c563f -> pull/3/merge
+2026-12-11T22:35:17.9192372Z ##[endgroup]
+2026-12-11T22:35:17.9193998Z ##[group]Determining the checkout info
+2026-12-11T22:35:17.9195545Z ##[endgroup]
+2026-12-11T22:35:17.9200548Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T22:35:17.9268432Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T22:35:17.9324540Z ##[group]Checking out the ref
+2026-12-11T22:35:17.9328277Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/3/merge
+2026-12-11T22:35:18.9402465Z Updating files:  80% (2750/3406)
+2026-12-11T22:35:18.9446449Z Updating files:  81% (2759/3406)
+2026-12-11T22:35:18.9541551Z Updating files:  82% (2793/3406)
+2026-12-11T22:35:19.0132508Z Updating files:  83% (2827/3406)
+2026-12-11T22:35:19.0155669Z Updating files:  84% (2862/3406)
+2026-12-11T22:35:19.0177811Z Updating files:  85% (2896/3406)
+2026-12-11T22:35:19.0226949Z Updating files:  86% (2930/3406)
+2026-12-11T22:35:19.0446877Z Updating files:  87% (2964/3406)
+2026-12-11T22:35:19.0464421Z Updating files:  88% (2998/3406)
+2026-12-11T22:35:19.0496268Z Updating files:  89% (3032/3406)
+2026-12-11T22:35:19.0526105Z Updating files:  90% (3066/3406)
+2026-12-11T22:35:19.0564425Z Updating files:  91% (3100/3406)
+2026-12-11T22:35:19.0600620Z Updating files:  92% (3134/3406)
+2026-12-11T22:35:19.0638478Z Updating files:  93% (3168/3406)
+2026-12-11T22:35:19.0672528Z Updating files:  94% (3202/3406)
+2026-12-11T22:35:19.0692838Z Updating files:  95% (3236/3406)
+2026-12-11T22:35:19.0727161Z Updating files:  96% (3270/3406)
+2026-12-11T22:35:19.0754753Z Updating files:  97% (3304/3406)
+2026-12-11T22:35:19.0778805Z Updating files:  98% (3338/3406)
+2026-12-11T22:35:19.0802932Z Updating files:  99% (3372/3406)
+2026-12-11T22:35:19.0804430Z Updating files: 100% (3406/3406)
+2026-12-11T22:35:19.0805292Z Updating files: 100% (3406/3406), done.
+2026-12-11T22:35:19.0838063Z Note: switching to 'refs/remotes/pull/3/merge'.
+2026-12-11T22:35:19.0838477Z 
+2026-12-11T22:35:19.0839075Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T22:35:19.0839876Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T22:35:19.0840925Z state without impacting any branches by switching back to a branch.
+2026-12-11T22:35:19.0841459Z 
+2026-12-11T22:35:19.0841715Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T22:35:19.0842567Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T22:35:19.0842929Z 
+2026-12-11T22:35:19.0843140Z   git switch -c <new-branch-name>
+2026-12-11T22:35:19.0843365Z 
+2026-12-11T22:35:19.0843617Z Or undo this operation with:
+2026-12-11T22:35:19.0843886Z 
+2026-12-11T22:35:19.0844027Z   git switch -
+2026-12-11T22:35:19.0844338Z 
+2026-12-11T22:35:19.0844610Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T22:35:19.0845150Z 
+2026-12-11T22:35:19.0845649Z HEAD is now at df1fb2c Merge b63275f85c977d9142af619653bf239d17f45e4d into 1a370e0883bc52ebbe3ae9a1362bb830c4f57477
+2026-12-11T22:35:19.0884169Z ##[endgroup]
+2026-12-11T22:35:19.0929785Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T22:35:19.0956049Z df1fb2c17425d2117d01fdb7bcecfd9fc63c563f
+2026-12-11T22:35:19.0968334Z ##[group]Removing auth
+2026-12-11T22:35:19.0968720Z Removing SSH command configuration
+2026-12-11T22:35:19.0970696Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T22:35:19.1000672Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T22:35:19.1200502Z Removing HTTP extra header
+2026-12-11T22:35:19.1201290Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T22:35:19.1230764Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T22:35:19.1422505Z Removing includeIf entries pointing to credentials config files
+2026-12-11T22:35:19.1423330Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T22:35:19.1454294Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-11T22:35:19.1455597Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-11T22:35:19.1456281Z includeif.gitdir:/github/workspace/.git.path
+2026-12-11T22:35:19.1456885Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-11T22:35:19.1463079Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-11T22:35:19.1485713Z /home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:35:19.1495669Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9333c278\-c9fc\-4d49\-80af\-89343b283550\.config
+2026-12-11T22:35:19.1538024Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-11T22:35:19.1559656Z /home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:35:19.1567638Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9333c278\-c9fc\-4d49\-80af\-89343b283550\.config
+2026-12-11T22:35:19.1602471Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-11T22:35:19.1631201Z /github/runner_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:35:19.1639903Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9333c278\-c9fc\-4d49\-80af\-89343b283550\.config
+2026-12-11T22:35:19.1677424Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-11T22:35:19.1699670Z /github/runner_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config
+2026-12-11T22:35:19.1705781Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9333c278\-c9fc\-4d49\-80af\-89343b283550\.config
+2026-12-11T22:35:19.1739593Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T22:35:19.1927114Z Removing credentials config '/home/runner/work/_temp/git-credentials-9333c278-c9fc-4d49-80af-89343b283550.config'
+2026-12-11T22:35:19.1938662Z ##[endgroup]
+2026-12-11T22:35:19.2152964Z ##[group]Run python3 -B -u ordinary-5x5x5/owned124_controller/verify_providers.py --output /tmp/owned124-providers.json
+2026-12-11T22:35:19.2153963Z [36;1mpython3 -B -u ordinary-5x5x5/owned124_controller/verify_providers.py --output /tmp/owned124-providers.json[0m
+2026-12-11T22:35:19.2190508Z shell: /usr/bin/bash -e {0}
+2026-12-11T22:35:19.2191040Z env:
+2026-12-11T22:35:19.2191389Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T22:35:19.2191792Z ##[endgroup]
+2026-12-11T22:35:35.6813496Z {"stage": "ordinary", "ghost": 41, "entries": 50000}
+2026-12-11T22:35:39.8923683Z {"stage": "ordinary", "ghost": 41, "entries": 100000}
+2026-12-11T22:35:44.1316631Z {"stage": "ordinary", "ghost": 41, "entries": 150000}
+2026-12-11T22:35:48.4643637Z {"stage": "ordinary", "ghost": 41, "entries": 200000}
+2026-12-11T22:36:00.8372539Z {"stage": "forced", "ghost": 41, "parents": 25, "total": 371}
+2026-12-11T22:36:06.2689892Z {"stage": "forced", "ghost": 41, "parents": 50, "total": 371}
+2026-12-11T22:36:11.4767877Z {"stage": "forced", "ghost": 41, "parents": 75, "total": 371}
+2026-12-11T22:36:17.2373885Z {"stage": "forced", "ghost": 41, "parents": 100, "total": 371}
+2026-12-11T22:36:21.2785710Z {"stage": "forced", "ghost": 41, "parents": 125, "total": 371}
+2026-12-11T22:36:25.8309260Z {"stage": "forced", "ghost": 41, "parents": 150, "total": 371}
+2026-12-11T22:36:29.5546000Z {"stage": "forced", "ghost": 41, "parents": 175, "total": 371}
+2026-12-11T22:36:33.2285234Z {"stage": "forced", "ghost": 41, "parents": 200, "total": 371}
+2026-12-11T22:36:36.8536085Z {"stage": "forced", "ghost": 41, "parents": 225, "total": 371}
+2026-12-11T22:36:40.2828533Z {"stage": "forced", "ghost": 41, "parents": 250, "total": 371}
+2026-12-11T22:36:43.7071707Z {"stage": "forced", "ghost": 41, "parents": 275, "total": 371}
+2026-12-11T22:36:47.0337061Z {"stage": "forced", "ghost": 41, "parents": 300, "total": 371}
+2026-12-11T22:36:51.9241149Z {"stage": "forced", "ghost": 41, "parents": 325, "total": 371}
+2026-12-11T22:36:56.3113685Z {"stage": "forced", "ghost": 41, "parents": 350, "total": 371}
+2026-12-11T22:36:59.1481392Z {"stage": "forced", "ghost": 41, "parents": 371, "total": 371}
+2026-12-11T22:37:09.8150323Z {"stage": "ordinary", "ghost": 83, "entries": 50000}
+2026-12-11T22:37:14.1556762Z {"stage": "ordinary", "ghost": 83, "entries": 100000}
+2026-12-11T22:37:18.4998456Z {"stage": "ordinary", "ghost": 83, "entries": 150000}
+2026-12-11T22:37:22.8376397Z {"stage": "ordinary", "ghost": 83, "entries": 200000}
+2026-12-11T22:37:33.8523486Z {"stage": "forced", "ghost": 83, "parents": 25, "total": 371}
+2026-12-11T22:37:39.0307305Z {"stage": "forced", "ghost": 83, "parents": 50, "total": 371}
+2026-12-11T22:37:43.6404755Z {"stage": "forced", "ghost": 83, "parents": 75, "total": 371}
+2026-12-11T22:37:47.7835815Z {"stage": "forced", "ghost": 83, "parents": 100, "total": 371}
+2026-12-11T22:37:51.8004879Z {"stage": "forced", "ghost": 83, "parents": 125, "total": 371}
+2026-12-11T22:37:55.3080506Z {"stage": "forced", "ghost": 83, "parents": 150, "total": 371}
+2026-12-11T22:37:58.8981226Z {"stage": "forced", "ghost": 83, "parents": 175, "total": 371}
+2026-12-11T22:38:02.4672353Z {"stage": "forced", "ghost": 83, "parents": 200, "total": 371}
+2026-12-11T22:38:06.0439189Z {"stage": "forced", "ghost": 83, "parents": 225, "total": 371}
+2026-12-11T22:38:11.4500779Z {"stage": "forced", "ghost": 83, "parents": 250, "total": 371}
+2026-12-11T22:38:15.0427452Z {"stage": "forced", "ghost": 83, "parents": 275, "total": 371}
+2026-12-11T22:38:18.2735826Z {"stage": "forced", "ghost": 83, "parents": 300, "total": 371}
+2026-12-11T22:38:22.7144454Z {"stage": "forced", "ghost": 83, "parents": 325, "total": 371}
+2026-12-11T22:38:26.6850651Z {"stage": "forced", "ghost": 83, "parents": 350, "total": 371}
+2026-12-11T22:38:29.4987162Z {"stage": "forced", "ghost": 83, "parents": 371, "total": 371}
+2026-12-11T22:39:42.2469767Z Traceback (most recent call last):
+2026-12-11T22:39:42.2471500Z   File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/owned124_controller/verify_providers.py", line 179, in <module>
+2026-12-11T22:39:42.2472388Z     run(parser.parse_args().output)
+2026-12-11T22:39:42.2473075Z   File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/owned124_controller/verify_providers.py", line 171, in run
+2026-12-11T22:39:42.2473797Z     'counts': dict(counts), 'receipt': str(output.relative_to(s.ROOT)),
+2026-12-11T22:39:42.2474269Z                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T22:39:42.2475043Z   File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+2026-12-11T22:39:42.2477203Z     raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+2026-12-11T22:39:42.2478158Z ValueError: '/tmp/owned124-providers.json' is not in the subpath of '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-11T22:39:42.3143196Z ##[error]Process completed with exit code 1.
+2026-12-11T22:39:42.3286526Z Post job cleanup.
+2026-12-11T22:39:42.4131855Z [command]/usr/bin/git version
+2026-12-11T22:39:42.4171880Z git version 2.56.1
+2026-12-11T22:39:42.4206496Z Temporarily overriding HOME='/home/runner/work/_temp/56a21492-bfdb-4d91-afd3-2408d49789cf' before making global git config changes
+2026-12-11T22:39:42.4207921Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T22:39:42.4211465Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-11T22:39:42.4242842Z Removing SSH command configuration
+2026-12-11T22:39:42.4249540Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T22:39:42.4282995Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T22:39:42.4504868Z Removing HTTP extra header
+2026-12-11T22:39:42.4514167Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T22:39:42.4546626Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T22:39:42.4785118Z Removing includeIf entries pointing to credentials config files
+2026-12-11T22:39:42.4790659Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T22:39:42.4821046Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T22:39:42.5256284Z Cleaning up orphan processes
