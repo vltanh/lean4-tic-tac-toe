@@ -13,40 +13,61 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
+The [complete last4 controller](last4_controller/README.md) now defends
+`X3={0,1,4}` against `O2={33,62}`, by playing O3=3. Its fresh composition
+gate binds all 119 fourth replies, 13,923 fourth/fifth histories, and
+6,892 distinct two-endpoint counter roots to the completed source books.
+Together with the earlier 120-third route, the
+[second-position adapter](second0_openings/README.md) completes two
+continuations after X1=1 and O1=62: X2=0 with O2=33, and X2=4 with O2=93.
+All 242 third entries and 28,798 immediate fourth interfaces are checked.
+The exact completed inventory is **45,827 fourths and 409 thirds**, with
+seven known second-X choices in this fixed first-move frame. No entire
+first-move class or empty-board result follows.
+
+The remaining early104 sources are now complete. The
+[two main families](last4_early104_main/README.md) supply all 468,268 H8
+positions, including 467,987 direct defenses and 281 complete H9 books
+with 30,629 freshly checked leaves. The
+[interception guards](last4_early104_guards/README.md) cover both sets of
+6,216 pair roots and the separate owned91 entries; their finite books
+reach permanent pure defense by O10 and O13 respectively. Each
+[early104 dispatcher](last4_early104/README.md) binds all 714,951 ordered
+H7/H8 histories to those sources. These are external Python/C++ certificate
+proofs. The ordinary counter composition uses the generic Lean LocalBook
+theorem with explicit source premises and makes no uniform early-handoff claim.
+
 The [two complete last4 primary sources](last4_sources/README.md) cover all
 493,810 specified X7 positions. Fresh gates replay 22,410 original allocations,
 493,698 direct occupied-board matchings and all 12,432 leaves in 112 complete
 forced-response books. They execute 1,493,862 actual pre-handoff API calls and
 sixteen full-board pure-defense fixtures. Each source reaches a permanent pure
-defense by O8 and continues after virtual O wins. These are external Python/C++
-certificate proofs. The earlier `{0,1,4}` third still needs the early104
-families and the complete ordinary composition; opening counts are unchanged.
+defense by O8 and continues after virtual O wins. These external Python/C++
+certificate proofs are now bound by the completed `{0,1,4}` composition above.
 
 The [four complete last4 fiber sources](last4_fibers/README.md) now cover all
 24,864 H8 positions in the compact interception families. Fresh replay checks
 24,852 direct pure certificates and 1,308 leaves in twelve complete later
 response books, then all 49,728 ordered H7/H8 bindings and 2,616 H8/H9 bindings.
 The gates execute 78,340 source calls and twelve full-board continuations.
-These sources reach permanent pure defenses by O8 or O9. The `{0,1,4}` third
-position still needs the early104 continuations and the complete
-ordinary composition; the completed opening inventory is unchanged.
+These sources reach permanent pure defenses by O8 or O9 and are included
+in the completed ordinary composition above.
 
 The [five last4 literal sources](last4_literals/README.md) now supply the three
 complete 113-reply books and two direct certificates for the isolated setup
-collisions in the remaining `{0,1,4}` route. Fresh replay checks 341 terminal
+collisions in the `{0,1,4}` route. Fresh replay checks 341 terminal
 certificates, all 339 book callbacks, and ten complete pure-defense playouts.
 The source API continues after virtual O wins and reaches a permanent pure
-defense by O7. These local continuations leave the earlier opening inventory
-unchanged; the remaining early104 setup families and complete ordinary
-composition are still required to close that third position.
+defense by O7. Their exact source interfaces are included in the completed
+ordinary composition above.
 
 The [broad counter opening route](broad_counter_openings/README.md) now completes
 all 120 thirds `X3={0,1,t}`, against `O2={33,62}`, except `t=4`, by playing
-O3=4. It adds 105 previously absent thirds, giving the exact current inventory
-of **45,827 fourths and 408 thirds**. Its gate executes all 14,280 fourth and
+O3=4. It added 105 previously absent thirds, bringing that source union to
+**45,827 fourths and 408 thirds**. Its gate executes all 14,280 fourth and
 1,670,760 fifth replies, plus 1,380 exact forced-reply exchanges. The third
-`{0,1,4}` remains outside the route; no whole second-move or first-move class
-is newly closed, and the empty-board result remains open.
+`{0,1,4}` is supplied separately by the completed O3=3 controller above.
+The empty-board result remains open.
 
 The [complete broad counter guard](broad_counter_guard/README.md) supplies
 the new route's 6,783 quiet fifth-source positions. Its gate binds all
@@ -728,6 +749,19 @@ Even after any two complete rounds have been prescribed, some legal continuation
 **The game with all 75 axes and any two prescribed body diagonals is a draw.** After a center opening, O can block the two chosen diagonals in the first two replies and then defend every axis. After any of the 124 noncentral openings, taking the center defends all 75 axes and all ten nonaxial lines through the center simultaneously. That leaves 24 diagonals on which X could still win. The proof uses disjoint twelve-cell local games and matched pairs after two rounds. Strategy stealing rules out an O win from the empty board under the restricted ordinary rules. [Axis defense](AXES.md)
 
 ## Verification
+
+The [last4 composition workflow](../.github/workflows/last4_composition.yml)
+freshly replays both main sources, both complete interception guards, both
+dispatchers, the ordinary controller, and the second-position adapter.
+It regenerates and byte-compares their deterministic receipts. The final
+opening-set census has its own command:
+
+```sh
+python3 -B ordinary-5x5x5/second0_openings/inventory.py
+```
+
+Run that command from the repository root. Package READMEs give each full
+source replay command and its explicit earlier-source premises.
 
 From the case directory, run the full replay with Lean 4.36.0, a C++20 compiler, Python 3.10 or later, and Node.js.
 

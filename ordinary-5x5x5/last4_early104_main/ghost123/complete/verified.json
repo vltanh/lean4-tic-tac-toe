@@ -1,0 +1,166 @@
+{
+  "all_required_reply_calls": 234134,
+  "book_step_sha256": "11cd97d3cfe3038412de7999ab36dbd3f768a984370ff2e1b0ed4afa12a92b57",
+  "classification_sha256": "c2125da864530247c5d8537c9757f7fb1fb9324fcde0a1985edacdf6da884dc8",
+  "complete_finite_books": 164,
+  "complete_reply_and_finite_step_gate": true,
+  "complete_source": true,
+  "direct_source_positions": 233970,
+  "discovery_modules_imported": false,
+  "format": "EARLY104-MAIN100-H8-SOURCE-VERIFIED-V1",
+  "fresh_all_original_local_games": true,
+  "fresh_book_counts": {
+    "actual_steps": 17876,
+    "flat_leaves": 17876,
+    "nodes": 164
+  },
+  "fresh_every_book_terminal": true,
+  "fresh_every_direct_matching": true,
+  "full_board_fixtures": [
+    {
+      "full_board_O": 62,
+      "full_board_X": 63,
+      "steps": 55,
+      "virtual_O_wins_ignored": 9
+    },
+    {
+      "full_board_O": 62,
+      "full_board_X": 63,
+      "steps": 55,
+      "virtual_O_wins_ignored": 24
+    }
+  ],
+  "ghost": 123,
+  "max_reply_remaining": 1,
+  "maximum_source_round": 9,
+  "native": {
+    "Hall_cross_checks": 233952,
+    "complete_direct_and_late_binding": true,
+    "current_fours": 712,
+    "direct_forced_replies_checked": 612,
+    "direct_positions": 233970,
+    "fresh_direct_matchings": 233970,
+    "ghost": 123,
+    "late_leaf_proof_delegated_to_Python": true,
+    "late_positions": 164,
+    "quiet_forks": 6,
+    "quiet_positions": 233416,
+    "raw_positions": 234136,
+    "source_positions": 234134,
+    "unreachable_wins": 2,
+    "unsupported_Hall_matching_only": 18,
+    "used_originals": 11407
+  },
+  "no_virtual_OWIN_shortcuts": true,
+  "original_witness_sha256": "5eddd28c9d27d094dec5742183358673126d81c40e00b01dbd82bed2f5bbf079",
+  "prior_source_receipt_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/last4_early104_main/__init__.py": {
+      "bytes": 79,
+      "sha256": "6ce91fd68c08049015eab42278bec158c9ef15acab33d40638db97ea4ce27d13"
+    },
+    "ordinary-5x5x5/last4_early104_main/domains.py": {
+      "bytes": 4044,
+      "sha256": "6a333d0742ef7a35105dc75179edd5463c441b7b43a03b363a8ed2bdeee348dc"
+    },
+    "ordinary-5x5x5/last4_early104_main/finalize.py": {
+      "bytes": 3290,
+      "sha256": "54791c8c7b1918373e69046da4bfca2e16e8e90dce42c87decd409d000200caf"
+    },
+    "ordinary-5x5x5/last4_early104_main/ghost123/complete/source.coverage": {
+      "bytes": 936544,
+      "sha256": "90f21b659506aa29901ec6fdc67cd84367bc78ba80542d8e4cb1292912d20143"
+    },
+    "ordinary-5x5x5/last4_early104_main/ghost123/complete/source.json": {
+      "bytes": 842651,
+      "sha256": "83058d7b26a548c801d19cf9a8aab850de1b8c3d2ef821d57bf51bdd0e1e41d2"
+    },
+    "ordinary-5x5x5/last4_early104_main/ghost123/complete/source_late.json": {
+      "bytes": 1051524,
+      "sha256": "94ba503c83a69c8495c55d21cd9447a84e10ec5554161761551545995a4e0754"
+    },
+    "ordinary-5x5x5/last4_early104_main/source.py": {
+      "bytes": 11319,
+      "sha256": "fe933ad7efbd350d1f29a00e494a15cfc2d1dca04e06038705a8231727726e5e"
+    },
+    "ordinary-5x5x5/last4_early104_main/source_check.cpp": {
+      "bytes": 9279,
+      "sha256": "d1da6aedb8fa005dd2eb2a72be400f475b170cd5c28b2980de58967636f1b9d4"
+    },
+    "ordinary-5x5x5/last4_early104_main/verify.py": {
+      "bytes": 12007,
+      "sha256": "b8b9c9c1a45045b81b7071117b8c0af222b35d951f6b88b1923e6b2aa3ec99ee"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "raw_positions": 234136,
+  "remaining_counts": {
+    "0": 233970,
+    "1": 164
+  },
+  "reply_binding_sha256": "95b0aca9839b748511897735b0e76ae7aa7ba78f2d9d1d7533202d7ce2526b3c",
+  "retained_originals": 11407,
+  "runtime_aliases_counters_and_AS_restored": true,
+  "saved_matching_or_minimax_answers_used": false,
+  "source_positions": 234134,
+  "unreachable_X_wins": [
+    55796,
+    58307
+  ],
+  "unresolved": []
+}
