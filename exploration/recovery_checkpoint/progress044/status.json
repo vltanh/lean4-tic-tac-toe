@@ -1,0 +1,40 @@
+{
+  "format": "FIVE-CUBE-REMOTE-RESULTS-CHECKPOINT-V1",
+  "parent": "c17c8c6ae76d26d4b8faf058810dad208aca775e",
+  "published_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "published_CI_jobs_passed": 82,
+  "canonical39_run": 48951337010,
+  "canonical39_status": "in_progress_at_last_observation",
+  "new_source_or_first_move_class_complete": false,
+  "empty_board_solved": false,
+  "new_Lean_instance": false,
+  "main60": {
+    "run": 48952499276,
+    "job": 150562802186,
+    "status": "success",
+    "fresh_seed_candidates": 5732957,
+    "final_candidates": 6286837,
+    "required_nonwinning": 7160234,
+    "remaining": {
+      "quiet": 868752,
+      "four": 4602,
+      "fork": 43
+    },
+    "new_originals": 1429,
+    "total_originals": 11724,
+    "all_new_original_bytes_recovered": true,
+    "next_rounds": 6,
+    "next_worker_unchanged": true
+  },
+  "main24": {
+    "run": 48952499289,
+    "status": "success",
+    "baseline_candidates": 6555318,
+    "axis0_candidates": 6766711,
+    "axis1_candidates": 6784328,
+    "new_distinct_originals": 4077,
+    "all_new_original_bytes_recovered": true,
+    "combined_coverage_not_yet_recomputed": true
+  },
+  "boundary": "Search counts remain candidate-only. Exact independent complete-source replay and ordinary opening composition remain required."
+}

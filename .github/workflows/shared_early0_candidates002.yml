@@ -1,0 +1,45 @@
+name: Continue shared early0 main60 candidates
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared_early0_candidates002.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/baseline_inputs.json'
+permissions:
+  contents: read
+jobs:
+  bounded_candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    steps:
+      - name: Checkout this immutable recovery version
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Restore authenticated proof code and original journals
+        timeout-minutes: 5
+        run: python3 -B -u exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py prepare
+      - name: Fresh geometry, candidate reconstruction and actual acceptance smoke
+        timeout-minutes: 20
+        run: python3 -B -u exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py preflight
+      - name: Six finite original-only discovery rounds
+        timeout-minutes: 91
+        run: python3 -B -u exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py run --rounds 6
+      - name: Export exact partial candidates and recoverable original journal
+        if: always()
+        timeout-minutes: 3
+        run: python3 -B -u exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py export --emit-originals
+      - name: Preserve the bounded candidate archive
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-candidate002-${{ github.run_id }}-${{ github.run_attempt }}
+          path: exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/export
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn

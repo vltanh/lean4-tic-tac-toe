@@ -1,0 +1,39 @@
+{
+  "format": "MAIN60-ACTIONS-CONTINUATION002-READONLY-V1",
+  "result": "PASS",
+  "scope": "Narrow static delta from the previously reviewed 001 recovery driver/workflow; no native or source replay.",
+  "inputs": {
+    "driver": {
+      "blob": "76d2e6d9570c2ee3f46af101c6a929062f57ead6",
+      "bytes": 14626,
+      "sha256": "8f53b1c56e59808f95053a76d5ecc8bd2e9b3368f1e512fd1aa1f69a4816ba0a"
+    },
+    "baseline": {
+      "blob": "bc10947834c17452dbddd1313bc8f32daef91beb",
+      "bytes": 7345,
+      "sha256": "b9b9747609090719b4f6622b8ef5bda74057fcd7f57e113e4dac27ed12888b77"
+    },
+    "workflow": {
+      "blob": "4912e924899af7a11197def577c7c9c445702047",
+      "bytes": 2318,
+      "sha256": "df208608477b329fa9a50c2a9eabe7c20784a0321d64662b70c52f845cd556eb"
+    },
+    "extra_originals": {
+      "blob": "729e335fbefe02e4304bdc48f58245a098760c03",
+      "bytes": 457087,
+      "sha256": "5db7e283f983d980e55025e709afa26b52d1f2bd0c0b734482dacb96ab12c8f1"
+    }
+  },
+  "checks": [
+    "Exact line comparison finds only authenticated seed concatenation/counts, required rebuilt candidate coverage, six-round / 1,024-query scheduling, and incremental attempt export changes.",
+    "The additional journal has exactly 1,429 distinct original rows, all candidate_only/public_checked, one frame hash; its bytes and SHA256 match the new baseline.",
+    "All previous baseline pins remain unchanged, including the 042 restore helper/bundle. The new seed is 10,295 + 1,429 = 11,724 records, reconstructed from originals before requiring candidate coverage 6,286,837; old selectors do not supply reconstruction.",
+    "Every new bounded query uses unchanged worker_v3 and public admission/journal-before-commit boundary. UNKNOWN remains unresolved.",
+    "Preflight and each round retain exact input checks; six 900-second process ceilings fit the 91-minute search step and 125-minute job budget.",
+    "The new attempt suffix is checked against the exact 5,026-record prefix, preserves UNKNOWN/POSITIVE scheduling history and carries compressed/uncompressed hashes. Incomplete trailing bytes stay in the raw candidate archive and are excluded explicitly from the text suffix.",
+    "The explicit path triggers avoid result-only re-runs. Workflow remains contents:read with pinned actions and no persisted checkout credentials."
+  ],
+  "findings": [],
+  "candidate_only": true,
+  "complete_source_claimed": false
+}
