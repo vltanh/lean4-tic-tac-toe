@@ -1,0 +1,31 @@
+{
+  "checkpoint": 112,
+  "parent": "77793006a9698dbc460dd60ff3b80d42b0f5f417",
+  "whole_game_solved": false,
+  "whole_main60_complete": false,
+  "public_pr_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "changes": [
+    "Accepted original four-quiet run49037176327 after root strict recovery; all four literal roots have fresh source cold certificates.",
+    "Preserved complete original14-member evidence, gzip/base64 and source log.",
+    "Installed bounded batch0 H8 repair for four distinct boards and six aliases, with independent core and outer PASS reviews."
+  ],
+  "launch_workflow": ".github/workflows/main60_fanout_h8_repair001.yml",
+  "repair_candidate_only": true,
+  "repair_new_roots_claimed": 0,
+  "accepted_direct_pool": {
+    "originals": 45689,
+    "covered": 7153168,
+    "required": 7160234,
+    "remaining": 7066
+  },
+  "new_disjoint_literal_quiet_roots": [
+    2369,
+    2373,
+    1088383,
+    1088405
+  ],
+  "native_propagation_of_four_pending": true,
+  "fanout_recovery": "All24 source jobs succeeded; recovered producer groups0–7 are not included in this checkpoint's set accounting. Lossless preservation/acceptance continues.",
+  "opening_inventory_unchanged": true,
+  "public_proof_inputs_unchanged": true
+}

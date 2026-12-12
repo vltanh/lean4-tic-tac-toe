@@ -1,0 +1,82 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-ROOT-OUTER-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "root",
+  "scope": "Frozen batch0 four actual H8 boards / six aliases; launch review only.",
+  "source": {
+    "run": 49033182951,
+    "job": 150821770573,
+    "head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+    "attempt": 1,
+    "batch": 0,
+    "job_conclusion": "success"
+  },
+  "reviewed": {
+    "map": {
+      "bytes": 8968,
+      "sha256": "6ce9a08fd8280c4b315e420829dec1d4ac0e448526f1744515fb246ed8ff5c47",
+      "git_blob": "b08762e1edac15e73327add735bf28c087856b9a"
+    },
+    "driver": {
+      "bytes": 15602,
+      "sha256": "07bdb99836e9627f3cdfe75e00ff52bcb3144e61ee9599ef3789eac4699526a1",
+      "git_blob": "4affe23a747773acd90f6325c5e85f66756c1da8"
+    },
+    "authority": {
+      "bytes": 16007,
+      "sha256": "f225bfd36c91f06974ad8e7bbd7575226ed1f1cbd1f54fbb8659006354bd340e",
+      "git_blob": "426d4e7c3d24c70b4640ce4ce38cac8709425730"
+    },
+    "workflow": {
+      "bytes": 8999,
+      "sha256": "be6187070e156c70aa63b2b510508fbb897b35230fdb17a278fbf507132a297c",
+      "git_blob": "c863d53b83d1d7131507d60e664e10ae9162216b"
+    },
+    "proposal": {
+      "bytes": 8005,
+      "sha256": "391bffce10404c524bed45cec2e970c7ddabd6157c85dc2ec03e02c758d1d076",
+      "git_blob": "ce12a3b6790452f0164558627ed3b989cafa482b"
+    },
+    "core_peer": {
+      "bytes": 6618,
+      "sha256": "b1dcc572b779f2d854cce892272d806cf474b686d52c53414d2f17b8e24fc1e0",
+      "git_blob": "83e2438ad4bac57e960182affdfa01abbef64923"
+    }
+  },
+  "mechanical_deltas": [
+    {
+      "delta": "727a2f9ee193ba3f6c5803b8071282e8c135eaf6",
+      "edits": 10,
+      "substitutions": 18,
+      "exact": true
+    },
+    {
+      "delta": "363ee68964101fc40c13f007524b4d931cd04de6",
+      "edits": 15,
+      "substitutions": 33,
+      "exact": true
+    }
+  ],
+  "checks": [
+    "Authenticated all27 proposed files by Git blob identity, SHA256 and UTF8 byte length.",
+    "Reproduced every donor driver and workflow replacement in order, with exact occurrence counts and byte-identical target results. Managed child registration, stopping, reaping, SIGTERM regression, phase deadlines and stopped export locking remain donor code.",
+    "Read the complete final driver and workflow, authority and proposal. Reconciled all36 static inputs, plus authority; 17 public pins match the accepted root106 set and are byte-identical at checkpoints110 and111 by unchanged-tree construction.",
+    "The eight seed copies are immutable recovered source objects. Their receipts provide provenance only; the core independently checks exactly660 existing siblings for the six repair parents each round.",
+    "Driver independently requires fresh cold indices equal newly completed search indices, nonempty exact subset of the six repair parents, and111 actual cold terminals/callbacks per root. The old122-root receipt is neither expanded nor adopted.",
+    "No completed repair produces no cold receipt. An incoherent stopped snapshot retains its raw files with validation_error and no completion claim.",
+    "All process groups stop before export. Full original seed/candidate, journals, torn suffixes and diagnostics are preserved; END precedes completion marker. Repeated guarded export and unconditional artifact upload remain available.",
+    "Limits remain three profiles, eight durable starts per board/profile, at most96 effective starts,170-second search,600-second setup,900-second profile process,240MiB live RSS,5400-second driver and120-minute job. No H9 search or full-pool reconstruction.",
+    "Pinned Actions remain unchanged; workflow has contents:read, checkout exact head with credentials disabled, and narrow path triggers."
+  ],
+  "public_tree_identity": {
+    "basis": "c1259d11a5a508b84783b46b8d941be105ea374e",
+    "current": "6e4440a2bf79f0aeb25552899dfc8840eb39a17a"
+  },
+  "core_review_status": "PASS; separate winning_attack review reproduces52 core edits and literal geometry",
+  "limitations": [
+    "No Python/native search or public certificate replay was performed by root for this launch review.",
+    "New completion remains dependent on the actual source run and separate cold replay."
+  ],
+  "whole_main60_complete": false,
+  "new_opening_claimed": false
+}

@@ -1,0 +1,77 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-DRAFT-PLAN-V1",
+  "prefix": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001",
+  "basis": "e918598d8c4b35ef1049cf05f257120f97d1ab13",
+  "source": {
+    "run": 49033182951,
+    "job": 150821770573,
+    "head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+    "attempt": 1,
+    "batch": 0,
+    "job_conclusion": "success"
+  },
+  "seed_map": {
+    "git_blob": "7f20c79ab43bf6f2c67b12a4ba824b0a3d6ff327",
+    "bytes": 5345,
+    "sha256": "26300d416d1e06c438182491fa88891b289e864cf5ead32fb893c332289d7037"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "whole_main60_complete": false,
+  "frame": {
+    "base_x": [
+      0,
+      1,
+      120
+    ],
+    "before_o6": [
+      4,
+      31,
+      33,
+      60,
+      62,
+      91
+    ]
+  },
+  "counts": {
+    "preserved_parents": 128,
+    "already_complete_parents": 122,
+    "retained_H8_payloads": 14202,
+    "repair_parents": 6,
+    "repair_parent_old_siblings": 660,
+    "missing_H8_bindings": 6,
+    "distinct_missing_H8": 4,
+    "quiet_H8": 4
+  },
+  "repair_parents": [
+    2459,
+    2817,
+    2903,
+    2908,
+    6478,
+    6480
+  ],
+  "rules": [
+    "Preserve all existing candidate metadata and 14,202 child payloads exactly.",
+    "Search only the four exact actual H8 boards; install every alias of an admitted board atomically.",
+    "Use unchanged Finder engine and actual public certificate checker; native/public disagreement fails hard.",
+    "Masks from all original flat payloads are ordering/search hints only. Freshly check the 660 existing siblings of the six repair parents before each search round.",
+    "Retain durable START/positive/result chains and torn bytes, with three 170-second profiles, at most 128 starts/profile and eight starts/board/profile.",
+    "No H9 expansion. Each new child is a freshly admitted flat H8 certificate.",
+    "Fresh independent cold replay covers only newly completed parents among the six. The old 122-parent receipt stays a separate historical record; no source or opening completion follows."
+  ],
+  "limits": {
+    "live_rss_kib": 245760,
+    "setup_seconds_per_round": 600,
+    "search_seconds_per_round": 170,
+    "round_process_seconds": 900,
+    "cold_seconds": 1800,
+    "driver_seconds": 5400,
+    "max_rounds": 3,
+    "max_starts_per_profile": 128,
+    "max_starts_per_board_profile": 8,
+    "max_actual_starts_for_four_boards": 96
+  },
+  "final_pins_pending": true,
+  "native_or_python_execution": false
+}

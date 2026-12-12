@@ -1,0 +1,60 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-DRIVER-DELTA-V1",
+  "donor": {
+    "git_blob": "c12f8b44108250ffce7b2de0f1902e42c77776aa",
+    "bytes": 13494,
+    "sha256": "299ef3bda565d72f6cb0c1121ed2b4bbe2157016c92e57814372582ca8479da9"
+  },
+  "target": {
+    "git_blob": "4affe23a747773acd90f6325c5e85f66756c1da8",
+    "bytes": 15602,
+    "sha256": "07bdb99836e9627f3cdfe75e00ff52bcb3144e61ee9599ef3789eac4699526a1"
+  },
+  "edits": [
+    {
+      "old": "\"\"\"Authenticate, stop and export a bounded batch19 direct-H8 pilot.\"\"\"",
+      "new": "\"\"\"Authenticate, stop and export the exact main60 batch0 residual H8 repair.\"\"\""
+    },
+    {
+      "old": "MAIN24-BATCH19-H8-",
+      "new": "MAIN60-FANOUT-H8-REPAIR-",
+      "count": 4
+    },
+    {
+      "old": "MAIN24_H8_",
+      "new": "MAIN60_FANOUT_H8_REPAIR_",
+      "count": 5
+    },
+    {
+      "old": "\"whole_main24_complete\"",
+      "new": "\"whole_main60_complete\"",
+      "count": 2
+    },
+    {
+      "old": "    return json.loads(raw,object_pairs_hook=pairs,parse_constant=bad)",
+      "new": "    return b.read(raw)"
+    },
+    {
+      "old": "        verified=[];candidate_complete=False\n        if (out/\"seed.json\").is_file():\n            assert (out/\"seed.json\").read_bytes()==b.safe(spec[\"seed_files\"][\"candidate\"]).read_bytes()\n        if (out/\"candidate.json\").is_file():\n            seed=b.load(b.safe(spec[\"seed_files\"][\"candidate\"]));candidate=b.load(out/\"candidate.json\")\n            b.retained(seed,candidate);candidate_complete=candidate[\"complete_candidate\"]\n        if (out/\"verified.json\").is_file():\n            receipt=b.load(out/\"verified.json\")\n            assert receipt[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-COLD-SUBSET-V1\"\n            assert receipt[\"complete_exact_subset\"] is True and receipt[\"whole_main60_complete\"] is False\n            assert receipt[\"proof_inputs\"][str((out/\"candidate.json\").relative_to(ROOT))]==b.meta(out/\"candidate.json\")\n            b.recheck(receipt[\"proof_inputs\"]);verified=receipt[\"complete_indices\"]",
+      "new": "        verified=[];candidate_complete=False;validation_error=None\n        try:\n            if (out/\"seed.json\").is_file():\n                assert (out/\"seed.json\").read_bytes()==b.safe(spec[\"seed_files\"][\"candidate\"]).read_bytes()\n            if (out/\"candidate.json\").is_file():\n                seed=b.load(b.safe(spec[\"seed_files\"][\"candidate\"]));candidate=b.load(out/\"candidate.json\")\n                b.retained(seed,candidate);candidate_complete=candidate[\"complete_candidate\"]\n            if (out/\"verified.json\").is_file():\n                receipt=b.load(out/\"verified.json\")\n                assert receipt[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-COLD-SUBSET-V1\"\n                assert receipt[\"complete_exact_subset\"] is True and receipt[\"whole_main60_complete\"] is False\n                assert receipt[\"selected_parent_count\"]==6 and receipt[\"preserved_seed_parent_count\"]==128\n                assert receipt[\"old_122_receipt_expanded\"] is False\n                assert receipt[\"complete_indices\"]==sorted(set(receipt[\"complete_indices\"]))\n                assert set(receipt[\"complete_indices\"])<=set(b.REPAIR_PARENTS)\n                assert receipt[\"root_count\"]==receipt[\"new_completed_roots\"]==len(receipt[\"complete_indices\"])>0\n                assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==111*receipt[\"root_count\"]\n                assert receipt[\"proof_inputs\"][str((out/\"candidate.json\").relative_to(ROOT))]==b.meta(out/\"candidate.json\")\n                b.recheck(receipt[\"proof_inputs\"]);verified=receipt[\"complete_indices\"]\n        except Exception as error:\n            # Preserve stopped bytes even if a failed/interrupted snapshot cannot\n            # be authenticated as a coherent candidate or completed subset.\n            validation_error=type(error).__name__+\": \"+str(error)\n            verified=[];candidate_complete=False"
+    },
+    {
+      "old": "\"source_head\":os.environ.get(\"GITHUB_SHA\"),\"seed_batch\":19,",
+      "new": "\"source_head\":os.environ.get(\"GITHUB_SHA\"),\"seed_batch\":0,\n               \"repair_parent_indices\":list(b.REPAIR_PARENTS),\"candidate_validation_error\":validation_error,"
+    },
+    {
+      "old": "\"cold_checked_roots\":len(verified)}",
+      "new": "\"cold_checked_roots\":len(verified),\"candidate_validation_error\":validation_error}"
+    },
+    {
+      "old": "        phase(\"cold\",[sys.executable,\"-B\",\"-u\",str(HERE/\"verify.py\"),\n              \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)],\n              1800,out,deadline,observation)\n        observation[\"independent_cold_completed\"]=True",
+      "new": "        if report[\"new_complete_parents\"]>0:\n            phase(\"cold\",[sys.executable,\"-B\",\"-u\",str(HERE/\"verify.py\"),\n                  \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)],\n                  1800,out,deadline,observation)\n            receipt=b.load(out/\"verified.json\")\n            assert receipt[\"complete_exact_subset\"] is True\n            assert receipt[\"complete_indices\"]==report[\"new_complete_indices\"]\n            assert receipt[\"root_count\"]==report[\"new_complete_parents\"]\n            assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==111*receipt[\"root_count\"]\n            assert receipt[\"old_122_receipt_expanded\"] is False\n            b.recheck(receipt[\"proof_inputs\"])\n            observation[\"independent_cold_completed\"]=True\n            observation[\"fresh_cold_indices\"]=receipt[\"complete_indices\"]\n        else:\n            assert report[\"new_complete_indices\"]==[] and not (out/\"verified.json\").exists()\n            observation[\"independent_cold_completed\"]=False\n            observation[\"fresh_cold_indices\"]=[]\n            observation[\"cold_skipped_reason\"]=\"No newly completed repair parent\""
+    },
+    {
+      "old": "print(\"Exact batch19 seed, code and public inputs authenticated.\",flush=True)",
+      "new": "print(\"Exact main60 batch0 residual seed, code and public inputs authenticated.\",flush=True)"
+    }
+  ],
+  "unmodified_lifecycle": true,
+  "scope": "Source labels, exact six-parent cold scope, conditional cold only after a new completion, and lossless raw export even for incoherent interrupted snapshots. Managed children, signal regression, deadlines and stopped locking unchanged."
+}

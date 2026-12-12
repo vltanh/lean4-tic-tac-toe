@@ -1,0 +1,273 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-DELIVERY-V1",
+  "status": "Reviewed static package; fresh Actions run required",
+  "prefix": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001",
+  "basis": "e918598d8c4b35ef1049cf05f257120f97d1ab13",
+  "source": {
+    "run": 49033182951,
+    "job": 150821770573,
+    "head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+    "attempt": 1,
+    "batch": 0,
+    "job_conclusion": "success"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "whole_main60_complete": false,
+  "file_count": 34,
+  "total_bytes": 1197723,
+  "files": {
+    ".github/workflows/main60_fanout_h8_repair001.yml": {
+      "git_blob": "c863d53b83d1d7131507d60e664e10ae9162216b",
+      "bytes": 8999,
+      "sha256": "be6187070e156c70aa63b2b510508fbb897b35230fdb17a278fbf507132a297c"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/alias_states.js": {
+      "git_blob": "23acf81fc3c896cb81defcaf7b6c6dc34a86f328",
+      "bytes": 1724,
+      "sha256": "4096366ac9db2b59cba52dd9f0ea3c7765a9690f77d81f66a6753f64853f7181"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/alias_states.json": {
+      "git_blob": "ba6804b0ded9262471bb5ca50080589f98908b50",
+      "bytes": 4559,
+      "sha256": "5517c5e3fc0e7e4f20adfd564a5d87ca4b3c10dadcfe9c601217ec5f693be643"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/geometry.js": {
+      "git_blob": "cdfbc8db4ecef4b5522139b47d71d7f480dbad4a",
+      "bytes": 4652,
+      "sha256": "a87124f0ac80598a56ac98b5f70d8eb17e57b10fd5b28ffd84ade2544b370a54"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/geometry.json": {
+      "git_blob": "8e1af05ba28bfe5d32c5d06aff9f252c1debe269",
+      "bytes": 3871,
+      "sha256": "bdca1e613f22a515cc10cfe803a669fd15335f9dc320f1602144af9c5753e527"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/authority.json": {
+      "git_blob": "426d4e7c3d24c70b4640ce4ce38cac8709425730",
+      "bytes": 16007,
+      "sha256": "f225bfd36c91f06974ad8e7bbd7575226ed1f1cbd1f54fbb8659006354bd340e"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/boundary.py": {
+      "git_blob": "1196292ad11a2e255f076854a96fc1e1fd7527eb",
+      "bytes": 16718,
+      "sha256": "6908170a2642b38a3151cd9485a9a77fcbd2d81a50306fea2d79306512e202e7"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/core_delta001.json": {
+      "git_blob": "721aa9df347b9c77df94a5ebfe1ab9bff1482440",
+      "bytes": 38902,
+      "sha256": "9026277fe3981f5551bdd7dfbfa73b1ffa01dcefdd08d07def5644d529c2d8f2"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/draft_plan001.json": {
+      "git_blob": "044edc6043041068429dd1826ff73784fbd5ed8b",
+      "bytes": 2500,
+      "sha256": "fcaeb0c0ce4051a7ae141be7e1d374f9e963d2383a7320d3d6707db22e2d4910"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/driver_delta001.json": {
+      "git_blob": "727a2f9ee193ba3f6c5803b8071282e8c135eaf6",
+      "bytes": 6612,
+      "sha256": "e4552868be6b2a1a2ece2bb17e3a3ffba5707ec374cd389132eaf29027a333d0"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/driver.py": {
+      "git_blob": "4affe23a747773acd90f6325c5e85f66756c1da8",
+      "bytes": 15602,
+      "sha256": "07bdb99836e9627f3cdfe75e00ff52bcb3144e61ee9599ef3789eac4699526a1"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/engine/engine.py": {
+      "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/engine/native_finder.cpp": {
+      "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/geometry.py": {
+      "git_blob": "235ecdfa466c9c49b470da51df82db9ec124c1ce",
+      "bytes": 5624,
+      "sha256": "f566392553548faffedc8556363593e77e8f465e59bce8340aacefb13709759e"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_candidate.json": {
+      "git_blob": "1b4cdd6b5cd638405ea6580a707f7adac2248f83",
+      "bytes": 865268,
+      "sha256": "d9675e76612fc0bb2a4ac08e95f8bc4c6fde6588012b62e32c99df4789c92e51"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_missing.json": {
+      "git_blob": "cda250f2b3acce81f699e8bdc3a158aa584fb648",
+      "bytes": 376,
+      "sha256": "13a9f54a3820725984d2df80b15b28279abbbaf80ad31d2ecd36aef808c8415c"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_receipt.json": {
+      "git_blob": "b60884bde06dd744da54ae105a4feca9d648ee4c",
+      "bytes": 20205,
+      "sha256": "b5d006e1f4194d4d8942e87784cf3f5ef10db7386b964a6484cd233e830db5df"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_recovery.json": {
+      "git_blob": "a06c83405a10d61b95b0625ae16c289861680def",
+      "bytes": 9204,
+      "sha256": "75111566076ac998f3c2ee1cb64ed3ffafa5c377c5250a58136f48a845b681f7"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_report.json": {
+      "git_blob": "573a726ad7c7affb3d0d98226599a478fbed831c",
+      "bytes": 50637,
+      "sha256": "5a3239d44101734a23b2a5e66c01aeced2dc66436ba4f2c9252022a3024a5a44"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_seed_map.json": {
+      "git_blob": "7f20c79ab43bf6f2c67b12a4ba824b0a3d6ff327",
+      "bytes": 5345,
+      "sha256": "26300d416d1e06c438182491fa88891b289e864cf5ead32fb893c332289d7037"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_structural.json": {
+      "git_blob": "aaef3432420da1b1685d9ab613c3ecd4b2cc6653",
+      "bytes": 8493,
+      "sha256": "ceff998ec789d871798577488430fd523802e7d8c7205a0fb42036cc5a468990"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_targets.json": {
+      "git_blob": "e7ec5078d9c57cf4e9c4d5c439bb3a1edc80a78c",
+      "bytes": 12975,
+      "sha256": "af5b650427f2c266fa350d91f56403e5d29d3cefa4997580f726d13a74d70308"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/preflight.py": {
+      "git_blob": "24f540d2fbfc6f96dc6317e07a7e29bcd997e5b3",
+      "bytes": 4963,
+      "sha256": "9b00fbf26f7ff4ab83a8c0c7c3b8a325b06dd4b454b30f6eb2e8e3d13eae6111"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/proposal.json": {
+      "git_blob": "ce12a3b6790452f0164558627ed3b989cafa482b",
+      "bytes": 8005,
+      "sha256": "391bffce10404c524bed45cec2e970c7ddabd6157c85dc2ec03e02c758d1d076"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/README.md": {
+      "git_blob": "4158123a5eaf5069d90a3a67fbfbabbc7b0de7db",
+      "bytes": 3583,
+      "sha256": "e5eede5a0745245f2635ae0440bd3861cc76e402c786e3a3815d851269733a63"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/repair.py": {
+      "git_blob": "cb1f489f9b84a67a7404aca8984a9925f6ef9627",
+      "bytes": 18411,
+      "sha256": "6b353be463cc42f54beeaedfbc556ef78de580ecfb621ca05106aecb912d594a"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/reviews/independent_geometry001.js": {
+      "git_blob": "18f8b498fec439b1ada3614c7cf6f1736e2a3349",
+      "bytes": 3452,
+      "sha256": "0da6fd5a9bac4b13a47af9341d958737544cd6ce3d5aac2c1af0d61b8d7c5fe9"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/reviews/independent_geometry001.json": {
+      "git_blob": "26e313190fc58de77ddaf436ec6c8ab6c378c419",
+      "bytes": 2043,
+      "sha256": "ad2e598216ed73402d94b70b1b5a38cc423ed8aa37e45d1fffc726e00a1882fb"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/reviews/root_outer001.json": {
+      "git_blob": "7d7c6c4d3c700be098504b145c961fb584810fd4",
+      "bytes": 4268,
+      "sha256": "b1392f4d2fc3c11980f84b082daa354c0265543a612809e2140feeb5a79294d8"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/reviews/winning_attack_core001.json": {
+      "git_blob": "83e2438ad4bac57e960182affdfa01abbef64923",
+      "bytes": 6618,
+      "sha256": "b1dcc572b779f2d854cce892272d806cf474b686d52c53414d2f17b8e24fc1e0"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/schedule.py": {
+      "git_blob": "ab2ab1f79bf0a603d6e5f9256b7aa6fa2e12f4ed",
+      "bytes": 1894,
+      "sha256": "8f21ae3870092fa51e4cc67a5a9e0e58ef5081ec4230d55b03902bf9f363bcbe"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/static_binding_check001.json": {
+      "git_blob": "29e637974050dd028ffb17f4c253b29e0113658d",
+      "bytes": 514,
+      "sha256": "f11e2e978068216eeca829f5fd874d60f1338a3eefc6618a5b4c04ac865cf388"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/verify.py": {
+      "git_blob": "0cb61dce0005bd3b854d5aeebf66a548eb55c012",
+      "bytes": 19447,
+      "sha256": "70164502ddddb53d7d60f89e7a1425464c1a6ea6b716d9bb16e3d3d4f5593375"
+    },
+    "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/workflow_delta001.json": {
+      "git_blob": "363ee68964101fc40c13f007524b4d931cd04de6",
+      "bytes": 4632,
+      "sha256": "51e7a54a633bceb4d6c088a5845d205a0c33a4a1cb9fa3b6b2bdd4c055dcb238"
+    }
+  },
+  "authority": {
+    "git_blob": "426d4e7c3d24c70b4640ce4ce38cac8709425730",
+    "bytes": 16007,
+    "sha256": "f225bfd36c91f06974ad8e7bbd7575226ed1f1cbd1f54fbb8659006354bd340e"
+  },
+  "proposal": {
+    "git_blob": "ce12a3b6790452f0164558627ed3b989cafa482b",
+    "bytes": 8005,
+    "sha256": "391bffce10404c524bed45cec2e970c7ddabd6157c85dc2ec03e02c758d1d076"
+  },
+  "workflow": {
+    "git_blob": "c863d53b83d1d7131507d60e664e10ae9162216b",
+    "bytes": 8999,
+    "sha256": "be6187070e156c70aa63b2b510508fbb897b35230fdb17a278fbf507132a297c"
+  },
+  "reviews": {
+    "winning_attack_core001.json": {
+      "git_blob": "83e2438ad4bac57e960182affdfa01abbef64923",
+      "bytes": 6618,
+      "sha256": "b1dcc572b779f2d854cce892272d806cf474b686d52c53414d2f17b8e24fc1e0"
+    },
+    "independent_geometry001.js": {
+      "git_blob": "18f8b498fec439b1ada3614c7cf6f1736e2a3349",
+      "bytes": 3452,
+      "sha256": "0da6fd5a9bac4b13a47af9341d958737544cd6ce3d5aac2c1af0d61b8d7c5fe9"
+    },
+    "independent_geometry001.json": {
+      "git_blob": "26e313190fc58de77ddaf436ec6c8ab6c378c419",
+      "bytes": 2043,
+      "sha256": "ad2e598216ed73402d94b70b1b5a38cc423ed8aa37e45d1fffc726e00a1882fb"
+    },
+    "root_outer001.json": {
+      "git_blob": "7d7c6c4d3c700be098504b145c961fb584810fd4",
+      "bytes": 4268,
+      "sha256": "b1392f4d2fc3c11980f84b082daa354c0265543a612809e2140feeb5a79294d8"
+    }
+  },
+  "scope": {
+    "old_parents_preserved": 128,
+    "old_payloads_preserved": 14202,
+    "repair_parents": 6,
+    "missing_actual_H8": 4,
+    "missing_bindings": 6,
+    "new_H9_expansion": false,
+    "maximum_cold_callbacks": 666
+  },
+  "bounds": {
+    "live_rss_kib": 245760,
+    "rounds": 3,
+    "setup_seconds_per_round": 600,
+    "search_seconds_per_round": 170,
+    "process_seconds_per_round": 900,
+    "queries_per_profile": 128,
+    "starts_per_board_profile": 8,
+    "effective_total_starts": 96,
+    "cold_seconds": 1800,
+    "whole_driver_seconds": 5400,
+    "workflow_step_minutes": 95,
+    "workflow_job_minutes": 120
+  },
+  "input_closures": {
+    "static_files": 36,
+    "authority_inclusive": 37,
+    "new_cold_receipt_inputs": 47
+  },
+  "validation": {
+    "static_deltas_exact": true,
+    "independent_geometry_109_lines": true,
+    "all64_alias_presence_patterns_examined": true,
+    "atomic_patterns": 16,
+    "rejected_partial_alias_patterns": 48,
+    "public_basis_files_independently_rehashed": 17,
+    "native_or_python_executed": false
+  },
+  "install_notes": [
+    "All paths are new additions under the isolated package or its new workflow.",
+    "The eight inputs files are byte-identical copies of the authenticated batch0 seed/evidence blobs.",
+    "Existing 128 parent policies and14202 child payloads are immutable. Only six missing aliases on four actual quiet H8 boards can change.",
+    "A cold receipt covers only newly completed roots among the six partial parents; the old122-root receipt remains separate.",
+    "Recovery draft parser files are unbound and intentionally excluded from this launch map.",
+    "Root alone installs, launches and moves Git refs."
+  ]
+}

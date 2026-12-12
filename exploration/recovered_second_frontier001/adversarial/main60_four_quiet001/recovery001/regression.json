@@ -1,0 +1,109 @@
+{
+  "format": "MAIN60-FOUR-QUIET-RECOVERY-REGRESSION-V1",
+  "status": "PASS",
+  "cases": 20,
+  "results": [
+    {
+      "name": "actual two envelopes and strict receipt",
+      "accepted": true,
+      "expected_acceptance": true
+    },
+    {
+      "name": "wrong chunk ordinal",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "missing first END",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "bad header format",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "extra orphan chunk",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "wrong terminal count",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "missing proof pin",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "wrong remaining depth",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "non-DRAW fixture",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "candidate differs from journal",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "broken positive chain",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "broken START chain",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "source validity promotion",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "valid compiler Unicode quotes",
+      "accepted": true,
+      "expected_acceptance": true
+    },
+    {
+      "name": "valid four-byte UTF8",
+      "accepted": true,
+      "expected_acceptance": true
+    },
+    {
+      "name": "reject UTF8 overlong",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "reject UTF8 surrogate",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "reject UTF8 too large",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "reject UTF8 truncated",
+      "accepted": false,
+      "expected_acceptance": false
+    },
+    {
+      "name": "reject UTF8 bad continuation",
+      "accepted": false,
+      "expected_acceptance": false
+    }
+  ],
+  "native_or_certificate_replay": false,
+  "scope": "Actual transport/metadata plus focused negative mutations; no game replay."
+}

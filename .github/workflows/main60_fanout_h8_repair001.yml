@@ -1,0 +1,153 @@
+name: Repair four exact main60 residual H8 boards
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main60_fanout_h8_repair001.yml'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/geometry.js'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/geometry.json'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/boundary.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/driver.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/engine/engine.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/engine/native_finder.cpp'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/geometry.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/preflight.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/README.md'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/repair.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/schedule.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/verify.py'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/authority.json'
+      - 'exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/proposal.json'
+permissions:
+  contents: read
+concurrency:
+  group: main60-fanout-h8-repair001-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  TASK_PREFIX: exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001
+  TASK_AUTHORITY_BLOB: 426d4e7c3d24c70b4640ce4ce38cac8709425730
+  TASK_AUTHORITY_SHA256: f225bfd36c91f06974ad8e7bbd7575226ed1f1cbd1f54fbb8659006354bd340e
+  TASK_PROPOSAL_BLOB: ce12a3b6790452f0164558627ed3b989cafa482b
+  TASK_PROPOSAL_SHA256: 391bffce10404c524bed45cec2e970c7ddabd6157c85dc2ec03e02c758d1d076
+  TASK_OUTPUT: exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+  PYTHONHASHSEED: '0'
+  PYTHONOPTIMIZE: ''
+jobs:
+  bounded:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout the exact reviewed package and immutable history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          path: research
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate the complete code and data boundary before imports
+        id: code
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import ast,hashlib,json,os,subprocess,sys
+          from pathlib import Path
+          assert __debug__ and sys.version_info[:2]==(3,11)
+          root=(Path(os.environ["GITHUB_WORKSPACE"])/"research").resolve()
+          prefix=os.environ["TASK_PREFIX"];task=root/prefix
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          def bad(value):raise ValueError(value)
+          def parse(raw):return json.loads(raw,object_pairs_hook=unique,parse_constant=bad)
+          def meta(raw):
+              return {"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),
+                      "git_blob":hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()}
+          raw=(task/"authority.json").read_bytes();ap=meta(raw)
+          assert ap["sha256"]==os.environ["TASK_AUTHORITY_SHA256"]
+          assert ap["git_blob"]==os.environ["TASK_AUTHORITY_BLOB"]
+          spec=parse(raw)
+          assert spec["format"]=="MAIN60-FANOUT-H8-REPAIR-AUTHORITY-V1"
+          assert spec["prefix"]==prefix and spec["candidate_only"] is True and spec["complete_source"] is False
+          assert spec["basis"]=="e918598d8c4b35ef1049cf05f257120f97d1ab13"
+          assert spec["source_head"]=="65c3b3f51ff6d101e1ced6532d15b6993b129ddb"
+          assert spec["source_batch"]==0 and spec["source_run"]==49033182951
+          assert spec["source_job"]==150821770573 and spec["source_attempt"]==1
+          assert spec["new_H9_expansion"] is False and len(spec["files"])==36
+          assert subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],timeout=30).decode().strip()==os.environ["GITHUB_SHA"]
+          assert subprocess.check_output(["git","-C",str(root),"rev-parse","--verify",spec["basis"]+"^{commit}"],timeout=30).decode().strip()==spec["basis"]
+          assert len(spec["basis_files"])==17 and set(spec["basis_files"])==set(spec["public_files"])
+          for name,pin in spec["files"].items():
+              rel=Path(name);assert str(rel)==name and not rel.is_absolute() and ".." not in rel.parts
+              path=root/rel;assert path.resolve()==path and path.is_file() and not path.is_symlink()
+              actual=path.read_bytes();assert meta(actual)==pin,name
+              if name in spec["basis_files"]:
+                  prior=subprocess.check_output(["git","-C",str(root),"show",spec["basis"]+":"+name],timeout=30)
+                  assert prior==actual,name
+              if name.endswith(".py"):ast.parse(actual,filename=name)
+          for name in spec["absent_initializers"]:
+              path=root/name;assert path.resolve()==path and not path.exists(),name
+          for name,key in (("engine/engine.py","engine"),("engine/native_finder.cpp","native"),("schedule.py","schedule")):
+              assert meta((task/name).read_bytes())==spec["unchanged_donor"][key]
+          raw=(task/"proposal.json").read_bytes();pr=meta(raw)
+          assert pr["git_blob"]==os.environ["TASK_PROPOSAL_BLOB"]
+          assert pr["sha256"]==os.environ["TASK_PROPOSAL_SHA256"]
+          proposal=parse(raw)
+          assert proposal["format"]=="MAIN60-FANOUT-H8-REPAIR-LAUNCH-PROPOSAL-V1"
+          assert proposal["authority"]==ap and proposal["prefix"]==prefix
+          expected={name:pin for name,pin in spec["files"].items() if name.startswith(prefix+"/")}
+          expected[prefix+"/authority.json"]=ap
+          assert proposal["files"]==expected
+          assert proposal["whole_driver_seconds"]==5400 and proposal["only_new_flat_H8"] is True
+          assert proposal["preserve_every_existing_payload"] is True and proposal["alias_atomic_installation"] is True
+          assert proposal["phases"][1]["effective_four_board_ceiling"]==96
+          print(json.dumps({"authenticated":True,"files":36,"basis_files":17,
+                "seed_batch":0,"maximum_native_queries":96,"H9_expansion":False}),flush=True)
+          PY
+      - name: Preflight, bounded direct repairs and independent cold subset replay
+        timeout-minutes: 95
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_PREFIX/driver.py" run \
+            --authority-sha256 "$TASK_AUTHORITY_SHA256" \
+            --output "$GITHUB_WORKSPACE/research/$TASK_OUTPUT"
+      - name: Recover stopped partial output if normal log emission was interrupted
+        id: fallback
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -d "$GITHUB_WORKSPACE/research/$TASK_OUTPUT" ]; then
+            python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_PREFIX/driver.py" export \
+              --authority-sha256 "$TASK_AUTHORITY_SHA256" \
+              --output "$GITHUB_WORKSPACE/research/$TASK_OUTPUT"
+          fi
+      - name: Retry an incomplete recovery envelope
+        if: ${{ always() && steps.code.outcome == 'success' && steps.fallback.outcome != 'success' }}
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -d "$GITHUB_WORKSPACE/research/$TASK_OUTPUT" ]; then
+            python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_PREFIX/driver.py" export \
+              --authority-sha256 "$TASK_AUTHORITY_SHA256" \
+              --output "$GITHUB_WORKSPACE/research/$TASK_OUTPUT"
+          fi
+      - name: Preserve every original, partial policy, journal and diagnostic
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-fanout-h8-repair001-${{ github.run_id }}-${{ github.run_attempt }}
+          path: research/${{ env.TASK_PREFIX }}/runs/
+          if-no-files-found: warn
+          compression-level: 6
+          retention-days: 30

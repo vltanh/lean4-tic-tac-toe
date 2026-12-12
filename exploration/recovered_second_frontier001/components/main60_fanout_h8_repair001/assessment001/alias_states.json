@@ -1,0 +1,218 @@
+{
+  "format": "MAIN60-FANOUT-H8-ALIAS-STATE-CENSUS-V1",
+  "alias_slots": 6,
+  "actual_boards": 4,
+  "examined_presence_patterns": 64,
+  "accepted_atomic_patterns": 16,
+  "rejected_partial_alias_patterns": 48,
+  "states": [
+    {
+      "mask": 0,
+      "positive_groups": 0,
+      "new_complete_indices": [],
+      "known_H8_bindings": 14202,
+      "unknown_H8_bindings": 6,
+      "unknown_actual_boards": 4,
+      "cold_callbacks": 0
+    },
+    {
+      "mask": 1,
+      "positive_groups": 1,
+      "new_complete_indices": [
+        2459
+      ],
+      "known_H8_bindings": 14203,
+      "unknown_H8_bindings": 5,
+      "unknown_actual_boards": 3,
+      "cold_callbacks": 111
+    },
+    {
+      "mask": 6,
+      "positive_groups": 1,
+      "new_complete_indices": [
+        2817,
+        2908
+      ],
+      "known_H8_bindings": 14204,
+      "unknown_H8_bindings": 4,
+      "unknown_actual_boards": 3,
+      "cold_callbacks": 222
+    },
+    {
+      "mask": 7,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2459,
+        2817,
+        2908
+      ],
+      "known_H8_bindings": 14205,
+      "unknown_H8_bindings": 3,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 333
+    },
+    {
+      "mask": 8,
+      "positive_groups": 1,
+      "new_complete_indices": [
+        2903
+      ],
+      "known_H8_bindings": 14203,
+      "unknown_H8_bindings": 5,
+      "unknown_actual_boards": 3,
+      "cold_callbacks": 111
+    },
+    {
+      "mask": 9,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2459,
+        2903
+      ],
+      "known_H8_bindings": 14204,
+      "unknown_H8_bindings": 4,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 222
+    },
+    {
+      "mask": 14,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2817,
+        2903,
+        2908
+      ],
+      "known_H8_bindings": 14205,
+      "unknown_H8_bindings": 3,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 333
+    },
+    {
+      "mask": 15,
+      "positive_groups": 3,
+      "new_complete_indices": [
+        2459,
+        2817,
+        2903,
+        2908
+      ],
+      "known_H8_bindings": 14206,
+      "unknown_H8_bindings": 2,
+      "unknown_actual_boards": 1,
+      "cold_callbacks": 444
+    },
+    {
+      "mask": 48,
+      "positive_groups": 1,
+      "new_complete_indices": [
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14204,
+      "unknown_H8_bindings": 4,
+      "unknown_actual_boards": 3,
+      "cold_callbacks": 222
+    },
+    {
+      "mask": 49,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2459,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14205,
+      "unknown_H8_bindings": 3,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 333
+    },
+    {
+      "mask": 54,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2817,
+        2908,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14206,
+      "unknown_H8_bindings": 2,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 444
+    },
+    {
+      "mask": 55,
+      "positive_groups": 3,
+      "new_complete_indices": [
+        2459,
+        2817,
+        2908,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14207,
+      "unknown_H8_bindings": 1,
+      "unknown_actual_boards": 1,
+      "cold_callbacks": 555
+    },
+    {
+      "mask": 56,
+      "positive_groups": 2,
+      "new_complete_indices": [
+        2903,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14205,
+      "unknown_H8_bindings": 3,
+      "unknown_actual_boards": 2,
+      "cold_callbacks": 333
+    },
+    {
+      "mask": 57,
+      "positive_groups": 3,
+      "new_complete_indices": [
+        2459,
+        2903,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14206,
+      "unknown_H8_bindings": 2,
+      "unknown_actual_boards": 1,
+      "cold_callbacks": 444
+    },
+    {
+      "mask": 62,
+      "positive_groups": 3,
+      "new_complete_indices": [
+        2817,
+        2903,
+        2908,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14207,
+      "unknown_H8_bindings": 1,
+      "unknown_actual_boards": 1,
+      "cold_callbacks": 555
+    },
+    {
+      "mask": 63,
+      "positive_groups": 4,
+      "new_complete_indices": [
+        2459,
+        2817,
+        2903,
+        2908,
+        6478,
+        6480
+      ],
+      "known_H8_bindings": 14208,
+      "unknown_H8_bindings": 0,
+      "unknown_actual_boards": 0,
+      "cold_callbacks": 666
+    }
+  ],
+  "native_or_certificate_replay": false
+}

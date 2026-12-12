@@ -1,0 +1,216 @@
+{
+  "format": "MAIN60-FOUR-QUIET-ROOT-RECOVERY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "root",
+  "source": {
+    "run": 49037176327,
+    "job": 150834697981,
+    "head": "77793006a9698dbc460dd60ff3b80d42b0f5f417",
+    "attempt": 1
+  },
+  "api": {
+    "run": 49037176327,
+    "head": "77793006a9698dbc460dd60ff3b80d42b0f5f417",
+    "job": 150834697981,
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Checkout exact research commit",
+        "conclusion": "success"
+      },
+      {
+        "name": "Set up Python",
+        "conclusion": "success"
+      },
+      {
+        "name": "Authenticate 44 static inputs and immutable basis",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare then search and cold-check literal subset",
+        "conclusion": "success"
+      },
+      {
+        "name": "Export stopped exact evidence",
+        "conclusion": "success"
+      },
+      {
+        "name": "Preserve journals, policies, receipts and full diagnostics",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Set up Python",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Checkout exact research commit",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "conclusion": "success",
+    "ref": "77793006a9698dbc460dd60ff3b80d42b0f5f417"
+  },
+  "delivery": {
+    "bytes": 9249,
+    "sha256": "ac2ede759a0a2c06cae880b0974cd2a43d740df3b49c92766a5c8250cce5d2eb",
+    "git_blob": "c20a233ec1ad21a6042e45344706a651587d1ea4"
+  },
+  "checks": [
+    "Freshly fetched original GitHub job log and current run/job API. Run and job succeeded at exact checkpoint111; every step is successful or explicitly skipped.",
+    "Independently authenticated all28 delivered text blobs and all14 original members by byte count, SHA256 and Git blob hash.",
+    "Read the complete decoder and structural checker and freshly executed both on the original API job log and frozen authority. Result equals the frozen checked.json exactly.",
+    "Authenticated both identical compressed envelopes, original gzip and raw JSON digests,44/46/25 input closures,12 durable START/DONE pairs and four freshly checked positive journal links.",
+    "Independently recomputed literal colex boards, journal-derived candidate and ordered actual-terminal digest. Four exact flat roots are complete, using replies24/104; cold receipt contains four full-board DRAW fixtures.",
+    "Recovery preserves the lossless source gzip/base64, raw bundle, original log, all members, helper code and20-case focused regression evidence."
+  ],
+  "result": {
+    "format": "MAIN60-FOUR-QUIET-STRICT-RECOVERY-V1",
+    "status": "PASS",
+    "source": {
+      "run": 49037176327,
+      "job": 150834697981,
+      "head": "77793006a9698dbc460dd60ff3b80d42b0f5f417",
+      "attempt": 1
+    },
+    "all_four_literal_roots_complete": true,
+    "whole_main60_complete": false,
+    "native_or_certificate_replay_performed": false,
+    "complete_indices": [
+      2369,
+      2373,
+      1088383,
+      1088405
+    ],
+    "replies": {
+      "2369": 24,
+      "2373": 24,
+      "1088383": 104,
+      "1088405": 104
+    },
+    "actual_terminal_occurrences": 4,
+    "max_reply_remaining": 0,
+    "full_board_DRAW_fixture_records": 4,
+    "terminal_signature_sha256": "c9f1303de0d7040bf1ebc193a8567c22fbe34b3885bcb109ecc42719725be055",
+    "closures": {
+      "static": 44,
+      "search": 46,
+      "cold": 25
+    },
+    "journal": {
+      "starts": 12,
+      "DONE": 12,
+      "positives": 4,
+      "UNKNOWN": 8,
+      "profile": 0
+    },
+    "members": {
+      "attempts.jsonl": {
+        "bytes": 15658,
+        "sha256": "e3acf0279c0f339eab32ff3fd54fcaa735a56c51959b9d72e79fff9018984b7e",
+        "git_blob": "52fad783ad13b48fbdcfc992ed83a112f6b60534"
+      },
+      "candidate.json": {
+        "bytes": 569,
+        "sha256": "2beec0d7b2b1f5714890966f7ea634f900dc190041a24e7d2ff1c5a1fbc98651",
+        "git_blob": "40b0cc40b7ab98b6691cd2f663bea11cfdc9e09e"
+      },
+      "diagnostics/cold.log.tail": {
+        "bytes": 168,
+        "sha256": "e0a50258bbd11d980aa7fadefa28c2346f1ebcbe481b4b2bc713d73d0c3adec3",
+        "git_blob": "2ee01c89dfabd1f3feea4fcc53f787a571a41bc9"
+      },
+      "diagnostics/prepare.log.tail": {
+        "bytes": 11257,
+        "sha256": "3c4123a9d649e6d4f93588c279fe2b031e958fce935e573ad64d17c43ace9fe4",
+        "git_blob": "4ec7c9a9d32f1a7f7ee8010117cc4d61d9e4c0ec"
+      },
+      "diagnostics/profile0.log.tail": {
+        "bytes": 1441,
+        "sha256": "c5ed8ae19ccf093b5e28507f5c93c42436473ce5b95b66afabaf5b095581f2cc",
+        "git_blob": "77d3baea2693f02145076cf2adebf13eb0accc3e"
+      },
+      "inputs.json": {
+        "bytes": 8899,
+        "sha256": "f51ae16c5c8e6892305be3dcf10e6cf299ce8b74d0067fd54eb649ce0d8cb4c1",
+        "git_blob": "8f00919073efea5ebdfee8a314db2dca99aea34f"
+      },
+      "mask_hints.json": {
+        "bytes": 123475,
+        "sha256": "81615d96f8fb3551c5ee3648ebe7109c27c4004ad43d678189ccff652ed67dd8",
+        "git_blob": "47ef1078b41a813639e261cb673668b52e9eb6dc"
+      },
+      "phase0.json": {
+        "bytes": 10093,
+        "sha256": "389873d5918532084b4fd93e9d9757dafa73c1f53f320b0c970f480a6d7bcf76",
+        "git_blob": "3efbf9b7dcbc9295557a6626635fdfb07f05e2b5"
+      },
+      "positive.jsonl": {
+        "bytes": 2108,
+        "sha256": "983f34e22ba04631dad5dad72d0fcb700c6c54c14ae08738d23a854d0cde8291",
+        "git_blob": "d0fe2a6e423d91771da554daa8813f5bf4ed882e"
+      },
+      "preflight.json": {
+        "bytes": 9935,
+        "sha256": "24a0d62cfd6dd2b6fb1ecb6ee89d7829eac0888ad7a8843d635813a8a0e18a7b",
+        "git_blob": "89dd923a4210aca7fe912210fc130f31a53d2498"
+      },
+      "report.json": {
+        "bytes": 10093,
+        "sha256": "389873d5918532084b4fd93e9d9757dafa73c1f53f320b0c970f480a6d7bcf76",
+        "git_blob": "3efbf9b7dcbc9295557a6626635fdfb07f05e2b5"
+      },
+      "run_result.json": {
+        "bytes": 2486,
+        "sha256": "bacc44332a8f9c3cc28c835c086bf433ab7896f4af3be004788e8037fcc0bc96",
+        "git_blob": "83b7991804fabb59d35d66728b7b265f9668a575"
+      },
+      "verification_performance.json": {
+        "bytes": 100,
+        "sha256": "1147b78b08c099762bf7530a928b52d3cdc7fe9d24776cd2a9b3e5c5973dfee1",
+        "git_blob": "417c377e3f4c3905f1a7b1a0b62f5a53d42ce817"
+      },
+      "verified.json": {
+        "bytes": 6008,
+        "sha256": "63ea308a8947493afd073ef0d112603ade2d7c71fffb450e2c6b0d45f368a559",
+        "git_blob": "bc6206844b1bf9180e373dc2a2a407ea65133759"
+      }
+    },
+    "source_log": {
+      "bytes": 290434,
+      "sha256": "1d8c5833a080e144ee82989800e8ea41d31465301309520cb615302e61bc6a6c",
+      "git_blob": "d36662fc86fb874b1eb2c314fc58428df4c63b1d"
+    },
+    "gzip": {
+      "bytes": 88982,
+      "sha256": "ed7d282bc73ec090018d114c83908d08bac7e6f1346693f4c102e9662b622e3f"
+    },
+    "json": {
+      "bytes": 281340,
+      "sha256": "8c1666ff5e54531c13953351765992785a0bc076fd2c2f3537ad2bf90345c55b"
+    },
+    "complete_envelopes": 2,
+    "identical_complete_envelopes": true,
+    "masks": {
+      "source": 6732,
+      "with_transposes": 13034
+    },
+    "observed_rss_kib": {
+      "prepare": 41448,
+      "search": 60600,
+      "cold": 35364
+    },
+    "scope": "Exact recovered four-root cold subset only; structural receipt/journal/digest authentication, with no repeated native or public certificate execution."
+  },
+  "native_or_public_certificate_replay_by_root": false,
+  "regression_cases_reexecuted_by_root": false,
+  "scope": "Accept four literal cold-verified roots only; no native propagation count, complete main60 family, opening or whole-game result is asserted.",
+  "whole_main60_complete": false,
+  "new_opening_claimed": false
+}

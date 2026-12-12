@@ -1,0 +1,147 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-CORE-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Exact batch0 four-board/six-alias actual H8 repair; no source completion or new H9 expansion.",
+  "reviewed_files": {
+    "geometry.py": {
+      "git_blob": "235ecdfa466c9c49b470da51df82db9ec124c1ce",
+      "bytes": 5624,
+      "sha256": "f566392553548faffedc8556363593e77e8f465e59bce8340aacefb13709759e"
+    },
+    "boundary.py": {
+      "git_blob": "1196292ad11a2e255f076854a96fc1e1fd7527eb",
+      "bytes": 16718,
+      "sha256": "6908170a2642b38a3151cd9485a9a77fcbd2d81a50306fea2d79306512e202e7"
+    },
+    "repair.py": {
+      "git_blob": "cb1f489f9b84a67a7404aca8984a9925f6ef9627",
+      "bytes": 18411,
+      "sha256": "6b353be463cc42f54beeaedfbc556ef78de580ecfb621ca05106aecb912d594a"
+    },
+    "verify.py": {
+      "git_blob": "0cb61dce0005bd3b854d5aeebf66a548eb55c012",
+      "bytes": 19447,
+      "sha256": "70164502ddddb53d7d60f89e7a1425464c1a6ea6b716d9bb16e3d3d4f5593375"
+    },
+    "preflight.py": {
+      "git_blob": "24f540d2fbfc6f96dc6317e07a7e29bcd997e5b3",
+      "bytes": 4963,
+      "sha256": "9b00fbf26f7ff4ab83a8c0c7c3b8a325b06dd4b454b30f6eb2e8e3d13eae6111"
+    }
+  },
+  "exact_donor_delta": {
+    "git_blob": "721aa9df347b9c77df94a5ebfe1ab9bff1482440",
+    "bytes": 38902,
+    "sha256": "9026277fe3981f5551bdd7dfbfa73b1ffa01dcefdd08d07def5644d529c2d8f2"
+  },
+  "mechanical_reproduction": [
+    {
+      "file": "geometry.py",
+      "edits": 6,
+      "exact": true
+    },
+    {
+      "file": "boundary.py",
+      "edits": 8,
+      "exact": true
+    },
+    {
+      "file": "repair.py",
+      "edits": 11,
+      "exact": true
+    },
+    {
+      "file": "verify.py",
+      "edits": 16,
+      "exact": true
+    },
+    {
+      "file": "preflight.py",
+      "edits": 11,
+      "exact": true
+    }
+  ],
+  "unchanged_declared_inputs": [
+    {
+      "file": "schedule.py",
+      "pin": {
+        "git_blob": "ab2ab1f79bf0a603d6e5f9256b7aa6fa2e12f4ed",
+        "bytes": 1894,
+        "sha256": "8f21ae3870092fa51e4cc67a5a9e0e58ef5081ec4230d55b03902bf9f363bcbe"
+      }
+    },
+    {
+      "file": "engine/engine.py",
+      "pin": {
+        "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+        "bytes": 5752,
+        "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+      }
+    },
+    {
+      "file": "engine/native_finder.cpp",
+      "pin": {
+        "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+        "bytes": 15868,
+        "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+      }
+    }
+  ],
+  "independent_geometry": {
+    "generator": {
+      "git_blob": "18f8b498fec439b1ada3614c7cf6f1736e2a3349",
+      "bytes": 3452,
+      "sha256": "0da6fd5a9bac4b13a47af9341d958737544cd6ce3d5aac2c1af0d61b8d7c5fe9"
+    },
+    "result": {
+      "git_blob": "26e313190fc58de77ddaf436ec6c8ab6c378c419",
+      "bytes": 2043,
+      "sha256": "ad2e598216ed73402d94b70b1b5a38cc423ed8aa37e45d1fffc726e00a1882fb"
+    },
+    "inputs": {
+      "targets": {
+        "git_blob": "e7ec5078d9c57cf4e9c4d5c439bb3a1edc80a78c",
+        "bytes": 12975,
+        "sha256": "af5b650427f2c266fa350d91f56403e5d29d3cefa4997580f726d13a74d70308"
+      },
+      "candidate": {
+        "git_blob": "1b4cdd6b5cd638405ea6580a707f7adac2248f83",
+        "bytes": 865268,
+        "sha256": "d9675e76612fc0bb2a4ac08e95f8bc4c6fde6588012b62e32c99df4789c92e51"
+      }
+    },
+    "counts": {
+      "lines": 109,
+      "parents": 128,
+      "legal_H8_bindings": 14208,
+      "distinct_actual_H8": 13529,
+      "known_payloads": 14202,
+      "missing_aliases": 6,
+      "missing_actual_boards": 4,
+      "selected_old_siblings": 660
+    },
+    "all_14208_children_quiet": true
+  },
+  "checks": [
+    "Reproduced all 52 ordered donor substitutions, including format-only repeated replacements, against all five authenticated target texts.",
+    "Read the full geometry, boundary, repair, preflight and independent cold verifier. Independently generated 109 direction-defined board lines and all 128*111 selected H8 bindings; actual before-O8 sets and colex ranks match the exact frozen seed.",
+    "All 14,202 existing payloads remain byte-semantically equal. The four missing physical boards have six aliases, and installation/retention requires every alias of one board to be filled together with the identical reply and flat certificate.",
+    "Seed receipts and recovery records establish provenance only. Search hints may use masks from all original rows, while each round freshly checks exactly the 660 existing siblings of the six repair parents before querying. The report explicitly labels that narrowed fresh-check scope.",
+    "Native Finder and reply scheduling remain donor code. START is fsynced before a query; the persistent limits remain eight starts per board/profile, 128 per profile and 384 total. Interrupted starts consume their allowances, and UNKNOWN remains unresolved.",
+    "Each native or propagated proposal is checked on the exact actual X8/O8 board before a protected fsynced positive record and atomic alias installation. Propagated positives also bind a prior accepted positive with the same before-O8 set and are freshly rechecked.",
+    "Resume reconstructs from the immutable seed plus all authenticated complete journal lines, preserves torn bytes, rechecks every positive on its actual board, and rejects duplicate/partial/unequal alias updates.",
+    "The independent cold verifier imports neither repair nor Finder, reconstructs the exact seed/added partition, matches journal provenance, checks all 111 legal X8 children for every newly complete repair parent, and pins every loaded repository Python file.",
+    "The new receipt covers only completed members of the six initially partial roots. It does not expand the existing 122-root receipt. No old validity, saved selector or candidate coverage is adopted.",
+    "Both continued fixtures begin with a formerly missing child and use the pure response through full-board DRAW, including continuation after actual O wins. Runtime restoration is checked after normal and nested-exception exits."
+  ],
+  "limitations": [
+    "No Python, native Finder, local-game certificate or source replay was run by this review.",
+    "The final outer authority, workflow and process/export lifecycle are outside this core review.",
+    "The independent geometry script checks literal boards, payload shape and alias retention, not certificate validity."
+  ],
+  "substantive_findings": [],
+  "native_execution": false,
+  "source_replay": false,
+  "peer_edits": false
+}
