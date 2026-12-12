@@ -1,0 +1,18 @@
+{
+  "checkpoint": 115,
+  "parent": "3ad8d20911676fa32aabfa83ed36e0cdcab0bed5",
+  "launch_workflow": ".github/workflows/main60_literal4_propagation001.yml",
+  "accepted_baseline": {
+    "originals": 45689,
+    "retained": 45494,
+    "covered": 7153168,
+    "required": 7160234
+  },
+  "new_actual_source_rows": 4,
+  "measurement_pending": true,
+  "prior_accepted_fanout_roots": 996,
+  "public_pr_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "public_proof_inputs_unchanged": true,
+  "whole_main60_complete": false,
+  "whole_game_solved": false
+}

@@ -1,0 +1,84 @@
+{
+  "format": "MAIN60-LITERAL4-PROPAGATION-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "prefix": "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001",
+  "workflow": ".github/workflows/main60_literal4_propagation001.yml",
+  "candidate_only": true,
+  "complete_source": false,
+  "bases": {
+    "cross": "e918598d8c4b35ef1049cf05f257120f97d1ab13",
+    "literal_four": "2179cac58914c946143963805084cd7c0fab5c2b"
+  },
+  "file_count": 9,
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/driver.py": {
+      "git_blob": "e88c2f062456645eb638938798973a883429f560",
+      "bytes": 21670,
+      "sha256": "776d9420f77ca7b288bf6fdd7545dd3c14735d77f25516b15724827ea7b7cf35"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/replay.py": {
+      "git_blob": "54bdbf5a6851874680b563c738c04a2c1427e71a",
+      "bytes": 18553,
+      "sha256": "3cb9e31225ba4fa7e6fa2670c7736dfdd4988a68d8e1b421da4e11bddb69ad42"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/authority.json": {
+      "git_blob": "0ed62a7d6ac153475af5bf0474d13c5aef481210",
+      "bytes": 102528,
+      "sha256": "1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/README.md": {
+      "git_blob": "00d8e9a56894a2fb3a4b8655168a44fa3d231e74",
+      "bytes": 3525,
+      "sha256": "ac9428ca128c1359704edda9e5a3e37e644d1355d3c27de5e82da116235dc8f5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/proposal.json": {
+      "git_blob": "4e60884765674e75bcc9d4245fac55ef34c91bd8",
+      "bytes": 2362,
+      "sha256": "50afa62b0da2d94982350eebcdcbfe42e58e62fda7cc8a98cc8384c0c1e17df0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/reviews/adversarial_core001.json": {
+      "git_blob": "dab5838b54136f121a1e89090ce088adbe149532",
+      "bytes": 6099,
+      "sha256": "72ae484322bc45a1914bf7f597887a1a307b5e40193d673bcdef5ab6360d3424"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/reviews/adversarial_mechanical001.json": {
+      "git_blob": "807d28d5687b1bcb8b63bbd59138e673c428d547",
+      "bytes": 2373,
+      "sha256": "5b0167ef40e6b8ab89f1543d2e4bc5c9c877d1a1bee28629054277a01c0ea61f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/reviews/components_outer001.json": {
+      "git_blob": "0442f6ac7748a435b8d6ac41dd69edf6b910fd70",
+      "bytes": 4158,
+      "sha256": "380a694f5bf0cbebcd9e271ecc799d69de0ff2ceec41bcf5e5bf98e3e89bfeb3"
+    },
+    ".github/workflows/main60_literal4_propagation001.yml": {
+      "git_blob": "c64a5f6f77d30d3228a6663fe813911ba9091401",
+      "bytes": 8485,
+      "sha256": "029dd2c4646f7d054842bab98af9a19326b8346c25b556f0ddf4a9493f60a644"
+    }
+  },
+  "review_status": {
+    "actual_admission_native_equality": "PASS",
+    "authority_lifecycle_export": "PASS"
+  },
+  "bounds": {
+    "rss_kib": 245760,
+    "phase_seconds": 600,
+    "child_seconds": 900,
+    "maximum_runtime_seconds": 2850,
+    "export_seconds": 300,
+    "native_game_queries": 0,
+    "max_new_rows": 4
+  },
+  "expected_baseline": {
+    "input_originals": 45689,
+    "retained_originals": 45494,
+    "covered": 7153168,
+    "remaining_required": 7066
+  },
+  "new_originals": 4,
+  "native_game_queries": 0,
+  "scope": "Fresh native propagation measurement only. No source or opening completion; actual gain requires both fresh executions and exact full-array equality.",
+  "actions_execution_performed": false,
+  "ref_mutations": false
+}

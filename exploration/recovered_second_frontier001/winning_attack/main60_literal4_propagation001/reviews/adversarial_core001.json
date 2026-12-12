@@ -1,0 +1,105 @@
+{
+  "format": "MAIN60-LITERAL4-PROPAGATION-CORE-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Fresh original-only reconstruction, literal and native-witness admission, retained-row/token accounting, independent final equality and accepted source closure. Workflow/lifecycle export review is separate.",
+  "reviewed": {
+    "replay": {
+      "git_blob": "54bdbf5a6851874680b563c738c04a2c1427e71a",
+      "bytes": 18553,
+      "sha256": "3cb9e31225ba4fa7e6fa2670c7736dfdd4988a68d8e1b421da4e11bddb69ad42"
+    },
+    "driver": {
+      "git_blob": "e88c2f062456645eb638938798973a883429f560",
+      "bytes": 21670,
+      "sha256": "776d9420f77ca7b288bf6fdd7545dd3c14735d77f25516b15724827ea7b7cf35"
+    },
+    "authority": {
+      "git_blob": "0ed62a7d6ac153475af5bf0474d13c5aef481210",
+      "bytes": 102528,
+      "sha256": "1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa"
+    },
+    "README": {
+      "git_blob": "00d8e9a56894a2fb3a4b8655168a44fa3d231e74",
+      "bytes": 3525,
+      "sha256": "ac9428ca128c1359704edda9e5a3e37e644d1355d3c27de5e82da116235dc8f5"
+    }
+  },
+  "dependencies_read": {
+    "cross_driver": {
+      "git_blob": "43cd905abfc825959e8b548d27f081ffc99d857b",
+      "bytes": 29744,
+      "sha256": "2dee9f84e6d148bb8d39e8daeb9b0afa02aaaaa12afc422fb00d9667d5d4e1d9"
+    },
+    "cross_authority": {
+      "git_blob": "faa5d6c2b386164e29ba89f07e06ed62e7f95175",
+      "bytes": 76214,
+      "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+    },
+    "common": {
+      "git_blob": "f895f274f6d0ebef2cf32edd165964b001b857eb",
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "marking": {
+      "git_blob": "ced5556f165725547446021886b832e2b9efa3a6",
+      "bytes": 7288,
+      "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+    },
+    "private_worker": {
+      "git_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+      "bytes": 16218,
+      "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+    },
+    "accepted_cross_report": {
+      "git_blob": "6a3cfde2c25061ed67b792931f71f67820123065",
+      "bytes": 50510,
+      "sha256": "8dc275d55781d3bc5d2161939f995d59640dc5c2cdac1447e506c59023f8a087"
+    },
+    "accepted_cross_remaining": {
+      "git_blob": "dabb22889ca4d1f39589c15952779490ddd0eaf4",
+      "bytes": 54324,
+      "sha256": "52d4cf13a3c697ea288624ce227b7ccd7cda6f079490537d1894d11eb2c698fd"
+    },
+    "accepted_cross_positive": {
+      "git_blob": "7a0895b59810266a9df3d40deac81385b0a0a121",
+      "bytes": 3041,
+      "sha256": "7a34b45d0fe60cc1215c076d5da68846027b09ea85fa14c19781a7e282ab980b"
+    },
+    "source_candidate": {
+      "bytes": 569,
+      "sha256": "2beec0d7b2b1f5714890966f7ea634f900dc190041a24e7d2ff1c5a1fbc98651",
+      "git_blob": "40b0cc40b7ab98b6691cd2f663bea11cfdc9e09e"
+    },
+    "source_receipt": {
+      "bytes": 6008,
+      "sha256": "63ea308a8947493afd073ef0d112603ade2d7c71fffb450e2c6b0d45f368a559",
+      "git_blob": "bc6206844b1bf9180e373dc2a2a407ea65133759"
+    }
+  },
+  "mechanical": {
+    "git_blob": "807d28d5687b1bcb8b63bbd59138e673c428d547",
+    "bytes": 2373,
+    "sha256": "5b0167ef40e6b8ab89f1543d2e4bc5c9c877d1a1bee28629054277a01c0ea61f"
+  },
+  "findings": [],
+  "checks": [
+    "All172 prior cross-authority file pins remain identical. The new static map has196 files plus its authority; the accepted224-input cross report differs by exactly50 byte-pinned restored files, with zero overlap conflicts. Recreated historical paths hold only exact metadata/runtime/original seed bytes; saved selector arrays remain comparison targets.",
+    "Reproduced the four literal colex indices and exact O7 replies24,24,104,104, their normalized allocation rows and the accepted cold terminal digest. All25 literal receipt inputs match the new authority, and all four indices occur in the accepted cross remaining list.",
+    "The baseline is reconstructed from exactly45,689 unique original rows with exact probe/retained/selector/classification expectations7,153,168/45,494. Duplicate allocations and any prior occurrence of the four proposed new rows are rejected by the live reconstruction; no union coverage is inferred arithmetically.",
+    "Every literal certificate is freshly public-checked on its actual board before native probing in both independent processes. Positive native gains require the frozen Coverage.check actual first-witness public check; a current-zero literal must receive positive native gain or the phase fails.",
+    "All four original records, including any later zero-gain rows, retain the actual literal witness separately from the native first witness. Protected fsync precedes nonce-bound commit; installed token/gain/retained-order invariants are checked. Zero-gain rows are discarded only from the live retained set and remain in the full original journal.",
+    "The fresh verification process reconstructs from the same original baseline, rechecks all four literals and positive native witnesses, compares each exact chained record, and requires full selector/retained/classification/remaining byte equality plus identical native statistics. No Finder calls or new query profiles occur.",
+    "The240MiB live ceiling and600-second phase limits remain. Duplicate Python classification storage is released only after full equality. Runtime restoration and current loaded-module/file pins are checked before final reports, and no verified receipt is written unless the independent equality phase completes.",
+    "Current source receipts establish provenance only for this candidate-coverage measurement. Successful new coverage remains conditional on Actions execution; the code does not infer complete main60 or a new opening theorem."
+  ],
+  "execution": {
+    "pure_V8_metadata_colex_digest_checks": true,
+    "python": false,
+    "native": false,
+    "certificate_replay": false,
+    "complete_seed_download": false,
+    "peer_edits": false
+  },
+  "source_or_opening_completion_claim": false
+}
