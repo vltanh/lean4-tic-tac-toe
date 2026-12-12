@@ -1,0 +1,109 @@
+{
+  "format": "MIDPOINT-EARLIER-ORDINARY-GEOMETRY-ASSESSMENT-V1",
+  "geometry_only": true,
+  "source_or_controller_completion_claimed": false,
+  "lines": 109,
+  "core_x4": [
+    1,
+    33,
+    63,
+    93
+  ],
+  "before_o3": [
+    0,
+    31,
+    62
+  ],
+  "proposed_o4": 124,
+  "fourth_adapter": {
+    "fifth_roots": 117,
+    "initial_replies": {
+      "3": 116,
+      "123": 1
+    },
+    "physical_fifth_fours": [
+      {
+        "x5": [
+          1,
+          3,
+          33,
+          63,
+          93
+        ],
+        "hole": 123
+      },
+      {
+        "x5": [
+          1,
+          33,
+          63,
+          93,
+          123
+        ],
+        "hole": 3
+      }
+    ],
+    "nonliteral_distinct_x6": 6670,
+    "nonliteral_x6_histories": 13340,
+    "nonliteral_routes": {
+      "midpoint_identity": 13110,
+      "midpoint_xy": 228,
+      "collision_identity": 2
+    },
+    "distinct_routes": {
+      "midpoint_identity": 6555,
+      "midpoint_xy": 114,
+      "collision_identity": 1
+    },
+    "nonliteral_distinct_x6_x7_bindings": 753710,
+    "nonliteral_ordered_x6_x7_bindings": 1507420,
+    "source_roots_reached": {
+      "midpoint": 246905,
+      "collision": 113
+    },
+    "literal123_sixth_bindings": 115,
+    "literal123_seventh_bindings": 12995,
+    "all_sixth_bindings": 13455,
+    "all_ordered_seventh_bindings": 1520415
+  },
+  "third_candidate": {
+    "x3": [
+      1,
+      33,
+      63
+    ],
+    "before_o2": [
+      31,
+      62
+    ],
+    "proposed_o3": 0,
+    "fourth_inputs": 119,
+    "handled_fourths": 118,
+    "handled_fifth_histories": 13806,
+    "actual_O5_wins": 13572,
+    "adopted_fifth_bindings": 234,
+    "distinct_fifth_targets": 117,
+    "each_fifth_target_multiplicity": 2,
+    "unresolved_fourth": [
+      {
+        "x4": [
+          1,
+          33,
+          63,
+          124
+        ],
+        "before_o3": [
+          0,
+          31,
+          62
+        ],
+        "no_actual_O4_selected": true
+      }
+    ]
+  },
+  "limitations": [
+    "Geometry and exact source inclusions only; the midpoint full receipt, literal123 and collision113 completed contracts are explicit premises.",
+    "A new actual ordinary adapter, own fresh composition receipt and current transitive pins are required.",
+    "No defense at the unresolved fourth is inferred; no complete third, second orbit, first class, empty-board or concrete Lean instance is claimed."
+  ]
+}

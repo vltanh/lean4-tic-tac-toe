@@ -18,6 +18,15 @@ with 46 finite policies covering all 5,106 legal X8 branches. Independent
 replay checks every actual direct matching and finite terminal. This is an
 external Python/C++ source proof; earlier opening counts remain unchanged.
 
+The [complete ordinary midpoint fourth](shared_early33_ordinary/README.md)
+now handles X4=`{1,33,63,93}`, O3=`{0,31,62}`, by playing O4=124.
+Its fresh canonical composition covers all 117 fifth choices, 13,455 sixth
+histories and 1,520,415 seventh histories. Every child contract is complete
+and pinned; the actual ordinary interfaces and finite continuations are
+checked exhaustively. This fourth belongs to a different O3 frame from the
+standard opening inventory above. The preceding third still has the
+separate fourth X4=124 to discharge; no inventory count is increased.
+
 ## Logical reductions in the verifier
 
 The completed [second30 and second94 contracts](recovered_second_1_30/README.md)
