@@ -1,0 +1,239 @@
+name: Recover shared91 forced candidate books
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared91_four_books_recovery.yml'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/driver.py'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/baseline.json'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/proposal_manifest.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shared91-four-books-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  TASK_FOUR: exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001
+  TASK_FOUR_PROPOSAL: 4cbd5a54bb4ab27c32f39c7b677fe742d46c4fcc
+  TASK_SECOND_PASS: 'true'
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+  PYTHONUNBUFFERED: '1'
+  PYTHONOPTIMIZE: ''
+
+jobs:
+  candidate_books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Checkout the exact recovery commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+
+      - name: Authenticate the exact candidate proposal before execution
+        id: authority
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import hashlib, json, os, shutil, sys
+          from pathlib import Path, PurePosixPath
+          assert __debug__ and sys.version_info[:2] == (3, 11)
+          assert shutil.which("g++") and shutil.which("timeout")
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          task = root / os.environ["TASK_FOUR"]
+          def unique(items):
+              value = dict(items)
+              assert len(value) == len(items)
+              return value
+          def blob(raw):
+              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+          raw = (task / "proposal_manifest.json").read_bytes()
+          assert blob(raw) == os.environ["TASK_FOUR_PROPOSAL"]
+          proposal = json.loads(raw, object_pairs_hook=unique)
+          assert proposal["format"] == "SHARED91-FOUR-BOOK-RECOVERY-PROPOSAL-V1"
+          assert proposal["directory"] == os.environ["TASK_FOUR"]
+          assert proposal["candidate_only"] is True and proposal["complete_source"] is False
+          assert proposal["historical_later_55_of_64_payload_recovered"] is False
+          assert len(proposal["files"]) == 3
+          assert {row["path"] for row in proposal["files"]} == {"driver.py", "baseline.json", "README.md"}
+          for row in proposal["files"]:
+              rel = PurePosixPath(row["path"])
+              assert not rel.is_absolute() and ".." not in rel.parts
+              path = task / row["path"]
+              assert path.is_file() and not path.is_symlink()
+              assert path.resolve().is_relative_to(task.resolve())
+              value = path.read_bytes()
+              assert len(value) == row["bytes"]
+              assert hashlib.sha256(value).hexdigest() == row["sha256"]
+              assert blob(value) == row["blob"]
+              if path.suffix == ".py":
+                  compile(value.decode(), str(path), "exec")
+          print(json.dumps({"proposal": os.environ["TASK_FOUR_PROPOSAL"],
+                            "candidate_only": True, "complete_source": False,
+                            "files_authenticated": 3, "python_syntax_checked": True}), flush=True)
+          PY
+
+      - name: Restore authenticated immutable baseline and private engine
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 240s \
+            python3 -B -u "$GITHUB_WORKSPACE/$TASK_FOUR/driver.py" prepare
+
+      - name: Check all 64 parent bindings and fresh actual admission samples
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          set -euo pipefail
+          task="$GITHUB_WORKSPACE/$TASK_FOUR"
+          run="actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          timeout --signal=TERM --kill-after=20s 650s \
+            python3 -B -u "$task/driver.py" preflight --limit 64 \
+              --report "$task/preflight/$run.json" \
+            2>&1 | tee "$RUNNER_TEMP/shared91-four-$run-preflight.log"
+
+      - name: First finite pass from the preserved 64-parent snapshot
+        id: first_pass
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          set -euo pipefail
+          task="$GITHUB_WORKSPACE/$TASK_FOUR"
+          run="actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          timeout --signal=TERM --kill-after=20s 850s \
+            python3 -B -u "$task/driver.py" run --limit 64 \
+              --preflight "$task/preflight/$run.json" --output "$task/runs/$run" \
+              --seconds 170 --reconstruct-seconds 600 --queries 512 \
+              --per-query 1 --growth 0 --options 256 --local-calls 500000 \
+              --nodes 200000 --seed 9164 --axes 1 0 2 \
+            2>&1 | tee "$RUNNER_TEMP/shared91-four-$run-first.log"
+
+      - name: Optional stopped second pass from exact admitted-board journal
+        if: success() && env.TASK_SECOND_PASS == 'true'
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          set -euo pipefail
+          task="$GITHUB_WORKSPACE/$TASK_FOUR"
+          run="actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          timeout --signal=TERM --kill-after=20s 850s \
+            python3 -B -u "$task/driver.py" run --limit 64 \
+              --preflight "$task/preflight/$run.json" --output "$task/runs/$run" \
+              --seconds 170 --reconstruct-seconds 600 --queries 512 \
+              --per-query 1 --growth 16 --options 512 --local-calls 500000 \
+              --nodes 200000 --seed 19164 --axes 0 2 1 \
+            2>&1 | tee "$RUNNER_TEMP/shared91-four-$run-second.log"
+
+      - name: Export every complete and partial candidate policy
+        if: always() && steps.authority.outcome == 'success'
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          task="$GITHUB_WORKSPACE/$TASK_FOUR"
+          run="actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          timeout --signal=TERM --kill-after=20s 240s \
+            python3 -B -u "$task/driver.py" export --output "$task/runs/$run" \
+              --destination "$task/exports/$run"
+
+      - name: Always preserve raw trees and journals if normal export is absent
+        if: always()
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import base64, fcntl, gzip, hashlib, json, os, shutil
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          task = root / os.environ["TASK_FOUR"]
+          run = "actions-" + os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]
+          output, target = task / "runs" / run, task / "exports" / run
+          target.mkdir(parents=True, exist_ok=True)
+          logs = target / "logs"
+          logs.mkdir(exist_ok=True)
+          for path in Path(os.environ["RUNNER_TEMP"]).glob("shared91-four-" + run + "-*.log"):
+              if path.is_file() and not path.is_symlink():
+                  shutil.copyfile(path, logs / path.name)
+          def meta(raw):
+              return {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+          manifest = target / "manifest.json"
+          report = None
+          if manifest.is_file():
+              try:
+                  report = json.loads(manifest.read_bytes())
+              except (OSError, ValueError):
+                  pass
+          if isinstance(report, dict):
+              complete = (
+                  report.get("format") == "SHARED91-FOUR-BOOK-RECOVERY-EXPORT-MANIFEST-V1"
+                  and report.get("candidate_only") is True
+                  and report.get("complete_source") is False
+                  and (target / "bundle.json.gz").is_file()
+                  and (target / "candidates.tar.gz").is_file())
+              if complete:
+                  try:
+                      complete = (
+                          meta((target / "bundle.json.gz").read_bytes()) == report.get("bundle_gzip")
+                          and meta((target / "candidates.tar.gz").read_bytes()) == report.get("archive"))
+                  except OSError:
+                      complete = False
+              if complete:
+                  print("SHARED91_FOUR_RAW_BACKUP skipped: complete candidate export is present", flush=True)
+                  raise SystemExit(0)
+          files = {}
+          if output.exists():
+              assert output.resolve().is_relative_to(task.resolve())
+              with (output / "writer.lock").open("a") as lock:
+                  fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                  paths = [p for p in output.rglob("*")
+                           if p.is_file() and not p.is_symlink() and p.name != "writer.lock"]
+                  assert sum(p.stat().st_size for p in paths) <= 192 << 20
+                  for path in sorted(paths):
+                      assert path.resolve().is_relative_to(output.resolve())
+                      raw = path.read_bytes()
+                      files[str(path.relative_to(root))] = {
+                          **meta(raw), "encoding": "base64",
+                          "content": base64.b64encode(raw).decode()}
+          value = {"format": "SHARED91-FOUR-BOOK-RAW-BACKUP-V1",
+                   "candidate_only": True, "complete_source": False,
+                   "records_validated": False, "all_existing_partial_files_preserved": True,
+                   "reason": "Normal candidate export did not complete", "files": files}
+          raw = (json.dumps(value, sort_keys=True, separators=(",", ":")) + "\n").encode()
+          packed = gzip.compress(raw, compresslevel=6, mtime=0)
+          (target / "raw_backup.json.gz").write_bytes(packed)
+          payload = base64.b64encode(packed).decode()
+          chunks = [payload[i:i+4096] for i in range(0, len(payload), 4096)]
+          print("SHARED91_FOUR_BOOK_RAW_BACKUP_BEGIN " + json.dumps({
+                "candidate_only": True, "complete_source": False, "records_validated": False,
+                "gzip": meta(packed), "json": meta(raw), "chunks": len(chunks),
+                "file_count": len(files)}, sort_keys=True), flush=True)
+          for chunk in chunks:
+              print(chunk, flush=True)
+          print("SHARED91_FOUR_BOOK_RAW_BACKUP_END", flush=True)
+          PY
+
+      - name: Upload complete candidate recovery and diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: shared91-four-books-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.TASK_FOUR }}/exports/actions-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn

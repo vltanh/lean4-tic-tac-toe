@@ -1,0 +1,131 @@
+{
+  "format": "SECOND30-REPLAY004-INVOCATION-DELTA-V1",
+  "draft_only": true,
+  "native_execution_performed": false,
+  "git_refs_changed": false,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "completed_source_commit": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "old_seal": {
+    "bytes": 1668930,
+    "sha256": "06e481f7016de672f7db5cd385566df863decb6604ea8178c042217549df8e58",
+    "git_blob": "a6ce8f602a82fa3f3af4a487908d106ea5e64ea3"
+  },
+  "expected_new_seal": {
+    "bytes": 1669006,
+    "sha256": "4a492105f39e5d5ec22bc521234760f91d97c494f4b2d86e15c0e041ede925d4"
+  },
+  "previous_helper_inputs": {
+    "../plan_draft002.json": {
+      "bytes": 638708,
+      "git_blob": "ffc61733c7e1cf95188ba8906e130c988293fa7a",
+      "sha256": "34af6694d629b48ff13787620b86a3815598cda515a0e16139f33ae3eb184dd5"
+    },
+    "gates.py": {
+      "bytes": 27473,
+      "git_blob": "e16074d21b5a78be2fb1bde836acef93822d0748",
+      "sha256": "991e5d9813308c9c8888ed0b334df25c3e74cb640f389e757b63d0c9dd82072f"
+    },
+    "make_public_release.py": {
+      "bytes": 5798,
+      "git_blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d",
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72"
+    },
+    "recover_canonical.py": {
+      "bytes": 33056,
+      "git_blob": "32fa4065c6af4b7b51df4a19e35d4cd767695bbe",
+      "sha256": "3267bc79c6e0e219f208f0e8a8fd0459b13dc0f57d28ea0d7846194ceea2d235"
+    }
+  },
+  "new_helpers": {
+    "recover_canonical.py": {
+      "blob": "0ede54e03a7e0f490f9c299c3d80ae2a761be64d",
+      "bytes": 33517,
+      "sha256": "9f0c3ecac2968e2811fef126ae6d238777d6aed72922291ba81aa3f43c65d23c",
+      "git_blob": "0ede54e03a7e0f490f9c299c3d80ae2a761be64d"
+    },
+    "gates.py": {
+      "blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6",
+      "bytes": 27776,
+      "sha256": "deb8251141701a730e773103928a8230bfdaf9c9db31abc5e481dd4e2fafe5e6",
+      "git_blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6"
+    },
+    "ci.py": {
+      "blob": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "bytes": 3148,
+      "sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3",
+      "git_blob": "3d18814625d69e17789f6ebc489eb84634e6d440"
+    },
+    "make_public_release.py": {
+      "blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d",
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72",
+      "git_blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d"
+    }
+  },
+  "exact_gate_delta": {
+    "id": "early33_controller",
+    "before": {
+      "mode": "file"
+    },
+    "after": {
+      "mode": "module",
+      "module": "recovered_second_1_30.winning_attack.early33_controller.verify"
+    },
+    "entry_file_unchanged": true,
+    "other_38_gates_unchanged": true
+  },
+  "documented_research_command": {
+    "path": "exploration/recovered_second_frontier001/b30/winning_attack/early33_controller/README.md",
+    "git_blob": "65d849a0a270a6134c7b6c55e10e3910688617b5",
+    "command": "python3 -B -m exploration.recovered_second_frontier001.b30.winning_attack.early33_controller.verify"
+  },
+  "additional_loaded_initializer": {
+    "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/__init__.py",
+    "bytes": 83,
+    "git_blob": "3369b0ae491d668ec773e2d3ec5efcf772c366ab",
+    "sha256": "ef6cdb94d2679e7e932ac36a23fec7ec6572b4e4b27e483796a5cf13eaad0eb9",
+    "already_in_proof_inputs": true
+  },
+  "loaded_repository_python_count_expected": 31,
+  "numeric_semantic_count_exceptions_added": false,
+  "research_semantic_comparison_unchanged": true,
+  "source_files_data_and_initializers_unchanged": true,
+  "sealed_top_level_fields_changed": [
+    "gates",
+    "helper_inputs"
+  ],
+  "make_public_release_byte_identical": true,
+  "prior_fresh_actions_run": 48951337010,
+  "continuation": {
+    "authenticated_bundle": {
+      "git_blob": "8e701b040227b55f2345654143a05df50c8f853c",
+      "bytes": 3824296,
+      "sha256": "05239eb0707dc9fd1f3b9f6279c62763a46bc3b5c35739b70a74c6c387e4bbdb"
+    },
+    "receipts_revalidated_and_adopted": 31,
+    "historical_research_receipts_adopted": false,
+    "all_39_replayed_in_this_run": false,
+    "pending_fresh_gates": [
+      "early33_controller",
+      "early91_controller",
+      "normal_prefix",
+      "collision_controller",
+      "early0_controller",
+      "second30",
+      "second94",
+      "inventory659"
+    ],
+    "completed_claim_requires_all_39_receipts": true,
+    "driver": {
+      "blob": "38581af5b48cb6371d2548ee09e66f129f17502e",
+      "bytes": 36487,
+      "sha256": "2d1feb8508e09eb192cb9e53faa572733b5176667cab6629b03ad28232df9180"
+    },
+    "workflow": {
+      "blob": "9c2403e32edc269479a94390692a1e12547d4d8c",
+      "bytes": 3024,
+      "sha256": "bf42df2dcc217b4030443c31c064fd94adcba85478f89833a1064ab457d51f74"
+    }
+  },
+  "workflow_trigger_scope": "Explicit workflow, driver and four helper files only; review/result commits do not retrigger."
+}

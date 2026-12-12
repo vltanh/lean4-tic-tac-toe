@@ -1,0 +1,98 @@
+{
+  "format": "SECOND30-REPLAY004-CONTINUATION-DELIVERY-V1",
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "completed_source_commit": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "authenticated_prior_bundle_commit": "7ccff0e68eaf1484e34ffa0e33b20d48ec52175a",
+  "prior_fresh_actions_run": 48951337010,
+  "prior_fresh_receipts_to_revalidate": 31,
+  "pending_fresh_gates": [
+    "early33_controller",
+    "early91_controller",
+    "normal_prefix",
+    "collision_controller",
+    "early0_controller",
+    "second30",
+    "second94",
+    "inventory659"
+  ],
+  "historical_research_receipts_adopted": false,
+  "all_39_replayed_in_one_run": false,
+  "expected_new_seal": {
+    "bytes": 1669006,
+    "sha256": "4a492105f39e5d5ec22bc521234760f91d97c494f4b2d86e15c0e041ede925d4"
+  },
+  "gate_invocations": {
+    "file": 38,
+    "module": 1,
+    "module_gate": "early33_controller"
+  },
+  "proof_sources_and_numeric_comparisons_unchanged": true,
+  "installation_files": {
+    "exploration/recovery_checkpoint/second30_canonical/replay004/recover_canonical.py": {
+      "git_blob": "0ede54e03a7e0f490f9c299c3d80ae2a761be64d",
+      "bytes": 33517,
+      "sha256": "9f0c3ecac2968e2811fef126ae6d238777d6aed72922291ba81aa3f43c65d23c",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/replay004/gates.py": {
+      "git_blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6",
+      "bytes": 27776,
+      "sha256": "deb8251141701a730e773103928a8230bfdaf9c9db31abc5e481dd4e2fafe5e6",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/replay004/ci.py": {
+      "git_blob": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "bytes": 3148,
+      "sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/replay004/make_public_release.py": {
+      "git_blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d",
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/ci_recovery002/driver.py": {
+      "git_blob": "38581af5b48cb6371d2548ee09e66f129f17502e",
+      "bytes": 36487,
+      "sha256": "2d1feb8508e09eb192cb9e53faa572733b5176667cab6629b03ad28232df9180",
+      "readback_exact": true
+    },
+    ".github/workflows/second30_canonical_continue.yml": {
+      "git_blob": "9c2403e32edc269479a94390692a1e12547d4d8c",
+      "bytes": 3024,
+      "sha256": "bf42df2dcc217b4030443c31c064fd94adcba85478f89833a1064ab457d51f74",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/replay004/delta.json": {
+      "git_blob": "ac5ead05e93593be497a5d97785285d4dde8fee6",
+      "bytes": 4962,
+      "sha256": "6704afe0069a950bf68a2749b38279ecb04b257dd40655f7f8c24740e24f04cb",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/ci_recovery002/README.md": {
+      "git_blob": "ec0e47ccc9cf7850981d8326648e630e64a89d2a",
+      "bytes": 3079,
+      "sha256": "02feae34c356f50cf71c680c4766f31998dd922fd38c61266c092ada016e8af7",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/ci_recovery002/reviews/continuation_readonly001.json": {
+      "git_blob": "437252648ad5eca3acf274f449e51f5b7ed1b824",
+      "bytes": 4107,
+      "sha256": "8ee0c9885aac71f68670aeee90045b8057deaf60f109ac740e49301766dda068",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/replay004/reviews/invocation_readonly001.json": {
+      "git_blob": "f401f116c77940ee8d7b2d2c4c70d8675bf3f5eb",
+      "bytes": 3321,
+      "sha256": "d2f8a0dc1ac60d563221c883632feae5999e29a66fe2aa0016142d4dde37e03e",
+      "readback_exact": true
+    }
+  },
+  "native_execution_performed": false,
+  "canonical_completion_claimed": false,
+  "public_files_installed": false,
+  "git_refs_changed": false,
+  "review_status": "Both independent reviews passed; root independently inspected the helpers and driver.",
+  "note": "Root alone commits and launches the continuation. Publication remains conditional on all 39 fresh canonical receipts and the exact final release."
+}

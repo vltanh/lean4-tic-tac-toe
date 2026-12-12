@@ -1,0 +1,68 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT046",
+  "parent": "7ccff0e68eaf1484e34ffa0e33b20d48ec52175a",
+  "public_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "public_proof_scope_changed": false,
+  "canonical_continuation": {
+    "delivery": "b6e000ee632a10cbc2cdf55445bfdb8660ec3c68",
+    "prior_fresh_run": 48951337010,
+    "prior_fresh_receipts_to_revalidate": 31,
+    "pending_gates": 8,
+    "invocations": {
+      "file": 38,
+      "module": 1,
+      "module_gate": "early33_controller"
+    },
+    "all_numeric_comparisons_strict": true,
+    "all_39_replayed_in_one_run": false,
+    "complete_canonical_replay": false,
+    "source_proof_bytes_changed": false
+  },
+  "shared91_forced_repair": {
+    "delivery": "7852237e846c465fffce06bf8282ae79515524f7",
+    "parents": 64,
+    "preserved_complete_candidate_parents": 11,
+    "missing_bindings": 636,
+    "candidate_only": true,
+    "complete_source": false,
+    "passes": 2,
+    "lost_later_payload_recovered": false
+  },
+  "main60": {
+    "run_id": 48954683083,
+    "job_id": 150569783632,
+    "conclusion": "success",
+    "baseline_candidates": 6286837,
+    "covered_candidates": 6672833,
+    "required_candidates": 7160234,
+    "remaining": {
+      "quiet": 483123,
+      "four": 4240,
+      "fork": 38,
+      "total": 487401
+    },
+    "retained_originals": 15137,
+    "new_originals": 3413,
+    "new_attempt_records": 3828,
+    "candidate_only": true,
+    "complete_source": false,
+    "exact_recovered_inputs": [
+      "main60_new_positive002.jsonl",
+      "main60_new_attempts002.jsonl",
+      "main60_remote_preflight002.json",
+      "main60_remote_latest_report002.json"
+    ],
+    "details": "main60_observation002.json"
+  },
+  "quiet33": {
+    "run_id": 48956353346,
+    "jobs": 4,
+    "status_observed": "in_progress",
+    "candidate_only": true
+  },
+  "closure": {
+    "whole_first_move_class_complete": false,
+    "empty_board_solved": false,
+    "new_concrete_lean_instance": false
+  }
+}

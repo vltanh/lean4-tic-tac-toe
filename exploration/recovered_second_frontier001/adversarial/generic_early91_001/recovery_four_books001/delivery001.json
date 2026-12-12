@@ -1,0 +1,72 @@
+{
+  "format": "SHARED91-FOUR-BOOK-RECOVERY-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "candidate_only": true,
+  "complete_source": false,
+  "historical_later_55_of_64_payload_recovered": false,
+  "readback_verified": true,
+  "review": {
+    "result": "PASS_READONLY",
+    "blob": "3668c9a3ff14602fba6c4b2c89a27c51c85fcb08",
+    "sha256": "7aab745d8aca0b2d3b83bbb7bfe29fad1e4f2a279c44ba83419b949b1ee548e0"
+  },
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/driver.py",
+      "blob": "28b190a46f6b970c3567a75b70badbbff8fd4021",
+      "bytes": 35196,
+      "sha256": "e0c6954148266075b6b52515001f4820098ac1d736bf02c17b23c50455ffd4e0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/baseline.json",
+      "blob": "0db6e0cec9939acb0c3b61f2648e215aa4df357c",
+      "bytes": 6957,
+      "sha256": "8747f2323d9350428058d8ab35d47f6f15761cca8caccbf03a70c2e23606048c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/README.md",
+      "blob": "ca99d093cfc04fdd01980cec3900275812ab04a8",
+      "bytes": 4407,
+      "sha256": "2f63bf3b41bf8e16e36898d1c04ecf4e05681ef7be07c9392d17df2a061c269c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/proposal_manifest.json",
+      "blob": "4cbd5a54bb4ab27c32f39c7b677fe742d46c4fcc",
+      "bytes": 1205,
+      "sha256": "81977c3f18c36fbf506f2192c07cf52c857e18d4c5ce8def24817c74534cca37"
+    },
+    {
+      "path": ".github/workflows/shared91_four_books_recovery.yml",
+      "blob": "e5cb6918bbe6cc9b1aab65c3b32fb3db365b0c2d",
+      "bytes": 11365,
+      "sha256": "c11e27ec16c437e34b8ae98ab5882c24b6191deda592b41f784e1ab3a44784d3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/reviews/winning_readonly001.json",
+      "blob": "3668c9a3ff14602fba6c4b2c89a27c51c85fcb08",
+      "bytes": 4368,
+      "sha256": "7aab745d8aca0b2d3b83bbb7bfe29fad1e4f2a279c44ba83419b949b1ee548e0"
+    }
+  ],
+  "baseline_scope": {
+    "parents": 64,
+    "complete_candidate_parents": 11,
+    "actual_X8_bindings": 7104,
+    "supplied_candidate_bindings": 6468,
+    "unknown_bindings": 636
+  },
+  "execution": {
+    "offline_native_execution_performed": false,
+    "required_fresh_actions_preflight": true,
+    "passes": 2,
+    "second_pass_optional": true,
+    "seconds_per_pass": 170,
+    "maximum_queries_per_pass": 512,
+    "root_refs_only": true
+  },
+  "limitations": [
+    "Imported baseline policies remain candidates until the complete main24 cold source gate.",
+    "Only newly admitted or resumed actual H8 certificates are publicly checked by this bounded repair.",
+    "UNKNOWN is retained for every unsolved child; the lost later repair payload is not recovered."
+  ]
+}

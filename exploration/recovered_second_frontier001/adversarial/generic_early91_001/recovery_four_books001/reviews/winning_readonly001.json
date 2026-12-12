@@ -1,0 +1,71 @@
+{
+  "format": "SHARED91-FOUR-BOOK-REPAIR-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Static candidate repair, authority, workflow and lossless finite-payload export. No native/Python execution, source replay or completed-source claim.",
+  "inputs": {
+    "driver": {
+      "git_blob": "28b190a46f6b970c3567a75b70badbbff8fd4021",
+      "bytes": 35196,
+      "sha256": "e0c6954148266075b6b52515001f4820098ac1d736bf02c17b23c50455ffd4e0"
+    },
+    "baseline": {
+      "git_blob": "0db6e0cec9939acb0c3b61f2648e215aa4df357c",
+      "bytes": 6957,
+      "sha256": "8747f2323d9350428058d8ab35d47f6f15761cca8caccbf03a70c2e23606048c"
+    },
+    "readme_final": {
+      "git_blob": "ca99d093cfc04fdd01980cec3900275812ab04a8",
+      "bytes": 4407,
+      "sha256": "2f63bf3b41bf8e16e36898d1c04ecf4e05681ef7be07c9392d17df2a061c269c"
+    },
+    "manifest_final": {
+      "git_blob": "4cbd5a54bb4ab27c32f39c7b677fe742d46c4fcc",
+      "bytes": 1205,
+      "sha256": "81977c3f18c36fbf506f2192c07cf52c857e18d4c5ce8def24817c74534cca37"
+    },
+    "workflow": {
+      "git_blob": "e5cb6918bbe6cc9b1aab65c3b32fb3db365b0c2d",
+      "bytes": 11365,
+      "sha256": "c11e27ec16c437e34b8ae98ab5882c24b6191deda592b41f784e1ab3a44784d3"
+    }
+  },
+  "additional_primary_code": {
+    "source": {
+      "git_blob": "5f41519972d1bd9c4e099706e45eabf3482a5ee4",
+      "bytes": 12525,
+      "sha256": "0681b7d86e57cab994d54202c675dd83a20358eba0b8ca9059b358688f3f3ff6"
+    },
+    "domains": {
+      "git_blob": "3f3067bfcad08686bf5db4612a02cbbce6093b43",
+      "bytes": 7505,
+      "sha256": "fbbe86a30fac54684b8659e1f60de6234a4b6a0d5ee38502644abfc1566561ec"
+    }
+  },
+  "checks": [
+    "Exact final proposal pins the unchanged driver/baseline and clarified README; the workflow authenticates those bytes before execution.",
+    "Checkpoint041 archive/helper and proof/public inputs are independently hash-bound. The lost later55-parent payload is explicitly not recovered.",
+    "Each selected forced parent is rebound to exact main24 colex, unique actual O7 and its111 legal X8 selectors. Keys/unknown lists form the exact finite partition.",
+    "Missing leaves deduplicate by full sorted X8 and before-O7 sets; each repeated key additionally asserts actual set equality before grouping occurrence bindings.",
+    "Old flat allocations are geometry-only hints; source.check_node checks structure/exhaustion only. No old local minimax or completed receipt supplies new-domain acceptance.",
+    "Every new and resumed actual H8 certificate checks exact legality, current holes, no X win and the independent public checker before journal/install. New journal append is fsynced under the SIGALRM-protected section.",
+    "Existing nested finite children are preserved without flattening; complete baseline roots are compared unchanged. Only missing bindings receive a newly checked flat leaf.",
+    "Restart reads the immutable baseline and actual-positive journal, never saved selectors. Interrupted replay cannot promote its unvisited suffix: the final snapshot contains only installed/freshly replayed additions, and the journal remains available for the next process.",
+    "Bounded misses stay UNKNOWN. Complete candidate roots are exported only after structural exhaustion, while every output retains complete_source:false and requires the independent whole-source cold gate.",
+    "The one-job workflow runs mandatory prepare/preflight before search, then two sequential stopped passes with distinct seed/axis/growth settings. GNU timeout process groups and writer locks separate search from export; failed phases are not converted to successful proofs.",
+    "Normal export contains complete partial trees, nested payloads, journals and saved incomplete suffixes, with deterministic gzip/tar hashes. The independent fallback takes the writer lock and labels all raw bytes unvalidated.",
+    "Pinned Actions, contents:read, cancel-in-progress:false and four exact trigger paths avoid ref writes and result-only relaunches."
+  ],
+  "baseline_expectation_not_replayed": {
+    "parents": 64,
+    "legal_bindings": 7104,
+    "supplied_bindings": 6468,
+    "unknown_bindings": 636,
+    "complete_candidate_parents": 11
+  },
+  "execution_pending": [
+    "Python/native and actual-admission preflight",
+    "Bounded Actions repair",
+    "Independent full source replay"
+  ],
+  "findings": []
+}

@@ -1,0 +1,35 @@
+{
+  "format": "SHARED91-FOUR-BOOK-RECOVERY-PROPOSAL-V1",
+  "directory": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001",
+  "candidate_only": true,
+  "complete_source": false,
+  "historical_later_55_of_64_payload_recovered": false,
+  "offline_native_execution_performed": false,
+  "required_before_search": [
+    "Exact authenticated archive restore",
+    "Python syntax preflight",
+    "Selected actual-root structural exhaustion",
+    "Fresh actual public acceptance smoke",
+    "All input pins and runtime restoration"
+  ],
+  "files": [
+    {
+      "path": "driver.py",
+      "blob": "28b190a46f6b970c3567a75b70badbbff8fd4021",
+      "bytes": 35196,
+      "sha256": "e0c6954148266075b6b52515001f4820098ac1d736bf02c17b23c50455ffd4e0"
+    },
+    {
+      "path": "baseline.json",
+      "blob": "0db6e0cec9939acb0c3b61f2648e215aa4df357c",
+      "bytes": 6957,
+      "sha256": "8747f2323d9350428058d8ab35d47f6f15761cca8caccbf03a70c2e23606048c"
+    },
+    {
+      "path": "README.md",
+      "blob": "ca99d093cfc04fdd01980cec3900275812ab04a8",
+      "bytes": 4407,
+      "sha256": "2f63bf3b41bf8e16e36898d1c04ecf4e05681ef7be07c9392d17df2a061c269c"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "format": "SECOND30-REPLAY004-CONTINUATION-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Static authority, prior fresh receipt adoption, strict semantic comparison, pending-gate execution, bounded failure cleanup and lossless exports. No native execution, gate replay, publication or repository ref mutation.",
+  "inputs": {
+    "driver": {
+      "git_blob": "38581af5b48cb6371d2548ee09e66f129f17502e",
+      "bytes": 36487,
+      "sha256": "2d1feb8508e09eb192cb9e53faa572733b5176667cab6629b03ad28232df9180"
+    },
+    "workflow": {
+      "git_blob": "9c2403e32edc269479a94390692a1e12547d4d8c",
+      "bytes": 3024,
+      "sha256": "bf42df2dcc217b4030443c31c064fd94adcba85478f89833a1064ab457d51f74"
+    },
+    "helper": {
+      "git_blob": "0ede54e03a7e0f490f9c299c3d80ae2a761be64d",
+      "bytes": 33517,
+      "sha256": "9f0c3ecac2968e2811fef126ae6d238777d6aed72922291ba81aa3f43c65d23c"
+    },
+    "gates": {
+      "git_blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6",
+      "bytes": 27776,
+      "sha256": "deb8251141701a730e773103928a8230bfdaf9c9db31abc5e481dd4e2fafe5e6"
+    },
+    "release": {
+      "git_blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d",
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72"
+    },
+    "delta": {
+      "git_blob": "ac5ead05e93593be497a5d97785285d4dde8fee6",
+      "bytes": 4962,
+      "sha256": "6704afe0069a950bf68a2749b38279ecb04b257dd40655f7f8c24740e24f04cb"
+    }
+  },
+  "findings": [],
+  "checked_boundaries": [
+    "Immutable045 commit and exact gzip/raw hashes authenticate the prior Actions bundle. Its old seal, public/source commits, summary, state, selected manifest and every file hash must agree.",
+    "Exactly31 prior passed receipts are eligible; the failed early33 receipt and all eight pending receipts are absent. Copied source bytes are independently regenerated and compared to the same canonical pins.",
+    "The new seal differs only in helper inputs and the documented early33 file-to-module invocation. The other38 gates and all source/data/initializer bytes remain unchanged.",
+    "All gate locks and the state lock are held while prior receipts are installed and validated. Dependencies are adopted in gate order; each exact receipt is checked twice against current inputs and research semantic fields before state commit. On an adoption exception, newly installed receipts are removed.",
+    "validate_receipt requires the completion field, nonempty public proof_inputs, exact current file pins, the exact task proof closure and unchanged semantic fields except explicit loaded-module path relocation. Numeric loaded-module counts remain strict.",
+    "Eight pending gates execute sequentially with their dependencies validated by the frozen helper. Final completion requires all39 passed records, no failed gates, exact final emit and release checks. The driver reports31 revalidated prior receipts separately from new gates.",
+    "Each bounded subprocess has a logged timeout, process-tree cleanup on caught failures, an export reserve and immediate failure-tail recording. The workflow authenticates driver bytes, uses pinned actions/read-only token, isolates outputs and triggers only on six exact code/workflow paths.",
+    "Partial export includes exact state-recorded receipts, current canonical data, prior/new seals, adoption evidence, helper authority and diagnostic tails. Missing/changed files or any gate failure prevent complete_canonical_replay. Full public premises remain in the artifact."
+  ],
+  "operational_limits": [
+    "Fresh execution must validate the expected sealed hash and all pinned inputs before any receipt adoption.",
+    "This review does not assert that the remaining eight gates have passed.",
+    "Hard runner loss or unconditional external SIGKILL cannot guarantee that a final export runs; internal bounded failures use the reviewed cleanup/export path."
+  ],
+  "proof_claims": {
+    "source_completion_claimed": false,
+    "all39_replayed_here": false,
+    "changed_numeric_comparisons": false,
+    "new_Lean_instance": false
+  }
+}

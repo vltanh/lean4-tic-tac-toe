@@ -1,0 +1,219 @@
+{
+  "format": "MAIN60-REMOTE-CANDIDATE-OBSERVATION-V1",
+  "run_id": 48954683083,
+  "job_id": 150569783632,
+  "head": "258e2944b6c144a9041b21cd7e825f80555af3c4",
+  "conclusion": "success",
+  "candidate_only": true,
+  "complete_source": false,
+  "required": 7160234,
+  "baseline_candidates": 6286837,
+  "final_candidates": 6672833,
+  "remaining_required": 487401,
+  "rounds": [
+    {
+      "phase": "candidate_round",
+      "round": 1,
+      "elapsed": 178.73960891000002,
+      "covered": 6405090,
+      "retained_originals": 12404,
+      "queries": 737,
+      "remaining_by_flag": {
+        "0": 750542,
+        "1": 11,
+        "2": 4559,
+        "3": 43
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 2,
+      "elapsed": 353.391555969,
+      "covered": 6489465,
+      "retained_originals": 13029,
+      "queries": 687,
+      "remaining_by_flag": {
+        "0": 666228,
+        "1": 11,
+        "2": 4499,
+        "3": 42
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 3,
+      "elapsed": 528.2356278300001,
+      "covered": 6547810,
+      "retained_originals": 13557,
+      "queries": 593,
+      "remaining_by_flag": {
+        "0": 607954,
+        "1": 11,
+        "2": 4428,
+        "3": 42
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 4,
+      "elapsed": 703.1385911489999,
+      "covered": 6593903,
+      "retained_originals": 14086,
+      "queries": 605,
+      "remaining_by_flag": {
+        "0": 561963,
+        "1": 11,
+        "2": 4328,
+        "3": 40
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 5,
+      "elapsed": 877.9628833310001,
+      "covered": 6634940,
+      "retained_originals": 14584,
+      "queries": 573,
+      "remaining_by_flag": {
+        "0": 520978,
+        "1": 11,
+        "2": 4278,
+        "3": 38
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 6,
+      "elapsed": 1053.033280408,
+      "covered": 6672833,
+      "retained_originals": 15137,
+      "queries": 633,
+      "remaining_by_flag": {
+        "0": 483123,
+        "1": 11,
+        "2": 4240,
+        "3": 38
+      }
+    }
+  ],
+  "recovered": {
+    "positive": {
+      "path": "exploration/recovery_checkpoint/progress046/main60_new_positive002.jsonl",
+      "bytes": 1091209,
+      "sha256": "1cb8bd49f5e0799e6a690a11539476dfaf002b9c2cd7f0789a60c641c090e0db",
+      "records": 3413,
+      "git_blob": "05c9c59c28be9c0028b9aef6669e454b2760c48c"
+    },
+    "attempts": {
+      "path": "exploration/recovery_checkpoint/progress046/main60_new_attempts002.jsonl",
+      "bytes": 1607686,
+      "sha256": "0fadeff2002ec86a08a54b9a39163a308ae5467d3813f844cadca942024210a6",
+      "records": 3828,
+      "git_blob": "f9a3e63bae79ad7f1b9410b62252267bd62e4c4d"
+    },
+    "preflight": {
+      "path": "exploration/recovery_checkpoint/progress046/main60_remote_preflight002.json",
+      "bytes": 8087,
+      "sha256": "71908f4fe540b7fb1b38b422b53a34716cdd9946d95fa7222bb67ab64043b524",
+      "git_blob": "479b8a6c55ad27fcc6e2934b76c0e9344939598d"
+    },
+    "latest_report": {
+      "path": "exploration/recovery_checkpoint/progress046/main60_remote_latest_report002.json",
+      "bytes": 754,
+      "sha256": "55f867d94613cd7d9df93262930b460446d4ce22b84598448313fd38f34205e2",
+      "git_blob": "ca0ff50daa112d30b862a810d782a5b7dce84e7d"
+    }
+  },
+  "export_manifest": {
+    "archive": {
+      "bytes": 10840807,
+      "sha256": "365cd769b36eb2c611382e1780096bf31fe1e7297fad1be5bcf1e7d708b74bfc"
+    },
+    "attempt_suffix": {
+      "baseline_attempt_records": 5026,
+      "candidate_only": true,
+      "complete_source": false,
+      "compressed": {
+        "bytes": 168962,
+        "sha256": "255719788ebad5c4a12e5969997d04227a8d64f5ceb65a65f98c949e9702f897"
+      },
+      "format": "MAIN60-ACTIONS-CANDIDATE-ATTEMPT-SUFFIX-V1",
+      "new_attempt_records": 3828,
+      "partial_final_bytes": 0,
+      "uncompressed_bytes": 1607686,
+      "uncompressed_sha256": "0fadeff2002ec86a08a54b9a39163a308ae5467d3813f844cadca942024210a6"
+    },
+    "baseline_checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+    "baseline_positive_records": 11724,
+    "candidate_only": true,
+    "complete_source": false,
+    "files": {
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/copied_inputs.json": {
+        "bytes": 6102,
+        "sha256": "11baaf5d2c8ad0ce8a04099471904410c0f821c9be13f591e240605035a0657e"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/baseline_inputs.json": {
+        "bytes": 7345,
+        "sha256": "b9b9747609090719b4f6622b8ef5bda74057fcd7f57e113e4dac27ed12888b77"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/driver.py": {
+        "bytes": 14626,
+        "sha256": "8f53b1c56e59808f95053a76d5ecc8bd2e9b3368f1e512fd1aa1f69a4816ba0a"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/fresh_geometry.json": {
+        "bytes": 4295,
+        "sha256": "948d3bd2b09c5575dc0014adb3e3a90f6a77983990b2baf43c94053b7e004696"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/attempts.jsonl": {
+        "bytes": 3714492,
+        "sha256": "8e442f354afaaae74bfb2f21c101cbcdb53f1dbf576695b11fac71dfe535dda6"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/inputs.json": {
+        "bytes": 5360,
+        "sha256": "4fa0a2ef16e80491a46a3a24001f24880f7444541480ca047a68b1687dca277c"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/latest.json": {
+        "bytes": 232,
+        "sha256": "1e2210a7453bda01ce9e6fef020ebddd5677b87482aed4c19a0df2a105b4e060"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/positive.jsonl": {
+        "bytes": 4854541,
+        "sha256": "4f82405a7880f02db0e3112ed1972fdfef2e682ff5442989f5cf7f7a08440473"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/snapshots/pass012/classification.bin": {
+        "bytes": 7160245,
+        "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/snapshots/pass012/manifest.json": {
+        "bytes": 496,
+        "sha256": "ac47b3cd64fd919b856f7e23ed38d2c7aefc66965b2463d66b15a847d65217bc"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/snapshots/pass012/report.json": {
+        "bytes": 754,
+        "sha256": "55f867d94613cd7d9df93262930b460446d4ce22b84598448313fd38f34205e2"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/snapshots/pass012/table.coverage": {
+        "bytes": 28640980,
+        "sha256": "afc09cdaaa8f054f0816c153f801a1a6cc30cd20730cf33f93a3bd2f011b074d"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/output/snapshots/pass012/table.json": {
+        "bytes": 1091912,
+        "sha256": "ff694fb206f05fddbf6164fae8a0e5ddc8abf5a0e987b8d7f942e400f51e34e6"
+      },
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate002/preflight.json": {
+        "bytes": 8087,
+        "sha256": "71908f4fe540b7fb1b38b422b53a34716cdd9946d95fa7222bb67ab64043b524"
+      }
+    },
+    "format": "MAIN60-ACTIONS-CANDIDATE-EXPORT-V1",
+    "new_original_records": 3413,
+    "new_originals": {
+      "bytes": 130607,
+      "sha256": "2fc6dabf590c8e9e0376c2821a336faff063403f12262944bbbb01a594e5823c"
+    },
+    "partial_final_record_bytes": 0,
+    "phase": "export",
+    "uncompressed_bytes": 1091209,
+    "uncompressed_sha256": "1cb8bd49f5e0799e6a690a11539476dfaf002b9c2cd7f0789a60c641c090e0db"
+  }
+}
