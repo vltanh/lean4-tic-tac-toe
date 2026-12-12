@@ -1,0 +1,27 @@
+{
+  "checkpoint": 113,
+  "parent": "2179cac58914c946143963805084cd7c0fab5c2b",
+  "whole_game_solved": false,
+  "whole_main60_complete": false,
+  "changes": [
+    "Install a read-only24-job observer to deduplicate remaining H8 board/alias search hints.",
+    "Preserve current PR3 progress body; no public branch changes."
+  ],
+  "launch_workflow": ".github/workflows/main60_fanout_observer001.yml",
+  "observation_does_not_adopt_certificates_or_coverage": true,
+  "source_run": 49033182951,
+  "source_head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+  "expected_source_batches": 24,
+  "expected_source_parent_count": 2963,
+  "all_original_aliases": 328893,
+  "observer_reviews": "Independent schema and root outer PASS;21 mandatory offline cases run in Actions.",
+  "accepted_direct_pool_covered": 7153168,
+  "accepted_literal_quiet_subset": 4,
+  "repair112": {
+    "run": 49039145810,
+    "status": "Producer SUCCESS; strict recovery pending"
+  },
+  "fanout_group0_to7": "Full producer recoveries available. Root matched all8 original job logs and reran full frozen consumer for batch0. Further subset accounting and durable installation continue separately.",
+  "public_pr_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "public_proof_inputs_unchanged": true
+}

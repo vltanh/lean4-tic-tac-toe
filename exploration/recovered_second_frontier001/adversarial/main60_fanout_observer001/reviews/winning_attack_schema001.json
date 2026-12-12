@@ -1,0 +1,76 @@
+{
+  "format": "MAIN60-FANOUT-OBSERVER-SCHEMA-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "reviewed": {
+    "observer": {
+      "git_blob": "e7724dbdfa29a9652e4b21eb1216b622018c6861",
+      "bytes": 26562,
+      "sha256": "b957d456c23b1872074fa6e58fe8c198e4216294d6584bd68148dcb5590ae078"
+    },
+    "protocol": {
+      "git_blob": "ecfbc3fe5c3e3870175ae8e84aaef1db3ee593c0",
+      "bytes": 8900,
+      "sha256": "77c2befc10c13c3dd3f7baf2e9ba1f685a227fb2cb65882a8f1c1101436cc183"
+    },
+    "selftest": {
+      "git_blob": "6a7b7ef041474c3e8e80eb4f512cca8cbbca541d",
+      "bytes": 5571,
+      "sha256": "3acde063984e5a7126a0338bf9cd9eebd2f040a3ae08c2b797aaa8da106fbceb"
+    },
+    "authority": {
+      "git_blob": "1c0fc199d37d4f20487c737f3a3a5eda038aa5ab",
+      "bytes": 5132,
+      "sha256": "c58fd60d47c7793b150948fab212d21e18c3648bbb672157908b496705cd28c1"
+    }
+  },
+  "producer": {
+    "authority": {
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969",
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef"
+    },
+    "plan": {
+      "git_blob": "a4c7d0b76ecc12b20ce3341a3c3b8f09dbc9e9dd",
+      "bytes": 826805,
+      "sha256": "7f3665b5954e6da7c3d0727eb9c1583c0d0dacea60f5d4f21190633193f554b8"
+    },
+    "reference_decoder": {
+      "git_blob": "4876be4a1717ab5b35ac1736cee19209682fe4b5",
+      "bytes": 4658,
+      "sha256": "a1162adde7ef231c8b43f966ae41d53c4541c29559e517e1d4f735a9bf360ae8"
+    },
+    "reference_protocol": {
+      "git_blob": "6b07b64e235dca3ec43712f0e61a30dc737e4f5f",
+      "bytes": 5055,
+      "sha256": "2d9c25b4432f1275a5ea47fb152cbb6845e4694d192a7ef6efa04a3f2b9cc447"
+    },
+    "actual_reference_evidence": {
+      "git_blob": "47505d0189165e23ca7b0dfdeef038681d25bdd7",
+      "bytes": 2741,
+      "sha256": "39ffdd990153ea0e9f68e31d730d70ac3d3af9360c2425ea21379eb4c3768798"
+    }
+  },
+  "scope": "Read-only producer-schema, board partition, exact alias enumeration and explicit partial/hints boundary. Root separately reviews HTTP transport/workflow.",
+  "findings": [],
+  "checks": [
+    "Read all observer.py, protocol.py and selftest.py. Compared every consumed producer key with the frozen fanout exporter/materializer schema and authenticated actual batch0 report, lease and target metadata.",
+    "The source authority and complete 2,963-parent plan are fixed. Parent boards, colex ranks, forced O7 replies, all 24 contiguous slices and the last 19-parent slice are checked independently of candidate selectors.",
+    "Every source envelope binds exact run/head/attempt/batch/output, all 219 fixed inputs and every exported member byte count/SHA. Numbered chunks, canonical base64, strict single-member gzip/CRC, identical complete retries and the sole BOM-before-timestamp normalization match the reviewed producer protocol.",
+    "The observer only parses candidate/targets/missing/report/lease after hashing every member, including the journal. It does not replay or adopt any journal admission, policy validity or cold receipt.",
+    "For each selected parent, the old flat payloads and unknown list exactly partition all 111 legal X8 moves. Same-board aliases within a batch must have the same missing status. Missing boards must be quiet and agree with the producer's complete/partial counts and explicit empty H9 domain.",
+    "The complete immutable plan is re-enumerated for every observed residual board. Missing, reported-present and unobserved-batch aliases are disjoint and exhaustive within that 2,963-parent domain. Independently traversed all 328,893 plan bindings and recorded batch0's exact physical aliases as a concrete reference.",
+    "A source-batch status is installed only after transport/member/schema completion. Missing or failed batches remain explicitly unobserved; no absence in an unobserved batch is interpreted as a completed policy.",
+    "Reported-present aliases remain hints requiring a later fresh actual/cold gate. No count in this helper represents newly verified source coverage or a whole-main60 result.",
+    "The bounded offline selftest cases were inspected; this review does not claim Python execution or reproduce its HTTP mock tests."
+  ],
+  "execution": {
+    "small_pure_V8_alias_census": true,
+    "python": false,
+    "native": false,
+    "certificate_replay": false,
+    "large_source_log_replay": false,
+    "peer_edits": false
+  },
+  "note": "Actual original logs/gzip and full structural recoveries remain separate durable evidence; this helper accelerates residual discovery only."
+}
