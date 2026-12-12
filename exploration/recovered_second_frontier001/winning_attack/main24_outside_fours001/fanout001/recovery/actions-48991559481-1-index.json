@@ -1,0 +1,343 @@
+{
+  "format": "MAIN24-FANOUT-BATCHES07-22-RECOVERY-INDEX-V1",
+  "source_run": 48991559481,
+  "source_head": "0dafe7a2944d64965cf4f9e714ec5324f9a4fd6c",
+  "attempt": 1,
+  "final_run_conclusion": "success",
+  "delegated_batches": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "other_batches": "Root independently recovered pilot0 and fanout1-6; their bytes are outside this delivery.",
+  "totals": {
+    "selected_roots": 1949,
+    "cold_roots": 1179,
+    "cold_callbacks": 131414,
+    "cold_terminal_occurrences": 131409,
+    "partial_roots": 770,
+    "unknown_H8_bindings": 2056
+  },
+  "selected_roots_disjoint": true,
+  "completed_roots_disjoint": true,
+  "selected_indices_sha256": "314570fca5e28f7e5a8f47f3a1136cb8f6e7635d0839ab953b43163e4eb5e211",
+  "complete_indices_sha256": "f033a91a6ef74cbc820311923c1ff562c2d78b4b2680fca7bc218962a6842733",
+  "original_outputs": 176,
+  "exact_compressed_bundles": 16,
+  "recovery_records": 16,
+  "supplemental_check_files": 1,
+  "unique_delivery_paths": 209,
+  "logical_delivery_bytes": 183245923,
+  "groups": [
+    {
+      "batches": [
+        7,
+        8
+      ],
+      "git_blob": "a1e3b926ebce610639173473269a6f4ea32b76e3",
+      "bytes": 9333,
+      "sha256": "0d43e2370ec49ea640a13e67dd00f7ce8e0bd37e5b1ca3bbef12db6657b358de"
+    },
+    {
+      "batches": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "git_blob": "6b30b7dc46bc6a1b5aaed806d9c4209f15b17494",
+      "bytes": 17437,
+      "sha256": "8cbd178c893592500790310efb620f7b4d87c89427b9510c34644a7ec1cf8d04"
+    },
+    {
+      "batches": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "git_blob": "707bc2062ee917d9fd280e719d29bb7469272d27",
+      "bytes": 17451,
+      "sha256": "ae012686897391006bc3c753695b2567879af9f14d7f9e8f2dd3c53a709b3ec1"
+    },
+    {
+      "batches": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "git_blob": "67c0303fa09ef5d7361c9bc482275cecaeb7844e",
+      "bytes": 17451,
+      "sha256": "e9f508c36f6441f3cfe9717d63510b5220c8d48ea76fdb3536928fc7ebeb7be1"
+    },
+    {
+      "batches": [
+        21,
+        22
+      ],
+      "git_blob": "f835867ed8f541968662165672dae2d12b0fc28c",
+      "bytes": 9051,
+      "sha256": "91afb7faea4907acf910fb33f30e4ed4a744059abde18b3a582a7d96c78c3b98"
+    }
+  ],
+  "batches": [
+    {
+      "batch": 7,
+      "job": 150687075396,
+      "selected": 122,
+      "cold_roots": 73,
+      "cold_callbacks": 8103,
+      "cold_terminals": 8103,
+      "unknown_H8_bindings": 126,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "406e7ca827696fb083e0b04bd64a239ee072d11c",
+        "bytes": 11370,
+        "sha256": "9b2fb73bba1ad62605fa2b317adf88195ef39e513256c655707fb9d132d61602"
+      }
+    },
+    {
+      "batch": 8,
+      "job": 150687075634,
+      "selected": 122,
+      "cold_roots": 65,
+      "cold_callbacks": 7215,
+      "cold_terminals": 7215,
+      "unknown_H8_bindings": 167,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "d3d1947f5ab95bd93efbfc776c5eaf4356e3755a",
+        "bytes": 11209,
+        "sha256": "4fd82b1382cbe3232e9376cedb126a23832b85bc0c59a2e5f0f498ed989b6bd5"
+      }
+    },
+    {
+      "batch": 9,
+      "job": 150687075789,
+      "selected": 122,
+      "cold_roots": 67,
+      "cold_callbacks": 7437,
+      "cold_terminals": 7437,
+      "unknown_H8_bindings": 142,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "0c6b7e4acf3b8e0740e9625eafcee51ca4cedabd",
+        "bytes": 11233,
+        "sha256": "a631f654a4a477f4d73307e451aa455d47d0bff5e594d2efe2bb0ac326e7f413"
+      }
+    },
+    {
+      "batch": 10,
+      "job": 150687075886,
+      "selected": 122,
+      "cold_roots": 76,
+      "cold_callbacks": 8436,
+      "cold_terminals": 8436,
+      "unknown_H8_bindings": 129,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "7a5ff30d90918c18acc4ca2b25f7cbe10a0334a3",
+        "bytes": 11370,
+        "sha256": "c5361ce1c5120d52d04366e196aadaadaa0f5644109937cfa53190cb7991ba58"
+      }
+    },
+    {
+      "batch": 11,
+      "job": 150687075692,
+      "selected": 122,
+      "cold_roots": 78,
+      "cold_callbacks": 8658,
+      "cold_terminals": 8658,
+      "unknown_H8_bindings": 120,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "d942cd3102ca4e120899ae263424d7911da6a5e0",
+        "bytes": 11401,
+        "sha256": "98e031e6fb635d4f2146e619249c8feb0134feed33ae433c0b61dd82bac62e74"
+      }
+    },
+    {
+      "batch": 12,
+      "job": 150687075618,
+      "selected": 122,
+      "cold_roots": 73,
+      "cold_callbacks": 8103,
+      "cold_terminals": 8103,
+      "unknown_H8_bindings": 135,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "b9da7df4f080b504327b59b00ec4a23cd6585b3f",
+        "bytes": 11326,
+        "sha256": "98b12064fd1e26ef42581bb31fe813457ead94b1801861e494d5f1d97c2c999f"
+      }
+    },
+    {
+      "batch": 13,
+      "job": 150687075778,
+      "selected": 122,
+      "cold_roots": 81,
+      "cold_callbacks": 9209,
+      "cold_terminals": 9207,
+      "unknown_H8_bindings": 118,
+      "max_remaining": 2,
+      "recovery_record": {
+        "git_blob": "1d38c197e9fb5ab3544f2cab3f7f0d848922fde9",
+        "bytes": 11442,
+        "sha256": "a8d7c6001810df2bc79ef1519ac3a2dece3bf93ec5c40129d00f55cd5af4fb7a"
+      }
+    },
+    {
+      "batch": 14,
+      "job": 150687075645,
+      "selected": 122,
+      "cold_roots": 79,
+      "cold_callbacks": 8769,
+      "cold_terminals": 8769,
+      "unknown_H8_bindings": 118,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "f44241e99ecb93270f0c97075a30cc2e1e2c4695",
+        "bytes": 11415,
+        "sha256": "ce97d6fa9850f354f7ce3850eab39b9cc1ac8e238b54e89a6b1a3af4c1b9dce8"
+      }
+    },
+    {
+      "batch": 15,
+      "job": 150687077000,
+      "selected": 122,
+      "cold_roots": 79,
+      "cold_callbacks": 8769,
+      "cold_terminals": 8769,
+      "unknown_H8_bindings": 108,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "fe10d4cda7bb382552a685dadfc4dbcffc8e0b6e",
+        "bytes": 11414,
+        "sha256": "8d35689babeb9e3f6f201873edc05a8225c2f6e6ed07e1c0a85a60698050d3e8"
+      }
+    },
+    {
+      "batch": 16,
+      "job": 150687076954,
+      "selected": 122,
+      "cold_roots": 78,
+      "cold_callbacks": 8767,
+      "cold_terminals": 8766,
+      "unknown_H8_bindings": 132,
+      "max_remaining": 2,
+      "recovery_record": {
+        "git_blob": "4946f64d32e2a9dcb8987f3ed22b03dbdb523432",
+        "bytes": 11395,
+        "sha256": "3b998c5d89ac50c6a4083bd46d87ba5721b49428f2805876ce0558b98cd9cc23"
+      }
+    },
+    {
+      "batch": 17,
+      "job": 150687076941,
+      "selected": 122,
+      "cold_roots": 71,
+      "cold_callbacks": 7881,
+      "cold_terminals": 7881,
+      "unknown_H8_bindings": 146,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "ce74ea080ffcfdd7ae86bbdf184ab01c2ee37339",
+        "bytes": 11295,
+        "sha256": "5a834f4d4da5f2738399f263a4d25c5e71ede7fdcbc5a3e81bb1e06228b421b4"
+      }
+    },
+    {
+      "batch": 18,
+      "job": 150687077004,
+      "selected": 122,
+      "cold_roots": 61,
+      "cold_callbacks": 6771,
+      "cold_terminals": 6771,
+      "unknown_H8_bindings": 134,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "386adabb09e317cddc81a5093a3d1a3632658b9d",
+        "bytes": 11145,
+        "sha256": "918c4934a1890a81a983bebe5c42b66b48203e829654b2ec6390b217ea7d9786"
+      }
+    },
+    {
+      "batch": 19,
+      "job": 150687076945,
+      "selected": 122,
+      "cold_roots": 78,
+      "cold_callbacks": 8767,
+      "cold_terminals": 8766,
+      "unknown_H8_bindings": 93,
+      "max_remaining": 2,
+      "recovery_record": {
+        "git_blob": "1a577a3a594708200ededf93cd6bf58534bfb76f",
+        "bytes": 11402,
+        "sha256": "c7ab61b818bd7f826f0b2937b5930b1731b369b8e9d9e5a88af17dbf0aee98ac"
+      }
+    },
+    {
+      "batch": 20,
+      "job": 150687077054,
+      "selected": 121,
+      "cold_roots": 75,
+      "cold_callbacks": 8434,
+      "cold_terminals": 8433,
+      "unknown_H8_bindings": 128,
+      "max_remaining": 2,
+      "recovery_record": {
+        "git_blob": "72fbe411bbd03b6f95feef9c977fc452dad58b9a",
+        "bytes": 11343,
+        "sha256": "15378d0862fb764d163e2ebaa53af7ccfaadc24bc70e0c506e834fde692b1f4a"
+      }
+    },
+    {
+      "batch": 21,
+      "job": 150687077209,
+      "selected": 121,
+      "cold_roots": 72,
+      "cold_callbacks": 7992,
+      "cold_terminals": 7992,
+      "unknown_H8_bindings": 132,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "c3a31692f1821378be9aba52958de9ec0a2b1cc9",
+        "bytes": 11292,
+        "sha256": "ed650568773f99870576be371d39ff143f9e0530f5195b0a93a9473bc61c90b3"
+      }
+    },
+    {
+      "batch": 22,
+      "job": 150687077273,
+      "selected": 121,
+      "cold_roots": 73,
+      "cold_callbacks": 8103,
+      "cold_terminals": 8103,
+      "unknown_H8_bindings": 128,
+      "max_remaining": 1,
+      "recovery_record": {
+        "git_blob": "9ea1848ca9d01109f16d8fcdd00a64544b262e5d",
+        "bytes": 11314,
+        "sha256": "6366e22860f18c0d105c19c203ea55732d091b50bf4a5ca8de90b06c4f475a01"
+      }
+    }
+  ],
+  "policies_modified": false,
+  "refs_modified": false,
+  "whole_main24_source_complete": false,
+  "recovery_scope": "All original file bytes, compressed/raw/member hashes, exact run/batch/domain partitions, full journal chains and binding bijections, 46-input cold receipt closures and recursive terminal digests were checked. Native local games were not replayed during recovery."
+}

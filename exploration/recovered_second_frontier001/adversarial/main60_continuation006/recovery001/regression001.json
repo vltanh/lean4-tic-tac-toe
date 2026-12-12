@@ -1,0 +1,29 @@
+{
+  "format": "MAIN60-CONTINUATION006-CONSUMER-REGRESSION-V1",
+  "synthetic_only": true,
+  "actual_run_decoded": false,
+  "valid_separate_identical_envelopes": 2,
+  "identical_payloads": true,
+  "partial_then_complete_recovery": true,
+  "independent_lines": 109,
+  "actual_smoke_witness_shapes": 31,
+  "negative_mutations_rejected": 16,
+  "negative_cases": [
+    "duplicate JSON keys",
+    "nonfinite JSON",
+    "invalid UTF8",
+    "noncanonical base64",
+    "wrong run identity",
+    "wrong source head",
+    "wrong authority text",
+    "missing envelope",
+    "unpaired END",
+    "new completion claim",
+    "missing immutable input",
+    "unexpected member path",
+    "member hash mismatch",
+    "incomplete data cannot count as success",
+    "changed second envelope detected",
+    "bool colex witness"
+  ]
+}
