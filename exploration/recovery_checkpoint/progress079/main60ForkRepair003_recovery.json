@@ -1,0 +1,106 @@
+{
+  "format": "FRESH-COLD-SUBSET-ROOT-RECOVERY-V1",
+  "kind": "main60ForkRepair003",
+  "source_head": "b513b6f7957b99e0095b1811d3c1f7531b073aff",
+  "run": 48994380261,
+  "job": 150696016947,
+  "conclusion": "success",
+  "header": {
+    "candidate_only": true,
+    "complete_candidate": true,
+    "complete_exact_subset": true,
+    "complete_source": false,
+    "format": "MAIN60-FORK-NATIVE-EXPORT-HEADER-V1",
+    "gzip": {
+      "bytes": 43951,
+      "sha256": "b9b8eb0f428f9cf7b9ef8ee3787f46d6f1e3417a8d7f3f1c8a839de0fbd73c8c"
+    },
+    "json": {
+      "bytes": 168676,
+      "sha256": "17b5f718e4884924d1fd0debf5d50dbca80995ce5b630b1f3dbcd4a040044f6d"
+    },
+    "members": 9
+  },
+  "checks": {
+    "roots": 10,
+    "terminals": 1110,
+    "signature": "c588c37dcba3bea8aa72be1cb0d080c4fd59339e889c489b488856b82f27451d",
+    "cold_inputs": 22,
+    "full_board_draw_plays": 3,
+    "whole_source_complete": false,
+    "preserved_seed_leaves": 1105,
+    "new_bindings": 5,
+    "positive_journal_records": 5,
+    "native_queries": 10,
+    "native_positive_queries": 4,
+    "fresh_reuse": 1,
+    "all_old_and_new_actual_boards_bound": true
+  },
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/attempts.jsonl",
+      "blob": "cc5548ca75ae664cf1ff5981609ac75664ac5ce8",
+      "bytes": 7910,
+      "sha256": "9f57ad7c758759e34332c4adfdb7223b3962ce57b5fdcaa87983d1841a2680f1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/candidate.json",
+      "blob": "41a9cc249d25184a394c69495ebb43b104c1bf49",
+      "bytes": 67564,
+      "sha256": "d7d88107468e6a7f95e93b20020e8998e4e0c71da3ecf5621c8e47bc336b9a1f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/inputs.json",
+      "blob": "0160539fdfb65bc4316d6430fc42a02ab1042e1a",
+      "bytes": 11020,
+      "sha256": "9be4405d4b568db5a85926edfc51641328edf70e6f99823fb3942dc858f58524"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/missing.json",
+      "blob": "7673137d5a094e9cba4db675378ee79ab63e4968",
+      "bytes": 140,
+      "sha256": "797577845e381e84ed57308d4dd3895e351a816aee9ca093d810baf83ab4e39d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/positive.jsonl",
+      "blob": "f113a63e457a0ef5da57ddb4256b39c9480d889a",
+      "bytes": 3193,
+      "sha256": "cd53c2f819dade918d6499ea9c22cf1640c5f2dc1a33cfb42386c6062179009d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/preflight.json",
+      "blob": "6834f24d5b75108d114d902f82c13465d1dfb3a1",
+      "bytes": 10608,
+      "sha256": "a0d4dd7e2f823c6e76ba87f2aeef9b291a7e54c9d7382b009456c6a6c4d7d20c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/report.json",
+      "blob": "e1d8fc23248776b08680a0e8faf3197b9c76bd03",
+      "bytes": 11437,
+      "sha256": "cd1f0ae2692d698ae0af5750d586a859bd5c21ceff0ec27354d1bd490eba2490"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/verification_performance.json",
+      "blob": "95eef1425a9936f5889ed7edc37ada0ed364ac38",
+      "bytes": 101,
+      "sha256": "4dd9845ab59e70d38698bf343fbac8cef54be035fb8fe27a16ab3deb6ec9d5d9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair003/runs/actions-48994380261-1/verified.json",
+      "blob": "8c97fa5741cc4358a3c7286dc1abf457925b22ef",
+      "bytes": 5724,
+      "sha256": "3ef0ef51353e9fad66c2efac70c751cfb9718e0516301a3eeec6dffb4f2470d7"
+    }
+  ],
+  "archive": {
+    "path": "exploration/recovery_checkpoint/progress079/main60ForkRepair003.json.gz",
+    "blob": "b9aad6492dbd9df9848c4729dbbfc2778c24908f",
+    "bytes": 43951,
+    "sha256": "b9b8eb0f428f9cf7b9ef8ee3787f46d6f1e3417a8d7f3f1c8a839de0fbd73c8c"
+  },
+  "all_raw_gzip_member_hashes_checked": true,
+  "actual_reply_partitions_and_terminal_binding_digest_independently_reproduced": true,
+  "exact_proof_input_closure_checked": true,
+  "whole_source_complete": false,
+  "limitation": "Actual local-game certificate validity is supplied by the successful independent cold checker in Actions."
+}
