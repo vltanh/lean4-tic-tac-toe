@@ -13,14 +13,27 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-The completed [third and second-position composition](recovered_third_1_91_120/README.md)
+The completed [second123 composition](recovered_second_1_123/README.md)
+defends X2={1,123}, O2={31,62}, binding all 121 third entries and 14,399
+fourth interfaces to four complete ordinary source families and three prior
+third policies. Its exact inventory gate adds **109 thirds**, bringing the
+fixed-O2={33,62} inventory to **654 thirds**. The standard-O3={33,62,91}
+inventory remains **52,749 fourths**, with 425 thirds using O3=91.
+The ten known complete second-X choices after X1=1/O1=62 are
+**{0,4,37,57,67,87,120,121,123,124}**; the other 113 legal choices remain
+outside this inventory. No complete first-move class or empty-board result
+follows. All 32 source/composition gates and the separate inventory gate
+have fresh canonical receipts. These concrete archives remain external
+Python/C++ proofs, with existing source theorems as explicit premises.
+
+The earlier [third and second-position composition](recovered_third_1_91_120/README.md)
 defends `X3={1,91,120}` against `O2={33,62}`, by playing O3=31.
 All 119 fourth entries, 13,923 fourth/fifth histories and 7,020 distinct
 source starts are bound. The second adapter checks all 242 third entries
 and 28,798 fourth interfaces in both coordinate orientations, completing
-X2=120/O2=33 and X2=124/O2=93 after X1=1/O1=62. The known second-X
-choices are now **{0,4,37,57,67,87,120,121,124}**. No entire first-move
-class is complete. The fixed-O2={33,62} inventory now has **545 thirds**;
+X2=120/O2=33 and X2=124/O2=93 after X1=1/O1=62. That milestone brought the known second-X
+choices to **{0,4,37,57,67,87,120,121,124}**. No entire first-move
+class is complete. Its fixed-O2={33,62} inventory contained **545 thirds**;
 the fixed-O3={33,62,91} inventory remains **52,749 fourths**.
 
 The earlier [owned124 opening lifts](owned124_openings/README.md) added

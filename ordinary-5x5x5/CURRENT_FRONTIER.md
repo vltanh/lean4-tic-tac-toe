@@ -4,10 +4,10 @@
 first-move class has been closed. The certificates below prove their stated
 continuations; later-position counts are not a percentage of the full game.
 The fixed-O3={33,62,91} inventory contains **52,749 fourth positions**.
-The fixed-O2={33,62} inventory now contains **545 third positions**,
-including 425 with fixed O3=91. The new O3=31 third completes X2=120 and
-X2=124 after X1=1/O1=62. The nine known complete second-X choices in
-that frame are **{0,4,37,57,67,87,120,121,124}**; the other 114 legal
+The fixed-O2={33,62} inventory now contains **654 third positions**,
+including 425 with O3=91. The new second123 composition completes
+X2=123/O2=31 after X1=1/O1=62. The ten known complete second-X choices
+in that frame are **{0,4,37,57,67,87,120,121,123,124}**; the other 113 legal
 choices remain outside the completed second-position inventory.
 
 ## Complete continuations
@@ -17,6 +17,7 @@ O4=`{4,33,62,91}`.
 
 | Starting domain | Complete result |
 |---|---|
+| Second choice X2=123 after X1=1/O1=62 | The [completed ordinary composition](recovered_second_1_123/README.md) plays O2=31 and checks all 121 third entries and 14,399 fourth interfaces, with four completed source families and three prior third policies. The separate inventory gate checks all 109 new third transports and 12,971 fourth continuations, giving **654 thirds** and ten known second-X choices. All 32 source/composition gates plus the inventory gate have fresh canonical receipts. Existing public source contracts are explicit premises; no whole first-move class or new concrete Lean instance is claimed. |
 | Second choices X2=120 and X2=124 after X1=1/O1=62 | The [completed second adapter](recovered_third_1_91_120/opening_lifts/second.md) plays O2=33 and O2=93 respectively. It checks all 242 third entries, 28,798 fourth interfaces and six fresh paired full-board draws, preserving every opaque source state under an exact line-preserving involution. These two choices bring the known total to nine; no complete first-move class follows. |
 | Third X3={1,91,120}, against O2={33,62} | The [completed O3=31 composition](recovered_third_1_91_120/README.md) covers all 119 fourth entries, 13,923 fourth/fifth histories and 7,020 distinct source fifths: 6,786 normal, 117 owned124 and 117 early0. The source archives and generic Lean counter theorem are explicit premises. This adds one third to the fixed-O2 inventory, giving 545; the 52,749 standard-O3 fourths and 425 fixed-O3=91 thirds are unchanged. The concrete archives are external Python/C++ proofs, without a uniform early ordinary-handoff bound. |
 | Earlier complete owned124 opening lifts | The [opening controller](owned124_openings/README.md) combines the 266,916 free-124 fifths and all 6,903 owned-124 fifths. It binds 273,819 canonical starts, 902,304 transported fourth/fifth histories, 226,980 histories through earlier fourth sources, and 16,065 new third/fourth histories. Exact line-preserving symmetry closure adds **6,922 fourths and 135 thirds**, producing **52,749 fourths and 544 thirds**, with 425 fixed-O3=91 thirds. It preserves every earlier policy and adds no complete second or first-move class. |
