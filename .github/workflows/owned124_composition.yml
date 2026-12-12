@@ -1,0 +1,117 @@
+name: Owned124 sources and opening composition
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/owned124_composition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/owned124_composition.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  primary:
+    name: Replay owned124 primary${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [41, 83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay every original local game, actual matching and runtime binding
+        run: python3 -B -u ordinary-5x5x5/owned124_sources/verify.py --ghost "${{ matrix.ghost }}" --report /tmp/owned124-primary.json
+      - name: Compare the deterministic source receipt
+        run: diff -u "ordinary-5x5x5/owned124_sources/ghost${{ matrix.ghost }}/verified.json" /tmp/owned124-primary.json
+
+  early104:
+    name: Replay owned124 early104
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay every direct certificate, forced reply and complete finite book
+        run: python3 -B -u ordinary-5x5x5/owned124_early104/verify.py --report /tmp/owned124-early104.json
+      - name: Compare the deterministic source receipt
+        run: diff -u ordinary-5x5x5/owned124_early104/complete/verified.json /tmp/owned124-early104.json
+
+  selected104:
+    name: Replay owned124 selected104 books
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay all 32 finite sources and every actual terminal certificate
+        run: python3 -B -u ordinary-5x5x5/owned124_controller/special104/verify.py --catalog ordinary-5x5x5/owned124_controller/special104/catalog.json --report /tmp/owned124-selected104.json
+      - name: Compare the deterministic source receipt
+        run: diff -u ordinary-5x5x5/owned124_controller/special104/verified.json /tmp/owned124-selected104.json
+
+  prior:
+    name: Replay owned124 prior entries
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Save the deterministic prior-entry receipt
+        run: cp ordinary-5x5x5/owned124_controller/prior_entries/verified.json /tmp/owned124-prior-expected.json
+      - name: Bind every known entry, uniform entry and quiet-prefix callback
+        run: python3 -B -u ordinary-5x5x5/owned124_controller/prior_entries/verify.py
+      - name: Compare the deterministic prior-entry receipt
+        run: diff -u /tmp/owned124-prior-expected.json ordinary-5x5x5/owned124_controller/prior_entries/verified.json
+
+  providers:
+    name: Replay owned124 ordinary providers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Bind every primary and selected104 interface to its actual occupied board
+        run: python3 -B -u ordinary-5x5x5/owned124_controller/verify_providers.py --output "$GITHUB_WORKSPACE/owned124-providers-ci.json"
+      - name: Compare the deterministic provider receipt
+        run: diff -u ordinary-5x5x5/owned124_controller/providers_verified.json "$GITHUB_WORKSPACE/owned124-providers-ci.json"
+
+  composition:
+    name: Replay owned124 fifth family and opening lifts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Bind all 6,903 fifth starts and every required continuation interface
+        run: python3 -B -u ordinary-5x5x5/owned124_controller/verify_strategy.py --output /tmp/owned124-composition.json
+      - name: Compare the deterministic composition receipt
+        run: diff -u ordinary-5x5x5/owned124_controller/verified.json /tmp/owned124-composition.json
+      - name: Bind every transported fourth and third entry and rebuild the exact census
+        run: python3 -B -u ordinary-5x5x5/owned124_openings/verify.py --report /tmp/owned124-openings.json
+      - name: Compare the deterministic opening and inventory receipt
+        run: diff -u ordinary-5x5x5/owned124_openings/verified.json /tmp/owned124-openings.json

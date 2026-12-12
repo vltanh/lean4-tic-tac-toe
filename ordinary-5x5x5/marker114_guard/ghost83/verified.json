@@ -1,0 +1,78 @@
+{
+  "actual_adapter_bindings": 6322,
+  "complete": true,
+  "exact_exclusions": {
+    "current_four": 6
+  },
+  "excluded_adapter_rejections": 6,
+  "format": "RECOVERED-GHOST83-FIBER114-VERIFIED-V1",
+  "fresh_actual_matchings": 6322,
+  "fresh_local_games": true,
+  "maximum_source_round": 7,
+  "no_earlier_controller_claim": true,
+  "original_allocations": 851,
+  "prior_source_theorem_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/marker114_guard/ghost83/source.coverage": {
+      "bytes": 25312,
+      "sha256": "137612823381bd1931c1507fc7a30e14c5166b073c9095824884cd1b50be64d1"
+    },
+    "ordinary-5x5x5/marker114_guard/ghost83/source.json": {
+      "bytes": 41990,
+      "sha256": "7cd85230bb332f11a2de379b3db0a322a03f4c06dca43b952f159fbe5db245c0"
+    },
+    "ordinary-5x5x5/marker114_guard/ghost83/source.py": {
+      "bytes": 3623,
+      "sha256": "158e711121ec9799c3afbdc7829b3141e1ad2c8d3edfa3e3e942e3b5a6470da3"
+    },
+    "ordinary-5x5x5/marker114_guard/ghost83/verify.py": {
+      "bytes": 4422,
+      "sha256": "819cd6d7f6f8e5b70fd033ba619de143589e68ed396325fcf8181ffe8ede5a71"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "pure_certificates_only": true,
+  "raw_positions": 6328,
+  "scope": "Equal-turn X7/O7 containing {0,1,83,91,114}, excluding exactly six current-four states",
+  "source_positions": 6322,
+  "verifier_state_and_AS_restored": true
+}

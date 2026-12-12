@@ -1,0 +1,23 @@
+{
+  "base_o": [
+    0,
+    33,
+    62,
+    91,
+    93,
+    124
+  ],
+  "base_x": [
+    1,
+    4,
+    31,
+    120
+  ],
+  "files": {
+    "opposite_general_source.coverage.gz": "d583c93d85319478b3b0626271721a74073ea6eaeacc7cde024f7664fd49eec7",
+    "opposite_general_source.json.gz": "3d48cd602879b642d0ccc88f2840fdb0ab7d46a9b0b022c0233979e9117dc216"
+  },
+  "format": "five-cube-opposite-general-v1",
+  "rows": 3613,
+  "total": 246905
+}

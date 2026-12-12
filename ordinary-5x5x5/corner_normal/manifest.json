@@ -1,0 +1,122 @@
+{
+  "format": "five-cube-corner-normal-v1",
+  "maximum_round": 10,
+  "normal_x7_positions": 246903,
+  "files": {
+    "README.md": {
+      "bytes": 6207,
+      "sha256": "388f8b7154f7a6cd88418f8f8c118498ebc69f0afaf44dcb17a90f0f1bae6f26"
+    },
+    "companion.coverage.gz": {
+      "bytes": 286195,
+      "sha256": "9ded3c9f44b8c243750db2808a3bad2cb7ae7f311061d0410a5189368608e06e"
+    },
+    "companion.json.gz": {
+      "bytes": 66299,
+      "sha256": "19a4e79fabbfc0a7e57c5dc68ac59d49d0d6dce35233a4f7de8d2c100b1ba11e"
+    },
+    "domains.py": {
+      "bytes": 9189,
+      "sha256": "42fa9fbbe654f755363ce30cb23f44cbdfc6f03479719380992471fb5853f38e"
+    },
+    "inner.coverage.gz": {
+      "bytes": 158,
+      "sha256": "65816403652fe9c380772d5d260a2c78ca8a3d4670ad8f1edea7f6b5915cdf0e"
+    },
+    "inner.json.gz": {
+      "bytes": 887,
+      "sha256": "090a985dee4094bb8423f7267a1f4fd2f263765cd24c89026be82a4833918596"
+    },
+    "primary.coverage.gz": {
+      "bytes": 290767,
+      "sha256": "7249826f20c18700269beda9fca6701fbd8e7de105dc98644d46ac44bc2daa92"
+    },
+    "primary.json.gz": {
+      "bytes": 51894,
+      "sha256": "9b9ad23867dbf78192543f74d5944149e227e68fe0df207deed4cbbfac0ba6b7"
+    },
+    "strategy.py": {
+      "bytes": 8634,
+      "sha256": "cfd9203ba8edeb9365d368e0dd2b2922c3d0e4cc14b8a36d86386469e5110eb6"
+    },
+    "tables.py": {
+      "bytes": 5811,
+      "sha256": "ada065cad38cbb14380d87a3c4d52a647bdfb39e38fdc98d0ec770c11e8fe5a7"
+    },
+    "verify.py": {
+      "bytes": 7867,
+      "sha256": "425a3e58646d708a96806019ae88098000e2b5e1ddca2a7f13b61b98a0c7e4f6"
+    }
+  },
+  "sources": {
+    "primary": {
+      "base_x": [
+        19,
+        24,
+        93,
+        100,
+        120
+      ],
+      "base_o": [
+        0,
+        4,
+        31,
+        33,
+        62,
+        91,
+        124
+      ],
+      "degree": 3,
+      "total": 234136,
+      "winning_exclusions": 2,
+      "nonwinning": 234134,
+      "supports": 4885
+    },
+    "companion": {
+      "base_x": [
+        9,
+        24,
+        93,
+        100,
+        120
+      ],
+      "base_o": [
+        0,
+        4,
+        31,
+        33,
+        62,
+        91,
+        124
+      ],
+      "degree": 3,
+      "total": 234136,
+      "winning_exclusions": 2,
+      "nonwinning": 234134,
+      "supports": 6256
+    },
+    "inner": {
+      "base_x": [
+        19,
+        24,
+        31,
+        93,
+        100,
+        120
+      ],
+      "base_o": [
+        0,
+        4,
+        33,
+        62,
+        91,
+        124
+      ],
+      "degree": 1,
+      "total": 113,
+      "winning_exclusions": 0,
+      "nonwinning": 113,
+      "supports": 30
+    }
+  }
+}

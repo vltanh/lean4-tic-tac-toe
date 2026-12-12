@@ -1,0 +1,60 @@
+{
+  "format": "five-cube-companion-masks-v1",
+  "rows": 266608,
+  "parts": [
+    {
+      "file": "supports_00.bin.gz",
+      "rows": 30000,
+      "bytes": 175709,
+      "sha256": "afe021f811d13e38eb1aa31b4430ef84c0519f7dbaf93d3f51a13ab5a1876d74"
+    },
+    {
+      "file": "supports_01.bin.gz",
+      "rows": 30000,
+      "bytes": 181199,
+      "sha256": "1a8244ca1f8c05fe00f8001da41e1c2741865c525941903d331005ce7c5be367"
+    },
+    {
+      "file": "supports_02.bin.gz",
+      "rows": 30000,
+      "bytes": 179417,
+      "sha256": "7736a98578c3c5d73fb8ee6dcdf3e270e59b88389fc8398e06c735cc4d36ed64"
+    },
+    {
+      "file": "supports_03.bin.gz",
+      "rows": 30000,
+      "bytes": 181724,
+      "sha256": "87b65b41719cde25bcf655575133ad690f06072e4fe4c74b83f9c4817265f5e6"
+    },
+    {
+      "file": "supports_04.bin.gz",
+      "rows": 30000,
+      "bytes": 181988,
+      "sha256": "14502100650c35b4fbd77fe0050b581489e5f9a845e5e294c5824298a47e2385"
+    },
+    {
+      "file": "supports_05.bin.gz",
+      "rows": 30000,
+      "bytes": 179804,
+      "sha256": "8e2b3fc99288f8ee18754a093cbd9b42441b0bfb20c32ecad0a206ba3b180621"
+    },
+    {
+      "file": "supports_06.bin.gz",
+      "rows": 30000,
+      "bytes": 200237,
+      "sha256": "6381411687e23b5130bcc8f5a0300e320bb892b2186c13feff4f05f8139ba4a9"
+    },
+    {
+      "file": "supports_07.bin.gz",
+      "rows": 30000,
+      "bytes": 242902,
+      "sha256": "93b5e1d8d26f1fa47e373c48db2ceeb819e9a1199da69a4783990ae8e85b675a"
+    },
+    {
+      "file": "supports_08.bin.gz",
+      "rows": 26608,
+      "bytes": 205129,
+      "sha256": "08b9ec4544dc7552a0c99b905b652ad49758c3d8d20856c56395b2324e0d0fd4"
+    }
+  ]
+}

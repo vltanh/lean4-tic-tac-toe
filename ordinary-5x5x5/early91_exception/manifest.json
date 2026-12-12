@@ -1,0 +1,28 @@
+{
+  "format": "five-cube-early-91-exception-v1",
+  "roots": 1,
+  "max_round": 9,
+  "entries": 740368,
+  "files": {
+    "README.md": {
+      "bytes": 6670,
+      "sha256": "06687e059468fcb6324ac3f7d35e787a6018010808de3e2171446cdb37bf69de"
+    },
+    "domains.py": {
+      "bytes": 1563,
+      "sha256": "33a34237cc1ee91944e3099cf34ad13e988dc40921213e27858936974de5a1ef"
+    },
+    "routing.py": {
+      "bytes": 9720,
+      "sha256": "1817836288ac49f2e0f013ed9c4f317d516c038d908a8c8563447272b6384bbf"
+    },
+    "verify.py": {
+      "bytes": 4761,
+      "sha256": "ac4aa9db9383e503248b1e9a4fbaf80f5d37d9afe335ca2f6bfa4a0b3dc28d2f"
+    },
+    "tables.tar.gz": {
+      "bytes": 1159212,
+      "sha256": "0688e879178e387107dc40c8a06b8e5689ede2f414dedfc5686fef46f64ec66a"
+    }
+  }
+}

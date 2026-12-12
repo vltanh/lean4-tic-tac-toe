@@ -1,0 +1,30 @@
+{
+  "actual_later_replies": 136,
+  "actual_positions": 246905,
+  "actual_source_probes": 68,
+  "complete_source": true,
+  "empty_board_solution_claimed": false,
+  "fixed_point_stars": 14,
+  "forced_roots": 56,
+  "format": "five-cube-opposite-general-v1",
+  "fresh_local_games": 1798,
+  "isolated_returned_policy_checks": 1,
+  "literal_positions": 0,
+  "live_carriers": 68,
+  "maximum_local_support": 15,
+  "missing_roots": 0,
+  "ordinary_prefix_claimed_here": false,
+  "proof_inputs": {
+    "endpoint20_opposite_source.py": "06ca8f6f6ac1601ebc307b56d3b597cc3861d5683fcfb103c39ec796ff6ff3f7",
+    "opposite_general_source.coverage.gz": "d583c93d85319478b3b0626271721a74073ea6eaeacc7cde024f7664fd49eec7",
+    "opposite_general_source.cpp": "894827c09fb4c0987c92120a733b7a4c092209cb0d69fbca5b3335cd020a3c0e",
+    "opposite_general_source.json.gz": "3d48cd602879b642d0ccc88f2840fdb0ab7d46a9b0b022c0233979e9117dc216",
+    "opposite_general_source.manifest.json": "679246771b3572965d47af75382e36a8ddcd861d6ec15025cde3e63f8cd4a0fb",
+    "opposite_general_source.py": "6114e8e6d52d80b93f655565c048292e88efb1bdc4437ab80c1a833a2270135d"
+  },
+  "quiet_forks": 0,
+  "quiet_roots": 246849,
+  "seconds": 26.859,
+  "slice_positions": 246905,
+  "used_rows": 3613
+}

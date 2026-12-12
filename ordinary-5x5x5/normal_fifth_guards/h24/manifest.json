@@ -1,0 +1,30 @@
+{
+  "before_o5": [
+    0,
+    24,
+    33,
+    62,
+    91
+  ],
+  "files": {
+    "counter43.json": {
+      "bytes": 6411,
+      "sha256": "c70187b4da693ac55610e09df04f29509e19d29f41c2ecd05151d2bb5c31ecd5"
+    },
+    "counter81.json": {
+      "bytes": 6366,
+      "sha256": "e31842db04bdce2e00d1343720736d369a22eab63ea602a5f7cfcf1fa7d746a8"
+    }
+  },
+  "format": "normal-first-fifth-h24-guard-v1",
+  "maximum_round": 8,
+  "reply6": 100,
+  "x6": [
+    1,
+    48,
+    72,
+    96,
+    120,
+    124
+  ]
+}

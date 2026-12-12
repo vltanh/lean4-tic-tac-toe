@@ -50,6 +50,8 @@ The **game value** is the outcome under optimal play from the empty board, where
 | $n=6$ | Draw. | Lean proves that every opening draws. |
 | $n\ge7$ | Draw. | Lean proves that every opening draws. |
 
+The [five-cube research](ordinary-5x5x5/README.md) supplies verified defensive continuations and opening reductions. Its [current frontier](ordinary-5x5x5/CURRENT_FRONTIER.md) records 52,749 complete fourth-position continuations and 659 third-position continuations in the stated fixed O frames. The new [second30 and second94 contracts](ordinary-5x5x5/recovered_second_1_30/README.md) defend X2=30/O2=31 and X2=94/O2=91 after X1=1/O1=62; each checks all 121 third entries and 14,399 fourth interfaces. Their separate inventory gate adds five thirds to the preceding 654-position inventory. The twelve known complete second-X choices in that first-move frame are {0,4,30,37,57,67,87,94,120,121,123,124}. No entire first-move class is closed. The empty-board game remains open. Most source certificates and opening compositions are external Python/C++/JavaScript proofs. The four small [h20/h100](ordinary-5x5x5/FiveCube/H20Guard/README.md) and [h24/h104](ordinary-5x5x5/FiveCube/H24Guard/README.md) guards have complete kernel-checked Lean proofs.
+
 ### Misère
 
 **Prior work.** Golomb and Hales prove the center win at side three and first-player nonloss on odd boards. They record full line-free colorings from side four. Gardner reports that only the center wins at side three and claims a winning continuation must follow central reflection. Cain et al. record line-covering pairings for ordinary play from side eight onward. [Golomb and Hales, §6](https://library.slmath.org/books/Book42/files/golomb.pdf#page=12) · [Table 1](https://library.slmath.org/books/Book42/files/golomb.pdf#page=11) · [Gardner, p. 99](https://www.neeldhara.com/courses/2024/01-mg/02/bookchapter-02.pdf#page=6) · [Cain et al., §2.5](https://arxiv.org/html/2509.21494v1#S2.SS5)
@@ -110,6 +112,7 @@ Palomar/
     │   └── AtLeastSeven/    draws for side seven and above
     └── Misere/              openings, reflection guarantees and large-board draws
 docs/figures/                board illustrations
+ordinary-5x5x5/             separate Lean project and finite strategy replays for the open five-cube
 scripts/Audit.lean           axiom audit
 ```
 
@@ -127,6 +130,8 @@ find Palomar -name comparator.json -exec sh -c '
   done
 ' sh {} +
 ```
+
+The five-cube research has its own pinned build: `cd ordinary-5x5x5 && lake build`. Its README gives the complete source replay commands and their proof boundaries.
 
 The case READMEs give the external replays for the ordinary and misère cubes. Build any manuscript with `tectonic main.tex` from its `docs/paper` directory.
 

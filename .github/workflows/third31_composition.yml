@@ -1,0 +1,50 @@
+name: Third31 and second120/124 composition
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/third31_composition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/third31_composition.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    name: Full replay (${{ matrix.gate }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        gate:
+          - main31
+          - early90
+          - owned94
+          - owned43
+          - owned81
+          - owned100
+          - forced_owned
+          - owned_actual
+          - owned_controller
+          - early43
+          - early81
+          - forced_early
+          - early_actual
+          - special100
+          - ordinary100
+          - normal_prefix
+          - early_controller
+          - old_fourths
+          - third
+          - seconds
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Reconstruct and compare the complete receipt
+        run: python3 -B -u ordinary-5x5x5/recovered_third_1_91_120/ci.py "${{ matrix.gate }}"

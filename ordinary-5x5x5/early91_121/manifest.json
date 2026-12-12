@@ -1,0 +1,41 @@
+{
+  "format": "five-cube-early91-121-v1",
+  "files": {
+    "main24.json.gz": {
+      "bytes": 89773,
+      "sha256": "8ccb6ab8a38295d151ba8117008fcd69b52eace78257e2c0f5e3e90a0dc94b23"
+    },
+    "main24.coverage.gz": {
+      "bytes": 330556,
+      "sha256": "c4deeda74a7d241ac1a610ce20cecc2c0924289648f889624c5e4bc79406d9da"
+    },
+    "force90.json.gz": {
+      "bytes": 6572,
+      "sha256": "b7ddcb66422fdb7a64ac3af50685193d4626cb42ea353b18113b926772c0cc00"
+    },
+    "force90.coverage.gz": {
+      "bytes": 7445,
+      "sha256": "d1766745d6faee0f00c484a583d3f64922df22e3edd3460c9de2fec5b7371d9f"
+    },
+    "force92.json.gz": {
+      "bytes": 6344,
+      "sha256": "bc3c342e6d3a1a96dfa9bc6c7754ee2de303ac61c8a8c6ad500114741c7b2553"
+    },
+    "force92.coverage.gz": {
+      "bytes": 6784,
+      "sha256": "5a08a68c5c9d2b9ec86b94909cd0dff2eee5ccb920f61cc46a77140c94943d9e"
+    },
+    "force94.json.gz": {
+      "bytes": 7758,
+      "sha256": "19c89a93613b78d8a41e7114a59f0ac8d58cc4e4f4b937b2bae1a3e67f14a2e8"
+    },
+    "force94.coverage.gz": {
+      "bytes": 7322,
+      "sha256": "df882e56c3cd7386f0b625fc9508b9a04520c16e7cbb46cfe5c65dd51e282d09"
+    },
+    "main24.late.json.gz": {
+      "bytes": 27977,
+      "sha256": "a98a15c1a7efe310c1e6c79bbe9416a0b53c4aa27556d8170041595e59b1a2d0"
+    }
+  }
+}

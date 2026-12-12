@@ -1,0 +1,26 @@
+{
+  "format": "five-cube-both-inner-v1",
+  "base_x": [
+    1,
+    31,
+    93,
+    120
+  ],
+  "base_o": [
+    0,
+    4,
+    33,
+    62,
+    91,
+    124
+  ],
+  "degree": 3,
+  "total": 246905,
+  "supports": 4881,
+  "maximum_round": 7,
+  "x_win_exclusions": 0,
+  "files": {
+    "table.json.gz": "8ce5f4e12720431650d4b43e04594675b4341777537a1ff2efa08980cf6f184b",
+    "table.coverage.gz": "5492eabc8720f579e339cd83f1334632124ef86166daa854b643200c574481a0"
+  }
+}

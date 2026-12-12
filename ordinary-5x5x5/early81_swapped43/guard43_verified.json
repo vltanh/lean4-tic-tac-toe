@@ -1,0 +1,73 @@
+{
+  "actual_trace_sha256": "a19b5107204f621796ccd1f112533c4be61748fcc83b0ee72e52dc78e0111895",
+  "complete": true,
+  "counts": {
+    "actual_calls": 13116,
+    "continued_responses": 6,
+    "fresh_pure_certificates": 226,
+    "seventh_histories": 12995,
+    "sixth_prefixes": 115,
+    "terminal_OWIN": 12656,
+    "terminal_handoff": 339
+  },
+  "format": "early81-swapped-guard43-verified-v1",
+  "fresh_local_games_and_actual_matching": true,
+  "freshly_regenerated_lines": 109,
+  "maximum_handoff_round": 7,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_swapped43/book_41.json": {
+      "bytes": 6622,
+      "sha256": "11104c0b8dc27937cfb01cc1fa746ad792d9f2b244d7d3553c9026b2dbfcd602"
+    },
+    "ordinary-5x5x5/early81_swapped43/book_83.json": {
+      "bytes": 6667,
+      "sha256": "282c780d713d95563856135abaa735e356c84eeb65d7498d80a7085eb9be3559"
+    },
+    "ordinary-5x5x5/early81_swapped43/guard43_strategy.py": {
+      "bytes": 4562,
+      "sha256": "31ce6beeceb846c5eef843deb62284cc836d736f98023039a1e0f8797dd3dd21"
+    },
+    "ordinary-5x5x5/early81_swapped43/guard43_verify.py": {
+      "bytes": 5226,
+      "sha256": "27897a8e706ccfb14b8ff6ee25000483b716256f82299e8a5573b8e8e9b0ef78"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "runtime_and_AS_restored": true,
+  "scope": "Only X5={0,1,43,81,91}, O4={4,20,33,62}; no complete earlier opening."
+}

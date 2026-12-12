@@ -9,13 +9,89 @@ permissions:
   contents: read
 
 jobs:
+  broad_controller:
+    name: Verify broad controller and 120-third route
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay complete broad counter composition
+        run: python3 -B -u ordinary-5x5x5/broad_counter_guard/verify.py
+      - name: Replay every new third-to-source binding
+        run: python3 -B -u ordinary-5x5x5/broad_counter_openings/verify.py
+      - name: Compare deterministic composition receipts
+        run: git diff --exit-code -- ordinary-5x5x5/broad_counter_guard ordinary-5x5x5/broad_counter_openings
+  broad_sources:
+    name: Verify broad ${{ matrix.source }} source
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [ghost41, ghost83, owns31, small7877, take31]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay primary41
+        if: matrix.source == 'ghost41'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost41/extension/verify.py
+      - name: Replay primary83 core and extension
+        if: matrix.source == 'ghost83'
+        run: |
+          python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify_core.py --report ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_verified.json
+          python3 -B -u ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify.py
+      - name: Replay owns31 and both forced families
+        if: matrix.source == 'owns31'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/owns31/verify.py
+      - name: Replay all small-interception source positions and books
+        if: matrix.source == 'small7877'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/small7877/verify_combined.py --root ordinary-5x5x5/broad_counter_sources/small7877/complete
+      - name: Replay complete take31 source and actual setup histories
+        if: matrix.source == 'take31'
+        run: python3 -B -u ordinary-5x5x5/broad_counter_sources/take31/verify.py
+      - name: Compare deterministic proof receipts
+        run: git diff --exit-code -- ordinary-5x5x5/broad_counter_sources
+  marker114:
+    name: Verify marker114 sources and openings
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Replay every marker114 source and the ordinary controller
+        run: python3 -B ordinary-5x5x5/marker114_guard/verify.py
+      - name: Replay both earlier opening positions
+        run: |
+          python3 -B ordinary-5x5x5/marker114_guard/openings.py --reuse-completed-sources --report /tmp/marker114-openings.json
+          diff -u ordinary-5x5x5/marker114_guard/openings_verified.json /tmp/marker114-openings.json
   build:
     runs-on: ubuntu-latest
     env:
       LEAN_NUM_THREADS: 1
     steps:
       - uses: actions/checkout@v7
+      - name: Verify counter81 collision
+        run: |
+          node ordinary-5x5x5/counter81_collision/strategy.js > /tmp/counter81-verified.json
+          diff -u ordinary-5x5x5/counter81_collision/verified.json /tmp/counter81-verified.json
       - uses: leanprover/lean-action@v1
       - run: lake build Palomar
       - run: lake build Audit
+      - run: lake build FiveCube
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditGuard.lean
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditCounterGuard.lean
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditCounterGeneral.lean
+        working-directory: ordinary-5x5x5
+      - run: lake env lean scripts/AuditTake31Postblock.lean
+        working-directory: ordinary-5x5x5
+      - run: lake build FiveCube.Counter81Collision.Audit
+        working-directory: ordinary-5x5x5
       - run: python3 -B TicTacToe/3D/Normal/Six/verify_strategy.py --trace TicTacToe/3D/Normal/Six/local_defenses.json.gz

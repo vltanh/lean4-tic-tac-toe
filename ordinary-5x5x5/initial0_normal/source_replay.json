@@ -1,0 +1,102 @@
+{
+  "complete": true,
+  "complete_composition": true,
+  "source_coverage_replayed": true,
+  "sources": {
+    "primary_h8_nonwinning": 6672754,
+    "companion_h8_nonwinning": 6672754,
+    "both_inner_h7": 6441,
+    "literal_collisions": 393,
+    "fresh_table_hall_and_matchings": 13351949,
+    "original_supports": 89786,
+    "source_coverage_replayed": true
+  },
+  "source_and_code_hashes": {
+    "initial0_normal/manifest.json": "7bf17e7a80921381fbc62f9c09e52cea4ed716c63d67e539e636c0bfcf4472ea",
+    "initial0_normal/README.md": "32745b8d190bccf6ccaa621a50d703375e620bbff695982c109bd22dea276a38",
+    "initial0_normal/data.part01": "719f45377ee985ab43219c932c7f209d07fd4bb813ed8cf913be401c0234370d",
+    "initial0_normal/data.part02": "076859e6774541bc7d88e377e5ff95fbef76ab73ea562f0d95e66463e909b6bd",
+    "initial0_normal/data.part03": "9b782fc065a7d62f8fef93a51bb3f74022c5da05b09e4ac54ab2a9f00bfb339f",
+    "initial0_normal/data.part04": "af82b4c85af46cb31f94dc8b236eb597b79f3df7406d181c48890dc582a66838",
+    "initial0_normal/data.part05": "fc2b743d0d6576b19bf2e156f242bb486ada3f8469332d8841a55651bf7b2bc8",
+    "initial0_normal/data.part06": "ee6ebf6002b7ba3043794cbc1c46bc729df90b9a564f4ae68ef771b515b99683",
+    "initial0_normal/data.part07": "051ca64bacc48c01a486d44019d8f2872a2998b3880f308abd87dffeed721f52",
+    "initial0_normal/data.part08": "164dab5261b0ea6ed35a7fad25abf296d83780e9eb0e4356fa7314147aeec3bb",
+    "initial0_normal/data.part09": "3abbb07692d823c531c90e305406a2c63a544a7c9062c7b0d4a27b292f1b136d",
+    "initial0_normal/domains.py": "b863db57445240fe290a0ddeb08f1d4d691a5b2bef98c2d292faa417267e848b",
+    "initial0_normal/sources.py": "a710b4e8b5a98e0fa912bb283d6baf08bf5a637db807e3c67cccadf80e5b2325",
+    "initial0_normal/strategy.py": "22e77747cc82bb2c2b613764ab4148f8467db65f92a7a36985c3987e8b14d95c",
+    "initial0_normal/verify.py": "89d1c75bab7b6adb18639c6a38b1b93e05d9cf6c26aabc39ae38a8b18647e4fc",
+    "three_round/verify.py": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78",
+    "three_round/lift_response.py": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d",
+    "four_round/verify.py": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4",
+    "delayed_counter/response.py": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2",
+    "delayed_counter/five_blocks.cpp": "335b03a8e2aefff8acde7cfd18d16b341a767d24c3e73b76d03401cb56d2ef1d",
+    "corner_normal/tables.py": "ada065cad38cbb14380d87a3c4d52a647bdfb39e38fdc98d0ec770c11e8fe5a7",
+    "bulk_verify/verify.py": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a",
+    "bulk_verify/check.cpp": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d",
+    "matching_reduction/hall_components.hpp": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+  },
+  "geometry": {
+    "raw_positions": 7160245,
+    "winning_exclusions": 120,
+    "nonwinning_positions": 7160125,
+    "endpoint_partition": {
+      "neither": 6672758,
+      "only31": 240463,
+      "only93": 240463,
+      "both": 6441
+    },
+    "current_four_partition": {
+      "dual_outside": 21655,
+      "single_inner_outside": 754,
+      "inner_hole": 8,
+      "both_inner": 3
+    },
+    "dual_source_bindings": 43310,
+    "one_inner_noncollision_retimings": 82940,
+    "literal_collision_positions": 393
+  },
+  "five_block_bound": {
+    "prohibited_actual": [
+      0,
+      4,
+      31,
+      33,
+      62,
+      91,
+      93,
+      124
+    ],
+    "prohibited_compiled": [
+      0,
+      4,
+      31,
+      33,
+      62,
+      91,
+      120,
+      124
+    ],
+    "five_line_sets": 5461512,
+    "minimum_x_marks": 12,
+    "source_sha256": "335b03a8e2aefff8acde7cfd18d16b341a767d24c3e73b76d03401cb56d2ef1d",
+    "maximum_additional_common_blocks": 3,
+    "maximum_round": 12
+  },
+  "both_inner_actual_starts": 6441,
+  "single_inner_actual_parents": 754,
+  "inner_hole_actual_parents": 8,
+  "sampled_dual_roots": 2,
+  "sampled_common_blocks": 4,
+  "actual_response_calls": 26285,
+  "actual_response_modes": {
+    "handoff": 1965,
+    "OWIN": 24102,
+    "counter": 214,
+    "dual": 4
+  },
+  "maximum_round": 12,
+  "earlier_prefix_claim": false,
+  "seconds": 177.978
+}

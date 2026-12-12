@@ -1,0 +1,17 @@
+{
+  "format": "five-cube-normal-expansion-v1",
+  "families": [
+    {
+      "variant": 121,
+      "file": "pair_1_121.json.gz",
+      "sha256": "9ca74b9541b0f1105bc271b46743bf02831295cdbb2931c526bda2cf3fa7e1ef",
+      "supports": 44054
+    },
+    {
+      "variant": 122,
+      "file": "pair_1_122.json.gz",
+      "sha256": "8fb82820bab6fcb0a0cfc880df52295cb6523f5174410258517f83adc74a72fd",
+      "supports": 39612
+    }
+  ]
+}
