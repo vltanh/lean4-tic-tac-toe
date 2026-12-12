@@ -1,0 +1,49 @@
+{
+  "format": "MAIN60-CONTINUATION007-ROOT-LAUNCH-REVIEW-V1",
+  "status": "PASS",
+  "source_checkpoint": "40960db536fbf04d09396af17a1878848f4bd25e",
+  "delivery": "5cc9e5e8476ebbe0ff9d6ea582af862f7d601de9",
+  "root_mechanical_delta": {
+    "driver_exact": true,
+    "workflow_exact": true,
+    "driver_replacements": 26,
+    "workflow_replacements": 9,
+    "old52pins_unchanged": true,
+    "new_files": 63,
+    "prior_observed_run": 48997856076
+  },
+  "new_prior006_validation_read": true,
+  "full_workflow_read": true,
+  "prior006_exact_suffixes_root_authenticated_in_checkpoint082": true,
+  "peer_seed_audit": "bd6ce5fdedeec2b89166a3f752b9751f890d2d8c",
+  "peer_launch_audit": "10294f25b24025c38dbc30631b590369bad44740",
+  "all_seven_delivered_files_independently_rehashed": true,
+  "fresh_rebuild_required": [
+    {
+      "records": 29740,
+      "covered": 7062450,
+      "retained_originals": 29570
+    },
+    {
+      "records": 31921,
+      "covered": 7086478,
+      "retained_originals": 31726
+    },
+    {
+      "records": 32282,
+      "covered": 7090261,
+      "retained_originals": 32087
+    }
+  ],
+  "worker_unchanged": true,
+  "rss_ceiling_kib": 245760,
+  "rounds": 3,
+  "maximum_queries_per_round": 512,
+  "active_seconds_per_round": 170,
+  "managed_child_cleanup_unchanged": true,
+  "all_old_sources_and_subsets_unchanged": true,
+  "full_selector_equality_required": true,
+  "candidate_only": true,
+  "complete_source": false,
+  "python_or_native_executed_during_review": false
+}

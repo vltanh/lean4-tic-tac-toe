@@ -1,0 +1,103 @@
+{
+  "format": "MAIN60-CANDIDATE-CONTINUATION007-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/main60_continuation007",
+  "source_checkpoint": "40960db536fbf04d09396af17a1878848f4bd25e",
+  "files": [
+    {
+      "path": ".github/workflows/main60_candidate_continuation007.yml",
+      "blob": "e7b2f100467f4847cafc9505792d219461f7774e",
+      "bytes": 6838,
+      "sha256": "a258502ecee3f24cd5071dd32d3fbfb7bb6b7ef9004a82c1de666f59adcc7e96"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/authority.json",
+      "blob": "6f83fbb7fc119dc2e43dee3efe9a5d84bcd38b9c",
+      "bytes": 24208,
+      "sha256": "023668cc1195ad08e18f21f7fcaf002583423d49d376c6a0b328000f192084c9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/delta001.json",
+      "blob": "e2bcfc1bdb48f6f35b186ecbcea341ff028d7c93",
+      "bytes": 14531,
+      "sha256": "bba37c2d07bc1cac87a57c6329b9650b74cd41db8634dc65d6d872431ea2dbcc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/driver.py",
+      "blob": "6103220c866e30e026ad259488631fa3a4688067",
+      "bytes": 39154,
+      "sha256": "9ee628076b0d06e1daef59f61ac351b5fcce5bde7e1477173f7d993695559dc2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/README.md",
+      "blob": "98399f1d282334453cd4f6074505cfa33053d7e7",
+      "bytes": 4626,
+      "sha256": "47a212ab58cbb1d639646e4683a558723c58bc81694e490de01efa6f9ef2651a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/reviews/components_seed_lease001.json",
+      "blob": "bd6ce5fdedeec2b89166a3f752b9751f890d2d8c",
+      "bytes": 17108,
+      "sha256": "6ec39b1e4cb27954f6923e65a2519b17c4540c7504bcfed8ab3bbc72b54c68a2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/reviews/launch_winning_attack_readonly001.json",
+      "blob": "10294f25b24025c38dbc30631b590369bad44740",
+      "bytes": 4471,
+      "sha256": "c1c5a426142f24298a581e6404f00d1f31bda28a5aec2a8e18ce016dddc10ca9"
+    }
+  ],
+  "scope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "complete_opening": false,
+    "original065_and_completed_subsets_unchanged": true,
+    "source_originals": 32282,
+    "scheduling_occurrences": 29435,
+    "required_prefixes": [
+      {
+        "records": 29740,
+        "covered": 7062450,
+        "retained_originals": 29570
+      },
+      {
+        "records": 31921,
+        "covered": 7086478,
+        "retained_originals": 31726
+      },
+      {
+        "records": 32282,
+        "covered": 7090261,
+        "retained_originals": 32087
+      }
+    ],
+    "worker_native_admission_journaling_unchanged": true,
+    "worker_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+    "full_selector_flags_retained_order_zero_query_equality_required": true,
+    "rss_ceiling_kib": 245760,
+    "rounds": 3,
+    "max_queries_per_round": 512,
+    "active_seconds_per_round": 170
+  },
+  "observed_previous": {
+    "run": 48997856076,
+    "queries": 384,
+    "actual_checked_new_originals": 361,
+    "gained_candidate_positions": 3783,
+    "max_reported_completed_round_rss_kib": 211316,
+    "driver_seconds": 154.54292621900004
+  },
+  "execution": {
+    "parent_controls_launch": true,
+    "ref_mutations": false,
+    "workflow": ".github/workflows/main60_candidate_continuation007.yml",
+    "envelope_begin": "MAIN60_CONTINUATION007_BEGIN",
+    "envelope_end": "MAIN60_CONTINUATION007_END",
+    "decoder_note": "Authenticate each complete envelope independently; normal run-finally and always-export yield two complete envelopes. Compare payload hashes and use the last authenticated envelope."
+  },
+  "native_or_python_execution_performed_here": false,
+  "reviews_complete": {
+    "seed_lease": "bd6ce5fdedeec2b89166a3f752b9751f890d2d8c",
+    "launch_export": "10294f25b24025c38dbc30631b590369bad44740"
+  }
+}

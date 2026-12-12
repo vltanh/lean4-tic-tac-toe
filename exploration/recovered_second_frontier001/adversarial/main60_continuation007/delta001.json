@@ -1,0 +1,233 @@
+{
+  "format": "MAIN60-CONTINUATION007-EXACT-PRIVATE-DRIVER-DELTA-V1",
+  "source": {
+    "blob": "c3c046e58520de7c576a8e3a60d467bac7e571e9",
+    "bytes": 33105,
+    "sha256": "71c598c512a6beac6dce9c49e52a0be58b43d7c56e12f04e02dae690d01a48ad"
+  },
+  "target": {
+    "blob": "6103220c866e30e026ad259488631fa3a4688067",
+    "bytes": 39154,
+    "sha256": "9ee628076b0d06e1daef59f61ac351b5fcce5bde7e1477173f7d993695559dc2"
+  },
+  "replacements": [
+    {
+      "before": "CONTINUATION006",
+      "after": "CONTINUATION007",
+      "occurrences": 14
+    },
+    {
+      "before": "continuation006",
+      "after": "continuation007",
+      "occurrences": 2
+    },
+    {
+      "before": "assert spec[\"source_checkpoint\"]==\"b513b6f7957b99e0095b1811d3c1f7531b073aff\"",
+      "after": "assert spec[\"source_checkpoint\"]==\"40960db536fbf04d09396af17a1878848f4bd25e\"",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"expected_rows\"]==31921 and spec[\"expected_duplicate_rows\"]==0",
+      "after": "assert spec[\"expected_rows\"]==32282 and spec[\"expected_duplicate_rows\"]==0",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"expected_positive_bytes\"]==10214894",
+      "after": "assert spec[\"expected_positive_bytes\"]==10330196",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"expected_attempt_records\"]==29051 and spec[\"expected_raw_attempt_bytes\"]==12195379",
+      "after": "assert spec[\"expected_attempt_records\"]==29435 and spec[\"expected_raw_attempt_bytes\"]==12356000",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"minimum_union_coverage\"]==7075395",
+      "after": "assert spec[\"minimum_union_coverage\"]==7090261\n    assert spec[\"expected_prior_union\"]=={\"records\":31921,\"covered\":7086478,\"retained_originals\":31726}\n    assert spec[\"expected_rebuild\"]=={\"records\":32282,\"covered\":7090261,\"retained_originals\":32087}",
+      "occurrences": 1
+    },
+    {
+      "before": "\"queries_per_round\":128,\"rounds\":3",
+      "after": "\"queries_per_round\":512,\"rounds\":3",
+      "occurrences": 1
+    },
+    {
+      "before": "assert len(spec[\"positive_pieces\"])==10 and len(spec[\"attempt_pieces\"])==9",
+      "after": "assert len(spec[\"positive_pieces\"])==11 and len(spec[\"attempt_pieces\"])==10",
+      "occurrences": 1
+    },
+    {
+      "before": "pins=inputs(spec);premise=operational_premise(spec)",
+      "after": "pins=inputs(spec);premise=operational_premise(spec);prior=prior_candidate_run(spec)",
+      "occurrences": 1
+    },
+    {
+      "before": "\"candidate_only\":True,\"complete_source\":False,\"inputs\":pins,\"copies\":copies,\"operational_premise\":premise}))",
+      "after": "\"candidate_only\":True,\"complete_source\":False,\"inputs\":pins,\"copies\":copies,\n        \"operational_premise\":premise,\"prior_candidate_run\":prior}))",
+      "occurrences": 1
+    },
+    {
+      "before": "assert count==31921 and duplicates==0 and size==10214894",
+      "after": "assert count==32282 and duplicates==0 and size==10330196",
+      "occurrences": 1
+    },
+    {
+      "before": "assert attempts==29051 and attempt_bytes==12195379",
+      "after": "assert attempts==29435 and attempt_bytes==12356000",
+      "occurrences": 1
+    },
+    {
+      "before": "assert seed[\"original_records\"]==31921 and seed[\"attempt_records\"]==29051",
+      "after": "assert seed[\"original_records\"]==32282 and seed[\"attempt_records\"]==29435",
+      "occurrences": 1
+    },
+    {
+      "before": "seen=set();consumed=0;prefix=None",
+      "after": "seen=set();consumed=0;prefix=None;prior_union=None",
+      "occurrences": 1
+    },
+    {
+      "before": "nonlocal consumed,prefix",
+      "after": "nonlocal consumed,prefix,prior_union",
+      "occurrences": 1
+    },
+    {
+      "before": "                            row=original(line,r);key=r.encoded(row)",
+      "after": "                            if consumed==31921:\n                                assert cover.statistics[\"probes\"]==31921 and cover.next_token==31727\n                                values,count=cover.copy();r.runtime.collect_and_check()\n                                assert count==7086478\n                                del values;gc.collect()\n                                prior_union={\"records\":31921,\"covered\":count,\"retained_originals\":31726}\n                            row=original(line,r);key=r.encoded(row)",
+      "occurrences": 1
+    },
+    {
+      "before": "assert consumed==31921 and cover.statistics[\"probes\"]==31921",
+      "after": "assert consumed==32282 and cover.statistics[\"probes\"]==32282",
+      "occurrences": 1
+    },
+    {
+      "before": "assert prefix==spec[\"expected_smoke_prefix\"]",
+      "after": "assert prefix==spec[\"expected_smoke_prefix\"] and prior_union==spec[\"expected_prior_union\"]",
+      "occurrences": 1
+    },
+    {
+      "before": "assert 7075395<=count<=7160234",
+      "after": "assert count==7090261 and len(retained)==32087",
+      "occurrences": 1
+    },
+    {
+      "before": "\"input_originals\":consumed,\"smoke_prefix\":prefix,\"covered\":count,",
+      "after": "\"input_originals\":consumed,\"smoke_prefix\":prefix,\"previous_union_prefix\":prior_union,\"covered\":count,",
+      "occurrences": 1
+    },
+    {
+      "before": "\"--queries\",0 if zero else 128",
+      "after": "\"--queries\",0 if zero else 512",
+      "occurrences": 1
+    },
+    {
+      "before": "assert 0<=report[\"queries\"]<=128 and previous<=report[\"covered\"]<=7160234",
+      "after": "assert 0<=report[\"queries\"]<=512 and previous<=report[\"covered\"]<=7160234",
+      "occurrences": 1
+    },
+    {
+      "before": "assert count<=384",
+      "after": "assert count<=1536",
+      "occurrences": 2
+    },
+    {
+      "before": "assert union[\"input_originals\"]==31921 and union[\"covered\"]>=7075395",
+      "after": "assert union[\"input_originals\"]==32282 and union[\"covered\"]==7090261\n            assert union[\"retained_originals\"]==32087",
+      "occurrences": 1
+    },
+    {
+      "before": "def prepared(spec,out):",
+      "after": "\ndef prior_candidate_run(spec):\n    p=spec[\"prior_006\"];prefix=\"exploration/recovered_second_frontier001/adversarial/main60_continuation006\"\n    out=prefix+\"/runs/actions-48997856076-1\"\n    assert p[\"run_id\"]==48997856076 and p[\"head\"]==\"16b5c9a82541c7310fcc44d7f90e6461433bb8dc\"\n    old=read(safe(p[\"authority\"]).read_bytes())\n    assert old[\"format\"]==\"MAIN60-VERIFIED-MEMORY-CONTINUATION006-AUTHORITY-V1\"\n    assert old[\"prefix\"]==prefix and old[\"source_checkpoint\"]==\"b513b6f7957b99e0095b1811d3c1f7531b073aff\"\n    assert old[\"profile\"]==spec[\"profile\"] and len(old[\"files\"])==52\n    fixed={**{n:part(v) for n,v in old[\"files\"].items()},p[\"authority\"]:meta(safe(p[\"authority\"]))}\n    assert all(n in spec[\"files\"] and part(spec[\"files\"][n])==v for n,v in fixed.items())\n    previous=read(safe(p[\"preparation\"]).read_bytes())\n    assert previous[\"format\"]==\"MAIN60-CONTINUATION006-PREPARATION-V1\"\n    assert previous[\"candidate_only\"] is True and previous[\"complete_source\"] is False\n    assert previous[\"inputs\"]==fixed and old[\"runtime_copies\"]==spec[\"runtime_copies\"]\n    copies={out+\"/runtime/\"+n:part(old[\"files\"][source]) for n,source in old[\"runtime_copies\"].items()}\n    provenance=encoded({\"format\":\"MAIN60-CONTINUATION006-PRIVATE-COPIES-V1\",\"candidate_only\":True,\n        \"complete_source\":False,\"mapping\":old[\"runtime_copies\"],\"source_inputs\":fixed,\n        \"old_runtime_or_lease_reused\":False})\n    copies[out+\"/runtime/copied_inputs.json\"]={\"bytes\":len(provenance),\n        \"sha256\":hashlib.sha256(provenance).hexdigest()}\n    assert previous[\"copies\"]==copies\n    prepared_inputs={**fixed,p[\"preparation\"]:meta(safe(p[\"preparation\"])),**copies}\n    seed=read(safe(p[\"seed\"]).read_bytes())\n    assert seed[\"format\"]==\"MAIN60-CONTINUATION006-SEED-V1\" and seed[\"inputs\"]==prepared_inputs\n    assert seed[\"original_records\"]==31921 and seed[\"attempt_records\"]==29051\n    assert seed[\"duplicate_originals\"]==0 and seed[\"positive_prefix\"]==part(spec[\"positive_checkpoints\"][\"10\"])\n    assert seed[\"attempts_are_scheduling_only\"] is True and seed[\"worker_lease_or_selector_seeded\"] is False\n    union=read(safe(p[\"union\"]).read_bytes())\n    assert union[\"format\"]==\"MAIN60-CONTINUATION006-FRESH-UNION-V1\"\n    assert union[\"candidate_only\"] is True and union[\"complete_source\"] is False\n    assert union[\"inputs\"]==prepared_inputs and union[\"seed\"]==meta(safe(p[\"seed\"]))\n    assert union[\"input_originals\"]==31921 and union[\"covered\"]==7086478 and union[\"retained_originals\"]==31726\n    assert union[\"statistics\"][\"probes\"]==31921 and union[\"runtime_restored\"] is True\n    assert union[\"rss_ceiling_kib\"]==245760 and union[\"no_old_selector_or_source_validity_premise\"] is True\n    zero=read(safe(p[\"zero\"]).read_bytes())\n    assert zero[\"format\"]==\"MAIN60-CONTINUATION006-ZERO-QUERY-PASS-V1\" and zero[\"inputs\"]==prepared_inputs\n    assert zero[\"union_report\"]==meta(safe(p[\"union\"])) and zero[\"worker_lease\"]==meta(safe(p[\"worker_inputs\"]))\n    assert zero[\"covered\"]==7086478 and zero[\"retained_originals\"]==31726\n    assert zero[\"all_selector_flags_and_rows_equal\"] is True and zero[\"original_seed_unchanged\"] is True\n    lease=read(safe(p[\"worker_inputs\"]).read_bytes())\n    assert lease[\"format\"]==\"SHARED-EARLY0-MAIN60-DISCOVERY-INPUTS-V1\"\n    assert all(prepared_inputs.get(n)==v for n,v in lease[\"inputs\"].items())\n    result=read(safe(p[\"result\"]).read_bytes())\n    assert result[\"format\"]==\"MAIN60-CONTINUATION006-RUN-RESULT-V1\"\n    assert result[\"candidate_only\"] is True and result[\"complete_source\"] is False\n    assert result[\"error\"] is None and result[\"rounds_requested\"]==result[\"rounds_passed\"]==3\n    assert result[\"profile\"]==spec[\"profile\"] and len(result[\"rounds\"])==3\n    assert sum(x[\"queries\"] for x in result[\"rounds\"])==384\n    assert sum(x[\"positive_queries\"] for x in result[\"rounds\"])==361\n    assert max(x[\"rss\"] for x in result[\"rounds\"])==211316\n    for i,row in enumerate(result[\"rounds\"]):\n        assert row[\"round\"]==i+1 and 0<=row[\"positive_queries\"]<=row[\"queries\"]<=128\n        assert row[\"rss\"]<=245760 and row[\"parameters\"][\"search_budget_seconds\"]==170\n        assert row[\"parameters\"][\"axes\"]==[1,2,0] and row[\"parameters\"][\"seed\"]==spec[\"profile\"][\"seeds\"][i]\n    final=result[\"rounds\"][-1]\n    assert final[\"covered\"]==7090261 and final[\"retained_originals\"]==32087\n    assert final[\"remaining_by_flag\"]=={\"0\":66665,\"1\":11,\"2\":3299,\"3\":9}\n    assert final[\"positive\"]==part(spec[\"positive_checkpoints\"][\"11\"])\n    assert final[\"attempts\"]=={\"bytes\":4755944,\n        \"sha256\":\"f13b27e53798709d2bddd08d105601b62f14f37cde2b875378c1b952b52a3f6e\"}\n    return {\"run_id\":p[\"run_id\"],\"head\":p[\"head\"],\n        \"reports\":{key:meta(safe(p[key])) for key in (\"authority\",\"preparation\",\"seed\",\"union\",\"zero\",\"worker_inputs\",\"result\")},\n        \"source_originals\":31921,\"new_actual_originals\":361,\"new_attempt_occurrences\":384,\n        \"final_originals\":32282,\"final_covered\":7090261,\"final_retained_originals\":32087,\n        \"max_reported_completed_round_rss_kib\":211316,\"rss_ceiling_kib\":245760,\n        \"elapsed_driver_seconds\":result[\"seconds\"],\"old_runtime_or_selector_or_lease_reused\":False}\n\ndef prepared(spec,out):",
+      "occurrences": 1
+    }
+  ],
+  "mechanical_replay_exact": true,
+  "protected_functions": [
+    "original",
+    "snapshot",
+    "zero_check",
+    "lifecycle",
+    "bounded",
+    "writer_lock",
+    "same_file",
+    "loaded",
+    "operational_premise",
+    "recheck",
+    "safe",
+    "exact",
+    "atomic",
+    "read"
+  ],
+  "protected_comparison": "Exact source blocks after undoing006/007 labels and trimming trailing blank lines.",
+  "worker_unchanged": {
+    "git_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+    "bytes": 16218,
+    "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+  },
+  "workflow_source": {
+    "blob": "a5a3356c4e59d1a838bebed4d4575bffd0580c82",
+    "bytes": 6826,
+    "sha256": "59fdcf613572480db7448cacfa34e2d84719402397885ebc9275c0dff7bc93c7"
+  },
+  "workflow_replacements": [
+    {
+      "before": "name: Continue main60 with the verified memory worker",
+      "after": "name: Continue main60 after the measured006 result",
+      "occurrences": 1
+    },
+    {
+      "before": "continuation006",
+      "after": "continuation007",
+      "occurrences": 8
+    },
+    {
+      "before": "4cb20da040770421a9a5a93aaf80ae2923e185fd",
+      "after": "6f83fbb7fc119dc2e43dee3efe9a5d84bcd38b9c",
+      "occurrences": 1
+    },
+    {
+      "before": "799d5d48b2314500a506572e8f803672817e65a7a10b403dd07c9e0fe6216647",
+      "after": "023668cc1195ad08e18f21f7fcaf002583423d49d376c6a0b328000f192084c9",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-VERIFIED-MEMORY-CONTINUATION006-AUTHORITY-V1",
+      "after": "MAIN60-VERIFIED-MEMORY-CONTINUATION007-AUTHORITY-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "b513b6f7957b99e0095b1811d3c1f7531b073aff",
+      "after": "40960db536fbf04d09396af17a1878848f4bd25e",
+      "occurrences": 1
+    },
+    {
+      "before": "assert len(spec[\"files\"])==52",
+      "after": "assert len(spec[\"files\"])==63",
+      "occurrences": 1
+    },
+    {
+      "before": "print(\"Exact52 inputs authenticated. Candidate-only union coverage will be freshly measured.\",flush=True)",
+      "after": "print(\"Exact63 inputs authenticated. Candidate-only32282-original coverage must freshly rebuild to7090261.\",flush=True)",
+      "occurrences": 1
+    },
+    {
+      "before": "Rebuild from empty and run at most384 native queries",
+      "after": "Rebuild from empty and run at most1536 native queries",
+      "occurrences": 1
+    }
+  ],
+  "scope": {
+    "new_immutable_basis": "40960db536fbf04d09396af17a1878848f4bd25e",
+    "new_positive_records": 361,
+    "new_attempt_occurrences": 384,
+    "fresh_exact_initial_coverage": 7090261,
+    "queries_per_round_from": 128,
+    "queries_per_round_to": 512,
+    "rounds": 3,
+    "rss_kib": 245760,
+    "active_seconds_per_round": 170,
+    "worker_native_admission_journaling_unchanged": true
+  },
+  "native_or_python_execution": false
+}
