@@ -1,0 +1,45 @@
+{
+  "format": "FIVE-CUBE-REMOTE-CANDIDATE-CHECKPOINT-V1",
+  "parent": "8b4ec7195ce56bd0d7ed759b45047d48baf7b82e",
+  "public_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "public_CI": {
+    "all_jobs_success": 82,
+    "lean_success": true,
+    "second123_replay_run": 48945582959
+  },
+  "canonical39": {
+    "run": 48951337010,
+    "status": "in_progress_at_checkpoint",
+    "publication_not_yet_adopted": true
+  },
+  "candidate_jobs": {
+    "main24": {
+      "required": 7141138,
+      "durable_candidate_coverage": 6555318,
+      "durable_originals": 17283,
+      "fresh_preflight_required": true,
+      "profiles": 2,
+      "rounds_per_profile": 3
+    },
+    "main60": {
+      "required": 7160234,
+      "durable_positive_journal_records": 10295,
+      "durable_attempt_records": 5026,
+      "fresh_preflight_required": true,
+      "rounds": 3
+    }
+  },
+  "proof_boundary": {
+    "new_complete_source": false,
+    "new_first_move_class": false,
+    "empty_board_solved": false,
+    "new_Lean_instance": false
+  },
+  "native_workspace": "offline",
+  "workflows_write_git_refs": false,
+  "notes": [
+    "No later lost candidate coverage or finite-book bytes are recovered by implication.",
+    "All new actual candidates retain fresh public checking and durable original journals.",
+    "Fresh canonical39 and independent complete-source gates remain separate from candidate searches."
+  ]
+}

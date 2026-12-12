@@ -1,0 +1,25 @@
+{
+  "format": "SHARED91-RECOVERY-WORKFLOW-READONLY-V1",
+  "review_passed": true,
+  "workflow": {
+    "blob": "b327734555310cb6979bc5166f9ad2ba629c3aed",
+    "bytes": 20448,
+    "sha256": "a94ed0e2a5415c7f92fdd15a29d8cb63d2fbd407322cfba0f2a40afa5b876980"
+  },
+  "candidate_tool_review": {
+    "blob": "a7064de1364f558b667b207e577561a3ef01900f",
+    "sha256": "38d56246db449c0c9bc4cf8d6b8b4d34fa722bf2c17d50337585990d19728a55"
+  },
+  "native_or_source_replay": false,
+  "findings": [],
+  "checks": [
+    "Explicit workflow/five proposal file triggers exclude actions_runs outputs and unrelated recovery jobs",
+    "All Actions use full commit pins, contents:read and checkout persist-credentials:false",
+    "Both quiet queues require successful preflight, same workflow commit and exact bounded report decompression/hash/pin checks",
+    "CLI matches reviewed worker: quiet-only, axis orders1/0 then0/1, preferred83/81, seeds9101/19101,3x170s search plus600s reconstruction and900s subprocess bounds",
+    "Preflight diagnostic never supplies a source receipt or old-selector truth; each job independently rebuilds originals",
+    "Always-export preserves a raw journal byte backup with explicit unvalidated/partial suffix metadata, plus validated complete-positive-line export",
+    "Failure/nonzero behavior is retained;60-minute job/46-minute search/3-minute export provide bounded operation",
+    "No Git refs, publication or complete-source claim"
+  ]
+}

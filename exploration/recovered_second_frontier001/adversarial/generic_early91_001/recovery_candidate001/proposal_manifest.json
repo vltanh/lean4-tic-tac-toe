@@ -1,0 +1,89 @@
+{
+  "format": "SHARED91-RECOVERY-CANDIDATE-PROPOSAL-V1",
+  "checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "candidate_only": true,
+  "complete_source": false,
+  "native_execution_performed": false,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/prepare.py": {
+      "bytes": 11436,
+      "sha256": "300419cdc0f8e101e4f4be1ff763432caccdf178b8c2238fdf54a5c0ef983324",
+      "git_blob": "dd62256a4838926c0e32d5fa7b23b5d67d87859d",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/domains_template.py": {
+      "bytes": 2709,
+      "sha256": "876b41ec898dc70725b62a632f5619f1a28093d84b203a0de57bce0dfe8ff287",
+      "git_blob": "449c096ba4bd7ac779d8cb2f2c5dd5aeac705185",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/preflight.py": {
+      "bytes": 4751,
+      "sha256": "0a96226f73f17530ea58b51d520270de66efae93f8593d06f9fb83c4b995fa6d",
+      "git_blob": "b7e9df9c5081947e73e4e6c15d6587f347173173",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/run_bounded.py": {
+      "bytes": 8259,
+      "sha256": "50a741ba3d86b40d48c5566a6d6ce0c0bcb878774aac963e2963a7e65f9071bd",
+      "git_blob": "791ff41c23669b8df8196bfb93aed38c0466c29d",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/README.md": {
+      "bytes": 4362,
+      "sha256": "ea25c2fed87194f84faf6a1d42d11c2513ff4ea2cd74150f69939d33f23c5346",
+      "git_blob": "348381bbfd5dd8ba1944412bb0e59e4f7afac10e"
+    }
+  },
+  "expected_generated_files": {
+    "domains.py": {
+      "bytes": 2709,
+      "sha256": "876b41ec898dc70725b62a632f5619f1a28093d84b203a0de57bce0dfe8ff287"
+    },
+    "common.py": {
+      "bytes": 3932,
+      "sha256": "aefbe64f1db0453dfb8d9a48867cdd516091e6345543cfe63e248bf3f23155cb"
+    },
+    "coverage.cpp": {
+      "bytes": 9660,
+      "sha256": "5a449ffa247c6a19b81fdba4de214a6fbb013ac4b1b4b7fa9fa5f8a71aaa4c77"
+    },
+    "marking.py": {
+      "bytes": 7375,
+      "sha256": "5808412fd07b28d07e2df58c8e6e1881f278d36235af3d8d11447cefa213a980"
+    },
+    "worker.py": {
+      "bytes": 16947,
+      "sha256": "a44212bc38c90dad55931859064dc26120a214b5b849489417cb4f4c3535ad47"
+    },
+    "engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    }
+  },
+  "archive": {
+    "git_blob": "04b2685f5b37cceb13292b95fa8e3b9028fe33d5",
+    "bytes": 9390098,
+    "sha256": "f45c8d818802a51c7edfb95d78b4889405c5788498189806533fe18d053f6488",
+    "members": 72
+  },
+  "baseline": {
+    "original_rows": 17283,
+    "reported_covered": 6555318,
+    "required_states": 7141138,
+    "candidate_gaps": 585820,
+    "manifest_sha256": "eed5e41650f17866d1970ab7e663d409ba44ed649b1d88c14fb0c66559a3615f",
+    "table_sha256": "1657da91cf2a942d2cf3e92ba2f75efc517f47d82e34709141f1491599f8deee"
+  },
+  "unrecovered": [
+    "24,430-original gzip and its payload",
+    "later main24 quiet campaign journals and snapshots",
+    "80 fork originals and five finite fork policy payloads"
+  ],
+  "unchanged_proof_boundary": "six frozen generic_early91_001/source_proof files plus the five completed small-source contracts",
+  "verification_status": "All donor replacement occurrences checked in JavaScript; all four new code blobs read back exactly. Python compilation, native geometry, reconstruction and admission smoke remain required in Actions."
+}

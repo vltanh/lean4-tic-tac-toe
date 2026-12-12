@@ -1,0 +1,50 @@
+{
+  "format": "MAIN60-ACTIONS-CANDIDATE-READONLY-V1",
+  "reviewer": "adversarial",
+  "status": "PASS",
+  "files": {
+    "driver": {
+      "git_blob": "378baad27abc4e3ad68cf7db4c20abc3fb6fadca",
+      "bytes": 12345,
+      "sha256": "9b781f3d6e973d664a62b9ec554ca40e30d6098f3841d2414368d706670ef268"
+    },
+    "baseline": {
+      "git_blob": "e6c0ad8baab841a4ed266cd745c512c0ad210358",
+      "bytes": 6695,
+      "sha256": "be27699d7ac4a1291ca858b5d86aa43d0e04ddbd9915b50103b86167e680affb"
+    },
+    "workflow": {
+      "git_blob": "bb27fcc88d767e5b5ebb3a2f896a2310e9e35ac2",
+      "bytes": 2320,
+      "sha256": "a67cd0fc5dab0674736e4e4d2a57265c49b5d1fbf676ffc290493806ada0643f"
+    },
+    "restore": {
+      "git_blob": "60f9af008b6714661d3cc2a602e068278a282946",
+      "sha256": "324f2eb12f6783564f0d8ee9fd049cd2c4b47472139bc0030813950d98ed472b"
+    },
+    "bundle": {
+      "git_blob": "eecbe4f5da05ecc818a2595af2f0b8888bf459f9",
+      "sha256": "7660d627f4576519837e837c5320899a6b3781d1461d471789b43eb6c25c3f36"
+    }
+  },
+  "checks": [
+    "Every durable041 candidate file and both042 restore inputs are authenticated before restoration/execution.",
+    "Restorer validates the exact fourteen-code-file bundle and historical bootstrap hashes; no source data or completed receipt is installed.",
+    "New copied_inputs provenance explicitly disclaims historical metadata recovery.",
+    "Exact10295 positive and5026 attempt records seed the new output; originals are reconstructed fromempty, with no historical selector input.",
+    "Mandatory independent source geometry and candidate-native full classification agree on7154957quiet/11wins/5223fours/54forks.",
+    "Three-kind public acceptance smoke uses actual occupied sets and forced replies.",
+    "All baseline files, including marking and engine code, enter preflight pins; load_baseline and recorded pins are rechecked before/after discovery rounds.",
+    "Unchanged worker_v3 retains fresh actual query/witness acceptance and fsynced original-before-nonce commit.",
+    "Three rounds are process-group bounded; workflow always exports immutable snapshots and only the new complete journal suffix, with partial trailing bytes reported.",
+    "Workflow has contents:read, pinned actions and no ref/publication mutation.",
+    "Final trigger-only refinement names driver/baseline files explicitly so later results do not retrigger jobs."
+  ],
+  "findings_fixed": [
+    "Added exact042 restorer/bundle pins before execution.",
+    "Closed preflight/run marking-and-engine dependency map."
+  ],
+  "execution_performed": false,
+  "native_or_source_replay_performed": false,
+  "complete_source": false
+}

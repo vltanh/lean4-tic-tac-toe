@@ -1,0 +1,33 @@
+{
+  "format": "MAIN24-RECOVERY-ROOT-STATIC-REVIEW-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "prepare.py": {
+      "bytes": 11436,
+      "sha256": "300419cdc0f8e101e4f4be1ff763432caccdf178b8c2238fdf54a5c0ef983324"
+    },
+    "run_bounded.py": {
+      "bytes": 8259,
+      "sha256": "50a741ba3d86b40d48c5566a6d6ce0c0bcb878774aac963e2963a7e65f9071bd"
+    },
+    "preflight.py": {
+      "bytes": 4751,
+      "sha256": "0a96226f73f17530ea58b51d520270de66efae93f8593d06f9fb83c4b995fa6d"
+    },
+    "domains_template.py": {
+      "bytes": 2709,
+      "sha256": "876b41ec898dc70725b62a632f5619f1a28093d84b203a0de57bce0dfe8ff287"
+    }
+  },
+  "archive_whitelist_and_sha256_bound": true,
+  "donor_bytes_and_proof_domain_bound": true,
+  "original_only_coverage_rebuild": true,
+  "complete_old_union_equivalence_preflight": true,
+  "three_kind_actual_acceptance_smoke": true,
+  "new_admissions_keep_public_check_and_journal_before_nonce": true,
+  "source_proof_files_unchanged": true,
+  "exclusions": "123 actual X wins and 18,984 delegated carriers independently classified",
+  "export": "Lossless full artifact; complete positive journal lines in gzip/base64; omitted partial final line recorded",
+  "validation": "Static review only. Fresh preflight and execution are still required. No completed source receipt follows from this code."
+}
