@@ -1,0 +1,138 @@
+{
+  "format": "SECOND30-CONDITIONAL-PUBLICATION004-DELIVERY-V1",
+  "draft_only": true,
+  "canonical_replay_complete_claimed": false,
+  "public_files_installed": false,
+  "git_refs_changed": false,
+  "native_execution_performed": false,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "authenticated_research_commit": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "requires_all_39_fresh_canonical_receipts": true,
+  "requires_exact_trusted_actions_release_sha256": true,
+  "research_checkpoint_files": {
+    "exploration/recovery_checkpoint/second30_canonical/publication004/draft_manifest.json": {
+      "git_blob": "e95549e940250796d945daf4f422d03e4651d3d5",
+      "bytes": 20354,
+      "sha256": "d4124177a4583e9e2ab0cd61631b63513c11523b3e6eaae73c17a50eb6417ca1",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/draft_bundle001.json": {
+      "git_blob": "0359c1fa7a4f209c10a03716004f1d1e130ce001",
+      "bytes": 234421,
+      "sha256": "f1be05d4f11c6cdd1b5cd5fe26f45305da0baef099029bc2c7369d7106e3efcb",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/validate_publication.py": {
+      "git_blob": "fbb2e3616890c49333f325ccf05099cc1f8bf9c2",
+      "bytes": 9828,
+      "sha256": "b8da63c0492e3312400b32eacbdf1fd86f7ecac4169ddaa154922040eb8d03b1",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/overview_changes.json": {
+      "git_blob": "87eac9dc70d1b169b3c2ee066a686ea21d2881e0",
+      "bytes": 10182,
+      "sha256": "703d09bea73bcc311045cd98b51cc4c56e56838db62d3b7dc734a7720bd73f75",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/README.md": {
+      "git_blob": "76af9009d814d115f5fe67ed97612d4ed71cbb90",
+      "bytes": 2332,
+      "sha256": "621f77f3869725b240d4b15990216698bcdb35f0b5f99fa3acc9f3c5fcc6e28d",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/reviews/invocation_readonly001.json": {
+      "git_blob": "f401f116c77940ee8d7b2d2c4c70d8675bf3f5eb",
+      "bytes": 3321,
+      "sha256": "d2f8a0dc1ac60d563221c883632feae5999e29a66fe2aa0016142d4dde37e03e",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication004/reviews/publication_addendum_readonly001.json": {
+      "git_blob": "edf95a7f11de87f1c879c12237902b534b51d189",
+      "bytes": 2980,
+      "sha256": "96d98f5014d8d2f51658705f322ae2c4a84c0869c03688ffe932ae247443892e",
+      "readback_exact": true
+    }
+  },
+  "public_draft_files": {
+    ".github/workflows/second30_composition.yml": {
+      "git_blob": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "bytes": 2233,
+      "sha256": "81af0f3df3ad34087c48e5e7ec089bed36b902df8a5ce990099de7e0bf7bdb54",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "README.md": {
+      "git_blob": "d16054a147222353735bd9ce68ef63fc1b6e8821",
+      "bytes": 18478,
+      "sha256": "fd0614f795b06aba0d324214ee846cf2bb3aa2e3f9cba53ff94060b06fc62de3",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "6ba5297e77098c778262b19a2dc9b5ad22e978c8",
+        "bytes": 18397,
+        "sha256": "dd4e9a3a7faf415c94c2eabaef9a55fe0621dd563b6ff18c45e9511f01d0d5b3"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/CURRENT_FRONTIER.md": {
+      "git_blob": "e208432298bf60493dae8025fe11be49d35c2655",
+      "bytes": 45250,
+      "sha256": "604c19e9abff92f438b6d67a018d4a5b68d7323849c6197a708a3242c500d000",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "4b3ebf9caa3921b9e374c143d962efe1bdc71afe",
+        "bytes": 44117,
+        "sha256": "cdf2da752d82f11d91a2b530438d479e8d679985c99aa9cc4b58f60f9f592466"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/README.md": {
+      "git_blob": "e562181ef5e5e68e35ed44ff6d0ddb887398121e",
+      "bytes": 86860,
+      "sha256": "18aa695e0ad704fd355ca73bcc20dbf7074d62d6a6cc3a808f9e2c2e6feb78cd",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "39215636ac2dff2218ddcb82fc1b5c28803a9d38",
+        "bytes": 86218,
+        "sha256": "11962fc3e15db239f01c29545c4daa51b05c785455a70a7bb5abdaed240e999e"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/recovered_second_1_30/README.md": {
+      "git_blob": "7ced677fc16151432bc9a149cc7e2573f00cc43a",
+      "bytes": 6754,
+      "sha256": "bbaf5d13da7236e6965ff6c11ccdb8f910ca4eab9708528fd7265e06f51b71c5",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/ci.py": {
+      "git_blob": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "bytes": 3148,
+      "sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/gate_manifest.json": {
+      "git_blob": "e36834cfd8e5d7b1fda947461b2af09d56263876",
+      "bytes": 21643,
+      "sha256": "f4dcc43a6853cf0fb60c2d2b65bea7a20512a1099027d273ba404c1944aa01dd",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    }
+  },
+  "replay_provenance": {
+    "prior_fresh_actions_run": 48951337010,
+    "prior_fresh_receipts_revalidated": 31,
+    "new_fresh_continuation_gates": 8,
+    "historical_research_receipts_adopted": false,
+    "all_39_replayed_in_one_run": false,
+    "strict_numeric_semantic_comparisons": true
+  },
+  "source_proof_files_changed": false,
+  "ancestor_initializers_added": false,
+  "review_status": "Replay004 invocation and publication addendum passed independent read-only reviews. Publication remains conditional.",
+  "concise_scope": "Separate ordinary second30/O2=31 and second94/O2=91 contracts; 659 fixed-O2 thirds and 12 known second choices; no whole-first, empty-board or new concrete Lean claim."
+}

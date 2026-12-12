@@ -1,0 +1,45 @@
+{
+  "format": "SECOND30-PUBLICATION-GUARD-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Static authority, exact restoration, draft schema, hash validator and export boundary only",
+  "reviewed_driver": {
+    "git_blob": "2d3a07bd570483d0ad296e9fa63146fcac15eec8",
+    "bytes": 9389,
+    "sha256": "4422eb583727fc35cbb2ffe34c104e3909db1b8cf63a50ae019067b74acecf40"
+  },
+  "reviewed_draft_manifest": {
+    "git_blob": "e95549e940250796d945daf4f422d03e4651d3d5",
+    "bytes": 20354,
+    "sha256": "d4124177a4583e9e2ab0cd61631b63513c11523b3e6eaae73c17a50eb6417ca1"
+  },
+  "reviewed_validator": {
+    "git_blob": "fbb2e3616890c49333f325ccf05099cc1f8bf9c2",
+    "bytes": 9828,
+    "sha256": "b8da63c0492e3312400b32eacbdf1fd86f7ecac4169ddaa154922040eb8d03b1"
+  },
+  "reviewed_draft_bundle": {
+    "git_blob": "0359c1fa7a4f209c10a03716004f1d1e130ce001",
+    "bytes": 234421,
+    "sha256": "f1be05d4f11c6cdd1b5cd5fe26f45305da0baef099029bc2c7369d7106e3efcb"
+  },
+  "findings": [
+    "Requires a clean disposable checkout at immutable public base c7c2b073; no Git ref/index mutation.",
+    "The externally pinned spec must bind successful Actions run48957228457, exact committed compressed/raw continuation bundle and exact final release hash.",
+    "Restoration checks every new canonical file against both bundle and summary hashes, then the exact release proof-file map.",
+    "The prior31 fresh receipt set and eight pending-gate set are disjoint and exactly cover39; historical research receipt adoption and one-run replay claims are rejected.",
+    "The publication004 bundle has seven UTF-8 content entries with no encoding field; the driver correctly checks exact manifest/validator text and all seven pins.",
+    "Only declared new support paths and three old-pinned overview documents are installed; the unchanged validator independently rejects any overlap with the proof-input closure.",
+    "The unchanged validator requires all39 complete canonical receipts, strict gate modes, all public input hashes and the trusted exact release hash; numeric semantics are not waived.",
+    "Source gates are not repeated. The result contains exact publication file pins after a final rehash and preserves namespace-root initializer absence."
+  ],
+  "conditional_requirements": [
+    "The completed canonical bundle/spec and final workflow are not yet reviewed inputs here; root must bind them to the actual successful continuation and reviewed driver.",
+    "This review does not assert completed canonical replay, successful guard execution or publication."
+  ],
+  "optional_note": "An explicit final219-file assertion would make the expected bookkeeping count visible; the authenticated release/manifest already determine the exact set.",
+  "native_execution_performed": false,
+  "source_gates_replayed": false,
+  "files_modified": false,
+  "git_refs_changed": false,
+  "publication_claimed": false
+}

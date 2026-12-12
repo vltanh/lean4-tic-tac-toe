@@ -1,0 +1,58 @@
+{
+  "format": "SECOND30-PUBLIC-OVERVIEW-DRAFT-DELTAS-V1",
+  "draft_only": true,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "requires_all_39_fresh_canonical_receipts": true,
+  "changes": [
+    {
+      "path": "README.md",
+      "old": "The [five-cube research](ordinary-5x5x5/README.md) supplies verified defensive continuations and opening reductions. Its [current frontier](ordinary-5x5x5/CURRENT_FRONTIER.md) records 52,749 complete fourth-position continuations and 654 third-position continuations in the stated fixed O frames. The new [second123 composition](ordinary-5x5x5/recovered_second_1_123/README.md) completes X2=123/O2=31 after X1=1/O1=62, covering all 121 third entries and 14,399 fourth interfaces. Exact symmetry closure adds 109 thirds. The ten known complete second-X choices in that first-move frame are {0,4,37,57,67,87,120,121,123,124}. No entire first-move class is closed. The empty-board game remains open. Most source certificates and opening compositions are external Python/C++/JavaScript proofs. The four small [h20/h100](ordinary-5x5x5/FiveCube/H20Guard/README.md) and [h24/h104](ordinary-5x5x5/FiveCube/H24Guard/README.md) guards have complete kernel-checked Lean proofs.",
+      "new": "The [five-cube research](ordinary-5x5x5/README.md) supplies verified defensive continuations and opening reductions. Its [current frontier](ordinary-5x5x5/CURRENT_FRONTIER.md) records 52,749 complete fourth-position continuations and 659 third-position continuations in the stated fixed O frames. The new [second30 and second94 contracts](ordinary-5x5x5/recovered_second_1_30/README.md) defend X2=30/O2=31 and X2=94/O2=91 after X1=1/O1=62; each checks all 121 third entries and 14,399 fourth interfaces. Their separate inventory gate adds five thirds to the preceding 654-position inventory. The twelve known complete second-X choices in that first-move frame are {0,4,30,37,57,67,87,94,120,121,123,124}. No entire first-move class is closed. The empty-board game remains open. Most source certificates and opening compositions are external Python/C++/JavaScript proofs. The four small [h20/h100](ordinary-5x5x5/FiveCube/H20Guard/README.md) and [h24/h104](ordinary-5x5x5/FiveCube/H24Guard/README.md) guards have complete kernel-checked Lean proofs."
+    },
+    {
+      "path": "ordinary-5x5x5/README.md",
+      "old": "The completed [second123 composition](recovered_second_1_123/README.md)\ndefends X2={1,123}, O2={31,62}, binding all 121 third entries and 14,399\nfourth interfaces to four complete ordinary source families and three prior\nthird policies. Its exact inventory gate adds **109 thirds**, bringing the\nfixed-O2={33,62} inventory to **654 thirds**. The standard-O3={33,62,91}\ninventory remains **52,749 fourths**, with 425 thirds using O3=91.\nThe ten known complete second-X choices after X1=1/O1=62 are\n**{0,4,37,57,67,87,120,121,123,124}**; the other 113 legal choices remain\noutside this inventory. No complete first-move class or empty-board result\nfollows. All 32 source/composition gates and the separate inventory gate\nhave fresh canonical receipts. These concrete archives remain external\nPython/C++ proofs, with existing source theorems as explicit premises.\n\n",
+      "new": "The completed [second30 and second94 contracts](recovered_second_1_30/README.md)\ndefend X2={1,30}, O2={31,62} and X2={1,94}, O2={62,91}. Each binds all\n121 third entries and 14,399 fourth interfaces. Their separate inventory\ngate checks five new third transports and all 595 fourth continuations,\nbringing the fixed-O2={33,62} inventory from 654 to **659 thirds**.\nThe standard-O3={33,62,91} inventory remains **52,749 fourths**, with\n425 thirds using O3=91. The twelve known complete second-X choices after\nX1=1/O1=62 are **{0,4,30,37,57,67,87,94,120,121,123,124}**; the other\n111 legal choices remain outside the completed inventory. The whole\nsecond30 and second94 contracts are separate premises; they do not follow\nfrom the fixed-O2 third inventory alone. All **39 source, composition and\ninventory gates** have fresh canonical receipts. These are external\nPython/C++ proofs with existing source theorems as explicit premises.\nNo complete first-move class, empty-board result, or new concrete Lean\ninstance follows.\n\nThe preceding [second123 composition](recovered_second_1_123/README.md)\ndefends X2={1,123}, O2={31,62}, binding all 121 third entries and 14,399\nfourth interfaces to four complete ordinary source families and three\nprior third policies. Its 109 transported thirds raised the inventory\nfrom 545 to **654 thirds**, and its whole strategy brought the known\nsecond-X choices to ten at that milestone. Its 32 source/composition\nreceipts and separate inventory receipt remain unchanged.\n\n"
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "The fixed-O2={33,62} inventory now contains **654 third positions**,\nincluding 425 with O3=91. The new second123 composition completes\nX2=123/O2=31 after X1=1/O1=62. The ten known complete second-X choices\nin that frame are **{0,4,37,57,67,87,120,121,123,124}**; the other 113 legal\nchoices remain outside the completed second-position inventory.",
+      "new": "The fixed-O2={33,62} inventory now contains **659 third positions**,\nincluding 425 with O3=91. The new second30 and second94 contracts complete\nX2=30/O2=31 and X2=94/O2=91 after X1=1/O1=62. The twelve known complete\nsecond-X choices in that frame are\n**{0,4,30,37,57,67,87,94,120,121,123,124}**; the other 111 legal choices\nremain outside the completed second-position inventory. The two new\nwhole-second contracts are distinct from the fixed-O2 third inventory."
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "| Second choice X2=123 after X1=1/O1=62 | The [completed ordinary composition](recovered_second_1_123/README.md) plays O2=31 and checks all 121 third entries and 14,399 fourth interfaces, with four completed source families and three prior third policies. The separate inventory gate checks all 109 new third transports and 12,971 fourth continuations, giving **654 thirds** and ten known second-X choices. All 32 source/composition gates plus the inventory gate have fresh canonical receipts. Existing public source contracts are explicit premises; no whole first-move class or new concrete Lean instance is claimed. |",
+      "new": "| Second choices X2=30 and X2=94 after X1=1/O1=62 | The [completed ordinary contracts](recovered_second_1_30/README.md) play O2=31 and O2=91 respectively. Each binds all 121 third entries and 14,399 fourth interfaces; second94 preserves the entire second30 policy under an exact line-preserving involution. The separate inventory gate checks five new thirds and all 595 fourth continuations, giving **659 thirds** and twelve known second-X choices. All 39 source, composition and inventory gates have fresh canonical receipts. Public source theorems are explicit premises; no complete first-move class or new concrete Lean instance follows. |\n| Earlier second choice X2=123 after X1=1/O1=62 | The [completed ordinary composition](recovered_second_1_123/README.md) plays O2=31 and checks all 121 third entries and 14,399 fourth interfaces, with four completed source families and three prior third policies. The separate inventory gate checks all 109 new third transports and 12,971 fourth continuations, giving **654 thirds** and ten known second-X choices at that milestone. All 32 source/composition gates plus the inventory gate have fresh canonical receipts. Existing public source contracts are explicit premises; no whole first-move class or new concrete Lean instance is claimed. |"
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "These two choices bring the known total to nine; no complete first-move class follows.",
+      "new": "At that milestone these two choices brought the known total to nine; no complete first-move class follows."
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "This adds one third to the fixed-O2 inventory, giving 545;",
+      "new": "That milestone added one third to the fixed-O2 inventory, giving 545;"
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "The four later choices X2=0,4,120,124 bring the current known total to nine of the 123 legal second-X moves.",
+      "new": "The four later choices X2=0,4,120,124 brought the then-known total to nine of the 123 legal second-X moves. Subsequent second123 and second30/94 contracts give the current twelve choices listed above."
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "The second-position adapter and exact census close X2=0/O2=33 and\nX2=4/O2=93 after X1=1, O1=62. The new O3=31 composition also closes\nX2=120/O2=33 and X2=124/O2=93. The nine known complete second-X\nchoices are `{0,4,37,57,67,87,120,121,124}`. The other 114 legal second\nchoices and all full first-move classes still need completed strategies.",
+      "new": "The second-position adapter and exact census close X2=0/O2=33 and\nX2=4/O2=93 after X1=1, O1=62. The O3=31 composition also closes\nX2=120/O2=33 and X2=124/O2=93. The later second123 and second30/94\ncontracts bring the known complete second-X choices to\n`{0,4,30,37,57,67,87,94,120,121,123,124}`. The other 111 legal second\nchoices and all complete first-move classes remain outside this inventory.\nThe finite census does not rule out other defensive policies."
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "O2=`{33,62}`, is now complete with O3=31, bringing the third inventory\nto 545 and completing the second-X=120 route and its X2=124 image.",
+      "new": "O2=`{33,62}`, is complete with O3=31. That milestone brought the third\ninventory to 545 and completed the second-X=120 route and its X2=124 image.\nThe later second123 and second30/94 inventory gates raise the current\nfixed-O2 union to 659 thirds."
+    },
+    {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "old": "the current 545-third union.",
+      "new": "the current 659-third union."
+    }
+  ]
+}

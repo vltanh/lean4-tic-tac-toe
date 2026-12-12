@@ -1,0 +1,70 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT047",
+  "parent": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+  "public_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "public_proof_scope_changed": false,
+  "shadow_repair": {
+    "run_id": 48957228465,
+    "job_id": 150577950626,
+    "conclusion": "success",
+    "parents": 64,
+    "initial_complete_candidates": 11,
+    "final_complete_candidates": 54,
+    "initial_unknown_bindings": 636,
+    "final_unknown_bindings": 17,
+    "initial_distinct_unknown_boards": 581,
+    "final_distinct_unknown_boards": 17,
+    "new_actual_H8_certificates_checked": 564,
+    "newly_filled_bindings": 619,
+    "candidate_only": true,
+    "complete_source": false,
+    "cold_source_gate_still_required": true,
+    "recovery": {
+      "bundle": "shadow_repair001_bundle.json.gz",
+      "compressed": {
+        "bytes": 1305139,
+        "sha256": "1c727bc1af336b0d20586be41b9ac820cb63e3448c99678d5644e8aae2cd8067"
+      },
+      "uncompressed": {
+        "bytes": 8172800,
+        "sha256": "b3041ee7f4bf07260502e832449d3e79fee4c3f13d13f6ad07cdae95559bdc4a"
+      },
+      "authenticated_files": 546,
+      "all_finite_trees_and_journals_preserved": true,
+      "latest_snapshot": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/runs/actions-48957228465-1/snapshots/pass008",
+      "latest_report": "shadow_repair001_latest_report.json",
+      "remaining_boards": "shadow_repair001_missing.json",
+      "old_preflight_payload_in_bundle": false,
+      "continuation_method": "Restore exact final roots/report, run a fresh preflight and use a new output lease; old journals remain provenance, not a matching new lease."
+    }
+  },
+  "canonical": {
+    "run_id": 48957228457,
+    "status_observed": "in_progress",
+    "prior_fresh_receipts": 31,
+    "pending_fresh_gates": 8,
+    "all_numeric_comparisons_strict": true,
+    "complete_canonical_replay_claimed": false
+  },
+  "quiet33": {
+    "run_id": 48956353346,
+    "jobs": 4,
+    "status_observed": "in_progress",
+    "candidate_only": true
+  },
+  "publication004": {
+    "delivery": "18f2bc5420208eb9f05983a377bc8465e95807b0",
+    "seven_research_draft_files_preserved": true,
+    "public_installation_pending": true,
+    "requires_all_39_fresh_receipts_and_exact_release_hash": true,
+    "guard_driver_draft": "publication_guard_draft/driver.py",
+    "guard_review": "publication_guard_draft/review.json",
+    "guard_execution_performed": false,
+    "guard_spec_and_workflow_pending_trusted_complete_bundle": true
+  },
+  "closure": {
+    "whole_first_move_class_complete": false,
+    "empty_board_solved": false,
+    "new_concrete_Lean_instance": false
+  }
+}

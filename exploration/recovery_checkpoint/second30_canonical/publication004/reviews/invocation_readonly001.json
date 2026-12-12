@@ -1,0 +1,79 @@
+{
+  "format": "SECOND30-REPLAY004-MODULE-ENTRYPOINT-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Static narrow delta only; no native/Python execution, canonical source replay, receipt adoption or publication authorization.",
+  "inputs": {
+    "helper": {
+      "git_blob": "0ede54e03a7e0f490f9c299c3d80ae2a761be64d",
+      "bytes": 33517,
+      "sha256": "9f0c3ecac2968e2811fef126ae6d238777d6aed72922291ba81aa3f43c65d23c"
+    },
+    "gates": {
+      "git_blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6",
+      "bytes": 27776,
+      "sha256": "deb8251141701a730e773103928a8230bfdaf9c9db31abc5e481dd4e2fafe5e6"
+    },
+    "ci": {
+      "git_blob": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "bytes": 3148,
+      "sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3"
+    },
+    "release": {
+      "git_blob": "1ff7d990132beceb91536c841400c7b3ac2f8e8d",
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72"
+    }
+  },
+  "prior_review": {
+    "git_blob": "ba372338c458f2157adec6b745cc2e3148be5d81",
+    "sha256": "df485b44acb28b0aef0d644cbc7429677a4d34e31b787c45f9c73acfd0c4da4a",
+    "scope": "Historical all-file CI review remains frozen."
+  },
+  "gate_comparison": {
+    "against": "Previously reviewed replay003 public gate_manifest, including ordinary_union explicit --report.",
+    "unchanged_gates": 38,
+    "changed": [
+      {
+        "id": "early33_controller",
+        "fields": [
+          {
+            "field": "mode",
+            "old": "file",
+            "now": "module"
+          },
+          {
+            "field": "module",
+            "now": "recovered_second_1_30.winning_attack.early33_controller.verify"
+          }
+        ]
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "exact-entrypoint",
+      "result": "PASS",
+      "evidence": "Only early33_controller uses module mode. Both helper and CI require the exact canonical module name and exact path derived from that module; module search uses the target ordinary-5x5x5 directory. All other gates require file mode and no module field."
+    },
+    {
+      "id": "initializer-and-receipt",
+      "result": "PASS",
+      "evidence": "The module invocation restores the documented research package initializer import. No proof file, initializer presence/absence rule, count comparison, loaded-module semantic mapping or proof-input closure check is relaxed."
+    },
+    {
+      "id": "fresh-run-and-CI",
+      "result": "PASS",
+      "evidence": "Recovery still rejects untracked receipts, requires completed dependencies, validates inputs after execution and quarantines failures. CI retains default install-and-byte-compare for early33_controller and temporary --report output for the other38."
+    },
+    {
+      "id": "release",
+      "result": "PASS",
+      "evidence": "make_public_release.py is byte-identical to the reviewed predecessor and still requires all39 passed gates with no failures."
+    }
+  ],
+  "limits": [
+    "The new continuation/seal that carries31 independently fresh receipts is outside this four-file delta review.",
+    "The installed public gate_manifest must be regenerated from these exact GATES, preserving its new module field.",
+    "No fresh replay result or completion is inferred from the corrected invocation."
+  ]
+}

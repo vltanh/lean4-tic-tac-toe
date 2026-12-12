@@ -1,0 +1,513 @@
+{
+  "format": "SECOND30-CONDITIONAL-PUBLICATION-DRAFT-V1",
+  "draft_only": true,
+  "canonical_replay_complete_claimed": false,
+  "installation_requires_all_39_fresh_canonical_receipts": true,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "authenticated_research_commit": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "authenticated_research_outer": {
+    "path": "exploration/recovered_second_frontier001/b30/inventory_closure001/verified.json",
+    "bytes": 321910,
+    "sha256": "8d4e65884c0be5f2c871cde5d45996d9223f7096cc1cd0d31edcc0641b570ea1",
+    "git_blob": "573d9b4b405ea76b78cb90bfbf6975a6b8a956dd"
+  },
+  "canonical_prefix": "ordinary-5x5x5/recovered_second_1_30/",
+  "required_release": "ordinary-5x5x5/recovered_second_1_30/release.json",
+  "required_release_format": "SECOND30-CANONICAL-PUBLIC-RELEASE-V1",
+  "frozen_ci_sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3",
+  "gates": {
+    "normal_double": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/verify_double.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double_verified.json",
+      "complete_field": "complete_source"
+    },
+    "normal_guards": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/verified.json",
+      "complete_field": "complete_source"
+    },
+    "normal_controller": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verified.json",
+      "complete_field": "complete_normal_controller"
+    },
+    "early33_endpoint": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "endpoint"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early33_midpoint": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "midpoint"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early33_intercepted4": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "intercepted4"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early33_main": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early33_controller": {
+      "mode": "module",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verified.json",
+      "complete_field": "complete_ordinary_fifth_family",
+      "module": "recovered_second_1_30.winning_attack.early33_controller.verify"
+    },
+    "early91_corner": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "corner"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early91_force90": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early91_force92": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force92"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early91_force94": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force94"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early91_main24": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "main24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early91_controller": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verified.json",
+      "complete_field": "complete_ordinary_family"
+    },
+    "normal_prefix": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verified.json",
+      "complete_field": "complete_normal_fourth_family"
+    },
+    "collision_ghost43": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "ghost43"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/verified.json",
+      "complete_field": "complete_source"
+    },
+    "collision_ghost81": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "ghost81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/verified.json",
+      "complete_field": "complete_source"
+    },
+    "collision_ghost100": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "ghost100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/verified.json",
+      "complete_field": "complete_source"
+    },
+    "collision_both43_81": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both43_81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/verified.json",
+      "complete_field": "complete_source"
+    },
+    "collision_both43_100": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both43_100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/verified.json",
+      "complete_field": "complete_source"
+    },
+    "collision_controller": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verified.json",
+      "complete_field": "complete_fourth"
+    },
+    "early0_ordinary_union": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verify.py",
+      "args": [
+        "--report",
+        "{receipt}"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verified.json",
+      "complete_field": "complete_ordinary_adapter"
+    },
+    "early0_main60": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "main60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_force90": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_force60_owned91": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force60_owned91"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_force90_owned91": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "force90_owned91"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_early33_93": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "early33_93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_early33_owned93": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "early33_owned93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_early33_owned93_24": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "early33_owned93_24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_early91_owned93": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "early91_owned93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_early91_owned93_24": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "early91_owned93_24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_both33_120_preempt60": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both33_120_preempt60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_both33_120_force90": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both33_120_force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_both91_120_preempt60": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both91_120_preempt60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_both91_120_force90": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "args": [
+        "--frame",
+        "both91_120_force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/verified.json",
+      "complete_field": "complete_source"
+    },
+    "early0_controller": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verified.json",
+      "complete_field": "complete_third_position"
+    },
+    "second30": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verified.json",
+      "complete_field": "complete_second_position"
+    },
+    "second94": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_second94/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_second94/verified.json",
+      "complete_field": "complete_second_position"
+    },
+    "inventory659": {
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verified.json",
+      "complete_field": "complete_inventory_union"
+    }
+  },
+  "files": {
+    ".github/workflows/second30_composition.yml": {
+      "git_blob": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "bytes": 2233,
+      "sha256": "81af0f3df3ad34087c48e5e7ec089bed36b902df8a5ce990099de7e0bf7bdb54",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "README.md": {
+      "git_blob": "d16054a147222353735bd9ce68ef63fc1b6e8821",
+      "bytes": 18478,
+      "sha256": "fd0614f795b06aba0d324214ee846cf2bb3aa2e3f9cba53ff94060b06fc62de3",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "6ba5297e77098c778262b19a2dc9b5ad22e978c8",
+        "bytes": 18397,
+        "sha256": "dd4e9a3a7faf415c94c2eabaef9a55fe0621dd563b6ff18c45e9511f01d0d5b3"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/CURRENT_FRONTIER.md": {
+      "git_blob": "e208432298bf60493dae8025fe11be49d35c2655",
+      "bytes": 45250,
+      "sha256": "604c19e9abff92f438b6d67a018d4a5b68d7323849c6197a708a3242c500d000",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "4b3ebf9caa3921b9e374c143d962efe1bdc71afe",
+        "bytes": 44117,
+        "sha256": "cdf2da752d82f11d91a2b530438d479e8d679985c99aa9cc4b58f60f9f592466"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/README.md": {
+      "git_blob": "e562181ef5e5e68e35ed44ff6d0ddb887398121e",
+      "bytes": 86860,
+      "sha256": "18aa695e0ad704fd355ca73bcc20dbf7074d62d6a6cc3a808f9e2c2e6feb78cd",
+      "readback_exact": true,
+      "previous_public_pin": {
+        "git_blob": "39215636ac2dff2218ddcb82fc1b5c28803a9d38",
+        "bytes": 86218,
+        "sha256": "11962fc3e15db239f01c29545c4daa51b05c785455a70a7bb5abdaed240e999e"
+      },
+      "new_path": false
+    },
+    "ordinary-5x5x5/recovered_second_1_30/README.md": {
+      "git_blob": "7ced677fc16151432bc9a149cc7e2573f00cc43a",
+      "bytes": 6754,
+      "sha256": "bbaf5d13da7236e6965ff6c11ccdb8f910ca4eab9708528fd7265e06f51b71c5",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/ci.py": {
+      "git_blob": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "bytes": 3148,
+      "sha256": "84cc7c4ee9d37f3787f825b1d87c0f4a1cb18b196cee682cf0d82e10fcce47c3",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/gate_manifest.json": {
+      "git_blob": "e36834cfd8e5d7b1fda947461b2af09d56263876",
+      "bytes": 21643,
+      "sha256": "f4dcc43a6853cf0fb60c2d2b65bea7a20512a1099027d273ba404c1944aa01dd",
+      "readback_exact": true,
+      "previous_public_pin": null,
+      "new_path": true
+    }
+  },
+  "proof_code_or_data_modified": false,
+  "existing_source_receipts_modified": false,
+  "ancestor_initializers_added": false,
+  "expected_completed_scope": {
+    "second30": {
+      "X2": [
+        1,
+        30
+      ],
+      "O2": [
+        31,
+        62
+      ]
+    },
+    "second94": {
+      "X2": [
+        1,
+        94
+      ],
+      "O2": [
+        62,
+        91
+      ]
+    },
+    "fixed_O2_thirds": 659,
+    "standard_O3_fourths": 52749,
+    "fixed_O3_91_thirds": 425,
+    "known_second_choices": [
+      0,
+      4,
+      30,
+      37,
+      57,
+      67,
+      87,
+      94,
+      120,
+      121,
+      123,
+      124
+    ],
+    "remaining_legal_second_choices_outside_inventory": 111,
+    "new_thirds": 5,
+    "new_fourth_interfaces": 595,
+    "complete_first_position_claimed": false,
+    "empty_board_claimed": false,
+    "new_concrete_Lean_instances": false
+  },
+  "overview_delta": {
+    "git_blob": "87eac9dc70d1b169b3c2ee066a686ea21d2881e0",
+    "bytes": 10182,
+    "sha256": "703d09bea73bcc311045cd98b51cc4c56e56838db62d3b7dc734a7720bd73f75"
+  },
+  "instructions": [
+    "Do not install the completed-result prose or public workflow before the reviewed canonical release confirms all 39 fresh canonical receipts across the authenticated prior run and continuation.",
+    "Keep canonical proof files and all source/default receipts unchanged; the seven listed files are publication support and overview documents only.",
+    "Check all old overview pins against publicc7 before replacing them; new support paths must be absent or byte-identical to these drafts.",
+    "The root agent alone updates Git refs and publishes."
+  ],
+  "frozen_replay004_gates_sha256": "deb8251141701a730e773103928a8230bfdaf9c9db31abc5e481dd4e2fafe5e6",
+  "replay_provenance": {
+    "prior_fresh_actions_run": 48951337010,
+    "prior_fresh_receipts_revalidated": 31,
+    "new_fresh_continuation_gates": 8,
+    "historical_research_receipts_adopted": false,
+    "all_39_replayed_in_one_run": false,
+    "strict_numeric_semantic_comparisons": true
+  }
+}
