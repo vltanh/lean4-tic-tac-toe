@@ -1,0 +1,93 @@
+{
+  "format": "MAIN60-ACTIONS-CANDIDATE-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "directory": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003",
+  "continuation_checkpoint": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+  "files": [
+    {
+      "path": "driver.py",
+      "git_blob": "9249af2b54d8392f333ad741d8f654daf8a7d132",
+      "bytes": 29569,
+      "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d"
+    },
+    {
+      "path": "baseline_inputs.json",
+      "git_blob": "5c834b182a9b306bd5b46b5c31234cb699e2b54b",
+      "bytes": 10666,
+      "sha256": "106ba1986e8af68f7bf84aa64df62afeb2c3afb0255930e8212baf7c9d84b5d9"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "a66d155731d2f9afddcce5402cc8ea79d550a2d4",
+      "bytes": 3197,
+      "sha256": "6f54a44ac804b4ad3b98fde5f8dc4acca5407cef22400bd744485e1de5f91afc"
+    }
+  ],
+  "unchanged_worker": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py",
+    "git_blob": "d8f881263ab3e77218e5686904abc16ca642cc76",
+    "bytes": 15652,
+    "sha256": "f2174c2433c4ea5fdb65d455f9a9ed97c27bc3093be555cf696ae2461fd47f0f"
+  },
+  "profiles": [
+    {
+      "name": "axis0",
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "seed": 608000
+    },
+    {
+      "name": "axis2",
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "seed": 618000
+    }
+  ],
+  "required_fresh_baseline": {
+    "originals": 15137,
+    "attempts": 8854,
+    "candidate_coverage": 6672833,
+    "remaining_by_flag": {
+      "0": 483123,
+      "1": 11,
+      "2": 4240,
+      "3": 38
+    }
+  },
+  "limits": {
+    "rounds_requested_per_job": 16,
+    "search_seconds_per_round": 170,
+    "reconstruction_seconds_per_round": 600,
+    "queries_per_round": 1024,
+    "worker_outer_timeout_seconds": 900,
+    "run_budget_seconds": 5100,
+    "job_timeout_minutes": 120
+  },
+  "offline_checks": {
+    "positive": {
+      "bytes": 4854541,
+      "rows": 15137,
+      "sha256": "4f82405a7880f02db0e3112ed1972fdfef2e682ff5442989f5cf7f7a08440473"
+    },
+    "attempts": {
+      "bytes": 3714492,
+      "rows": 8854,
+      "sha256": "8e442f354afaaae74bfb2f21c101cbcdb53f1dbf576695b11fac71dfe535dda6"
+    },
+    "distinct_originals": 15137,
+    "all_records_same_frame": true,
+    "no_certificate_replay": true
+  },
+  "managed_child_source": {
+    "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8",
+    "note": "Signal handlers, managed_process and two-case termination_preflight copied exactly except the output label."
+  },
+  "truth_boundary": "All outputs remain candidates. No source receipt, historical local-game validity cache or saved selector is adopted."
+}

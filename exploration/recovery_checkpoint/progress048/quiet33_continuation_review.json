@@ -1,0 +1,87 @@
+{
+  "format": "QUIET33-CONTINUATION002-ROOT-REVIEW-V1",
+  "review_kind": "Static configuration review and authenticated completed-journal merge",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_run": 48956353346,
+  "source_jobs": {
+    "main_0": 150575159799,
+    "main_1": 150575159831,
+    "midpoint_0": 150575159807,
+    "midpoint_1": 150575159591
+  },
+  "source_bundles": {
+    "main_0": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_main_0_final001.json.gz",
+      "bytes": 481987,
+      "sha256": "0c80e5bbe77ffde69e308066883a75fb2086a5b39a2a452323941f5fa783d4cc",
+      "git_blob": "0abd2520fa17671f20924d1bf35b08290d32af64"
+    },
+    "main_1": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_main_1_final001.json.gz",
+      "bytes": 505217,
+      "sha256": "6a42713e2cfa347ea9a39232d60424ea2c67b514651ff754820eeda605a89816",
+      "git_blob": "913bafbefa8499007fae9483b9309e8a743b2979"
+    },
+    "midpoint_0": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_midpoint_0_final001.json.gz",
+      "bytes": 194163,
+      "sha256": "abbc534a362642a55855c133d2aa75926c49d29e592451ea65f53ed26e9d61ee",
+      "git_blob": "b06713678c3ad850b032bfdf3777112bc7d65ec5"
+    },
+    "midpoint_1": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_midpoint_1_final001.json.gz",
+      "bytes": 159262,
+      "sha256": "2fbc22dbac21f6073cb74f53552d9df63c11543479eb319e416c1af21338966c",
+      "git_blob": "ac0b32ec2a312ef9007c6d211ab71424c60637e6"
+    }
+  },
+  "merge_function": {
+    "git_blob": "c67ff35ba0a0ac5b989e06e2417698ad1c4e88fb",
+    "sha256": "37b717c301c2c71fc58fbdd5ca558608191eba2a254c1c5772bd60f23e23bb2a"
+  },
+  "union_bundles": {
+    "main": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_main_union001.json",
+      "bytes": 5719713,
+      "sha256": "c92edb5b3766c250e388dba6ae8cc96e2cf554cf2d94edf6e1e751ebecf8a3b9",
+      "git_blob": "d3e7e504bd6122fa21afd4ed042272af368ea102"
+    },
+    "midpoint": {
+      "path": "exploration/recovery_checkpoint/progress048/quiet33_midpoint_union001.json",
+      "bytes": 2978488,
+      "sha256": "2a74e3a2a4f5bbb9dfb2cad6bb1338efa55fbd5a5e54ea0dc0a4776350e002ef",
+      "git_blob": "769f5691a9256dbb202dde2937a92334939abbf2"
+    }
+  },
+  "launch": {
+    "jobs": {
+      "bytes": 1926,
+      "sha256": "134a576594850e2031aabd3c9bc4c82bd4858e48560001a56c24377e24de334d",
+      "git_blob": "f42999189ef2a930b76d4b99314be4481a013215"
+    },
+    "proposal": {
+      "bytes": 3076,
+      "sha256": "c40a2225799c5cb1665d2d8da54c8fcb6994bef68f962959d987f32a908fc86a",
+      "git_blob": "db1e811119d9ca95ebc08b2bf3dcdb720dec354a"
+    },
+    "workflow": {
+      "bytes": 8385,
+      "sha256": "1b8eda5a4aa6fe18f166aa0cecc8f5e4233abdd6571f04f28a2028f66195622a",
+      "git_blob": "3eb3229a8e68cbe6a06f6740a3f87df7a0edf5df"
+    }
+  },
+  "checks": [
+    "All four final gzip bundles and every UTF-8 journal/restart/input file passed exact byte and SHA256 checks.",
+    "Same-frame input leases are byte-identical; generated catalogs and copied code have identical pins.",
+    "Both import cursors are complete (main20932,midpoint9556); merged cursors preserve these exact values.",
+    "Positive records are deduplicated by exact integer allocation row while retaining each first original record verbatim. Attempt records are concatenated verbatim as search-order hints.",
+    "Merged main has14888 distinct originals and1168attempts; midpoint has4397 originals and3197attempts. No union coverage is inferred.",
+    "Merged restart hashes bind the unchanged lease and entire new original journal prefix. Native coverage is rebuilt by the unchanged worker.",
+    "All six other proposal-pinned files are unchanged, including driver, preflight, preparation and candidate code. Workflow changes only the proposal hash.",
+    "Each of four jobs retains eight bounded rounds and mandatory native/public-admission/resume/signal preflights. Updated seeds/axes/queries are search parameters only."
+  ],
+  "source_completion_claimed": false,
+  "new_actual_certificate_checks_by_merge": false,
+  "remote_continuation_executed": false
+}

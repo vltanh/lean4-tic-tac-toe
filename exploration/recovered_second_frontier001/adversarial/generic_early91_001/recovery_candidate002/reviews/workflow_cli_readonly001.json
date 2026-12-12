@@ -1,0 +1,40 @@
+{
+  "format": "SHARED91-CONTINUATION-WORKFLOW-READONLY-AUDIT-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "reviewer": "winning_attack",
+  "status": "PASS",
+  "scope": "Static review of final continuation wrapper, workflow and frozen supervisor CLI. No execution, seed/local-game replay or completed-source claim.",
+  "inputs": {
+    "continuation.py": {
+      "git_blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+      "bytes": 29316,
+      "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+    },
+    ".github/workflows/shared91_main24_continue.yml": {
+      "git_blob": "78a51fec9a27483ca978742ec32edc516ffe5943",
+      "bytes": 5043,
+      "sha256": "f4714cdcfa969542469e590c8c8eba80bf7f01714cdc1127b024493477208114"
+    },
+    "recovery_candidate001/run_bounded.py": {
+      "git_blob": "791ff41c23669b8df8196bfb93aed38c0466c29d",
+      "bytes": 8259,
+      "sha256": "50a741ba3d86b40d48c5566a6d6ce0c0bcb878774aac963e2963a7e65f9071bd"
+    }
+  },
+  "findings": [],
+  "checks": [
+    "Workflow authenticates the exact wrapper SHA before executing it. Its always-export execution is explicitly gated on successful checksum verification; artifact preservation is unconditional.",
+    "Read-only permissions, immutable action versions, disabled checkout credentials, same-commit authority transfer and exact two-file trigger exclude results from retriggering searches.",
+    "The authenticate job checks the historical preflight's exact bytes and all 34 current input hashes; each dependent profile reruns authenticated preparation and requires byte-identical current authority. Historical preflight reuse is explicitly distinguished from a fresh geometry/local-game replay.",
+    "The two input journals concatenate to an exact pinned 4,077-record distinct-original seed. Structural board/index checks and original-only reconstruction apply; no saved selectors, attempt history or union coverage are adopted as proof.",
+    "Both advertised six-round CLI profiles match the frozen supervisor: reply43 axes 2,0,1 and reply41 axes 1,0,2, quiet-only, 1,024 query cap, 0.75 s/query, options128, growth0, local_calls500000. Missing --emit-originals only suppresses redundant raw supervisor stdout.",
+    "Each worker is capped at 900 s, six rounds at 5,700 supervisor seconds, with separate 600 s preparation bound inside the 108-minute run step and 120-minute job. The three isolated process regressions are relevant to registration, wait interruption and descendants surviving their leader.",
+    "Managed subprocesses start in their own process group. Deferred signals protect Popen registration; cleanup kills the group even after leader exit, reaps the leader and precedes raw journal export.",
+    "Complete/new positive and attempt exports retain exact seed-prefix provenance, preserve partial tails in raw files and use gzip/base64 with hashes. UNKNOWN is explicitly not a losing certificate; independent completed-source verification remains required."
+  ],
+  "limits": [
+    "No native or Python regression was executed by this reviewer.",
+    "Fresh mathematical admission continues to depend on the unchanged candidate worker; this wrapper review does not issue a source receipt.",
+    "Raw export remains subject to a hard runner kill; artifact and labelled incremental/final log exports are recovery mechanisms, not a mathematical premise."
+  ]
+}

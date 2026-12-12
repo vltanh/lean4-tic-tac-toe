@@ -1,0 +1,107 @@
+name: Diversify shared early0 main60 candidates
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared_early0_candidates003.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/driver.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/baseline_inputs.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/proposal_manifest.json'
+permissions:
+  contents: read
+concurrency:
+  group: main60-candidate003-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  bounded_candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - profile: axis0
+            axes: '0 2 1'
+            seed: 608000
+          - profile: axis2
+            axes: '2 1 0'
+            seed: 618000
+    env:
+      PACKAGE: exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003
+      PROPOSAL_BLOB: 21131332c4c0e734e03383fe26fb5b3cbbc2f0d8
+    steps:
+      - name: Checkout this immutable continuation version
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate exact launch bytes and syntax
+        id: authenticate
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import ast, hashlib, json, os
+          from pathlib import Path
+          root=Path(os.environ["PACKAGE"])
+          raw=(root/"proposal_manifest.json").read_bytes()
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==os.environ["PROPOSAL_BLOB"]
+          manifest=json.loads(raw)
+          assert manifest["format"]=="MAIN60-ACTIONS-CANDIDATE-PROPOSAL-V1"
+          assert manifest["candidate_only"] is True and manifest["complete_source"] is False
+          assert {item["path"] for item in manifest["files"]}=={"driver.py","baseline_inputs.json","README.md"}
+          for item in manifest["files"]:
+              name=item["path"]
+              assert Path(name).name==name
+              content=(root/name).read_bytes()
+              assert len(content)==item["bytes"]
+              assert hashlib.sha256(content).hexdigest()==item["sha256"]
+              assert hashlib.sha1(b"blob "+str(len(content)).encode()+b"\0"+content).hexdigest()==item["git_blob"]
+              if name.endswith(".py"):ast.parse(content,filename=name)
+          PY
+          python3 -B -u "$PACKAGE/driver.py" termination-preflight
+      - name: Restore exact immutable code and original journals
+        timeout-minutes: 3
+        shell: bash
+        run: python3 -B -u "$PACKAGE/driver.py" prepare
+      - name: Revalidate historical preflight and freshly rebuild all candidate coverage
+        timeout-minutes: 15
+        shell: bash
+        run: python3 -B -u "$PACKAGE/driver.py" preflight
+      - name: Up to sixteen bounded rounds with a complementary first axis
+        timeout-minutes: 88
+        shell: bash
+        env:
+          PROFILE_AXES: ${{ matrix.axes }}
+          PROFILE_SEED: ${{ matrix.seed }}
+        run: |
+          read -r -a axes <<< "$PROFILE_AXES"
+          python3 -B -u "$PACKAGE/driver.py" run --rounds 16 --budget-seconds 5100 --seed "$PROFILE_SEED" --axes "${axes[@]}"
+      - name: Export full and incremental positive and UNKNOWN journals
+        if: ${{ always() && steps.authenticate.outcome == 'success' }}
+        timeout-minutes: 4
+        shell: bash
+        run: python3 -B -u "$PACKAGE/driver.py" export --emit-originals
+      - name: Preserve candidate artifact and unvalidated raw-journal backup
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-candidate003-${{ matrix.profile }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/export/
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/journal_exports/
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/positive.jsonl
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/attempts.jsonl
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/inputs.json
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/latest.json
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/preflight.json
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/run_lease.json
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/run_result.json
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn

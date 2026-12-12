@@ -31,9 +31,9 @@
       "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8"
     },
     "jobs.json": {
-      "bytes": 1222,
-      "sha256": "63003e9454abb8ddf4e2b81ef236b4fc33063fc845dea6916695a016346cff31",
-      "git_blob": "96fecb40bc86569be6f27efff1673240f077aa5c"
+      "bytes": 1926,
+      "sha256": "134a576594850e2031aabd3c9bc4c82bd4858e48560001a56c24377e24de334d",
+      "git_blob": "f42999189ef2a930b76d4b99314be4481a013215"
     },
     "README.md": {
       "bytes": 5728,
@@ -69,5 +69,15 @@
     "main_1",
     "midpoint_0",
     "midpoint_1"
-  ]
+  ],
+  "continuation": {
+    "source_run": 48956353346,
+    "source_profiles": 4,
+    "original_journals_merged_with_byte_identical_input_leases": true,
+    "prepared_catalog_and_code_pins_unchanged": true,
+    "main_originals": 14888,
+    "midpoint_originals": 4397,
+    "union_candidate_coverage_claimed": false,
+    "source_complete": false
+  }
 }

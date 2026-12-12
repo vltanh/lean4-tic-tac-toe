@@ -1,0 +1,77 @@
+{
+  "format": "SHARED91-MAIN24-CONTINUATION002-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "native_execution_performed": false,
+  "git_refs_changed": false,
+  "reviewed_wrapper": {
+    "git_blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+    "bytes": 29316,
+    "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+  },
+  "reviewed_workflow": {
+    "git_blob": "78a51fec9a27483ca978742ec32edc516ffe5943",
+    "bytes": 5043,
+    "sha256": "f4714cdcfa969542469e590c8c8eba80bf7f01714cdc1127b024493477208114"
+  },
+  "installation_files": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/continuation.py": {
+      "git_blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+      "bytes": 29316,
+      "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/README.md": {
+      "git_blob": "bdbc6f5b54c3ab772abd4144b2300ae66b6fb254",
+      "bytes": 4462,
+      "sha256": "ca342ca7882d80b9e4ee788cceb057cccb1b6ff1ba5002603375f821459d7509"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/seed_structural_scan001.json": {
+      "git_blob": "4547b9f5e18b69e64f1e5f2b1407c0f431b84432",
+      "bytes": 656,
+      "sha256": "c05a0939e722945508b9d413da961762869baf7371dbc8fd0d26c9b868c65ad7"
+    },
+    ".github/workflows/shared91_main24_continue.yml": {
+      "git_blob": "78a51fec9a27483ca978742ec32edc516ffe5943",
+      "bytes": 5043,
+      "sha256": "f4714cdcfa969542469e590c8c8eba80bf7f01714cdc1127b024493477208114"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/proposal_manifest.json": {
+      "git_blob": "5150fb9c475aff3492eaa9271913370f89c15975",
+      "bytes": 5201,
+      "sha256": "2a630fc47794753e713c9ef0aa33113eb92ae4b2d689a3896dfcb94e588ebc2e"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/reviews/continuation_readonly001.json": {
+      "git_blob": "224809b3adf15dbe8a6f72c8facb20ae9b27a8d9",
+      "bytes": 4086,
+      "sha256": "21900b5d3f5ecfde83f03256f3cf548e018cf6994ce7492fd1f9b6b77ad354e4",
+      "readback_exact": true
+    }
+  },
+  "seed_originals": 4077,
+  "exact_seed_union": {
+    "bytes": 1302493,
+    "sha256": "515b8473913ed6e15d2d1d123edb65ee16f9b8f205c07475a3cf13dd7f69732f",
+    "records": 4077,
+    "distinct_rows": 4077
+  },
+  "historical_preflight_reused": true,
+  "new_full_preflight_executed": false,
+  "all_34_current_input_pins_checked_before_discovery": true,
+  "frozen_candidate001_code_modified": false,
+  "saved_selectors_seeded": false,
+  "bounded_profiles": 2,
+  "rounds_per_profile": 6,
+  "first_replies": [
+    43,
+    41
+  ],
+  "first_axes": [
+    2,
+    1
+  ],
+  "job_minutes": 120,
+  "old_and_new_positive_journals_and_attempts_exported": true,
+  "completed_source_or_strategy_claim": false,
+  "review_status": "Independent seed, authority, process cleanup and export review passed; root inspected the wrapper/workflow. Optional additional workflow audit may be checkpointed without triggering a rerun.",
+  "root_only_commits_and_launches": true
+}

@@ -1,0 +1,56 @@
+{
+  "format": "MAIN60-CONTINUATION003-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Exact authority, original/attempt seeding, fresh candidate preflight, bounded process cleanup and artifact/log export",
+  "files": {
+    "driver": {
+      "git_blob": "9249af2b54d8392f333ad741d8f654daf8a7d132",
+      "bytes": 29569,
+      "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d"
+    },
+    "baseline": {
+      "git_blob": "5c834b182a9b306bd5b46b5c31234cb699e2b54b",
+      "bytes": 10666,
+      "sha256": "106ba1986e8af68f7bf84aa64df62afeb2c3afb0255930e8212baf7c9d84b5d9"
+    },
+    "workflow": {
+      "git_blob": "652b184d74ef28054fcf27d99f83903d17748c47",
+      "bytes": 5400,
+      "sha256": "ae4f029c76686ab9dc3b9b888e9a46416e6b79ce1bfecb6853841d0336aa513c"
+    },
+    "proposal": {
+      "git_blob": "21131332c4c0e734e03383fe26fb5b3cbbc2f0d8",
+      "bytes": 2753,
+      "sha256": "d389b1dee62fb5dbfe8cc277fd044bf5c337fd6aefaf0cab9eb09abefc17af23"
+    },
+    "README": {
+      "git_blob": "a66d155731d2f9afddcce5402cc8ea79d550a2d4",
+      "bytes": 3197,
+      "sha256": "6f54a44ac804b4ad3b98fde5f8dc4acca5407cef22400bd744485e1de5f91afc"
+    }
+  },
+  "independent_read_checks": [
+    "Read the complete driver/workflow, the exact baseline/proposal manifests and the pinned historical preflight002.",
+    "The prior preflight has46 input pins; only regenerated old copied_inputs and the explicitly identified unavailable fresh_geometry output are handled specially.",
+    "Checked the baseline’s exact journal concatenation/count/hash requirements and the mandatory 15137-row/6672833-candidate fresh reconstruction before search.",
+    "Confirmed main60/copied_inputs.json is absent at immutable continuation checkpointb0e2c64, so exact new provenance preparation does not overwrite a tracked historical variant."
+  ],
+  "findings": [
+    "The workflow authenticates its exact proposal Git blob and every driver/baseline/README byte before executing the helper.",
+    "Worker_v3, native matcher, row admission, public actual checks and source-proof code remain unchanged.",
+    "Old attempts are frame-bound scheduling history only; UNKNOWN is never treated as a losing certificate. Saved selectors are not imported.",
+    "The new preflight checks every retained row’s exact frame/witness, rebuilds native flags and candidate coverage, checks exact remaining counts, and freshly validates three actual retained quiet/four/fork certificates.",
+    "Historical local games are explicitly not replayed by candidate reconstruction; an eventual complete source still requires the separate independent cold gate.",
+    "Distinct first-axis profiles0,2,1 and2,1,0 use the same15137 original pool and8854 attempts.",
+    "The5100-second run budget reserves990 seconds before each at-most900-second worker; up to16 rounds are requested but early budget stop is explicit.",
+    "Managed_process handles registration/wait cancellation and always kills/reaps its owned process group, including an exited leader; final journal checkpoints occur after cleanup under the worker lease.",
+    "Every stopped round exports hashed complete-line suffix intervals. Partial last records and full raw journals are retained; final gzip logs separately identify full and newly appended positives/attempts.",
+    "Always-export requires successful launch authentication; artifact upload stays unconditional. Workflow triggers exclude results/reviews and no Git refs are mutated."
+  ],
+  "native_execution_performed": false,
+  "source_or_local_game_replay": false,
+  "certificate_validity_inferred_from_old_bitmap": false,
+  "peer_files_modified": false,
+  "complete_source_claimed": false,
+  "condition": "Fresh operational/candidate preflights must actually pass in Actions before bounded discovery. This static review supplies no completed source receipt."
+}

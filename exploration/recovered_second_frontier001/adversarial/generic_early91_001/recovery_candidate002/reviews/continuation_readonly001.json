@@ -1,0 +1,64 @@
+{
+  "format": "SHARED91-MAIN24-CONTINUATION002-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Static authority, original-journal seed, bounded supervision and full/partial export. No native execution, source replay or completed-source claim.",
+  "inputs": {
+    "wrapper": {
+      "git_blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+      "bytes": 29316,
+      "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+    },
+    "workflow": {
+      "git_blob": "78a51fec9a27483ca978742ec32edc516ffe5943",
+      "bytes": 5043,
+      "sha256": "f4714cdcfa969542469e590c8c8eba80bf7f01714cdc1127b024493477208114"
+    },
+    "historical_preflight": {
+      "git_blob": "fa9df7225e114658bd51ee027bef46caa2bd1faf",
+      "bytes": 7143,
+      "sha256": "e727ee9b373ad6d45f9e9cb324e35e56c0906616d076648dde250cdf5cf36914"
+    },
+    "axis0_seed": {
+      "git_blob": "43fededcd062cfef3e10a9750ae69cca9ed63c0a",
+      "bytes": 596855,
+      "sha256": "c1b3fb8281ac5b7f872f609d06be8ce0578f77429ea7a7fa062168fdce769b0c"
+    },
+    "axis1_seed": {
+      "git_blob": "78b7464458ba27463447294369e621f650eb1b90",
+      "bytes": 705638,
+      "sha256": "ce398ad6323a6dfa4ecaf45441c842b9a8cef08c51cfdd63e3e89a3838debdb9"
+    },
+    "unchanged_supervisor": {
+      "git_blob": "791ff41c23669b8df8196bfb93aed38c0466c29d",
+      "bytes": 8259,
+      "sha256": "50a741ba3d86b40d48c5566a6d6ce0c0bcb878774aac963e2963a7e65f9071bd"
+    }
+  },
+  "independent_seed_check": {
+    "bytes": 1302493,
+    "sha256": "515b8473913ed6e15d2d1d123edb65ee16f9b8f205c07475a3cf13dd7f69732f",
+    "records": 4077,
+    "distinct_originals": 4077,
+    "all_exact_colex_witnesses_checked": true,
+    "certificates_replayed": false
+  },
+  "findings": [],
+  "checks": [
+    "The exact historical preflight is authenticated; all 34 current file pins and the frame/exclusion metadata are rechecked. The authority is transferred with a hash and rebuilt byte-for-byte at the same checkout in each job.",
+    "Independently parsed all 4,077 seed records and reproduced their combined hash, distinct row count, actual X7/O7 disjointness, degree 4 colex witnesses and flat row structure. No certificate games were replayed by this review.",
+    "Fresh outputs contain only the exact two positive journals. No prior attempts or coverage selectors are seeded. The unchanged worker reconstructs baseline originals plus these rows and retains its fresh actual public acceptance for each new positive.",
+    "Two isolated six-round quiet profiles put reply 43/axis 2 and reply 41/axis 1 first. No combined coverage theorem is asserted before reconstruction; UNKNOWN remains scheduling evidence.",
+    "The frozen supervisor uses subprocess.run without a new session, so workers/build tools inherit its managed group. The final wrapper defers SIGTERM/SIGINT during Popen registration and cleanup, always kills the group even after leader exit, and reaps the leader before export.",
+    "The mandatory operational regression covers registration, wait and an inherited worker after its leader exits. Preparation and supervision both use the managed context; exports defer repeated signals.",
+    "Full/new positive journals and complete attempt histories have exact raw/gzip hashes and labelled roles. Partial tails remain preserved as raw bytes, never accepted as rows. Repeated exports recheck exact journal pins.",
+    "The workflow verifies the wrapper hash in every job, carries exact authority outputs, uses pinned actions and contents:read, gates executable always-export on successful checksum authentication, and keeps raw artifact upload unconditional."
+  ],
+  "fixed_operational_findings": [
+    "Removed the exited-leader cleanup early return and added registration-safe termination handling.",
+    "Gated the always-run executable exporter on successful code authentication."
+  ],
+  "limitations": [
+    "The 17,283-row original baseline and new 4,077-row union remain candidate discovery inputs.",
+    "All source-completion and finite-policy claims still require the independent main24 cold gate."
+  ]
+}

@@ -22,7 +22,7 @@ concurrency:
 
 env:
   TASK_QUIET33: exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001
-  TASK_QUIET33_PROPOSAL: 740a0757da5d930103c33cf5b2032bfa83c26609
+  TASK_QUIET33_PROPOSAL: db1e811119d9ca95ebc08b2bf3dcdb720dec354a
   PYTHONNOUSERSITE: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   PYTHONUNBUFFERED: '1'

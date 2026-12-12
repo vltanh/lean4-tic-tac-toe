@@ -1,0 +1,74 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-CHECKPOINT-V1",
+  "checkpoint": 48,
+  "parent": "ac9041f4ad13cac016e988aac25c44137788fcde",
+  "public_pr_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "ordinary_5x5x5_solved": false,
+  "complete_first_move_class": false,
+  "new_concrete_lean_instance": false,
+  "public_scope_changed": false,
+  "canonical": {
+    "run_id": 48957228457,
+    "head": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+    "status": "in_progress_at_checkpoint",
+    "prior_fresh_receipts": 31,
+    "new_pending_gates": 8,
+    "publication_requires_all_39": true
+  },
+  "quiet33": {
+    "previous_run": 48956353346,
+    "all_four_jobs_succeeded": true,
+    "individual_coverage": {
+      "main_0": 6587177,
+      "main_1": 6655323,
+      "midpoint_0": 195306,
+      "midpoint_1": 191274
+    },
+    "merged_originals": {
+      "main": 14888,
+      "midpoint": 4397
+    },
+    "merged_attempts": {
+      "main": 1168,
+      "midpoint": 3197
+    },
+    "combined_coverage": null,
+    "continuation_jobs": 4,
+    "unchanged_code": true,
+    "fresh_native_reconstruction_required": true,
+    "complete_source": false
+  },
+  "main60": {
+    "previous_run": 48954683083,
+    "originals": 15137,
+    "candidates": 6672833,
+    "required_states": 7160234,
+    "attempts": 8854,
+    "continuation_profiles": [
+      "axis0",
+      "axis2"
+    ],
+    "whole_source_cold_gate_required": true,
+    "complete_source": false
+  },
+  "main24": {
+    "seed_distinct_originals": 4077,
+    "combined_coverage": null,
+    "continuation_profiles": [
+      "reply43_axis2",
+      "reply41_axis1"
+    ],
+    "historical_preflight_reuse_explicit": true,
+    "whole_source_cold_gate_required": true,
+    "complete_source": false
+  },
+  "shadow": {
+    "completed_candidate_parents": 54,
+    "total_parents": 64,
+    "unknown_bindings": 17,
+    "distinct_unknown_actual_boards": 17,
+    "prior_attempts_preserved": true,
+    "complete_source": false
+  },
+  "truth_boundary": "All candidate journals and merged resumes remain discovery evidence. UNKNOWN is never a loss certificate. Canonical publication is conditional on all strict gates and the reviewed release guard. PR #3 remains open."
+}

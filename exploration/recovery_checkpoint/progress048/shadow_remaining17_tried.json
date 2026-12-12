@@ -1,0 +1,1253 @@
+{
+  "format": "SHARED91-REMAINING17-TRIED-REPLIES-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_run": 48957228465,
+  "attempt_journal": {
+    "bytes": 172209,
+    "sha256": "38ef50dd0c24f770e2c1007f195981b57c65fbc36b175bd506b5f4dac0fc3f57"
+  },
+  "boards": [
+    {
+      "actual_key": "31aed2ec8c688bebd1359b37ea6dade66d40bd6cff0ff307f43e7441e78d6a9d",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1161,
+          83
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        11,
+        12,
+        16,
+        83,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 6,
+            "candidate_profiles": 207,
+            "completed_local_roots": 48955,
+            "local_calls_total": 11849728,
+            "memo_states": 150000,
+            "native_seconds": 1.0010527979999324,
+            "packing_nodes": 28392,
+            "solved_local_games": 98955,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 1,
+            "candidate_profiles": 10,
+            "completed_local_roots": 9002,
+            "local_calls_total": 1456209,
+            "memo_states": 150000,
+            "native_seconds": 1.0001220489999696,
+            "packing_nodes": 268,
+            "solved_local_games": 9002,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "346a429297b83e459c97f4be3950e7eb77960d837ebef31a796334cb4e6f12de",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1104,
+          83
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        8,
+        11,
+        16,
+        83,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 8,
+            "candidate_profiles": 215,
+            "completed_local_roots": 3990,
+            "local_calls_total": 12176384,
+            "memo_states": 150000,
+            "native_seconds": 1.0006823119999808,
+            "packing_nodes": 21909,
+            "solved_local_games": 103990,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 2,
+            "candidate_profiles": 12,
+            "completed_local_roots": 12626,
+            "local_calls_total": 1619459,
+            "memo_states": 150000,
+            "native_seconds": 1.0000940539999874,
+            "packing_nodes": 28846,
+            "solved_local_games": 12626,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "357dd85baccb57950ed17a3322567b4fd5fe5b24bda81f9a396cad4d58b831d8",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1099,
+          94
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        7,
+        11,
+        16,
+        91,
+        93,
+        94
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 9,
+            "candidate_profiles": 221,
+            "completed_local_roots": 8776,
+            "local_calls_total": 13661219,
+            "memo_states": 150000,
+            "native_seconds": 1.0003725430000259,
+            "packing_nodes": 1743,
+            "solved_local_games": 108776,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 4,
+            "candidate_profiles": 20,
+            "completed_local_roots": 20822,
+            "local_calls_total": 2519040,
+            "memo_states": 150000,
+            "native_seconds": 1.0007444419999274,
+            "packing_nodes": 12636,
+            "solved_local_games": 20822,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "39091ba84e0bd0101f8f8c4036e1d9b9e50cf884132d88d44a5092acbdaebcb9",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1104,
+          26
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        8,
+        11,
+        16,
+        26,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 10,
+            "candidate_profiles": 229,
+            "completed_local_roots": 15946,
+            "local_calls_total": 13908290,
+            "memo_states": 150000,
+            "native_seconds": 1.000087803999918,
+            "packing_nodes": 31334,
+            "solved_local_games": 115946,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 6,
+            "candidate_profiles": 26,
+            "completed_local_roots": 26708,
+            "local_calls_total": 3492864,
+            "memo_states": 150000,
+            "native_seconds": 1.0009793919999765,
+            "packing_nodes": 12444,
+            "solved_local_games": 26708,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "3c1c6ebaf3faa34f261d26d4208474f73face8859978b3e900455be0d88b10cf",
+      "before_o7": [
+        0,
+        17,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          3044,
+          75
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        15,
+        16,
+        18,
+        19,
+        75,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 11,
+            "candidate_profiles": 232,
+            "completed_local_roots": 19974,
+            "local_calls_total": 13971375,
+            "memo_states": 150000,
+            "native_seconds": 1.0000891910000291,
+            "packing_nodes": 34447,
+            "solved_local_games": 119974,
+            "status": 0
+          }
+        },
+        {
+          "reply": 115,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 7,
+            "candidate_profiles": 29,
+            "completed_local_roots": 30307,
+            "local_calls_total": 4463462,
+            "memo_states": 150000,
+            "native_seconds": 1.0000974069999984,
+            "packing_nodes": 5464,
+            "solved_local_games": 30307,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "3e527c5efeb1f64c2ea5edbc4cf09322aa2285c02d3f1e55ae12593946631d45",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1093,
+          83
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        4,
+        6,
+        11,
+        16,
+        83,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 13,
+            "candidate_profiles": 234,
+            "completed_local_roots": 21948,
+            "local_calls_total": 14016930,
+            "memo_states": 150000,
+            "native_seconds": 1.000077798999996,
+            "packing_nodes": 30634,
+            "solved_local_games": 121948,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 8,
+            "candidate_profiles": 30,
+            "completed_local_roots": 32706,
+            "local_calls_total": 4531133,
+            "memo_states": 150000,
+            "native_seconds": 1.0001006139999618,
+            "packing_nodes": 27733,
+            "solved_local_games": 32706,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "454e683ba6ac0e7d52541521e59db7fba3232c14947f784a8d930a8645b19e21",
+      "before_o7": [
+        0,
+        12,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          704,
+          95
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        10,
+        11,
+        13,
+        14,
+        91,
+        93,
+        95
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 14,
+            "candidate_profiles": 243,
+            "completed_local_roots": 29904,
+            "local_calls_total": 14414460,
+            "memo_states": 150000,
+            "native_seconds": 1.0000966260000723,
+            "packing_nodes": 25388,
+            "solved_local_games": 129904,
+            "status": 0
+          }
+        },
+        {
+          "reply": 83,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 10,
+            "candidate_profiles": 40,
+            "completed_local_roots": 42033,
+            "local_calls_total": 5145600,
+            "memo_states": 150000,
+            "native_seconds": 1.0003582829999687,
+            "packing_nodes": 14795,
+            "solved_local_games": 42033,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "4aa9d9b003f98de13d27eb4d288ea29f1ef6627d76799c056f3f33051c316050",
+      "before_o7": [
+        0,
+        17,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          3044,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        15,
+        16,
+        18,
+        19,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 15,
+            "candidate_profiles": 247,
+            "completed_local_roots": 32577,
+            "local_calls_total": 15431632,
+            "memo_states": 150000,
+            "native_seconds": 1.000080511999954,
+            "packing_nodes": 39097,
+            "solved_local_games": 132577,
+            "status": 0
+          }
+        },
+        {
+          "reply": 115,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 11,
+            "candidate_profiles": 41,
+            "completed_local_roots": 43963,
+            "local_calls_total": 6402152,
+            "memo_states": 150000,
+            "native_seconds": 1.0000935340000296,
+            "packing_nodes": 1872,
+            "solved_local_games": 43963,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "4fa53857c5983b28c63642de9bed876359cd9d0139a2bc9089b6801108cdcefe",
+      "before_o7": [
+        0,
+        11,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          4322,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        15,
+        16,
+        21,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 16,
+            "candidate_profiles": 252,
+            "completed_local_roots": 35440,
+            "local_calls_total": 15690473,
+            "memo_states": 150000,
+            "native_seconds": 1.0000874250000606,
+            "packing_nodes": 33726,
+            "solved_local_games": 135440,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 12,
+            "candidate_profiles": 43,
+            "completed_local_roots": 46560,
+            "local_calls_total": 6562093,
+            "memo_states": 150000,
+            "native_seconds": 1.0000906929999474,
+            "packing_nodes": 19984,
+            "solved_local_games": 46560,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "6a49222fc4cb1ebbc01cccec6b45263ecc7febc5732e095e55886693255f938c",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1161,
+          89
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        11,
+        12,
+        16,
+        89,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 19,
+            "candidate_profiles": 282,
+            "completed_local_roots": 2863,
+            "local_calls_total": 19249152,
+            "memo_states": 150000,
+            "native_seconds": 1.0006145490000335,
+            "packing_nodes": 32,
+            "solved_local_games": 152863,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 14,
+            "candidate_profiles": 47,
+            "completed_local_roots": 3416,
+            "local_calls_total": 7037952,
+            "memo_states": 150000,
+            "native_seconds": 1.000392120000015,
+            "packing_nodes": 24734,
+            "solved_local_games": 53416,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "8026364d47477c129d2278ca164e936f68376b043254a11b7e3259dd844bdb4a",
+      "before_o7": [
+        0,
+        12,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          704,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        10,
+        11,
+        13,
+        14,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 20,
+            "candidate_profiles": 301,
+            "completed_local_roots": 21830,
+            "local_calls_total": 21737486,
+            "memo_states": 150000,
+            "native_seconds": 1.0000996369999484,
+            "packing_nodes": 48315,
+            "solved_local_games": 171830,
+            "status": 0
+          }
+        },
+        {
+          "reply": 83,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 15,
+            "candidate_profiles": 50,
+            "completed_local_roots": 9336,
+            "local_calls_total": 7776263,
+            "memo_states": 150000,
+            "native_seconds": 1.0000914020000664,
+            "packing_nodes": 15276,
+            "solved_local_games": 59336,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "9042b96f5ed466ca930ca0457b9cfba5d151a8998d002258eafc558a1f860890",
+      "before_o7": [
+        0,
+        7,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          64,
+          83
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        83,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 21,
+            "candidate_profiles": 312,
+            "completed_local_roots": 32098,
+            "local_calls_total": 22152488,
+            "memo_states": 150000,
+            "native_seconds": 1.0001059920000444,
+            "packing_nodes": 46802,
+            "solved_local_games": 182098,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 17,
+            "candidate_profiles": 55,
+            "completed_local_roots": 16854,
+            "local_calls_total": 8345600,
+            "memo_states": 150000,
+            "native_seconds": 1.0006816559999834,
+            "packing_nodes": 15113,
+            "solved_local_games": 66854,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "9c9364c39f05175f0498fb0f8fea01cb7d3645548df6cb75c681e419b9997cad",
+      "before_o7": [
+        0,
+        11,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          4248,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        4,
+        6,
+        16,
+        21,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 22,
+            "candidate_profiles": 317,
+            "completed_local_roots": 36035,
+            "local_calls_total": 22494463,
+            "memo_states": 150000,
+            "native_seconds": 1.0000928000000613,
+            "packing_nodes": 33007,
+            "solved_local_games": 186035,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 19,
+            "candidate_profiles": 61,
+            "completed_local_roots": 24584,
+            "local_calls_total": 9490432,
+            "memo_states": 150000,
+            "native_seconds": 1.000549688000092,
+            "packing_nodes": 5801,
+            "solved_local_games": 74584,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "9d7e3dec4963e6aa34d88e463b607b43d1a8ab890c8b4bf8829fe55945c43109",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1161,
+          98
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        11,
+        12,
+        16,
+        91,
+        93,
+        98
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 23,
+            "candidate_profiles": 319,
+            "completed_local_roots": 37277,
+            "local_calls_total": 23409004,
+            "memo_states": 150000,
+            "native_seconds": 1.0000849059999837,
+            "packing_nodes": 9698,
+            "solved_local_games": 187277,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 21,
+            "candidate_profiles": 64,
+            "completed_local_roots": 30615,
+            "local_calls_total": 9987072,
+            "memo_states": 150000,
+            "native_seconds": 1.0008944120000933,
+            "packing_nodes": 19838,
+            "solved_local_games": 80615,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "c69c9cb0e1775952e13b6970615024f1c5c7c73784db384d218f7e55931d65a0",
+      "before_o7": [
+        0,
+        21,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          1104,
+          73
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        6,
+        8,
+        11,
+        16,
+        73,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 25,
+            "candidate_profiles": 344,
+            "completed_local_roots": 10608,
+            "local_calls_total": 25580873,
+            "memo_states": 150000,
+            "native_seconds": 1.0001004319999538,
+            "packing_nodes": 38824,
+            "solved_local_games": 210608,
+            "status": 0
+          }
+        },
+        {
+          "reply": 81,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 23,
+            "candidate_profiles": 68,
+            "completed_local_roots": 38282,
+            "local_calls_total": 11339776,
+            "memo_states": 150000,
+            "native_seconds": 1.001018333999923,
+            "packing_nodes": 18301,
+            "solved_local_games": 88282,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "f71e82441e38e2a4a65ee2fc761a49ddc05862385147017b825cb895bb2ae40d",
+      "before_o7": [
+        0,
+        16,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          3058,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        15,
+        17,
+        18,
+        19,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 27,
+            "candidate_profiles": 365,
+            "completed_local_roots": 29818,
+            "local_calls_total": 27613847,
+            "memo_states": 150000,
+            "native_seconds": 1.0000833110000258,
+            "packing_nodes": 38231,
+            "solved_local_games": 229818,
+            "status": 0
+          }
+        },
+        {
+          "reply": 83,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 24,
+            "candidate_profiles": 73,
+            "completed_local_roots": 45678,
+            "local_calls_total": 11928113,
+            "memo_states": 150000,
+            "native_seconds": 1.0000954289999981,
+            "packing_nodes": 24981,
+            "solved_local_games": 95678,
+            "status": 0
+          }
+        }
+      ]
+    },
+    {
+      "actual_key": "fc287215f36e5df7798477ad68834ef732d99eebf60f10f282f54eff8e4f9f18",
+      "before_o7": [
+        0,
+        7,
+        24,
+        31,
+        33,
+        62,
+        124
+      ],
+      "bindings": [
+        [
+          64,
+          87
+        ]
+      ],
+      "result": "UNKNOWN",
+      "x": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        87,
+        91,
+        93
+      ],
+      "attempts": [
+        {
+          "reply": 41,
+          "axes": [
+            1,
+            0,
+            2
+          ],
+          "growth": 0,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 28,
+            "candidate_profiles": 367,
+            "completed_local_roots": 31542,
+            "local_calls_total": 27646535,
+            "memo_states": 150000,
+            "native_seconds": 1.0000853709999546,
+            "packing_nodes": 42866,
+            "solved_local_games": 231542,
+            "status": 0
+          }
+        },
+        {
+          "reply": 83,
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "growth": 16,
+          "result": "UNKNOWN",
+          "statistics": {
+            "budget_cutoffs": 25,
+            "candidate_profiles": 73,
+            "completed_local_roots": 46929,
+            "local_calls_total": 11993203,
+            "memo_states": 150000,
+            "native_seconds": 1.0000906100000293,
+            "packing_nodes": 19637,
+            "solved_local_games": 96929,
+            "status": 0
+          }
+        }
+      ]
+    }
+  ]
+}
