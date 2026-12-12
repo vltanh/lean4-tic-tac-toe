@@ -1,0 +1,173 @@
+{
+  "format": "MAIN60-FAILURE004-RECOVERY-AND-OBSERVER-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_run": 48969066528,
+  "source_head": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "files": {
+    "exploration/recovery_checkpoint/main60_failure004_observer001/observe.py": {
+      "git_blob": "e920a73f27b8bebe1859633acce68f4e413dc6fe",
+      "bytes": 8755,
+      "sha256": "35988a98c246a188462d0cc17345288dc79af4f69e02534916c6dac4eb6d29bf"
+    },
+    "exploration/recovery_checkpoint/main60_failure004_observer001/README.md": {
+      "git_blob": "c39a4a500d9ebbcd905407738cb0ff1e48ee78f9",
+      "bytes": 2019,
+      "sha256": "baf14518517ccbb6a99bc4edcb7579cd88f16358f8afee5d726f2b5c205aac00"
+    },
+    ".github/workflows/main60_failure004_observer.yml": {
+      "git_blob": "7435cea674d45ce12c509ce12bec987277eff6d9",
+      "bytes": 2422,
+      "sha256": "95ec37d590c2392a66502d2b6021289721e2316722447523e2eb0da7d97cef09"
+    },
+    "exploration/recovery_checkpoint/main60_failure004_observer001/review001.json": {
+      "git_blob": "c366014f411d109e558e035dfc92bf72ae15022a",
+      "bytes": 1968,
+      "sha256": "1d56687d7a7008e9c89d0dd073782c5eab64b4f7d9a823486f9e9297342f8139"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl": {
+      "git_blob": "8b4707ab9598470983b8befa53f49b87b8f024cf",
+      "bytes": 135068,
+      "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl": {
+      "git_blob": "dfcb86b78b71b202391d71ab213e8f9ba50f3a66",
+      "bytes": 214932,
+      "sha256": "89222d16eefe1df85e8a5bec9a1316722eccb9532a0e7aebb4ae582785b42308"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_observation004.json": {
+      "git_blob": "939037872b0491cacf6a04a4b4295e737d08a61b",
+      "bytes": 19792,
+      "sha256": "dc4e2c628cfde54f12c6b202843eb0df33d0a4abfb1caab646dd6bb2627f7dbb"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_union_preflight004.json": {
+      "git_blob": "d8695e6b2e23a33501f2ed50f63fb803b17b7d19",
+      "bytes": 12514,
+      "sha256": "7c423b515155d2dc9c641a97721a9f0daba14d61f1e4e1cd44ebce1e4b6a9a75"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl": {
+      "git_blob": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792",
+      "bytes": 70969,
+      "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl": {
+      "git_blob": "f49539884ddba7e92d27ef8bc783654a70ad1192",
+      "bytes": 138582,
+      "sha256": "3e35918479aa72f110a35fa07955332f05a068e303014c2bff85199419acd7cf"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_observation004.json": {
+      "git_blob": "0f00bc460b1f132f4861d72f1630d127e5a8f450",
+      "bytes": 19795,
+      "sha256": "8997986d3182c949a8e548d0905dcb0ec70df8860466ee4966349e7204cbe9d4"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_union_preflight004.json": {
+      "git_blob": "568d941b8851f3c8f407bc1d9e58dd8de1e22657",
+      "bytes": 12514,
+      "sha256": "e77226ead152e50e2f5e1be4eeb1f47fd95fde4e783da4a52acd2782381991c4"
+    }
+  },
+  "file_count": 12,
+  "total_bytes": 639330,
+  "source_jobs": [
+    {
+      "job": 150615460340,
+      "profile": "axis0",
+      "log": {
+        "bytes": 144219,
+        "sha256": "e6f28b3193fd767e1126423acd290ee3fb8c58b6fdcd1d4c830c258b32aea67a"
+      },
+      "files": {
+        "new_positive": {
+          "bytes": 135068,
+          "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24",
+          "records": 423
+        },
+        "new_attempts": {
+          "bytes": 214932,
+          "sha256": "89222d16eefe1df85e8a5bec9a1316722eccb9532a0e7aebb4ae582785b42308",
+          "records": 512
+        },
+        "observation": {
+          "bytes": 19792,
+          "sha256": "dc4e2c628cfde54f12c6b202843eb0df33d0a4abfb1caab646dd6bb2627f7dbb"
+        },
+        "union": {
+          "bytes": 12514,
+          "sha256": "7c423b515155d2dc9c641a97721a9f0daba14d61f1e4e1cd44ebce1e4b6a9a75"
+        }
+      },
+      "old_baseline_passed": true,
+      "union_passed": true,
+      "worker_passed": false
+    },
+    {
+      "job": 150615460644,
+      "profile": "axis1",
+      "log": {
+        "bytes": 124468,
+        "sha256": "676bf3e98b02d6574db35d288f6ff43ddeb71143f45d3ee9ef02f4c2d8044dfe"
+      },
+      "files": {
+        "new_positive": {
+          "bytes": 70969,
+          "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f",
+          "records": 222
+        },
+        "new_attempts": {
+          "bytes": 138582,
+          "sha256": "3e35918479aa72f110a35fa07955332f05a068e303014c2bff85199419acd7cf",
+          "records": 331
+        },
+        "observation": {
+          "bytes": 19795,
+          "sha256": "8997986d3182c949a8e548d0905dcb0ec70df8860466ee4966349e7204cbe9d4"
+        },
+        "union": {
+          "bytes": 12514,
+          "sha256": "e77226ead152e50e2f5e1be4eeb1f47fd95fde4e783da4a52acd2782381991c4"
+        }
+      },
+      "old_baseline_passed": true,
+      "union_passed": true,
+      "worker_passed": false
+    }
+  ],
+  "candidate_validation": {
+    "facts": [
+      {
+        "profile": "axis0",
+        "original_records": 423,
+        "attempt_records": 512,
+        "duplicate_allocations_with_prior_profiles": 0
+      },
+      {
+        "profile": "axis1",
+        "original_records": 222,
+        "attempt_records": 331,
+        "duplicate_allocations_with_prior_profiles": 0
+      }
+    ],
+    "distinct_new_allocations": 645,
+    "actual_certificates_replayed": false,
+    "source_completion": false
+  },
+  "strict_old_baseline_passed_both": true,
+  "fresh_union_passed_both": {
+    "covered": 7039343,
+    "consumed_originals": 27639,
+    "retained_originals": 27469,
+    "remaining_by_flag": {
+      "0": 117461,
+      "1": 11,
+      "2": 3415,
+      "3": 15
+    }
+  },
+  "worker_first_pass_failed_both": true,
+  "worker_exception_cause": "Pending exact artifact log observation; not inferred.",
+  "new_original_union_coverage": "Unknown until fresh original-only reconstruction.",
+  "observer_scope": "Read-only whole-ZIP and selected3,269/2,389-byte log authentication; no candidate/source/ref mutations.",
+  "reviews": "Winner PASS for exact observer/workflow/README.",
+  "native_or_proof_execution_by_recovery": false,
+  "refs_changed": false
+}

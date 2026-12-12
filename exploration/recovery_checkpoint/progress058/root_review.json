@@ -1,0 +1,81 @@
+{
+  "format": "FIVE-CUBE-PROGRESS058-ROOT-REVIEW-V1",
+  "checks": [
+    "Recovered both completed main24 logs and authenticated exact gzip/raw hashes, seeded journal prefixes, colex witnesses and legal replies. Both fresh zero-query reconstructions measured 7,044,781 candidates. The 3,344 and 91 new original rows are distinct.",
+    "Recovered both completed main33 final bundles and checked every member, exact common input leases, original witness ranks, legal allocation shape and complete import cursors. Merged 23,586 original rows and 12,684 attempt records without summing coverage counts.",
+    "Authenticated all twelve main60 failure-observer/recovery files, read the complete observer and workflow, and checked the independent PASS review. The observer downloads only the exact authenticated artifact and prints the uniquely pinned small traceback; no candidate or proof code executes.",
+    "Preserved the successful main60 old-baseline and fresh-union receipts and the two partial original/attempt suffixes. The child failure cause is not inferred.",
+    "Authenticated the midpoint56 gzip, all ten payload members and separately pinned result files. Independently regenerated 109 lines and all 56 forced parents, checked every finite child partition and exact legal actual board, and matched all 239 explicit UNKNOWNs. Root did not replay the terminal certificates.",
+    "Rebuilt the small recovery codec after the temporary runtime reset. SHA256 vectors, UTF-8/base64 round trips, exact known gzip output and corrupted-CRC rejection passed; the compressed/raw hashes agree with the authenticated prior export.",
+    "All completed proof sources and public PR bytes remain unchanged. Only new research outputs and a read-only diagnostic workflow are installed."
+  ],
+  "midpoint56": {
+    "gzip_sha256": "f9aa857e723e2230890d6e3f2e33904060ec92e6c64db58250e2bd20061fe6fa",
+    "all_10_members_authenticated": true,
+    "independent_lines": 109,
+    "independent_forced_roots": 56,
+    "direct_roots": 12,
+    "complete_finite_roots": 5,
+    "H8_leaves": 4645,
+    "UNKNOWN_H8": 239,
+    "actual_certificate_replay_by_root": false,
+    "complete_source": false
+  },
+  "codec": {
+    "source_job": 150609699100,
+    "role": "final_candidate_observation",
+    "compressed": {
+      "bytes": 5943,
+      "git_blob": "21b235ed7ab168bdd2705170a02527bd9d81e6fc",
+      "sha256": "43458eb203ad1b7b77037686cef82364bde3204f445800a53e49de6def9e4fc0"
+    },
+    "uncompressed": {
+      "bytes": 19034,
+      "git_blob": "7a5fdb96fe576f56dedc8610ca30198736adf61d",
+      "sha256": "de159e141db0810a9a783aef1528cc2cd379d86efbd7645b0014a5743c3244b9"
+    },
+    "original_codec_bytes_equal": true,
+    "altered_crc_rejected": true
+  },
+  "native_or_source_replay_by_root": false,
+  "ordinary_empty_board_solved": false,
+  "exact_path_map": {
+    "exploration/recovery_checkpoint/progress058/gzip_typed.js": "6a0340f29a835aa4fbe5558e911e11eb0abfa4fe",
+    "exploration/recovery_checkpoint/progress058/log_decode.js": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+    "exploration/recovery_checkpoint/progress058/main24_positive_union004.jsonl": "c6d69bb351f10d852babd7adb399f0d3b73f6533",
+    "exploration/recovery_checkpoint/progress058/main24_attempts_union004.jsonl": "ef4d6eab18a770558a2ce3dbf32c1ca5d01bbdbe",
+    "exploration/recovery_checkpoint/progress058/main24_union004.json": "f00f7e9b9930ab4af9b1c50dac7b1adff91ff2dd",
+    "exploration/recovery_checkpoint/progress058/main24_reply90_axis2_new_positive003.jsonl.gz": "de28aa08edf3b6e7e49d3a341d7363b83287f8bf",
+    "exploration/recovery_checkpoint/progress058/main24_reply90_axis2_new_attempts003.jsonl.gz": "c3548ac62bff578881b4be8cb45bdb1d885f24ee",
+    "exploration/recovery_checkpoint/progress058/main24_reply90_axis2_observation003.json.gz": "21b235ed7ab168bdd2705170a02527bd9d81e6fc",
+    "exploration/recovery_checkpoint/progress058/main24_reply90_axis2_export003.json": "ae143580decd1cda138f7e836b1f4873dfa4aa36",
+    "exploration/recovery_checkpoint/progress058/main24_reply100_axis0_new_positive003.jsonl.gz": "111c0be8516471638fcce75f497c16e782461dc5",
+    "exploration/recovery_checkpoint/progress058/main24_reply100_axis0_new_attempts003.jsonl.gz": "5c1d6728e1435ebe612efa20b3a28388852da22d",
+    "exploration/recovery_checkpoint/progress058/main24_reply100_axis0_observation003.json.gz": "dc36cb33871052cd621314d87a8c337218a71876",
+    "exploration/recovery_checkpoint/progress058/main24_reply100_axis0_export003.json": "42bc3cb9226f95f48e92abc6f62493c791ce0160",
+    "exploration/recovery_checkpoint/progress058/quiet33_main_0_final004.json.gz": "4a5f0bfeaedf2bf0cef2e21c15bea86388e8e930",
+    "exploration/recovery_checkpoint/progress058/quiet33_main_1_final004.json.gz": "9a71525342204a2c7d2c2f2d36ddb76699f96553",
+    "exploration/recovery_checkpoint/progress058/quiet33_main_union004.json": "8e79934d09fb94b2a7fe92fd0b19d79454ac3af5",
+    "exploration/recovery_checkpoint/progress058/quiet33_main_0_rounds004.json": "bb4a903ab0cc4c9bdf0f0982cd27b0c8378499f8",
+    "exploration/recovery_checkpoint/progress058/quiet33_main_1_rounds004.json": "db6de7212dd974da07326db71c7798ac1522efe3",
+    "exploration/recovery_checkpoint/main60_failure004_observer001/observe.py": "e920a73f27b8bebe1859633acce68f4e413dc6fe",
+    "exploration/recovery_checkpoint/main60_failure004_observer001/README.md": "c39a4a500d9ebbcd905407738cb0ff1e48ee78f9",
+    ".github/workflows/main60_failure004_observer.yml": "7435cea674d45ce12c509ce12bec987277eff6d9",
+    "exploration/recovery_checkpoint/main60_failure004_observer001/review001.json": "c366014f411d109e558e035dfc92bf72ae15022a",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl": "8b4707ab9598470983b8befa53f49b87b8f024cf",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl": "dfcb86b78b71b202391d71ab213e8f9ba50f3a66",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_observation004.json": "939037872b0491cacf6a04a4b4295e737d08a61b",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_union_preflight004.json": "d8695e6b2e23a33501f2ed50f63fb803b17b7d19",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl": "f49539884ddba7e92d27ef8bc783654a70ad1192",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_observation004.json": "0f00bc460b1f132f4861d72f1630d127e5a8f450",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_union_preflight004.json": "568d941b8851f3c8f407bc1d9e58dd8de1e22657",
+    "exploration/recovery_checkpoint/main60_failure004_observer001/delivery001.json": "fe69de4f75e31810a4de5cbfe466673f6c7a31b0",
+    "exploration/recovery_checkpoint/progress058/midpoint56_candidate_bundle001.json.gz": "dadf91af81ec8b0892bf5f4a41ff5560297aa033",
+    "exploration/recovery_checkpoint/progress058/midpoint56_candidate_envelope001.json": "41c4cb59cb8fc0304ae62228203b03764eb4ee8d",
+    "exploration/recovery_checkpoint/progress058/midpoint56_candidate001.json": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+    "exploration/recovery_checkpoint/progress058/midpoint56_report001.json": "7e3bc0d49d31705cd27664725c8a28935a1c5a8b",
+    "exploration/recovery_checkpoint/progress058/midpoint56_missing001.json": "ca15a80ff8d6b6771836fe6144c01d5bb03635c0",
+    "exploration/recovery_checkpoint/progress058/midpoint56_recovery001.json": "496cf5079658c9d4013f61dd647939bc564acfe1"
+  }
+}

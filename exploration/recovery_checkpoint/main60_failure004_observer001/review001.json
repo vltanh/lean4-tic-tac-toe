@@ -1,0 +1,32 @@
+{
+  "format": "MAIN60-FAILURE004-OBSERVER-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Static authority/CLI/permission/member-size review only; no artifact download, source execution, failure diagnosis or native replay.",
+  "inputs": {
+    "observe.py": {
+      "git_blob": "e920a73f27b8bebe1859633acce68f4e413dc6fe",
+      "bytes": 8755,
+      "sha256": "35988a98c246a188462d0cc17345288dc79af4f69e02534916c6dac4eb6d29bf"
+    },
+    "workflow": {
+      "git_blob": "7435cea674d45ce12c509ce12bec987277eff6d9",
+      "bytes": 2422,
+      "sha256": "95ec37d590c2392a66502d2b6021289721e2316722447523e2eb0da7d97cef09"
+    },
+    "README.md": {
+      "git_blob": "c39a4a500d9ebbcd905407738cb0ff1e48ee78f9",
+      "bytes": 2019,
+      "sha256": "baf14518517ccbb6a99bc4edcb7579cd88f16358f8afee5d726f2b5c205aac00"
+    }
+  },
+  "findings": [],
+  "reviewed": [
+    "Both profiles bind the exact failed run, attempt, head, job name/ID and completed failure status before fetching an artifact.",
+    "Artifact ID/name/size/digest/workflow-run/head and API archive URL are asserted. The complete downloaded ZIP is bounded by its pinned size and checked by SHA256.",
+    "The observer rejects ambiguous or unsafe ZIP names and reads exactly one expected round_01.log member with pinned 3,269/2,389-byte size and SHA256. No archive extraction or source import occurs.",
+    "Token uses an unredirected header; HTTPS-only redirects remove Authorization defensively. Errors print only stage and exception type. Output contains only authenticated exact log text and small authority metadata.",
+    "The workflow authenticates exact driver bytes before execution, passes only fixed profile/output CLI fields, uses pinned Actions and contents:read/actions:read, narrow path triggers and a12-minute job bound.",
+    "Always-run artifact upload executes no unverified helper. The observer makes no source-completeness or inferred-failure-cause claim."
+  ],
+  "no_peer_edits": true
+}

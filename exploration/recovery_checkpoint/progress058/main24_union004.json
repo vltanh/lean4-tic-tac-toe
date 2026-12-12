@@ -1,0 +1,92 @@
+{
+  "format": "MAIN24-ORIGINAL-JOURNAL-UNION004-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_run": 48967180181,
+  "source_head": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "source_profiles": [
+    {
+      "profile": "reply90_axis2",
+      "coverage": 7063659,
+      "remaining_by_flag": {
+        "0": 74548,
+        "1": 123,
+        "2": 2867,
+        "3": 64,
+        "4": 18984
+      },
+      "positive_suffix": {
+        "bytes": 1069547,
+        "git_blob": "93f2d288bc4eaa6b7afcf97a5186f832d549e941",
+        "sha256": "53831ec4c31cef162727c867dd4b344ca095825215c1889c5ab9ead3a34474aa"
+      },
+      "attempt_suffix": {
+        "bytes": 2572914,
+        "git_blob": "5f2fd7e5999485a8c44c2f88c922a2d85739ad92",
+        "sha256": "3e885b6b4d9155316b37983e2cc226dc53e6fcc7ca33dbbf350eb27a83e9540a"
+      }
+    },
+    {
+      "profile": "reply100_axis0",
+      "coverage": 7045934,
+      "remaining_by_flag": {
+        "0": 92262,
+        "1": 123,
+        "2": 2869,
+        "3": 73,
+        "4": 18984
+      },
+      "positive_suffix": {
+        "bytes": 29070,
+        "git_blob": "c2656d4fca1d3a75c240cc370cf560e41081d448",
+        "sha256": "72d34aa33ee9355e8d8985d8fa52cb2334bb9b1acba04f7e723d7b00f5170648"
+      },
+      "attempt_suffix": {
+        "bytes": 1814477,
+        "git_blob": "2db1b11a2069b3bea14668a8403d7e6af85156d3",
+        "sha256": "4f9e3370282bc8f26879e91e42634a0351fdd8e687cadcf88e1695c63b59347b"
+      }
+    }
+  ],
+  "unchanged_positive_prefix": {
+    "bytes": 4010510,
+    "sha256": "1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3",
+    "records": 12570,
+    "git_blob": "e4268ee0e2a182b0b0e621a1387da748026f33e7"
+  },
+  "unchanged_attempt_prefix": {
+    "bytes": 3591252,
+    "sha256": "1a600cbf9eacf8bef7cd17db5491933256e4599c0cce794b44be9b8b38247fb4",
+    "records": 8580,
+    "git_blob": "caaf0808fd4a54e10b51ecd44202c4bdb4e14e32"
+  },
+  "positive": {
+    "bytes": 5109127,
+    "sha256": "8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3",
+    "records": 16005
+  },
+  "attempts": {
+    "bytes": 7978643,
+    "sha256": "a2163b65a007d3b2eed4fc67a172d75c09d2c61a5134ad4251a81a9ec32fd5ec",
+    "records": 19044
+  },
+  "added": [
+    {
+      "profile": "reply90_axis2",
+      "new_records": 3344,
+      "distinct_added": 3344
+    },
+    {
+      "profile": "reply100_axis0",
+      "new_records": 91,
+      "distinct_added": 91
+    }
+  ],
+  "allocation_duplicates": [],
+  "positive_duplicate_policy": "Keep the first original allocation record verbatim. Preserve every source suffix.",
+  "attempt_policy": "Concatenate the exact seed and both fresh suffixes verbatim; attempts affect scheduling only.",
+  "old_baseline_catalog_originals": 17283,
+  "union_coverage_unknown": true,
+  "profile_coverages_not_added": true,
+  "source_gates_replayed": false
+}

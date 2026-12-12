@@ -1,0 +1,323 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-RECOVERED001-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "complete_candidate": false,
+  "source_job": {
+    "id": 150615460864,
+    "run_id": 48969066574,
+    "name": "materialize",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "f42a04b350b452da41f0342fef42ad37f263fcff",
+    "head_confirmed_by_commit_query": true
+  },
+  "source_checkpoint": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+  "recovery_checks": {
+    "complete_BEGIN_END_envelope": true,
+    "gzip_SHA256_and_length": true,
+    "gzip_CRC32_ISIZE": true,
+    "JSON_SHA256_and_length": true,
+    "all_10_member_hashes": true,
+    "Git_blob_hashes": true,
+    "text_readbacks_exact": true
+  },
+  "export": {
+    "candidate_only": true,
+    "complete_source": false,
+    "expanded_member_bytes": 2608220,
+    "file_count": 10,
+    "gzip": {
+      "bytes": 249128,
+      "sha256": "f9aa857e723e2230890d6e3f2e33904060ec92e6c64db58250e2bd20061fe6fa"
+    },
+    "json": {
+      "bytes": 3486736,
+      "sha256": "c102fd98ea00f9c7e32e8789d8d58f747e5953a29b1ca486b366ff0c294938a0"
+    }
+  },
+  "payload": {
+    "gzip": {
+      "blob": "dadf91af81ec8b0892bf5f4a41ff5560297aa033",
+      "bytes": 249128,
+      "sha256": "f9aa857e723e2230890d6e3f2e33904060ec92e6c64db58250e2bd20061fe6fa",
+      "encoding": "base64",
+      "git_hash_independently_matched": true
+    },
+    "base64_envelope": {
+      "blob": "41c4cb59cb8fc0304ae62228203b03764eb4ee8d",
+      "bytes": 332734,
+      "sha256": "ff070757d6a4bf73c673ccba9a4bc4e9c552d28e03c513884178ef7ec0a4e76c"
+    },
+    "candidate": {
+      "blob": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1"
+    },
+    "report": {
+      "blob": "7e3bc0d49d31705cd27664725c8a28935a1c5a8b",
+      "bytes": 927,
+      "sha256": "4017ab2f739fcb95a5b4a4e88a8027f0251de49c1c4091702a765b54f96facb3"
+    },
+    "missing": {
+      "blob": "ca15a80ff8d6b6771836fe6144c01d5bb03635c0",
+      "bytes": 21116,
+      "sha256": "63104d54ed5dca548c4d5b957859a2c15d077b2fd7f0b6163ec6dcb2ce52ed72"
+    }
+  },
+  "counts": {
+    "parents": 56,
+    "direct_roots": 12,
+    "finite_parents": 44,
+    "complete_finite_roots": 5,
+    "complete_candidate_roots": 17,
+    "incomplete_parents": 39,
+    "stored_flat_H8_leaves": 4645,
+    "unknown_H8_bindings": 239,
+    "distinct_unknown_actual_H8_boards": 239,
+    "max_stored_remaining": 1,
+    "native_queries": 0
+  },
+  "direct_indices": [
+    9629,
+    12000,
+    102338,
+    116794,
+    120175,
+    120628,
+    134730,
+    136839,
+    158180,
+    211719,
+    216427,
+    217543
+  ],
+  "complete_finite_indices": [
+    12178,
+    45502,
+    98769,
+    102255,
+    102339
+  ],
+  "incomplete": [
+    {
+      "index": 317,
+      "unknown": 9
+    },
+    {
+      "index": 847,
+      "unknown": 6
+    },
+    {
+      "index": 897,
+      "unknown": 3
+    },
+    {
+      "index": 902,
+      "unknown": 3
+    },
+    {
+      "index": 7035,
+      "unknown": 16
+    },
+    {
+      "index": 8290,
+      "unknown": 1
+    },
+    {
+      "index": 9759,
+      "unknown": 16
+    },
+    {
+      "index": 9765,
+      "unknown": 10
+    },
+    {
+      "index": 12170,
+      "unknown": 1
+    },
+    {
+      "index": 33116,
+      "unknown": 11
+    },
+    {
+      "index": 34901,
+      "unknown": 5
+    },
+    {
+      "index": 35593,
+      "unknown": 2
+    },
+    {
+      "index": 45053,
+      "unknown": 5
+    },
+    {
+      "index": 45497,
+      "unknown": 9
+    },
+    {
+      "index": 51128,
+      "unknown": 7
+    },
+    {
+      "index": 63477,
+      "unknown": 11
+    },
+    {
+      "index": 68211,
+      "unknown": 5
+    },
+    {
+      "index": 68856,
+      "unknown": 4
+    },
+    {
+      "index": 81774,
+      "unknown": 12
+    },
+    {
+      "index": 82666,
+      "unknown": 2
+    },
+    {
+      "index": 85005,
+      "unknown": 8
+    },
+    {
+      "index": 116409,
+      "unknown": 3
+    },
+    {
+      "index": 116799,
+      "unknown": 2
+    },
+    {
+      "index": 120634,
+      "unknown": 4
+    },
+    {
+      "index": 126592,
+      "unknown": 2
+    },
+    {
+      "index": 127880,
+      "unknown": 3
+    },
+    {
+      "index": 127903,
+      "unknown": 2
+    },
+    {
+      "index": 136856,
+      "unknown": 5
+    },
+    {
+      "index": 144161,
+      "unknown": 4
+    },
+    {
+      "index": 145514,
+      "unknown": 11
+    },
+    {
+      "index": 145559,
+      "unknown": 11
+    },
+    {
+      "index": 159629,
+      "unknown": 13
+    },
+    {
+      "index": 159676,
+      "unknown": 6
+    },
+    {
+      "index": 182610,
+      "unknown": 1
+    },
+    {
+      "index": 185274,
+      "unknown": 4
+    },
+    {
+      "index": 185296,
+      "unknown": 2
+    },
+    {
+      "index": 210615,
+      "unknown": 3
+    },
+    {
+      "index": 211741,
+      "unknown": 1
+    },
+    {
+      "index": 217566,
+      "unknown": 16
+    }
+  ],
+  "members": [
+    {
+      "path": "authority.json",
+      "bytes": 5968,
+      "sha256": "90e975def684c43e2f4ce4abd3ffe899fb1b983205b3e35bb1b8d4bfec3651dd",
+      "encoding": "base64"
+    },
+    {
+      "path": "domain.json",
+      "bytes": 11245,
+      "sha256": "e1ecdcaad56adc24950819dac9f47dbe462511c83b2181d74ca057932aa7a985",
+      "encoding": "base64"
+    },
+    {
+      "path": "prepared.json",
+      "bytes": 9287,
+      "sha256": "2caf2e34472e6cb98a40773045b2bc72329ff42100b2df1a5f1a4a40aaeb424b",
+      "encoding": "base64"
+    },
+    {
+      "path": "proposal_manifest.json",
+      "bytes": 2344,
+      "sha256": "d264309e6abf1ddbf044a3a3ae18cdadb09edf859b562caab8c8a4a160193d44",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/candidate.json",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/driver_status.json",
+      "bytes": 464,
+      "sha256": "640b24eeed2dacf32c7ec74a014b126cc94afc0e7d5205685de0cea18ed97db5",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/inputs.json",
+      "bytes": 5586,
+      "sha256": "44c1487eef8d7d706b3337d593f3bb0dd3d6d029e2b29ab1d5f7caf1b25632d7",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/missing.json",
+      "bytes": 21116,
+      "sha256": "63104d54ed5dca548c4d5b957859a2c15d077b2fd7f0b6163ec6dcb2ce52ed72",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/positive.jsonl",
+      "bytes": 2272932,
+      "sha256": "15fc7601d7edf415de68bc9a3dcd42004190e3276522a2d40f47b9ce3e9bca10",
+      "encoding": "base64"
+    },
+    {
+      "path": "runs/actions-48969066574-1/report.json",
+      "bytes": 927,
+      "sha256": "4017ab2f739fcb95a5b4a4e88a8027f0251de49c1c4091702a765b54f96facb3",
+      "encoding": "base64"
+    }
+  ],
+  "scope": "Exact candidate result from the frozen 7,117-original first run. No cold source receipt; all 56 parents must close and pass the independent cold checker."
+}

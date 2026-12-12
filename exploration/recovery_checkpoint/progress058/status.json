@@ -1,0 +1,106 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT058-V1",
+  "parent": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr": {
+    "number": 3,
+    "head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "successful_checks": 121,
+    "status": "open"
+  },
+  "main24": {
+    "run": 48967180181,
+    "profiles": [
+      {
+        "name": "reply90_axis2",
+        "coverage": 7063659,
+        "remaining": {
+          "quiet": 74548,
+          "four": 2867,
+          "fork": 64
+        }
+      },
+      {
+        "name": "reply100_axis0",
+        "coverage": 7045934
+      }
+    ],
+    "required": 7141138,
+    "fresh_reconstruction": 7044781,
+    "merged_originals": 16005,
+    "merged_attempts": 19044,
+    "positive": {
+      "bytes": 5109127,
+      "sha256": "8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3",
+      "records": 16005
+    },
+    "attempts": {
+      "bytes": 7978643,
+      "sha256": "a2163b65a007d3b2eed4fc67a172d75c09d2c61a5134ad4251a81a9ec32fd5ec",
+      "records": 19044
+    },
+    "merged_coverage_unknown": true
+  },
+  "main33": {
+    "run": 48967180116,
+    "profiles": [
+      {
+        "name": "main_0",
+        "coverage": 6982618,
+        "remaining": {
+          "quiet": 173972,
+          "four": 3644
+        }
+      },
+      {
+        "name": "main_1",
+        "coverage": 6933868,
+        "remaining": {
+          "quiet": 223012,
+          "four": 3354
+        }
+      }
+    ],
+    "required": 7160234,
+    "merged_originals": 23586,
+    "merged_attempts": 12684,
+    "union": {
+      "bytes": 13999567,
+      "sha256": "31396fbdcb10299e0ec96cb7129befbf55f31b51925b0286bdd96f2fad9a98ea",
+      "git_blob": "8e79934d09fb94b2a7fe92fd0b19d79454ac3af5"
+    },
+    "merged_coverage_unknown": true
+  },
+  "midpoint_forced56": {
+    "run": 48969066574,
+    "original_hints": 7117,
+    "candidate_complete_roots": 17,
+    "direct_roots": 12,
+    "complete_finite_roots": 5,
+    "actual_H8_leaves": 4645,
+    "UNKNOWN_H8": 239,
+    "complete_source": false,
+    "next": "Separately pinned 9,600-row reconstruction and remaining exact H8 repairs."
+  },
+  "main60": {
+    "run": 48969066528,
+    "strict_old_baseline_passed_both": true,
+    "fresh_union_coverage": 7039343,
+    "consumed_originals": 27639,
+    "retained_originals": 27469,
+    "remaining": {
+      "quiet": 117461,
+      "four": 3415,
+      "fork": 15
+    },
+    "first_worker_passes_failed": true,
+    "preserved_new_originals": 645,
+    "preserved_new_attempts": 843,
+    "coverage_after_new_originals_unknown": true,
+    "next": "Read-only observer of exact first-worker tracebacks before a reviewed fix."
+  },
+  "launched_workflow": ".github/workflows/main60_failure004_observer.yml",
+  "proof_boundary": "All coverage and partial finite materialization in this checkpoint are candidates. The exact64 cold release remains separate. No full source, first-move class or opening theorem is added."
+}

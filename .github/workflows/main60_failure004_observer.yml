@@ -1,0 +1,63 @@
+name: Observe exact failed main60 continuation004 worker logs
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main60_failure004_observer.yml'
+      - 'exploration/recovery_checkpoint/main60_failure004_observer001/observe.py'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: main60-failure004-observer-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [axis0, axis1]
+    env:
+      DRIVER: exploration/recovery_checkpoint/main60_failure004_observer001/observe.py
+    steps:
+      - name: Checkout this immutable observer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate the exact read-only observer
+        timeout-minutes: 1
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import ast, hashlib, os
+          from pathlib import Path
+          path=Path(os.environ["DRIVER"])
+          assert path.is_file() and not path.is_symlink()
+          raw=path.read_bytes()
+          assert len(raw)==8755
+          assert hashlib.sha256(raw).hexdigest()=="35988a98c246a188462d0cc17345288dc79af4f69e02534916c6dac4eb6d29bf"
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="e920a73f27b8bebe1859633acce68f4e413dc6fe"
+          ast.parse(raw,filename=str(path))
+          PY
+      - name: Authenticate the failed run and export its exact small worker log
+        timeout-minutes: 7
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ matrix.profile }}
+        shell: bash
+        run: python3 -B -u "$DRIVER" --profile "$PROFILE" --output "main60-failure004-$PROFILE.json"
+      - name: Retain the authenticated observation
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-failure004-log-${{ matrix.profile }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: main60-failure004-*.json
+          retention-days: 30
+          if-no-files-found: warn
