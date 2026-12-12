@@ -1,0 +1,109 @@
+{
+  "format": "MAIN60-FORK-SHADOW-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "winning_attack",
+  "reviewed": {
+    "geometry": {
+      "git_blob": "d4555903209dc49c376097e11a58560eaf004d5b",
+      "bytes": 5005,
+      "sha256": "d3f167b3aa00c311bc5fd935eecabea41fc3f1802e34b82b8a193e75d845ee5f"
+    },
+    "assessment": {
+      "git_blob": "bf952b224b36fb86472dab2389cbb79b28950bff",
+      "bytes": 21436,
+      "sha256": "5aa20b4884e6abe6d83a0e6acea263679cd75fbb723f300e9ff98f0222318215"
+    },
+    "reconstruct": {
+      "git_blob": "f3c7457fe35edefbb6ac6f37a4ea89253c502678",
+      "bytes": 10123,
+      "sha256": "07c9a22c9a513964be0baa90b34e9fff9e5d6e2065807accd035ecc08a55ff66"
+    },
+    "materialize": {
+      "git_blob": "5e593c50b86b27181a10a5748636cb511a3bc68a",
+      "bytes": 12909,
+      "sha256": "27434cb73a27fe19864275e2c60fe81e2b14e75f4bd5186dba7c94fcc886c2d7"
+    },
+    "authority": {
+      "git_blob": "dbbb98806c4584a28e7a74cac09ba07a9b13b8ef",
+      "bytes": 10285,
+      "sha256": "927af1dc93b1155e1c59a7a9c17c6482d674800af1637125506f702dd1691f88"
+    },
+    "driver": {
+      "git_blob": "4bc6a301df2813e28855be7ea7d8b25bbf5042ba",
+      "bytes": 3878,
+      "sha256": "e182d2ccee2482772b4c7c19ccf9a02adc8b0e230c91e380d3bfed62957b772e"
+    },
+    "workflow": {
+      "git_blob": "7058f84368600b39eff75e50876c16845ac20073",
+      "bytes": 6410,
+      "sha256": "a72ad98703c8115b384334e6ff1e27cfa55364c858d13801cf6123b87eab2d90"
+    },
+    "readme": {
+      "git_blob": "22b39bd40d1189bd4a4a3288178bb369aa8f4089",
+      "bytes": 2828,
+      "sha256": "dbfa5032d77de0106ec6a4eece0bc5f82da573b146b815b6ffe087e436342f19"
+    }
+  },
+  "input_authority": {
+    "source_checkpoint": "265c30242e6dd09daaae26bd44108872a3692a27",
+    "file_count": 37,
+    "positive_pieces": 8,
+    "positive_union": {
+      "bytes": 9508126,
+      "sha256": "52dec1dfcebf9817718d52637fcb29ca0206357d8aec52265718b03bf0981e61",
+      "records": 29709
+    },
+    "expected_reconstruction": {
+      "covered": 7062174,
+      "retained_originals": 29539,
+      "remaining_by_flag": {
+        "0": 94719,
+        "1": 11,
+        "2": 3331,
+        "3": 10
+      }
+    }
+  },
+  "independent_V8_geometry": {
+    "line_count": 109,
+    "live_line_count": 70,
+    "max_fixed_live_incidence": 1,
+    "exact_fork_roots": 54,
+    "all_fork_indices_boards_allowed_replies_match_assessment": true,
+    "counts": {
+      "root_replies": 162,
+      "children": 17982,
+      "quiet": 17766,
+      "fours": 216,
+      "forks": 0,
+      "wins": 0,
+      "common_reply_quiet": 5994,
+      "other_O_double_fours": 5886
+    },
+    "completeness": "Any intersecting pair of three-X live tails needs four additional X marks because each live line meets fixed BASE at most once. All such line pairs and choices were enumerated; each fork has one tail pair and a unique shared cell."
+  },
+  "checks": {
+    "scope": "Exact BASE={0,1,120}, O6={4,31,33,60,62,91}. Candidate reconstruction retains all nonwinning flags; the task is the ten zero-token fork roots, not all main60 or all forks.",
+    "reconstruction": "Eight immutable complete-line journal pieces are shape/colex/frame-bound and concatenated-hash checked. Native coverage starts empty; no saved selector, old lease or cursor is consumed. Expected retained/count/flag partition is checked exactly. Old local games are explicitly not replayed.",
+    "hints": "The selected coverage rows are geometry/matching hints only. All five possible variable deletions from each actual H8 are considered; replies occupying actual X are rejected.",
+    "admission": "Every used H7 shadow is publicly checked on its exact X/O board before pure response. Actual O7 must equal either shadow O7 or response O8; both orderings require exact final O-set equality. The resulting actual H8 certificate is separately publicly checked before admission. No virtual O-win shortcut or game query.",
+    "persistence": "Each new actual leaf is serialized canonically and fsynced under blocked signals before installation. The exact lease, sequence and previous-line hash bind resumed records, which are freshly checked. Interrupted replay exports only its actually rechecked subset; unvisited journal bytes are not promoted to proof.",
+    "finite_scope": "Each target fixes the common-tail O7 and all 111 legal X8 children. Missing leaves remain explicit UNKNOWN. Complete-candidate counts do not produce a source receipt; independent cold subset and whole-source gates remain required.",
+    "pins": "Workflow authenticates all 37 input files and source-checkpoint ancestry before importing code. Imported public runtime and native dependencies must be subsets of the exact authority map; final input rechecks precede saving/export.",
+    "bounds_cleanup": "Read-only pinned Actions, fresh per-run output, 40-minute job, separate 900-second reconstruction and 660-second outer/600-second inner materializer limits. GNU timeout controls process groups. Materializer lock and fresh replay protect resume; export acquires the same writer lock after work stops.",
+    "recoverability": "Bounded nine-member full/partial export includes preparation, hints, lease, raw journal and candidate/report. Each member and gzip/raw envelope are hashed. END flush precedes completion marker; checksum-gated fallback and unconditional raw artifacts preserve recoverability. No ref or publication writes."
+  },
+  "blocking_findings": [],
+  "performed": [
+    "Fetched/hash-checked eight frozen package blobs.",
+    "Read candidate runtime/admission and the unchanged common/marking adapter boundary.",
+    "Independent JavaScript geometry replay only; matched all 54 fork tasks and all 17,982 next-X bindings.",
+    "Checked exact 37-input authority shape, eight-piece byte total and coverage/remaining partition."
+  ],
+  "not_performed": [
+    "No Python/native execution or source/certificate replay.",
+    "No 9.5 MB original-journal download or re-admission.",
+    "No complete main60 source or opening claim."
+  ],
+  "proof_or_repository_edits": false
+}
