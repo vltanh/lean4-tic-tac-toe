@@ -1,0 +1,154 @@
+{
+  "format": "MAIN60-CONTINUATION007-RECOVERY-CONSUMER-DELTA-V1",
+  "candidate_only": true,
+  "source_or_opening_claim": false,
+  "old": {
+    "blob": "8cc59843a8e5098cab030ab20b36e6db6a76b21a",
+    "bytes": 24959,
+    "sha256": "4785b3ac002cda7d59c4f732de232da9e46121f71bb5603a8f256e52fb60bd7b"
+  },
+  "new": {
+    "blob": "862e50c9d2ff225a7692a847075ef507618f5e19",
+    "bytes": 26671,
+    "sha256": "bb611a55705a78e11a178c2c5b488b7323641258be5fd9ca77883042aa38648b"
+  },
+  "authority": {
+    "blob": "6f83fbb7fc119dc2e43dee3efe9a5d84bcd38b9c",
+    "bytes": 24208,
+    "sha256": "023668cc1195ad08e18f21f7fcaf002583423d49d376c6a0b328000f192084c9"
+  },
+  "seed_audit": {
+    "blob": "bd6ce5fdedeec2b89166a3f752b9751f890d2d8c",
+    "bytes": 17108,
+    "sha256": "6ec39b1e4cb27954f6923e65a2519b17c4540c7504bcfed8ab3bbc72b54c68a2"
+  },
+  "source": {
+    "run": 49001137500,
+    "job": 150717908125,
+    "attempt": 1,
+    "head": "0d5d95b12994a611066bd6b4111ff99a24cd10e6"
+  },
+  "exact_replacements": [
+    {
+      "label": "Protocol and own path labels",
+      "replace_all": [
+        [
+          "CONTINUATION006",
+          "CONTINUATION007",
+          13
+        ],
+        [
+          "continuation006",
+          "continuation007",
+          1
+        ]
+      ]
+    },
+    {
+      "label": "Authority and fixed run",
+      "old": "const AUTH={bytes:18557,sha256:\"799d5d48b2314500a506572e8f803672817e65a7a10b403dd07c9e0fe6216647\",\n blob:\"4cb20da040770421a9a5a93aaf80ae2923e185fd\"};",
+      "new": "const AUTH={bytes:24208,sha256:\"023668cc1195ad08e18f21f7fcaf002583423d49d376c6a0b328000f192084c9\",\n blob:\"6f83fbb7fc119dc2e43dee3efe9a5d84bcd38b9c\"};\nconst RUN={run:49001137500,attempt:1,head:\"0d5d95b12994a611066bd6b4111ff99a24cd10e6\",job:150717908125};\n// Exact seed hashes were independently reconstructed in audit bd6ce5fdedeec2b89166a3f752b9751f890d2d8c.\nconst SEED_AUDIT={blob:\"bd6ce5fdedeec2b89166a3f752b9751f890d2d8c\",bytes:17108,\n sha256:\"6ec39b1e4cb27954f6923e65a2519b17c4540c7504bcfed8ab3bbc72b54c68a2\"};"
+    },
+    {
+      "label": "Full positive seed",
+      "old": "const SEED_POS={bytes:10214894,sha256:\"911f49751d6ba78fa2552c8f6901436627ce0b5716b64da231c879c0e642b1ef\"};",
+      "new": "const SEED_POS={bytes:10330196,sha256:\"44ac592bf198faf17c0d73dcf320515bb5800a027156a104708d43252d9f9335\"};"
+    },
+    {
+      "label": "Compact attempt seed",
+      "old": "const SEED_ATT={bytes:4595323,sha256:\"61a6b19e26a333ae3a058614f10aa2c1aba36ec56bba384e1d03940bad2b2b8f\"};",
+      "new": "const SEED_ATT={bytes:4656101,sha256:\"84e1882f2b2e12075f62cc1b81b8d5f2222676bdf701b439001f6b7dd33bec85\"};"
+    },
+    {
+      "label": "Prior candidate evidence shape",
+      "old": "function validateEnvelope(piece,expected,spec,fixed) {",
+      "new": "function priorSummary(spec) {\n const p=spec.prior_006;\n must(p.run_id===48997856076&&p.head===\"16b5c9a82541c7310fcc44d7f90e6461433bb8dc\",\"prior run identity\");\n return {run_id:p.run_id,head:p.head,\n  reports:Object.fromEntries([\"authority\",\"preparation\",\"seed\",\"union\",\"zero\",\"worker_inputs\",\"result\"].map(k=>[k,pin(spec.files[p[k]])])),\n  source_originals:31921,new_actual_originals:361,new_attempt_occurrences:384,\n  final_originals:32282,final_covered:7090261,final_retained_originals:32087,\n  max_reported_completed_round_rss_kib:211316,rss_ceiling_kib:245760,\n  elapsed_driver_seconds:154.54292621900004,old_runtime_or_selector_or_lease_reused:false};\n}\nfunction validateEnvelope(piece,expected,spec,fixed) {"
+    },
+    {
+      "label": "Prior evidence bound into fresh preparation",
+      "old": "  prepared={...fixed,[out+\"/preparation.json\"]:members[\"preparation.json\"].pin,...copies};",
+      "new": "  must(same(p.prior_candidate_run,priorSummary(spec)),\"exact prior candidate evidence\");\n  prepared={...fixed,[out+\"/preparation.json\"]:members[\"preparation.json\"].pin,...copies};"
+    },
+    {
+      "label": "Original records",
+      "old": "seed.original_records===31921",
+      "new": "seed.original_records===32282"
+    },
+    {
+      "label": "Full raw attempt seed",
+      "old": "seed.attempt_records===29051&&same(seed.attempt_prefix,SEED_ATT)&&seed.raw_attempt_bytes===12195379&&seed.raw_attempt_sha256===\"d197fb19b76ad54afc38c232664a93cc5b4b878e144d26d49d1f1dc59837a953\"",
+      "new": "seed.attempt_records===29435&&same(seed.attempt_prefix,SEED_ATT)&&seed.raw_attempt_bytes===12356000&&seed.raw_attempt_sha256===\"fb03d10f3de817643fcc703d4d0b69c5b033cf3c4a6e3e018f6ee4d602edd9a1\""
+    },
+    {
+      "label": "Scheduling histogram",
+      "old": "seed.attempt_target_count===27974&&seed.attempt_counts_sha256===\"a8b1d7e9b1772fffa9a96cae92d767ee175e89bf898850c047f4189d73ccec99\"",
+      "new": "seed.attempt_target_count===28358&&seed.attempt_counts_sha256===\"2905e1bac47deee51a8a30da25c65ba2fc41faa0bdefff0035bee76b747c09d6\""
+    },
+    {
+      "label": "Suffix bound",
+      "old": "lines.length<=384",
+      "new": "lines.length<=1536"
+    },
+    {
+      "label": "Exact three fresh reconstruction boundaries",
+      "old": "union.input_originals===31921&&union.covered>=7075395&&union.retained_originals>=29570&&union.retained_originals<=31921&&same(union.smoke_prefix,spec.expected_smoke_prefix)",
+      "new": "union.input_originals===32282&&union.covered===7090261&&union.retained_originals===32087&&same(union.smoke_prefix,spec.expected_smoke_prefix)&&same(union.previous_union_prefix,spec.expected_prior_union)"
+    },
+    {
+      "label": "Exact fresh probes",
+      "old": "union.statistics.probes===31921",
+      "new": "union.statistics.probes===32282"
+    },
+    {
+      "label": "Per-round query ceiling",
+      "old": "integer(r.queries,0,128)",
+      "new": "integer(r.queries,0,512)"
+    },
+    {
+      "label": "Fixed source job identity",
+      "old": "must(object(expected)&&integer(Number(expected.run),1)&&integer(expected.attempt,1)&&typeof expected.head===\"string\"&&/^[a-f0-9]{40}$/.test(expected.head),\"trusted run identity\");",
+      "new": "must(object(expected)&&Number(expected.run)===RUN.run&&expected.attempt===RUN.attempt&&expected.head===RUN.head,\"trusted fixed run identity\");\n if(expected.job!==undefined)must(expected.job===RUN.job,\"trusted job identity\");"
+    },
+    {
+      "label": "Exact new static closure count",
+      "old": "Object.keys(spec.files).length===52",
+      "new": "Object.keys(spec.files).length===63"
+    },
+    {
+      "label": "Expose exact recovery authority",
+      "old": "constants:{authority:AUTH,frame:FRAME,prefix:PREFIX,seed_positive:SEED_POS,seed_attempts:SEED_ATT}",
+      "new": "constants:{authority:AUTH,run:RUN,seed_audit:SEED_AUDIT,frame:FRAME,prefix:PREFIX,seed_positive:SEED_POS,seed_attempts:SEED_ATT}"
+    },
+    {
+      "label": "Separate measured stages in summary",
+      "old": "queries_in_completed_rounds:rr?rr.rounds.reduce((n,r)=>n+r.queries,0):null,",
+      "new": "queries_in_completed_rounds:rr?rr.rounds.reduce((n,r)=>n+r.queries,0):null,\n   positives_in_completed_rounds:rr?rr.rounds.reduce((n,r)=>n+r.positive_queries,0):null,\n   maximum_completed_round_rss_kib:rr&&rr.rounds.length?Math.max(...rr.rounds.map(r=>r.rss)):null,\n   measured_search_gain:union&&latest?latest.covered-union.covered:null,\n   final_original_records:seed&&journals.positive?seed.original_records+journals.positive.complete_records:null,\n   final_scheduling_occurrences:seed&&journals.attempts?seed.attempt_records+journals.attempts.complete_records:null,"
+    }
+  ],
+  "reproduced_full_new_bytes": true,
+  "regression": {
+    "source": {
+      "blob": "59a81bfbdf3feec0be3f6c963aa7723d4327b2ff",
+      "bytes": 13056,
+      "sha256": "53a770e3afd77c99160400439a1632c99bbe1181f66306d7511c0b377f3e0f61"
+    },
+    "result": {
+      "blob": "60a75cc8c53443949cd0ead4124373ff997a8c49",
+      "bytes": 1412,
+      "sha256": "778f5991c2911629e0bcfa0f3491d27d984a17bd67184ca9f81e28f97820af54"
+    }
+  },
+  "scope": "Read-only separate-envelope decoding and current immutable/member/actual witness shape checks. Reports native reconstruction separately from query gains; does not recompute coverage or replay certificates.",
+  "dependencies": {
+    "codec": {
+      "blob": "02932c28d79adc3a9518f059b03ab49b71aba8bc",
+      "bytes": 5411,
+      "sha256": "b760267b4d2be090c584170a0d6cd04cd4c5f387a96f60fb3fd4ea7f7e919f71"
+    },
+    "git_sha1": {
+      "blob": "484509f2cbd3bb13605dc0fec5b9e7fbb9852d54",
+      "bytes": 2438,
+      "sha256": "206c7bdd0fb162fc4853f1093efc1cbdf2826a4d90f8e77c372012eb6dc65a7b"
+    }
+  }
+}

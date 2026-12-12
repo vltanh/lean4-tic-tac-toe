@@ -1,0 +1,14 @@
+{
+  "worker_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+  "reviewed_unchanged_worker": true,
+  "periodic_snapshot_every_queries": 512,
+  "additional_final_snapshot_per_round": true,
+  "zero_query_snapshot": 1,
+  "derived_round_snapshot_indices": [
+    3,
+    5,
+    7
+  ],
+  "earlier_root_checker_assumed_one_snapshot_per_round": true,
+  "correction_does_not_change_search_or_results": true
+}

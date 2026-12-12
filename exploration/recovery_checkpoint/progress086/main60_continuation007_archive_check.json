@@ -1,0 +1,65 @@
+{
+  "format": "MAIN60-CONTINUATION007-ROOT-ARCHIVE-CHECK-V1",
+  "all27_file_hashes_and_git_ids": true,
+  "all18_members_equal_root_decoding": true,
+  "raw_bundle_exact": true,
+  "original_log_exact": true,
+  "lossless_gzip_wrapper_exact": true,
+  "delivery": "0d52738d025ba0fbcae573a9c408ad3e448e60fb",
+  "root_summary": {
+    "format": "MAIN60-CONTINUATION007-ROOT-RECOVERY-CHECK-V1",
+    "source_run": 49001137500,
+    "source_head": "0d5d95b12994a611066bd6b4111ff99a24cd10e6",
+    "identical_authenticated_envelopes": 2,
+    "all18_member_hashes_and_git_blobs": true,
+    "fixed_inputs": 64,
+    "prepared_inputs": 77,
+    "exact_private_copy_pins": true,
+    "prior006_reports_bound": true,
+    "originals": 32282,
+    "fresh_union_covered": 7090261,
+    "zero_query_full_equality_report_bound": true,
+    "native_queries": 1536,
+    "new_originals": 1441,
+    "unknown_attempts": 95,
+    "new_actual_boards_and_colex_checked": 1441,
+    "new_candidate_positions": 12208,
+    "final_covered": 7102469,
+    "final_retained_originals": 33528,
+    "remaining_quiet": 54457,
+    "remaining_four": 3299,
+    "remaining_fork": 9,
+    "max_reported_round_rss_kib": 215572,
+    "rounds": [
+      {
+        "round": 1,
+        "queries": 512,
+        "positives": 486,
+        "gain": 4562,
+        "covered": 7094823,
+        "retained": 32573,
+        "rss": 211552
+      },
+      {
+        "round": 2,
+        "queries": 512,
+        "positives": 482,
+        "gain": 4119,
+        "covered": 7098942,
+        "retained": 33055,
+        "rss": 213536
+      },
+      {
+        "round": 3,
+        "queries": 512,
+        "positives": 473,
+        "gain": 3527,
+        "covered": 7102469,
+        "retained": 33528,
+        "rss": 215572
+      }
+    ],
+    "all_source_completion_claims_false": true,
+    "certificate_replay_performed_by_root": false
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "format": "MAIN60-CONTINUATION007-OBSERVED-JOB-V1",
+  "run": 49001137500,
+  "attempt": 1,
+  "head": "0d5d95b12994a611066bd6b4111ff99a24cd10e6",
+  "job": 150717908125,
+  "response": {
+    "jobs": [
+      {
+        "id": 150717908125,
+        "name": "bounded",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 49001137500,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Checkout the exact proposal and immutable source history",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Select Python3.11",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Authenticate all code and immutable original inputs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Check managed-child signal cleanup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Build the fresh original and scheduling journals",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Rebuild from empty and run at most1536 native queries",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Always export stopped candidate suffixes and diagnostics",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Retry an incomplete stdout envelope",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 9
+          },
+          {
+            "name": "Preserve full journals selectors tables and private runtime",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Post Select Python3.11",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19
+          },
+          {
+            "name": "Post Checkout the exact proposal and immutable source history",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          }
+        ]
+      }
+    ]
+  }
+}
