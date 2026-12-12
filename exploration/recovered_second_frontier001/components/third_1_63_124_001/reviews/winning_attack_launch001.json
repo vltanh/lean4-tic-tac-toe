@@ -1,0 +1,95 @@
+{
+  "format": "THIRD163124-LAUNCH-OUTER-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Exact launch authority, file-mode invocation, fresh default API, process lifecycle, bounded replay and stopped partial/full export. No source or native replay.",
+  "inputs": {
+    "driver": {
+      "git_blob": "95f5b7ff6e79ea16c9f8271ed41fc671966a728d",
+      "bytes": 19329,
+      "sha256": "2b7809e14f4495ca9e73733ac84e880491897648b8d97204656b6d6f06f61b49"
+    },
+    "authority": {
+      "git_blob": "aa09923b05d9cac8f5eb7df045b29046c3189780",
+      "bytes": 254150,
+      "sha256": "34e5716b9ffcdd47de7beb49d57c0623df820eb17bf5efe5757a5d8992d86e75"
+    },
+    "workflow": {
+      "git_blob": "a7ae7afa302f516a3abbd104742b140c8f39d883",
+      "bytes": 5508,
+      "sha256": "fe27fe0f6d6f187efb17d822a1248e7ea1b42e8703cd50a47c9669ab071ea121"
+    },
+    "readme": {
+      "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2",
+      "bytes": 2369,
+      "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43"
+    }
+  },
+  "authenticated_new_research_files": {
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/README.md": {
+      "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2",
+      "bytes": 2369,
+      "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/__init__.py": {
+      "git_blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8",
+      "bytes": 56,
+      "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/launch001/driver.py": {
+      "git_blob": "95f5b7ff6e79ea16c9f8271ed41fc671966a728d",
+      "bytes": 19329,
+      "sha256": "2b7809e14f4495ca9e73733ac84e880491897648b8d97204656b6d6f06f61b49"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/source.py": {
+      "git_blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178",
+      "bytes": 6134,
+      "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/source_delta.json": {
+      "git_blob": "861d5dc1d909979f507f26b404406132d7a6ee33",
+      "bytes": 2736,
+      "sha256": "6b84f0aca467d95f9daa92aa4726ba35a3810444c568f45bebb4b661190b43f5"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/verify.py": {
+      "git_blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b",
+      "bytes": 8451,
+      "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed"
+    }
+  },
+  "static_closure": {
+    "parent": 1426,
+    "proof": 1429,
+    "default": 1430
+  },
+  "unchanged_lifecycle": {
+    "request_stop": true,
+    "stop": true,
+    "managed_process": true
+  },
+  "checks": [
+    "Read and hash-checked the complete driver, workflow, authority and README. Fetched and hash-checked all six new research inputs, including source, verifier, initializer and source delta.",
+    "The workflow authenticates authority SHA256 and every new executable's SHA256/Git identity before import. It checks the exact current commit and immutable public185 commit; permissions are contents:read and checkout credentials are not persisted.",
+    "Preparation archives only public185 into a new disposable case, rejects non-file/directory TAR entries and path escapes, requires the new target absent, then copies precisely four unchanged case files. No source-string replacement or prior receipt adoption occurs.",
+    "The 1,426 parent premise records comprise the completed parent receipt plus its 1,425 input pins. The three new Python files form an exact collision-free 1,429-input gate closure; adding the fresh child receipt gives the 1,430-input default closure. Parent bytes are checked from the disposable checkout before replay and again before release.",
+    "The actual command invokes the new verify.py in file mode without --bindings-only or an alternate report. Its default output is the new target verified.json, absent at preparation. The complete receipt must bind 119 actual fourth entries, the exact 118/1 reply split, four ordinary plays, seven rejections and the full pin map.",
+    "A separate fresh CLI process imports the exact case source and constructs its receipt-gated default Family. It checks start()->93, step(X4=4)->0 with exact actual sets, all 1,430 pins, loaded case Python inputs, close and runtime restoration.",
+    "Request-stop, process-group stop/reap and managed Popen registration are byte-identical to the reviewed fanout donor. Deferred signals protect registration and cleanup; the two real-signal preflight cases precede source work.",
+    "The archive/full/default subprocess limits are 300/2,700/600 seconds. The run step is bounded to 64 minutes within a 90-minute job, with a five-minute authenticated fallback and unconditional scoped artifacts. Preparation/export are also bounded by the outer job/step.",
+    "Complete release requires both the newly replayed full gate and fresh default report to match all current files. Partial exports retain any available proof files, receipts, diagnostics and logs while complete_actual_third remains false until the release is validated.",
+    "Each exported member is bounded to 8 MiB, raw JSON to 24 MiB and gzip to 4 MiB. All files are hashed; the completion marker follows the flushed END line. Authentication gates fallback execution, and artifacts retain interrupted evidence independently.",
+    "The README and release explicitly limit scope to the actual third {1,63,124}, before O2 {31,62}; no whole-second, first-opening, empty-board, inventory increment or Lean theorem is claimed."
+  ],
+  "blockers": [],
+  "validation": {
+    "pure_javascript_metadata_and_text_comparisons": true,
+    "all_six_new_files_readback_authenticated": true,
+    "parent1426_archives_replayed": false,
+    "python_or_native_execution": false,
+    "peer_files_changed": false,
+    "refs_changed": false
+  },
+  "limitations": [
+    "This review does not replace the fresh 119-interface/full-game gate or the new default check.",
+    "Independent mathematical transport review and root's public parent-byte verification are separate from this outer review."
+  ]
+}

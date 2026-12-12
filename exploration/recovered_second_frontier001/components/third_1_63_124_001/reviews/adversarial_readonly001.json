@@ -1,0 +1,206 @@
+{
+  "format": "THIRD163124-TRANSPORT-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Static ordinary transport, completed public premise, exact fourth-domain geometry, verifier and receipt boundary. No Python/native execution, old archive replay, fresh certificate replay, or completed new-third claim.",
+  "target_prefix": "exploration/recovered_second_frontier001/components/third_1_63_124_001",
+  "inputs": {
+    "source_py": {
+      "blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178",
+      "bytes": 6134,
+      "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a"
+    },
+    "verify_py": {
+      "blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b",
+      "bytes": 8451,
+      "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed"
+    },
+    "init_py": {
+      "blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8",
+      "bytes": 56,
+      "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4"
+    },
+    "source_delta": {
+      "blob": "861d5dc1d909979f507f26b404406132d7a6ee33",
+      "bytes": 2736,
+      "sha256": "6b84f0aca467d95f9daa92aa4726ba35a3810444c568f45bebb4b661190b43f5"
+    },
+    "donor_source": {
+      "blob": "90634be22be34661523cbe68239dfd7ef2bc2819",
+      "bytes": 5515,
+      "sha256": "b84773267c805ca023c3da8da2fc6269f5312c9f7fddf1df5080a998c6c2f5c7"
+    },
+    "donor_verify": {
+      "blob": "c42169f5c2cb9880266c8220e6f96fb814ca4ec0",
+      "bytes": 5552,
+      "sha256": "cd2e0c31ed76f914e0e3f5db053edcfd87af726e4500b3f056e265c64401e6e3"
+    },
+    "parent_source": {
+      "blob": "5ffaad28ce7466ce972655cf7a3ab3b01b901dce",
+      "bytes": 9226,
+      "sha256": "dc2799eca1c60e876c2572f5f619148aa803e0449262787c669b78a0b0dddf70"
+    },
+    "parent_domains": {
+      "blob": "30b9a5a2bb27268191101627b83af11b41a0e30e",
+      "bytes": 8008,
+      "sha256": "c5b3ceb6322b55cac51cdb372e20fa964a3b739be37bbfdc53bdfce15475527e"
+    },
+    "parent_verified": {
+      "blob": "33c9348ecf0f587ff2bcf6a912210438719fc424",
+      "bytes": 225997,
+      "sha256": "360c52c5bd88841fc8f7d9a18ff76347e400ade086de61ccebd031f9726035a1"
+    },
+    "parent_legacy": {
+      "blob": "0446ee66a59955244ca44fca01e20443ba41b054",
+      "bytes": 10996,
+      "sha256": "940eb89908927f6866de281483cf65fe8283a6adfde06da0d2d000d9458f277d"
+    },
+    "parent_legacy_entries": {
+      "blob": "bf456efe2e3a53a673f1eabb3621c0b82e848e6f",
+      "bytes": 868168,
+      "sha256": "3f32c1b1821659bf696aecb11cd59d30a500115bb6b22d3180b02e3be3e6dfcb"
+    }
+  },
+  "public_premise": {
+    "commit": "185ce4579e28b6cdbc4bf6e2bf839867ec5c86c8",
+    "path": "ordinary-5x5x5/owned124_openings",
+    "source_domains_receipt_exact_path_fetches": true,
+    "completed_receipt_format": "OWNED124-OPENING-LIFTS-VERIFIED-V1",
+    "complete": true,
+    "unresolved": [],
+    "proof_input_count": 1425,
+    "selected_third_explicitly_named": [
+      1,
+      63,
+      120
+    ],
+    "four_locally_read_parent_files_match_receipt": true,
+    "all_1425_transitive_files_rehashed_here": false,
+    "note": "The completed parent is an explicit premise. Its runtime completed_receipt/proof_inputs performs its current transitive validation. This audit reads the parent source/domains/receipt and exact legacy interface, rather than replaying its source theorems. Canonical parent files are absent on research086, so launch must use the authenticated public checkout plus the new adapter overlay."
+  },
+  "mechanical_delta": {
+    "full_source_reproduced": true,
+    "declared_replacements": 9,
+    "ordinary_payload_and_continuation_code_unchanged_except": [
+      "Import the canonical public owned124_openings parent.",
+      "Specialize actual/source X3 to {1,63,124}/{1,63,120}.",
+      "Require the stronger new receipt fields and explicit actual O2 argument.",
+      "Apply forced-block validation only when the actual O move is not already a legal OWIN."
+    ],
+    "verifier_newly_written_and_fully_read": true,
+    "no_claim_of_byte_identical_verifier": true
+  },
+  "independent_geometry": {
+    "generator": {
+      "blob": "daf2824eec49f0175bbb6c7daeebc670c82da0bd",
+      "bytes": 5825,
+      "sha256": "71d61c0ddbf07dde1a4b083123f0d8579e93876e3f17bf732613bcad08fe89e6"
+    },
+    "result": {
+      "blob": "0913c21629c4ec48a1915c62a4a3324e8e23cec2",
+      "bytes": 2709,
+      "sha256": "650c6af79c1101475c5ae973902cd0feb5a079b1c923e3c337a2a12de901e8fa"
+    },
+    "lines": 109,
+    "motions": 192,
+    "source_O3_stabilizer": 24,
+    "canonical_fourths": 7021,
+    "physical_fourths": 7712,
+    "motion_is_bijection_and_involution": true,
+    "all_lines_preserved": true,
+    "source_x3": [
+      1,
+      63,
+      120
+    ],
+    "source_before_o2": [
+      33,
+      62
+    ],
+    "source_O3": 91,
+    "actual_x3": [
+      1,
+      63,
+      124
+    ],
+    "actual_before_o2": [
+      31,
+      62
+    ],
+    "actual_O3": 93,
+    "key_motion_images": {
+      "0": 4,
+      "1": 1,
+      "4": 0,
+      "33": 93,
+      "62": 62,
+      "63": 63,
+      "91": 31,
+      "120": 124
+    },
+    "post_O3_occupied_sets_equal": true,
+    "O2_O3_retiming": "Source O2=33 maps to actual O3=93, while source O3=91 maps to the already occupied actual O2=31. The final O set is exactly equal and actual93 is legal.",
+    "actual_X4_bindings": 119,
+    "actual_fourth_reply_counts": {
+      "0": 1,
+      "4": 118
+    },
+    "actual_zero_reply_arrivals": [
+      4
+    ],
+    "source_physical_children": 118,
+    "source_legacy_children": 1,
+    "source_legacy_row": {
+      "motion": 0,
+      "reply": 4,
+      "source": "baseline",
+      "source_x4": [
+        0,
+        1,
+        63,
+        120
+      ],
+      "x4": [
+        0,
+        1,
+        63,
+        120
+      ]
+    },
+    "all_actual_and_source_moves_legal": true,
+    "all_post_O4_X_and_O_sets_equal": true,
+    "actual_X4_immediate_wins": 0,
+    "actual_X4_forced_holes": 0,
+    "note": "The 118 ordinary source children are independently regenerated from the parent's sorted 192-motion/stabilizer algorithm. The sole source X4=0 child is the exact receipt-pinned legacy baseline row with reply4; after transport it is actual X4=4 with reply0."
+  },
+  "runtime_findings": [
+    "wrap changes only the outer actual view and initial reported O3; deepcopy preserves the entire parent state, including all nested finite or ordinary payloads.",
+    "step validates the stored node against its wrapped payload, checks legal actual X, applies involutive M to the next X move, and verifies exact actual child sets and legal reply.",
+    "The initial payload is re-bound to the parent's exact start(SOURCE_X); subsequent payloads remain opaque and are returned unchanged by the parent.",
+    "OWIN is accepted exactly when the actual O set contains a line. Skipping a defensive forced-block assertion after an actual OWIN is correct ordinary-game precedence.",
+    "DRAW requires a full 125-cell board, 63 X/62 O, no X win and no O win. There is no bounded-handoff or whole-opening inference.",
+    "Family.close/provider lifecycle is compatible with the completed parent's lazy restart behavior; the verifier uses finally cleanup and checks restored public runtime state."
+  ],
+  "gate_and_receipt_findings": [
+    "Default Family requires its own exact completed receipt and the parent's completed contract; the private gate family still requires all completed parent premises.",
+    "Receipt binds exact X3/O2/O3, source sets, full motion, 119 reply census, four full ordinary fixtures, seven rejection cases, loaded Python closure, restoration, current proof_inputs and explicit limited theorem scope.",
+    "The verifier independently regenerates all109 lines; exhausts all119 legal X4 moves; checks parent node immutability and exact independently called parent payload equality.",
+    "Seven rejection fixtures cover wrong X3, wrong O2, duplicate X cells, occupied X move, occupied O move, Boolean move and altered initial reply.",
+    "Four ordinary fixtures include the exceptional legacy fourth and an owned124 continuation. They are mandatory in a complete receipt but were not executed by this audit.",
+    "All repository Python modules loaded during the gate must be present with exact hashes in the input closure. Ancestor initializers are discovered and pinned rather than assumed absent.",
+    "Input pins and runtime state are rechecked after the gate. Report writes cannot overwrite proof inputs; existing output must be byte-identical and new output uses fsync plus atomic replacement.",
+    "Bindings-only output is explicitly incomplete and cannot satisfy the default receipt."
+  ],
+  "scope_limits": {
+    "new_third_completed_here": false,
+    "full_gate_executed": false,
+    "parent_source_archives_replayed": false,
+    "whole_second_claimed": false,
+    "whole_first_claimed": false,
+    "empty_board_claimed": false,
+    "lean_formalization_claimed": false,
+    "outer_launch_workflow_reviewed": false
+  },
+  "blocking_findings": [],
+  "required_before_complete_claim": "Run the frozen full adapter gate against the exact public parent and authenticate its current receipt/default proof_inputs. This static audit does not substitute for that gate."
+}

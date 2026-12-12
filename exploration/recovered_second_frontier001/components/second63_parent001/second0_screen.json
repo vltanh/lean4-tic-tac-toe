@@ -1,0 +1,68 @@
+{
+  "format": "SECOND63-C0-COMPLETE-SECOND0-TRANSPORT-SCREEN-V1",
+  "scope": "Exact 192-motion source-entry board screen only; no provider execution or impossibility claim.",
+  "target_X3": [
+    0,
+    1,
+    63
+  ],
+  "before_O2": [
+    31,
+    62
+  ],
+  "motions": 192,
+  "source_contract": {
+    "path": "ordinary-5x5x5/second0_openings/strategy.py",
+    "public_base": "185ce4579e28b6cdbc4bf6e2bf839867ec5c86c8",
+    "x2": [
+      0,
+      1
+    ],
+    "o2": [
+      33,
+      62
+    ],
+    "q3_if_third4": 3,
+    "q3_other": 4
+  },
+  "matching_X3_images": [
+    {
+      "motion": 0,
+      "source_x3": [
+        0,
+        1,
+        63
+      ],
+      "source_O3": 4,
+      "source_image_x2": [
+        0,
+        1
+      ],
+      "image_O2": [
+        33,
+        62
+      ],
+      "image_O3": 4
+    },
+    {
+      "motion": 1,
+      "source_x3": [
+        0,
+        1,
+        63
+      ],
+      "source_O3": 4,
+      "source_image_x2": [
+        0,
+        1
+      ],
+      "image_O2": [
+        33,
+        62
+      ],
+      "image_O3": 4
+    }
+  ],
+  "direct": [],
+  "order_exchange": []
+}

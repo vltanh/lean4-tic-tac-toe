@@ -1,0 +1,106 @@
+name: Exact third 1-63-124 ordinary replay
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/third163124_ordinary001.yml
+      - exploration/recovered_second_frontier001/components/third_1_63_124_001/__init__.py
+      - exploration/recovered_second_frontier001/components/third_1_63_124_001/source.py
+      - exploration/recovered_second_frontier001/components/third_1_63_124_001/verify.py
+      - exploration/recovered_second_frontier001/components/third_1_63_124_001/launch001/driver.py
+      - exploration/recovered_second_frontier001/components/third_1_63_124_001/launch001/authority.json
+permissions:
+  contents: read
+concurrency:
+  group: third163124-ordinary001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  ordinary-third:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      TASK: exploration/recovered_second_frontier001/components/third_1_63_124_001
+      AUTHORITY_SHA256: 34e5716b9ffcdd47de7beb49d57c0623df820eb17bf5efe5757a5d8992d86e75
+      OUTPUT_REL: exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Checkout exact workflow commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Authenticate every new executable and immutable premise plan
+        id: authenticate
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          root=pathlib.Path.cwd().resolve()
+          task=root/os.environ["TASK"]
+          raw=(task/"launch001/authority.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def pairs(items):
+              value=dict(items);assert len(value)==len(items);return value
+          def bad(value):raise ValueError(value)
+          a=json.loads(raw,object_pairs_hook=pairs,parse_constant=bad)
+          assert a["format"]=="THIRD163124-ISOLATED-LAUNCH-AUTHORITY-V1"
+          assert a["public_base"]=="185ce4579e28b6cdbc4bf6e2bf839867ec5c86c8"
+          assert a["basis_head"]=="5b03ac0a40b94fb4e6076db4bced7c2a2094015d"
+          assert len(a["research_files"])==6 and len(a["parent_inputs"])==1426
+          assert a["expected_proof_inputs"]==1429 and a["expected_default_inputs"]==1430
+          for name,pin in a["research_files"].items():
+              p=(root/name).resolve();assert p.is_relative_to(task) and str(p.relative_to(root))==name
+              data=p.read_bytes()
+              assert {"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest()}=={k:pin[k] for k in ("bytes","sha256")},name
+              assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"],name
+          assert a["research_files"][os.environ["TASK"]+"/launch001/driver.py"]["sha256"]=="2b7809e14f4495ca9e73733ac84e880491897648b8d97204656b6d6f06f61b49"
+          assert subprocess.check_output(["git","rev-parse","HEAD"]).decode().strip()==os.environ["GITHUB_SHA"]
+          assert subprocess.check_output(["git","rev-parse","--verify",a["public_base"]+"^{commit}"]).decode().strip()==a["public_base"]
+          print("Authenticated six new files; 1,426 public premise inputs remain explicit.")
+          PY
+          python3 -B -u "$TASK/launch001/driver.py" authenticate \
+            --authority-sha256 "$AUTHORITY_SHA256" --output "$GITHUB_WORKSPACE/$OUTPUT_REL"
+      - name: Replay all fourth interfaces and ordinary fixtures, then fresh default
+        id: replay
+        timeout-minutes: 64
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u "$TASK/launch001/driver.py" run \
+            --authority-sha256 "$AUTHORITY_SHA256" --output "$GITHUB_WORKSPACE/$OUTPUT_REL"
+      - name: Recover stopped partial or complete output
+        if: ${{ always() && steps.authenticate.outcome == 'success' }}
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -d "$GITHUB_WORKSPACE/$OUTPUT_REL" ]; then
+            python3 -B -u "$TASK/launch001/driver.py" export \
+              --authority-sha256 "$AUTHORITY_SHA256" --output "$GITHUB_WORKSPACE/$OUTPUT_REL"
+          fi
+      - name: Preserve replay evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: third163124-ordinary-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            ${{ env.OUTPUT_REL }}/exports/**
+            ${{ env.OUTPUT_REL }}/case/ordinary-5x5x5/recovered_third_1_63_124/**
+            ${{ env.OUTPUT_REL }}/preparation.json
+            ${{ env.OUTPUT_REL }}/default_verified.json
+            ${{ env.OUTPUT_REL }}/default_performance.json
+            ${{ env.OUTPUT_REL }}/release.json
+            ${{ env.OUTPUT_REL }}/status.json
+            ${{ env.OUTPUT_REL }}/failure.txt
+            ${{ env.OUTPUT_REL }}/gate.log
+            ${{ env.OUTPUT_REL }}/default.log
+            ${{ env.TASK }}/launch001/authority.json

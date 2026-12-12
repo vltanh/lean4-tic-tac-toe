@@ -1,0 +1,147 @@
+{
+  "format": "THIRD163124-ORDINARY-LAUNCH-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "research_basis": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+  "public_premise": "185ce4579e28b6cdbc4bf6e2bf839867ec5c86c8",
+  "research_prefix": "exploration/recovered_second_frontier001/components/third_1_63_124_001",
+  "disposable_target": "ordinary-5x5x5/recovered_third_1_63_124",
+  "workflow": ".github/workflows/third163124_ordinary001.yml",
+  "status": "Frozen and independently reviewed core and launch package; no execution or fresh completion claim.",
+  "files": {
+    ".github/workflows/third163124_ordinary001.yml": {
+      "git_blob": "a7ae7afa302f516a3abbd104742b140c8f39d883",
+      "bytes": 5508,
+      "sha256": "fe27fe0f6d6f187efb17d822a1248e7ea1b42e8703cd50a47c9669ab071ea121"
+    },
+    "exploration/recovered_second_frontier001/components/second63_parent001/geometry.js": {
+      "git_blob": "862d4d45cfdc663afb877487444625a304ca494a",
+      "bytes": 16719,
+      "sha256": "369563d8f81a5ebd6063e03926b9904b57e1c67c51ace9e6e94a5846dfa7bd44"
+    },
+    "exploration/recovered_second_frontier001/components/second63_parent001/inventory_snapshot.json": {
+      "git_blob": "7876727ea425a85ce299bfcf032f8f0e682ebd16",
+      "bytes": 84868,
+      "sha256": "969826708e7781b5ed88143be018527394deb6aae885448b98dbdfcebf0848e5"
+    },
+    "exploration/recovered_second_frontier001/components/second63_parent001/obligations.json": {
+      "git_blob": "22999f2ec152eeb54601da9847c77c0d358bc863",
+      "bytes": 155737,
+      "sha256": "7ecd0b682efee0fa7abb5c8dc4f77830686252fe769e3eb904b0099ec4994ca7"
+    },
+    "exploration/recovered_second_frontier001/components/second63_parent001/second0_screen.js": {
+      "git_blob": "8eda1b8c4b44525e21edcd665b4c79fb3d76323b",
+      "bytes": 2839,
+      "sha256": "7bfdfc2034d4db5204a085705064d50019bd95a89a73b6e1c7c26a9e09894a66"
+    },
+    "exploration/recovered_second_frontier001/components/second63_parent001/second0_screen.json": {
+      "git_blob": "acfa1d39c9f104c64a8762baaf42b7cab3e2edd3",
+      "bytes": 1101,
+      "sha256": "e01b939ef93832d1a8d03b0cd427e47bd7770bd609da671573b83282b337ba14"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/README.md": {
+      "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2",
+      "bytes": 2369,
+      "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/__init__.py": {
+      "git_blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8",
+      "bytes": 56,
+      "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/launch001/authority.json": {
+      "git_blob": "aa09923b05d9cac8f5eb7df045b29046c3189780",
+      "bytes": 254150,
+      "sha256": "34e5716b9ffcdd47de7beb49d57c0623df820eb17bf5efe5757a5d8992d86e75"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/launch001/driver.py": {
+      "git_blob": "95f5b7ff6e79ea16c9f8271ed41fc671966a728d",
+      "bytes": 19329,
+      "sha256": "2b7809e14f4495ca9e73733ac84e880491897648b8d97204656b6d6f06f61b49"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/reviews/adversarial_geometry001.js": {
+      "git_blob": "daf2824eec49f0175bbb6c7daeebc670c82da0bd",
+      "bytes": 5825,
+      "sha256": "71d61c0ddbf07dde1a4b083123f0d8579e93876e3f17bf732613bcad08fe89e6"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/reviews/adversarial_geometry001.json": {
+      "git_blob": "0913c21629c4ec48a1915c62a4a3324e8e23cec2",
+      "bytes": 2709,
+      "sha256": "650c6af79c1101475c5ae973902cd0feb5a079b1c923e3c337a2a12de901e8fa"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/reviews/adversarial_readonly001.json": {
+      "git_blob": "4349630b54cae4d20c20d68a02b46c43929edbd9",
+      "bytes": 9219,
+      "sha256": "551d6a2ce0dc3b135b4050518f7667c334bb230d70cac5b0f2a9872f2df8c854"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/reviews/winning_attack_launch001.json": {
+      "git_blob": "0e195ce62668e71715d80fc7da34f3fdcca75f73",
+      "bytes": 6333,
+      "sha256": "f366f8d4f9051f714f0a56d2b0a5892600c1f3cf3a7e9858cd6119a9e71548a0"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/source.py": {
+      "git_blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178",
+      "bytes": 6134,
+      "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/source_delta.json": {
+      "git_blob": "861d5dc1d909979f507f26b404406132d7a6ee33",
+      "bytes": 2736,
+      "sha256": "6b84f0aca467d95f9daa92aa4726ba35a3810444c568f45bebb4b661190b43f5"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/verify.py": {
+      "git_blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b",
+      "bytes": 8451,
+      "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed"
+    }
+  },
+  "expected": {
+    "public_parent_inputs": 1426,
+    "new_proof_inputs": 1429,
+    "fresh_default_inputs": 1430,
+    "actual_x3": [
+      1,
+      63,
+      124
+    ],
+    "before_o2": [
+      31,
+      62
+    ],
+    "actual_o3": 93,
+    "fourth_interfaces": 119,
+    "fourth_reply_counts": {
+      "0": 1,
+      "4": 118
+    },
+    "ordinary_fullplay_fixtures": 4,
+    "invalid_entry_rejections": 7
+  },
+  "scope": {
+    "prior_archive_replay": false,
+    "new_receipt_and_default_required": true,
+    "whole_second_claimed": false,
+    "whole_first_claimed": false,
+    "empty_board_claimed": false,
+    "lean_formalization_claimed": false,
+    "fixed_O2_inventory_count_changed": false,
+    "public_ref_changed": false,
+    "new_source_bytes_changed_during_copy": false,
+    "existing_proof_bytes_modified": false
+  },
+  "parent_census_scope": {
+    "second63_O2": 31,
+    "c0_complete_second0_direct_or_swap_matches": 0,
+    "c124_actual_o3": 93,
+    "later124_fifths_or_fourths_not_inferred": true,
+    "direct_legacy_later124_arrival": 4,
+    "broader_source_families_remain_explicit_obligations": true
+  },
+  "installation_note": "Root controls refs and launch. The workflow creates an isolated immutable public185 tree and overlays four unchanged files only. No existing public proof file or source archive is altered. This map also preserves the exact finite parent census and the completed-second0 transport screen.",
+  "reviews": {
+    "runtime_geometry_receipt": "4349630b54cae4d20c20d68a02b46c43929edbd9",
+    "authority_launch_cleanup_export": "0e195ce62668e71715d80fc7da34f3fdcca75f73"
+  },
+  "file_count": 17,
+  "file_bytes": 584083,
+  "result_location_note": "The new gate runs directly at the canonical path inside its disposable public185 checkout. Its future receipt/default pins refer to that canonical path, not the research source directory. Root must retain the exact canonical output files together; no completed research default is inferred."
+}
