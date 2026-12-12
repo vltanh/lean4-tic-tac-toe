@@ -1,4 +1,4 @@
-name: Recover shared early33 main and midpoint candidates
+name: Continue shared early33 midpoint quiet candidates
 
 on:
   push:
@@ -22,7 +22,7 @@ concurrency:
 
 env:
   TASK_QUIET33: exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001
-  TASK_QUIET33_PROPOSAL: db1e811119d9ca95ebc08b2bf3dcdb720dec354a
+  TASK_QUIET33_PROPOSAL: 493483a3923f410ad550985eb40cdefe792764f7
   PYTHONNOUSERSITE: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   PYTHONUNBUFFERED: '1'
@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: [main_0, main_1, midpoint_0, midpoint_1]
+        job: [midpoint_0, midpoint_1]
     env:
       TASK_JOB: ${{ matrix.job }}
       TASK_RUN: ${{ github.run_id }}-${{ github.run_attempt }}
@@ -101,7 +101,16 @@ jobs:
             --work "$RUNNER_TEMP/quiet33-$TASK_JOB" \
             --artifact "$GITHUB_WORKSPACE/quiet33-artifact-$TASK_JOB" \
             --job "$TASK_JOB" --budget-seconds 5400 \
-            2>&1 | tee "$RUNNER_TEMP/quiet33-$TASK_JOB-driver.log"
+            2>&1 | tee "$RUNNER_TEMP/quiet33-$TASK_JOB-driver.log" | python3 -u -c '
+          import json, sys
+          for line in sys.stdin:
+              if line.startswith(("QUIET33_RECOVERY_BUNDLE ", "QUIET33_RECOVERY_CHUNK ")):
+                  value = json.loads(line.split(" ", 1)[1])
+                  if value["label"] != "final":
+                      continue
+              sys.stdout.write(line)
+              sys.stdout.flush()
+          '
       - name: Preserve raw journals if an interrupted driver could not export
         if: always()
         timeout-minutes: 5

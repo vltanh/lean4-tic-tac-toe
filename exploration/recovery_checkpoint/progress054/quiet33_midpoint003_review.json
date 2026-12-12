@@ -1,0 +1,94 @@
+{
+  "format": "QUIET33-MIDPOINT-CONTINUATION003-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Candidate-only proposal, original-journal union and workflow logging delta; no source or native replay.",
+  "inputs": {
+    "jobs": {
+      "git_blob": "2b121e22c4341ab19207f5c795378990715f2c7c",
+      "bytes": 1030,
+      "sha256": "b177a862fddc3d7068f911bc3bffc39239c00d23c1a4cf3ed06e623f564ec3ec"
+    },
+    "proposal": {
+      "git_blob": "493483a3923f410ad550985eb40cdefe792764f7",
+      "bytes": 3227,
+      "sha256": "ee8ea93ca7f335805c67e697717432797534c565ca5cf903d76971ee3684c7bd"
+    },
+    "workflow": {
+      "git_blob": "56c35fd410177e4df866f45857a342cb3cf6dda2",
+      "bytes": 8757,
+      "sha256": "8d73943f892cbd27b6de39b53d1bf2fb6fdcfb1a80b840e2edc26869c348f983"
+    },
+    "union": {
+      "git_blob": "4110c916f4f4a8c065e48efde2f8f19c35b89e9a",
+      "bytes": 5739355,
+      "sha256": "f7b67f1a5957cc90e9e19bc2959d1f5d9f7858deb4cfe2aff6935df3ff54a248"
+    },
+    "previous_proposal": "db1e811119d9ca95ebc08b2bf3dcdb720dec354a",
+    "previous_workflow": "3eb3229a8e68cbe6a06f6740a3f87df7a0edf5df",
+    "frozen_driver": "a3a5242de11b916928df6271f25cc80035398bc8"
+  },
+  "checks": {
+    "unchanged_proposal_input_pins": [
+      "candidate_code.json",
+      "seed_inventory.json",
+      "prepare.py",
+      "preflight.py",
+      "driver.py",
+      "README.md"
+    ],
+    "jobs_exactly": [
+      "midpoint_0",
+      "midpoint_1"
+    ],
+    "rounds_per_job": 8,
+    "kinds": "quiet only",
+    "profiles": [
+      {
+        "first_reply": 43,
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "growth": 0,
+        "options": 256,
+        "per_query": 0.75,
+        "seed": 206301
+      },
+      {
+        "first_reply": 83,
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "growth": 16,
+        "options": 512,
+        "per_query": 1,
+        "seed": 216301
+      }
+    ],
+    "union_four_file_hashes": true,
+    "restart_lease_hash": true,
+    "positive_prefix_hash": true,
+    "catalog_cursor": 9556,
+    "positive_records": 7117,
+    "distinct_allocation_rows": 7117,
+    "attempt_records": 7205,
+    "distinct_attempt_lines": 7205,
+    "every_record_frame_and_colex_binding_checked": true,
+    "prepared_catalog_and_copy_pins_match_lease": true,
+    "saved_selectors_restored": false,
+    "union_coverage_not_claimed": true,
+    "workflow_exactly_title_proposal_matrix_and_stdout_filter_delta": true,
+    "full_unfiltered_driver_log_retained_before_filter": true,
+    "final_bundle_chunks_and_all_other_diagnostics_retained": true,
+    "pipeline_pipefail_and_original_bounded_limits_unchanged": true,
+    "read_only_permissions_and_pinned_actions_unchanged": true
+  },
+  "limitations": [
+    "No re-execution of candidate code, local games, native matching or source gates.",
+    "Source profile gzip bundles were not independently decoded in this review; the supplied merged bytes, their exact pins, record geometry and provenance were checked.",
+    "The 44 four cases remain separate obligations; no complete-source receipt is created by this continuation."
+  ]
+}

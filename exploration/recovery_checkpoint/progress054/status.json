@@ -1,0 +1,84 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1",
+  "checkpoint": 54,
+  "parent": "77624a7b0f627f2f1a51aee6e4545b426d12619d",
+  "public_pr": 3,
+  "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_checks": {
+    "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "total": 121,
+    "success": 115,
+    "failed": []
+  },
+  "ordinary_empty_board_solved": false,
+  "complete_first_move_class": false,
+  "new_concrete_lean_instances": false,
+  "main24": {
+    "source_run": 48959622381,
+    "observation_run": 48963272257,
+    "profiles": [
+      {
+        "profile": "reply41_axis1",
+        "covered": 6996365,
+        "required": 7141138,
+        "remaining_by_flag": {
+          "0": 141824,
+          "1": 123,
+          "2": 2876,
+          "3": 73,
+          "4": 18984
+        },
+        "retained_originals": 26477
+      },
+      {
+        "profile": "reply43_axis2",
+        "covered": 6986492,
+        "required": 7141138,
+        "remaining_by_flag": {
+          "0": 151694,
+          "1": 123,
+          "2": 2874,
+          "3": 78,
+          "4": 18984
+        },
+        "retained_originals": 24722
+      }
+    ],
+    "distinct_candidate_journal_rows": 12570,
+    "union_coverage_known": false
+  },
+  "quiet33_midpoint": {
+    "source_run": 48959622353,
+    "merged_original_rows": 7117,
+    "merged_attempts": 7205,
+    "union_pin": {
+      "bytes": 5739355,
+      "sha256": "f7b67f1a5957cc90e9e19bc2959d1f5d9f7858deb4cfe2aff6935df3ff54a248",
+      "git_blob": "4110c916f4f4a8c065e48efde2f8f19c35b89e9a"
+    },
+    "covered_union_unknown": true,
+    "continuation_profiles": 2,
+    "quiet_only_rounds_each": 8,
+    "unchanged_candidate_code": true,
+    "remaining_four_cases_observed": 44,
+    "finite_policy_repair_separate": true,
+    "complete_source": false
+  },
+  "quiet33_main0_recovery": {
+    "source_run": 48959622353,
+    "artifact": 16611201940,
+    "relay_delivery": "6c867af124c87788adfe9fd8fe200c72724576e0",
+    "root_read_all_code_workflow_readme": true,
+    "root_checked_all_bytes": true,
+    "source_replay": false
+  },
+  "shadow64": {
+    "source_run": 48962193903,
+    "reported_complete_candidate_parents": 64,
+    "reported_flat_h8_leaves": 7104,
+    "reported_unknown": 0,
+    "full_independent_cold_gate_pending": true,
+    "entire_main24_completed": false
+  },
+  "research_only": true
+}

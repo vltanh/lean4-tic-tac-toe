@@ -1,0 +1,57 @@
+{
+  "format": "QUIET33-MAIN0-FINAL-ARTIFACT-RELAY-DELIVERY-V1",
+  "ready_for_root_commit": true,
+  "source_run": 48959622353,
+  "source_head": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "source_job": 150585555460,
+  "artifact": {
+    "id": 16611201940,
+    "name": "quiet33-candidates-main_0-48959622353-1",
+    "bytes": 25851259,
+    "sha256": "05c6c24ff0dc09b017253f0e25ebe52666f28b5e67d46fa7ab9e1529d8d17402"
+  },
+  "files": {
+    "exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/relay.py": {
+      "git_blob": "e3af2951a8fd5ad2deafc85f32d2252ed7374a5e",
+      "bytes": 17495,
+      "sha256": "5c29fb2763b3dbc4731fcda21427cf16580922d4fe1d023bb7e03cd0bb8f3530",
+      "readback_exact": true
+    },
+    ".github/workflows/quiet33_main0_artifact_relay.yml": {
+      "git_blob": "ca1ddfc884c4740d182b1df63417b1c940e36a37",
+      "bytes": 4903,
+      "sha256": "3b90d0023489c90daf7d5d597cb8782e57e38c324529278825675a5bf756496a",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/README.md": {
+      "git_blob": "9dd6865ccfc2003a0122a1db1b8be9317e0198b9",
+      "bytes": 4796,
+      "sha256": "0357ae269699bcb2c964ca0e285fdd1b9c3006f41fee353d992a6cd9d01fe586",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/reviews/winning_attack_readonly001.json": {
+      "git_blob": "7e53f3058c70280edd5e2ff938a52a85409a5af4",
+      "bytes": 2662,
+      "sha256": "c36ff7923c8de73f8c04ad6b90aa64d9b86793e9394f587963dd730b544bca44",
+      "readback_exact": true
+    }
+  },
+  "all_text_blobs_readback_exact": true,
+  "review": "PASS",
+  "selected_members": [
+    "final/recovery.json.gz",
+    "final/summary.json"
+  ],
+  "output": "Unchanged final gzip only, in contiguous ranges capped at393216 compressed bytes, with full raw/gzip/summary/part pins.",
+  "source_code_replayed": false,
+  "candidate_search_run": false,
+  "git_refs_written": false,
+  "artifact_relay_executed_during_preparation": false,
+  "scope": "Read-only byte recovery of candidate-only data; no source completion or new opening claim.",
+  "install_notes": [
+    "Create only these four new files; no ancestor initializers.",
+    "This exact workflow/driver push launches inspection and hash-bound part jobs.",
+    "Root alone controls commit and branch updates.",
+    "Suggested delivery record: exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/delivery001.json"
+  ]
+}

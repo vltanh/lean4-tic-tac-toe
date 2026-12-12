@@ -1,0 +1,125 @@
+name: Relay final quiet33 main_0 artifact
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/quiet33_main0_artifact_relay.yml'
+      - 'exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/relay.py'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: quiet33-main0-final-artifact-relay-48959622353
+  cancel-in-progress: false
+env:
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+  RELAY_PATH: exploration/recovery_checkpoint/quiet33_main0_artifact_relay001/relay.py
+  RELAY_SHA256: 5c29fb2763b3dbc4731fcda21427cf16580922d4fe1d023bb7e03cd0bb8f3530
+jobs:
+  inspect:
+    if: github.repository == 'vltanh/lean4-tic-tac-toe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.relay.outputs.matrix }}
+      manifest_sha256: ${{ steps.relay.outputs.manifest_sha256 }}
+    steps:
+      - name: Checkout only the reviewed relay
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: exploration/recovery_checkpoint/quiet33_main0_artifact_relay001
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate relay code
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib, os
+          from pathlib import Path
+          p = Path(os.environ["GITHUB_WORKSPACE"]) / os.environ["RELAY_PATH"]
+          raw = p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["RELAY_SHA256"]
+          compile(raw.decode("utf-8"), str(p), "exec")
+          PY
+      - name: Authenticate artifact and final candidate export
+        id: relay
+        timeout-minutes: 15
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B -u "$GITHUB_WORKSPACE/$RELAY_PATH" \
+            --mode inspect --output "$RUNNER_TEMP/quiet33-main0-final-relay-inspect"
+      - name: Preserve exact inspection and selected gzip
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: quiet33-main0-final-relay-inspection-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/quiet33-main0-final-relay-inspect/*.json
+            ${{ runner.temp }}/quiet33-main0-final-relay-inspect/recovery.json.gz
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30
+  part:
+    needs: inspect
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.inspect.outputs.matrix) }}
+    name: Relay part ${{ matrix.index }}
+    steps:
+      - name: Checkout only the reviewed relay
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: exploration/recovery_checkpoint/quiet33_main0_artifact_relay001
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate relay code
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib, os
+          from pathlib import Path
+          p = Path(os.environ["GITHUB_WORKSPACE"]) / os.environ["RELAY_PATH"]
+          raw = p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["RELAY_SHA256"]
+          compile(raw.decode("utf-8"), str(p), "exec")
+          PY
+      - name: Relay one exact compressed byte range
+        timeout-minutes: 15
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PART_INDEX: ${{ matrix.index }}
+          INSPECTION_SHA256: ${{ needs.inspect.outputs.manifest_sha256 }}
+        run: |
+          python3 -B -u "$GITHUB_WORKSPACE/$RELAY_PATH" \
+            --mode part --index "$PART_INDEX" \
+            --expected-manifest-sha256 "$INSPECTION_SHA256" \
+            --output "$RUNNER_TEMP/quiet33-main0-final-relay-part"
+      - name: Preserve exact byte range and shared manifest
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: quiet33-main0-final-relay-part-${{ matrix.index }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/quiet33-main0-final-relay-part/*.json
+            ${{ runner.temp }}/quiet33-main0-final-relay-part/part_*.bin
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

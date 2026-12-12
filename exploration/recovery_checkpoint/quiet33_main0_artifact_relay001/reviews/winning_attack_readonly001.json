@@ -1,0 +1,43 @@
+{
+  "format": "QUIET33-MAIN0-FINAL-ARTIFACT-RELAY-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "driver": {
+      "blob": "e3af2951a8fd5ad2deafc85f32d2252ed7374a5e",
+      "bytes": 17495,
+      "sha256": "5c29fb2763b3dbc4731fcda21427cf16580922d4fe1d023bb7e03cd0bb8f3530"
+    },
+    "workflow": {
+      "blob": "ca1ddfc884c4740d182b1df63417b1c940e36a37",
+      "bytes": 4903,
+      "sha256": "3b90d0023489c90daf7d5d597cb8782e57e38c324529278825675a5bf756496a"
+    },
+    "readme": {
+      "blob": "9dd6865ccfc2003a0122a1db1b8be9317e0198b9",
+      "bytes": 4796,
+      "sha256": "0357ae269699bcb2c964ca0e285fdd1b9c3006f41fee353d992a6cd9d01fe586"
+    }
+  },
+  "producer": {
+    "blob": "a3a5242de11b916928df6271f25cc80035398bc8",
+    "bytes": 25302,
+    "sha256": "0cd879a85de4083dc692843d8b0c1ee07eb4af25fa573835cb4f558cab338e16"
+  },
+  "checks": [
+    "Exact source run/head/attempt, successful job and artifact fields precede full streamed ZIP length/SHA256 authentication. No selected bytes are interpreted before that check.",
+    "Only final/recovery.json.gz and final/summary.json are read. ZIP paths are validated without extraction; duplicate names, symlinks and invalid selected members are rejected. Expansion is bounded at 64 MiB.",
+    "The four-file recovery schema, original checkpoint, job/frame/final label, default-ASCII restart lease hash, complete journal prefixes and exact summary equality match the fetched frozen producer. Partial suffixes remain excluded and explicitly reported.",
+    "Candidate coverage and public-check record labels are observations of authenticated bytes. Prepared inputs are metadata only; no discovery, source code, native checker or old receipt is executed or adopted.",
+    "The selected gzip is unchanged. Manifest byte ranges are contiguous, nonempty, bounded by 393216 bytes, and independently hashed. Each part job must reproduce the inspection manifest before emitting indexed payload chunks and DONE.",
+    "The workflow authenticates the exact relay hash, uses same-commit sparse checkouts, pinned Actions and read-only contents/actions permissions. The part matrix depends on successful inspection; explicit code/workflow paths prevent result commits from triggering it.",
+    "Only compact selected outputs are uploaded unconditionally. The source ZIP is removed in finally; failures emit an exception class without tokens or signed URLs."
+  ],
+  "no_native_execution": true,
+  "no_artifact_download": true,
+  "no_source_replay": true,
+  "no_candidate_search": true,
+  "no_ref_changes": true,
+  "completed_observation_or_source_claim": false,
+  "findings": []
+}
