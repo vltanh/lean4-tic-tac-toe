@@ -1,0 +1,35 @@
+{
+  "format": "MAIN60-FINITE-SCREEN-INPUTS-V1",
+  "pool_remaining": {
+    "bytes": 108753,
+    "sha256": "9a6d8a2a5b0b66a113ee645c027b7aa2f11657bed8952bf45b9abaa44e9b060a",
+    "git_blob": "8370d0210d5e70a8c8bc7766dc07d3c19194715e",
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/runs/actions-49024954626-1/check001/remaining.json"
+  },
+  "pilot_result": {
+    "bytes": 6242,
+    "sha256": "dcb2a98febe34bc597d05a7dc306e2914951c839923ed595df6dabc875a266fb",
+    "git_blob": "db0bf2347d739b509052f9bb5ed990f5c77d1b0f"
+  },
+  "legacy45_receipt": {
+    "bytes": 6082,
+    "sha256": "d479ee0451ddaeab4a2940abe2acf0a2342f772227e2163cc1fe51f1bb608ba0",
+    "git_blob": "0a4a626a69f653a0280932ae36aa184cfb9a432d"
+  },
+  "fork10_receipt": {
+    "bytes": 5724,
+    "sha256": "3ef0ef51353e9fad66c2efac70c751cfb9718e0516301a3eeec6dffb4f2470d7",
+    "git_blob": "8c97fa5741cc4358a3c7286dc1abf457925b22ef"
+  },
+  "fork10_candidate": {
+    "bytes": 67564,
+    "sha256": "d7d88107468e6a7f95e93b20020e8998e4e0c71da3ecf5621c8e47bc336b9a1f",
+    "git_blob": "41a9cc249d25184a394c69495ebb43b104c1bf49"
+  },
+  "screen_code": {
+    "bytes": 4994,
+    "sha256": "6bb7c0fbb92bc0bc8975841907e6868ea193b70460dcd1c92872d3e2d0ba75f2",
+    "git_blob": "7ed6c6f6ef66cce615dacb0f66a5f83be4853f6c"
+  },
+  "whole_source_composition_performed": false
+}

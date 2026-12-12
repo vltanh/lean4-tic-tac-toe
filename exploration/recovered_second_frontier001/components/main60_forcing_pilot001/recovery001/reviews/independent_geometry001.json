@@ -1,0 +1,27 @@
+{
+  "format": "MAIN60-PILOT-INDEPENDENT-GEOMETRY-REVIEW-V2",
+  "verdict": "PASS",
+  "input_result": "db0bf2347d739b509052f9bb5ed990f5c77d1b0f",
+  "line_generation": "13 positive-first directions and maximal length-five starts",
+  "global_forced_H8_bindings": 216,
+  "global_forced_H8_boards": 108,
+  "global_post_O8_states": 54,
+  "global_quiet_H9_boards": 5886,
+  "selected": {
+    "lines": 109,
+    "four_parents": 5223,
+    "win_roots": 11,
+    "tactical_parents": 108,
+    "parents": 128,
+    "H8_bindings": 14208,
+    "distinct_H8": 13953,
+    "quiet_H8_bindings": 14046,
+    "forced_H8_bindings": 162,
+    "distinct_forced_H8": 84,
+    "post_O8_states": 50,
+    "potential_H9_bindings": 17658,
+    "distinct_potential_H9": 5450,
+    "all_H9_quiet": true
+  },
+  "native_or_certificate_replay": false
+}

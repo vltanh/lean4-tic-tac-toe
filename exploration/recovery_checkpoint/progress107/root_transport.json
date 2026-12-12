@@ -1,0 +1,16 @@
+{
+  "complete_envelopes": 1,
+  "incomplete_envelopes": 0,
+  "envelope_attempts": [
+    {
+      "complete": true,
+      "begin_line": 531,
+      "end_line": 1583,
+      "chunks_received": 1051
+    }
+  ],
+  "member_count": 20,
+  "original_member_paths": 19,
+  "journal_ranges": 17,
+  "all_member_and_range_git_sha256_pins_equal": true
+}

@@ -1,0 +1,83 @@
+{
+  "format": "MAIN60-PILOT-STRUCTURAL-RECOVERY-DELIVERY-V1",
+  "source_head": "66acf82e78fc5e21da665c7fed861545e12162fb",
+  "extends_raw_delivery": {
+    "git_blob": "e445d16530853ac51becb2bd29b319891c32dbf4",
+    "bytes": 13737,
+    "sha256": "7da878cc36bc0327682da67c1ac6da3e85474e2aed5ed77ee1f4fd8822ea1180"
+  },
+  "structural_consumer_actual_result": "PASS",
+  "structural_peer_review": "pending",
+  "native_or_certificate_replay_performed": false,
+  "external_dependencies": [
+    {
+      "git_blob": "02932c28d79adc3a9518f059b03ab49b71aba8bc",
+      "role": "codec donor only; current invocation uses included codec_bounded.js"
+    },
+    {
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "role": "parserHelpersText"
+    },
+    {
+      "git_blob": "33ed3e6428f12296945ccef179f91bce99363718",
+      "role": "unchanged pilot authority"
+    }
+  ],
+  "files": {
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/check.js": {
+      "git_blob": "70e7f44b22237b4e5c4c6f029765b3e24a2ad435",
+      "bytes": 34327,
+      "sha256": "661351ddbd1d5250070739dfb55661b81c4d47069c75082e41696279004f9ac2"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/check_result.json": {
+      "git_blob": "db0bf2347d739b509052f9bb5ed990f5c77d1b0f",
+      "bytes": 6242,
+      "sha256": "dcb2a98febe34bc597d05a7dc306e2914951c839923ed595df6dabc875a266fb"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/common.js": {
+      "git_blob": "18017a7167d5ade8b9031a9671f4f5079c13d128",
+      "bytes": 3399,
+      "sha256": "a07ceb04c9e1167528e8f88efc7172400eb51b2f7a7ab933fe030d8590971220"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/decode.js": {
+      "git_blob": "b6521150908eccfc4d59ecda56ad37a2a20897f9",
+      "bytes": 4506,
+      "sha256": "336765ad3b6f2f55d55f1e3187ba200e62a752c9b1579c7c95a57f3b390dc89e"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/codec_bounded.js": {
+      "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "bytes": 5736,
+      "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/codec_delta.json": {
+      "git_blob": "4110bd2b525eedda24658e39f0eaa7afe1debf51",
+      "bytes": 3161,
+      "sha256": "2193a92f681d131a83d4a36308c4731a19eb2d2fe65d1b2500537fc78f561912"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/decoder_delta.json": {
+      "git_blob": "d36c1c776747f7d81e1a935359b2819d0fc90860",
+      "bytes": 3720,
+      "sha256": "c3c91ebc0258572e1819bb485de5896f78206d98f498d78cf878024378c15a26"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/git_hash_bounded.js": {
+      "git_blob": "db50f9737cdec1c8c6c9bc5acba9cddb031efd98",
+      "bytes": 2574,
+      "sha256": "554873517a249998a9c431a9e1b8c05e0c1ceb55a57823e7accb71dd5eb7b30e"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/git_hash_delta.json": {
+      "git_blob": "136aa63a3303da9fb7e5c28773ac1225e94641a3",
+      "bytes": 1442,
+      "sha256": "8902148d2f8d1fcccdaa3df788f1a4473dbe648aa0e004106c3cad122e376bed"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/README.md": {
+      "git_blob": "ed7b263753bb71c6cf8b8dbf8412247bca98af5b",
+      "bytes": 3689,
+      "sha256": "4101f31e4b7f80b3b581b5135e29b55c2dc9f8aa7792b881ab3c02683061dccc"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/reviews/components_parser_codec001.json": {
+      "git_blob": "c0d6df999e3aa6452e95e528987238837fa07b76",
+      "bytes": 5012,
+      "sha256": "dedb1b643af18659ad8733fc0d2a72af7d19b2dc5ff57135f11c782c2a88fde4"
+    }
+  }
+}
