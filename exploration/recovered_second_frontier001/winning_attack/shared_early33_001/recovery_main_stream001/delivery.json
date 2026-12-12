@@ -1,0 +1,87 @@
+{
+  "format": "QUIET33-MAIN-STREAM-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "install_prefix": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/authority.json": {
+      "git_blob": "76c10b95efa7c5d71d747eeb3ba48f2c8220f367",
+      "bytes": 5417,
+      "sha256": "59c0e63e95f43496e6fcbbaa3dab1a24d1d0136f6daf1db0d1e98c65152d749e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/worker_stream.py": {
+      "git_blob": "e0a6daa77b7663d684c8087c702f1d35c660f9c6",
+      "bytes": 16881,
+      "sha256": "9838dd3908f5043ac65f0bc8c63ae4c23e336c8c9d7311406e5e3ad181147715"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/snapshot_stream001.py": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/stream_preflight.py": {
+      "git_blob": "880f9970bd12e8da6a0c5665633d0e92e3330ab4",
+      "bytes": 23057,
+      "sha256": "eccea888e99f90b49b4f97b875cc6b93d9ba92dcd96f2b02d881d778465ab005"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/driver.py": {
+      "git_blob": "c595532ed5c14b15ccd4c0ecfd18930296a2eac2",
+      "bytes": 33341,
+      "sha256": "3b569d041f24b89587f2f4b21dd48dd21682fba5100bdae30f94891f5fd50eb7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/README.md": {
+      "git_blob": "227a56ff84ebb47f23974b020a9ba9ac9e92ca92",
+      "bytes": 6027,
+      "sha256": "c00dd307b68f02dfeeea3135f8bd47f87eb83405affeb31dfcaa55780ad19a73"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/proposal_manifest.json": {
+      "git_blob": "bedcd3ae3c9f99875c0df75a718a215a03d065a1",
+      "bytes": 2476,
+      "sha256": "cfc9e663dfed337c7f7ab40d634f3b105f73a6b6f7c3ac79e54acd3755248a5a"
+    },
+    ".github/workflows/quiet33_main_stream001.yml": {
+      "git_blob": "e1043e20e38d44fca03f4a20959cf3af1b92b821",
+      "bytes": 7132,
+      "sha256": "058785eb2a5db852600008bcb9f3f271550823720c299a4135c31b7adc197a9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/reviews/worker_readonly.json": {
+      "git_blob": "61df9ffd05c7b506350b29d5e324d4dc7a38fd48",
+      "bytes": 1934,
+      "sha256": "79ade22b82336582bf60639692d4b73d75328a7e368a22dfe7d1b86a5a046763"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/reviews/regression_readonly.json": {
+      "git_blob": "3bfcdd86d8c41c5bb7c00e38521f31fae3627b2b",
+      "bytes": 4349,
+      "sha256": "cae7add28c29aaecf4e8dbd29f615e17cf38c496a3b213f8f51bdc1c363238e6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/reviews/launch_readonly.json": {
+      "git_blob": "0b1b17172966f9e1031ea1f01df22975aea32404",
+      "bytes": 4163,
+      "sha256": "33194d17bdff581bc7213452442584dcaca323f767765e860816f7efeda20a46"
+    }
+  },
+  "file_count": 11,
+  "source_inputs_already_durable": true,
+  "no_native_execution_by_preparer": true,
+  "no_ref_changes_by_preparer": true,
+  "worker_review": "PASS",
+  "regression_review": "PASS",
+  "outer_launch_review": "PASS",
+  "fresh_operational_gates_required": true,
+  "new_constructor_or_complete_source_receipt": false,
+  "total_bytes": 107695,
+  "workflow_path": ".github/workflows/quiet33_main_stream001.yml",
+  "workflow": {
+    "git_blob": "e1043e20e38d44fca03f4a20959cf3af1b92b821",
+    "bytes": 7132,
+    "sha256": "058785eb2a5db852600008bcb9f3f271550823720c299a4135c31b7adc197a9a"
+  },
+  "proposal": {
+    "git_blob": "bedcd3ae3c9f99875c0df75a718a215a03d065a1",
+    "bytes": 2476,
+    "sha256": "cfc9e663dfed337c7f7ab40d634f3b105f73a6b6f7c3ac79e54acd3755248a5a"
+  },
+  "next_action": "Root may install exact files and launch the two bounded Actions jobs. Successful fresh operational checks are mandatory before search; no source claim follows candidate coverage.",
+  "delivery_path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/delivery.json",
+  "delivery_self_not_in_files": true
+}

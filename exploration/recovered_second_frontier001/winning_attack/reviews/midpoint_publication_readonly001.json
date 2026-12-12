@@ -1,0 +1,112 @@
+{
+  "format": "MIDPOINT-CANONICAL-PUBLICATION-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Read-only authority, relocation, source-scope, fresh replay, documentation, CI and recoverable export review; no source replay or native execution.",
+  "reviewed": {
+    "driver": {
+      "blob": "230fe90a9aac4aa732bff5f2b512d170071d342e",
+      "bytes": 11223,
+      "sha256": "73465373ed03fb6509c2638b86b92097b3c735f9ed1eb234cd25b26326c5962a"
+    },
+    "authority": {
+      "blob": "28fef3b37c40cc6e1b67f0287f0728a3f308c25f",
+      "bytes": 9445,
+      "sha256": "45c82e3f7a725fa08b8a6da3e1e971df64e3daab888a81818e2c866aa1c87075"
+    },
+    "workflow": {
+      "blob": "c76a28f3675d6f52885cf003a9041a402005cf22",
+      "bytes": 4693,
+      "sha256": "e8a08588ab8831c7e4e9ec7490b62f4d6d3ec3ad251b22488584d2dd3db26bf4"
+    },
+    "research_receipt": {
+      "blob": "86fcdec1f5c5dce369a496e721578be8b9804d3b",
+      "bytes": 6053,
+      "sha256": "441cb3750c039792b152e19d432abab32eba426ecd66874ba95335e8fd7faab0"
+    }
+  },
+  "baseline_manifest": {
+    "git_blob": "cd5a47d874b4574f2d5c8c614d21096de7a8dfbb",
+    "bytes": 357494,
+    "sha256": "1caed9e6b438eb0fff91a0a45b76683a66f9f59ad0593cfbf7e717218df9668e"
+  },
+  "reviewed_code_and_docs": {
+    "ordinary-5x5x5/shared_early33_midpoint/__init__.py": {
+      "blob": "b56cc09deebf33fa1d9a99efcab3a7957aba8ff3",
+      "bytes": 64,
+      "sha256": "fa2cdbfc43f933c304e92ce5784677130e927fc42b9a52dcecfd28a0780f40a9"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/domains.py": {
+      "blob": "bf65fe346232ced6f393f66e90c7b466eda02a83",
+      "bytes": 4592,
+      "sha256": "4daa04d3575f001274c22ee0c5882a985702222831d0df2e60c8033f7122bd08"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/source.py": {
+      "blob": "6dc9e1e8419180094a3698b4f26117c0e06b0ab5",
+      "bytes": 11695,
+      "sha256": "7c91e1873125f500b3a0fdd91ed7b1143970997445b54437b13e94d55d77ed58"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/source_check.cpp": {
+      "blob": "c7aef566a1888b19054de7b4b044eb40df357412",
+      "bytes": 6922,
+      "sha256": "5197d20eb039e87e44dcbfd8a4a20eef347d91d414470d9b73ec64d80abce703"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/finalize.py": {
+      "blob": "a5dfd582eabb3c520e07b66dfa8a9ee362958c7c",
+      "bytes": 3319,
+      "sha256": "aeae2014e9e90ead3694634b633eee78b1204e3dc8a0cb9a32e54bc2bb6701ad"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/verify.py": {
+      "blob": "2d0ba3c79fcbbbdae1b7d47bc6ca92b76d8d5cfa",
+      "bytes": 12721,
+      "sha256": "b3d0bfb163d710229d9aa3c4c9f1ec12404be51dc481a2ac6e4a128bb82b9b1e"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/ci.py": {
+      "blob": "69f5b79fc74a9e52de1873223c1df05e87508383",
+      "bytes": 1601,
+      "sha256": "badd15a7bed610f08c8d8861dc5646a90f1c38862f71441a868e9c7ecbf3bc01"
+    },
+    "ordinary-5x5x5/shared_early33_midpoint/README.md": {
+      "blob": "a0bbf7dd7dc43afbd8ad7434d12c602ebd19b0f8",
+      "bytes": 3426,
+      "sha256": "db535d8378fdf704a9c2b95b3a7217009e4bfa926f18a1400fd6441a786ff6e5"
+    },
+    ".github/workflows/shared33_midpoint.yml": {
+      "blob": "55eff2681983890e583bbb28255c5613a80e3710",
+      "bytes": 991,
+      "sha256": "171a1c2bd7172a9f7ae90a67215220ea80f093a08ba5426161d9c1b3367b97ab"
+    },
+    "ordinary-5x5x5/CURRENT_FRONTIER.md": {
+      "blob": "14e5be4f1b245f8e1580350fa7f371f982acf453",
+      "bytes": 45659,
+      "sha256": "7a85010c1a7f0fd42a3471ab982695f69ee8838752966fea1a6f145cb8f6672f"
+    },
+    "ordinary-5x5x5/README.md": {
+      "blob": "ea9951a29e97d62d30e188d90248a75c4d8c999b",
+      "bytes": 87317,
+      "sha256": "7cb6da8ac59b8b21bdfd634bf932650d24159fb697a5d0c4e6907e1347f2db45"
+    }
+  },
+  "public_base": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "canonical_destination": "ordinary-5x5x5/shared_early33_midpoint",
+  "checks": {
+    "authority": "Workflow checks exact driver/authority before executing it. Driver authenticates its own bytes, the exact transfer set, pinned research receipt and 1,930 old public proof inputs in the separate immutable public checkout.",
+    "proof_transfer": "Six source code files and three data files are unchanged and exactly equal the 26-entry research proof-input closure together with 17 old public primitives. Data hashes were matched between authority and completed research receipt; this review does not repeat their source validity proof.",
+    "freshness": "Only 14 reviewed files are installed into an absent canonical package; historical verified.json is excluded and absence is asserted. A new canonical verifier process must complete before semantic comparison or release.",
+    "semantic_equality": "The new receipt must have the exact relocated 26 proof inputs; every other receipt field must equal the completed research receipt. Explicit direct/finite/forced/local/depth counts are also asserted.",
+    "source_scope": "All 246,905 H7 roots containing {1,33,63,93} against O6={0,3,24,31,62,124}; 246,859 direct roots plus 46 finite roots/5,106 actual H8 leaves; 7,898 originals; all 56 forced replies. Virtual O wins are continued by the pure source; ordinary reachability and terminal composition remain separate.",
+    "documentation": "Both existing documentation files have additions only, with unchanged old content and inventory counts. New README states the external Python/C++ proof boundary, no concrete Lean instance and no empty-board or full-first-class result.",
+    "public_ci": "One read-only pinned-Actions job uses Python 3.11. ci.py freshly replays to a new temporary receipt and byte-compares the committed canonical receipt; it never installs or adopts an old result.",
+    "process_boundary": "Separate immutable public checkout; GNU timeout group bounds for installation, fresh verifier and export. Failure cannot produce a release without exact fresh receipt/semantic checks. Always fallback executes only after helper checksum success and an installed canonical receipt.",
+    "export": "Exactly 16 files (14 transfer files, fresh receipt, release), per-member hashes/base64 and bounded deterministic gzip/raw hashes. END is flushed before the completion marker; artifacts preserve canonical files and authority even if log export is interrupted.",
+    "preservation": "All 1,930 prior proof inputs are hashed again before export. The two old documentation pins are checked before their only authorized replacements. No ref, commit or publication writes occur."
+  },
+  "blocking_findings": [],
+  "source_execution": false,
+  "native_execution": false,
+  "proof_or_repository_edits": false,
+  "limitations": [
+    "This is a static/read-only publication review, not the fresh canonical gate result.",
+    "The standalone midpoint source does not establish any additional ordinary opening, first-move class or empty-board value."
+  ]
+}

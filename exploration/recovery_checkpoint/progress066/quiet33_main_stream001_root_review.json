@@ -1,0 +1,95 @@
+{
+  "format": "QUIET33-MAIN-STREAM001-ROOT-LAUNCH-REVIEW-V1",
+  "status": "PASS",
+  "candidate_only": true,
+  "complete_source": false,
+  "delivery": {
+    "git_blob": "2595fffb35be1054240f9096970a3ff2681afe22",
+    "bytes": 4649,
+    "sha256": "60067e7ae5db3048d9df13bbae73075bd68385e9a3f686e1c438ca543cb759c5"
+  },
+  "checks": [
+    "Authenticated all11 final files and read all three pin-bound peer reviews.",
+    "Independently reproduced exactly eight text changes from the frozen generated main/worker.py; native code and admission logic remain unchanged.",
+    "Read the fresh private lease/original reconstruction, zero-query phase, complete-byte comparison and live memory/time gate. Saved selectors and the old cursor are not used to seed the new worker.",
+    "Read bounded process supervision, stop/exception handling, complete-journal export and guarded always-export. Two fixed profiles each keep eight quiet rounds,5400seconds total and240MiB; native/query budgets remain unchanged.",
+    "Fresh full-frame byte/RSS/runtime regression remains mandatory before search. Candidate coverage is not a source proof."
+  ],
+  "worker_delta": [
+    {
+      "old_line": 25,
+      "new_line": 25,
+      "removed": [],
+      "added": [
+        "from snapshot_stream001 import write_selector"
+      ]
+    },
+    {
+      "old_line": 143,
+      "new_line": 144,
+      "removed": [
+        "    paths=[Path(__file__),HERE/'marking.py',HERE/'copied_inputs.json',"
+      ],
+      "added": [
+        "    paths=[Path(__file__),HERE/'marking.py',HERE/'copied_inputs.json',HERE/'snapshot_stream001.py',"
+      ]
+    },
+    {
+      "old_line": 195,
+      "new_line": 196,
+      "removed": [
+        "        supports=[];seen=set();initial=0"
+      ],
+      "added": [
+        "        supports=[];seen=set();initial=0;committed_gain=0"
+      ]
+    },
+    {
+      "old_line": 197,
+      "new_line": 198,
+      "removed": [
+        "            nonlocal new,rejected"
+      ],
+      "added": [
+        "            nonlocal new,rejected,committed_gain"
+      ]
+    },
+    {
+      "old_line": 210,
+      "new_line": 211,
+      "removed": [],
+      "added": [
+        "                committed_gain+=ticket['gain']"
+      ]
+    },
+    {
+      "old_line": 214,
+      "new_line": 216,
+      "removed": [
+        "            values,count=cover.copy();folder=a.output/'snapshots';folder.mkdir(exist_ok=True)"
+      ],
+      "added": [
+        "            folder=a.output/'snapshots';folder.mkdir(exist_ok=True)"
+      ]
+    },
+    {
+      "old_line": 218,
+      "new_line": 220,
+      "removed": [
+        "            gaps=Counter(int(flag) for token,flag in zip(values,cover.flags) if not token)"
+      ],
+      "added": [
+        "            count,gaps,_=write_selector(folder/'table.coverage',cover,initial+committed_gain,",
+        "                                        r.runtime.collect_and_check,excluded_flags=(1,))"
+      ]
+    },
+    {
+      "old_line": 234,
+      "new_line": 237,
+      "removed": [
+        "            write_bytes(folder/'table.coverage',little_endian(values))"
+      ],
+      "added": []
+    }
+  ]
+}

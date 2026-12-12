@@ -1,0 +1,45 @@
+{
+  "format": "QUIET33-MAIN-STREAM-REGRESSION-READONLY-V1",
+  "status": "PASS",
+  "scope": "Static seed/lease, private snapshot, full-byte/RSS/runtime regression review only. No Python/native run, candidate coverage recomputation, or source replay.",
+  "reviewed": {
+    "regression": {
+      "blob": "880f9970bd12e8da6a0c5665633d0e92e3330ab4",
+      "bytes": 23057,
+      "sha256": "eccea888e99f90b49b4f97b875cc6b93d9ba92dcd96f2b02d881d778465ab005"
+    },
+    "authority": {
+      "blob": "76c10b95efa7c5d71d747eeb3ba48f2c8220f367",
+      "bytes": 5417,
+      "sha256": "59c0e63e95f43496e6fcbbaa3dab1a24d1d0136f6daf1db0d1e98c65152d749e"
+    },
+    "worker": {
+      "blob": "e0a6daa77b7663d684c8087c702f1d35c660f9c6",
+      "bytes": 16881,
+      "sha256": "9838dd3908f5043ac65f0bc8c63ae4c23e336c8c9d7311406e5e3ad181147715"
+    },
+    "unchanged_helper": {
+      "blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    }
+  },
+  "observations": [
+    "Authority exactly binds the frozen 23,586-original/12,684-attempt source, unchanged old candidate files, eight private file hashes, and the final strengthened regression. The large historical source bundle is authenticated in the runtime gate; this review does not download or replay that bundle again.",
+    "The original seed lease and restart cursor remain authenticated diagnostics. All old input pins and catalog hashes are rechecked; the private code equals old code except the separately reviewed worker/helper edits. The copied old worker remains pinned and unchanged.",
+    "The new private lease is derived by exact path substitution and the explicit worker/helper pins, and must differ from the old lease. Its complete fresh snapshot and every table/report/flag/selector hash are bound. No saved selectors are passed into reconstruction.",
+    "The private zero-query phase may accept original catalog hints during its one-second scan. The regression correctly permits only its exact journal suffix, requires each added row to be distinct and actual-frame-bound, and freshly public-checks every added original.",
+    "Fresh reconstruction consumes the immutable originals followed by those admitted suffix rows, requires exact probe count and exact retained-row order/hash, and reproduces the private snapshot's coverage, flags and gap counts. Three actual selected certificates are additionally checked; the report explicitly denies full local-game replay.",
+    "The complete 7,160,245-entry native-copy byte stream, 64-KiB scalar stream and actual private-worker snapshot are compared by hashes and byte-for-byte reading. Both retained original data and reference buffer are released before the streaming measurement.",
+    "The live reference-buffer RSS check remains in place. All eight scalar-stream live-chunk samples must stay within the unchanged 240 MiB ceiling, and the complete scan must finish in at most 60 seconds. Reconstruction is separately bounded at 600 seconds; a stopped or failed gate cannot emit a success receipt.",
+    "The held writer lock excludes changes during journal/snapshot comparison; final pin checks and runtime-state equality bind the entire regression. Synthetic tests exercise multiple chunks, token bounds, excluded flags, wrong count and propagated RSS failure.",
+    "The private worker's snapshot uses the same admitted-commit gains and original reconstruction count; native candidate admission, nonce persistence and complete-source boundaries are unchanged."
+  ],
+  "integration_notes": [
+    "The wrapper must invoke the fresh zero-query phase before this regression and hold the selected private output unchanged until its bound report is consumed.",
+    "A later search may change latest.json only after this fresh entry gate has been consumed. A new separate invocation must not silently reuse an old latest-pointer-pinned report.",
+    "This audit does not cover the pending outer wrapper/workflow or promise the runtime budgets will pass; those are separate launch checks.",
+    "No source or opening claim follows from a successful operational streaming regression."
+  ],
+  "conclusion": "No blocker found in the final strengthened regression and its authority. The mandatory fresh runtime gate remains required before search."
+}

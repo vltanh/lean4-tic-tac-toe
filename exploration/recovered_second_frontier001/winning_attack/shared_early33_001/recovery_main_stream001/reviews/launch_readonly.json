@@ -1,0 +1,43 @@
+{
+  "format": "QUIET33-MAIN-STREAM-LAUNCH-READONLY-REVIEW-V1",
+  "reviewer": "components",
+  "status": "PASS",
+  "scope": "Read-only outer authority, fresh lease, CLI, cleanup, timing, and export review; no Python/native execution or source replay.",
+  "targets": {
+    "quiet33_stream_launch_driver": {
+      "git_blob": "c595532ed5c14b15ccd4c0ecfd18930296a2eac2",
+      "bytes": 33341,
+      "sha256": "3b569d041f24b89587f2f4b21dd48dd21682fba5100bdae30f94891f5fd50eb7"
+    },
+    "quiet33_stream_launch_proposal": {
+      "git_blob": "bedcd3ae3c9f99875c0df75a718a215a03d065a1",
+      "bytes": 2476,
+      "sha256": "cfc9e663dfed337c7f7ab40d634f3b105f73a6b6f7c3ac79e54acd3755248a5a"
+    },
+    "quiet33_stream_launch_workflow": {
+      "git_blob": "e1043e20e38d44fca03f4a20959cf3af1b92b821",
+      "bytes": 7132,
+      "sha256": "058785eb2a5db852600008bcb9f3f271550823720c299a4135c31b7adc197a9a"
+    },
+    "quiet33_stream_launch_readme": {
+      "git_blob": "227a56ff84ebb47f23974b020a9ba9ac9e92ca92",
+      "bytes": 6027,
+      "sha256": "c00dd307b68f02dfeeea3135f8bd47f87eb83405affeb31dfcaa55780ad19a73"
+    }
+  },
+  "checks": [
+    "Fetched all four final targets by immutable Git blob and matched exact stored bytes and SHA256; the frozen old driver a3a5242de11b916928df6271f25cc80035398bc8 was also fetched and matched.",
+    "The proposal authenticates all six new files and the exact authority. Held main_0/main_1 jobs remain eight quiet rounds, with the reviewed frame and 23,586 original / 12,684 attempt union. The original baseline preparation and preflight remain mandatory.",
+    "One old-driver module instance owns preparation, managed_process, deferred signals and cleanup. Private code has a new namespace, and only original/attempt journals enter its fresh output: no old selectors, input lease or cursor are adopted.",
+    "The private lease exactly remaps authenticated candidate inputs, substitutes the pinned streamed worker, and adds the unchanged streaming helper. Prepared inputs bind old preflight, seed provenance, all private executable files and ancestor initializer presence.",
+    "A fresh zero-query worker must publish a complete matching snapshot. Attempt bytes remain unchanged, original journal prefix remains exact, and fresh catalog imports require public admission. The subsequent separate gate requires all 28,640,980 selector bytes to agree, exact frame exclusions [1], current inputs, restored runtime, a scan of at most 60 seconds and eight live memory samples at or below 240 MiB.",
+    "Search uses only the held profiles after the regression. At most eight sequential bounded workers run within the 5,400-second overall budget with the old runner's reserve; worker reconstruction/search limits remain 600/170 seconds and command timeout is bounded by remaining time.",
+    "Every child exits through the same managed process-group cleanup, including registration and signal exceptions. The group kill covers descendants after leader exit. Final export holds the nonblocking writer lease and runs only after managed workers are stopped.",
+    "Final gzip contains new positive/attempt suffixes, exact seed/full/suffix hashes, explicit partial-tail accounting, bounded log tails and candidate-only observations. Full raw journals and the exact latest snapshot remain artifacts. Completion marker is written only after END is flushed; interrupted emission is re-emitted and malformed structured exports have a separately labelled raw backup.",
+    "Workflow uses immutable same-commit checkout, pinned read-only Actions, two disjoint work directories, narrow triggers, no credential persistence and a 120-minute cap. The always-run exporter is gated on successful code authentication; unconditional artifact upload never executes unverified candidate code."
+  ],
+  "limitations": [
+    "No launch, runtime memory result, native classification, certificate acceptance or completed source is inferred by this audit.",
+    "Core worker/regression mathematical review is covered separately; every production run still must pass the fresh operational gate and final independent source verification remains required."
+  ]
+}

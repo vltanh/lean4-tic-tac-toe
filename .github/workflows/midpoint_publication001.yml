@@ -1,0 +1,103 @@
+name: Fresh canonical midpoint publication gate
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/midpoint_publication001.yml
+      - exploration/recovered_second_frontier001/root_midpoint_source001/publication001/publish.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/publication001/inputs.json
+permissions:
+  contents: read
+concurrency:
+  group: midpoint-publication001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  canonical-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONNOUSERSITE: '1'
+      PYTHONHASHSEED: '0'
+      TASK_DIR: exploration/recovered_second_frontier001/root_midpoint_source001/publication001
+      PUBLIC_MODULE: public_checkout_midpoint001/ordinary-5x5x5/shared_early33_midpoint
+      AUTHORITY_SHA: "45c82e3f7a725fa08b8a6da3e1e971df64e3daab888a81818e2c866aa1c87075"
+    steps:
+      - name: Checkout immutable research source and authority
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout the exact current public proof head separately
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5
+          path: public_checkout_midpoint001
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate the exact publication driver and authority
+        id: authenticate
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import ast, hashlib, json, os
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          raw = (here/"inputs.json").read_bytes()
+          assert len(raw) == 9445
+          assert hashlib.sha256(raw).hexdigest() == os.environ["AUTHORITY_SHA"]
+          cfg = json.loads(raw)
+          assert cfg["format"] == "MIDPOINT-PUBLICATION-INPUTS-V1"
+          raw = (here/"publish.py").read_bytes()
+          assert len(raw) == 11223
+          assert hashlib.sha256(raw).hexdigest() == "73465373ed03fb6509c2638b86b92097b3c735f9ed1eb234cd25b26326c5962a"
+          assert cfg["driver"] == {"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()}
+          ast.parse(raw)
+          PY
+      - name: Guard all prior public proof files and install only the reviewed transfer
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$TASK_DIR/publish.py" install --authority-sha256 "$AUTHORITY_SHA"
+          test ! -e "$PUBLIC_MODULE/complete/verified.json"
+      - name: Independently replay the complete source at its public paths
+        timeout-minutes: 46
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=30s 2700s python3 -B -u "$PUBLIC_MODULE/verify.py" --root "$PUBLIC_MODULE/complete"
+      - name: Compare every semantic field and export exact public files
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 180s python3 -B -u "$TASK_DIR/publish.py" export --authority-sha256 "$AUTHORITY_SHA"
+      - name: Recover an interrupted completed public export
+        if: always() && steps.authenticate.outcome == 'success'
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f "$PUBLIC_MODULE/complete/verified.json" ] && [ ! -f "$TASK_DIR/exports/log_complete.json" ]; then
+            timeout --signal=TERM --kill-after=15s 180s python3 -B -u "$TASK_DIR/publish.py" export --authority-sha256 "$AUTHORITY_SHA"
+          fi
+      - name: Preserve canonical source and publication evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: midpoint-publication001-${{ github.run_id }}
+          path: |
+            ${{ env.PUBLIC_MODULE }}
+            ${{ env.TASK_DIR }}/exports
+            ${{ env.TASK_DIR }}/inputs.json
+            ${{ env.TASK_DIR }}/baseline_inputs.json
+            public_checkout_midpoint001/ordinary-5x5x5/CURRENT_FRONTIER.md
+            public_checkout_midpoint001/ordinary-5x5x5/README.md
+            public_checkout_midpoint001/.github/workflows/shared33_midpoint.yml
+          if-no-files-found: warn
+          retention-days: 30

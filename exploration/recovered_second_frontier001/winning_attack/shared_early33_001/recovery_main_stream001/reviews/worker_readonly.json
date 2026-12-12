@@ -1,0 +1,33 @@
+{
+  "format": "QUIET33-MAIN-PRIVATE-SNAPSHOT-WORKER-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Exact private worker delta only; frame regression, namespace/lease integration and launcher remain separate.",
+  "input_archive": {
+    "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+    "member": "main/worker.py",
+    "bytes": 16732,
+    "sha256": "aff5978ecaba06c3156906c742e93e294e51ef9cde30c910b4ef463fb8394d79"
+  },
+  "result": {
+    "git_blob": "e0a6daa77b7663d684c8087c702f1d35c660f9c6",
+    "bytes": 16881,
+    "sha256": "9838dd3908f5043ac65f0bc8c63ae4c23e336c8c9d7311406e5e3ad181147715"
+  },
+  "unchanged_helper": {
+    "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+    "bytes": 2918,
+    "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+  },
+  "exact_changed_hunks": 8,
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "complete_source": false,
+  "checks": [
+    "Reconstructed all eight changed hunks byte-for-byte from the authenticated generated main/worker.py donor; no additional text change exists.",
+    "Helper import and input pin accompany the private worker. The counted native gain is updated inside the existing protected journal/fsync/nonce commit; admission and nonce checking remain unchanged.",
+    "Snapshot streams before report/manifest/latest publication, compares committed coverage, enforces explicit exclusion{1}, and retains all existing report-time/runtime checks. Partial output cannot advance latest.",
+    "Native matching, actual public checks, proposal order, agenda, reconstruction, import cursor and signal/budget behavior are unchanged."
+  ],
+  "remaining_gate": "Fresh complete-frame native-copy/stream/private-snapshot byte/count agreement, live240MiB and60-second scan bound must pass on the runner before discovery; integrate new private lease without adopting old selectors."
+}
