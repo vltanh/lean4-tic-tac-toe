@@ -1,0 +1,82 @@
+{
+  "format": "SHARED91-MAIN24-STREAM-OUTER-READONLY-V1",
+  "status": "PASS",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "scope": "Static integration delta review only; no Python/native execution, candidate reconstruction, local-game replay, certificate validation, complete-source claim, or ref/index mutation.",
+  "reviewed_inputs": {
+    "wrapper": {
+      "blob": "e2323dc43dd1c64ee22c053b66421b2e35b0ff23",
+      "bytes": 43705,
+      "sha256": "5ac12272c6d4e9f211ac88ab5989abb4784d91689937eb8143c535401609dde1"
+    },
+    "integration_delta": {
+      "blob": "74d0bda579d9007a3d259930e888ec6d9b17313b",
+      "bytes": 8743,
+      "sha256": "643835439457101539e15c8cee5ffa6399c26c2d92e4ac58fbf69abdf6501760"
+    },
+    "proposal": {
+      "blob": "ade17b87491cc3238971b8f568f9b575c08cbb04",
+      "bytes": 3547,
+      "sha256": "989d91e22837976efc39a740fb141bd3ffed129029fede57c3255522c574a6e6"
+    },
+    "donor_wrapper": {
+      "blob": "a45b791af2d4c07f298f615a1410e701feae5111",
+      "bytes": 39177,
+      "sha256": "1907a32a2a074999515e6c4ae206757c072769101e73c9b76440d390c078d73f"
+    },
+    "prior_core_review": {
+      "blob": "3203f9ee63acbe38646bb2a0cc0b9438b981f115",
+      "bytes": 5060,
+      "sha256": "cd3af5aa9f15c8d539c34fe1286d0f96fec3812424bdb56ab1f8cd6d7776fd39"
+    }
+  },
+  "mechanical_checks": {
+    "exact_donor_to_result_replacements": 18,
+    "replacement_occurrence_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      6
+    ],
+    "all_result_bytes_equal": true,
+    "prior_core_files_rehashed": [
+      "stream_manifest.json",
+      "worker_snapshot_v4.py",
+      "stream_preflight.py",
+      "run_bounded_stream.py"
+    ],
+    "native_and_public_admission_changed": false,
+    "historical_34_input_validation_unchanged": true,
+    "source_contract_or_proof_receipt_changed": false
+  },
+  "findings": [
+    "The exact donor wrapper was fetched and authenticated. Applying all eighteen declared replacements in order reproduces every final wrapper byte; no undeclared integration change remains.",
+    "The final stream manifest is pinned in the wrapper. Only two privately named siblings are installed under the existing candidate directory, with exact-existing-file equality, while the frozen worker and all historical preflight inputs remain authenticated and unchanged.",
+    "Authority binds both original private stream files and generated siblings, the exact original/attempt seed bytes, the ancestor-initializer state, and all existing historical inputs. Fresh child leases and snapshots must contain the new worker/helper hashes.",
+    "The initial zero-query worker must produce a fresh snapshot, use no import cursor, make zero search queries, reconstruct only original rows, probe the entire distinct baseline-plus-seed union, and retain no row outside that union. Coverage is read only after that reconstruction; it is not summed from old reports.",
+    "The same stopped seed journals and current authority are rechecked before and after the byte/count/RSS/runtime gate. The gate requires all 28,640,980 selector bytes to agree, flags 1 and 4 excluded, the unchanged 240 MiB ceiling, and a stream scan of at most 60 seconds.",
+    "The report's latest-pointer input is authenticated once at entry to exactly one six-round supervisor invocation immediately after the fresh stream gate. Subsequent worker snapshots therefore do not invalidate the entry authority, and no stale report is reused for a separate supervisor invocation.",
+    "Both additional reconstruction and memory-gate phases are inside the existing 6,100-second wall deadline. Each uses the unchanged managed-child context and bounded wait. Exceptions and timeouts leave cleanup before final raw/suffix journal export.",
+    "The final observation includes the stream receipt and bounded worker-log tail without promoting candidate status. Existing positive-prefix and attempt-prefix preservation, stopped-output checks, and explicit incomplete/source-false labels remain intact."
+  ],
+  "limitations": [
+    "This review does not execute the byte/RSS gate or establish that the complete distinct union will fit the unchanged memory/time budgets; the mandatory fresh gate and worker checks decide that at runtime.",
+    "The workflow launch itself is outside this narrow wrapper follow-up. Its blob is identified by the frozen proposal and is separately reviewed.",
+    "The historical donor, seed provenance and original core audit remain explicit prior review boundaries. No mathematical source conclusion follows from this operational integration."
+  ],
+  "conclusion": "No blocker found in the exact integration delta. The frozen wrapper is suitable for the proposed bounded candidate continuation, conditional on the mandatory runtime gates passing."
+}

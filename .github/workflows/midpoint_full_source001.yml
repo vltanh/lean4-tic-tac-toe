@@ -1,0 +1,100 @@
+name: Complete midpoint full-source replay 001
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/midpoint_full_source001.yml
+      - exploration/recovered_second_frontier001/root_midpoint_source001/assembly001/assemble.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/assembly001/inputs.json
+permissions:
+  contents: read
+concurrency:
+  group: midpoint-full-source001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  complete-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      TASK_DIR: exploration/recovered_second_frontier001/root_midpoint_source001/assembly001
+      PROOF_DIR: exploration/recovered_second_frontier001/root_midpoint_source001/source_proof
+      OUT: exploration/recovered_second_frontier001/root_midpoint_source001/assembly001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+      AUTHORITY_SHA: "c062cd34d9b80d478208582974cd31dd861d7dad67066445474b1cafdea4a9cc"
+    steps:
+      - name: Read immutable research checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Authenticate exact assembly and frozen proof inputs
+        id: authenticate
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import ast, hashlib, json, os
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          raw = (here/"inputs.json").read_bytes()
+          assert len(raw) == 6555
+          assert hashlib.sha256(raw).hexdigest() == os.environ["AUTHORITY_SHA"]
+          config = json.loads(raw)
+          assert config["format"] == "MIDPOINT-FULL-ASSEMBLY-INPUTS-V1"
+          raw = (here/"assemble.py").read_bytes()
+          assert len(raw) == 17090
+          assert hashlib.sha256(raw).hexdigest() == "79c74dd61d2338c4a6253ee84115377ada57842256ad8c8a8067167499bb3d44"
+          assert config["assembly"] == {"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()}
+          ast.parse(raw)
+          assert not Path(os.environ["OUT"]).exists()
+          PY
+          timeout --signal=TERM --kill-after=15s 120s python3 -B -u "$TASK_DIR/assemble.py" authenticate --authority-sha256 "$AUTHORITY_SHA" --output "$OUT"
+      - name: Assemble the exact disjoint candidate partition
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$TASK_DIR/assemble.py" prepare --authority-sha256 "$AUTHORITY_SHA" --output "$OUT"
+      - name: Normalize originals and every finite policy
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$PROOF_DIR/finalize.py" --table "$OUT/table.json" --coverage "$OUT/coverage.bin" --late "$OUT/late.json" --root "$OUT/complete"
+          test ! -e "$OUT/complete/verified.json"
+      - name: Freshly prove all originals, actual matchings, finite leaves and runtime bindings
+        timeout-minutes: 46
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=30s 2700s python3 -B -u "$PROOF_DIR/verify.py" --root "$OUT/complete"
+      - name: Validate and export the completed source
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 180s python3 -B -u "$TASK_DIR/assemble.py" export --authority-sha256 "$AUTHORITY_SHA" --output "$OUT"
+      - name: Recover an interrupted completed-source export
+        if: always() && steps.authenticate.outcome == 'success'
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f "$OUT/complete/verified.json" ] && [ ! -f "$OUT/exports/log_complete.json" ]; then
+            timeout --signal=TERM --kill-after=15s 180s python3 -B -u "$TASK_DIR/assemble.py" export --authority-sha256 "$AUTHORITY_SHA" --output "$OUT"
+          fi
+      - name: Preserve source inputs, completed receipt and any failed-gate artifacts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: midpoint-full-source001-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.OUT }}
+            ${{ env.TASK_DIR }}/inputs.json
+            ${{ env.TASK_DIR }}/assemble.py
+          if-no-files-found: warn
+          retention-days: 30

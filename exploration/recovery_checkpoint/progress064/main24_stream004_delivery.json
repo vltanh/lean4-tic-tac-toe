@@ -1,0 +1,139 @@
+{
+  "format": "MAIN24-CONTINUATION004-STREAM001-REVIEWED-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "status": "Reviewed; awaiting root installation and fresh frame gate",
+  "candidate_only": true,
+  "complete_source": false,
+  "current_research_parent": "ece7afc876e72c7bcba5452d1b794bf638fdd360",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/continuation.py",
+      "bytes": 43705,
+      "sha256": "5ac12272c6d4e9f211ac88ab5989abb4784d91689937eb8143c535401609dde1",
+      "git_blob": "e2323dc43dd1c64ee22c053b66421b2e35b0ff23"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/stream_manifest.json",
+      "git_blob": "966d9a1dd1fcb3db9ea60ec7619568a4efd014f1",
+      "bytes": 9099,
+      "sha256": "992da2aa1fa6d04e53a6643bb117fe93063742c604e6ae0b6fe08a5430b2c558"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/worker_snapshot_v4.py",
+      "git_blob": "f458a068b574ccd516dea6f614b9f3af20d175e1",
+      "bytes": 17097,
+      "sha256": "d7f507fba4d2c95c471694e1a8a9137a2fb82d21c6239878f6b3e8e9a158b065"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/snapshot_stream001.py",
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/stream_preflight.py",
+      "git_blob": "7e199f6dd371fcb9f6fc53ef2f295d837e7dadda",
+      "bytes": 11768,
+      "sha256": "d96af0a88ac4777c9b2cbd21a1d7c12d4d0eea01ad5c1144a418f721cfe71ba9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/run_bounded_stream.py",
+      "git_blob": "92a2a7c1da0eaf8ba6162c01b765b2465946f731",
+      "bytes": 11069,
+      "sha256": "40213012fbd1a3585af9fec59ae4b634efca327ad978801e10e97f1d8dc54554"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/README.md",
+      "git_blob": "9943b2074fd85b44fb079ef976a60dacebbb4041",
+      "bytes": 4245,
+      "sha256": "039560a3b753f43b209d3153cdc53c5c61e97df684cb005f8352ade08acdda7a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/integration_delta.json",
+      "git_blob": "74d0bda579d9007a3d259930e888ec6d9b17313b",
+      "bytes": 8743,
+      "sha256": "643835439457101539e15c8cee5ffa6399c26c2d92e4ac58fbf69abdf6501760"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/proposal_manifest.json",
+      "git_blob": "ade17b87491cc3238971b8f568f9b575c08cbb04",
+      "bytes": 3547,
+      "sha256": "989d91e22837976efc39a740fb141bd3ffed129029fede57c3255522c574a6e6"
+    },
+    {
+      "path": ".github/workflows/shared91_main24_continue004_stream001.yml",
+      "git_blob": "18e819dda6afccf552aa6f2c19feeb7f6d21db44",
+      "bytes": 6245,
+      "sha256": "82d493240d56b48ec43a66f7a86c6f80f4c47e69b5c19e4d658a11a5584b79af"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/core_readonly.json",
+      "git_blob": "3203f9ee63acbe38646bb2a0cc0b9438b981f115",
+      "bytes": 5060,
+      "sha256": "cd3af5aa9f15c8d539c34fe1286d0f96fec3812424bdb56ab1f8cd6d7776fd39"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/outer_readonly.json",
+      "git_blob": "07fc505eedf1e328f4a9eb7da386ac04b288879b",
+      "bytes": 4892,
+      "sha256": "9a042d9a810ed7d46488ee284a91406c3c7cd98e7b966b05650a0e40fb433af8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/launch_readonly.json",
+      "git_blob": "83ace95a82a69e344126695ddd77a24bf3878e82",
+      "bytes": 3602,
+      "sha256": "a91bdcbd52f0c457e420522c96924d78972e1348d6b94041f8189bf319e7358e"
+    }
+  ],
+  "file_count": 13,
+  "bytes": 131990,
+  "frozen_donors_unchanged": true,
+  "native_and_actual_admission_unchanged": true,
+  "old_34_input_historical_preflight_preserved": true,
+  "source_original_records": 17283,
+  "new_seed_original_records": 16005,
+  "attempt_hint_records": 19044,
+  "actual_union_coverage": "Must be freshly reconstructed; no sum or completed-source inference",
+  "operational_boundary": {
+    "private_worker_and_helper_in_fresh_lease": true,
+    "exact_full_union_probe_count_required": true,
+    "zero_query_snapshot_before_search": true,
+    "exact_native_copy_stream_snapshot_bytes": 28640980,
+    "excluded_flags": [
+      1,
+      4
+    ],
+    "rss_cap_mib": 240,
+    "scan_seconds_limit": 60,
+    "single_six_round_supervisor": true,
+    "wrapper_seconds": 6100,
+    "job_minutes": 120
+  },
+  "held_profiles_unchanged": [
+    "reply90_axis2",
+    "reply92_axis1"
+  ],
+  "export": "Fresh journal suffixes plus compact final observation, stream report and bounded64KiB diagnostic tail in stdout. Full raw journals/snapshots/logs/byte-comparison files in unconditional artifact.",
+  "reviews": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/core_readonly.json",
+      "git_blob": "3203f9ee63acbe38646bb2a0cc0b9438b981f115",
+      "bytes": 5060,
+      "sha256": "cd3af5aa9f15c8d539c34fe1286d0f96fec3812424bdb56ab1f8cd6d7776fd39"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/outer_readonly.json",
+      "git_blob": "07fc505eedf1e328f4a9eb7da386ac04b288879b",
+      "bytes": 4892,
+      "sha256": "9a042d9a810ed7d46488ee284a91406c3c7cd98e7b966b05650a0e40fb433af8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001/reviews/launch_readonly.json",
+      "git_blob": "83ace95a82a69e344126695ddd77a24bf3878e82",
+      "bytes": 3602,
+      "sha256": "a91bdcbd52f0c457e420522c96924d78972e1348d6b94041f8189bf319e7358e"
+    }
+  ],
+  "no_native_execution_in_preparation": true,
+  "no_ref_or_index_mutation": true
+}

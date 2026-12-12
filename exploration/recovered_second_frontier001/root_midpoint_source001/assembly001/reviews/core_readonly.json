@@ -1,0 +1,101 @@
+{
+  "format": "MIDPOINT-FULL-ASSEMBLY-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Static assembler, frozen normalizer and full-gate integration review. No Python/native execution, candidate coverage reconstruction, certificate replay, or complete-source claim.",
+  "assembly": {
+    "blob": "89e40691ac91e3b8874428959eeb512ad4ae423c",
+    "bytes": 17090,
+    "sha256": "79c74dd61d2338c4a6253ee84115377ada57842256ad8c8a8067167499bb3d44"
+  },
+  "frozen_source_review": {
+    "blob": "5b8d5b2fc1d672f3b3ae4bd0ebe17b9f6c124285",
+    "bytes": 7098,
+    "sha256": "a701cd6bbf08f5ade031b747fa4aa8eb1bdc987f063bec70d6fb73547c22600f"
+  },
+  "frozen_source_files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/__init__.py",
+      "blob": "b56cc09deebf33fa1d9a99efcab3a7957aba8ff3",
+      "bytes": 64,
+      "sha256": "fa2cdbfc43f933c304e92ce5784677130e927fc42b9a52dcecfd28a0780f40a9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/domains.py",
+      "blob": "bf65fe346232ced6f393f66e90c7b466eda02a83",
+      "bytes": 4592,
+      "sha256": "4daa04d3575f001274c22ee0c5882a985702222831d0df2e60c8033f7122bd08"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source.py",
+      "blob": "6dc9e1e8419180094a3698b4f26117c0e06b0ab5",
+      "bytes": 11695,
+      "sha256": "7c91e1873125f500b3a0fdd91ed7b1143970997445b54437b13e94d55d77ed58"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source_check.cpp",
+      "blob": "c7aef566a1888b19054de7b4b044eb40df357412",
+      "bytes": 6922,
+      "sha256": "5197d20eb039e87e44dcbfd8a4a20eef347d91d414470d9b73ec64d80abce703"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/verify.py",
+      "blob": "2d0ba3c79fcbbbdae1b7d47bc6ca92b76d8d5cfa",
+      "bytes": 12721,
+      "sha256": "b3d0bfb163d710229d9aa3c4c9f1ec12404be51dc481a2ac6e4a128bb82b9b1e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/finalize.py",
+      "blob": "a5dfd582eabb3c520e07b66dfa8a9ee362958c7c",
+      "bytes": 3319,
+      "sha256": "aeae2014e9e90ead3694634b633eee78b1204e3dc8a0cb9a32e54bc2bb6701ad"
+    }
+  ],
+  "exact_domain": {
+    "base_x": [
+      1,
+      33,
+      63,
+      93
+    ],
+    "before_o6": [
+      0,
+      3,
+      24,
+      31,
+      62,
+      124
+    ],
+    "positions": 246905,
+    "quiet": 246849,
+    "single_fours": 56,
+    "classification_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351"
+  },
+  "required_data_roles": [
+    "forcing",
+    "table",
+    "coverage",
+    "classification",
+    "quiet_tail",
+    "quiet_tasks",
+    "quiet"
+  ],
+  "findings": [
+    "The assembler requires an externally pinned input-authority file, its own exact code bytes, exactly seven data roles, and the complete 23-file frozen proof-input map. Every candidate file is rehashed; code_inputs must equal the exact authority before preparation and again before output.",
+    "The retained original table is normalized structurally, all classification bytes are regenerated and compared, and the little-endian selector array must use exactly all 7,890 retained row IDs. The 246,851 initial nonzero entries leave exactly ten declared quiet roots and 44 forcing roots.",
+    "The forcing catalog is required to cover every one of the independently regenerated 56 single-four roots, with 12 direct and 44 finite entries. The 44 finite indices must equal the forcing zero-token set. Existing direct forcing selectors are preserved and remain subject to the full actual-position checker.",
+    "The quiet catalog is bound to the exact task-file hash and ten explicit colex boards. Direct repairs are appended as original allocations only at existing quiet zero tokens; finite repairs are disjoint from the 44 forcing books.",
+    "validate_late structurally exhausts every legal child at its exact occupied state, rejects all UNKNOWN nodes, checks forced initial replies, and derives remaining depth. This launch deliberately requires maximum depth one and 111 flat H8 children per finite root. The final all-position assertion establishes an exact direct/finite partition of all 246,905 nonwinning positions before candidate files are written.",
+    "The unchanged finalizer deduplicates only actually used originals, remaps selectors consistently, preserves the exact finite complement, writes provenance separately, and issues no complete receipt.",
+    "The unchanged full gate freshly checks local games for every retained original, every actual direct matching in native code, every actual finite terminal, and all 246,905 runtime reply interfaces. It also checks all 56 forced replies, normal/nested runtime restoration, and full-board pure DRAW fixtures.",
+    "Post-gate validation requires the default completed_receipt contract, the exact 26 proof inputs (23 frozen code/public files plus three normalized source files), native complete-matching status, exact direct/finite counts, finite callback counts, and the normalized candidate provenance pins. Subset cold receipts and discovery validity caches are not premises.",
+    "The exported release remains source-only. It cannot claim an opening, first-move class, new Lean instance, or empty-board result. All 11 normalized/candidate/report export members receive byte/hash checks; the log-completion marker is written after END."
+  ],
+  "integration_constraints": [
+    "Final inputs.json, its seven exact data-role bindings, and the outer workflow are not yet supplied and require a narrow launch-binding review.",
+    "The outer workflow must use a fresh output, run the frozen finalizer and full verifier as separate mandatory successful processes, and authenticate the expected authority hash before calling this assembler.",
+    "The depth-one restriction is intentional and fail-closed. If a future quiet repair uses deeper finite nodes, it requires a new reviewed integration rather than weakening the frozen source boundary.",
+    "The complete 56-parent subset is already independently cold-verified; the full-source gate must still replay its actual leaves together with every direct position and quiet repair."
+  ],
+  "conclusion": "No blocker found in the frozen assembler or its integration with the unchanged full-source boundary, subject to final exact input and workflow authentication."
+}

@@ -1,0 +1,108 @@
+{
+  "format": "MAIN24-STREAM-INTEGRATION-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "donor_wrapper": {
+    "git_blob": "a45b791af2d4c07f298f615a1410e701feae5111",
+    "bytes": 39177,
+    "sha256": "1907a32a2a074999515e6c4ae206757c072769101e73c9b76440d390c078d73f"
+  },
+  "result_wrapper": {
+    "bytes": 43705,
+    "sha256": "5ac12272c6d4e9f211ac88ab5989abb4784d91689937eb8143c535401609dde1",
+    "git_blob": "e2323dc43dd1c64ee22c053b66421b2e35b0ff23"
+  },
+  "replacements": [
+    {
+      "old": "OLD = HERE.parent / \"recovery_candidate001\"",
+      "new": "OLD = HERE.parent / \"recovery_candidate001\"\nSTREAM_MANIFEST_PIN = {\"git_blob\":\"966d9a1dd1fcb3db9ea60ec7619568a4efd014f1\",\"bytes\":9099,\"sha256\":\"992da2aa1fa6d04e53a6643bb117fe93063742c604e6ae0b6fe08a5430b2c558\"}",
+      "count": 1
+    },
+    {
+      "old": "def snapshot_observation(output, require_reconstruction=False):\n",
+      "new": "def private_stream_inputs(install=False):\n    path=HERE/\"stream_manifest.json\"\n    manifest=read_json(checked(path.read_bytes(),STREAM_MANIFEST_PIN))\n    assert manifest[\"format\"]==\"MAIN24-PRIVATE-SNAPSHOT-STREAM-V1\"\n    assert manifest[\"candidate_only\"] is True and manifest[\"complete_source\"] is False\n    assert manifest[\"excluded_flags\"]==[1,4]\n    assert set(manifest[\"files\"])=={\n        \"worker_snapshot_v4.py\",\"snapshot_stream001.py\",\"stream_preflight.py\",\"run_bounded_stream.py\"}\n    assert file_pin(OLD/\"candidate/worker.py\")==manifest[\"frozen_worker\"]\n    sources={}\n    for name,pin in manifest[\"files\"].items():\n        source=HERE/name\n        assert source.is_file() and not source.is_symlink()\n        checked(source.read_bytes(),pin)\n        sources[str(source.relative_to(ROOT))]=file_pin(source)\n    generated={}\n    for name in (\"worker_snapshot_v4.py\",\"snapshot_stream001.py\"):\n        target=OLD/\"candidate\"/name\n        if install:\n            exact(target,(HERE/name).read_bytes())\n        assert target.is_file() and not target.is_symlink()\n        assert target.read_bytes()==(HERE/name).read_bytes()\n        generated[str(target.relative_to(ROOT))]=file_pin(target)\n    return {\"manifest\":{\"path\":str(path.relative_to(ROOT)),**STREAM_MANIFEST_PIN},\n            \"sources\":sources,\"generated\":generated,\"excluded_flags\":[1,4],\n            \"native_and_actual_admission_unchanged\":True,\n            \"fresh_frame_byte_RSS_runtime_gate_required\":True}\n\ndef snapshot_observation(output, require_reconstruction=False):\n",
+      "count": 1
+    },
+    {
+      "old": "    assert table[\"inputs\"] == lease[\"inputs\"]\n",
+      "new": "    assert table[\"inputs\"] == lease[\"inputs\"]\n    for name in (\"worker_snapshot_v4.py\",\"snapshot_stream001.py\"):\n        path=OLD/\"candidate\"/name\n        assert table[\"inputs\"].get(str(path.relative_to(ROOT)))==file_pin(path)\n",
+      "count": 1
+    },
+    {
+      "old": "        assert len(retained) == len(table[\"supports\"]) and retained <= proposed",
+      "new": "        assert len(retained) == len(table[\"supports\"]) and retained <= proposed\n        assert report[\"statistics\"][\"probes\"] == len(proposed)\n        assert report[\"statistics\"][\"committed_originals\"] == len(retained)",
+      "count": 1
+    },
+    {
+      "old": "def current_pins():\n",
+      "new": "def current_pins():\n    stream_inputs=private_stream_inputs()\n",
+      "count": 1
+    },
+    {
+      "old": "\"frozen_candidate_tools\": TOOL_PINS, \"continuation_driver\": meta(Path(__file__).read_bytes()),",
+      "new": "\"frozen_candidate_tools\": TOOL_PINS, \"continuation_driver\": meta(Path(__file__).read_bytes()),\n        \"private_snapshot_stream\":stream_inputs,",
+      "count": 1
+    },
+    {
+      "old": "\"reconstruction_phase_timeout\": 900,",
+      "new": "\"reconstruction_phase_timeout\": 900,\n        \"fresh_stream_equivalence_timeout\":900,\"stream_scan_limit_seconds\":60,\"rss_limit_mib\":240,",
+      "count": 1
+    },
+    {
+      "old": "        assert result == 0, (\"Authenticated preparation failed\", result)\n    return current_pins()",
+      "new": "        assert result == 0, (\"Authenticated preparation failed\", result)\n    private_stream_inputs(install=True)\n    return current_pins()",
+      "count": 1
+    },
+    {
+      "old": "for name in (\"authority.json\", \"seed_receipt.json\", \"run_status.json\", \"reconstruction.json\"):",
+      "new": "for name in (\"authority.json\", \"seed_receipt.json\", \"run_status.json\", \"reconstruction.json\", \"stream_preflight.json\"):",
+      "count": 1
+    },
+    {
+      "old": "    tail_pin = None\n",
+      "new": "    tail_pin = None\n    tail = b\"\"\n",
+      "count": 1
+    },
+    {
+      "old": "        \"bounded_tail_log_pin\": tail_pin,",
+      "new": "        \"bounded_tail_log_pin\": tail_pin,\n        \"bounded_tail_log_utf8\":tail.decode(\"utf-8\",errors=\"replace\"),",
+      "count": 1
+    },
+    {
+      "old": "\"seeded_original_union_requires_unchanged_worker_reconstruction\": True,",
+      "new": "\"seeded_original_union_requires_fresh_private_worker_reconstruction\": True,",
+      "count": 1
+    },
+    {
+      "old": "str(OLD / \"candidate/worker.py\")",
+      "new": "str(OLD / \"candidate/worker_snapshot_v4.py\")",
+      "count": 1
+    },
+    {
+      "old": "str(OLD / \"run_bounded.py\"),",
+      "new": "str(HERE / \"run_bounded_stream.py\"),\n            \"--private-manifest-sha256\",STREAM_MANIFEST_PIN[\"sha256\"],\n            \"--stream-report\",str(run_dir/\"stream_preflight.json\"),",
+      "count": 1
+    },
+    {
+      "old": "(\"Frozen reconstruction worker failed\", code)",
+      "new": "(\"Private snapshot reconstruction worker failed\", code)",
+      "count": 1
+    },
+    {
+      "old": "            emit(\"SHARED91_CONTINUATION_COMMAND\", {\n                \"profile\": a.profile, \"phase\": \"six_bounded_quiet_rounds\",",
+      "new": "            stream_gate=[\n                sys.executable,\"-B\",\"-u\",str(HERE/\"stream_preflight.py\"),\n                \"--output\",str(output),\"--report\",str(run_dir/\"stream_preflight.json\"),\n                \"--manifest-sha256\",STREAM_MANIFEST_PIN[\"sha256\"]]\n            emit(\"SHARED91_CONTINUATION_COMMAND\",{\n                \"profile\":a.profile,\"phase\":\"fresh_stream_equivalence\",\"command\":stream_gate,\n                \"candidate_only\":True,\"complete_source\":False})\n            with managed_process(stream_gate,cwd=ROOT,env=env,stdout=stream,\n                                 stderr=subprocess.STDOUT) as proc:\n                code=wait_managed(proc,min(deadline,time.monotonic()+900),\n                                  run_dir,a.profile,\"fresh_stream_equivalence\")\n            stream.flush()\n            assert code==0,(\"Fresh main24 byte/count/RSS/runtime regression failed\",code)\n            memory=read_json((run_dir/\"stream_preflight.json\").read_bytes())\n            assert memory[\"format\"]==\"MAIN24-SNAPSHOT-STREAM-EQUIVALENCE-V1\"\n            assert memory[\"candidate_only\"] is True and memory[\"complete_source\"] is False\n            assert memory[\"all_bytes_compared\"] is True and memory[\"runtime_restored\"] is True\n            assert memory[\"covered\"]==status[\"reconstructed_candidate_coverage\"]\n            assert memory[\"excluded_flags\"]==[1,4] and memory[\"rss_limit_mib\"]==240\n            assert memory[\"reference_copy\"]==memory[\"streamed\"]==memory[\"private_worker_snapshot\"]\n            assert memory[\"reference_copy\"][\"bytes\"]==28640980\n            assert 0<=memory[\"stream_scan_seconds\"]<=memory[\"stream_scan_limit_seconds\"]==60\n            assert (output/\"positive.jsonl\").read_bytes()==seed\n            assert (output/\"attempts.jsonl\").read_bytes()==attempt_seed\n            assert encoded(current_pins())==authority_raw\n            status[\"fresh_stream_equivalence_checked\"]=True\n            status[\"stream_regression_pin\"]=meta((run_dir/\"stream_preflight.json\").read_bytes())\n            emit(\"SHARED91_CONTINUATION_COMMAND\", {\n                \"profile\": a.profile, \"phase\": \"six_bounded_quiet_rounds\",",
+      "count": 1
+    },
+    {
+      "old": "(\"Frozen bounded supervisor failed\", code)",
+      "new": "(\"Private bounded supervisor failed\", code)",
+      "count": 1
+    },
+    {
+      "old": "SHARED91-CONTINUATION004-",
+      "new": "SHARED91-CONTINUATION004-STREAM001-",
+      "count": 6
+    }
+  ],
+  "note": "No frozen source/donor file edited. This new copy adds separately pinned private snapshot files, fresh operational equivalence before one supervisor invocation, exact original probe-count verification and bounded final log-tail content."
+}

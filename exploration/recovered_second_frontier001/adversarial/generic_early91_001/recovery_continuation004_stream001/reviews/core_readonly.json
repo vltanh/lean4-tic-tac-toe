@@ -1,0 +1,74 @@
+{
+  "format": "MAIN24-STREAMING-CORE-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Private snapshot worker/helper, exact delta manifest, fresh byte-equivalence preflight and internal supervisor. Outer wrapper, seed/lease integration and launch remain separate.",
+  "inputs": {
+    "manifest.json": {
+      "blob": "966d9a1dd1fcb3db9ea60ec7619568a4efd014f1",
+      "bytes": 9099,
+      "sha256": "992da2aa1fa6d04e53a6643bb117fe93063742c604e6ae0b6fe08a5430b2c558"
+    },
+    "worker.py": {
+      "blob": "f458a068b574ccd516dea6f614b9f3af20d175e1",
+      "bytes": 17097,
+      "sha256": "d7f507fba4d2c95c471694e1a8a9137a2fb82d21c6239878f6b3e8e9a158b065"
+    },
+    "preflight.py": {
+      "blob": "7e199f6dd371fcb9f6fc53ef2f295d837e7dadda",
+      "bytes": 11768,
+      "sha256": "d96af0a88ac4777c9b2cbd21a1d7c12d4d0eea01ad5c1144a418f721cfe71ba9"
+    },
+    "supervisor.py": {
+      "blob": "92a2a7c1da0eaf8ba6162c01b765b2465946f731",
+      "bytes": 11069,
+      "sha256": "40213012fbd1a3585af9fec59ae4b634efca327ad978801e10e97f1d8dc54554"
+    }
+  },
+  "unchanged_helper": {
+    "blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+    "bytes": 2918,
+    "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+  },
+  "historical_preflight": {
+    "path": "exploration/recovery_checkpoint/progress044/main24_remote_preflight.json",
+    "bytes": 7143,
+    "sha256": "e727ee9b373ad6d45f9e9cb324e35e56c0906616d076648dde250cdf5cf36914",
+    "git_blob": "fa9df7225e114658bd51ee027bef46caa2bd1faf"
+  },
+  "mechanical_delta": {
+    "worker_exact_eight_replacements": true,
+    "worker_before": {
+      "bytes": 16947,
+      "sha256": "a44212bc38c90dad55931859064dc26120a214b5b849489417cb4f4c3535ad47"
+    },
+    "supervisor_exact_five_replacements": true,
+    "supervisor_before": {
+      "git_blob": "791ff41c23669b8df8196bfb93aed38c0466c29d",
+      "bytes": 8259,
+      "sha256": "50a741ba3d86b40d48c5566a6d6ce0c0bcb878774aac963e2963a7e65f9071bd"
+    },
+    "historical_inputs": 34,
+    "unchanged_candidate_generated_pins": 7,
+    "excluded_flags": [
+      1,
+      4
+    ]
+  },
+  "checks": [
+    "All four supplied immutable blobs read back exactly. Reversing the eight documented worker substitutions reproduces the exact16947-byte frozen worker hash. Reversing the five supervisor substitutions reproduces the immutable059 recovery_candidate001/run_bounded.py bytes exactly.",
+    "The unchanged stream helper uses bounded64KiB LE32 buffers, validates each token against current next_token, counts actual nonzero values/gaps, enforces excluded_flags=(1,4) and compares the final count with reconstructed initial plus unchanged checked-commit gains.",
+    "Gain increments occur inside the existing signal-protected durable append/nonce-commit section. Native geometry, original-only reconstruction, actual public witness admission, persistence order, reply scheduling and resource ceilings are unchanged.",
+    "Main24 exclusions are explicit:123 actual X wins and18984 delegated carrier roots must retain zero tokens; required positions remain7141138 of7160245. Neither exclusion is reinterpreted as a defended source position.",
+    "Fresh operational preflight authenticates all34 historical pins and unchanged generated helpers before imports, checks module paths, locks the exact zero-query private-worker output and binds its manifest/table/flags/lease/report.",
+    "The operational gate rebuilds the retained original rows from empty coverage, checks exact probe count and token order, then compares every byte of native copy, bounded stream and actual private-worker snapshot. Count/gap/classification equality and live240MiB checks remain mandatory; streamed scan must finish within60 seconds.",
+    "Large old copy and streaming phases do not coexist: reference memoryview is released, array deleted and collection performed before streaming. The unchanged helper is checked while each bounded chunk is live. No ceiling is raised and no expensive reference allocation is hidden from its live RSS check.",
+    "Supervisor validates the exact fresh stream receipt before its first round, verifies private worker/helper copies, and keeps historical/core receipt hashes fixed across its bounded rounds. Discovery remains candidate-only and cold source proof remains separate."
+  ],
+  "integration_note": "The fresh operational receipt pins the initial output/latest.json. One multi-round supervisor run validates it once at entry and does not rehash that mutable pointer after each worker round. A later separate supervisor invocation needs an immutable initial reference or a fresh operational preflight; the future outer wrapper must account for this.",
+  "limitations": [
+    "No Python/native execution, actual certificate replay or measured performance in this audit.",
+    "Outer seed authority, managed-child cleanup and workflow/export integration are not part of this core audit.",
+    "Historical preflight metadata is authenticated as historical, never relabelled a fresh source gate."
+  ]
+}

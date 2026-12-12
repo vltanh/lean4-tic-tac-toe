@@ -1,0 +1,113 @@
+{
+  "format": "MIDPOINT-FULL-ASSEMBLY-LAUNCH-BINDING-READONLY-V1",
+  "status": "PASS",
+  "scope": "Final exact data, code/config, CLI and launch-binding review. Includes independent V8 structural/domain checks only; no Python/native or source-certificate replay.",
+  "prior_assembler_review": {
+    "blob": "4911cac096558385bb071261c9df900608cdd54d",
+    "bytes": 6571,
+    "sha256": "a2406953edba95eb19bb8c9890962dae390cd5fbf1e22a305f84e3fc9f6b6d1f"
+  },
+  "inputs": {
+    "blob": "03f97db377d989136e43cea53b66f680a51f9f7c",
+    "bytes": 6555,
+    "sha256": "c062cd34d9b80d478208582974cd31dd861d7dad67066445474b1cafdea4a9cc"
+  },
+  "workflow": {
+    "blob": "d0bace060aa97663c64dff0e9264fd7f058ceb3d",
+    "bytes": 4798,
+    "sha256": "dbe6518dc2ca6cb1652244134439e54744c9668127afadbc1cc81f1606f0cc85"
+  },
+  "readme": {
+    "blob": "cccfadea043d5df1689ef656eb65c5632ab8788e",
+    "bytes": 2436,
+    "sha256": "5b1e9daf94c2a33c0d05108e581e4050722cda61698c8909475173857a9034b8"
+  },
+  "assembler": {
+    "blob": "89e40691ac91e3b8874428959eeb512ad4ae423c",
+    "bytes": 17090,
+    "sha256": "79c74dd61d2338c4a6253ee84115377ada57842256ad8c8a8067167499bb3d44"
+  },
+  "exact_data": {
+    "forcing": {
+      "blob": "6e5c4f97d31372b589dcb0b36f78d3d22fdd4b7b",
+      "bytes": 291689,
+      "sha256": "c3965f59760260b9697240df363b2869f0d7f60625ef59435632c9bec98c9ade"
+    },
+    "table": {
+      "blob": "dee5f36745173d1f7b37008b400ea3afcb59b5e7",
+      "bytes": 557491,
+      "sha256": "21af09d33eb1dc8b3ddce3b4cb93e6a4374d298413a904ceaa52110ce5625df8"
+    },
+    "coverage": {
+      "blob": "69776b16fe7813f7fcd3cd4aaff56a2497a89d15",
+      "bytes": 987620,
+      "sha256": "741a28c7d6821f0a0ca295890c9f4243ff1d84b22687b0c576f2b750ee755374"
+    },
+    "classification": {
+      "blob": "d6d4c41b5d447a43a09ea57befa7d069719a3bdb",
+      "bytes": 246905,
+      "sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351"
+    },
+    "quiet_tail": {
+      "blob": "5598e4b54989e18be1d6239dbcc5ad9cd2a0f3c2",
+      "bytes": 2031,
+      "sha256": "7f3feaa52ee6ace3e3c7782313a93237ec22dfcc1f2df25c37dc32c17f45c4b2"
+    },
+    "quiet_tasks": {
+      "blob": "4d4c26c42c1186aac9e2e6d4a7b25ba60e6894ff",
+      "bytes": 1504,
+      "sha256": "0b551c34db9e13d081d231a2a0d9854854400cfa7106d6d81198bf9ad0a167a3"
+    },
+    "quiet": {
+      "blob": "6a7b61c225b3f08b9f063fc76fa61574302662bb",
+      "bytes": 14066,
+      "sha256": "a05d322bbcac8b6217f5b06a42cc863b3d4eac0572888275cadce83ba8144342"
+    }
+  },
+  "independent_structure": {
+    "all_selector_states_checked": 246905,
+    "direct_before": 246851,
+    "retained_tokens": 7890,
+    "all_direct_replies_legal": true,
+    "direct_forced_replies": 12,
+    "exact_quiet_zeros": [
+      218,
+      335,
+      3689,
+      11219,
+      24599,
+      47885,
+      62236,
+      81927,
+      154757,
+      199084
+    ],
+    "forcing_zeros": 44,
+    "finite_roots": 46,
+    "finite_H8_children": 5106,
+    "finite_forced_H8_children": 0,
+    "all_finite_actual_reply_domains_checked": true,
+    "direct_quiet": 8,
+    "final_direct": 246859,
+    "rows_before_normalization": 7898,
+    "native_or_certificate_replay": false
+  },
+  "checks": [
+    "All seven candidate role bytes were obtained and authenticated. The four reconstruction files were read directly at immutable checkpoint063. The forcing catalog equals the successful cold56 catalog, and the exact quiet catalog/task blobs match the new input authority.",
+    "The complete 23-file proof map equals the six frozen private proof files plus all 17 independently pinned public dependencies. The assembler hash and authority SHA agree with the workflow's bootstrap literals.",
+    "All 246,905 selector entries were decoded independently as little-endian uint32. The 246,851 nonzero entries use exactly all 7,890 row IDs, every selected actual reply is legal, and all 12 selected forcing replies are the unique required holes.",
+    "The classification bytes equal the earlier independently generated 109-line colex census. The exact remaining zero-token partition is ten quiet roots and 44 forcing roots; the quiet task indices and boards agree exactly.",
+    "The eight new quiet direct entries and two quiet finite books are structurally legal. Combining them with the 44 forcing books gives exactly 246,859 direct positions, 46 finite roots, 5,106 legal H8 child bindings and 7,898 rows before normalization. Every finite child is quiet, has a legal reply and a flat certificate shape; no local-game validity is inferred by this check.",
+    "The workflow checks a fresh run-specific output before assembly. It calls the unchanged finalizer with the exact table/coverage/late paths, then asserts no completed receipt exists. The unchanged full verifier --root CLI writes verified.json only after its complete cold replay succeeds.",
+    "The post-gate assembler export requires the default completed source contract, exact 26 proof pins, full native matching status, actual finite counts, two pure DRAW plays and normalized provenance. Historical selector values and completed subset receipts confer no certificate validity.",
+    "Pinned checkout/setup/artifact Actions, contents:read, explicit code/config-only triggers, a non-cancelling concurrency group and finite TERM/KILL step bounds are present. The 60-minute job remains the overall cap; the full verifier has a 2,700-second limit.",
+    "A failed or interrupted export is retried only after bootstrap authentication succeeded and a completed receipt exists. The assembler revalidates the full receipt and current pins; its completion marker is written after the complete log envelope. Raw inputs/reports and failed-gate artifacts are always eligible for upload.",
+    "README and release schema consistently limit any successful result to the fixed midpoint source. No first-move, complete opening, empty-board or new Lean instance claim is made."
+  ],
+  "limitations": [
+    "This review authenticates candidate bytes and exact domain coverage, not their mathematical certificate validity. The mandatory independent full source replay remains the completion boundary.",
+    "The quiet subset's successful replay is reported by its owner, while this review directly checks only its exact candidate/task bytes. The launch intentionally does not adopt that subset receipt.",
+    "No repository refs, index, proof files or input candidates were modified."
+  ],
+  "conclusion": "No blocker found. The frozen authority/workflow is correctly bound to the reviewed assembler and the exact complete candidate partition; it can launch the fresh full-source gate."
+}

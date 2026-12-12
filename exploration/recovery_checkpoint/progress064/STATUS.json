@@ -1,0 +1,39 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT064-V1",
+  "parent": "ece7afc876e72c7bcba5452d1b794bf638fdd360",
+  "public_pr_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_PR_successful_checks": 121,
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "midpoint": {
+    "raw_positions": 246905,
+    "forcing56_cold": "PASS",
+    "forcing56_run": 48977368643,
+    "quiet10_cold": "PASS",
+    "quiet10_run": 48977368616,
+    "candidate_direct_positions": 246859,
+    "candidate_finite_positions": 46,
+    "candidate_finite_H8_bindings": 5106,
+    "candidate_originals": 7898,
+    "unknown_candidates": 0,
+    "full_source_replay": "pending",
+    "complete_source": false
+  },
+  "main24": {
+    "new_seed_originals": 16005,
+    "attempt_hints": 19044,
+    "prior_best_candidate_coverage": 7063659,
+    "new_union_coverage": "unknown until fresh reconstruction",
+    "fresh_stream_regression_required": true
+  },
+  "main60_retry005": {
+    "run": 48977368639,
+    "initial_baselines_and_new_seed_rebuild": "PASS in both profiles",
+    "bounded_search": "in progress"
+  },
+  "new_workflows": [
+    ".github/workflows/midpoint_full_source001.yml",
+    ".github/workflows/shared91_main24_continue004_stream001.yml"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "format": "MAIN24-CONTINUATION004-STREAM001-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "execution_status": "not launched",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_continuation004_stream001",
+  "seed_checkpoint": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "config_checkpoint": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "memory_diagnostic_checkpoint": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "files": {
+    "continuation.py": {
+      "bytes": 43705,
+      "sha256": "5ac12272c6d4e9f211ac88ab5989abb4784d91689937eb8143c535401609dde1",
+      "git_blob": "e2323dc43dd1c64ee22c053b66421b2e35b0ff23"
+    },
+    "stream_manifest.json": {
+      "git_blob": "966d9a1dd1fcb3db9ea60ec7619568a4efd014f1",
+      "bytes": 9099,
+      "sha256": "992da2aa1fa6d04e53a6643bb117fe93063742c604e6ae0b6fe08a5430b2c558"
+    },
+    "worker_snapshot_v4.py": {
+      "git_blob": "f458a068b574ccd516dea6f614b9f3af20d175e1",
+      "bytes": 17097,
+      "sha256": "d7f507fba4d2c95c471694e1a8a9137a2fb82d21c6239878f6b3e8e9a158b065"
+    },
+    "snapshot_stream001.py": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    "stream_preflight.py": {
+      "git_blob": "7e199f6dd371fcb9f6fc53ef2f295d837e7dadda",
+      "bytes": 11768,
+      "sha256": "d96af0a88ac4777c9b2cbd21a1d7c12d4d0eea01ad5c1144a418f721cfe71ba9"
+    },
+    "run_bounded_stream.py": {
+      "git_blob": "92a2a7c1da0eaf8ba6162c01b765b2465946f731",
+      "bytes": 11069,
+      "sha256": "40213012fbd1a3585af9fec59ae4b634efca327ad978801e10e97f1d8dc54554"
+    },
+    "README.md": {
+      "git_blob": "9943b2074fd85b44fb079ef976a60dacebbb4041",
+      "bytes": 4245,
+      "sha256": "039560a3b753f43b209d3153cdc53c5c61e97df684cb005f8352ade08acdda7a"
+    },
+    "integration_delta.json": {
+      "git_blob": "74d0bda579d9007a3d259930e888ec6d9b17313b",
+      "bytes": 8743,
+      "sha256": "643835439457101539e15c8cee5ffa6399c26c2d92e4ac58fbf69abdf6501760"
+    }
+  },
+  "workflow": {
+    "path": ".github/workflows/shared91_main24_continue004_stream001.yml",
+    "git_blob": "18e819dda6afccf552aa6f2c19feeb7f6d21db44",
+    "bytes": 6245,
+    "sha256": "82d493240d56b48ec43a66f7a86c6f80f4c47e69b5c19e4d658a11a5584b79af"
+  },
+  "source_and_native_bytes_unchanged": true,
+  "historical_34_input_preflight_unchanged": true,
+  "fresh_frame_full_byte_RSS_runtime_check_before_search": true,
+  "union_coverage_unknown_before_reconstruction": true,
+  "positive_seed_records": 16005,
+  "attempt_seed_records": 19044,
+  "excluded_flags": [
+    1,
+    4
+  ],
+  "profiles": {
+    "reply90_axis2": {
+      "seed": 90401,
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "preferred": [
+        90,
+        41,
+        43,
+        83,
+        81,
+        92,
+        94,
+        119,
+        120
+      ]
+    },
+    "reply92_axis1": {
+      "seed": 92401,
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "preferred": [
+        92,
+        94,
+        90,
+        41,
+        43,
+        81,
+        83,
+        119,
+        120
+      ]
+    }
+  },
+  "bounds": {
+    "job_minutes": 120,
+    "wrapper_seconds": 6100,
+    "rounds": 6,
+    "search_seconds": 170,
+    "reconstruction_seconds": 600,
+    "stream_regression_outer_seconds": 900,
+    "stream_scan_seconds": 60,
+    "rss_mib": 240
+  },
+  "old_worker_and_preparer_not_edited": true,
+  "no_native_execution_by_preparer": true
+}

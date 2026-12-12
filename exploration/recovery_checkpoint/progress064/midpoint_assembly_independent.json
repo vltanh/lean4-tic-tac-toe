@@ -1,0 +1,36 @@
+{
+  "format": "MIDPOINT-ASSEMBLY-INDEPENDENT-STRUCTURAL-EXPECTATION-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_empty_board_solved": false,
+  "positions": 246905,
+  "direct": 246859,
+  "finite": 46,
+  "finite_H8_bindings": 5106,
+  "retained_originals": 7898,
+  "expected_normalized_files": {
+    "source.json": {
+      "bytes": 557371,
+      "sha256": "2e65819dd3348a6388d53a3ccbbf08dc0b106af1ac1af36344d58adbbdf25291",
+      "git_blob": "2cef530b0ea97b817ced3492f668b3d6535047d6"
+    },
+    "source.coverage": {
+      "bytes": 987620,
+      "sha256": "772d44243fae782eb89ea091f4c9465c922ed210ed2c2b875188bef92bc9dbe8",
+      "git_blob": "b78042493cb02839a14347cf15f3c71f3b130c38"
+    },
+    "late.json": {
+      "bytes": 303641,
+      "sha256": "a02c3ce0d18c842f510948b77438b893f46181e44eadc0ed3937f57704c46f7f",
+      "git_blob": "1f819783913e54178f56e0b684dbd8126bd71c86"
+    }
+  },
+  "checks": [
+    "Independently merged the exact zero-token complement.",
+    "Bound every direct reply to its actual H7 board.",
+    "Bound all46 finite roots and5106 legal H8 child replies.",
+    "Independently canonicalized and deduplicated originals and remapped selectors."
+  ],
+  "certificate_matching_or_local_games_replayed": false,
+  "fresh_full_source_gate_required": true
+}
