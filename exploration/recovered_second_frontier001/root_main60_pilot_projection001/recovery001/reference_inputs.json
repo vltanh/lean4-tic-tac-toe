@@ -1,0 +1,50 @@
+{
+  "format": "MAIN60-PILOT-PROJECTION-RECOVERY-INPUTS-V1",
+  "basis": "e918598d8c4b35ef1049cf05f257120f97d1ab13",
+  "authority": {
+    "path": "exploration/recovered_second_frontier001/root_main60_pilot_projection001/authority.json",
+    "bytes": 3696,
+    "sha256": "98e9e3e143603e5d5cd68ddfcfd63a529fa06e353c0ca96e39203cd4e605cca9",
+    "git_blob": "d46754ecc8d4962a6ba12bbcf89b4a552ed2d5af"
+  },
+  "screen": {
+    "path": "exploration/recovered_second_frontier001/root_main60_pilot_projection001/screen.json",
+    "bytes": 144972,
+    "sha256": "54273c2e324eaf38a35e077354c471cdb4ad0ebbc345a53c7cf4319d08d02046",
+    "git_blob": "e4bcd59a1e082b6c8ac745d28266df701d6aa913"
+  },
+  "quiet": {
+    "path": "exploration/recovery_checkpoint/progress107/finite_subset_screen.json",
+    "bytes": 105659,
+    "sha256": "f92ef11a94e81faece6d36772c2962b9962905eb85f19a9c3a98a4fffcdadd29",
+    "git_blob": "7d92a0e8bf3acc6377b0d93402df60459681df3b"
+  },
+  "helpers": {
+    "codec": {
+      "path": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/codec_bounded.js",
+      "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "bytes": 5736,
+      "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+    },
+    "git": {
+      "path": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/git_hash_bounded.js",
+      "git_blob": "db50f9737cdec1c8c6c9bc5acba9cddb031efd98",
+      "bytes": 2574,
+      "sha256": "554873517a249998a9c431a9e1b8c05e0c1ceb55a57823e7accb71dd5eb7b30e"
+    },
+    "transport": {
+      "path": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/recovery001/parser_helpers.js",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f",
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a"
+    },
+    "json_primitives": {
+      "path": "exploration/recovered_second_frontier001/components/main33_to_main60_001/recovery001/sha1_primitives.js",
+      "bytes": 38732,
+      "sha256": "a6b15d52c461d72677c1e1c6b369f422a240ace002e3ef3987133e47258cc349",
+      "git_blob": "22e94471105ca56b80a348738fbc37aae977bfaa"
+    }
+  },
+  "invocation": "eval(check.js)(log,authority,screen,quiet,eval(codec),eval(transport),eval(git),eval(json_primitives).primitives.parseUnique)",
+  "no_source_certificate_replay": true
+}

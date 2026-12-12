@@ -1,0 +1,52 @@
+{
+  "format": "MAIN60-FOUR-QUIET-MASK-PROPOSAL-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "replacements": {
+    "boundary.py": [
+      [
+        "assert spec[\"positive_records\"]==45685 and spec[\"positive_bytes\"]==18242818",
+        "assert spec[\"positive_records\"]==35137 and spec[\"positive_bytes\"]==11242455\n    assert spec[\"positive_sha256\"]==\"2153c6ab1b12484a9be400519d50066cdf0c636a28a839e22e45f99364e088f5\""
+      ],
+      [
+        "assert len(spec[\"positive_pieces\"])==len(set(spec[\"positive_pieces\"]))==15",
+        "assert len(spec[\"positive_pieces\"])==len(set(spec[\"positive_pieces\"]))==13"
+      ],
+      [
+        "        assert len(seen)==records and masks and all(type(m) is int and 0<=m<1<<25 for m in masks)\n        return sorted(masks),{\"records\":records,\"distinct_rows\":len(seen),\"bytes\":size,\n               \"ordered_journal_sha256\":h.hexdigest(),\"pieces\":pieces,\"masks\":len(masks)},smoke",
+        "        assert h.hexdigest()==spec[\"positive_sha256\"]\n        assert len(seen)==records and masks and all(type(m) is int and 0<=m<1<<25 for m in masks)\n        source_masks=len(masks)\n        def transpose(mask):\n            return sum(1<<(5*c+r) for r in range(5) for c in range(5) if mask&(1<<(5*r+c)))\n        masks.update(transpose(mask) for mask in tuple(masks))\n        assert all(transpose(transpose(mask))==mask for mask in masks)\n        return sorted(masks),{\"records\":records,\"distinct_rows\":len(seen),\"bytes\":size,\n               \"ordered_journal_sha256\":h.hexdigest(),\"pieces\":pieces,\"source_masks\":source_masks,\n               \"masks\":len(masks),\"transpose_hints_added\":len(masks)-source_masks,\n               \"transpose_hints_only\":True},smoke"
+      ]
+    ],
+    "prepare.py": [
+      [
+        "\"source_records\":origin[\"records\"],\"source_mask_count\":len(masks),",
+        "\"source_records\":origin[\"records\"],\"source_mask_count\":origin[\"source_masks\"],\n            \"proposal_mask_count\":len(masks),\"transpose_hints_added\":origin[\"transpose_hints_added\"],"
+      ]
+    ]
+  },
+  "reason": "Use thirteen directly durable pre-XY journals plus planar-transpose mask hints; no archived journal restoration, certificate adoption, or coverage reconstruction.",
+  "original": {
+    "boundary.py": {
+      "git_blob": "4d9a0c0a74815d2949cf1a2101f2fb2640864dc1",
+      "bytes": 8198,
+      "sha256": "12485bf7929fd7bcc327739a4c8f0a4cac579a5df0ef9891a50e3bf2b465762c"
+    },
+    "prepare.py": {
+      "git_blob": "b7a5cf3798740af8b4b844db588a1e5e468d0d6f",
+      "bytes": 2863,
+      "sha256": "3bc35cdca0094b6388fe95a7f8490d814658d909da89af201e536497c587c779"
+    }
+  },
+  "final": {
+    "boundary.py": {
+      "git_blob": "bdce32c1125126e69a868829bb7db795c3aac292",
+      "bytes": 8778,
+      "sha256": "d8ab8c7bca425428482b2099e9fcd19d1fe1d204ab6eceb5d8d7106636871ebe"
+    },
+    "prepare.py": {
+      "git_blob": "1373d477a56fed23d9ee3140f0dd24f752e72494",
+      "bytes": 2977,
+      "sha256": "60870db723add44129d82b07a8a10c311afff94435f842b82aacba9ffc286aa8"
+    }
+  }
+}
