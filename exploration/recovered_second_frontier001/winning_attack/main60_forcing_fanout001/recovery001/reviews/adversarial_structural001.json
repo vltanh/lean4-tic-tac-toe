@@ -1,0 +1,76 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-RECOVERY-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Static mathematical/domain/retention/digest review of the exact recovery checker and common helper. This audit does not execute native or public certificate checks and does not accept any new batch output.",
+  "inputs": {
+    "checker": {
+      "git_blob": "4d5561a4c165227a9722e7c6b90773712a0c5191",
+      "bytes": 39378,
+      "sha256": "98a8340b985a8b5abf5bc717505b52966d85faf3f4f9cf492beccd1469841742"
+    },
+    "common": {
+      "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+      "bytes": 3598,
+      "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+    },
+    "delta": {
+      "git_blob": "89842fcd3cd9304fdd1b77204cb1a2fd01b3eef5",
+      "bytes": 20481,
+      "sha256": "8ffe5843031a7d71e88c4c9eb05e8b7748c498921ab55bb000f10faeb3ed3842"
+    },
+    "authority": {
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969",
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef"
+    },
+    "pilot_checker_donor": {
+      "git_blob": "70e7f44b22237b4e5c4c6f029765b3e24a2ad435",
+      "bytes": 34327,
+      "sha256": "661351ddbd1d5250070739dfb55661b81c4d47069c75082e41696279004f9ac2"
+    },
+    "pilot_common_donor": {
+      "git_blob": "18017a7167d5ade8b9031a9671f4f5079c13d128",
+      "bytes": 3399,
+      "sha256": "a07ceb04c9e1167528e8f88efc7172400eb51b2f7a7ab933fe030d8590971220"
+    },
+    "prior_independent_geometry": {
+      "geometry": {
+        "git_blob": "bdd2759a8e8b2e92294b40b996e43e64edbc0874",
+        "bytes": 6641,
+        "sha256": "06fd798ec9945ed63439f755cce2975759d5dec1ba81488707de1bc01225b148"
+      },
+      "result": {
+        "git_blob": "70c3d9c73586c3f4c11e33f15dbb5eea6592dec8",
+        "bytes": 1657,
+        "sha256": "737d868fc41b22786ca31b68fbe416069f857a1142a4a2a0a4a7ecbc9f643aa0"
+      }
+    }
+  },
+  "findings": [
+    "Mechanically reproduced all 45 checker replacements (59 substitutions) and both common-helper replacements from their exact immutable pilot donors; final bytes match.",
+    "The exact 2,963-parent complement is independently checked against all 3,121 current four zeros, the 31 legacy and 127 pilot exclusions, and 24 disjoint contiguous slices. The final slice has 19 roots.",
+    "The checker independently regenerates the 109 lines, colex boards, all forced-parent and tactical censuses, current flags, selected H8 bindings and exact obligation-byte hash. Every selected H8 binding must be quiet; H9/post-state maps must be empty.",
+    "Run/head/attempt and all 24 observed job IDs are bound; the selected completed job is checked separately. A source-job failure does not convert a missing cold receipt into success.",
+    "The 219/228/229/238/87 input closures are rebuilt through exact map unions, current reference hashes, runtime-copy provenance and canonical lease bytes. Saved selectors remain diagnostic/reproducible outputs only.",
+    "Every canonical journal record is chained to the exact lease and group, binds all actual-board aliases, checks legal O exchange and shadow origin geometry, and installs once. The final policy tree must equal the journal-derived tree exactly.",
+    "Existing 45 policies remain byte-bound and shape-complete. The pilot receipt and its exact target domain are excluded without expanding their source scope.",
+    "The optional cold receipt must match exactly the structurally complete subset, the independent traversal's callback/terminal/depth counts, and its ordered actual-board terminal digest. Partial parent policies cannot enter that subset.",
+    "Without a cold receipt, all cold metadata must be false/empty and the returned status is STRUCTURAL_ONLY_NO_COLD_RECEIPT. Coherent candidate output is preserved without certificate-validity promotion.",
+    "The single extra actual-terminal check allowed after BudgetStop can account only for a pre-persistence interruption; accepted policies still come solely from complete chained journal records.",
+    "BOM/timestamp normalization changes transport text only. The JSON helper retains duplicate-key, nesting/size, finite-number and exact member hash checks."
+  ],
+  "evidence": {
+    "mechanical_reproduction": true,
+    "exact_partition_check": true,
+    "prior_all_328893_H8_geometry_reused": true,
+    "actual_large_batch_decode_performed": false,
+    "native_or_certificate_replay": false,
+    "parser_envelope_review": "Separate decoder scope; only the shared common helper is included here.",
+    "new_mutation_suite_performed": false
+  },
+  "limitations": [
+    "Receipt-bound fixture records are checked structurally, not played again by this V8 consumer.",
+    "This audit establishes no whole main60 or opening completion."
+  ]
+}

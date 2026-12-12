@@ -1,0 +1,253 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-GROUP-RECOVERY-V1",
+  "source_run": 49033182951,
+  "source_head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+  "batches": [
+    0,
+    1
+  ],
+  "candidate_only": true,
+  "complete_source": false,
+  "native_or_certificate_replay_performed": false,
+  "selected_parents": 256,
+  "cold_complete_parents": 247,
+  "partial_parents": 9,
+  "remaining_H8_bindings": 10,
+  "distinct_remaining_H8_boards": 6,
+  "cold_terminal_occurrences": 27417,
+  "all_residual_groups": [
+    {
+      "group_key": "0,1,10,15,17,18,20,120|4,5,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        10,
+        15,
+        17,
+        18,
+        20,
+        120
+      ],
+      "before_o7": [
+        4,
+        5,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 0,
+          "index": 2817,
+          "arrival": 18
+        },
+        {
+          "batch": 0,
+          "index": 2908,
+          "arrival": 17
+        }
+      ]
+    },
+    {
+      "group_key": "0,1,5,10,11,20,50,120|4,15,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        5,
+        10,
+        11,
+        20,
+        50,
+        120
+      ],
+      "before_o7": [
+        4,
+        15,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 0,
+          "index": 2459,
+          "arrival": 50
+        }
+      ]
+    },
+    {
+      "group_key": "0,1,5,15,18,20,118,120|4,10,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        18,
+        20,
+        118,
+        120
+      ],
+      "before_o7": [
+        4,
+        10,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 0,
+          "index": 2903,
+          "arrival": 118
+        }
+      ]
+    },
+    {
+      "group_key": "0,1,5,7,12,18,24,120|4,6,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        5,
+        7,
+        12,
+        18,
+        24,
+        120
+      ],
+      "before_o7": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 0,
+          "index": 6478,
+          "arrival": 7
+        },
+        {
+          "batch": 0,
+          "index": 6480,
+          "arrival": 5
+        }
+      ]
+    },
+    {
+      "group_key": "0,1,11,12,18,21,24,120|4,6,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        11,
+        12,
+        18,
+        21,
+        24,
+        120
+      ],
+      "before_o7": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 1,
+          "index": 6484,
+          "arrival": 21
+        },
+        {
+          "batch": 1,
+          "index": 6915,
+          "arrival": 11
+        }
+      ]
+    },
+    {
+      "group_key": "0,1,12,16,18,21,24,120|4,6,31,33,60,62,91",
+      "x8": [
+        0,
+        1,
+        12,
+        16,
+        18,
+        21,
+        24,
+        120
+      ],
+      "before_o7": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "bindings": [
+        {
+          "batch": 1,
+          "index": 6527,
+          "arrival": 21
+        },
+        {
+          "batch": 1,
+          "index": 6915,
+          "arrival": 16
+        }
+      ]
+    }
+  ],
+  "batch_results": [
+    {
+      "batch": 0,
+      "job": 150821770573,
+      "selected": 128,
+      "cold_roots": 122,
+      "partial_roots": 6,
+      "unknown_bindings": 6,
+      "terminal_digest": "22efde9c8fd91329ded121e772fa9b229c23c4c141742f9cc5dd8817dffee60b",
+      "result": {
+        "git_blob": "aaef3432420da1b1685d9ab613c3ecd4b2cc6653",
+        "bytes": 8493,
+        "sha256": "ceff998ec789d871798577488430fd523802e7d8c7205a0fb42036cc5a468990"
+      }
+    },
+    {
+      "batch": 1,
+      "job": 150821770989,
+      "selected": 128,
+      "cold_roots": 125,
+      "partial_roots": 3,
+      "unknown_bindings": 4,
+      "terminal_digest": "82147dd9edee00a28a62aad403fed96e6bc75c0ef8d95defa01ec103647080f7",
+      "result": {
+        "git_blob": "9538a3f2df1d7a67ef210d8b94fe07b22d4bbd33",
+        "bytes": 8059,
+        "sha256": "69cedec34746d94df6c600562d00426e7d57616c909c50dacb3d76f9b6b123c7"
+      }
+    }
+  ],
+  "reviews": {
+    "parser": {
+      "git_blob": "52d625ffac768f2a5117f5e90e9de5923963fb42",
+      "bytes": 3673,
+      "sha256": "f354b4cff2a455abf09673243140f60b095c00b351e2ed789e0f4373061857f9"
+    },
+    "structural_peer": "pending; exact checker is frozen and actual local structural passes are separately recorded"
+  },
+  "scope": "Only the recorded cold subsets are complete. All missing bindings and complete/partial policies are preserved; no whole main60 claim."
+}

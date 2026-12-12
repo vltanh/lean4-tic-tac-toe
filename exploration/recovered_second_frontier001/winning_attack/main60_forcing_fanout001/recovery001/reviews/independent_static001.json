@@ -1,0 +1,77 @@
+{
+  "format": "MAIN60-FANOUT-RECOVERY-INDEPENDENT-STATIC-CHECKS-V1",
+  "checks": [
+    {
+      "kind": "check",
+      "replacements": 45,
+      "substitutions": 59,
+      "donor": {
+        "git_blob": "70e7f44b22237b4e5c4c6f029765b3e24a2ad435",
+        "bytes": 34327,
+        "sha256": "661351ddbd1d5250070739dfb55661b81c4d47069c75082e41696279004f9ac2"
+      },
+      "result": {
+        "git_blob": "4d5561a4c165227a9722e7c6b90773712a0c5191",
+        "bytes": 39378,
+        "sha256": "98a8340b985a8b5abf5bc717505b52966d85faf3f4f9cf492beccd1469841742"
+      }
+    },
+    {
+      "kind": "common",
+      "replacements": 2,
+      "substitutions": 2,
+      "donor": {
+        "git_blob": "18017a7167d5ade8b9031a9671f4f5079c13d128",
+        "bytes": 3399,
+        "sha256": "a07ceb04c9e1167528e8f88efc7172400eb51b2f7a7ab933fe030d8590971220"
+      },
+      "result": {
+        "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+        "bytes": 3598,
+        "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+      }
+    }
+  ],
+  "exact_batch_partition": true,
+  "parents": 2963,
+  "batches": 24,
+  "sizes": [
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    19
+  ],
+  "previous_full_geometry_result": {
+    "geometry": {
+      "git_blob": "bdd2759a8e8b2e92294b40b996e43e64edbc0874",
+      "bytes": 6641,
+      "sha256": "06fd798ec9945ed63439f755cce2975759d5dec1ba81488707de1bc01225b148"
+    },
+    "result": {
+      "git_blob": "70c3d9c73586c3f4c11e33f15dbb5eea6592dec8",
+      "bytes": 1657,
+      "sha256": "737d868fc41b22786ca31b68fbe416069f857a1142a4a2a0a4a7ecbc9f643aa0"
+    }
+  },
+  "source_replay_performed": false
+}

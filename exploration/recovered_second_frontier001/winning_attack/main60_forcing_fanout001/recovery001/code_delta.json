@@ -1,0 +1,310 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-RECOVERY-CODE-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "donors": {
+    "check": {
+      "git_blob": "70e7f44b22237b4e5c4c6f029765b3e24a2ad435",
+      "bytes": 34327,
+      "sha256": "661351ddbd1d5250070739dfb55661b81c4d47069c75082e41696279004f9ac2"
+    },
+    "common": {
+      "git_blob": "18017a7167d5ade8b9031a9671f4f5079c13d128",
+      "bytes": 3399,
+      "sha256": "a07ceb04c9e1167528e8f88efc7172400eb51b2f7a7ab933fe030d8590971220"
+    },
+    "decode": {
+      "git_blob": "b6521150908eccfc4d59ecda56ad37a2a20897f9",
+      "bytes": 4506,
+      "sha256": "336765ad3b6f2f55d55f1e3187ba200e62a752c9b1579c7c95a57f3b390dc89e"
+    }
+  },
+  "results": {
+    "check": {
+      "git_blob": "4d5561a4c165227a9722e7c6b90773712a0c5191",
+      "bytes": 39378,
+      "sha256": "98a8340b985a8b5abf5bc717505b52966d85faf3f4f9cf492beccd1469841742"
+    },
+    "common": {
+      "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+      "bytes": 3598,
+      "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+    },
+    "decode": {
+      "git_blob": "4876be4a1717ab5b35ac1736cee19209682fe4b5",
+      "bytes": 4658,
+      "sha256": "a1162adde7ef231c8b43f966ae41d53c4541c29559e517e1d4f735a9bf360ae8"
+    }
+  },
+  "checker_replacements": [
+    {
+      "from": "checkMain60ForcingPilot",
+      "to": "checkMain60ForcingFanout",
+      "count": 1
+    },
+    {
+      "from": "const PREFIX=\"exploration/recovered_second_frontier001/components/main60_forcing_pilot001\";",
+      "to": "const PREFIX=\"exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001\";",
+      "count": 1
+    },
+    {
+      "from": "const AUTH={bytes:60198,sha256:\"f0dd6aa7d17f4537eb3384ab7ec3d4cbe30e41cc5d12e9d43dcdc26598ad39c0\"};",
+      "to": "const AUTH={bytes:81519,sha256:\"2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef\"};",
+      "count": 1
+    },
+    {
+      "from": "const RUN=49024954612,JOB=150795200510,HEAD=\"66acf82e78fc5e21da665c7fed861545e12162fb\";\nconst OUT=PREFIX+\"/runs/actions-\"+RUN+\"-1\";",
+      "to": "const RUN=49033182951,HEAD=\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\";\nconst JOBS=[150821770573,150821770989,150821770972,150821770835,150821770883,150821770996,150821770890,150821770858,150821770903,150821770898,150821771100,150821770965,150821771036,150821770958,150821772392,150821772459,150821772476,150821772549,150821772469,150821772701,150821772438,150821772464,150821772495,150821772642];\nconst BATCH=references.batch;ok(Number.isSafeInteger(BATCH)&&BATCH>=0&&BATCH<24,\"Requested batch\");\nconst JOB=JOBS[BATCH],OUT=PREFIX+\"/runs/actions-\"+RUN+\"-1/batch-\"+String(BATCH).padStart(2,\"0\");",
+      "count": 1
+    },
+    {
+      "from": "MAIN60-FORCING-PILOT-",
+      "to": "MAIN60-FORCING-FANOUT-",
+      "count": 15
+    },
+    {
+      "from": "MAIN60-FORCING-SEED-PILOT-AUTHORITY-V1",
+      "to": "MAIN60-FORCING-SEED-FANOUT-AUTHORITY-V1",
+      "count": 1
+    },
+    {
+      "from": "Object.keys(spec.files).length===172,\"authority172\"",
+      "to": "Object.keys(spec.files).length===218,\"authority218\"",
+      "count": 1
+    },
+    {
+      "from": "ok(run.id===RUN&&run.run_attempt===1&&run.head_sha===HEAD&&run.status===\"completed\"&&run.conclusion===\"success\"&&run.path===\".github/workflows/main60_forcing_pilot001.yml\",\"observed successful run\");\nok(jobs.total_count===1&&Array.isArray(jobs.jobs)&&jobs.jobs.length===1,\"complete observed jobs\");const job=jobs.jobs[0];\nok(job.id===JOB&&job.run_id===RUN&&job.name===\"forcing\"&&job.head_sha===HEAD&&job.status===\"completed\"&&job.conclusion===\"success\",\"observed exact job\");",
+      "to": "ok(run.id===RUN&&run.run_attempt===1&&run.head_sha===HEAD&&[\"in_progress\",\"completed\"].includes(run.status)&&run.path===\".github/workflows/main60_forcing_fanout001.yml\",\"observed exact run\");\nok(jobs.total_count===24&&Array.isArray(jobs.jobs)&&jobs.jobs.length===24&&new Set(jobs.jobs.map(j=>j.id)).size===24,\"complete observed matrix\");\nfor(let i=0;i<24;i++){const j=jobs.jobs.find(j=>j.id===JOBS[i]);ok(j&&j.run_id===RUN&&j.head_sha===HEAD&&j.name===\"forcing (\"+i+\", \"+String(i).padStart(2,\"0\")+\")\",\"observed matrix job\");}\nconst job=jobs.jobs.find(j=>j.id===JOB);ok(job.status===\"completed\"&&[\"success\",\"failure\",\"cancelled\",\"timed_out\"].includes(job.conclusion),\"observed completed selected job\");",
+      "count": 1
+    },
+    {
+      "from": "v.format===\"MAIN60-FORCING-FANOUT-EXPORT-V1\"&&v.output===OUT",
+      "to": "v.format===\"MAIN60-FORCING-FANOUT-EXPORT-V1\"&&v.batch===BATCH&&bundle.header.batch===BATCH&&v.output===OUT",
+      "count": 1
+    },
+    {
+      "from": "\"export173\"",
+      "to": "\"export219\"",
+      "count": 1
+    },
+    {
+      "from": "const provenance={format:\"MAIN60-FORCING-FANOUT-PRIVATE-COPIES-V1\"",
+      "to": "function reference(name,path){ok(typeof references[name]===\"string\",\"required reference \"+name);eq(metaText(references[name]),fixed[path],\"bound reference \"+name);return parse(references[name]);}\nconst pilot=reference(\"pilot_receipt_text\",spec.pilot128.receipt),pilotTargets=reference(\"pilot_targets_text\",spec.pilot128.targets),plan=reference(\"selection_plan_text\",spec.selection.plan),current=reference(\"pool_remaining_text\",spec.pool.remaining);\nok(pilot.format===\"MAIN60-FORCING-PILOT-COLD-SUBSET-V1\"&&pilot.complete_exact_subset===true&&pilot.root_count===128&&pilot.max_reply_remaining===2&&pilot.whole_main60_complete===false&&pilot.new_opening_claimed===false,\"exact excluded pilot receipt\");eq(pilot.unknown_indices,[],\"excluded pilot complete\");\nok(pilotTargets.format===\"MAIN60-FORCING-PILOT-TARGETS-V1\",\"pilot targets\");const known128=pilot.complete_indices;eq(known128,sort([...new Set(known128)]),\"sorted pilot128\");ok(known128.length===128,\"pilot128 size\");eq(pilotTargets.targets,known128.map(i=>fours.get(i)),\"pilot actual target domain\");eq(pilot.proof_inputs[spec.pilot128.targets],fixed[spec.pilot128.targets],\"pilot target receipt pin\");\nok(current.candidate_only===true&&current.complete_source===false&&Array.isArray(current.indices),\"accepted pool remaining\");eq(current.indices,sort([...new Set(current.indices)]),\"sorted remaining\");ok(current.indices.length===7087,\"7087 remaining\");\nconst currentCounts={0:0,1:0,2:0,3:0};for(const i of current.indices){const x=decode(i);ok(!won(x),\"required remaining no X win\");const hs=holes(x,D);ok(hs.length<=1,\"required remaining at most one four\");currentCounts[hs.length?2:forks(x,D)?3:0]++;}eq(currentCounts,{\"0\":3962,\"1\":0,\"2\":3121,\"3\":4},\"independent remaining flags\");\nconst provenance={format:\"MAIN60-FORCING-FANOUT-PRIVATE-COPIES-V1\",batch:BATCH",
+      "count": 1
+    },
+    {
+      "from": "\"bootstrap173\"",
+      "to": "\"bootstrap219\"",
+      "count": 1
+    },
+    {
+      "from": "boot.format===\"MAIN60-FORCING-FANOUT-BOOTSTRAP-V1\"&&",
+      "to": "boot.format===\"MAIN60-FORCING-FANOUT-BOOTSTRAP-V1\"&&boot.batch===BATCH&&",
+      "count": 1
+    },
+    {
+      "from": "ok(boot.pool.fresh_check_inputs===151&&boot.pool.old_inputs===105&&boot.pool.original_failed_status_preserved===true&&boot.pool.old_selector_or_lease_reused===false,\"accepted fresh-only premise\");",
+      "to": "ok(boot.pool.old_inputs===175&&boot.pool.old_selector_or_lease_reused===false&&boot.pool.source_run===spec.pool.run_prefix&&boot.pool.batch===BATCH&&boot.pool.excluded_pilot_validity_not_replayed_or_expanded===true,\"accepted002 original-only premise\");eq(boot.pool.excluded_pilot_receipt,fixed[spec.pilot128.receipt],\"excluded pilot pin\");",
+      "count": 1
+    },
+    {
+      "from": "expected.original_records===43826&&expected.retained_originals===43631&&expected.covered===7151149",
+      "to": "expected.original_records===45685&&expected.retained_originals===45490&&expected.covered===7153147",
+      "count": 1
+    },
+    {
+      "from": "{\"0\":5915,\"1\":11,\"2\":3165,\"3\":5}",
+      "to": "{\"0\":3962,\"1\":11,\"2\":3121,\"3\":4}",
+      "count": 1
+    },
+    {
+      "from": "Object.keys(prepared).length===182,\"prepared182\"",
+      "to": "Object.keys(prepared).length===228,\"prepared228\"",
+      "count": 1
+    },
+    {
+      "from": "pre.format===\"MAIN60-FORCING-FANOUT-PREFLIGHT-V1\"&&",
+      "to": "pre.format===\"MAIN60-FORCING-FANOUT-PREFLIGHT-V1\"&&pre.batch===BATCH&&",
+      "count": 1
+    },
+    {
+      "from": "Object.keys(reconPins).length===183,\"reconstruction183\"",
+      "to": "Object.keys(reconPins).length===229,\"reconstruction229\"",
+      "count": 1
+    },
+    {
+      "from": "recon.format===\"MAIN60-FORCING-FANOUT-RECONSTRUCTION-V1\"&&",
+      "to": "recon.format===\"MAIN60-FORCING-FANOUT-RECONSTRUCTION-V1\"&&recon.batch===BATCH&&",
+      "count": 1
+    },
+    {
+      "from": "originals===43826",
+      "to": "originals===45685",
+      "count": 1
+    },
+    {
+      "from": "manifest.format===\"MAIN60-FORCING-FANOUT-PREPARATION-V1\"&&",
+      "to": "manifest.format===\"MAIN60-FORCING-FANOUT-PREPARATION-V1\"&&manifest.batch===BATCH&&",
+      "count": 1
+    },
+    {
+      "from": "const zeroIds=zero.targets.map(t=>t.index);eq(zeroIds,sort([...new Set(zeroIds)]),\"sorted zero indices\");ok(zeroIds.length===3165,\"3165 zeros\");for(const t of zero.targets)eq(t,fours.get(t.index),\"zero exact actual board\");\nconst oldSet=new Set(known),intersection=zeroIds.filter(i=>oldSet.has(i)),eligible=zero.targets.filter(t=>!oldSet.has(t.index)),tact=eligible.filter(t=>tacticalParents.has(t.index)),others=eligible.filter(t=>!tacticalParents.has(t.index));\nconst take=Math.min(128-tact.length,others.length);ok(tact.length<=128,\"tactical cap\");const priority=[...tact,...Array.from({length:take},(_,k)=>others[Math.floor(k*others.length/take)])],selected=priority.slice().sort((a,b)=>a.index-b.index),indices=selected.map(t=>t.index);\neq(target.targets,selected,\"independent128 selection\");eq(target.priority_order,priority.map(t=>t.index),\"priority\");eq(target.tactical_zero_indices,tact.map(t=>t.index),\"tactical selected\");eq(target.known45_zero_intersection,intersection,\"45 intersection\");eq(zero.known45_zero_intersection,intersection,\"zero intersection\");\nok(indices.length===128&&zero.eligible_parent_count===3134&&intersection.length===31&&zero.required_zero_count===9085&&zero.fresh_candidate_covered===7151149&&zero.full_four_count===5223&&zero.all_required_zeros_equal_XY_report===true&&target.maximum_parents===128,\"target counts\");eq(target.base_x,B,\"target B\");eq(target.before_o6,D,\"target D\");\n",
+      "to": "const zeroIds=zero.targets.map(t=>t.index);eq(zeroIds,sort([...new Set(zeroIds)]),\"sorted zero indices\");ok(zeroIds.length===3121,\"3121 zeros\");for(const t of zero.targets)eq(t,fours.get(t.index),\"zero exact actual board\");eq(zeroIds,current.indices.filter(i=>fours.has(i)),\"exact accepted pool four zeros\");\nconst oldSet=new Set(known),pilotSet=new Set(known128),intersection=zeroIds.filter(i=>oldSet.has(i)),pilotIntersection=zeroIds.filter(i=>pilotSet.has(i));ok(intersection.length===31&&pilotIntersection.length===127&&known.every(i=>!pilotSet.has(i)),\"literal disjoint exclusions\");\nconst eligible=zero.targets.filter(t=>!oldSet.has(t.index)&&!pilotSet.has(t.index));ok(eligible.length===2963,\"2963 remaining parents\");eq(plan.targets,eligible,\"bound whole fanout target plan\");eq(plan.legacy45_current,intersection,\"plan legacy intersection\");eq(plan.pilot128_current,pilotIntersection,\"plan pilot intersection\");\nok(plan.complete_source===false&&plan.geometry_only===true&&plan.source_pool_head===spec.pool.source_checkpoint&&plan.all_remaining_H8_quiet===true&&plan.remaining_four_parents===2963&&plan.H8_bindings===328893,\"plan scope\");eq(plan.base_x,B,\"plan B\");eq(plan.before_o6,D,\"plan D\");\nconst selected=eligible.slice(128*BATCH,128*(BATCH+1)),indices=selected.map(t=>t.index);ok(indices.length===(BATCH===23?19:128),\"batch size\");eq(plan.batches,Array.from({length:24},(_,batch)=>({batch,count:eligible.slice(128*batch,128*(batch+1)).length,indices:eligible.slice(128*batch,128*(batch+1)).map(t=>t.index)})),\"all24 disjoint slices\");\neq(target.targets,selected,\"exact batch selection\");eq(target.priority_order,indices,\"batch priority\");eq(target.tactical_zero_indices,[],\"no tactical parents\");for(const z of [target,zero]){ok(z.batch===BATCH,\"member batch\");eq(z.known45_zero_intersection,intersection,\"45 intersection\");eq(z.known128_zero_intersection,pilotIntersection,\"128 intersection\");}\neq(boot.pool.selected_indices,indices,\"bootstrap selected indices\");ok(boot.pool.original_records===45685&&boot.pool.retained_originals===45490&&boot.pool.covered===7153147,\"bootstrap counts\");\nok(zero.eligible_parent_count===2963&&zero.required_zero_count===7087&&zero.fresh_candidate_covered===7153147&&zero.full_four_count===5223&&zero.all_required_zeros_equal_XY_report===true&&target.maximum_parents===128&&target.all_batch_count===24&&target.selection===\"sorted literal complement, contiguous disjoint 128-parent slice\",\"target counts\");eq(target.base_x,B,\"target B\");eq(target.before_o6,D,\"target D\");\n",
+      "count": 1
+    },
+    {
+      "from": "const summary={parents:128,H8_bindings:14208,",
+      "to": "ok(Object.keys(posts).length===0&&Object.keys(h9).length===0&&forced8===0&&quiet8===111*indices.length,\"all selected H8 quiet\");\nconst summary={parents:indices.length,H8_bindings:111*indices.length,",
+      "count": 1
+    },
+    {
+      "from": "recon.selected_parents===128,\"selected128\"",
+      "to": "recon.selected_parents===indices.length,\"selected batch size\"",
+      "count": 1
+    },
+    {
+      "from": "Object.keys(materialPins).length===192,\"materializer192\"",
+      "to": "Object.keys(materialPins).length===238,\"materializer238\"",
+      "count": 1
+    },
+    {
+      "from": "format:\"MAIN60-FORCING-FANOUT-MATERIALIZER-LEASE-V1\",candidate_only:true",
+      "to": "format:\"MAIN60-FORCING-FANOUT-MATERIALIZER-LEASE-V1\",batch:BATCH,candidate_only:true",
+      "count": 1
+    },
+    {
+      "from": "\"report192\"",
+      "to": "\"report238\"",
+      "count": 1
+    },
+    {
+      "from": "selected_parents:128,complete_roots:complete.length,expected_H8_bindings:14208,complete_H8_bindings:14208-missing8",
+      "to": "selected_parents:indices.length,complete_roots:complete.length,expected_H8_bindings:111*indices.length,complete_H8_bindings:111*indices.length-missing8",
+      "count": 1
+    },
+    {
+      "from": "report.statistics.actual_terminal_checks===sequence",
+      "to": "(report.statistics.actual_terminal_checks===sequence||(report.budget_stopped===true&&report.statistics.actual_terminal_checks===sequence+1))",
+      "count": 1
+    },
+    {
+      "from": "\"fresh pilot journal\"",
+      "to": "\"fresh batch journal\"",
+      "count": 1
+    },
+    {
+      "from": "selected_roots:128",
+      "to": "selected_roots:indices.length",
+      "count": 1
+    },
+    {
+      "from": "ok(Object.keys(coldPins).length===65,\"cold65\");",
+      "to": "for(const name of [spec.pilot128.receipt,spec.pilot128.targets,spec.selection.plan,spec.pool.remaining])coldPins[name]=fixed[name];\nok(Object.keys(coldPins).length===87,\"cold87\");",
+      "count": 1
+    },
+    {
+      "from": "const receipt=get(\"materialized/verified.json\");",
+      "to": "const hasReceipt=Object.hasOwn(f,\"materialized/verified.json\");let receipt=null,digest=null;\nif(hasReceipt){\nreceipt=get(\"materialized/verified.json\");",
+      "count": 1
+    },
+    {
+      "from": "receipt.format===\"MAIN60-FORCING-FANOUT-COLD-SUBSET-V1\"&&",
+      "to": "receipt.format===\"MAIN60-FORCING-FANOUT-COLD-SUBSET-V1\"&&receipt.batch===BATCH&&",
+      "count": 1
+    },
+    {
+      "from": "receipt.selected_parent_count===128",
+      "to": "receipt.selected_parent_count===indices.length",
+      "count": 1
+    },
+    {
+      "from": "const digest=sha(bytes(terminalLines.join(\"\")));",
+      "to": "digest=sha(bytes(terminalLines.join(\"\")));",
+      "count": 1
+    },
+    {
+      "from": "for(const[name,diag]of Object.entries(v.diagnostics))",
+      "to": "}else{eq(v.cold_checked_indices,[],\"no unreceipted cold claim\");ok(v.complete_exact_subset===false&&bundle.header.complete_exact_subset===false&&bundle.header.cold_checked_roots===0,\"no cold receipt flags\");}\nfor(const[name,diag]of Object.entries(v.diagnostics))",
+      "count": 1
+    },
+    {
+      "from": "source:{run:RUN,job:JOB,head:HEAD,attempt:1},status:\"PASS\"",
+      "to": "source:{run:RUN,job:JOB,head:HEAD,attempt:1,batch:BATCH,job_conclusion:job.conclusion},status:hasReceipt?\"PASS\":\"STRUCTURAL_ONLY_NO_COLD_RECEIPT\"",
+      "count": 1
+    },
+    {
+      "from": "cold_receipt:mp(\"materialized/verified.json\"),cold_counts:{roots:complete.length,H8_bindings:111*complete.length,...stats,max_reply_remaining:receipt.max_reply_remaining}",
+      "to": "cold_receipt:hasReceipt?mp(\"materialized/verified.json\"):null,cold_checked_indices:hasReceipt?complete:[],cold_counts:hasReceipt?{roots:complete.length,H8_bindings:111*complete.length,...stats,max_reply_remaining:receipt.max_reply_remaining}:null",
+      "count": 1
+    },
+    {
+      "from": "remaining_H8_bindings:missing8,remaining_H9_groups:pending9.length",
+      "to": "remaining_H8_bindings:missing8,remaining_H8_groups:unresolved8.map(k=>({group_key:k,...h8[k]})),remaining_H9_groups:pending9.length",
+      "count": 1
+    },
+    {
+      "from": "old45_payloads_exact:true,pure_fixture_records_bound_without_replay:true",
+      "to": "old45_payloads_exact:true,excluded_pilot_domain_bound_without_expansion:true,pure_fixture_records_bound_without_replay:hasReceipt",
+      "count": 1
+    },
+    {
+      "from": "scope:\"Structural recovery authenticates the producer's fresh cold-subset receipt; it does not rerun local-game or native certificate checks, or close any other main60 roots.\"",
+      "to": "scope:hasReceipt?\"Structural recovery authenticates the producer's fresh cold-subset receipt; it does not rerun local-game or native certificate checks, or close any other main60 roots.\":\"Structural recovery binds candidate admissions and partial policies only; no cold-checked subset is asserted without its exact receipt.\"",
+      "count": 1
+    },
+    {
+      "from": "[\"in_progress\",\"completed\"].includes(run.status)",
+      "to": "[\"queued\",\"in_progress\",\"completed\"].includes(run.status)",
+      "count": 1
+    },
+    {
+      "from": "manifest.format===\"MAIN60-FORCING-FANOUT-PREPARATION-V1\"&&manifest.batch===BATCH&&",
+      "to": "manifest.format===\"MAIN60-FORCING-FANOUT-PREPARATION-V1\"&&",
+      "count": 1
+    }
+  ],
+  "parser_replacements": [
+    {
+      "file": "decode.js",
+      "from": "decodeMain60PilotLog",
+      "to": "decodeMain60FanoutLog",
+      "count": 1
+    },
+    {
+      "file": "decode.js",
+      "from": "tag=\"MAIN60_FORCING_BUNDLE\"",
+      "to": "tag=\"MAIN60_FORCING_FANOUT_BUNDLE\"",
+      "count": 1
+    },
+    {
+      "file": "decode.js",
+      "from": "MAIN60-FORCING-PILOT-",
+      "to": "MAIN60-FORCING-FANOUT-",
+      "count": 2
+    },
+    {
+      "file": "decode.js",
+      "from": "ok(h.candidate_only===true&&h.complete_source===false,\"Envelope scope\");",
+      "to": "ok(h.candidate_only===true&&h.complete_source===false,\"Envelope scope\");\n  ok(Number.isSafeInteger(h.batch)&&h.batch>=0&&h.batch<24,\"Envelope batch\");",
+      "count": 1
+    },
+    {
+      "file": "decode.js",
+      "from": "ok(Array.isArray(value.cold_checked_indices)&&value.cold_checked_indices.length===active.header.cold_checked_roots,\"Header cold subset\");",
+      "to": "ok(Array.isArray(value.cold_checked_indices)&&value.cold_checked_indices.length===active.header.cold_checked_roots,\"Header cold subset\");\n   ok(value.batch===active.header.batch,\"Export/header batch\");",
+      "count": 1
+    },
+    {
+      "file": "common.js",
+      "from": "main60PilotRecoveryCommon",
+      "to": "main60FanoutRecoveryCommon",
+      "count": 1
+    },
+    {
+      "file": "common.js",
+      "from": "gunzip64:codec.gunzip64,logLines:helpers.logLines",
+      "to": "gunzip64:codec.gunzip64,logLines:log=>{\n    ok(typeof log===\"string\",\"Log text\");\n    return log.split(/\\r?\\n/).map(line=>line.replace(/^\\uFEFF(?=\\d{4}-\\d{2}-\\d{2}T)/,\"\").replace(/^\\d{4}-\\d{2}-\\d{2}T\\S+\\s/,\"\").replace(/^[\\t ]+|[\\t ]+$/g,\"\"));\n   }",
+      "count": 1
+    }
+  ]
+}
