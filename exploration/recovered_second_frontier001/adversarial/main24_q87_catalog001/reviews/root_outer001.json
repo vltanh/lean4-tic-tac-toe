@@ -1,0 +1,56 @@
+{
+  "format": "MAIN24-Q87-CATALOG-ROOT-OUTER-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "root",
+  "inputs": {
+    "extractor": {
+      "bytes": 13869,
+      "sha256": "7b0d55d39442fc342fccbb077961f3994b98535d2b7af54dba8cce0a7fa4b4b5",
+      "git_blob": "bc6cea758d3e219283ffe6f38f813df55bdbec1f"
+    },
+    "authority": {
+      "bytes": 4220,
+      "sha256": "1335741062afc275364711d9cabc82a457c07541ff63e095892de60446d8d628",
+      "git_blob": "51e512477947138491f92de3ca67b0021cb94993"
+    },
+    "workflow": {
+      "bytes": 5022,
+      "sha256": "90b782a71c714a2e6647ea30a06cbf511107c8e0b77261f734b0d70d08514870",
+      "git_blob": "08da42c38644b7365bea26f2cb1cbc9c31567cdb"
+    },
+    "readme": {
+      "bytes": 1560,
+      "sha256": "3dd094639aa6ba320d134b1a86cab4f2a93891d8bced1c259efa81cdd7a4b591",
+      "git_blob": "dd91366c9a77f2a89e7dcec8bbf49793ce360985"
+    }
+  },
+  "immutable_basis_check": {
+    "base": "dc84a699ffd1f9490c5da69581eda10e04ca0df8",
+    "returned": "dc84a699ffd1f9490c5da69581eda10e04ca0df8",
+    "files": 5,
+    "archive_git_blob": "04b2685f5b37cceb13292b95fa8e3b9028fe33d5",
+    "archive_bytes": 9390098,
+    "archive_byte_sha_from_authenticated_manifest": true,
+    "archive_binary_rehash_by_root": false
+  },
+  "checks": [
+    "Read the full extractor, launcher, authority and README. All imports are Python standard library and no local certificate or native routine is called.",
+    "Verified both new authority-bound file pins and the source archive manifest. Four supplied Git identities and the archive identity obtained by walking the immutable checkpoint105 Git tree remain exact at checkpoint107.",
+    "The archive SHA256/length are bound by the authenticated historical manifest; root did not redundantly download the 9.39 MB archive. The launcher freshly checks every current byte/SHA against git show at checkpoint105 before extraction.",
+    "Both supported pin shapes require exact length/SHA; supplied Git identities are additionally required. Existing and new paths are disjoint and exhaust the seven authority files; the authority makes the eighth static input.",
+    "Streaming tar access extracts only one exact regular table member into memory, never to the filesystem. The table's count, frame, byte/SHA and candidate scope must match.",
+    "All 36,339 source rows are normalized in original order, exact duplicates retain their first origin, both journal witnesses and complete-line boundaries are checked, and both later q87 counts must remain zero.",
+    "A complete catalog requires all expected piece counts, ordered row hash, provenance, input rehash and successfully saved report/run result. It makes no public-certificate, native-coverage, source or opening claim.",
+    "The extractor uses a 180-second signal deadline and periodic 240 MiB live-RSS checks. External 240-second process-group TERM/KILL, independent 120-second export and unconditional artifacts preserve stopped output without promoting it.",
+    "Read-only contents permission, pinned Actions, no saved checkout credentials, noncancel concurrency and narrow code path triggers are appropriate for this bounded catalog extraction."
+  ],
+  "scope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "root_python_native_or_certificate_execution": false,
+    "root_archive_binary_rehash": false,
+    "immutable_tree_identity_and_small_file_hashes": true,
+    "refs_changed": false
+  },
+  "findings": []
+}
