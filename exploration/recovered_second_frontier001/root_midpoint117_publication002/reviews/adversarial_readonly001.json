@@ -1,0 +1,59 @@
+{
+  "format": "MIDPOINT117-PUBLICATION002-READONLY-DELTA-V1",
+  "result": "PASS",
+  "reviewer": "adversarial",
+  "prior_review": {
+    "blob": "68fda4bf89871d5d862e4fe9559dd35e94446805",
+    "bytes": 8778,
+    "sha256": "bbb95fbd30040d85e5cbbece93af571e7fc6d2f1bec4d935c726f876d32f572a"
+  },
+  "inputs": {
+    "driver.py": {
+      "blob": "aeab873387018828281c9bbe68534f58ab58fee4",
+      "bytes": 15596,
+      "sha256": "f9f88c7e8fc3814c3a72c298f1bfe0209f637e71a20d17c5289b1aadb1e7b988"
+    },
+    "authority.json": {
+      "blob": "b3018aebc2957bad996961fc6f3cb01bdb373701",
+      "bytes": 48960,
+      "sha256": "5841980a28c3e7d41123cc150bf02d442688b5d9228e4f6af33a2cb47ca92685"
+    },
+    "workflow.yml": {
+      "blob": "c60e0d7f32603c64da04c5c078886efdcf75d8fb",
+      "bytes": 3214,
+      "sha256": "bee7311e5c15e78825328a489ab3073a673233cebcecffa59ec7b9edfbb4e714"
+    },
+    "delta.json": {
+      "blob": "50177a368a1117eb1c8a7e972e31716eaa79f439",
+      "bytes": 7009,
+      "sha256": "1fb3ccc41dcc482dbd49a2731ab00988d16c05ee735e42a3cf5f4c261a1b0c79"
+    }
+  },
+  "only_driver_block_replacement_reproduced": true,
+  "authority_changes": [
+    {
+      "path": "/driver/bytes",
+      "old": 14714,
+      "new": 15596
+    },
+    {
+      "path": "/driver/sha256",
+      "old": "81866be46c0d20505e595da82667ff2ce1d6f195fcf50051f88f87dca03bfb67",
+      "new": "f9f88c7e8fc3814c3a72c298f1bfe0209f637e71a20d17c5289b1aadb1e7b988"
+    }
+  ],
+  "findings": [
+    "The two original module lists must each already be sorted, unique, exactly33 items and contained in that receipt's own proof_inputs. Transported lists are checked for injectivity before sorting only this named top-level path inventory.",
+    "Sorting the mapped path list accounts for lexical order changes under relocation. No module can be added, dropped or duplicated; all remaining semantic fields retain the original strict comparison. The final canonical62-pin closure and current-file rehash are unchanged.",
+    "The authority changes only the new exact driver metadata. Source proofs, data, baseline1940 inputs, all30 static proof transfer pins and all eight historical comparison pins are unchanged.",
+    "The separate002 workflow changes only retry names/paths/authority hash and adds the retry label. It starts a fresh disposable public checkout and reruns all three geometry reports, five gates and the63-pin default contract. Old001 outputs remain preserved."
+  ],
+  "observed_list_check": {
+    "length": 33,
+    "unique": 33,
+    "sorted_mapped_set_exact": true
+  },
+  "no_native_or_source_replay": true,
+  "new_successful_replay_required": true,
+  "no_ref_or_proof_edits": true
+}
