@@ -1,0 +1,96 @@
+{
+  "format": "MAIN24-CONTINUATION-ROOT-RECOVERY-V1",
+  "run_id": 48959622381,
+  "job_id": 150585688460,
+  "job_conclusion": "success",
+  "profile": "reply41_axis1",
+  "complete_journal_hashes_verified": true,
+  "exact4077_record_seed_prefix_verified": true,
+  "distinct_saved_rows": 9201,
+  "new_originals": 5124,
+  "new_attempts": 5136,
+  "candidate_coverage": null,
+  "coverage_report_remains_artifact_only": true,
+  "source_certificate_games_replayed_by_root": false,
+  "complete_source": false,
+  "report": {
+    "UNKNOWN_attempts_are_not_losing_certificates": true,
+    "all_saved_original_records": 9201,
+    "candidate_only": true,
+    "complete_source": false,
+    "completed_source_or_strategy_claim": false,
+    "format": "SHARED91-CONTINUATION-EXPORT-V1",
+    "historical_preflight": {
+      "bytes": 7143,
+      "git_blob": "fa9df7225e114658bd51ee027bef46caa2bd1faf",
+      "sha256": "e727ee9b373ad6d45f9e9cb324e35e56c0906616d076648dde250cdf5cf36914"
+    },
+    "historical_preflight_reused": true,
+    "journals": {
+      "all_positive": {
+        "compressed": {
+          "bytes": 346646,
+          "git_blob": "7293ca53f02c4b7369c5b3c689723cb8fc80cbd9",
+          "sha256": "815e3360778e1b326da8147d5b56e32e6f214510ab9a56a920f66d292a65a9e4"
+        },
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/actions_runs/48959622381-1/reply41_axis1/continuation_export/positive.complete.jsonl.gz",
+        "uncompressed": {
+          "bytes": 2936384,
+          "git_blob": "564dd4b88664716effd2781a7d189e7716870f86",
+          "sha256": "c0ff03ae0e500fb8e546197c5ca22f7e94310f2e6443cdabdb4696d1e03cbc30"
+        }
+      },
+      "new_attempts": {
+        "compressed": {
+          "bytes": 225033,
+          "git_blob": "ae734aa8474fe7f2d604b56b4bc05f638bb7654e",
+          "sha256": "a7854c9bb5fc4cf12358faa16a36511f2d161d3345f3ba706df70d6fdd9405f4"
+        },
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/actions_runs/48959622381-1/reply41_axis1/continuation_export/attempts.complete.jsonl.gz",
+        "uncompressed": {
+          "bytes": 2149829,
+          "git_blob": "80b9fd3e206b8ce6982485d110bb3e10dfb56bf6",
+          "sha256": "ca9c8d10b660f6b68247edf83f42b44053824ece6548d33cfe963d3a33e53d7c"
+        }
+      },
+      "new_positive": {
+        "compressed": {
+          "bytes": 193244,
+          "git_blob": "bc92729206bda406d8a992270ada9afd04fd23fd",
+          "sha256": "955835eb227c94dafe6aa1cf82d97b6efc271c29eae870b8b5a50545221afb39"
+        },
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate002/actions_runs/48959622381-1/reply41_axis1/continuation_export/positive.new.jsonl.gz",
+        "uncompressed": {
+          "bytes": 1633891,
+          "git_blob": "fcedacc62156b77e69b54a7b5b0eaf11103f712e",
+          "sha256": "384fc310cf2649370371c1f094b8fec5280648333900372add8ea2e6894bd502"
+        }
+      }
+    },
+    "legacy_export_record_count_includes_seed": true,
+    "new_attempt_records": 5136,
+    "new_full_preflight_executed": false,
+    "new_original_records": 5124,
+    "old_local_games_replayed": false,
+    "partial_attempt_tail_bytes": 0,
+    "partial_positive_tail_bytes": 0,
+    "profile": "reply41_axis1",
+    "raw_attempts": {
+      "bytes": 2149829,
+      "git_blob": "80b9fd3e206b8ce6982485d110bb3e10dfb56bf6",
+      "sha256": "ca9c8d10b660f6b68247edf83f42b44053824ece6548d33cfe963d3a33e53d7c"
+    },
+    "raw_positive": {
+      "bytes": 2936384,
+      "git_blob": "564dd4b88664716effd2781a7d189e7716870f86",
+      "sha256": "c0ff03ae0e500fb8e546197c5ca22f7e94310f2e6443cdabdb4696d1e03cbc30"
+    },
+    "saved_selectors_seeded": false,
+    "seed_installed": true,
+    "seed_union": {
+      "bytes": 1302493,
+      "records": 4077,
+      "sha256": "515b8473913ed6e15d2d1d123edb65ee16f9b8f205c07475a3cf13dd7f69732f"
+    }
+  }
+}

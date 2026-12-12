@@ -1,0 +1,130 @@
+name: Validate reviewed second30 publication
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/second30_publication_guard.yml'
+      - 'exploration/recovery_checkpoint/second30_canonical/publication_guard001/spec.json'
+permissions:
+  contents: read
+concurrency:
+  group: second30-publication-guard-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+  GUARD_PATH: exploration/recovery_checkpoint/progress047/publication_guard_draft/driver.py
+  SPEC_PATH: exploration/recovery_checkpoint/second30_canonical/publication_guard001/spec.json
+  SPEC_SHA256: a83bba56d92ce2f9f9fea92fd57d04bcfcd8f46f2585ca247ddfb8ec47ae68a5
+jobs:
+  guard:
+    if: github.repository == 'vltanh/lean4-tic-tac-toe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout reviewed research history and the authenticated complete bundle
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: research
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Checkout disposable immutable public premise
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: public-base
+          ref: c7c2b073bb0961c805b8a913c720519af96573ab
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate the frozen driver and externally reviewed spec
+        id: authenticate
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib, json, os, subprocess, sys
+          from pathlib import Path, PurePosixPath
+          assert __debug__ and sys.version_info[:2] == (3, 11)
+          root = Path(os.environ["GITHUB_WORKSPACE"]) / "research"
+          driver = root / os.environ["GUARD_PATH"]
+          raw = driver.read_bytes()
+          assert not driver.is_symlink() and len(raw) == 9389
+          assert hashlib.sha256(raw).hexdigest() == "4422eb583727fc35cbb2ffe34c104e3909db1b8cf63a50ae019067b74acecf40"
+          prior = subprocess.check_output(["git", "-C", str(root), "show",
+              "ac9041f4ad13cac016e988aac25c44137788fcde:" + os.environ["GUARD_PATH"]], timeout=120)
+          assert prior == raw
+          expected = os.environ["SPEC_SHA256"]
+          assert len(expected) == 64 and set(expected) <= set("0123456789abcdef"), "Final spec hash is still required"
+          spec_path = root / os.environ["SPEC_PATH"]
+          spec_raw = spec_path.read_bytes()
+          assert not spec_path.is_symlink() and hashlib.sha256(spec_raw).hexdigest() == expected
+          spec = json.loads(spec_raw)
+          assert spec["format"] == "SECOND30-PUBLICATION-GUARD-SPEC-V1"
+          assert spec["public_base"] == "c7c2b073bb0961c805b8a913c720519af96573ab"
+          assert spec["canonical_run_id"] == 48957228457 and spec["canonical_run_conclusion"] == "success"
+          assert spec["draft_commit"] == "ac9041f4ad13cac016e988aac25c44137788fcde"
+          commit = spec["canonical_bundle_commit"]
+          assert len(commit) == 40 and set(commit) <= set("0123456789abcdef")
+          name = spec["canonical_bundle_path"]
+          p = PurePosixPath(name)
+          assert str(p) == name and not p.is_absolute() and ".." not in p.parts
+          assert name.startswith("exploration/recovery_checkpoint/") and name.endswith(".json.gz")
+          for key in ("canonical_bundle_compressed", "canonical_bundle_raw", "release"):
+              pin = spec[key]
+              assert type(pin["bytes"]) is int and pin["bytes"] > 0
+              for field, size in (("sha256", 64), ("git_blob", 40)):
+                  assert len(pin[field]) == size and set(pin[field]) <= set("0123456789abcdef")
+          output = Path(os.environ["RUNNER_TEMP"]) / "second30-publication-artifact"
+          output.mkdir()
+          authority = {"format": "SECOND30-PUBLICATION-GUARD-WORKFLOW-AUTHORITY-V1",
+              "driver_sha256": hashlib.sha256(raw).hexdigest(), "spec_sha256": expected,
+              "research_workflow_commit": os.environ["GITHUB_SHA"],
+              "canonical_run_id": 48957228457, "source_gates_replayed_here": False,
+              "git_refs_changed": False, "publication_performed": False}
+          (output / "authority.json").write_text(json.dumps(authority, sort_keys=True) + "\n")
+          print("SECOND30_GUARD_WORKFLOW_AUTHORITY " + json.dumps(authority, sort_keys=True), flush=True)
+          PY
+      - name: Restore and validate the exact completed release and seven reviewed drafts
+        id: guard
+        timeout-minutes: 20
+        shell: bash
+        run: |
+          set -o pipefail
+          timeout --signal=TERM --kill-after=10s 1050s \
+            python3 -B -u "$GITHUB_WORKSPACE/research/$GUARD_PATH" \
+              --research "$GITHUB_WORKSPACE/research" \
+              --public "$GITHUB_WORKSPACE/public-base" \
+              --spec "$GITHUB_WORKSPACE/research/$SPEC_PATH" \
+              --spec-sha256 "$SPEC_SHA256" \
+              --output "$RUNNER_TEMP/second30-publication-artifact/result" \
+            2>&1 | tee "$RUNNER_TEMP/second30-publication-artifact/guard.log"
+      - name: Require the exact publication map
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          p = Path(os.environ["RUNNER_TEMP"]) / "second30-publication-artifact/result/verified.json"
+          raw = p.read_bytes()
+          record = json.loads(raw)
+          assert record["format"] == "SECOND30-PUBLICATION-GUARD-RESULT-V1"
+          assert record["publication_file_count"] == len(record["publication_files"]) == 219
+          assert record["guard"]["ready_for_root_publication_review"] is True
+          assert record["guard"]["all_39_fresh_canonical_receipts_checked"] is True
+          assert record["source_gates_replayed_here"] is False and record["git_refs_changed"] is False
+          pin = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
+              "git_blob": hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()}
+          print("SECOND30_PUBLICATION_GUARD_READY " + json.dumps(pin, sort_keys=True), flush=True)
+          PY
+      - name: Preserve guard result, exact map, authority and diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: second30-publication-guard-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/second30-publication-artifact/
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

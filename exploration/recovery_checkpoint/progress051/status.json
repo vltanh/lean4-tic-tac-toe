@@ -1,0 +1,49 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-CHECKPOINT-V1",
+  "checkpoint": 51,
+  "parent": "d4cb8827183754571bd2becaf0a3c29a20599145",
+  "public_pr_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "ordinary_5x5x5_solved": false,
+  "complete_first_move_class": false,
+  "guard": {
+    "spec": {
+      "bytes": 1014,
+      "sha256": "a83bba56d92ce2f9f9fea92fd57d04bcfcd8f46f2585ca247ddfb8ec47ae68a5",
+      "git_blob": "ddc868777cfe17c9297d3580392e6b1a4ac4f96e"
+    },
+    "workflow": {
+      "bytes": 6877,
+      "sha256": "eb2b553737dac634163caedf77155b9e9a79438cdb040607dcf824ad1630eca2",
+      "git_blob": "61942ea8d605d0820953938ebdffdb945e464d09"
+    },
+    "canonical_run": 48957228457,
+    "canonical_relay_run": 48960708358,
+    "all_canonical_bytes_recovered": true,
+    "canonical_files": 212,
+    "prior_files_unchanged": 203,
+    "new_fresh_receipts": 8,
+    "exact_publication_whitelist": 219,
+    "independent_readonly_review": "PASS",
+    "driver_047_unchanged": true,
+    "public_ref_not_yet_changed": true
+  },
+  "main24": {
+    "run": 48959622381,
+    "profile": "reply41_axis1",
+    "job": 150585688460,
+    "conclusion": "success",
+    "new_positive_rows": 5124,
+    "new_attempts": 5136,
+    "distinct_saved_rows": 9201,
+    "coverage": null,
+    "coverage_report_remains_artifact_only": true,
+    "complete_source": false
+  },
+  "active_center_attack_run": 48960708493,
+  "active_candidate_runs": [
+    48959622353,
+    48959622395,
+    48959622381
+  ],
+  "truth_boundary": "Publication guard authenticates completed external canonical receipts and reviewed files; it does not reexecute source proofs or establish an empty-board result."
+}

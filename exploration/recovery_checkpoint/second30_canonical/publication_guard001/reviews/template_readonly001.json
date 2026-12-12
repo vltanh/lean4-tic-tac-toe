@@ -1,0 +1,40 @@
+{
+  "format": "SECOND30-PUBLICATION-GUARD-TEMPLATE-READONLY-REVIEW-V1",
+  "verdict": "PASS_CONDITIONAL_TEMPLATE",
+  "scope": "Static workflow/authentication/output review only. Final successful bundle, raw release and workflow spec hash still require exact binding before launch.",
+  "reviewed": {
+    "workflow_template": {
+      "git_blob": "a5229a22db11d45460910f855d1e34726f564c5e",
+      "bytes": 6844,
+      "sha256": "c48ff499ca82fbe00fae206778fdeba8b53be656ff14c70f9544a2739f688098"
+    },
+    "spec_template": {
+      "git_blob": "852c9526f794e1b4082177243480c47764177187",
+      "bytes": 776,
+      "sha256": "46e4d197fc0dc4bca978e11bae9ebb31dad4f5f8e51cb765eac52e30d760b5c9"
+    },
+    "unchanged_driver": {
+      "git_blob": "2d3a07bd570483d0ad296e9fa63146fcac15eec8",
+      "bytes": 9389,
+      "sha256": "4422eb583727fc35cbb2ffe34c104e3909db1b8cf63a50ae019067b74acecf40",
+      "commit": "ac9041f4ad13cac016e988aac25c44137788fcde"
+    }
+  },
+  "checked": [
+    "Research checkout retains full history for exact git-show authentication; the second checkout is disposable and fixed to public c7c2b073. Checkout credentials are not persisted and token permissions are contents:read only.",
+    "Before executing the frozen driver, the workflow checks its exact length/SHA256 and equality to its bytes at immutable047. It then requires a literal64-hex externally reviewed spec hash; the placeholder cannot pass.",
+    "Spec binds canonical run48957228457 success, public base, immutable draft commit, exact committed gzip path and compressed/raw/release content pins. Paths are constrained to the recovery checkpoint subtree and each pin has explicit length/SHA256/Git blob.",
+    "The driver verifies a clean immutable public checkout, reads exact committed compressed input, authenticates bounded raw decompression, restores only the canonical namespace, and compares the release's exact proof-file map.",
+    "The seven draft files and validator are recovered from immutable047 under fixed hashes; existing overview bytes must match the prior public pins. These writes are confined to the disposable public working tree and are checked by the unchanged strict release/pin validator.",
+    "The trusted release hash is passed explicitly to the validator. All39 fresh receipts, untouched proof inputs and current transitive public pins remain required; no numerical semantic field is relaxed.",
+    "Outer timeout and inner validator timeout bound the job. Default step conditions prevent success-map inspection after a failed guard. The exact219-file result and ready flag are required before a readiness marker is emitted.",
+    "Diagnostics/artifacts are preserved unconditionally. No source gate replay, Git ref/index operation or publication action is performed."
+  ],
+  "required_final_addendum": [
+    "Replace every placeholder with pins obtained from the authenticated complete relay payload.",
+    "Bind the final spec blob/hash and the workflow's single SPEC_SHA256 replacement. No other change is covered by this template review."
+  ],
+  "execution_performed": false,
+  "canonical_release_adopted": false,
+  "publication_performed": false
+}

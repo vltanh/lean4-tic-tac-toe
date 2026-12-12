@@ -1,0 +1,88 @@
+{
+  "format": "SECOND30-PUBLICATION-GUARD-FINAL-BINDING-READONLY-V1",
+  "reviewer": "components",
+  "verdict": "PASS",
+  "scope": "Exact final spec/workflow binding, completed-artifact provenance and frozen publication-guard boundary. No proof replay or guard execution.",
+  "inputs": {
+    "spec": {
+      "git_blob": "ddc868777cfe17c9297d3580392e6b1a4ac4f96e",
+      "bytes": 1014,
+      "sha256": "a83bba56d92ce2f9f9fea92fd57d04bcfcd8f46f2585ca247ddfb8ec47ae68a5"
+    },
+    "workflow": {
+      "git_blob": "61942ea8d605d0820953938ebdffdb945e464d09",
+      "bytes": 6877,
+      "sha256": "eb2b553737dac634163caedf77155b9e9a79438cdb040607dcf824ad1630eca2"
+    },
+    "workflow_template": {
+      "git_blob": "a5229a22db11d45460910f855d1e34726f564c5e",
+      "bytes": 6844,
+      "sha256": "c48ff499ca82fbe00fae206778fdeba8b53be656ff14c70f9544a2739f688098",
+      "readback_exact": true
+    },
+    "driver": {
+      "git_blob": "2d3a07bd570483d0ad296e9fa63146fcac15eec8",
+      "bytes": 9389,
+      "sha256": "4422eb583727fc35cbb2ffe34c104e3909db1b8cf63a50ae019067b74acecf40"
+    },
+    "template_independent_review": {
+      "git_blob": "e387202bc0907cfa48ec0ca0399d71e7280423e4",
+      "bytes": 3164,
+      "sha256": "cd887bbd80926995a859b908589abe0d12c548ca5b43646a0e0eb305d04fba8c",
+      "readback_exact": true
+    },
+    "relay_manifest": {
+      "git_blob": "78f5d22dfd2cea0ec13aa4148d2cac94199b6915",
+      "bytes": 6270,
+      "sha256": "06198c251a1d2447737172e695b23800f6d738e4858313e8d5b0ff76cc265962",
+      "readback_exact": true
+    },
+    "actual_release": {
+      "git_blob": "2fffeb310b658863f133c4296b3b198933ec7962",
+      "bytes": 497619,
+      "sha256": "d7610d687d45ce0946c6c8b92beb39ad06d2d9d837e1327be2791172e8d2ac10",
+      "readback_exact": true
+    },
+    "root_recovery_check": {
+      "git_blob": "f78358186bd5cab87a6f0d615bcfe7e7488a9398",
+      "bytes": 1874,
+      "sha256": "474fe7e4e7e368a21d55479d5395b2647bd3b09a633f2f1dda46f29a98e8268e",
+      "readback_exact": true
+    }
+  },
+  "live_checks": {
+    "source_run": 48957228457,
+    "source_status": "completed",
+    "source_conclusion": "success",
+    "source_head": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+    "relay_run": 48960708358,
+    "inspection_job": 150589039226,
+    "inspection_and_16_parts_success": true,
+    "live_inspection_manifest_byte_identical_to_committed": true,
+    "bundle_commit": "d4cb8827183754571bd2becaf0a3c29a20599145",
+    "bundle_path": "exploration/recovery_checkpoint/progress050/canonical39_fresh_bundle.json.gz",
+    "bundle_path_git_blob_and_bytes_match_spec": true,
+    "all_compressed_raw_release_pins_match_live_manifest": true,
+    "exact_one_workflow_hash_substitution": true,
+    "all_39_release_mode_path_complete_fields_match_frozen004": true,
+    "raw_bytes": 21004302,
+    "raw_within_unchanged_96MiB_limit": true
+  },
+  "findings": [
+    "The final workflow is byte-for-byte the reviewed template with its single spec-hash placeholder replaced; no commands, timeouts, permissions, proof code or gate comparisons changed.",
+    "The spec binds the successful immutable canonical run, exact recovered bundle commit/path, compressed and raw pins, release pin and immutable047 publication drafts.",
+    "The committed relay manifest exactly equals the live successful inspection output. The exact release blob was independently fetched and SHA256 checked against both spec and manifest.",
+    "All39 release comparison IDs, receipt paths, complete fields and invocation modes match the frozen004 contract; early33 alone remains module mode and strict semantic flags remain true.",
+    "The driver still requires the complete current public proof closure, seven exact reviewed drafts, the unchanged publication004 validator and the trusted actual release hash. Workflow additionally requires219 exact publication paths.",
+    "Only disposable checkout files and result artifacts are written. Contents permission is read-only; no source replay, ref/index mutation or automatic publication command is present."
+  ],
+  "limits": [
+    "The compressed artifact was not redownloaded or decompressed by this review; byte authority comes from the reviewed successful relay plus exact live/committed manifest agreement and root's authenticated recovery record.",
+    "The final publication guard has not run in this review and remains mandatory before root publishes."
+  ],
+  "native_execution_performed": false,
+  "source_gates_replayed": false,
+  "publication_guard_executed": false,
+  "git_refs_changed": false,
+  "publication_claimed": false
+}

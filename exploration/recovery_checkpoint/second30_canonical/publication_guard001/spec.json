@@ -1,0 +1,24 @@
+{
+  "format": "SECOND30-PUBLICATION-GUARD-SPEC-V1",
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "canonical_run_id": 48957228457,
+  "canonical_run_conclusion": "success",
+  "canonical_bundle_commit": "d4cb8827183754571bd2becaf0a3c29a20599145",
+  "canonical_bundle_path": "exploration/recovery_checkpoint/progress050/canonical39_fresh_bundle.json.gz",
+  "canonical_bundle_compressed": {
+    "bytes": 5408743,
+    "git_blob": "9af55d4fd2b000a98e0f78e38c1cf64d510c6e45",
+    "sha256": "bc48b57523559edd10749271c3e05de8fca1efdc473a074dccc6cf8ba80aba9d"
+  },
+  "canonical_bundle_raw": {
+    "bytes": 21004302,
+    "git_blob": "be3dca0fff44fbbbfd65aa7cba24cf1891a5ad54",
+    "sha256": "82764acd9d3ba2392bf6b1fb9ca19c55bee567a14bce2e4a68ad85fd08652f96"
+  },
+  "release": {
+    "bytes": 497619,
+    "git_blob": "2fffeb310b658863f133c4296b3b198933ec7962",
+    "sha256": "d7610d687d45ce0946c6c8b92beb39ad06d2d9d837e1327be2791172e8d2ac10"
+  },
+  "draft_commit": "ac9041f4ad13cac016e988aac25c44137788fcde"
+}
