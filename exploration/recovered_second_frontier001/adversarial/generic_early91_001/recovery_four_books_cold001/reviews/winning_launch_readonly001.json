@@ -1,0 +1,48 @@
+{
+  "format": "SHARED91-EXACT64-COLD-LAUNCH-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Restore, immutable launch authority, CLI sequencing and lossless result export. Components separately reviews the mathematical cold checker.",
+  "inputs": {
+    "restore": {
+      "blob": "911717d1bcd7b970f5e936f3f5f741cefe03d230",
+      "bytes": 5226,
+      "sha256": "8223a84db1f652428c937f35a1fe6bd069b5055cb5ecdbaa8e75d17c4a5c1119"
+    },
+    "proposal": {
+      "blob": "457c7b8fb9faa6509e8f8f66f8f816e9da4b7335",
+      "bytes": 1712,
+      "sha256": "5228c480e14edc45e0ed022153ed5b98cd6b28a988a21efc892d1219908ffe8e"
+    },
+    "workflow": {
+      "blob": "f3f818aa5916f2203722eb3bd3ad72f346e648ce",
+      "bytes": 6249,
+      "sha256": "aaf5634f29c151ce23a041da041ee562806cb0a75acef93829f14b89b7d7e2e4"
+    },
+    "verify": {
+      "blob": "fae07809f697a5245c71a002d73e1cddf8f2f846",
+      "bytes": 18101,
+      "sha256": "458dc8dcda1572c78d04f059ba7436adaa27ac4bc8f0761090b28b743bca82c5"
+    },
+    "dependencies": {
+      "blob": "8dae8c5c08c2a76e39ae68cf2a68c9c9d1f1679f",
+      "bytes": 4306,
+      "sha256": "19a62e7bcfed865726472d8d9dd89ab529bbaf3f388bc392b754b29aa59be967"
+    }
+  },
+  "checks": [
+    "The workflow authenticates the exact proposal and its five files before executing any restored helper. The proposal, restore, verifier and dependencies hashes match the fetched final bytes.",
+    "Restore authenticates the complete pinned gzip/raw bundle and all419 embedded members, rejecting duplicate JSON keys, noncanonical paths and content mismatches. It writes only the exact67 candidate JSON files under a fresh input directory.",
+    "The selected final pass006 snapshot requires64 distinct listed parents, complete-index equality, zero unknown children, exact catalog/missing/per-parent hashes and an empty missing list. These are candidate integrity conditions only; the restore manifest explicitly requires the cold replay.",
+    "The mandatory independent geometry invocation precedes fresh all-leaf replay. The verifier binds its exact dependency manifest before importing public runtime code, checks the requested report SHA and emits only an exact64-subset receipt after replay and restored-runtime checks.",
+    "The workflow uses only contents:read and pinned Actions, has narrow code/input triggers, separate bounded geometry/replay steps and no ref/publication writes. The selected ordinary subset never becomes a whole-main24 claim.",
+    "Result export runs only after helper authentication and labels the whole main24 claim false. Exact JSON files are preserved as base64 members with raw/compressed hashes and completion markers; always-run artifact upload preserves candidate inputs and diagnostic logs."
+  ],
+  "limits": [
+    "No candidate bundle was downloaded or executed during this static review.",
+    "No source/archive replay or completion claim is made by this audit."
+  ],
+  "no_native_execution": true,
+  "no_git_ref_changes": true,
+  "findings": []
+}

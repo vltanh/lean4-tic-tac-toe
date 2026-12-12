@@ -1,0 +1,124 @@
+name: Cold replay of 64 shared91 finite books
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared91_four_books_cold.yml'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/verify.py'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/dependencies.json'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/restore.py'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/proposal_manifest.json'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/input_bundle.json.gz'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shared91-cold64-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cold64:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TASK_DIR: 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Read exact research checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate code and recovered candidate payload
+        id: authenticate
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          import ast, hashlib, json, os
+          from pathlib import Path
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          raw = (here / "proposal_manifest.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == "5228c480e14edc45e0ed022153ed5b98cd6b28a988a21efc892d1219908ffe8e"
+          manifest = json.loads(raw)
+          assert manifest["format"] == "SHARED91-EXACT64-COLD-LAUNCH-V1"
+          assert manifest["complete_source_or_subset_claimed_by_manifest"] is False
+          assert set(manifest["files"]) == {"verify.py", "dependencies.json", "README.md", "restore.py", "input_bundle.json.gz"}
+          for name, pin in manifest["files"].items():
+              path = here / name
+              assert path.is_file() and not path.is_symlink()
+              data = path.read_bytes()
+              assert len(data) == pin["bytes"] and hashlib.sha256(data).hexdigest() == pin["sha256"]
+              if path.suffix == ".py":
+                  ast.parse(data, filename=str(path))
+          print("Exact cold64 code and recovered bundle authenticated.")
+          PY
+      - name: Restore only the final candidate JSON snapshot
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 150s python3 -B -u "$TASK_DIR/restore.py"
+      - name: Independent exact-domain geometry preflight
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 150s python3 -B -u "$TASK_DIR/verify.py" --geometry-only --report "$TASK_DIR/results/geometry.json" 2>&1 | tee "$TASK_DIR/results/geometry.log"
+      - name: Fresh all-leaf finite-source replay
+        timeout-minutes: 36
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 2100s python3 -B -u "$TASK_DIR/verify.py" --candidate-report "$TASK_DIR/input/report.json" --report-sha256 6c75b3972cf3a2856b2f7a5027c13b05375d1b248ae30e447733364965d8531f --report "$TASK_DIR/results/verified.json" 2>&1 | tee "$TASK_DIR/results/verify.log"
+      - name: Export exact results, including incomplete diagnostics
+        if: always() && steps.authenticate.outcome == 'success'
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          import base64, gzip, hashlib, json, os
+          from pathlib import Path
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          files = {}
+          folder = here / "results"
+          if folder.is_dir():
+              for path in sorted(folder.glob("*.json")):
+                  assert path.is_file() and not path.is_symlink()
+                  raw = path.read_bytes()
+                  assert len(raw) <= 8 << 20
+                  files[str(path.relative_to(here))] = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(), "encoding": "base64", "content": base64.b64encode(raw).decode()}
+          payload = {"format": "SHARED91-EXACT64-COLD-RESULT-EXPORT-V1", "files": files, "whole_main24_claimed": False}
+          raw = (json.dumps(payload, sort_keys=True, separators=(",", ":")) + "\n").encode()
+          packed = gzip.compress(raw, compresslevel=9, mtime=0)
+          out = here / "exports"
+          out.mkdir(exist_ok=True)
+          (out / "results.json.gz").write_bytes(packed)
+          meta = {"gzip": {"bytes": len(packed), "sha256": hashlib.sha256(packed).hexdigest()}, "json": {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}, "file_count": len(files)}
+          (out / "manifest.json").write_text(json.dumps(meta, sort_keys=True) + "\n")
+          print("SHARED91_COLD64_RESULTS_BEGIN " + json.dumps(meta, sort_keys=True), flush=True)
+          text = base64.b64encode(packed).decode()
+          for start in range(0, len(text), 4096):
+              print(text[start:start + 4096], flush=True)
+          print("SHARED91_COLD64_RESULTS_END", flush=True)
+          PY
+      - name: Preserve complete and failed gate artifacts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: shared91-cold64-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.TASK_DIR }}/results/
+            ${{ env.TASK_DIR }}/exports/
+            ${{ env.TASK_DIR }}/input/
+            ${{ env.TASK_DIR }}/proposal_manifest.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,5406 @@
+{
+  "format": "SHARED91-EXACT64-ADAPTER-INCLUSION-GEOMETRY-V1",
+  "geometry_only": true,
+  "source_or_adapter_completion_claimed": false,
+  "source_scope": {
+    "main24_required_single_four_roots": 4770,
+    "selected_flag2_roots": 64,
+    "selected_flag3_roots": 0,
+    "selected_carrier_delegated_roots": 0
+  },
+  "normal_first_block_X7_91": {
+    "selected_bindings": 64,
+    "full_conditional_domain": 3022,
+    "selected_q6": 24,
+    "required_virtual_q7": "root forced hole h",
+    "actual_O6": "h",
+    "actual_O7": 24,
+    "all_final_occupied_sets_equal": true
+  },
+  "ordinary_shared91_initial_X6": {
+    "selected_ordered_X6_X7_histories": 256,
+    "forced_histories": 43,
+    "distinct_forced_X6": 4,
+    "quiet_histories": 213,
+    "all_final_occupied_sets_equal": true
+  },
+  "current_candidate_flag2_overlap": "Unknown without the latest union selector; finite entries are adopted only for final zero tokens.",
+  "rows": [
+    {
+      "index": 34,
+      "x7": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        91,
+        93
+      ],
+      "source_forced_O7": 9,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          93
+        ],
+        "O6": 9,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 9
+        },
+        {
+          "x6": [
+            1,
+            5,
+            7,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 9
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 9
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            7,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 9
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "x7": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        91,
+        93
+      ],
+      "source_forced_O7": 8,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          6,
+          7,
+          9,
+          93
+        ],
+        "O6": 8,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            5,
+            7,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            7,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "x7": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        91,
+        93
+      ],
+      "source_forced_O7": 7,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          93
+        ],
+        "O6": 7,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 7
+        },
+        {
+          "x6": [
+            1,
+            5,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 7
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 7
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 7
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "x7": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          7,
+          8,
+          9,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            5,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            5,
+            7,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            5,
+            7,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "x7": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        91,
+        93
+      ],
+      "source_forced_O7": 5,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          7,
+          8,
+          9,
+          93
+        ],
+        "O6": 5,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 5
+        },
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 5
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            9,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 5
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            8,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 5
+        }
+      ]
+    },
+    {
+      "index": 494,
+      "x7": [
+        1,
+        10,
+        11,
+        12,
+        13,
+        91,
+        93
+      ],
+      "source_forced_O7": 14,
+      "normal_first91": {
+        "x6": [
+          1,
+          10,
+          11,
+          12,
+          13,
+          93
+        ],
+        "O6": 14,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 14
+        },
+        {
+          "x6": [
+            1,
+            10,
+            12,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 14
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 14
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 14
+        }
+      ]
+    },
+    {
+      "index": 659,
+      "x7": [
+        1,
+        10,
+        11,
+        12,
+        14,
+        91,
+        93
+      ],
+      "source_forced_O7": 13,
+      "normal_first91": {
+        "x6": [
+          1,
+          10,
+          11,
+          12,
+          14,
+          93
+        ],
+        "O6": 13,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 13
+        },
+        {
+          "x6": [
+            1,
+            10,
+            12,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 13
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 13
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 13
+        }
+      ]
+    },
+    {
+      "index": 704,
+      "x7": [
+        1,
+        10,
+        11,
+        13,
+        14,
+        91,
+        93
+      ],
+      "source_forced_O7": 12,
+      "normal_first91": {
+        "x6": [
+          1,
+          10,
+          11,
+          13,
+          14,
+          93
+        ],
+        "O6": 12,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            10,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        }
+      ]
+    },
+    {
+      "index": 713,
+      "x7": [
+        1,
+        10,
+        12,
+        13,
+        14,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          10,
+          12,
+          13,
+          14,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            10,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            10,
+            12,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            10,
+            12,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 714,
+      "x7": [
+        1,
+        11,
+        12,
+        13,
+        14,
+        91,
+        93
+      ],
+      "source_forced_O7": 10,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          12,
+          13,
+          14,
+          93
+        ],
+        "O6": 10,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 10
+        },
+        {
+          "x6": [
+            1,
+            11,
+            13,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 10
+        },
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 10
+        },
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 10
+        }
+      ]
+    },
+    {
+      "index": 1091,
+      "x7": [
+        1,
+        2,
+        6,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          2,
+          6,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 2,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            2,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            2,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            2,
+            6,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1092,
+      "x7": [
+        1,
+        3,
+        6,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          3,
+          6,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 3,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            3,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            3,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            3,
+            6,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1093,
+      "x7": [
+        1,
+        4,
+        6,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          6,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            4,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            4,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            4,
+            6,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1094,
+      "x7": [
+        1,
+        5,
+        6,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          6,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            5,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1099,
+      "x7": [
+        1,
+        6,
+        7,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          7,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1104,
+      "x7": [
+        1,
+        6,
+        8,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          8,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1110,
+      "x7": [
+        1,
+        6,
+        9,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          9,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            9,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            9,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            9,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1117,
+      "x7": [
+        1,
+        6,
+        10,
+        11,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          10,
+          11,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            10,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            10,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1138,
+      "x7": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 20,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          8,
+          12,
+          16,
+          93
+        ],
+        "O6": 20,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 20
+        },
+        {
+          "x6": [
+            1,
+            4,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 20
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 20
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 20
+        }
+      ]
+    },
+    {
+      "index": 1161,
+      "x7": [
+        1,
+        6,
+        11,
+        12,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          12,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1206,
+      "x7": [
+        1,
+        6,
+        11,
+        13,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          13,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            13,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            13,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1261,
+      "x7": [
+        1,
+        6,
+        11,
+        14,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          14,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            14,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            14,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            14,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1327,
+      "x7": [
+        1,
+        6,
+        11,
+        15,
+        16,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          15,
+          16,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            15,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            15,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            15,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        }
+      ]
+    },
+    {
+      "index": 1495,
+      "x7": [
+        1,
+        2,
+        7,
+        12,
+        17,
+        91,
+        93
+      ],
+      "source_forced_O7": 22,
+      "normal_first91": {
+        "x6": [
+          1,
+          2,
+          7,
+          12,
+          17,
+          93
+        ],
+        "O6": 22,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            12,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 2,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 22
+        },
+        {
+          "x6": [
+            1,
+            2,
+            12,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 22
+        },
+        {
+          "x6": [
+            1,
+            2,
+            7,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 22
+        },
+        {
+          "x6": [
+            1,
+            2,
+            7,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 22
+        }
+      ]
+    },
+    {
+      "index": 1769,
+      "x7": [
+        1,
+        6,
+        11,
+        16,
+        17,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          16,
+          17,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        }
+      ]
+    },
+    {
+      "index": 2001,
+      "x7": [
+        1,
+        3,
+        8,
+        13,
+        18,
+        91,
+        93
+      ],
+      "source_forced_O7": 23,
+      "normal_first91": {
+        "x6": [
+          1,
+          3,
+          8,
+          13,
+          18,
+          93
+        ],
+        "O6": 23,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            13,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 3,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 23
+        },
+        {
+          "x6": [
+            1,
+            3,
+            13,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 23
+        },
+        {
+          "x6": [
+            1,
+            3,
+            8,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 23
+        },
+        {
+          "x6": [
+            1,
+            3,
+            8,
+            13,
+            91,
+            93
+          ],
+          "x7_arrival": 18,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 23
+        }
+      ]
+    },
+    {
+      "index": 2224,
+      "x7": [
+        1,
+        6,
+        11,
+        16,
+        18,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          16,
+          18,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 18,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        }
+      ]
+    },
+    {
+      "index": 2379,
+      "x7": [
+        1,
+        15,
+        16,
+        17,
+        18,
+        91,
+        93
+      ],
+      "source_forced_O7": 19,
+      "normal_first91": {
+        "x6": [
+          1,
+          15,
+          16,
+          17,
+          18,
+          93
+        ],
+        "O6": 19,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            16,
+            17,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 19
+        },
+        {
+          "x6": [
+            1,
+            15,
+            17,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 19
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 19
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 18,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 19
+        }
+      ]
+    },
+    {
+      "index": 2784,
+      "x7": [
+        1,
+        6,
+        11,
+        16,
+        19,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          16,
+          19,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 19,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        }
+      ]
+    },
+    {
+      "index": 2939,
+      "x7": [
+        1,
+        15,
+        16,
+        17,
+        19,
+        91,
+        93
+      ],
+      "source_forced_O7": 18,
+      "normal_first91": {
+        "x6": [
+          1,
+          15,
+          16,
+          17,
+          19,
+          93
+        ],
+        "O6": 18,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            16,
+            17,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 18
+        },
+        {
+          "x6": [
+            1,
+            15,
+            17,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 18
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 18
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 19,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 18
+        }
+      ]
+    },
+    {
+      "index": 3044,
+      "x7": [
+        1,
+        15,
+        16,
+        18,
+        19,
+        91,
+        93
+      ],
+      "source_forced_O7": 17,
+      "normal_first91": {
+        "x6": [
+          1,
+          15,
+          16,
+          18,
+          19,
+          93
+        ],
+        "O6": 17,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            16,
+            18,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 17
+        },
+        {
+          "x6": [
+            1,
+            15,
+            18,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 17
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 18,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 17
+        },
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 19,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 17
+        }
+      ]
+    },
+    {
+      "index": 3058,
+      "x7": [
+        1,
+        15,
+        17,
+        18,
+        19,
+        91,
+        93
+      ],
+      "source_forced_O7": 16,
+      "normal_first91": {
+        "x6": [
+          1,
+          15,
+          17,
+          18,
+          19,
+          93
+        ],
+        "O6": 16,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            17,
+            18,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            15,
+            18,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            15,
+            17,
+            19,
+            91,
+            93
+          ],
+          "x7_arrival": 18,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            15,
+            17,
+            18,
+            91,
+            93
+          ],
+          "x7_arrival": 19,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        }
+      ]
+    },
+    {
+      "index": 3197,
+      "x7": [
+        1,
+        4,
+        8,
+        12,
+        20,
+        91,
+        93
+      ],
+      "source_forced_O7": 16,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          8,
+          12,
+          20,
+          93
+        ],
+        "O6": 16,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            12,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            4,
+            12,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            12,
+            91,
+            93
+          ],
+          "x7_arrival": 20,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        }
+      ]
+    },
+    {
+      "index": 3441,
+      "x7": [
+        1,
+        4,
+        8,
+        16,
+        20,
+        91,
+        93
+      ],
+      "source_forced_O7": 12,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          8,
+          16,
+          20,
+          93
+        ],
+        "O6": 12,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            4,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        },
+        {
+          "x6": [
+            1,
+            4,
+            8,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 20,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 12
+        }
+      ]
+    },
+    {
+      "index": 3464,
+      "x7": [
+        1,
+        6,
+        11,
+        16,
+        20,
+        91,
+        93
+      ],
+      "source_forced_O7": 21,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          11,
+          16,
+          20,
+          93
+        ],
+        "O6": 21,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 21
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 20,
+          "route": "forced_h_then24",
+          "O6": 21,
+          "O7": 24
+        }
+      ]
+    },
+    {
+      "index": 3471,
+      "x7": [
+        1,
+        4,
+        12,
+        16,
+        20,
+        91,
+        93
+      ],
+      "source_forced_O7": 8,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          12,
+          16,
+          20,
+          93
+        ],
+        "O6": 8,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            4,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            4,
+            12,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        },
+        {
+          "x6": [
+            1,
+            4,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 20,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 8
+        }
+      ]
+    },
+    {
+      "index": 3475,
+      "x7": [
+        1,
+        8,
+        12,
+        16,
+        20,
+        91,
+        93
+      ],
+      "source_forced_O7": 4,
+      "normal_first91": {
+        "x6": [
+          1,
+          8,
+          12,
+          16,
+          20,
+          93
+        ],
+        "O6": 4,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 4
+        },
+        {
+          "x6": [
+            1,
+            8,
+            16,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 4
+        },
+        {
+          "x6": [
+            1,
+            8,
+            12,
+            20,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 4
+        },
+        {
+          "x6": [
+            1,
+            8,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 20,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 4
+        }
+      ]
+    },
+    {
+      "index": 3974,
+      "x7": [
+        1,
+        6,
+        7,
+        11,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 16,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          7,
+          11,
+          21,
+          93
+        ],
+        "O6": 16,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            6,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "forced_h_then24",
+          "O6": 16,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            11,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 16
+        }
+      ]
+    },
+    {
+      "index": 4246,
+      "x7": [
+        1,
+        2,
+        6,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          2,
+          6,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 2,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            2,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            2,
+            6,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            2,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4247,
+      "x7": [
+        1,
+        3,
+        6,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          3,
+          6,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 3,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            3,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            3,
+            6,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            3,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4248,
+      "x7": [
+        1,
+        4,
+        6,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          6,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            4,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            4,
+            6,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            4,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4249,
+      "x7": [
+        1,
+        5,
+        6,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          6,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            5,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            5,
+            6,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4254,
+      "x7": [
+        1,
+        6,
+        7,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          7,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            7,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            7,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4259,
+      "x7": [
+        1,
+        6,
+        8,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          8,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            8,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            8,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4265,
+      "x7": [
+        1,
+        6,
+        9,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          9,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            9,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            9,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            9,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4272,
+      "x7": [
+        1,
+        6,
+        10,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          10,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            10,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            10,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            10,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4276,
+      "x7": [
+        1,
+        2,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          2,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 2,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            2,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            2,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            2,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4277,
+      "x7": [
+        1,
+        3,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          3,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 3,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            3,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            3,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            3,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4278,
+      "x7": [
+        1,
+        4,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          4,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 4,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            4,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            4,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            4,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4279,
+      "x7": [
+        1,
+        5,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          5,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 5,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            5,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            5,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            5,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4281,
+      "x7": [
+        1,
+        7,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          7,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 7,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            7,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            7,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            7,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4282,
+      "x7": [
+        1,
+        8,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          8,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 8,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            8,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            8,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            8,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4283,
+      "x7": [
+        1,
+        9,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          9,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 9,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            9,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            9,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            9,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4284,
+      "x7": [
+        1,
+        10,
+        11,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          10,
+          11,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 10,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            10,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            10,
+            11,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4289,
+      "x7": [
+        1,
+        6,
+        12,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          12,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            12,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4294,
+      "x7": [
+        1,
+        11,
+        12,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          12,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            12,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 12,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            12,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4299,
+      "x7": [
+        1,
+        6,
+        13,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          13,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            13,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            13,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            13,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4304,
+      "x7": [
+        1,
+        11,
+        13,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          13,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            13,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 13,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            11,
+            13,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            13,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4310,
+      "x7": [
+        1,
+        6,
+        14,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          14,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            14,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            14,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            14,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4315,
+      "x7": [
+        1,
+        11,
+        14,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          14,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            14,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 14,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            11,
+            14,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            14,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4322,
+      "x7": [
+        1,
+        6,
+        15,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          15,
+          16,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            15,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            15,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4327,
+      "x7": [
+        1,
+        11,
+        15,
+        16,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          15,
+          16,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            15,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 15,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            11,
+            15,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            15,
+            16,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    },
+    {
+      "index": 4426,
+      "x7": [
+        1,
+        6,
+        16,
+        17,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 11,
+      "normal_first91": {
+        "x6": [
+          1,
+          6,
+          16,
+          17,
+          21,
+          93
+        ],
+        "O6": 11,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            16,
+            17,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 6,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            17,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "forced_h_then24",
+          "O6": 11,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            6,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 11
+        }
+      ]
+    },
+    {
+      "index": 4431,
+      "x7": [
+        1,
+        11,
+        16,
+        17,
+        21,
+        91,
+        93
+      ],
+      "source_forced_O7": 6,
+      "normal_first91": {
+        "x6": [
+          1,
+          11,
+          16,
+          17,
+          21,
+          93
+        ],
+        "O6": 6,
+        "X7": 91,
+        "O7": 24
+      },
+      "ordinary_shared91_predecessors": [
+        {
+          "x6": [
+            1,
+            16,
+            17,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 11,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            17,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 16,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            21,
+            91,
+            93
+          ],
+          "x7_arrival": 17,
+          "route": "forced_h_then24",
+          "O6": 6,
+          "O7": 24
+        },
+        {
+          "x6": [
+            1,
+            11,
+            16,
+            17,
+            91,
+            93
+          ],
+          "x7_arrival": 21,
+          "route": "quiet24_then_h",
+          "O6": 24,
+          "O7": 6
+        }
+      ]
+    }
+  ]
+}

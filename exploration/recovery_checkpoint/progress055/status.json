@@ -1,0 +1,75 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1",
+  "checkpoint": 55,
+  "parent": "957e03f2943e6d43c7d52168e3468b24536360ae",
+  "public_pr": 3,
+  "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "ordinary_empty_board_solved": false,
+  "complete_first_move_class": false,
+  "new_concrete_lean_instances": false,
+  "public_ci": {
+    "passed": 119,
+    "total": 121,
+    "failed": 0,
+    "complete": false
+  },
+  "shadow64": {
+    "discovery_run": 48962193903,
+    "complete_candidate_parents": 64,
+    "flat_h8_leaf_bindings": 7104,
+    "distinct_h8_boards": 6828,
+    "unknown": 0,
+    "cold_replay_pending": true,
+    "root_read_checker_restore_workflow": true,
+    "all_10_text_file_hashes_rechecked": true,
+    "immutable_mathematical_and_launch_reviews": "PASS",
+    "full_main24_completed": false
+  },
+  "quiet33_main": {
+    "source_run": 48959622353,
+    "finals_both_recovered": true,
+    "relay_run": 48964126084,
+    "profile_coverage": [
+      6813015,
+      6815576
+    ],
+    "union_original_rows": 18780,
+    "union_attempt_records": 6174,
+    "union_candidate_coverage_unknown": true,
+    "union_pin": {
+      "bytes": 9354070,
+      "sha256": "f46467d6a3cfd38eeee10623ca06475288577d4bedcb34d25e5ac736670b7483",
+      "git_blob": "318e8d9e0b75613c01431c04d77387e57b9e714b"
+    }
+  },
+  "quiet33_midpoint": {
+    "quiet_continuation_run": 48964126042,
+    "all_single_four_domain": 56,
+    "observed_uncovered_four": 44,
+    "exact_domain_independently_regenerated": true,
+    "finite_source_completed": false
+  },
+  "main24_next_seed": {
+    "positive": {
+      "bytes": 4010510,
+      "sha256": "1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3",
+      "records": 12570,
+      "git_blob": "e4268ee0e2a182b0b0e621a1387da748026f33e7",
+      "path": "exploration/recovery_checkpoint/progress055/main24_positive_union003.jsonl"
+    },
+    "attempts": {
+      "bytes": 3591252,
+      "sha256": "1a600cbf9eacf8bef7cd17db5491933256e4599c0cce794b44be9b8b38247fb4",
+      "records": 8580,
+      "git_blob": "caaf0808fd4a54e10b51ecd44202c4bdb4e14e32",
+      "path": "exploration/recovery_checkpoint/progress055/main24_attempts_union003.jsonl"
+    }
+  },
+  "main60": {
+    "source_run": 48959622395,
+    "both_jobs_success": true,
+    "logs_recovered": true,
+    "journal_authentication_pending": true
+  },
+  "research_only": true
+}

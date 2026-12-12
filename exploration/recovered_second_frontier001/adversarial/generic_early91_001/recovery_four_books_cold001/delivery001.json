@@ -1,0 +1,116 @@
+{
+  "format": "SHARED91-EXACT64-COLD-DELIVERY-V1",
+  "files": [
+    {
+      "path": ".github/workflows/shared91_four_books_cold.yml",
+      "git_blob": "f3f818aa5916f2203722eb3bd3ad72f346e648ce",
+      "bytes": 6249,
+      "sha256": "aaf5634f29c151ce23a041da041ee562806cb0a75acef93829f14b89b7d7e2e4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/adapter_inclusion_geometry.json",
+      "git_blob": "4e71ef3b241d5fb2df6386a2a9a82a3cf0b2e905",
+      "bytes": 90907,
+      "sha256": "1846d6a5735769c0ac4d5d87239b54f636762f56f6fdc4ff58da46f8a7a6c4e7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/dependencies.json",
+      "git_blob": "8dae8c5c08c2a76e39ae68cf2a68c9c9d1f1679f",
+      "bytes": 4306,
+      "sha256": "19a62e7bcfed865726472d8d9dd89ab529bbaf3f388bc392b754b29aa59be967"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/input_bundle.json.gz",
+      "git_blob": "ed1ef79f025ccaa4c84dae2ec623e5a9cd77778d",
+      "bytes": 1073233,
+      "sha256": "f7f16f354858f1b11abfae8e2847690e0227616ad72ca0f557f92a84aa701458"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/proposal_manifest.json",
+      "git_blob": "457c7b8fb9faa6509e8f8f66f8f816e9da4b7335",
+      "bytes": 1712,
+      "sha256": "5228c480e14edc45e0ed022153ed5b98cd6b28a988a21efc892d1219908ffe8e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/README.md",
+      "git_blob": "807263562b8f858dc2f8e7b93f064236009360af",
+      "bytes": 4572,
+      "sha256": "73211742eb7a36472aac4d73d7428678cd927e7faec6f1df70a346e2210dd73c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/recovery_record.json",
+      "git_blob": "ddbf0b799a4606b53b622580012addd405dc65aa",
+      "bytes": 2959,
+      "sha256": "7852bdc4e2cc9536381ce80fd752745cfd29eda8e78561e6b742e360c618b75b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/restore.py",
+      "git_blob": "911717d1bcd7b970f5e936f3f5f741cefe03d230",
+      "bytes": 5226,
+      "sha256": "8223a84db1f652428c937f35a1fe6bd069b5055cb5ecdbaa8e75d17c4a5c1119"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/reviews/components_readonly001.json",
+      "git_blob": "374863c4f795d5ed896787335761b6760bb9cf95",
+      "bytes": 15248,
+      "sha256": "873844568834cb39bde890896236e032de9ac091f835a9221ff575ef36711cbf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/reviews/winning_launch_readonly001.json",
+      "git_blob": "b0c139201cd05ad65e817cb6547b159eb6676a19",
+      "bytes": 3034,
+      "sha256": "2b86344d6842989ae5ed7f16c7d95bd54c41b2389c5fe93d38e907947a40ddab"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/verify.py",
+      "git_blob": "fae07809f697a5245c71a002d73e1cddf8f2f846",
+      "bytes": 18101,
+      "sha256": "458dc8dcda1572c78d04f059ba7436adaa27ac4bc8f0761090b28b743bca82c5"
+    }
+  ],
+  "file_count": 11,
+  "code_and_review_text_readback_verified": true,
+  "compressed_payload_authenticated_via_full_gzip_sha256_and_readback_utf8_envelope": "7726f540992956fe078c1459d630de89774be580",
+  "candidate_input_only_until_cold_gate": true,
+  "completed_subset_receipt_exists": false,
+  "whole_main24_complete": false,
+  "intended_trigger": ".github/workflows/shared91_four_books_cold.yml",
+  "all_other_recovery_and_proof_files_unchanged": true,
+  "checks_expected": {
+    "forced_roots": 64,
+    "root_children": 7104,
+    "distinct_H8_boards": 6828,
+    "flat_terminal_occurrences": 7104,
+    "max_reply_remaining": 1,
+    "continued_pure_fixtures": 2
+  },
+  "static_reviews": {
+    "mathematics": {
+      "name": "reviews/components_readonly001.json",
+      "blob": "374863c4f795d5ed896787335761b6760bb9cf95",
+      "bytes": 15248,
+      "sha256": "873844568834cb39bde890896236e032de9ac091f835a9221ff575ef36711cbf"
+    },
+    "launch": {
+      "name": "reviews/winning_launch_readonly001.json",
+      "blob": "b0c139201cd05ad65e817cb6547b159eb6676a19",
+      "bytes": 3034,
+      "sha256": "2b86344d6842989ae5ed7f16c7d95bd54c41b2389c5fe93d38e907947a40ddab"
+    }
+  },
+  "source_recovery": {
+    "run": 48962193903,
+    "job": 150593722824,
+    "source_head": "2b33eb3a1386ec8c8d54a12c21a204c8ab652fd0",
+    "gzip": {
+      "bytes": 1073233,
+      "sha256": "f7f16f354858f1b11abfae8e2847690e0227616ad72ca0f557f92a84aa701458"
+    },
+    "raw_json": {
+      "bytes": 7006545,
+      "sha256": "43acc2afdaa05a9b47c39bec06046fb8a67be4fa7a270c7369d6d7dbf3ca2e36"
+    },
+    "all419_member_hashes_checked": true
+  },
+  "no_native_or_python_execution_claimed": true
+}

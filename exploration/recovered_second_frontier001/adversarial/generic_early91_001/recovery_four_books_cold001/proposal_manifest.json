@@ -1,0 +1,47 @@
+{
+  "format": "SHARED91-EXACT64-COLD-LAUNCH-V1",
+  "scope": "Only the explicitly listed64 main24 forced-parent finite books; no whole-main24 or opening claim.",
+  "source_run": {
+    "id": 48962193903,
+    "job_id": 150593722824,
+    "attempt": 1,
+    "head_sha": "2b33eb3a1386ec8c8d54a12c21a204c8ab652fd0",
+    "conclusion": "success"
+  },
+  "files": {
+    "verify.py": {
+      "bytes": 18101,
+      "sha256": "458dc8dcda1572c78d04f059ba7436adaa27ac4bc8f0761090b28b743bca82c5",
+      "git_blob": "fae07809f697a5245c71a002d73e1cddf8f2f846"
+    },
+    "dependencies.json": {
+      "bytes": 4306,
+      "sha256": "19a62e7bcfed865726472d8d9dd89ab529bbaf3f388bc392b754b29aa59be967",
+      "git_blob": "8dae8c5c08c2a76e39ae68cf2a68c9c9d1f1679f"
+    },
+    "README.md": {
+      "bytes": 4572,
+      "sha256": "73211742eb7a36472aac4d73d7428678cd927e7faec6f1df70a346e2210dd73c",
+      "git_blob": "807263562b8f858dc2f8e7b93f064236009360af"
+    },
+    "restore.py": {
+      "bytes": 5226,
+      "sha256": "8223a84db1f652428c937f35a1fe6bd069b5055cb5ecdbaa8e75d17c4a5c1119",
+      "git_blob": "911717d1bcd7b970f5e936f3f5f741cefe03d230"
+    },
+    "input_bundle.json.gz": {
+      "bytes": 1073233,
+      "sha256": "f7f16f354858f1b11abfae8e2847690e0227616ad72ca0f557f92a84aa701458",
+      "git_blob": "ed1ef79f025ccaa4c84dae2ec623e5a9cd77778d"
+    }
+  },
+  "candidate_report_sha256": "6c75b3972cf3a2856b2f7a5027c13b05375d1b248ae30e447733364965d8531f",
+  "expected_geometry": {
+    "roots": 64,
+    "root_child_bindings": 7104,
+    "distinct_actual_H8_boards": 6828
+  },
+  "mandatory_python_geometry_preflight": true,
+  "mandatory_fresh_every_actual_terminal": true,
+  "complete_source_or_subset_claimed_by_manifest": false
+}
