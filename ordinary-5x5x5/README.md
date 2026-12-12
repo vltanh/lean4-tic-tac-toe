@@ -13,18 +13,29 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-The completed [second123 composition](recovered_second_1_123/README.md)
+The completed [second30 and second94 contracts](recovered_second_1_30/README.md)
+defend X2={1,30}, O2={31,62} and X2={1,94}, O2={62,91}. Each binds all
+121 third entries and 14,399 fourth interfaces. Their separate inventory
+gate checks five new third transports and all 595 fourth continuations,
+bringing the fixed-O2={33,62} inventory from 654 to **659 thirds**.
+The standard-O3={33,62,91} inventory remains **52,749 fourths**, with
+425 thirds using O3=91. The twelve known complete second-X choices after
+X1=1/O1=62 are **{0,4,30,37,57,67,87,94,120,121,123,124}**; the other
+111 legal choices remain outside the completed inventory. The whole
+second30 and second94 contracts are separate premises; they do not follow
+from the fixed-O2 third inventory alone. All **39 source, composition and
+inventory gates** have fresh canonical receipts. These are external
+Python/C++ proofs with existing source theorems as explicit premises.
+No complete first-move class, empty-board result, or new concrete Lean
+instance follows.
+
+The preceding [second123 composition](recovered_second_1_123/README.md)
 defends X2={1,123}, O2={31,62}, binding all 121 third entries and 14,399
-fourth interfaces to four complete ordinary source families and three prior
-third policies. Its exact inventory gate adds **109 thirds**, bringing the
-fixed-O2={33,62} inventory to **654 thirds**. The standard-O3={33,62,91}
-inventory remains **52,749 fourths**, with 425 thirds using O3=91.
-The ten known complete second-X choices after X1=1/O1=62 are
-**{0,4,37,57,67,87,120,121,123,124}**; the other 113 legal choices remain
-outside this inventory. No complete first-move class or empty-board result
-follows. All 32 source/composition gates and the separate inventory gate
-have fresh canonical receipts. These concrete archives remain external
-Python/C++ proofs, with existing source theorems as explicit premises.
+fourth interfaces to four complete ordinary source families and three
+prior third policies. Its 109 transported thirds raised the inventory
+from 545 to **654 thirds**, and its whole strategy brought the known
+second-X choices to ten at that milestone. Its 32 source/composition
+receipts and separate inventory receipt remain unchanged.
 
 The earlier [third and second-position composition](recovered_third_1_91_120/README.md)
 defends `X3={1,91,120}` against `O2={33,62}`, by playing O3=31.
