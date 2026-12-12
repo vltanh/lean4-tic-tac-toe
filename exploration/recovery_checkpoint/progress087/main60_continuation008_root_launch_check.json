@@ -1,0 +1,107 @@
+{
+  "format": "MAIN60-CONTINUATION008-ROOT-LAUNCH-CHECK-V1",
+  "status": "PASS",
+  "all18_driver_and8_workflow_replacements_reproduced": true,
+  "all63_prior_input_pins_unchanged": true,
+  "all4_new_core_files_rehashed": true,
+  "new_static_input_count": 74,
+  "new_fixed_input_count": 75,
+  "new_prepared_input_count": 88,
+  "prior007_validator_read": true,
+  "exact_prior_result_pins_match_checkpoint086": true,
+  "fresh_required_boundaries": [
+    {
+      "records": 29740,
+      "covered": 7062450,
+      "retained_originals": 29570
+    },
+    {
+      "records": 32282,
+      "covered": 7090261,
+      "retained_originals": 32087
+    },
+    {
+      "records": 33723,
+      "covered": 7102469,
+      "retained_originals": 33528
+    }
+  ],
+  "limits_unchanged": {
+    "rss_kib": 245760,
+    "rebuild_seconds": 600,
+    "worker_seconds": 170,
+    "worker_reconstruct_seconds": 600,
+    "queries_per_round": 512,
+    "rounds": 3,
+    "child_timeout_seconds": 900,
+    "run_budget_seconds": 3900
+  },
+  "profile_unchanged": true,
+  "worker_admission_cleanup_export_unchanged": true,
+  "candidate_only": true,
+  "complete_source": false,
+  "python_or_native_executed_by_root": false,
+  "final_delivery": {
+    "git_blob": "714ddf4f702a59ae2f47a8fca3252d4f561d3a4e",
+    "bytes": 3414,
+    "sha256": "e3a82400c6bf2593997b14df2a929225b32bc37280de198dbac7cffcee7ece7d"
+  },
+  "files_authentication": {
+    "status": "PASS",
+    "files": 7,
+    "bytes": 118345,
+    "allGitSHA1SHA256Bytes": true,
+    "rows": [
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/driver.py",
+        "bytes": 39192,
+        "sha": "3fcd2ff94bbdd19929401b88b250a192602ce6c8"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/authority.json",
+        "bytes": 27929,
+        "sha": "907043933a7fcaaea2db23b80e60ae230002fbff"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/README.md",
+        "bytes": 4368,
+        "sha": "4b7f750f7305cecfebd88d38a87235954a7a18b6"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/delta001.json",
+        "bytes": 24373,
+        "sha": "f15fb772aa3133c2d11eb671d340c36e605481eb"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/reviews/components_seed_lease001.json",
+        "bytes": 12033,
+        "sha": "4958119b45b31b1da97c970282cb864de3e72d5c"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/reviews/launch_winning_attack_readonly001.json",
+        "bytes": 3612,
+        "sha": "5f45ffbb79b9566c510d6bb73e5578ac34de8f15"
+      },
+      {
+        "prefix": "main60Continuation008",
+        "path": ".github/workflows/main60_candidate_continuation008.yml",
+        "bytes": 6838,
+        "sha": "f336d96037db76166ed814a2096fbe9f7da983d9"
+      }
+    ]
+  },
+  "seed_peer": {
+    "status": "PASS",
+    "git_blob": "4958119b45b31b1da97c970282cb864de3e72d5c"
+  },
+  "launch_peer": {
+    "status": "PASS",
+    "git_blob": "5f45ffbb79b9566c510d6bb73e5578ac34de8f15"
+  }
+}
