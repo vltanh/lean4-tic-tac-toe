@@ -1,0 +1,92 @@
+{
+  "format": "SHARED33-MIDPOINT-FORCED56-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+  "package": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001",
+  "file_count": 11,
+  "total_bytes": 69953,
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/authority.json",
+      "git_blob": "f21736bd7c0c0ba9b8b37a88de1221ba3ca75e80",
+      "bytes": 5968,
+      "sha256": "90e975def684c43e2f4ce4abd3ffe899fb1b983205b3e35bb1b8d4bfec3651dd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/geometry.py",
+      "git_blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/boundary.py",
+      "git_blob": "a50a8f8b7f0048355d6bebbc8fb859bbb401b986",
+      "bytes": 4341,
+      "sha256": "f54495fd9c5f2d052b36be8ad00b650ee23c56a72024a9ad4752828984cc47eb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/prepare.py",
+      "git_blob": "c765cc873701f988429ee2d3726e133e91a457e2",
+      "bytes": 3780,
+      "sha256": "8d2623856ca7eed3951be92372f80a6fed163fad9d9aebc11871963831931978"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/materialize.py",
+      "git_blob": "c1706e6f4bf9e38f60ddf5c860dd9ac17e156724",
+      "bytes": 17308,
+      "sha256": "d8f7875d065ad8b3ae857b9782d7d3b83705c5ab17702aad1e990990915e452d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/driver.py",
+      "git_blob": "9e9337801d4ab58b169ba2e07eecf4bc0c860bf8",
+      "bytes": 14931,
+      "sha256": "860714b565a69d141215fb5d2a97757930f3d30472cce14152adb0d31c88ebb8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/README.md",
+      "git_blob": "ccc3170f38cd19490a21f0c5e723dcede5ff3b29",
+      "bytes": 5175,
+      "sha256": "2b2ae611a4722b68ea9944ffcccddaf5402531fab696999c00866d4cc8c66e38"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/proposal_manifest.json",
+      "git_blob": "a464e9e77ccab9c96b9e89247b88248578253c4d",
+      "bytes": 2344,
+      "sha256": "d264309e6abf1ddbf044a3a3ae18cdadb09edf859b562caab8c8a4a160193d44"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/reviews/core_readonly001.json",
+      "git_blob": "0a094260e8ebbf2f850b3ccdd2a755112ffd4ad6",
+      "bytes": 3913,
+      "sha256": "3fb14dd62333f8ad895385aea5975fc346c90cc8320b6be21e92573a5fedf2cd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/reviews/launch_readonly001.json",
+      "git_blob": "1c2626d84a7855959ab3798f13d909218f3b892a",
+      "bytes": 3265,
+      "sha256": "4f7c1873a1343dfabb2f9f3ffba44325c6074d17fad9a16169154676d69f8282"
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_finite.yml",
+      "git_blob": "52f54696c9417d3069853c12b8ae692b320531a4",
+      "bytes": 4955,
+      "sha256": "84e9fa664e71d7b1096e6b10fb0b2a8debe8273e1c80fcbaac01dccb37c27453"
+    }
+  ],
+  "all_text_blobs_exact_readback": true,
+  "core_and_launch_independently_reviewed": true,
+  "baseline_originals": 7117,
+  "target_single_fours": 56,
+  "actual_H8_bindings": 6216,
+  "native_game_queries": 0,
+  "bounded_passes": 2,
+  "seconds_per_pass": 900,
+  "source_completion_requires_separate_cold_replay": true,
+  "local_python_or_native_execution": false,
+  "no_existing_package_or_git_ref_changes": true,
+  "commands": {
+    "termination_preflight": "python3 -B -u exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/driver.py termination-preflight",
+    "bounded_run": "python3 -B -u exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/driver.py run --output exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/runs/example --seconds 900 --passes 2"
+  }
+}

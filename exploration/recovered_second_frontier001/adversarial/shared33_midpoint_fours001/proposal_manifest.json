@@ -1,0 +1,67 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-LAUNCH-V1",
+  "source_checkpoint": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "authority.json": {
+      "git_blob": "f21736bd7c0c0ba9b8b37a88de1221ba3ca75e80",
+      "bytes": 5968,
+      "sha256": "90e975def684c43e2f4ce4abd3ffe899fb1b983205b3e35bb1b8d4bfec3651dd"
+    },
+    "geometry.py": {
+      "git_blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    "boundary.py": {
+      "git_blob": "a50a8f8b7f0048355d6bebbc8fb859bbb401b986",
+      "bytes": 4341,
+      "sha256": "f54495fd9c5f2d052b36be8ad00b650ee23c56a72024a9ad4752828984cc47eb"
+    },
+    "prepare.py": {
+      "git_blob": "c765cc873701f988429ee2d3726e133e91a457e2",
+      "bytes": 3780,
+      "sha256": "8d2623856ca7eed3951be92372f80a6fed163fad9d9aebc11871963831931978"
+    },
+    "materialize.py": {
+      "git_blob": "c1706e6f4bf9e38f60ddf5c860dd9ac17e156724",
+      "bytes": 17308,
+      "sha256": "d8f7875d065ad8b3ae857b9782d7d3b83705c5ab17702aad1e990990915e452d"
+    },
+    "driver.py": {
+      "git_blob": "9e9337801d4ab58b169ba2e07eecf4bc0c860bf8",
+      "bytes": 14931,
+      "sha256": "860714b565a69d141215fb5d2a97757930f3d30472cce14152adb0d31c88ebb8"
+    },
+    "README.md": {
+      "git_blob": "ccc3170f38cd19490a21f0c5e723dcede5ff3b29",
+      "bytes": 5175,
+      "sha256": "2b2ae611a4722b68ea9944ffcccddaf5402531fab696999c00866d4cc8c66e38"
+    }
+  },
+  "scope": {
+    "single_four_parents": 56,
+    "post_block_H8_bindings": 6216,
+    "initial_original_hint_rows": 7117,
+    "max_materialization_passes": 2,
+    "seconds_per_pass": 900,
+    "native_game_queries": 0,
+    "finite_policies_require_separate_cold_gate": true
+  },
+  "authentication": {
+    "each_actual_shadow_and_final_certificate_fresh": true,
+    "original_only_lookup_reconstruction": true,
+    "historical_validity_cache_or_selectors_adopted": false
+  },
+  "process_boundary": {
+    "mandatory_cleanup_regression": [
+      "registration",
+      "wait",
+      "inherited_worker_after_leader_exit"
+    ],
+    "always_stopped_full_candidate_and_journal_export": true,
+    "log_completion_marker_after_flushed_END": true
+  },
+  "local_python_or_native_execution_claimed": false
+}

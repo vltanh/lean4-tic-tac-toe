@@ -1,0 +1,80 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-CORE-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "authority.json": {
+      "blob": "f21736bd7c0c0ba9b8b37a88de1221ba3ca75e80",
+      "bytes": 5968,
+      "sha256": "90e975def684c43e2f4ce4abd3ffe899fb1b983205b3e35bb1b8d4bfec3651dd"
+    },
+    "geometry.py": {
+      "blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    "boundary.py": {
+      "blob": "a50a8f8b7f0048355d6bebbc8fb859bbb401b986",
+      "bytes": 4341,
+      "sha256": "f54495fd9c5f2d052b36be8ad00b650ee23c56a72024a9ad4752828984cc47eb"
+    },
+    "prepare.py": {
+      "blob": "c765cc873701f988429ee2d3726e133e91a457e2",
+      "bytes": 3780,
+      "sha256": "8d2623856ca7eed3951be92372f80a6fed163fad9d9aebc11871963831931978"
+    },
+    "materialize.py": {
+      "blob": "c1706e6f4bf9e38f60ddf5c860dd9ac17e156724",
+      "bytes": 17308,
+      "sha256": "d8f7875d065ad8b3ae857b9782d7d3b83705c5ab17702aad1e990990915e452d"
+    }
+  },
+  "independent_v8_geometry": {
+    "exact_lines": 109,
+    "variables": 115,
+    "raw_roots": 246905,
+    "max_fixed_live_incidence": 1,
+    "four_roots": 56,
+    "ordered_h8_bindings": 6216,
+    "distinct_actual_boards": 6216,
+    "every_h8_quiet": true,
+    "manifest_roots_equal": true,
+    "authority_indices_equal": true
+  },
+  "durable_hint_authentication": {
+    "input": {
+      "blob": "4110c916f4f4a8c065e48efde2f8f19c35b89e9a",
+      "bytes": 5739355,
+      "sha256": "f7b67f1a5957cc90e9e19bc2959d1f5d9f7858deb4cfe2aff6935df3ff54a248"
+    },
+    "members": [
+      "inputs.json",
+      "positive.jsonl",
+      "attempts.jsonl",
+      "restart.json"
+    ],
+    "exact_original_count": 7117,
+    "normalized": {
+      "bytes": 501665,
+      "sha256": "1d53936ea38ace58743c7eaca8e74be0cd90f1945f202c3935b07f733ffcd2df"
+    },
+    "normalized_pool_matches": true,
+    "source_local_games_replayed": false
+  },
+  "checks": [
+    "All six private helper copies match the fetched immutable candidate_code.json members; its whole-file hash and the frozen domain file hash match authority.",
+    "Original-only preparation authenticates the complete 7117-row union and independently reproduces its exact 501665-byte normalized hint pool. Old public_checked flags and saved selectors are not theorem premises.",
+    "The independent109-line enumeration matches all56 exact H7 indices and all6216 distinct quiet post-block H8 boards. The actual O7 is always the unique hole.",
+    "Native propagation proposes shadow selections only. Every used actual H7 certificate is checked before deriving the erased-X pure response; the final actual H8 certificate is checked again.",
+    "For source reply q=h, the derived reply is actual O8. For q!=h, the actual X8 board has unique virtual hole h; requiring the pure response h makes both O orders reach the identical final board.",
+    "Fresh acceptance precedes protected journal fsync and catalog insertion. A resumed journal is bound to an identical lease and every installed actual certificate is freshly replayed; torn journals reject.",
+    "Complete finite candidates require exactly all111 legal X8 children. Direct H7 rows are checked at the forced O7 board; incomplete catalogs retain their explicit unknown lists and complete_source=false.",
+    "Public/imported code pins, existing ancestor initializers, native-source inputs, bounded runtime restoration, stopped saves and loaded-module checks remain explicit. Compilation precedes the bounded materialization region."
+  ],
+  "scope": "Core authority/geometry/preparation/materialization only. Forthcoming workflow and outer export are not covered.",
+  "no_python_or_native_execution": true,
+  "no_source_archive_game_replay": true,
+  "no_source_completion_claim": true,
+  "no_ref_changes": true,
+  "findings": []
+}

@@ -1,0 +1,83 @@
+{
+  "format": "MAIN60-CONTINUATION004-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": [
+    {
+      "path": "continuation.py",
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"
+    },
+    {
+      "path": "seed_manifest.json",
+      "git_blob": "55d67828124ae2105a189fa1498e56710fd3a3c3",
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b",
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2"
+    }
+  ],
+  "source_checkpoint": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "old_driver_unchanged": {
+    "bytes": 29569,
+    "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d"
+  },
+  "profiles": {
+    "axis1": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "seed": 629000
+    },
+    "axis0": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 639000
+    }
+  },
+  "baseline_preflight": {
+    "retained_originals": 15137,
+    "covered": 6672833,
+    "unchanged": true
+  },
+  "union_preflight": {
+    "original_records": 27639,
+    "attempt_records": 23890,
+    "zero_queries": true,
+    "coverage_measured_fresh": true,
+    "first_axis_consistency_lower_bound": 6955371,
+    "full_source_claim": false
+  },
+  "bounds": {
+    "job_minutes": 120,
+    "baseline_step_minutes": 13,
+    "union_step_minutes": 15,
+    "search_step_minutes": 73,
+    "rounds": 16,
+    "search_budget_seconds": 4200,
+    "worker_outer_seconds": 900,
+    "reconstruction_seconds_per_round": 600,
+    "search_seconds_per_round": 170,
+    "queries_per_round": 1024,
+    "per_query_seconds": 1,
+    "growth": 8,
+    "options": 256,
+    "local_calls": 300000,
+    "kind": "all"
+  },
+  "stdout": "Final new positive suffix, new attempt suffix, and compact observation only; full journals and latest snapshot in the artifact.",
+  "no_saved_selectors_or_worker_lease_copied": true,
+  "old_helper_module_constants_unmodified": true,
+  "separate_fresh_process_rebuilds": true,
+  "review_execution": "Static review only before launch; no native or full source replay claimed."
+}

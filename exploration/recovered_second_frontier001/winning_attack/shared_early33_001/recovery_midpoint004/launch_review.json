@@ -1,0 +1,45 @@
+{
+  "format": "QUIET33-MIDPOINT004-OVERLAY-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "jobs": {
+      "blob": "c7584dd6235a3633743c1d5dde63d67c4562b68c",
+      "bytes": 1044,
+      "sha256": "f788e4719533474ab637a013d8c1438824db4b562d5c65236d0e8b1a3d55afb8"
+    },
+    "proposal": {
+      "blob": "153b22083256329b7bd800f94055ecd925ffcc0a",
+      "bytes": 3689,
+      "sha256": "2300d6cf767b1f10ef6041edfc1d999e5d42a1ab8a6de67e7cabd9f31baea8c0"
+    },
+    "workflow": {
+      "blob": "9e58cbaac60ca8da3fa3e256e20b9ffadfe65462",
+      "bytes": 9241,
+      "sha256": "b0c780da21987b0463b07f3afe1026dc60f1483cdf474190ca6bcfb3f9607659"
+    },
+    "readme": {
+      "blob": "827daa12ecf0e225427965369e943e0776eb5ce7",
+      "bytes": 1713,
+      "sha256": "793f0150d60eacf7c3f1d7386ac0ddb9398c4923b5866ace9fe4e41add490cb1"
+    }
+  },
+  "compared_prior_main004": {
+    "proposal": "bbcb66565d7f819157c3820004a6a6de5a18321f",
+    "workflow": "8036cf6610d0d242971f126fc71dbf3ccc7fd1d0"
+  },
+  "checks": [
+    "All six non-job file pins are byte-identical to the prior reviewed proposal. The independent candidate/preflight/driver/public admission implementations are unchanged.",
+    "The new workflow first authenticates the exact configuration proposal Git blob and jobs bytes/hash/blob. It overlays only jobs.json and proposal_manifest.json into existing regular files in its disposable checkout, then runs the same complete input authentication before any package execution.",
+    "The exact workflow diff is confined to title, narrow dedicated triggers, distinct concurrency group, proposal/configuration paths, midpoint matrix and that two-file overlay. Pinned Actions, read-only permissions, budgets, final-only stdout filtering, stopped export and raw candidate fallback are unchanged.",
+    "Both jobs bind the same progress056 midpoint union003 pin (8387888B, cba01c12b5cc67437d7ffeeac41601f39007ef51793fffb9c5ef82802dbaeb74). Parent authenticated its9600 original rows/11137 attempt records; this review does not re-admit or replay that journal.",
+    "The eight quiet-only rounds use concrete distinct seeds, first replies90/20, axes0,2,1 versus2,1,0, growth0/options256,1024 queries and0.75 seconds per query. Four-root materialization remains a separate owned task.",
+    "Existing driver frame/lease/prepared-catalog checks remain mandatory before original-only resumed reconstruction. No saved selector or previous union coverage is promoted; bounded misses stay UNKNOWN.",
+    "Separate workflow/concurrency/output identities permit the main and midpoint jobs to run independently. Repository proof inputs and shared configuration bytes are not changed by the disposable-checkout overlay."
+  ],
+  "no_native_execution": true,
+  "no_seed_journal_replay": true,
+  "no_source_completion_claim": true,
+  "no_ref_changes": true,
+  "findings": []
+}

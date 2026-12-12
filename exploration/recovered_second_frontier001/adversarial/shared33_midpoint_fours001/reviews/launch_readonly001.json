@@ -1,0 +1,50 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-LAUNCH-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "driver": {
+      "blob": "9e9337801d4ab58b169ba2e07eecf4bc0c860bf8",
+      "bytes": 14931,
+      "sha256": "860714b565a69d141215fb5d2a97757930f3d30472cce14152adb0d31c88ebb8"
+    },
+    "readme": {
+      "blob": "ccc3170f38cd19490a21f0c5e723dcede5ff3b29",
+      "bytes": 5175,
+      "sha256": "2b2ae611a4722b68ea9944ffcccddaf5402531fab696999c00866d4cc8c66e38"
+    },
+    "proposal": {
+      "blob": "a464e9e77ccab9c96b9e89247b88248578253c4d",
+      "bytes": 2344,
+      "sha256": "d264309e6abf1ddbf044a3a3ae18cdadb09edf859b562caab8c8a4a160193d44"
+    },
+    "workflow": {
+      "blob": "52f54696c9417d3069853c12b8ae692b320531a4",
+      "bytes": 4955,
+      "sha256": "84e9fa664e71d7b1096e6b10fb0b2a8debe8273e1c80fcbaac01dccb37c27453"
+    }
+  },
+  "core_review": {
+    "blob": "0a094260e8ebbf2f850b3ccdd2a755112ffd4ad6",
+    "bytes": 3913,
+    "sha256": "3fb14dd62333f8ad895385aea5975fc346c90cc8320b6be21e92573a5fedf2cd"
+  },
+  "checks": [
+    "The final proposal authenticates exactly the five unchanged reviewed core files plus current driver/README. The workflow pins its SHA256 before running code; source checkpoint ancestry and every file length/hash are checked.",
+    "Preparation has a240-second managed limit. Each of at most two900-second materialization passes gets a separate240-second compilation/geometry allowance, bounded by the2640-second outer launcher timeout and55-minute job.",
+    "Managed process creation defers SIGTERM/SIGINT until the child handle is registered. Cleanup kills and reaps the whole process group even after its leader exited, with repeated cleanup signals deferred. Mandatory registration, wait and inherited-worker regressions exercise that boundary.",
+    "Every export acquires the materializer writer lock after children stop. It retains complete and partial books, exact UNKNOWN children, acceptance-journal bytes, leases, reports and diagnostic tails; current JSON/JSONL members are capped at32MiB total.",
+    "The gzip and raw payload carry exact hashes and all named member hashes. The log-completion marker is now installed only after the END line is flushed; the checksum-gated fallback retries emission when that marker is absent.",
+    "The export-marker fix resolves the initial recoverability issue where existing compressed files could suppress a fallback after partial stdout emission. Only three driver lines, documentation, refreshed pins and the workflow fallback predicate changed; candidate admission is untouched.",
+    "Workflow triggers include only code/configuration paths, Actions are pinned, permissions are contents:read, and artifacts always retain raw output. No native finder calls, source receipt, ref update or publication action is authorized."
+  ],
+  "scope": "Final bounded workflow/process/export boundary, complementing the independently bound core audit.",
+  "no_python_or_native_execution": true,
+  "no_source_archive_replay": true,
+  "no_source_completion_claim": true,
+  "no_ref_changes": true,
+  "findings": [],
+  "resolved_findings": [
+    "Partial log emission now leaves no completion marker and therefore triggers fallback export."
+  ]
+}

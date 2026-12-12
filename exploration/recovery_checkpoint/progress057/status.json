@@ -1,0 +1,68 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT057-V1",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr": {
+    "number": 3,
+    "head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "successful_checks": 121,
+    "status": "open",
+    "completed_second_choices": 12,
+    "fixed_O2_thirds": 659
+  },
+  "exact64": {
+    "complete": true,
+    "parents": 64,
+    "H8_bindings": 7104,
+    "distinct_actual_H8": 6828,
+    "cold_run": 48965029551,
+    "cold_head": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+    "whole_main24_complete": false
+  },
+  "pairing_AB": {
+    "run": 48967180190,
+    "attempts": 15,
+    "unknown": 15,
+    "proved_X_wins": 0,
+    "paired_certificates": 2354,
+    "earliest_sampled_pairing_X_count": 19,
+    "performance_improvement_demonstrated": false
+  },
+  "latest_main24_observation": {
+    "run": 48967180181,
+    "profile": "reply90_axis2",
+    "coverage": 7063659,
+    "required": 7141138,
+    "remaining_required": 77479,
+    "reconstruction_coverage": 7044781,
+    "candidate_only": true,
+    "companion_profile_not_yet_recovered": true
+  },
+  "launches": {
+    "midpoint_quiet004": {
+      "seed_originals": 9600,
+      "attempt_records": 11137,
+      "profiles": 2,
+      "rounds": 8,
+      "source_coverage_not_assumed": true
+    },
+    "main60_candidate004": {
+      "seed_originals": 27639,
+      "attempt_records": 23890,
+      "strict_old_coverage": 6672833,
+      "profiles": 2,
+      "budget_seconds": 4200,
+      "fresh_union_required": true
+    },
+    "midpoint_forced56": {
+      "roots": 56,
+      "possible_H8_bindings": 6216,
+      "passes": 2,
+      "seconds_per_pass": 900,
+      "native_game_queries": 0,
+      "separate_cold_gate_required": true
+    }
+  },
+  "boundary": "Candidate coverage is not a source proof. Complete finite subsets do not discharge their enclosing opening or controller obligations."
+}

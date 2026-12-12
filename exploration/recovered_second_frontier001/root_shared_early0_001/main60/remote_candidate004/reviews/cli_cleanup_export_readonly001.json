@@ -1,0 +1,52 @@
+{
+  "format": "MAIN60-CONTINUATION004-CLI-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "wrapper": {
+      "blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"
+    },
+    "seed": {
+      "blob": "55d67828124ae2105a189fa1498e56710fd3a3c3",
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7"
+    },
+    "readme": {
+      "blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b",
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2"
+    },
+    "proposal": {
+      "blob": "8f5dabb18ec27e754372a4f9acbac6e8c9498f7f",
+      "bytes": 2358,
+      "sha256": "a5785afd0a8fc4ab3a3221aa45bfa3761ef9bc4cb744206df9a338758270ea52"
+    },
+    "workflow": {
+      "blob": "ed46a5e08616c5b616090c271120e33e1eea8511",
+      "bytes": 6329,
+      "sha256": "a3ce1753d708f3479e79de0b0e6af3c3d5d17c8a4ffdede5f18048f77e6092c2"
+    }
+  },
+  "frozen_donor": {
+    "blob": "9249af2b54d8392f333ad741d8f654daf8a7d132",
+    "bytes": 29569,
+    "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d"
+  },
+  "checks": [
+    "The workflow authenticates exact proposal SHA256 and Git-blob identity, all three wrapper/seed/README files, and Python syntax before execution. The imported003 helper is separately bound by all exact seed-authority hashes before import.",
+    "Preparation, unchanged strict15137-original baseline, seed installation and zero-query27639-original reconstruction are separate fresh CLI processes. Search cannot start without both exact reports; the wrapper does not mutate the old helper's constants or relax its baseline assertions.",
+    "Both independent jobs run the unchanged worker with concrete axis1/axis0 profiles, distinct seeds,1024 queries,170-second search/600-second reconstruction, growth8/options256 and kind=all. At most16 rounds fit a4200-second budget with990 seconds reserved before each900-second managed worker.",
+    "Every managed child uses the fetched frozen003 deferred-signal registration and kill/reap process-group boundary, including groups whose leader exited. Mandatory registration/wait regressions remain in the workflow. Raw export occurs only after the run process has stopped and acquires the materializer writer lock.",
+    "Default workflow sequencing requires successful baseline and union gates; the union reports completed original consumption and fresh measured candidate coverage without adopting previous selectors or a worker lease. New source/proof acceptance remains solely in the unchanged worker and eventual independent cold gate.",
+    "Search checks exact snapshot manifest/files, frame/lease/import pins, profile parameters and lower-bound consistency before reporting candidate progress. Historical attempts affect ordering only.",
+    "Export validates exact seeded journal prefixes, separates complete new suffixes from a bounded torn tail, and preserves full raw journals and the latest full snapshot in artifacts. Stdout includes only new suffixes and a capped compact observation; malformed/latest-partial snapshots are labelled rather than promoted.",
+    "The always-export step is gated by successful checksum authentication; artifacts are unconditional. Narrow code/manifest triggers exclude results, the concurrency group is distinct, Actions are pinned, and token permissions are contents:read with no ref/publication writes."
+  ],
+  "scope": "CLI, process cleanup, timing, workflow, and stopped-export boundaries. Independent seed/reconstruction review is owned by adversarial; this audit does not replay the8.8MB positive union or any source local games.",
+  "no_python_or_native_execution": true,
+  "no_candidate_or_source_completion_claim": true,
+  "no_ref_changes": true,
+  "findings": []
+}

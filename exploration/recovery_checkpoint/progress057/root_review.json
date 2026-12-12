@@ -1,0 +1,76 @@
+{
+  "format": "FIVE-CUBE-PROGRESS057-ROOT-REVIEW-V1",
+  "scope": "New bounded candidate launchers and durable verification observations.",
+  "parent": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "root_checks": [
+    "Read all new midpoint56 geometry, preparation, materialization, launch and export code and both independent audits. Authenticated all eleven exact files against the delivery map.",
+    "Read the main60 continuation004 wrapper, seed authority, proposal, workflow and documentation. Authenticated the frozen donor and complete union pins, and both independent PASS reviews. The old strict baseline gate remains unchanged; the fresh union is separately measured.",
+    "The dedicated midpoint004 workflow changes only scheduling and an authenticated two-configuration-file overlay in its disposable checkout. All six non-job input pins remain unchanged; an independent overlay review passed.",
+    "Authenticated the exact completed64 release against the independently replayed receipt already preserved in 056. Its scope remains the 64 specified parents, not the full main24 source.",
+    "Authenticated the pairing A/B result, 98-file recovery bundle and decoder. All 15 attempts remain UNKNOWN; the observation does not establish an opening outcome or a performance improvement.",
+    "All 121 public-PR-head checks completed successfully at c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5. The PR remains open.",
+    "The main24 continuation003 log decoder passed its first real completed-job recovery, including compressed/raw hashes, exact seed prefixes, actual frame/colex checks, zero-query reconstruction and successful final status."
+  ],
+  "launches": {
+    "midpoint_quiet004": {
+      "seed_originals": 9600,
+      "attempt_records": 11137,
+      "profiles": 2,
+      "rounds": 8,
+      "source_coverage_not_assumed": true
+    },
+    "main60_candidate004": {
+      "seed_originals": 27639,
+      "attempt_records": 23890,
+      "strict_old_coverage": 6672833,
+      "profiles": 2,
+      "budget_seconds": 4200,
+      "fresh_union_required": true
+    },
+    "midpoint_forced56": {
+      "roots": 56,
+      "possible_H8_bindings": 6216,
+      "passes": 2,
+      "seconds_per_pass": 900,
+      "native_game_queries": 0,
+      "separate_cold_gate_required": true
+    }
+  },
+  "published_proof_bytes_modified": false,
+  "source_complete": false,
+  "ordinary_empty_board_solved": false,
+  "git_ref_mutation_owner": "root",
+  "checked_path_map": {
+    "exploration/recovery_checkpoint/progress057/public_pr3_all121_ci.json": "9be02caa726fb194a6aa924d06109d26e235c24f",
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/complete_release001.json": "5f60096e54b1572bcca394f9b065e780adcdfa4f",
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/results/run48967180190/result.json": "90a9cfddb79068af71b335f69d4d548a617177c0",
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/results/run48967180190/recovery.json": "220f1565beb2a15b9036fcd205004522618bf26f",
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/results/run48967180190/decoder.js": "6f43e60c5e3d556d4156a1279986db3a30d9e610",
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_midpoint004/jobs.json": "c7584dd6235a3633743c1d5dde63d67c4562b68c",
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_midpoint004/proposal_manifest.json": "153b22083256329b7bd800f94055ecd925ffcc0a",
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_midpoint004/README.md": "827daa12ecf0e225427965369e943e0776eb5ce7",
+    ".github/workflows/quiet33_midpoint_continue004.yml": "9e58cbaac60ca8da3fa3e256e20b9ffadfe65462",
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_midpoint004/launch_review.json": "1c7e0e0dc75501f4b91ba50fca8616bcdccb624c",
+    "exploration/recovery_checkpoint/progress057/main24_continuation003_log_decoder.js": "eed47f69a00195e02b80c9f95712d45a8443a7e9",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/continuation.py": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/seed_manifest.json": "55d67828124ae2105a189fa1498e56710fd3a3c3",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/README.md": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/proposal_manifest.json": "8f5dabb18ec27e754372a4f9acbac6e8c9498f7f",
+    ".github/workflows/shared_early0_candidates004.yml": "ed46a5e08616c5b616090c271120e33e1eea8511",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/reviews/seed_reconstruction_readonly001.json": "1b9577c16d3c7d62bd36a42a57948e04bf4ce04b",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/reviews/cli_cleanup_export_readonly001.json": "cd9b01809bc1ddd2e8b0ec037c4a5fdc87360b37",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/authority.json": "f21736bd7c0c0ba9b8b37a88de1221ba3ca75e80",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/geometry.py": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/boundary.py": "a50a8f8b7f0048355d6bebbc8fb859bbb401b986",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/prepare.py": "c765cc873701f988429ee2d3726e133e91a457e2",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/materialize.py": "c1706e6f4bf9e38f60ddf5c860dd9ac17e156724",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/driver.py": "9e9337801d4ab58b169ba2e07eecf4bc0c860bf8",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/README.md": "ccc3170f38cd19490a21f0c5e723dcede5ff3b29",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/proposal_manifest.json": "a464e9e77ccab9c96b9e89247b88248578253c4d",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/reviews/core_readonly001.json": "0a094260e8ebbf2f850b3ccdd2a755112ffd4ad6",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/reviews/launch_readonly001.json": "1c2626d84a7855959ab3798f13d909218f3b892a",
+    ".github/workflows/shared33_midpoint_finite.yml": "52f54696c9417d3069853c12b8ae692b320531a4",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/delivery001.json": "c154b06109082468f65eaf2d72cb44d86f03e96b",
+    "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/delivery001.json": "8abe0182195336831f5e3d688819ce6c0bb87bc4"
+  }
+}

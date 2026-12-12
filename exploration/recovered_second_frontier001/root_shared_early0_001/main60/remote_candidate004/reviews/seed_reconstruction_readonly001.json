@@ -1,0 +1,73 @@
+{
+  "format": "MAIN60-CONTINUATION004-SEED-RECONSTRUCTION-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "adversarial",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "scope": "Exact original/attempt seed authority, separate-interpreter imports, fresh reconstruction, current input leases, and candidate/source distinction. Launch CLI/process/export separately reviewed by winning_attack.",
+  "inputs": {
+    "continuation.py": {
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"
+    },
+    "seed_manifest.json": {
+      "git_blob": "55d67828124ae2105a189fa1498e56710fd3a3c3",
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7"
+    },
+    "README.md": {
+      "git_blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b",
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2"
+    },
+    "frozen_remote003/driver.py": {
+      "git_blob": "9249af2b54d8392f333ad741d8f654daf8a7d132",
+      "bytes": 29569,
+      "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d"
+    },
+    "frozen_remote003/baseline_inputs.json": {
+      "git_blob": "5c834b182a9b306bd5b46b5c31234cb699e2b54b",
+      "bytes": 10666,
+      "sha256": "106ba1986e8af68f7bf84aa64df62afeb2c3afb0255930e8212baf7c9d84b5d9"
+    },
+    "union_report": {
+      "git_blob": "53d751ecfc2ab47a5b0b7adb60ae7057d45137d0",
+      "bytes": 2884,
+      "sha256": "72e35ce71d25745235d9bfe00f94c68c9e518329da56c8152bac1e6c07781216"
+    }
+  },
+  "independent_javascript_check": {
+    "exact_positive_rows": 27639,
+    "exact_attempt_rows": 23890,
+    "attempt_outcomes": {
+      "UNKNOWN": 3080,
+      "POSITIVE": 20810
+    },
+    "all_colex_witnesses_and_legal_replies_checked": true,
+    "unique_allocation_rows": true,
+    "positive_witnesses_with_forced_reply": 187,
+    "other_positive_witnesses": 27452,
+    "both_union_hashes_exact": true,
+    "old_baseline_coverage_not_recomputed": true,
+    "new_union_coverage_not_claimed": true,
+    "certificate_or_native_replay_performed": false
+  },
+  "findings": [
+    "The wrapper hashes all nine seed-authority inputs by bytes, SHA256 and Git blob identity before importing the unchanged 003 helper. Source head/run and the one explicitly documented duplicate agree with the pinned union report.",
+    "The exact old positive prefix plus two new suffixes gives 27,639 unique allocation rows. All colex witnesses, actual disjoint O sets, certificate integer shapes and mandatory current-four replies were independently checked. The 23,890 attempts have legal actual replies and affect scheduling only.",
+    "prepare and baseline call the original 003 functions unchanged, so 15,137 retained original rows, 8,854 attempts and exact 6,672,833 candidate coverage remain a prerequisite. This result is not reused as the new union's coverage.",
+    "seed creates a fresh 004 output containing only exact journals. It does not copy any old selector, worker input lease, latest snapshot or import cursor.",
+    "union runs in a separate interpreter. Generic domains/common/marking_v2 names must be absent before import, and imported paths/module identities are explicitly checked. The authenticated 003 donor imports only standard-library modules at import time.",
+    "The full union is reconstructed from original rows with no finder queries. A completed return and exactly 27,639 probe calls are required before the report is written. All four tactical flag counts and exact X-win indices are compared, and one actual public certificate in each quiet/four/fork class is freshly checked.",
+    "The dynamic report is installed only after current input rehashes, unchanged seed-byte checks and runtime restoration. Old local game validity is explicitly not replayed or adopted as a source theorem.",
+    "Later worker calls retain unchanged worker_v3 actual acceptance. The separate union receipt, old baseline receipt, seed receipt, worker/current native inputs and own wrapper metadata remain bound. Both original and attempt seed prefixes are rechecked between rounds.",
+    "A fully marked candidate array would still not establish source completeness; the independent full cold gate remains required. No mathematical source or public proof code is modified."
+  ],
+  "limitations": {
+    "python_or_native_execution": false,
+    "certificate_replay": false,
+    "fresh_union_coverage_computed": false,
+    "whole_source_or_opening_claimed": false,
+    "workflow_and_outer_export_review": "Delegated to the independent launch reviewer; this audit does not substitute for it."
+  }
+}

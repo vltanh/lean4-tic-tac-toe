@@ -1,0 +1,111 @@
+{
+  "format": "MAIN60-CONTINUATION004-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "prepared_from_checkpoint": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "source_run": 48959622395,
+  "all_blobs_exact_readback": true,
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/continuation.py": {
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/seed_manifest.json": {
+      "git_blob": "55d67828124ae2105a189fa1498e56710fd3a3c3",
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/README.md": {
+      "git_blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b",
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/proposal_manifest.json": {
+      "git_blob": "8f5dabb18ec27e754372a4f9acbac6e8c9498f7f",
+      "bytes": 2358,
+      "sha256": "a5785afd0a8fc4ab3a3221aa45bfa3761ef9bc4cb744206df9a338758270ea52"
+    },
+    ".github/workflows/shared_early0_candidates004.yml": {
+      "git_blob": "ed46a5e08616c5b616090c271120e33e1eea8511",
+      "bytes": 6329,
+      "sha256": "a3ce1753d708f3479e79de0b0e6af3c3d5d17c8a4ffdede5f18048f77e6092c2"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/reviews/seed_reconstruction_readonly001.json": {
+      "git_blob": "1b9577c16d3c7d62bd36a42a57948e04bf4ce04b",
+      "bytes": 4721,
+      "sha256": "3931941f315ca640016e348b9ed2f1b5e4c28c49a9f47e7fde3ff179bad49409"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/reviews/cli_cleanup_export_readonly001.json": {
+      "git_blob": "cd9b01809bc1ddd2e8b0ec037c4a5fdc87360b37",
+      "bytes": 3923,
+      "sha256": "652b75489cce0af080e14f579e476a4f1f69d4fd1ece6b64d433d4e6c3120b4f"
+    }
+  },
+  "file_count": 7,
+  "total_bytes": 59749,
+  "workflow": ".github/workflows/shared_early0_candidates004.yml",
+  "trigger": "Push on research/five-cube-recovery-checkpoint touching the exact workflow/wrapper/seed/proposal paths.",
+  "profiles": {
+    "axis1": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "seed": 629000
+    },
+    "axis0": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 639000
+    }
+  },
+  "strict_baseline": {
+    "unchanged_driver_git_blob": "9249af2b54d8392f333ad741d8f654daf8a7d132",
+    "originals": 15137,
+    "attempts": 8854,
+    "coverage": 6672833
+  },
+  "merged_seed": {
+    "positive": {
+      "bytes": 8847155,
+      "sha256": "6b852f6f3fd326767d4e4a2f2532f304053ca0c8821fb38a9939c16ac8d284f5",
+      "records": 27639
+    },
+    "attempts": {
+      "bytes": 10030997,
+      "sha256": "85c0f1c5352359b80df436159600304c4ae50d3eaa63ddd6c3a427da5d539809",
+      "records": 23890
+    },
+    "coverage_unknown_until_fresh_reconstruction": true,
+    "no_old_selectors_lease_or_cursor": true
+  },
+  "runtime": {
+    "each_job_minutes": 120,
+    "rounds_max": 16,
+    "search_phase_seconds": 4200,
+    "reconstruction_seconds_per_round": 600,
+    "search_seconds_per_round": 170,
+    "worker_timeout_seconds": 900
+  },
+  "final_export": {
+    "workflow_step_minutes": 4,
+    "compact_observation_raw_max_bytes": 1048576,
+    "stdout": "Only final new positive and attempt suffixes plus compact observation; full prefixes are artifact-only.",
+    "artifact": "Complete journals, latest validated snapshot archive, exact authority, small snapshot reports/manifests and per-pass logs; unconditional raw backups on failure."
+  },
+  "reviews": {
+    "seed_reconstruction": "PASS",
+    "cli_cleanup_export": "PASS"
+  },
+  "native_or_source_execution_by_preparation": false,
+  "proof_and_candidate_core_files_edited": false,
+  "git_refs_or_index_changed": false,
+  "new_ancestor_initializers": false,
+  "installation_scope": "Only the listed new wrapper/workflow/review paths; the donor003 helper and all candidate/proof bytes stay unchanged.",
+  "public_completion_claim": false
+}
