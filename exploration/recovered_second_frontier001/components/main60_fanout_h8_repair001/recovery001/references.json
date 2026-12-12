@@ -1,0 +1,58 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-RECOVERY-REFERENCES-V1",
+  "source": {
+    "run": 49039145810,
+    "job": 150841102316,
+    "attempt": 1,
+    "head": "2179cac58914c946143963805084cd7c0fab5c2b",
+    "workflow": ".github/workflows/main60_fanout_h8_repair001.yml",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "files": {
+    "authority": {
+      "path": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/authority.json",
+      "git_blob": "426d4e7c3d24c70b4640ce4ce38cac8709425730",
+      "bytes": 16007,
+      "sha256": "f225bfd36c91f06974ad8e7bbd7575226ed1f1cbd1f54fbb8659006354bd340e"
+    },
+    "seed": {
+      "path": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_candidate.json",
+      "git_blob": "1b4cdd6b5cd638405ea6580a707f7adac2248f83",
+      "bytes": 865268,
+      "sha256": "d9675e76612fc0bb2a4ac08e95f8bc4c6fde6588012b62e32c99df4789c92e51"
+    },
+    "source_targets": {
+      "path": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_targets.json",
+      "git_blob": "e7ec5078d9c57cf4e9c4d5c439bb3a1edc80a78c",
+      "bytes": 12975,
+      "sha256": "af5b650427f2c266fa350d91f56403e5d29d3cefa4997580f726d13a74d70308"
+    },
+    "assessment": {
+      "path": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/assessment001/geometry.json",
+      "git_blob": "8e1af05ba28bfe5d32c5d06aff9f252c1debe269",
+      "bytes": 3871,
+      "sha256": "bdca1e613f22a515cc10cfe803a669fd15335f9dc320f1602144af9c5753e527"
+    },
+    "source_receipt": {
+      "path": "exploration/recovered_second_frontier001/components/main60_fanout_h8_repair001/inputs/source_receipt.json",
+      "git_blob": "b60884bde06dd744da54ae105a4feca9d648ee4c",
+      "bytes": 20205,
+      "sha256": "b5d006e1f4194d4d8942e87784cf3f5ef10db7386b964a6484cd233e830db5df"
+    }
+  },
+  "decoder": {
+    "git_blob": "eb711ae1229d153a42c7934d3fbe744e36aadfcf",
+    "bytes": 5556,
+    "sha256": "9a29195761d37e0e43e6d259f785c1889e1ea52e98d5eb6e740492a8989e093a"
+  },
+  "common": {
+    "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e"
+  },
+  "codec": {
+    "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25"
+  },
+  "helpers": {
+    "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a"
+  }
+}

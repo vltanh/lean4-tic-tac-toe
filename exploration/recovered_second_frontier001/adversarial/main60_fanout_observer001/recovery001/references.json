@@ -1,0 +1,51 @@
+{
+  "format": "MAIN60-FANOUT-OBSERVER-RECOVERY-REFERENCES-V1",
+  "source": {
+    "run": 49039922485,
+    "job": 150843610774,
+    "attempt": 1,
+    "head": "b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa",
+    "status": "completed",
+    "conclusion": "success",
+    "workflow": ".github/workflows/main60_fanout_observer001.yml"
+  },
+  "references": {
+    "authority": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_observer001/authority.json",
+      "git_blob": "1c0fc199d37d4f20487c737f3a3a5eda038aa5ab",
+      "bytes": 5132,
+      "sha256": "c58fd60d47c7793b150948fab212d21e18c3648bbb672157908b496705cd28c1"
+    },
+    "plan": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry_screen001.json",
+      "git_blob": "a4c7d0b76ecc12b20ce3341a3c3b8f09dbc9e9dd",
+      "bytes": 826805,
+      "sha256": "7f3665b5954e6da7c3d0727eb9c1583c0d0dacea60f5d4f21190633193f554b8"
+    },
+    "jobs": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_observer001/source_jobs.json",
+      "git_blob": "4dbbfd27188cd5cbace07147f0c62fcfa04fd78d",
+      "bytes": 2139,
+      "sha256": "c5cd0d05ef9c9676b61820006cd441fe209609c3f72171b5c5e347101ffe69ab"
+    }
+  },
+  "helpers": {
+    "codec": {
+      "git_blob": "02932c28d79adc3a9518f059b03ab49b71aba8bc",
+      "bytes": 5411,
+      "sha256": "b760267b4d2be090c584170a0d6cd04cd4c5f387a96f60fb3fd4ea7f7e919f71"
+    },
+    "git_identity": {
+      "git_blob": "484509f2cbd3bb13605dc0fec5b9e7fbb9852d54",
+      "bytes": 2438,
+      "sha256": "206c7bdd0fb162fc4853f1093efc1cbdf2826a4d90f8e77c372012eb6dc65a7b"
+    },
+    "common": {
+      "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+      "bytes": 3598,
+      "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+    }
+  },
+  "api": "eval(decodeText)(log, codec, git); eval('('+checkText+')')(decoded, references, observed, common, git). common is eval('('+commonText+')')(codec,{}).",
+  "source_or_certificate_execution": false
+}

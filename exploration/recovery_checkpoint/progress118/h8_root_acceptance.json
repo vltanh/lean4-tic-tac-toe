@@ -1,0 +1,37 @@
+{
+  "format": "ROOT-H8-REPAIR-RECOVERY-ACCEPTANCE-V1",
+  "status": "PASS",
+  "source": {
+    "run": 49039145810,
+    "job": 150841102316,
+    "attempt": 1,
+    "head": "2179cac58914c946143963805084cd7c0fab5c2b",
+    "workflow": ".github/workflows/main60_fanout_h8_repair001.yml",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "delivery": "bbed8a7655e060d870d8426a657705a74f59e2ba",
+  "full_consumer": "610567786410278b5bed03ac23378464f256e317",
+  "root_executed_full_consumer": true,
+  "exact_stored_result": true,
+  "fresh_API_log_identity_checked": true,
+  "fresh_run_and_all_job_steps_checked": true,
+  "exact_parser_delta_reproduced": true,
+  "text_files_hashed": 38,
+  "original_members_matched": 17,
+  "peer_audit": "0406a51df2907ba09f6f5063e8a47511899bb3a5",
+  "new_roots": [
+    2459,
+    2817,
+    2903,
+    2908,
+    6478,
+    6480
+  ],
+  "actual_cold_terminals": 666,
+  "terminal_digest": "cd6ce10b6816cb2463c4003f1bd6a129382cecd80151857cade0803808e87b6f",
+  "old_payloads_retained": 14202,
+  "old_122_scope_unchanged": true,
+  "source_native_or_certificate_replay_by_root": false,
+  "whole_game_complete": false
+}

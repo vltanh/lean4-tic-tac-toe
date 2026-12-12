@@ -1,0 +1,30 @@
+{
+  "format": "ROOT-FANOUT-OBSERVER-RECOVERY-ACCEPTANCE-V1",
+  "status": "PASS",
+  "source": {
+    "run": 49039922485,
+    "job": 150843610774,
+    "attempt": 1,
+    "head": "b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa",
+    "status": "completed",
+    "conclusion": "success",
+    "workflow": ".github/workflows/main60_fanout_observer001.yml"
+  },
+  "delivery": "7bbfa4b81162c42ae5716f7594b33ddd1d2b4aa7",
+  "full_consumer": "c6e257f026c061361b7db253d14a0b715efc517d",
+  "root_executed_full_consumer": true,
+  "exact_stored_result": true,
+  "fresh_API_log_identity_checked": true,
+  "fresh_run_and_all_job_steps_checked": true,
+  "exact_seven_edit_parser_delta_reproduced": true,
+  "text_files_hashed": 94,
+  "original_members_matched": 78,
+  "independently_enumerated_aliases": 328893,
+  "missing_boards": 74,
+  "missing_aliases": 130,
+  "affected_parents": 96,
+  "coverage_added": 0,
+  "hints_only": true,
+  "source_native_or_certificate_replay_by_root": false,
+  "whole_game_complete": false
+}

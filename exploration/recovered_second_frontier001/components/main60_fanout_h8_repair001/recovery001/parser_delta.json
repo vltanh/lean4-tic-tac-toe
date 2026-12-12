@@ -1,0 +1,75 @@
+{
+  "format": "MAIN60-FANOUT-H8-REPAIR-PARSER-DRAFT-V1",
+  "donor": {
+    "git_blob": "4876be4a1717ab5b35ac1736cee19209682fe4b5"
+  },
+  "target": {
+    "git_blob": "eb711ae1229d153a42c7934d3fbe744e36aadfcf",
+    "bytes": 5556,
+    "sha256": "9a29195761d37e0e43e6d259f785c1889e1ea52e98d5eb6e740492a8989e093a"
+  },
+  "edits": [
+    {
+      "old": "function decodeMain60FanoutLog(log,u){",
+      "new": "function decodeMain60H8RepairLog(log,u){"
+    },
+    {
+      "old": "tag=\"MAIN60_FORCING_FANOUT_BUNDLE\"",
+      "new": "tag=\"MAIN60_FANOUT_H8_REPAIR_BUNDLE\""
+    },
+    {
+      "old": "h.format===\"MAIN60-FORCING-FANOUT-LOG-V1\"",
+      "new": "h.format===\"MAIN60-FANOUT-H8-REPAIR-LOG-ENVELOPE-V1\""
+    },
+    {
+      "old": "  ok(Number.isSafeInteger(h.batch)&&h.batch>=0&&h.batch<24,\"Envelope batch\");",
+      "new": "  ok(h.candidate_validation_error===null||typeof h.candidate_validation_error===\"string\",\"Validation-error label\");"
+    },
+    {
+      "old": "8*1024*1024",
+      "new": "6*1024*1024",
+      "count": 2
+    },
+    {
+      "old": "136*1024*1024",
+      "new": "48*1024*1024",
+      "count": 2
+    },
+    {
+      "old": "h.members<=4096",
+      "new": "h.members<=128"
+    },
+    {
+      "old": "h.cold_checked_roots<=128",
+      "new": "h.cold_checked_roots<=6"
+    },
+    {
+      "old": "value.format===\"MAIN60-FORCING-FANOUT-EXPORT-V1\"",
+      "new": "value.format===\"MAIN60-FANOUT-H8-REPAIR-EXPORT-V1\""
+    },
+    {
+      "old": "   const fixed=new Set([\"bootstrap.json\",\"preflight.json\",\"targets.json\",\"all_zero_fours.json\",\n    \"reconstruction.json\",\"preparation_manifest.json\"]);",
+      "new": "   const fixed=new Set([\"seed.json\",\"targets.json\",\"preflight.json\",\"inputs.json\",\"candidate.json\",\n    \"missing.json\",\"report.json\",\"positive.jsonl\",\"attempts.jsonl\",\"results.jsonl\",\n    \"verified.json\",\"verification_performance.json\",\"driver_report.json\",\"failure.txt\",\"termination_preflight.json\"]);"
+    },
+    {
+      "old": "    ok(fixed.has(name)||name.startsWith(\"materialized/\")||name.startsWith(\"preserved45/\")\n     ||(name.startsWith(\"diagnostics/\")&&name.endsWith(\".log.tail\")),\"Unexpected export member\");\n    total+=u.fileBytes(file).length;ok(total<=96*1024*1024,\"Expanded member bound\");",
+      "new": "    ok(!name.includes(\"/\")&&(fixed.has(name)||name.endsWith(\".log\")||name.includes(\".torn.\")||name.endsWith(\".next\")),\"Unexpected export member\");\n    const data=u.fileBytes(file);ok(data.length<=16*1024*1024,\"Individual member bound\");\n    total+=data.length;ok(total<=32*1024*1024,\"Expanded member bound\");"
+    },
+    {
+      "old": "   ok(value.batch===active.header.batch,\"Export/header batch\");",
+      "new": "   ok(value.seed_batch===0&&same(value.repair_parent_indices,[2459,2817,2903,2908,6478,6480]),\"Exact source subset\");\n   ok(value.candidate_validation_error===active.header.candidate_validation_error,\"Validation-error identity\");\n   ok(value.whole_main60_complete===false&&value.all_partial_policies_and_full_journals_included===true,\"Partial scope\");\n   ok(new Set(value.cold_checked_indices).size===value.cold_checked_indices.length&&\n      value.cold_checked_indices.every(i=>Number.isSafeInteger(i)&&value.repair_parent_indices.includes(i)),\"Cold domain\");\n   if(value.candidate_validation_error!==null)ok(value.cold_checked_indices.length===0&&value.candidate_subset_complete===false,\"No promotion of incoherent bytes\");"
+    }
+  ],
+  "common": {
+    "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e"
+  },
+  "codec": {
+    "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25"
+  },
+  "helpers": {
+    "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a"
+  },
+  "unbound_to_any_future_run": true,
+  "semantic_checker_pending": true,
+  "scope": "Lossless bounded framing and exact member hashes only; no output or certificate validation performed."
+}

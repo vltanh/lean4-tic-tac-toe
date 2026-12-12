@@ -1,0 +1,59 @@
+{
+  "format": "MAIN60-FANOUT-OBSERVER-STRICT-RECOVERY-V1",
+  "status": "PASS",
+  "source": {
+    "run": 49039922485,
+    "job": 150843610774,
+    "attempt": 1,
+    "head": "b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa",
+    "status": "completed",
+    "conclusion": "success",
+    "workflow": ".github/workflows/main60_fanout_observer001.yml"
+  },
+  "source_fanout": {
+    "run": 49033182951,
+    "head": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+    "attempt": 1
+  },
+  "complete_observation": true,
+  "member_count": 78,
+  "identical_envelopes": 2,
+  "current_inputs": 8,
+  "parents": 2963,
+  "independently_enumerated_aliases": 328893,
+  "distinct_missing_actual_boards": 74,
+  "missing_aliases": 130,
+  "reported_present_aliases": 0,
+  "unobserved_aliases": 0,
+  "all_missing_boards_quiet": true,
+  "selected_source_jobs_completed_success": 24,
+  "downloaded_log_bytes": 75914099,
+  "seconds": 41.48471953600001,
+  "missing_hints": {
+    "bytes": 61748,
+    "sha256": "4a8f3cee8a96543dd0e98f121920702bccca10b07963d6741e6bbbda9e8da8f5"
+  },
+  "run_result": {
+    "bytes": 2163,
+    "sha256": "ea4208124584fef0c2dc5e5f28c5eb652c580648be28c62ad1c3f85a1512d169"
+  },
+  "source_log": {
+    "bytes": 350239,
+    "sha256": "c41c5602b3bb0a3f73b8a79fca9b275c88fe9f9d5de80776cd0152af19e7da13",
+    "git_blob": "2a8eff95962c83508255e45e0f2027ee1d479bc5"
+  },
+  "raw": {
+    "bytes": 536706,
+    "sha256": "460c86028ece53bbb7f7751c9b36abb84fe5785350f617e9e90c6d5bb9785883",
+    "git_blob": "b00db254b1c9b7d39606f7da96a80d34ce66db1f"
+  },
+  "gzip": {
+    "bytes": 114482,
+    "sha256": "8c8ae345a01c88492e64052da72901137450af6f23c3c705b2f4293e183b1b97"
+  },
+  "original_source_logs_and_gzips_artifact_only": true,
+  "hints_only": true,
+  "certificate_or_policy_validity_adopted": false,
+  "coverage_adopted": false,
+  "whole_main60_complete": false
+}

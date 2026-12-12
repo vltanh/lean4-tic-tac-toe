@@ -1,0 +1,34 @@
+{
+  "format": "MAIN60-FANOUT-OBSERVER-DECODER-DELTA-V1",
+  "donor": "6b59964f5b11cb7696571b86aa2c9a0719c14c10",
+  "replacements": [
+    {
+      "old": "const tag=\"MAIN60_FOUR_QUIET\",envelopes=[];let current=null;",
+      "new": "const tag=\"MAIN60_FANOUT_OBSERVER\",envelopes=[];let current=null;"
+    },
+    {
+      "old": "h.format===\"MAIN60-FOUR-QUIET-LOG-V1\"&&h.candidate_only===true&&h.complete_source===false",
+      "new": "h.format===\"MAIN60-FANOUT-OBSERVER-LOG-V1\"&&h.hints_only===true&&typeof h.complete_observation===\"boolean\"&&h.source_run===49033182951&&h.source_head===\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\""
+    },
+    {
+      "old": "h.gzip.bytes<=8*1024*1024&&h.json.bytes<=48*1024*1024",
+      "new": "h.gzip.bytes<=2*1024*1024&&h.json.bytes<=16*1024*1024"
+    },
+    {
+      "old": "bundle.format===\"MAIN60-FOUR-QUIET-EXPORT-V1\"&&bundle.candidate_only===true&&bundle.complete_source===false&&bundle.whole_main60_complete===false",
+      "new": "bundle.format===\"MAIN60-FANOUT-OBSERVER-EXPORT-V1\"&&bundle.hints_only===true&&bundle.certificate_or_policy_validity_adopted===false&&bundle.coverage_adopted===false&&bundle.complete_source===false&&bundle.whole_main60_complete===false"
+    },
+    {
+      "old": "bundle.source_run===\"49037176327\"&&bundle.source_attempt===\"1\"&&bundle.source_head===\"77793006a9698dbc460dd60ff3b80d42b0f5f417\"",
+      "new": "bundle.source_run===49033182951&&bundle.source_attempt===1&&bundle.source_head===\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\""
+    },
+    {
+      "old": " const members={};let total=0;",
+      "new": " fail(bundle.observer_run===\"49039922485\"&&bundle.observer_attempt===\"1\"&&bundle.observer_head===\"b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa\",\"observer source\");\n fail(bundle.output===\"exploration/recovered_second_frontier001/adversarial/main60_fanout_observer001/runs/actions-49039922485-1\",\"observer output\");\n fail(bundle.complete_observation===h.complete_observation,\"header completion agreement\");\n const members={};let total=0;"
+    },
+    {
+      "old": "fail(total<=32*1024*1024,\"total\")",
+      "new": "fail(total<=16*1024*1024,\"total\")"
+    }
+  ]
+}
