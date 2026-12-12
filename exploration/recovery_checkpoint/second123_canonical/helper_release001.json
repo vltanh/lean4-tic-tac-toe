@@ -1,0 +1,62 @@
+{
+  "CI_mode_and_output_review_passed": true,
+  "all_file_mode": true,
+  "authentication_review_passed": true,
+  "canonical_prepare_executed": false,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/recovery_helper_readonly.json": {
+      "bytes": 2176,
+      "git_blob": "2f72e2440c0ca70391df6e4eadcc9318533d1524",
+      "sha256": "405b04be9c98eaf53520ef6f6dc033d4968bc7f8561e9c1d37755c7db740eaa6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/reviews/second123_canonical_ci_readonly.json": {
+      "bytes": 1829,
+      "git_blob": "85c94cb2f49b3ec67f0f753d78c4f890cf05befa",
+      "sha256": "dc397227ab6f396c6b365c2f55070627f244e6751c1879f1020505319a97b845"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/README.md": {
+      "bytes": 4768,
+      "git_blob": "ab155f8043e3d6262c54d6525b22d0744e02665f",
+      "sha256": "ba55f99322ddd22867a0ee22c1d04cbcd645afe25122378d467f4ec40db66660"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/ci.py": {
+      "bytes": 2493,
+      "git_blob": "11cd1c46850f1c2b21a5577f041b096fcf0a0b8a",
+      "sha256": "848ed4d3cab5f774fc7438d72cb1ce3b63cf5f1b7e483aa17be0217786b9d45e"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gate_manifest.json": {
+      "bytes": 11109,
+      "git_blob": "8fda12deaeb50ee36c4fd38aa1b87bef982288ec",
+      "sha256": "17a8fb5ae72aabf3032e20d3689397da8af1340a624df2f115df547236528f64"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gate_plan.json": {
+      "bytes": 17688,
+      "git_blob": "4d4682474084ca35a74859acb800ef80689d6f98",
+      "sha256": "d8e8d085646880e33272184220432c4caa659f8fa5dc934f02caaa1db0deebe5"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gates.py": {
+      "bytes": 4979,
+      "git_blob": "2f388cdcfc350444fabe387b4b6db35281913f1d",
+      "sha256": "5140a7b82e846a928d74a27e23d98e2a1d16c30106ef75cd9db454de55aa88da"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/make_public_release.py": {
+      "bytes": 5648,
+      "git_blob": "f5a291b974b5a3cd538f0d130b5c90b439246ca1",
+      "sha256": "39c0e3be47b89fcc48b406f91cead2b607f051b5cc6ac03cca98ca9e040966cc"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/preflight001.json": {
+      "bytes": 1862,
+      "git_blob": "6a711394edabf30023cc365093fed028b59ad894",
+      "sha256": "0248e43445ca1a748936acc73e40821a57609d73a4f089fdb422437f256eb18e"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/recover_canonical.py": {
+      "bytes": 33057,
+      "git_blob": "767c2b048a3b8015a70dfe6f9b37f68f674474c5",
+      "sha256": "510cf0944dd3109e4f85edb22b1123e4656bc065eed5c6b8b0f6c33aa0d83b99"
+    }
+  },
+  "format": "SECOND123-CANONICAL-HELPER-FROZEN-RELEASE-V1",
+  "gate_count": 32,
+  "public_base": "9619aef47cacd25137b1a13f568d0e3023c66b22",
+  "source_or_controller_replay_executed": false
+}
