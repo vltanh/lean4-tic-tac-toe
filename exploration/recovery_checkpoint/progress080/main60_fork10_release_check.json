@@ -1,0 +1,8 @@
+{
+  "format": "MAIN60-FORK10-RELEASE-ROOT-CHECK-V1",
+  "receipt_blob": "8c97fa5741cc4358a3c7286dc1abf457925b22ef",
+  "release_blob": "912e0605bd5022f43210fe8d03045884e4816955",
+  "exact_23_file_closure": true,
+  "all_completed_scope_fields_equal": true,
+  "whole_main60_complete": false
+}

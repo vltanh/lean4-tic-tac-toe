@@ -1,0 +1,379 @@
+{
+  "format": "MAIN60-VERIFIED-MEMORY-CONTINUATION006-AUTHORITY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "source_checkpoint": "b513b6f7957b99e0095b1811d3c1f7531b073aff",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/main60_continuation006",
+  "runtime_copies": {
+    "domains.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/domains.py",
+    "common.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/common.py",
+    "marking_v2.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/marking_v2.py",
+    "coverage.cpp": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/coverage.cpp",
+    "snapshot_stream001.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py",
+    "engine/engine.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/engine.py",
+    "engine/native_finder.cpp": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp",
+    "catalog001.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/catalog001.json",
+    "worker_v2_delta.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v2_delta.json",
+    "worker_v3_delta.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3_delta.json",
+    "worker.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py"
+  },
+  "lifecycle_helper": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/driver.py",
+  "operational_receipt": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/verified.json",
+  "operational_authority": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/authority.json",
+  "positive_pieces": [
+    "exploration/recovery_checkpoint/progress041/main60_positive_prefix001.jsonl",
+    "exploration/recovery_checkpoint/progress044/main60_new_positive001.jsonl",
+    "exploration/recovery_checkpoint/progress046/main60_new_positive002.jsonl",
+    "exploration/recovery_checkpoint/progress056/main60_axis0_new_positive003.jsonl",
+    "exploration/recovery_checkpoint/progress056/main60_axis2_distinct_positive003.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl",
+    "exploration/recovery_checkpoint/progress065/main60_axis0_new_positive005.jsonl",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/new_positive.jsonl",
+    "exploration/recovery_checkpoint/progress067/main60_axis1_new_positive005.jsonl"
+  ],
+  "attempt_pieces": [
+    "exploration/recovery_checkpoint/progress041/main60_attempts_prefix001.jsonl",
+    "exploration/recovery_checkpoint/progress046/main60_new_attempts002.jsonl",
+    "exploration/recovery_checkpoint/progress056/main60_axis0_new_attempts003.jsonl",
+    "exploration/recovery_checkpoint/progress056/main60_axis2_new_attempts003.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl",
+    "exploration/recovery_checkpoint/progress065/main60_axis0_new_attempts005.jsonl",
+    "exploration/recovery_checkpoint/progress067/main60_axis1_new_attempts005.jsonl",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/attempts.jsonl"
+  ],
+  "positive_checkpoints": {
+    "7": {
+      "bytes": 9053192,
+      "sha256": "bf4539453b4c44b218ce04148d671290bfdcdd6512d56e45683d56605a64cf70",
+      "records": 28284
+    },
+    "8": {
+      "bytes": 9508126,
+      "sha256": "52dec1dfcebf9817718d52637fcb29ca0206357d8aec52265718b03bf0981e61",
+      "records": 29709
+    },
+    "9": {
+      "records": 29740,
+      "bytes": 9518024,
+      "sha256": "d242ee28aebb6870e26270e01c3ce723e66c042642195b11e063d21738ab8d07"
+    }
+  },
+  "expected_rows": 31921,
+  "expected_duplicate_rows": 0,
+  "expected_positive_bytes": 10214894,
+  "attempt_checkpoints": {
+    "2": {
+      "bytes": 3714492,
+      "sha256": "8e442f354afaaae74bfb2f21c101cbcdb53f1dbf576695b11fac71dfe535dda6",
+      "records": 8854
+    },
+    "4": {
+      "bytes": 10030997,
+      "sha256": "85c0f1c5352359b80df436159600304c4ae50d3eaa63ddd6c3a427da5d539809",
+      "records": 23890
+    },
+    "6": {
+      "bytes": 10384511,
+      "sha256": "3c29c9ab949727fe0d154099853805cfb063b3693762e5932c4a98e4f99a650f",
+      "records": 24733
+    },
+    "7": {
+      "bytes": 11070115,
+      "records": 26367,
+      "sha256": "1a00b6d9b39dd6474db37862a034732a2245f1ae75d25fe14fa170d77b2fa530"
+    }
+  },
+  "expected_attempt_records": 29051,
+  "expected_raw_attempt_bytes": 12195379,
+  "expected_smoke_prefix": {
+    "records": 29740,
+    "covered": 7062450,
+    "retained_originals": 29570
+  },
+  "minimum_union_coverage": 7075395,
+  "limits": {
+    "rss_kib": 245760,
+    "rebuild_seconds": 600,
+    "worker_seconds": 170,
+    "worker_reconstruct_seconds": 600,
+    "queries_per_round": 128,
+    "rounds": 3,
+    "child_timeout_seconds": 900,
+    "run_budget_seconds": 3900
+  },
+  "profile": {
+    "axes": [
+      1,
+      2,
+      0
+    ],
+    "growth": 0,
+    "options": 256,
+    "local_calls": 300000,
+    "nodes": 300000,
+    "per_query": 1,
+    "kind": "quiet",
+    "seeds": [
+      780001,
+      790001,
+      800001
+    ]
+  },
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/domains.py": {
+      "bytes": 6627,
+      "git_blob": "8112bb8706ebdda9640e07da34e9d16daae2e4c1",
+      "sha256": "52b3fee064a2c811c1349c46ee4a2b031e5093947b4f46b40b2fe59d1019f807"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/common.py": {
+      "bytes": 3915,
+      "git_blob": "f895f274f6d0ebef2cf32edd165964b001b857eb",
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/marking_v2.py": {
+      "bytes": 7288,
+      "git_blob": "ced5556f165725547446021886b832e2b9efa3a6",
+      "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/coverage.cpp": {
+      "bytes": 9510,
+      "git_blob": "cdec713f1a0cde42f627598a0b44cdbf85d110f3",
+      "sha256": "ac2668362df37fffee3fe90bb9d47322ac5561313c39490ca17d6a0851ff1f93"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py": {
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917",
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/engine.py": {
+      "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp": {
+      "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/catalog001.json": {
+      "git_blob": "d8cfc0411c0e4bfc57d11b5b181a05e2baca175e",
+      "bytes": 588451,
+      "sha256": "7387de0f8a3c34eb13589c40cd9ef2824c538eb3065ac6a88fc19abf551ea7b6"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v2_delta.json": {
+      "git_blob": "5f8956387b3efcf6a2ef9ecaa1108fcca91f8d31",
+      "bytes": 1374,
+      "sha256": "db287f3214ebaf56813fa295af34f8f24aed5c5b64f85623c0d688dbe27952a1"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3_delta.json": {
+      "git_blob": "e74c1aac372da025737d0a210687137a4d26a21e",
+      "bytes": 1071,
+      "sha256": "94edf12003c134e0ca334136e343ce6083d132f4735c306a680ba4c3702ea2f6"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py": {
+      "git_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+      "bytes": 16218,
+      "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/last4_early104_guards/__init__.py": {
+      "bytes": 63,
+      "sha256": "22f373841fe85ada0316e5c144181483f3bae9533d9440425a17b262cd30fcc8"
+    },
+    "ordinary-5x5x5/last4_early104_guards/domains.py": {
+      "bytes": 6318,
+      "sha256": "f879545eea7eb6b492edd4aed4427db7e3e7d1258def8c4f84c673de81a1d59d"
+    },
+    "ordinary-5x5x5/last4_early104_guards/runtime.py": {
+      "bytes": 3892,
+      "sha256": "51f362b5927506ca5c04a4b098f8ff301e5c4023f9c232aaee0a06a91dee3aef"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    "exploration/recovery_checkpoint/progress041/main60_positive_prefix001.jsonl": {
+      "bytes": 3306245,
+      "git_blob": "c987027b8b7d937b3886e435cda3518857af4ef4",
+      "sha256": "283d475a8d93e4c04c4884b9a6412ea5a615ca4e3a4903b0399c620b95e24b55"
+    },
+    "exploration/recovery_checkpoint/progress044/main60_new_positive001.jsonl": {
+      "bytes": 457087,
+      "sha256": "5db7e283f983d980e55025e709afa26b52d1f2bd0c0b734482dacb96ab12c8f1",
+      "git_blob": "729e335fbefe02e4304bdc48f58245a098760c03"
+    },
+    "exploration/recovery_checkpoint/progress046/main60_new_positive002.jsonl": {
+      "bytes": 1091209,
+      "sha256": "1cb8bd49f5e0799e6a690a11539476dfaf002b9c2cd7f0789a60c641c090e0db",
+      "git_blob": "05c9c59c28be9c0028b9aef6669e454b2760c48c"
+    },
+    "exploration/recovery_checkpoint/progress056/main60_axis0_new_positive003.jsonl": {
+      "bytes": 2684229,
+      "sha256": "6e7df55fa02bf9690c64c555273ae02b35b5013c77b8bf06d12a8a02e7f15614",
+      "git_blob": "adcf2286406b684a28a836127fa39d5c36c995b5"
+    },
+    "exploration/recovery_checkpoint/progress056/main60_axis2_distinct_positive003.jsonl": {
+      "bytes": 1308385,
+      "sha256": "40a102de1c5fa75a9602c5005832b98290b650ea9c51592a96a37855e3afd54a",
+      "git_blob": "32f84d65b3820ba793f9f84482329336258286fe"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl": {
+      "bytes": 135068,
+      "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24",
+      "git_blob": "8b4707ab9598470983b8befa53f49b87b8f024cf"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl": {
+      "bytes": 70969,
+      "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f",
+      "git_blob": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792"
+    },
+    "exploration/recovery_checkpoint/progress065/main60_axis0_new_positive005.jsonl": {
+      "git_blob": "df2ac167a553f3eaa8eaa49507fb4ee3df01011e",
+      "bytes": 454934,
+      "sha256": "43a6b59642a1c81766f2cf60cffe9b09a2e801c514d13e1e145a471762e33e75"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/new_positive.jsonl": {
+      "git_blob": "06196bb9744cad96931309df426c6676dd33d7bb",
+      "bytes": 9898,
+      "sha256": "69e40b93f3ab2bc5e5d1036e263fc9537aac6a02416421fcb50f657febb81592"
+    },
+    "exploration/recovery_checkpoint/progress067/main60_axis1_new_positive005.jsonl": {
+      "git_blob": "3537cb2cb1b1be0fa9cb5e4da8bead69e0febab4",
+      "bytes": 696870,
+      "sha256": "44fb579474058ffe3ca217205256e5e60467e354620e894778d4338b2a1a170e"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/verified.json": {
+      "git_blob": "ca0854b57d66448ff3809506af1c825eb9f9aa4b",
+      "bytes": 36335,
+      "sha256": "86b52d146115ece63d4644a52733e4f8acfbdbb7e6a1b99f658c5a4c29103c78"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/authority.json": {
+      "git_blob": "dbe519de07f47b4f0033fe18c7798a8686b6c193",
+      "bytes": 14596,
+      "sha256": "3e197ec1a0c0ec70987dba06af7c2729855649eb71096961a5d5e29149d890b7"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/driver.py": {
+      "bytes": 29569,
+      "sha256": "759c1b8fa9f54d944bd9597c782b5f218ed7645c923b8848a67666181eb9999d",
+      "git_blob": "9249af2b54d8392f333ad741d8f654daf8a7d132"
+    },
+    "exploration/recovery_checkpoint/progress041/main60_attempts_prefix001.jsonl": {
+      "bytes": 2106806,
+      "git_blob": "2c2cdcc444fc8b8eddef37722cf9a5bd7717268a",
+      "sha256": "3a71f9d597f71913bcd8bddff4ace2a32552f29c6a91503924746f7b744412ac"
+    },
+    "exploration/recovery_checkpoint/progress046/main60_new_attempts002.jsonl": {
+      "bytes": 1607686,
+      "sha256": "0fadeff2002ec86a08a54b9a39163a308ae5467d3813f844cadca942024210a6",
+      "git_blob": "f9a3e63bae79ad7f1b9410b62252267bd62e4c4d"
+    },
+    "exploration/recovery_checkpoint/progress056/main60_axis0_new_attempts003.jsonl": {
+      "bytes": 4039988,
+      "sha256": "624b8a782e896bce0212fcefb6bcb96e74a436596ec6eea701e14bccf7a98ce9",
+      "git_blob": "90a85bd986ccf44e7328d214e0777a64eb19c406"
+    },
+    "exploration/recovery_checkpoint/progress056/main60_axis2_new_attempts003.jsonl": {
+      "bytes": 2276517,
+      "sha256": "e43671daaf98a790834f68aadb7a05a4f762fa0d7d195ae45b8c51d771c996a9",
+      "git_blob": "07ec1a36bd3d2abad18b6a1ce54671700ed0a0f2"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl": {
+      "bytes": 214932,
+      "sha256": "89222d16eefe1df85e8a5bec9a1316722eccb9532a0e7aebb4ae582785b42308",
+      "git_blob": "dfcb86b78b71b202391d71ab213e8f9ba50f3a66"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl": {
+      "bytes": 138582,
+      "sha256": "3e35918479aa72f110a35fa07955332f05a068e303014c2bff85199419acd7cf",
+      "git_blob": "f49539884ddba7e92d27ef8bc783654a70ad1192"
+    },
+    "exploration/recovery_checkpoint/progress065/main60_axis0_new_attempts005.jsonl": {
+      "git_blob": "d34b439d08b2085b8f99efccc587f1fc21f8bd07",
+      "bytes": 685604,
+      "sha256": "db96928f53bcd00a9871ada4b4c89cf22a60bd23d3244ab7fcf2ac9b969a9d82"
+    },
+    "exploration/recovery_checkpoint/progress067/main60_axis1_new_attempts005.jsonl": {
+      "git_blob": "9cba2e1562f873672df0e6929396679a819975af",
+      "bytes": 1111981,
+      "sha256": "67d83e509d9705ed5a846c4d6dcaa41c476a6b9b6b51be7ff21ec4a5d931f064"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/attempts.jsonl": {
+      "git_blob": "1c66d05b2787acd6cd81775ce6e65812f8e4263b",
+      "bytes": 13283,
+      "sha256": "c47648e40a9c670e5477e97795c847d68b23291a616a724e866407f1896d79cb"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_continuation006/driver.py": {
+      "git_blob": "c3c046e58520de7c576a8e3a60d467bac7e571e9",
+      "bytes": 33105,
+      "sha256": "71c598c512a6beac6dce9c49e52a0be58b43d7c56e12f04e02dae690d01a48ad"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_continuation006/README.md": {
+      "git_blob": "88c796eda9d9bb14d3dc8a5c012f42080d7de83f",
+      "bytes": 4379,
+      "sha256": "7146ab265cc2bb7e2912ef681d0f43ef75be6aee4d225a3fd0d005554f8b6189"
+    }
+  },
+  "scope": {
+    "original_065_and_fork_authorities_unchanged": true,
+    "worker_bytes_unchanged": true,
+    "old_attempts_are_scheduling_only": true,
+    "compact_attempt_hints_preserve_all_occurrence_counts": true,
+    "new_originals_require_frozen_actual_admission": true,
+    "union_coverage_measured_from_empty": true,
+    "source_or_opening_claim": false
+  }
+}

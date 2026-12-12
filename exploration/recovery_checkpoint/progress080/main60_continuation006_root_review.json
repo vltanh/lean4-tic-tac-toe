@@ -1,0 +1,29 @@
+{
+  "format": "MAIN60-CONTINUATION006-ROOT-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "driver": {
+    "git_blob": "c3c046e58520de7c576a8e3a60d467bac7e571e9",
+    "bytes": 33105,
+    "sha256": "71c598c512a6beac6dce9c49e52a0be58b43d7c56e12f04e02dae690d01a48ad"
+  },
+  "authority": {
+    "git_blob": "4cb20da040770421a9a5a93aaf80ae2923e185fd",
+    "bytes": 18557,
+    "sha256": "799d5d48b2314500a506572e8f803672817e65a7a10b403dd07c9e0fe6216647"
+  },
+  "workflow": {
+    "git_blob": "a5a3356c4e59d1a838bebed4d4575bffd0580c82",
+    "bytes": 6826,
+    "sha256": "59fdcf613572480db7448cacfa34e2d84719402397885ebc9275c0dff7bc93c7"
+  },
+  "checks": [
+    "Read full driver, authority, workflow, README and both exact peer audits.",
+    "Rebuild consumes exact31921 first-seen original records; checks29740-prefix results before measuring union; coverage is not summed.",
+    "Zero-query worker must match full selectors, classifications and retained rows; identical operationally checked private worker preserves actual admission boundary.",
+    "At most384 new queries across three170-second rounds, unchanged245760KiB RSS; global3900-second run bounds with managed lifecycle and stopped suffix export.",
+    "Historical attempts schedule only; exact cold fork and old source contracts unchanged; no source/opening completion claim."
+  ],
+  "native_execution": false,
+  "new_union_coverage_claimed": false,
+  "whole_source_complete": false
+}

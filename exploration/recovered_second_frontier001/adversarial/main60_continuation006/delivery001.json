@@ -1,0 +1,96 @@
+{
+  "format": "MAIN60-VERIFIED-MEMORY-CONTINUATION006-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/main60_continuation006",
+  "source_checkpoint": "b513b6f7957b99e0095b1811d3c1f7531b073aff",
+  "files": [
+    {
+      "path": ".github/workflows/main60_candidate_continuation006.yml",
+      "blob": "a5a3356c4e59d1a838bebed4d4575bffd0580c82",
+      "bytes": 6826,
+      "sha256": "59fdcf613572480db7448cacfa34e2d84719402397885ebc9275c0dff7bc93c7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/authority.json",
+      "blob": "4cb20da040770421a9a5a93aaf80ae2923e185fd",
+      "bytes": 18557,
+      "sha256": "799d5d48b2314500a506572e8f803672817e65a7a10b403dd07c9e0fe6216647"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/driver.py",
+      "blob": "c3c046e58520de7c576a8e3a60d467bac7e571e9",
+      "bytes": 33105,
+      "sha256": "71c598c512a6beac6dce9c49e52a0be58b43d7c56e12f04e02dae690d01a48ad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/README.md",
+      "blob": "88c796eda9d9bb14d3dc8a5c012f42080d7de83f",
+      "bytes": 4379,
+      "sha256": "7146ab265cc2bb7e2912ef681d0f43ef75be6aee4d225a3fd0d005554f8b6189"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/reviews/components_seed_lifecycle001.json",
+      "blob": "68e5cb1728abd1311d5ded29b5bb635a45376061",
+      "bytes": 14657,
+      "sha256": "873d0fa8a55fda7807c9f096120a68f1f2684b3172d7ef6be8008cbe1b881d7e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/reviews/launch_winning_attack_readonly001.json",
+      "blob": "1a4f0e7f9b331516122bda46bf37e0c09263f307",
+      "bytes": 3873,
+      "sha256": "c5645952eb8a61b6437043e08c3691cba1b43c0ca058932cd23161a579da1c0b"
+    }
+  ],
+  "scope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "original_and_fork_authorities_unchanged": true,
+    "private_worker_unchanged": "f76812c606d57449b4e40dece673533b7f48b6c1",
+    "historical_actual_memory_gate": "ca0854b57d66448ff3809506af1c825eb9f9aa4b",
+    "source_originals": 31921,
+    "required_smoke_prefix": {
+      "originals": 29740,
+      "covered": 7062450,
+      "retained": 29570
+    },
+    "measured_union_coverage_minimum": 7075395,
+    "union_coverage_known_before_run": false,
+    "attempt_occurrences": 29051,
+    "attempts_used_only_for_scheduling": true,
+    "all_selector_and_classification_bytes_and_retained_order_checked_before_search": true,
+    "rounds_max": 3,
+    "queries_per_round_max": 128,
+    "native_search_seconds_per_round": 170,
+    "rss_limit_kib": 245760,
+    "profile_axes": [
+      1,
+      2,
+      0
+    ]
+  },
+  "execution": {
+    "parent_controls_launch": true,
+    "ref_mutations": false,
+    "workflow": ".github/workflows/main60_candidate_continuation006.yml",
+    "stdout_begin": "MAIN60_CONTINUATION006_BEGIN",
+    "stdout_end": "MAIN60_CONTINUATION006_END",
+    "decoder_note": "Decode each complete envelope independently and use the last authenticated one; normal run-finally and always-export produce two complete envelopes.",
+    "artifact": "main60-candidate-continuation006-<run>-<attempt>"
+  },
+  "native_execution_performed_here": false,
+  "reviews_complete": {
+    "core_seed_rebuild": "68e5cb1728abd1311d5ded29b5bb635a45376061",
+    "launch_cleanup_export": "1a4f0e7f9b331516122bda46bf37e0c09263f307"
+  },
+  "independent_review_checks": {
+    "all_seed_allocations_distinct": 31921,
+    "positive_union_bytes": 10214894,
+    "positive_union_sha256": "911f49751d6ba78fa2552c8f6901436627ce0b5716b64da231c879c0e642b1ef",
+    "compact_attempt_bytes": 4595323,
+    "compact_attempt_sha256": "61a6b19e26a333ae3a058614f10aa2c1aba36ec56bba384e1d03940bad2b2b8f",
+    "attempt_target_count": 27974,
+    "attempt_counts_sha256": "a8b1d7e9b1772fffa9a96cae92d767ee175e89bf898850c047f4189d73ccec99",
+    "certificate_replay": false,
+    "new_union_coverage_measured": false
+  }
+}
