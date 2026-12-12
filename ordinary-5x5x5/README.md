@@ -24,8 +24,14 @@ Its fresh canonical composition covers all 117 fifth choices, 13,455 sixth
 histories and 1,520,415 seventh histories. Every child contract is complete
 and pinned; the actual ordinary interfaces and finite continuations are
 checked exhaustively. This fourth belongs to a different O3 frame from the
-standard opening inventory above. The preceding third still has the
-separate fourth X4=124 to discharge; no inventory count is increased.
+standard opening inventory above.
+
+The [complete ordinary third](recovered_third_1_33_63/README.md) now plays
+O3=0 from X3=`{1,33,63}`, against O2=`{31,62}`. It covers all 119 fourth
+replies and 13,923 fourth/fifth histories, including the completed X4=124
+branch. Three fresh canonical source/composition gates and their default
+contracts preserve all prior proof inputs. This different O2 frame leaves
+the fixed-O2 third inventory and complete second-X counts unchanged.
 
 ## Logical reductions in the verifier
 
