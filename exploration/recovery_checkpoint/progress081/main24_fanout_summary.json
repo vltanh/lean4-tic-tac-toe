@@ -1,0 +1,180 @@
+{
+  "format": "MAIN24-FANOUT001-ALL-BATCHES-RECOVERED-V1",
+  "run": 48991559481,
+  "head": "0dafe7a2944d64965cf4f9e714ec5324f9a4fd6c",
+  "batches": [
+    {
+      "batch": 1,
+      "cold": 78,
+      "terminals": 8658,
+      "callbacks": 8658,
+      "unknown": 129
+    },
+    {
+      "batch": 2,
+      "cold": 73,
+      "terminals": 8103,
+      "callbacks": 8103,
+      "unknown": 161
+    },
+    {
+      "batch": 3,
+      "cold": 75,
+      "terminals": 8325,
+      "callbacks": 8325,
+      "unknown": 118
+    },
+    {
+      "batch": 4,
+      "cold": 74,
+      "terminals": 8322,
+      "callbacks": 8323,
+      "unknown": 128
+    },
+    {
+      "batch": 5,
+      "cold": 74,
+      "terminals": 8214,
+      "callbacks": 8214,
+      "unknown": 157
+    },
+    {
+      "batch": 6,
+      "cold": 73,
+      "terminals": 8103,
+      "callbacks": 8103,
+      "unknown": 142
+    },
+    {
+      "batch": 7,
+      "cold": 73,
+      "terminals": 8103,
+      "callbacks": 8103,
+      "unknown": 126
+    },
+    {
+      "batch": 8,
+      "cold": 65,
+      "terminals": 7215,
+      "callbacks": 7215,
+      "unknown": 167
+    },
+    {
+      "batch": 9,
+      "cold": 67,
+      "terminals": 7437,
+      "callbacks": 7437,
+      "unknown": 142
+    },
+    {
+      "batch": 10,
+      "cold": 76,
+      "terminals": 8436,
+      "callbacks": 8436,
+      "unknown": 129
+    },
+    {
+      "batch": 11,
+      "cold": 78,
+      "terminals": 8658,
+      "callbacks": 8658,
+      "unknown": 120
+    },
+    {
+      "batch": 12,
+      "cold": 73,
+      "terminals": 8103,
+      "callbacks": 8103,
+      "unknown": 135
+    },
+    {
+      "batch": 13,
+      "cold": 81,
+      "terminals": 9207,
+      "callbacks": 9209,
+      "unknown": 118
+    },
+    {
+      "batch": 14,
+      "cold": 79,
+      "terminals": 8769,
+      "callbacks": 8769,
+      "unknown": 118
+    },
+    {
+      "batch": 15,
+      "cold": 79,
+      "terminals": 8769,
+      "callbacks": 8769,
+      "unknown": 108
+    },
+    {
+      "batch": 16,
+      "cold": 78,
+      "terminals": 8766,
+      "callbacks": 8767,
+      "unknown": 132
+    },
+    {
+      "batch": 17,
+      "cold": 71,
+      "terminals": 7881,
+      "callbacks": 7881,
+      "unknown": 146
+    },
+    {
+      "batch": 18,
+      "cold": 61,
+      "terminals": 6771,
+      "callbacks": 6771,
+      "unknown": 134
+    },
+    {
+      "batch": 19,
+      "cold": 78,
+      "terminals": 8766,
+      "callbacks": 8767,
+      "unknown": 93
+    },
+    {
+      "batch": 20,
+      "cold": 75,
+      "terminals": 8433,
+      "callbacks": 8434,
+      "unknown": 128
+    },
+    {
+      "batch": 21,
+      "cold": 72,
+      "terminals": 7992,
+      "callbacks": 7992,
+      "unknown": 132
+    },
+    {
+      "batch": 22,
+      "cold": 73,
+      "terminals": 8103,
+      "callbacks": 8103,
+      "unknown": 128
+    }
+  ],
+  "totals": {
+    "cold": 1626,
+    "terminals": 181134,
+    "callbacks": 181140,
+    "unknown": 2891
+  },
+  "pilot": {
+    "batch": 0,
+    "cold": 71,
+    "terminals": 7881,
+    "callbacks": 7881,
+    "unknown": 115
+  },
+  "prior_complete_roots": 64,
+  "whole_four_gap_family": 2867,
+  "distinct_complete_roots": 1761,
+  "remaining_roots": 1106,
+  "remaining_H8_bindings": 3006,
+  "whole_main24_complete": false
+}

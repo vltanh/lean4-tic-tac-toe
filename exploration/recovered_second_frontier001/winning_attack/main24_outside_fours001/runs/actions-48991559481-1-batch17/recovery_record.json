@@ -1,0 +1,428 @@
+{
+  "format": "MAIN24-FANOUT-AUTHENTICATED-RECOVERY-V1",
+  "source": {
+    "repository": "vltanh/lean4-tic-tac-toe",
+    "run_id": 48991559481,
+    "attempt": 1,
+    "head_sha": "0dafe7a2944d64965cf4f9e714ec5324f9a4fd6c",
+    "job_id": 150687076941,
+    "job_name": "Batch 17",
+    "job_conclusion": "success",
+    "batch": 17,
+    "output_prefix": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch17"
+  },
+  "envelope": {
+    "candidate_complete_roots": 71,
+    "candidate_only": true,
+    "chunks": 587,
+    "cold_checked_roots": 71,
+    "complete_source": false,
+    "format": "MAIN24-FOUR-LOG-ENVELOPE-V1",
+    "gzip": {
+      "bytes": 1802929,
+      "sha256": "3500f0255a06ca300bb878f22b1438ca25c842403afca612c430448d8db2d115"
+    },
+    "json": {
+      "bytes": 12885788,
+      "sha256": "4c6c1152ed91c83f71524335981350113cacae6ba15f489120eef2ef9983eb26"
+    },
+    "members": 11
+  },
+  "job_log": {
+    "bytes": 2540556,
+    "sha256": "ce4541cd75bae846ba0f7ca567b57395f3d8ca63ff0090478966b4b292190c17"
+  },
+  "tools": {
+    "structural_checker": {
+      "git_blob": "fb6bd6819f3b95b0a418c5f45190205ac4c95303",
+      "bytes": 7948,
+      "sha256": "d92524e3b8f6949cda7a3479187cd3a4b849b2b2f49599b88e2a3d688a801cdb"
+    },
+    "parser": {
+      "git_blob": "d362f2565e41cf27d5187241802048170ce5a4de",
+      "bytes": 3276,
+      "sha256": "a5f98fbc324a97998a2942579d1d57d1ff8e20bccb779e1d412c336383a011e5"
+    },
+    "gzip": {
+      "git_blob": "6a0340f29a835aa4fbe5558e911e11eb0abfa4fe",
+      "bytes": 5846,
+      "sha256": "b12ed72696303d1eec6834a5e56da20ad0a784450df5b85a3d948980c17928e5"
+    },
+    "parser_helpers": {
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f"
+    },
+    "extra_input_and_binding_checks": {
+      "git_blob": "e685a7e0284cef5229ad589145a692e9e227faa1",
+      "bytes": 5576,
+      "sha256": "d97965ddec7e6874b13ce57c86a36906f8f4e3dd068b5b27c94a2364b1c4b5e3"
+    }
+  },
+  "checks": {
+    "roots": 122,
+    "actual_H8_bindings": 13396,
+    "unknown_H8_bindings": 146,
+    "complete_candidate_roots": 71,
+    "journal_records": 13194,
+    "journal_bound_children": 13396,
+    "actual_partitions_and_full_journal_chains_checked": true,
+    "batch": 17,
+    "eligible_roots": 2803,
+    "old64_intersection": 64,
+    "cold_roots": 71,
+    "cold_callbacks": 7881,
+    "cold_terminals": 7881,
+    "cold_terminal_digest": "06eeaafd8d84e88771e102d29d41c0fa1746fbb4a45d774e786d5857f84cab3e",
+    "cold_proof_inputs": 46,
+    "whole_source_complete": false
+  },
+  "supplemental_checks": {
+    "all_original_member_hashes_verified": true,
+    "full_journal_candidate_bijection": true,
+    "authority_input_count": 71,
+    "source_run": 48991559481,
+    "source_head": "0dafe7a2944d64965cf4f9e714ec5324f9a4fd6c",
+    "run_attempt": 1,
+    "batch": 17,
+    "selected_indices": [
+      6606,
+      17548,
+      41989,
+      74884,
+      120102,
+      178769,
+      271794,
+      424674,
+      494879,
+      496715,
+      522259,
+      530804,
+      558914,
+      566550,
+      574779,
+      630529,
+      712846,
+      815454,
+      932329,
+      932398,
+      935249,
+      970347,
+      1144228,
+      1284039,
+      1482223,
+      1651524,
+      1651547,
+      1651570,
+      1651876,
+      1733672,
+      1739560,
+      1748744,
+      1824780,
+      1824803,
+      1824826,
+      1837619,
+      1968040,
+      2158419,
+      2301720,
+      2313903,
+      2331552,
+      2401844,
+      2401867,
+      2401890,
+      2416828,
+      2416851,
+      2416874,
+      2416898,
+      2441120,
+      2556259,
+      2630914,
+      2630937,
+      2630960,
+      2646315,
+      2646370,
+      2646694,
+      2646717,
+      2646740,
+      2660528,
+      2742553,
+      2764228,
+      2849197,
+      2935181,
+      2974736,
+      2974994,
+      2975519,
+      2975543,
+      2975824,
+      2976474,
+      2989698,
+      3017480,
+      3049905,
+      3218409,
+      3356824,
+      3499704,
+      3648990,
+      3849381,
+      3977023,
+      4195506,
+      4362546,
+      4598530,
+      4865235,
+      5060144,
+      5169273,
+      5197333,
+      5219633,
+      5263670,
+      5333030,
+      5366338,
+      5367509,
+      5393408,
+      5393951,
+      5393975,
+      5394527,
+      5401403,
+      5421935,
+      5448299,
+      5479573,
+      5511835,
+      5559386,
+      5769213,
+      5781808,
+      5786245,
+      5811131,
+      5811723,
+      5811801,
+      5812639,
+      5828644,
+      5854193,
+      5883640,
+      5917994,
+      5966824,
+      5996389,
+      6025648,
+      6045611,
+      6099384,
+      6177108,
+      6318871,
+      6473604,
+      6673280,
+      6889415,
+      7134205
+    ],
+    "complete_indices": [
+      6606,
+      17548,
+      41989,
+      120102,
+      271794,
+      424674,
+      530804,
+      558914,
+      566550,
+      574779,
+      712846,
+      815454,
+      932329,
+      1284039,
+      1482223,
+      1651547,
+      1651570,
+      1837619,
+      1968040,
+      2301720,
+      2313903,
+      2401867,
+      2416828,
+      2416851,
+      2416874,
+      2556259,
+      2630914,
+      2630937,
+      2646315,
+      2646370,
+      2646694,
+      2646717,
+      2646740,
+      2742553,
+      2849197,
+      2935181,
+      2974736,
+      2975519,
+      2975543,
+      2976474,
+      3049905,
+      3218409,
+      3356824,
+      3648990,
+      4195506,
+      4865235,
+      5169273,
+      5219633,
+      5263670,
+      5333030,
+      5366338,
+      5393408,
+      5393951,
+      5421935,
+      5448299,
+      5479573,
+      5511835,
+      5781808,
+      5786245,
+      5811131,
+      5811801,
+      5812639,
+      5854193,
+      5883640,
+      5966824,
+      5996389,
+      6177108,
+      6473604,
+      6673280,
+      6889415,
+      7134205
+    ],
+    "partial_roots": 51,
+    "unknown_H8_bindings": 146,
+    "cold_proof_inputs": 46,
+    "terminal_signature_sha256": "06eeaafd8d84e88771e102d29d41c0fa1746fbb4a45d774e786d5857f84cab3e",
+    "remaining": 1,
+    "materialization_seconds": 257.753795564,
+    "materialization_budget_stopped": false,
+    "actual_game_checks_not_replayed_during_recovery": true,
+    "whole_main24_complete": false
+  },
+  "files": {
+    "all_zero_fours.json": {
+      "git_blob": "d08bfca8eb164f19781236c3900e777a5c6974fb",
+      "bytes": 253477,
+      "sha256": "92d5c4a826ea54aad6df3b09804cf61b91317641b13f8992739c2c62d84c7506"
+    },
+    "materialized/candidate.json": {
+      "git_blob": "cff9c27039e90ee8232b0c985b2460a00d724762",
+      "bytes": 812696,
+      "sha256": "632709f96c6f3b6fc516c5aee32c3e51104c98710a8dfb96ed7eb51032db142b"
+    },
+    "materialized/inputs.json": {
+      "git_blob": "403f192448bcca4eb355103280d5aa2752540d83",
+      "bytes": 16119,
+      "sha256": "d26c53e3fcbcd666747e666f820b809afc81b91b824109d604c004c2501162b6"
+    },
+    "materialized/positive.jsonl": {
+      "git_blob": "1b19bfdb8d386dd408ac1decdb254e4e103cfc5c",
+      "bytes": 8482581,
+      "sha256": "405124efb583666f518456852e5a7e4e2e643c2832bf7254896bc5fee3346405"
+    },
+    "materialized/report.json": {
+      "git_blob": "b68accd5998bbbd4ad8c83a73dcfb4bdc3131097",
+      "bytes": 16547,
+      "sha256": "aece19ff062976e96ba84556b1d1b4a9abd08b591b035b544b9b98199950f84e"
+    },
+    "materialized/verification_performance.json": {
+      "git_blob": "085bd4363d558a93d8b12bf7aa4471d7ec46c9ec",
+      "bytes": 101,
+      "sha256": "533432ef996922ea49af96e8a04a60b744e8abfd64a18d29a0458cc35ce85c2a"
+    },
+    "materialized/verified.json": {
+      "git_blob": "04d5fe36d9e930166b6f809e457fc877b2ec7202",
+      "bytes": 11960,
+      "sha256": "8ffe1621d2d9b95b604e861bb86b53056a466b6c6a3b68dd0d7c80926a2a20d5"
+    },
+    "preflight.json": {
+      "git_blob": "758e4b281b86f3fd9c7645de0033f0ed8e071c66",
+      "bytes": 16389,
+      "sha256": "8e9287d78b981a989abd4c360fc337ce56551b53e4f27170c66d67df5b8b5b4a"
+    },
+    "preparation_manifest.json": {
+      "git_blob": "357f271881f57f3ce3b5cda8d782e607934d902d",
+      "bytes": 14029,
+      "sha256": "d4732bc7e8219ee3840f4b7ea9cd6dcb993e3b94b43028350fd1a3ffea5623ad"
+    },
+    "reconstruction.json": {
+      "git_blob": "bd00e30dd0d0f2f2de46bbfd42d6eaeb4813dd82",
+      "bytes": 16433,
+      "sha256": "3154996345b9802872af81570f573324d8430c694c9b905ff3c5861acdd6818f"
+    },
+    "targets.json": {
+      "git_blob": "1012406e315a6e9537f1f6e9415f16975c50c3b1",
+      "bytes": 11595,
+      "sha256": "8537ffe9f1023e06f3884fb164b6a5a73c8416e0ff9615c79dcfffcefb996a20"
+    },
+    "exports/bundle.json.gz": {
+      "git_blob": "c4a1f949d7c93025e4ac4cec3d89dd7a8db40a3b",
+      "bytes": 1802929,
+      "sha256": "3500f0255a06ca300bb878f22b1438ca25c842403afca612c430448d8db2d115"
+    }
+  },
+  "storage_verification": {
+    "all_zero_fours.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "materialized/candidate.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "materialized/inputs.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "materialized/positive.jsonl": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": false,
+      "note": "Exact original journal from authenticated gzip; locally computed Git SHA equals create_blob response. Large direct readback unavailable."
+    },
+    "materialized/report.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "materialized/verification_performance.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "materialized/verified.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "preflight.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "preparation_manifest.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "reconstruction.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "targets.json": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": true
+    },
+    "exports/bundle.json.gz": {
+      "git_create_sha_matched": true,
+      "direct_blob_readback": false,
+      "note": "Exact gzip from authenticated log; locally computed Git SHA equals create_blob response."
+    }
+  },
+  "artifact_only_reproducible_files_not_recovered": {
+    "classification.bin": {
+      "bytes": 7160245,
+      "sha256": "2f1ac67b6fbfed6b6f02f237dfd858c0daa708e462411daacdea102a38b842e0"
+    },
+    "fresh.coverage": {
+      "bytes": 28640980,
+      "sha256": "b81f8cfd8e5f3ac87439f89530754e5cd63abebab124049fc98261f574d0401d"
+    },
+    "shadow_hints.json": {
+      "bytes": 903132,
+      "sha256": "5b8d50ce0c02ab0b9376672fb44caa4a6991b1aa5237fb50782c3fb75f577518"
+    },
+    "table.json": {
+      "bytes": 2591144,
+      "sha256": "e32760a45e5db9883d21ea3e0dacb75f3050114febec4fff3f12b73dad189076"
+    }
+  },
+  "scope": "Recovery authenticates exact exported bytes, finite structure, batch membership, journal bindings and cold-receipt digests. No native certificate or source replay is performed during recovery; the whole main24 source remains incomplete."
+}
