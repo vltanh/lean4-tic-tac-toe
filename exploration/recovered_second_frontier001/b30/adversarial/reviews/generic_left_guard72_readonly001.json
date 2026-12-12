@@ -1,0 +1,43 @@
+{
+  "distinct_actual_H7": 72,
+  "excluded_left_H8": 18,
+  "findings": [
+    "Removing the virtual endpoint4 adds exactly18 distinct single-four predecessors to the prior54 fixed4 predecessors.",
+    "Every actual board binds beforeO6={0,31,33,62,91,124}; all108 insertion histories are preserved.",
+    "Current holes and exact one-move no-fork O7 screens independently agree. These screens are necessary tactical conditions and are not source certificates."
+  ],
+  "format": "GENERIC-LEFT-H7-GUARD-DOMAIN-DELTA-READONLY-V1",
+  "geometry_only": true,
+  "independent_lines": 109,
+  "inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.json": {
+      "bytes": 13762,
+      "sha256": "8ace708cfe047ed8535678aab8eb8de8e41be28b9f619c7679841cb4404ac3ad"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.py": {
+      "bytes": 7225,
+      "sha256": "97e774925e2b1e08549fc09eb1d4704e4661964e27fecf16d1349b2ef630159b"
+    },
+    "exploration/recovered_second_frontier001/components/generic_prefix001/guards.json": {
+      "bytes": 35407,
+      "sha256": "ae2a5dc262edf65736d7bb0a73977126e52c3082ec40af88567631812f50a7e7"
+    },
+    "exploration/recovered_second_frontier001/components/generic_prefix001/guards.py": {
+      "bytes": 7818,
+      "sha256": "93ec1c04f638a5b978ac3c826a7967ac264727726eda92094ec6072e69132d7f"
+    }
+  },
+  "kind_counts": {
+    "quiet_fork": 18,
+    "single_four": 54
+  },
+  "new_source_claim": false,
+  "ordered_left_context_bindings": 108,
+  "ownership_counts": {
+    "(False, 'single_four')": 18,
+    "(True, 'quiet_fork')": 18,
+    "(True, 'single_four')": 36
+  },
+  "result": "pass",
+  "source_replay": false
+}

@@ -1,0 +1,76 @@
+{
+  "checks": [
+    "The exact completed prior654 receipt matches the known frozen SHA and its full input closure is rehashed. The new gate imports only its geometry helper and takes the theorem as an explicit completed premise.",
+    "Each transported third and fourth preserves exact occupied sets under a verified board automorphism; the parent payload remains opaque and is checked again before continuation.",
+    "OWIN classification uses the actual O set. DRAW requires the full board, correct turn counts, and no earlier actual O win.",
+    "The projection file is a hash-bound comparison artifact; its embedded historical paths never become executable premises. All compared geometry/digest/count fields are regenerated.",
+    "The five new fixed-O2 thirds and two separately completed second choices are distinguished; the mixed-inventory census is explicitly scoped, with no first-position or empty-board conclusion."
+  ],
+  "expected_increment": {
+    "new_fourth_interfaces": 595,
+    "new_second_choices": [
+      30,
+      94
+    ],
+    "new_thirds": 5,
+    "thirds_after": 659,
+    "thirds_before": 654
+  },
+  "findings": [],
+  "format": "B30-INVENTORY-READONLY-REVIEW-V1",
+  "full_pin_closures_rehashed": true,
+  "inputs": {
+    "exploration/recovered_second_frontier001/b30/inventory_closure001/__init__.py": {
+      "bytes": 79,
+      "sha256": "fec6492efbbd3e9f7518eb5e4d1d7a3366bc4f601858ef640889ce8d8e0a8658"
+    },
+    "exploration/recovered_second_frontier001/b30/inventory_closure001/domains.py": {
+      "bytes": 10184,
+      "sha256": "8fa46614837fda6730f1ea2956b3f5e8edbcc833d5bc79ff19527db118168b6b"
+    },
+    "exploration/recovered_second_frontier001/b30/inventory_closure001/geometry.json": {
+      "bytes": 5958,
+      "sha256": "ed70492afce8fec8f1bc53c9f23538fb00f28ee271f96c081825a2c572b92580"
+    },
+    "exploration/recovered_second_frontier001/b30/inventory_closure001/source.py": {
+      "bytes": 7570,
+      "sha256": "0c8947978d86ee63428fdd0535ca56b7ff68f309a352ea5b24b251e57ff8cb5f"
+    },
+    "exploration/recovered_second_frontier001/b30/inventory_closure001/verify.py": {
+      "bytes": 7736,
+      "sha256": "ad6733fceee2ab68e59d38861eabd35e3108ca271c66125cbd03bcf687b61d64"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/inventory_projection002.json": {
+      "bytes": 7116,
+      "sha256": "e2a3118535f9d4531c6bdfaa5a5ec6a351916de374db15cce624732d3e294747"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/strategy.py": {
+      "bytes": 9363,
+      "sha256": "362642d4acd978ce4ff4f3f3efdd4a3112fb824f5bbf9b4ab423f8163234dde6"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/verified.json": {
+      "bytes": 54808,
+      "sha256": "6fdf5cd1ff752bc847135c13fdc5cbdcd40a2e43006eeed6842b8fa554531d31"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/source.py": {
+      "bytes": 7132,
+      "sha256": "bc274bb99f45a35d81f4d72c477334253f95ce4494cacae6953e999e8ad56dfc"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/verified.json": {
+      "bytes": 62853,
+      "sha256": "63d61aa4b15d3e097df7be6f05bada36ffbeb348706c65daf35a042df1632df9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/domains.py": {
+      "bytes": 11130,
+      "sha256": "052ab443b5542f5a4a40f8f0ac03524c1efb603bcdad1a0c9cf23ffea4471e5f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/verified.json": {
+      "bytes": 293643,
+      "sha256": "7b07eae8714b0bc5cd377b6d5bbc85db0088b351b0ab0b5d213dafc00820ee8e"
+    }
+  },
+  "passed": true,
+  "scope": "Actual opaque transport, prior654 and completed second30/94 premises, exact stated increment and terminal/pin boundary.",
+  "source_archives_replayed": false,
+  "source_controller_gate_replayed": false
+}

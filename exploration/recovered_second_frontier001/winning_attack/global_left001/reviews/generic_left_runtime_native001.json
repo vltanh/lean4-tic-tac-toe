@@ -1,0 +1,66 @@
+{
+  "actual_win_exclusions": 1164,
+  "checks": [
+    "Colex tuple/window relation is exact; occupied cells, tight Hall cells and every degree-five cut constrain candidate deletions. Unsupported components use fresh matching. The union starts empty except independently regenerated exclusions and must equal the exact target.",
+    "Native runtime rebuilds actual crossing graphs and fresh matching, restricts forced roots to their unique hole, and Python freshly checks each returned certificate.",
+    "Pure continuation preserves exact sets and ignores virtual O wins; None is accepted only at the full 63-X/62-O DRAW board.",
+    "Default Family requires the complete receipt, exact source metadata, transitive code/data pins and receipt pin. No old source archive, selector or discovery checkpoint is a proof premise."
+  ],
+  "cold_shard_orchestration_reviewed_elsewhere": true,
+  "double_four_exclusions": 18,
+  "findings": [],
+  "format": "GENERIC-LEFT-RUNTIME-NATIVE-READONLY-REVIEW-V1",
+  "independent_109_line_and_exclusion_regeneration": true,
+  "inputs": {
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/domains.py": {
+      "bytes": 4998,
+      "sha256": "b38643fcea33d37e3cd173c397b9897b32d2c3b5572c2e5c73a0e782d1c58446"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/lookup.cpp": {
+      "bytes": 3546,
+      "sha256": "e68cc0b72e92bb84c94c05dce1f42622bc4bb086a51cd10f1b05c56324f04c21"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/native.py": {
+      "bytes": 3514,
+      "sha256": "5410304b2ce3491a13a8e3ee23cdfc815fd5e6ae361827536716a221b9db330d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/rows.hpp": {
+      "bytes": 4282,
+      "sha256": "4de98399fbdd73a4215db644f804f744ec1730e706be8c5d7866a9f06fc1b40e"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/source.py": {
+      "bytes": 7819,
+      "sha256": "1a3b9f829784e128d325613cf2d8f2c07b7418c8afecdf44b5915e76a5446056"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_left_source001/source_check.cpp": {
+      "bytes": 12340,
+      "sha256": "50a92a605700bed0193d5ca4885e3cc59d3de92febdf81d67349f5f0c48bff1b"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/normal_universal/hall.hpp": {
+      "bytes": 7075,
+      "sha256": "0930cbfe3404b7f2a96966d21929d4f9f5731947f5d5425d6de0253c80bebae0"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "native_data_or_full_union_replayed": false,
+  "new_complete_source_claim": false,
+  "passed": true,
+  "scope": "Exact source geometry, original-row parsing, full degree-five matching union, compact actual lookup, pure response runtime, fail-closed source receipt boundary.",
+  "source_archives_replayed": false,
+  "target": 153474966
+}

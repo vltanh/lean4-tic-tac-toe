@@ -1,0 +1,42 @@
+{
+  "all_retained_rows_have_positive_marginal_gain": true,
+  "candidate_only": true,
+  "candidate_union_preserved_exactly": true,
+  "complete_source": false,
+  "covered": 153443608,
+  "fresh_local_games_replayed": false,
+  "inputs": {
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_rows.hpp": {
+      "bytes": 4330,
+      "sha256": "b241141d02bf9cf2e649b673a34d008c7a04f8cbf43b3f32702530ee7fb8a46b"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_union.cpp": {
+      "bytes": 11408,
+      "sha256": "17002ee7e82b1d22d552a636b659ac647c4bad87ce4610d39cfe82b9ab810bbd"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/compact_originals001.py": {
+      "bytes": 3748,
+      "sha256": "36704d519a525d0b8d6aba3cc8dbdcced361f1a071978f2e971ad87f370177cc"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/pool001.bin": {
+      "bytes": 14637452,
+      "sha256": "e8458f39f7e14848ca04704556ab69f0582312b8bdaedad94ed0ec7ae73ad03d"
+    }
+  },
+  "outputs": {
+    "exploration/recovered_second_frontier001/root_global_left001/compact_originals.cpp": {
+      "bytes": 12159,
+      "sha256": "1a9dacaea0b710796f86cabf95d0a5a5d3db6edd4de989b35794f1983f337bce"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/compact_originals001.bin": {
+      "bytes": 7050576,
+      "sha256": "b678d58b147585e8b9b3485ee3bae5b7ccc27d5a7463b28900edcefe01707ce9"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/compact_originals001.json": {
+      "bytes": 933,
+      "sha256": "4399f177744e1845ad4c32c8cf21407aa4e9ccacad66e0e21be127fecfa2e68f"
+    }
+  },
+  "remaining": 31358,
+  "rows": 320480
+}

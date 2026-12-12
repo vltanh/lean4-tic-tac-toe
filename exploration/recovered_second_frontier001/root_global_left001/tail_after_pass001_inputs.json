@@ -1,0 +1,39 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_rows.hpp": {
+      "bytes": 4330,
+      "sha256": "b241141d02bf9cf2e649b673a34d008c7a04f8cbf43b3f32702530ee7fb8a46b"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_union.cpp": {
+      "bytes": 11408,
+      "sha256": "17002ee7e82b1d22d552a636b659ac647c4bad87ce4610d39cfe82b9ab810bbd"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/mark_pass001.py": {
+      "bytes": 2110,
+      "sha256": "928a3adb6e3dbfb3a875418198c17a875c9309310b09802056cf316a5922e8a0"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/mark_tail.cpp": {
+      "bytes": 4350,
+      "sha256": "897018658bdba24bf2280bdd8c65064b447d54b8f42ab95d1eaff23fd645bcb5"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/tail_census001.json": {
+      "bytes": 278203,
+      "sha256": "dee9de766d4653ccad2ce71b4e50f2079474eefc6297b85cba9f45249fb2c3d9"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/tail_indices001.bin": {
+      "bytes": 250880,
+      "sha256": "7a18e3b29ad8f1ee6940b2dcb05e6c7765ea506fe93951815f8725e9abfb66b9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/pass001/originals.bin": {
+      "bytes": 1182,
+      "sha256": "92689d40bb7613714cfd23f8c0782c78a3bee935a50d6b062e7f2ea18003de45"
+    }
+  },
+  "output": {
+    "bytes": 274705,
+    "path": "exploration/recovered_second_frontier001/root_global_left001/tail_after_pass001.json",
+    "sha256": "850c45cfb6d8d18c52515613bc291af215da28c6bb8244f5cbe4c055865b813e"
+  }
+}

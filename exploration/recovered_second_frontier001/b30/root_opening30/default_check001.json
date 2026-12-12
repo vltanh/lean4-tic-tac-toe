@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "prefix": [
+        0
+      ],
+      "reply": 4,
+      "source": "early0",
+      "transport": "identity"
+    },
+    {
+      "prefix": [
+        93,
+        10
+      ],
+      "reply": 124,
+      "source": "normal",
+      "transport": "identity"
+    },
+    {
+      "prefix": [
+        124,
+        10
+      ],
+      "reply": 93,
+      "source": "normal",
+      "transport": "M52"
+    },
+    {
+      "prefix": [
+        93,
+        124
+      ],
+      "reply": 24,
+      "source": "collision",
+      "transport": "identity"
+    }
+  ],
+  "default_constructor_start_advance_pin_close_passed": true,
+  "receipt": {
+    "bytes": 54808,
+    "sha256": "6fdf5cd1ff752bc847135c13fdc5cbdcd40a2e43006eeed6842b8fa554531d31"
+  },
+  "seconds": 16.712723901000572
+}

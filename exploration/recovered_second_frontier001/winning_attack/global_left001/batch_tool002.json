@@ -1,0 +1,30 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "delta": "Immutable task X/O threat-hole sets precomputed once and reused by public admission. All full actual certificate checks remain. Supervisor differs only in the named frozen worker/delta input.",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair_batch001.py": {
+      "bytes": 10326,
+      "sha256": "9a51f4f4f8961ddd42d972732743446bef30c221617df42aae241008dfd6ea85"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair_batch002.py": {
+      "bytes": 10386,
+      "sha256": "5b9ed845fda9b05b7e8a701aa9bc319cea9431b058d37b82760fd5a14fe4383d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/run_batches001.py": {
+      "bytes": 9303,
+      "sha256": "76cf953049d3995e9f7efe2440fc13fd95ae862f229811f3939d5f9b50f1b651"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/run_batches002.py": {
+      "bytes": 9303,
+      "sha256": "d96b1b2af883b5437edba7e52707474805ccb03ebf23c2bf6095e301c101337e"
+    }
+  },
+  "identical_functions": [
+    "commit",
+    "save",
+    "public_pins",
+    "deadline",
+    "protected"
+  ]
+}

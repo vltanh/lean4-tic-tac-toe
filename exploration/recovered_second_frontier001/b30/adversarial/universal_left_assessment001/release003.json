@@ -1,0 +1,44 @@
+{
+  "files": {
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/README.md": {
+      "bytes": 3551,
+      "sha256": "0490c7e624d65b5dab0044261d3b2feaa3601eaa8dc1d01252eabab80d8ff4f3"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/forced_chains.cjs": {
+      "bytes": 5096,
+      "sha256": "275cd53ed53f62551cdc17c3e2fdc9efce169813c2f309457411ad2f442ce663"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/forced_chains.json": {
+      "bytes": 962,
+      "sha256": "b0157a6d700fb5307c3e1d7ed616bf21cfd1dabc12e941c948da0c2ed20dea5b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.json": {
+      "bytes": 13762,
+      "sha256": "8ace708cfe047ed8535678aab8eb8de8e41be28b9f619c7679841cb4404ac3ad"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.py": {
+      "bytes": 7225,
+      "sha256": "97e774925e2b1e08549fc09eb1d4704e4661964e27fecf16d1349b2ef630159b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/quiet_forks.json": {
+      "bytes": 1010,
+      "sha256": "e3e44ec4f2c79e34299c7ba8f8a1c183fb94d2309b82182fea2af80b1676003b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/quiet_forks.py": {
+      "bytes": 3505,
+      "sha256": "37330d37a01a4b1826b4d84fe0d3b2f02a6ed5c1335795717a0478e7cfaab61c"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/transport_inclusion.json": {
+      "bytes": 3165,
+      "sha256": "cb952e36311f2c7a48a38fca00a436f8174e67eedb1e2bd3ccc4a822f5161f69"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/transport_inclusion.py": {
+      "bytes": 3480,
+      "sha256": "8c2142247f5740ae63a2936c06e99bb6c80dc7813b6c21fa8df4c2cd43618537"
+    }
+  },
+  "format": "UNIVERSAL-LEFT-GEOMETRY-ONLY-RELEASE-V3",
+  "geometry_only": true,
+  "opening_claim": false,
+  "source_claim": false
+}

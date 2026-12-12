@@ -1,0 +1,138 @@
+{
+  "blockers": [],
+  "candidate_only": true,
+  "findings": [
+    "All four same-O motions are full 109-line automorphisms. All 60 slice maps are bijections preserving the 12 planar lines, and Python ORIENTED agrees with the native axis/local convention.",
+    "The 1,164 winning roots and 18 nonwinning double fours are exact and disjoint; they are premarked but excluded from the candidate covered counter. The target is 153,474,966.",
+    "The colex block index uses the lower rank as its unit offset. Mask windows remove previous coverage before incrementing counts; trailing-bit and population assertions independently guard the total.",
+    "Hall-tight mandatory cells and all relevant component cuts implement exact two-slot matching after five deletions. Unsupported component expansion falls back to a fresh augmenting-path matching; the bounded independent sample agrees.",
+    "Pool transport and marking intentionally do not replay local games. Candidate-only and incomplete UNKNOWN fields remain explicit; the tail census requires a complete pool scan and its saved bitmap is not a proof input."
+  ],
+  "format": "READONLY-GENERIC-LEFT-CANDIDATE-AUDIT-V1",
+  "full_union_replay": false,
+  "independent_checks": {
+    "board_lines": 109,
+    "candidate_only": true,
+    "checked_plane_bijections": 60,
+    "colex_roundtrips": 3072,
+    "double_four_exclusions": 18,
+    "full_motions": 192,
+    "full_union_replayed": false,
+    "independent_matching_cases": 3072,
+    "live_lines": 64,
+    "local_games_replayed": false,
+    "matching_negative": 3023,
+    "matching_positive": 49,
+    "native_window_trials": 2000,
+    "raw_domain": 153476148,
+    "same_O_motions": 4,
+    "sampled_base_feasible_rows": 84,
+    "sampled_rows": 128,
+    "scope": "read_only_candidate_boundary_audit",
+    "source_claim": false,
+    "target": 153474966,
+    "winning_exclusions": 1164
+  },
+  "inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/global_left_audit001/check.py": {
+      "bytes": 9679,
+      "sha256": "d5ccfcd0927da37bacebbfcd20bb3389e69e9ca7e32d0a30872a74df9ade5c88"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/global_left_audit001/native.json": {
+      "bytes": 175375,
+      "sha256": "bb6109b08432f2a8b3d944f375798f7d60b65a4bf2af22a98f1ad120a3bdc727"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/global_left_audit001/native_sample.cpp": {
+      "bytes": 3825,
+      "sha256": "014e718b21ac740bf923dbe656a15d820c25792f1db6026c9586c63522bbcf52"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/global_left_audit001/report.json": {
+      "bytes": 3729,
+      "sha256": "d9028bcecc993a43d51959a9521565701650aacac01345de1ad74bf6e5ee3b4e"
+    },
+    "exploration/recovered_second_frontier001/components/parameterized_second001/geometry.py": {
+      "bytes": 12128,
+      "sha256": "bbd3ba653f4132954c401bf59950dd5e41dd3a55ae7db821e55ea2cac5d50ebc"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/build_probe001.py": {
+      "bytes": 3758,
+      "sha256": "5fdd72e6c50e5279abde9c28946d95bc1fe6838cccd66f6407fc87df897d8e36"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/build_tail_census001.py": {
+      "bytes": 2005,
+      "sha256": "0b9e3b67e17ae865e2c145733efeed83d7c5e834446f26f57afe53f4832246f5"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_rows.hpp": {
+      "bytes": 4330,
+      "sha256": "b241141d02bf9cf2e649b673a34d008c7a04f8cbf43b3f32702530ee7fb8a46b"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_tail_union.cpp": {
+      "bytes": 11824,
+      "sha256": "1592a11e789052ec2efb51ef845999c3c901be7a62cbc7ad87059e4cb4f788d8"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/candidate_union.cpp": {
+      "bytes": 11408,
+      "sha256": "17002ee7e82b1d22d552a636b659ac647c4bad87ce4610d39cfe82b9ab810bbd"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/pool001.bin": {
+      "bytes": 14637452,
+      "sha256": "e8458f39f7e14848ca04704556ab69f0582312b8bdaedad94ed0ec7ae73ad03d"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/pool001.json": {
+      "bytes": 10806,
+      "sha256": "e76f37ec1468216cea4f9b0fad5a18a0639f5bb994c6de1eac301f3ab0ca5923"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/prepare_pool.py": {
+      "bytes": 5723,
+      "sha256": "a00bddb6ac3f1f9ce9f1fb407c23d951864aed52019e09df040a69150decb75a"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/probe_build001.json": {
+      "bytes": 942,
+      "sha256": "7c3d4324a71e531ea8823556923c4b9f4705e71f9779067445ec0ef56f12fcdf"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/tail_census_build001.json": {
+      "bytes": 663,
+      "sha256": "739d427f11672b129933fa24c9c571fb9397e9fe75767dce0416959f909ab252"
+    },
+    "exploration/recovered_second_frontier001/root_global_left001/union_probe001.json": {
+      "bytes": 910,
+      "sha256": "c1857e804ae143affccec3d5c3a31fdee882a91348afc57178a5a9b4832a85da"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/normal_companion/check.cpp": {
+      "bytes": 10981,
+      "sha256": "1f26059f9f595f221c3f6003d1230bf09a430820478100864c5c290075badd6b"
+    },
+    "ordinary-5x5x5/normal_companion/proof.py": {
+      "bytes": 6959,
+      "sha256": "edd7000e3b49192965a4936f28cba436b2f3515122ce40b493882b0256352d0f"
+    },
+    "ordinary-5x5x5/normal_companion/rows.hpp": {
+      "bytes": 4288,
+      "sha256": "837b50d1c274653d25f4e86b81c5a75a605ae050381f45f3ea2be31a46da863a"
+    },
+    "ordinary-5x5x5/normal_universal/hall.hpp": {
+      "bytes": 7075,
+      "sha256": "0930cbfe3404b7f2a96966d21929d4f9f5731947f5d5425d6de0253c80bebae0"
+    },
+    "ordinary-5x5x5/normal_universal/proof.py": {
+      "bytes": 8729,
+      "sha256": "123a9254213b691df2a699509b1a5082bc95e41932e39f5ae831e51accce558e"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "new_source_claim": false,
+  "result": "pass",
+  "scope": "Transport, geometry, exact Hall/fresh-matching candidate marking, colex windows and truthful incomplete reporting.",
+  "source_replay": false
+}

@@ -1,0 +1,31 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "delta": "Only proposal prefilter for local support intersecting actual X, plus candidate snapshot every25 new originals. Exact public check/commit/save code and per-acceptance fsynced journal unchanged; final snapshot remains unconditional.",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair_batch002.py": {
+      "bytes": 10386,
+      "sha256": "5b9ed845fda9b05b7e8a701aa9bc319cea9431b058d37b82760fd5a14fe4383d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair_batch003.py": {
+      "bytes": 10988,
+      "sha256": "cc0cfd56e79aeee4a4313af4b89aaaeb3cda1013aac68b3362a043ebe1cb3bde"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/run_batches002.py": {
+      "bytes": 9303,
+      "sha256": "d96b1b2af883b5437edba7e52707474805ccb03ebf23c2bf6095e301c101337e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/run_batches003.py": {
+      "bytes": 9303,
+      "sha256": "c88060a99a76ba8e6408e1691c90862c007d3e1578f6a6d90cee13ff4db17019"
+    }
+  },
+  "identical_functions": [
+    "check",
+    "commit",
+    "save",
+    "public_pins",
+    "deadline",
+    "protected"
+  ]
+}

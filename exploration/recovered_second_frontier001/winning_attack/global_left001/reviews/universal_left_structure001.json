@@ -1,0 +1,74 @@
+{
+  "findings": [],
+  "format": "READONLY-UNIVERSAL-LEFT-STRUCTURE-AUDIT-V1",
+  "inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/forced_chains.cjs": {
+      "bytes": 5096,
+      "sha256": "275cd53ed53f62551cdc17c3e2fdc9efce169813c2f309457411ad2f442ce663"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/forced_chains.json": {
+      "bytes": 962,
+      "sha256": "b0157a6d700fb5307c3e1d7ed616bf21cfd1dabc12e941c948da0c2ed20dea5b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.json": {
+      "bytes": 13762,
+      "sha256": "8ace708cfe047ed8535678aab8eb8de8e41be28b9f619c7679841cb4404ac3ad"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/geometry.py": {
+      "bytes": 7225,
+      "sha256": "97e774925e2b1e08549fc09eb1d4704e4661964e27fecf16d1349b2ef630159b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/quiet_forks.json": {
+      "bytes": 1010,
+      "sha256": "e3e44ec4f2c79e34299c7ba8f8a1c183fb94d2309b82182fea2af80b1676003b"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/quiet_forks.py": {
+      "bytes": 3505,
+      "sha256": "37330d37a01a4b1826b4d84fe0d3b2f02a6ed5c1335795717a0478e7cfaab61c"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/transport_inclusion.json": {
+      "bytes": 3165,
+      "sha256": "cb952e36311f2c7a48a38fca00a436f8174e67eedb1e2bd3ccc4a822f5161f69"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/universal_left_assessment001/transport_inclusion.py": {
+      "bytes": 3480,
+      "sha256": "8c2142247f5740ae63a2936c06e99bb6c80dc7813b6c21fa8df4c2cd43618537"
+    },
+    "ordinary-5x5x5/normal_companion/README.md": {
+      "bytes": 6522,
+      "sha256": "9f4771460a865f01bb7f329054408bc7f46df9cead8b74501b7c45954fffbc5f"
+    },
+    "ordinary-5x5x5/normal_companion/proof.py": {
+      "bytes": 6959,
+      "sha256": "edd7000e3b49192965a4936f28cba436b2f3515122ce40b493882b0256352d0f"
+    },
+    "ordinary-5x5x5/normal_universal/README.md": {
+      "bytes": 4437,
+      "sha256": "0630823a795575a06bd43ba4df7cc1d6804b4cd999d7ee94e805932336189390"
+    },
+    "ordinary-5x5x5/normal_universal/proof.py": {
+      "bytes": 8729,
+      "sha256": "123a9254213b691df2a699509b1a5082bc95e41932e39f5ae831e51accce558e"
+    }
+  },
+  "integration_notes": [
+    "The old-source inclusion report is a geometric inclusion only. A later runtime/source composition must bind the complete old source contracts and their transitive proof inputs; the present constants-only pins do not supply such a runtime."
+  ],
+  "new_source_or_opening_claim": false,
+  "passed": true,
+  "reported_counts_checked": {
+    "double_fours": 18,
+    "double_predecessors": 54,
+    "old_source_safe_union": 25311393,
+    "quiet_forks": 2856,
+    "single_fours": 273864
+  },
+  "review_scope": [
+    "Exact 109-line geometry, winning and distinct-hole exclusions and predecessor enumeration.",
+    "All immediate-four chains after a mandatory block; monotone exact occupied-set recursion, with quiet choices explicitly outside scope.",
+    "Quiet-fork enumeration and one-ply three-cell reply constraints; nonempty choices are not a nonloss certificate.",
+    "192 line-preserving motions and exact same-O old-source domain inclusions, including old companion exclusions."
+  ],
+  "source_archives_replayed": false,
+  "source_queries_run": false
+}

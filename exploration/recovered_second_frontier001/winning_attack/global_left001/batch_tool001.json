@@ -1,0 +1,23 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "delta": "Private sample cap 100 to 1000 and query cap 500 to 2000; admission, journal, public checks and exports AST-identical.",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair.py": {
+      "bytes": 10324,
+      "sha256": "18ddfed48943346f1a23a76eb630c3f50f9226588c4b27109bb4194d97050eae"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/global_left001/repair_batch001.py": {
+      "bytes": 10326,
+      "sha256": "9a51f4f4f8961ddd42d972732743446bef30c221617df42aae241008dfd6ea85"
+    }
+  },
+  "identical_functions": [
+    "check",
+    "commit",
+    "save",
+    "public_pins",
+    "deadline",
+    "protected"
+  ]
+}

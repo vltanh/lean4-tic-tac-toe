@@ -1,0 +1,32 @@
+{
+  "candidate_only": true,
+  "candidate_release": {
+    "bytes": 7498,
+    "repository_path": "exploration/recovered_second_frontier001/adversarial/generic_left_source001/candidate_input_release001.json",
+    "sha256": "bf9abe684dd78912c09dfb7d53f2ae4dcbb320c138b41d65eddd39e03e5297c9"
+  },
+  "complete_source": false,
+  "compression": {
+    "format": "gzip",
+    "level": 9,
+    "mtime": 0,
+    "original_filename": ""
+  },
+  "format": "GENERIC-LEFT-NORMALIZED-PAYLOAD-RECOVERY-V1",
+  "normalized_source": {
+    "bytes": 273,
+    "repository_path": "exploration/recovered_second_frontier001/adversarial/generic_left_source001/complete/source.json",
+    "sha256": "9c4b256ed5579093c888f1ccd57b0071f3bacf6a6475873bd603069f8c8c5c81"
+  },
+  "payload": {
+    "bytes": 2114019,
+    "file": "originals001.bin.gz",
+    "sha256": "7852b1f3ee38cadebae895fdec2dbb8a97d1dac2a959d024ea809ef4199c669f"
+  },
+  "proof_inputs_unchanged": true,
+  "restore": {
+    "bytes": 7280388,
+    "repository_path": "exploration/recovered_second_frontier001/adversarial/generic_left_source001/complete/originals.bin",
+    "sha256": "2aee1aaf4519d6845b78b87b5b6c0f198c34b74726580d4420012d7ef630be68"
+  }
+}

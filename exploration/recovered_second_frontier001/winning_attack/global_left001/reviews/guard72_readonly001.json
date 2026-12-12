@@ -1,0 +1,57 @@
+{
+  "all_current_receipt_inputs_rehashed": true,
+  "checks": [
+    "Independent left exclusion regeneration and deletion of every nonfixed X mark reproduce the exact72 stored roots, including all18 virtual-endpoint4 preview predecessors.",
+    "Every stored reply is legal and equals the unique current hole where forced. The data rows and regenerated geometry use identical complete ordering.",
+    "The verifier regenerates the full geometry, freshly validates all72 actual certificates, and checks220 continued certificates in four full-board fixtures.",
+    "Pure runtime keeps exact occupied sets, rejects X wins, continues after virtual O wins, and returns DRAW only at63-X/62-O full occupancy.",
+    "Default Family requires the completed exact receipt; its own receipt is added to the pinned closure. Actual default construction, pin_check and close succeeded without changing runtime state.",
+    "No discovery module or old source theorem is imported. The exact public local-game/response primitives and every observed repository import are bound by the cold receipt."
+  ],
+  "continued_games_replayed_by_this_review": false,
+  "default_family_pin_count": 22,
+  "findings": [],
+  "format": "COMMON-LEFT-72-GUARD-READONLY-REVIEW-V1",
+  "independent_geometry": {
+    "actual_H7_predecessors": 72,
+    "forced_first_replies": 54,
+    "left_double_four_roots": 18,
+    "lines": 109,
+    "ordered_insertions": 108,
+    "quiet_forks": 18
+  },
+  "inputs": {
+    "exploration/recovered_second_frontier001/components/generic_prefix001/guards.json": {
+      "bytes": 35407,
+      "sha256": "ae2a5dc262edf65736d7bb0a73977126e52c3082ec40af88567631812f50a7e7"
+    },
+    "exploration/recovered_second_frontier001/components/generic_prefix001/guards.py": {
+      "bytes": 7818,
+      "sha256": "93ec1c04f638a5b978ac3c826a7967ac264727726eda92094ec6072e69132d7f"
+    },
+    "exploration/recovered_second_frontier001/root_global_guards001/source_proof/__init__.py": {
+      "bytes": 74,
+      "sha256": "bf8665cfaf359e9a34ad8e3375677f1f9cf18fadced8ce7871b1de13f4856c8e"
+    },
+    "exploration/recovered_second_frontier001/root_global_guards001/source_proof/originals.json": {
+      "bytes": 8267,
+      "sha256": "9ed3c2b70831e86985f7149f2bc0ebb58b5e4a3770b1662852184c9252882572"
+    },
+    "exploration/recovered_second_frontier001/root_global_guards001/source_proof/source.py": {
+      "bytes": 6729,
+      "sha256": "9e664a79ab221b58f94cea0f0b5bb423360d9d2cd3508f1f0c537db98cf1baa8"
+    },
+    "exploration/recovered_second_frontier001/root_global_guards001/source_proof/verified.json": {
+      "bytes": 39770,
+      "sha256": "286709daf24efc1116198383891824fa50c9ac7dc4022545d51a4869393f3400"
+    },
+    "exploration/recovered_second_frontier001/root_global_guards001/source_proof/verify.py": {
+      "bytes": 5951,
+      "sha256": "fb3ad5df4e17e41068c16afdd38d304c51ac956e09915de38af293977e789349"
+    }
+  },
+  "passed": true,
+  "scope": "Exact 72-root domain, input closure, receipt/default boundary and pure runtime semantics.",
+  "source_certificate_games_replayed_by_this_review": false,
+  "whole_normal_or_second_claim": false
+}

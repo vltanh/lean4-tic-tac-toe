@@ -1,0 +1,15 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "compressed": {
+    "bytes": 2005469,
+    "path": "exploration/recovered_second_frontier001/root_global_left001/compact_originals001.bin.gz",
+    "sha256": "188dcf1d87689c89d69a56e1dcffa994a291283c5311ddfa56a33ad98fcaecf1"
+  },
+  "raw": {
+    "bytes": 7050576,
+    "path": "exploration/recovered_second_frontier001/root_global_left001/compact_originals001.bin",
+    "sha256": "b678d58b147585e8b9b3485ee3bae5b7ccc27d5a7463b28900edcefe01707ce9"
+  },
+  "roundtrip_exact": true
+}
