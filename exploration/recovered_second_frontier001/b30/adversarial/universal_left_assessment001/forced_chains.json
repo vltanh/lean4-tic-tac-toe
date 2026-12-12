@@ -1,0 +1,41 @@
+{
+  "format": "PROPOSED-UNIVERSAL-LEFT-FORCED-CHAIN-SCREEN-JS-V1",
+  "geometry_only": true,
+  "new_source_claim": false,
+  "new_opening_claim": false,
+  "base_x": [
+    1,
+    4,
+    93
+  ],
+  "before_o7": [
+    0,
+    31,
+    33,
+    62,
+    91,
+    120,
+    124
+  ],
+  "raw_H8": 153476148,
+  "X_wins": 1164,
+  "single_four_H8_roots": 273864,
+  "double_four_H8_roots": 18,
+  "initial_post_block_incidence": {
+    "1": 53184,
+    "2": 212538,
+    "3": 8142
+  },
+  "statistics": {
+    "distinct_equal_turn_nodes": 11758,
+    "forced_chain_leaves": 3472,
+    "forced_X_arrivals": 16752
+  },
+  "maximum_equal_turn_round_reached": 10,
+  "memoized_nodes": 11758,
+  "forced_chain_obstruction_count": 0,
+  "forced_chain_obstructions": [],
+  "interpretation": "All immediate-four chains after mandatory O8 were screened. Quiet X choices and freely chosen O replies are outside this screen. No universal feasibility or game-outcome claim follows.",
+  "seconds": 6.851
+}
+

@@ -1,0 +1,29 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "exploration/recovered_second_frontier001/root_global_left001/build_probe001.py": {
+      "bytes": 3758,
+      "sha256": "5fdd72e6c50e5279abde9c28946d95bc1fe6838cccd66f6407fc87df897d8e36"
+    },
+    "ordinary-5x5x5/normal_companion/check.cpp": {
+      "bytes": 10981,
+      "sha256": "1f26059f9f595f221c3f6003d1230bf09a430820478100864c5c290075badd6b"
+    },
+    "ordinary-5x5x5/normal_companion/rows.hpp": {
+      "bytes": 4288,
+      "sha256": "837b50d1c274653d25f4e86b81c5a75a605ae050381f45f3ea2be31a46da863a"
+    }
+  },
+  "original_public_checker_unchanged": true,
+  "outputs": {
+    "candidate_rows.hpp": {
+      "bytes": 4330,
+      "sha256": "b241141d02bf9cf2e649b673a34d008c7a04f8cbf43b3f32702530ee7fb8a46b"
+    },
+    "candidate_union.cpp": {
+      "bytes": 11408,
+      "sha256": "17002ee7e82b1d22d552a636b659ac647c4bad87ce4610d39cfe82b9ab810bbd"
+    }
+  }
+}

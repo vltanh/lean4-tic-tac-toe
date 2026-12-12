@@ -1,0 +1,23 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "build_tail_census001.py": {
+      "bytes": 2005,
+      "sha256": "0b9e3b67e17ae865e2c145733efeed83d7c5e834446f26f57afe53f4832246f5"
+    },
+    "candidate_rows.hpp": {
+      "bytes": 4330,
+      "sha256": "b241141d02bf9cf2e649b673a34d008c7a04f8cbf43b3f32702530ee7fb8a46b"
+    },
+    "candidate_union.cpp": {
+      "bytes": 11408,
+      "sha256": "17002ee7e82b1d22d552a636b659ac647c4bad87ce4610d39cfe82b9ab810bbd"
+    }
+  },
+  "output": {
+    "bytes": 11824,
+    "sha256": "1592a11e789052ec2efb51ef845999c3c901be7a62cbc7ad87059e4cb4f788d8"
+  },
+  "saved_coverage_not_a_proof_input": true
+}
