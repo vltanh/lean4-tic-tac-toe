@@ -1,0 +1,104 @@
+{
+  "format": "SECOND123-OUTAGE-RECOVERY-CODE-V1",
+  "complete_normal_controller": false,
+  "second_opening_claimed": false,
+  "git_refs_changed": false,
+  "root_prefix": "exploration/recovered_second_frontier001/adversarial/",
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/__init__.py": {
+      "git_blob": "298bc31b89079a1fa6af92a876033bee3543f21f",
+      "bytes": 61,
+      "sha256": "1dbbcc34b7d0fd776b6e11d45d9b2e13ea21454ea8bebe48757746f38c589578"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/domains.py": {
+      "git_blob": "718dc5fbb77712a003b5c909f5c4bc899c67d928",
+      "bytes": 2846,
+      "sha256": "c9125b3f7bea1607c43ffa4734e98d1688316f86e3c142516c4d0eb41407a3d1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/controller.py": {
+      "git_blob": "77194091bfa24597f20c833f9f4f280b4e5923bd",
+      "bytes": 9202,
+      "sha256": "0ad4e969dc0da80566fe33c6696b73a5a6b00a923ffd6fc2bd4bd6a2cf18ac26"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/geometry_check.cpp": {
+      "git_blob": "fe74b25700f67da3318819a68ce29bd7c32dc569",
+      "bytes": 9066,
+      "sha256": "bda0c5b8d0e767a50ffd93cdeabff9486611973804d39be11a6e64337be180b8"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/verify.py": {
+      "git_blob": "0dddc9f262aa2df4fb11fe32c42d77282fa8a60c",
+      "bytes": 13298,
+      "sha256": "9e8397d11064c47cf525d4f4d9dfc462cd6e3dbad3d78e4bf8b8f9fe0770e7d7"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_guards/domains.py": {
+      "git_blob": "7f2d43fd22962937413659c44205cfe4dfa198ff",
+      "bytes": 3702,
+      "sha256": "19f2a2c9c85de27afe7477593c95b23fdc37143b5f2435436d142b3431702d6b"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_guards/source.py": {
+      "git_blob": "236d1cad7a8bd663e5a5f7e60f358a19f15734ec",
+      "bytes": 6009,
+      "sha256": "fb7b2554d1a27443af7805d4b4fa0e322f3a531cf079c2a5f2a360a50fc33ee1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_guards/complete/verified.json": {
+      "git_blob": "2b85d88e7a7a1e25cc2cf4189822af0dd05d2ac9",
+      "bytes": 4476,
+      "sha256": "72a9f20a0feacdcee575ba03d9dceea8055e914c127d5907443feb87c2f0921f"
+    },
+    "exploration/recovered_second_frontier001/adversarial/large_sources.py": {
+      "git_blob": "a99c9cb44c20d841366b231268092033ab0f2339",
+      "bytes": 8225,
+      "sha256": "7c04d9de2e7bb3380d5ae52a7edb53dc9b4a5e8f953d6dd9d89ad68f6c54cc4c"
+    }
+  },
+  "native_observed_before_outage": {
+    "geometry_check_cpp": {
+      "passed": true,
+      "entry_X6": 253460,
+      "raw_H7": 7160245,
+      "winning_H7_unreachable": 8,
+      "winning_predecessors_forced": 32,
+      "forced_virtual_source_bindings": 18120,
+      "first_block_bindings": 3616,
+      "occupied_mate_orderings": 96,
+      "occupied_mate_boards": 64
+    },
+    "large_sources_smoke": {
+      "passed": true,
+      "seconds": 75.09590806099732,
+      "peak_rss_KiB": 128412,
+      "report_sha256": "7e343c76683345a9eb52a21aa5fbd78cb7e9c688dac39e8560c1ce5b161a1dd9"
+    },
+    "normal_guard_source": {
+      "passed": true,
+      "positions": 96,
+      "actual_certificate_checks": 205,
+      "full_board_DRAWs": 2,
+      "receipt_sha256": "72a9f20a0feacdcee575ba03d9dceea8055e914c127d5907443feb87c2f0921f"
+    },
+    "normal_controller_smoke": {
+      "result": "UNAVAILABLE",
+      "no_complete_receipt": true
+    }
+  },
+  "missing_guard_inputs_from_offline_workspace": {
+    "normal_guards/complete/source.json": {
+      "bytes": 14179,
+      "sha256": "750f904f2056455964a3bfae6dfa36e7cafb1edf20ddc2140c1ae3f001e7a135"
+    },
+    "normal_guards/finalize.py": {
+      "bytes": 1374,
+      "sha256": "5bab6609d6b0962651fa32ffa8ec3a299a922a5938e39b775911a945dcf3c4ee"
+    },
+    "normal_guards/verify.py": {
+      "bytes": 5946,
+      "sha256": "708fbde9ce5aa4670e2807d17f37e13c265a4d73afca07b570307347e8102dc0"
+    }
+  },
+  "limitations": [
+    "Guard receipt bytes and two proof modules are hash-exact to the native receipt; normalized certificate payload and two proof scripts are not yet recovered.",
+    "No guarded default Family can be claimed available from this partial recovery alone.",
+    "New controller files are exact retained patch text; their smoke process could not be collected after the outage. Independent native geometry passed before the outage.",
+    "Restore only the listed code to these exact relative paths; native cold gates remain required for reconstructed data."
+  ]
+}
