@@ -1,0 +1,650 @@
+{
+  "format": "MAIN33-SAME-BOARD-OLD-BOOK-INVENTORY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "counts": {
+    "30": {
+      "books": 27,
+      "H8_leaves": 2997
+    },
+    "121": {
+      "books": 32,
+      "H8_leaves": 3552
+    },
+    "123": {
+      "books": 29,
+      "H8_leaves": 3219
+    }
+  },
+  "books": 88,
+  "H8_leaves": 9768,
+  "entries": [
+    {
+      "index": 18447,
+      "source_fixed_mark": 30,
+      "source_index": 897,
+      "reply": 11,
+      "H8_leaves": 111
+    },
+    {
+      "index": 18452,
+      "source_fixed_mark": 30,
+      "source_index": 902,
+      "reply": 6,
+      "H8_leaves": 111
+    },
+    {
+      "index": 79647,
+      "source_fixed_mark": 30,
+      "source_index": 8291,
+      "reply": 48,
+      "H8_leaves": 111
+    },
+    {
+      "index": 98308,
+      "source_fixed_mark": 30,
+      "source_index": 9722,
+      "reply": 35,
+      "H8_leaves": 111
+    },
+    {
+      "index": 98397,
+      "source_fixed_mark": 30,
+      "source_index": 9729,
+      "reply": 25,
+      "H8_leaves": 111
+    },
+    {
+      "index": 98907,
+      "source_fixed_mark": 30,
+      "source_index": 9760,
+      "reply": 37,
+      "H8_leaves": 111
+    },
+    {
+      "index": 99053,
+      "source_fixed_mark": 30,
+      "source_index": 9765,
+      "reply": 29,
+      "H8_leaves": 111
+    },
+    {
+      "index": 132222,
+      "source_fixed_mark": 30,
+      "source_index": 12171,
+      "reply": 38,
+      "H8_leaves": 111
+    },
+    {
+      "index": 132401,
+      "source_fixed_mark": 30,
+      "source_index": 12178,
+      "reply": 28,
+      "H8_leaves": 111
+    },
+    {
+      "index": 530657,
+      "source_fixed_mark": 30,
+      "source_index": 34901,
+      "reply": 118,
+      "H8_leaves": 111
+    },
+    {
+      "index": 1306757,
+      "source_fixed_mark": 30,
+      "source_index": 68856,
+      "reply": 108,
+      "H8_leaves": 111
+    },
+    {
+      "index": 1736552,
+      "source_fixed_mark": 30,
+      "source_index": 85005,
+      "reply": 98,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2123499,
+      "source_fixed_mark": 30,
+      "source_index": 98769,
+      "reply": 94,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2222269,
+      "source_fixed_mark": 30,
+      "source_index": 102255,
+      "reply": 92,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2225838,
+      "source_fixed_mark": 30,
+      "source_index": 102339,
+      "reply": 90,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2628002,
+      "source_fixed_mark": 30,
+      "source_index": 116409,
+      "reply": 88,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2643387,
+      "source_fixed_mark": 30,
+      "source_index": 116799,
+      "reply": 78,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2972503,
+      "source_fixed_mark": 30,
+      "source_index": 127881,
+      "reply": 51,
+      "H8_leaves": 111
+    },
+    {
+      "index": 2973191,
+      "source_fixed_mark": 30,
+      "source_index": 127903,
+      "reply": 26,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3527389,
+      "source_fixed_mark": 30,
+      "source_index": 145438,
+      "reply": 55,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3528288,
+      "source_fixed_mark": 30,
+      "source_index": 145485,
+      "reply": 5,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3530021,
+      "source_fixed_mark": 30,
+      "source_index": 145514,
+      "reply": 57,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3531017,
+      "source_fixed_mark": 30,
+      "source_index": 145559,
+      "reply": 9,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3991881,
+      "source_fixed_mark": 30,
+      "source_index": 159629,
+      "reply": 58,
+      "H8_leaves": 111
+    },
+    {
+      "index": 3992930,
+      "source_fixed_mark": 30,
+      "source_index": 159676,
+      "reply": 8,
+      "H8_leaves": 111
+    },
+    {
+      "index": 5781987,
+      "source_fixed_mark": 30,
+      "source_index": 210615,
+      "reply": 68,
+      "H8_leaves": 111
+    },
+    {
+      "index": 5809905,
+      "source_fixed_mark": 30,
+      "source_index": 211741,
+      "reply": 18,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6439057,
+      "source_fixed_mark": 121,
+      "source_index": 317,
+      "reply": 21,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6439637,
+      "source_fixed_mark": 121,
+      "source_index": 897,
+      "reply": 11,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6439642,
+      "source_fixed_mark": 121,
+      "source_index": 902,
+      "reply": 6,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6446402,
+      "source_fixed_mark": 121,
+      "source_index": 7662,
+      "reply": 45,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6447729,
+      "source_fixed_mark": 121,
+      "source_index": 8989,
+      "reply": 48,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6449276,
+      "source_fixed_mark": 121,
+      "source_index": 10536,
+      "reply": 37,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6449282,
+      "source_fixed_mark": 121,
+      "source_index": 10542,
+      "reply": 29,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6451809,
+      "source_fixed_mark": 121,
+      "source_index": 13069,
+      "reply": 38,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6451817,
+      "source_fixed_mark": 121,
+      "source_index": 13077,
+      "reply": 28,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6475448,
+      "source_fixed_mark": 121,
+      "source_index": 36708,
+      "reply": 118,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6492192,
+      "source_fixed_mark": 121,
+      "source_index": 53452,
+      "reply": 101,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6504896,
+      "source_fixed_mark": 121,
+      "source_index": 66156,
+      "reply": 105,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6510423,
+      "source_fixed_mark": 121,
+      "source_index": 71683,
+      "reply": 108,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6526981,
+      "source_fixed_mark": 121,
+      "source_index": 88241,
+      "reply": 98,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6541079,
+      "source_fixed_mark": 121,
+      "source_index": 102339,
+      "reply": 94,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6544649,
+      "source_fixed_mark": 121,
+      "source_index": 105909,
+      "reply": 92,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6544733,
+      "source_fixed_mark": 121,
+      "source_index": 105993,
+      "reply": 91,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6544734,
+      "source_fixed_mark": 121,
+      "source_index": 105994,
+      "reply": 90,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6549314,
+      "source_fixed_mark": 121,
+      "source_index": 110574,
+      "reply": 71,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6550510,
+      "source_fixed_mark": 121,
+      "source_index": 111770,
+      "reply": 46,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6559141,
+      "source_fixed_mark": 121,
+      "source_index": 120401,
+      "reply": 88,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6559536,
+      "source_fixed_mark": 121,
+      "source_index": 120796,
+      "reply": 78,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6570875,
+      "source_fixed_mark": 121,
+      "source_index": 132135,
+      "reply": 51,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6570898,
+      "source_fixed_mark": 121,
+      "source_index": 132158,
+      "reply": 26,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6588887,
+      "source_fixed_mark": 121,
+      "source_index": 150147,
+      "reply": 57,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6588933,
+      "source_fixed_mark": 121,
+      "source_index": 150193,
+      "reply": 9,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6603295,
+      "source_fixed_mark": 121,
+      "source_index": 164555,
+      "reply": 58,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6603343,
+      "source_fixed_mark": 121,
+      "source_index": 164603,
+      "reply": 8,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6647742,
+      "source_fixed_mark": 121,
+      "source_index": 209002,
+      "reply": 111,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6648242,
+      "source_fixed_mark": 121,
+      "source_index": 209502,
+      "reply": 106,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6655278,
+      "source_fixed_mark": 121,
+      "source_index": 216538,
+      "reply": 68,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6656428,
+      "source_fixed_mark": 121,
+      "source_index": 217688,
+      "reply": 18,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6914237,
+      "source_fixed_mark": 123,
+      "source_index": 897,
+      "reply": 11,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6914242,
+      "source_fixed_mark": 123,
+      "source_index": 902,
+      "reply": 6,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6922329,
+      "source_fixed_mark": 123,
+      "source_index": 8989,
+      "reply": 48,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6923876,
+      "source_fixed_mark": 123,
+      "source_index": 10536,
+      "reply": 37,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6923882,
+      "source_fixed_mark": 123,
+      "source_index": 10542,
+      "reply": 29,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6926409,
+      "source_fixed_mark": 123,
+      "source_index": 13069,
+      "reply": 38,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6926417,
+      "source_fixed_mark": 123,
+      "source_index": 13077,
+      "reply": 28,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6950048,
+      "source_fixed_mark": 123,
+      "source_index": 36708,
+      "reply": 118,
+      "H8_leaves": 111
+    },
+    {
+      "index": 6985023,
+      "source_fixed_mark": 123,
+      "source_index": 71683,
+      "reply": 108,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7001581,
+      "source_fixed_mark": 123,
+      "source_index": 88241,
+      "reply": 98,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7015679,
+      "source_fixed_mark": 123,
+      "source_index": 102339,
+      "reply": 94,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7019249,
+      "source_fixed_mark": 123,
+      "source_index": 105909,
+      "reply": 92,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7019334,
+      "source_fixed_mark": 123,
+      "source_index": 105994,
+      "reply": 90,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7031743,
+      "source_fixed_mark": 123,
+      "source_index": 118403,
+      "reply": 73,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7032985,
+      "source_fixed_mark": 123,
+      "source_index": 119645,
+      "reply": 48,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7033008,
+      "source_fixed_mark": 123,
+      "source_index": 119668,
+      "reply": 23,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7033741,
+      "source_fixed_mark": 123,
+      "source_index": 120401,
+      "reply": 88,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7034136,
+      "source_fixed_mark": 123,
+      "source_index": 120796,
+      "reply": 78,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7045475,
+      "source_fixed_mark": 123,
+      "source_index": 132135,
+      "reply": 51,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7045498,
+      "source_fixed_mark": 123,
+      "source_index": 132158,
+      "reply": 26,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7063487,
+      "source_fixed_mark": 123,
+      "source_index": 150147,
+      "reply": 57,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7063533,
+      "source_fixed_mark": 123,
+      "source_index": 150193,
+      "reply": 9,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7077895,
+      "source_fixed_mark": 123,
+      "source_index": 164555,
+      "reply": 58,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7077943,
+      "source_fixed_mark": 123,
+      "source_index": 164603,
+      "reply": 8,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7129878,
+      "source_fixed_mark": 123,
+      "source_index": 216538,
+      "reply": 68,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7131028,
+      "source_fixed_mark": 123,
+      "source_index": 217688,
+      "reply": 18,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7134205,
+      "source_fixed_mark": 123,
+      "source_index": 220865,
+      "reply": 113,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7134715,
+      "source_fixed_mark": 123,
+      "source_index": 221375,
+      "reply": 108,
+      "H8_leaves": 111
+    },
+    {
+      "index": 7134720,
+      "source_fixed_mark": 123,
+      "source_index": 221380,
+      "reply": 103,
+      "H8_leaves": 111
+    }
+  ],
+  "outside_four_pilot": [
+    {
+      "index": 6986414,
+      "source_fixed_mark": 123,
+      "source_index": 73074,
+      "reply": 41
+    }
+  ],
+  "structural_board_and_finite_domain_checks": true,
+  "fresh_public_local_games": false,
+  "current_3342_zero_membership": false
+}
