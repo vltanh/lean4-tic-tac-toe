@@ -1,0 +1,18 @@
+{
+  "format": "MAIN60-XY-DIAGNOSTIC-ORDER-DELTA-V1",
+  "before": {
+    "blob": "1fc47a6c7f2ab3d9918f84dcb101d6ef686c06b7",
+    "bytes": 23007,
+    "sha256": "06a5b7d86cb062675aaaf0a1213ef3d74c12701073e521956db42a12ec16f1c8"
+  },
+  "after": {
+    "blob": "a98419577914be583052944d6d03178ba9b808be",
+    "bytes": 23007,
+    "sha256": "5b7f206b7fa2d57a6b5f1410a7bf660d027419613709b604e0170fde9887b617"
+  },
+  "old_text": "                    ready=synchronized=True\n                    after_replay=r.runtime.collect_and_check()",
+  "new_text": "                    after_replay=r.runtime.collect_and_check()\n                    ready=synchronized=True",
+  "occurrences": 1,
+  "reason": "Mark setup ready only after its live RSS check succeeds, preserving the original cap failure instead of an unbound after_replay diagnostic error.",
+  "native_admission_or_proposal_budget_change": false
+}

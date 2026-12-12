@@ -1,0 +1,415 @@
+{
+  "format": "MAIN60-XY-ORIGINAL-NOVELTY-AUTHENTICATED-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "basis": "a1482e31362781393741d5f6f5033770f5822e12",
+  "generator": {
+    "blob": "6df01de1bc637bd149bccbb5660f46e68f7005d2",
+    "bytes": 5191,
+    "sha256": "fd1c77352c8ba8a239f32c15e98f9e5de33f72a5bf36931e3247054b960757d4"
+  },
+  "inputs": [
+    {
+      "path": "exploration/recovery_checkpoint/progress041/main60_positive_prefix001.jsonl",
+      "bytes": 3306245,
+      "git_blob": "c987027b8b7d937b3886e435cda3518857af4ef4",
+      "sha256": "283d475a8d93e4c04c4884b9a6412ea5a615ca4e3a4903b0399c620b95e24b55"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress044/main60_new_positive001.jsonl",
+      "bytes": 457087,
+      "sha256": "5db7e283f983d980e55025e709afa26b52d1f2bd0c0b734482dacb96ab12c8f1",
+      "git_blob": "729e335fbefe02e4304bdc48f58245a098760c03"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress046/main60_new_positive002.jsonl",
+      "bytes": 1091209,
+      "sha256": "1cb8bd49f5e0799e6a690a11539476dfaf002b9c2cd7f0789a60c641c090e0db",
+      "git_blob": "05c9c59c28be9c0028b9aef6669e454b2760c48c"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress056/main60_axis0_new_positive003.jsonl",
+      "bytes": 2684229,
+      "sha256": "6e7df55fa02bf9690c64c555273ae02b35b5013c77b8bf06d12a8a02e7f15614",
+      "git_blob": "adcf2286406b684a28a836127fa39d5c36c995b5"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress056/main60_axis2_distinct_positive003.jsonl",
+      "bytes": 1308385,
+      "sha256": "40a102de1c5fa75a9602c5005832b98290b650ea9c51592a96a37855e3afd54a",
+      "git_blob": "32f84d65b3820ba793f9f84482329336258286fe"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl",
+      "bytes": 135068,
+      "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24",
+      "git_blob": "8b4707ab9598470983b8befa53f49b87b8f024cf"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl",
+      "bytes": 70969,
+      "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f",
+      "git_blob": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress065/main60_axis0_new_positive005.jsonl",
+      "git_blob": "df2ac167a553f3eaa8eaa49507fb4ee3df01011e",
+      "bytes": 454934,
+      "sha256": "43a6b59642a1c81766f2cf60cffe9b09a2e801c514d13e1e145a471762e33e75"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/new_positive.jsonl",
+      "git_blob": "06196bb9744cad96931309df426c6676dd33d7bb",
+      "bytes": 9898,
+      "sha256": "69e40b93f3ab2bc5e5d1036e263fc9537aac6a02416421fcb50f657febb81592"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress067/main60_axis1_new_positive005.jsonl",
+      "git_blob": "3537cb2cb1b1be0fa9cb5e4da8bead69e0febab4",
+      "bytes": 696870,
+      "sha256": "44fb579474058ffe3ca217205256e5e60467e354620e894778d4338b2a1a170e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation006/runs/actions-48997856076-1/new_positive.jsonl",
+      "git_blob": "6aba833e9e70501347068ec77450047907461d91",
+      "bytes": 115302,
+      "sha256": "d61d54e07c6ba23ceadfefcbd3eb56444fc523cff4c4dbb8c2bf0073f924c211"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation007/runs/actions-49001137500-1/new_positive.jsonl",
+      "git_blob": "2cecf5ce485ea53b4f2f5f8a0e632b806febc052",
+      "bytes": 460411,
+      "sha256": "781ce09034f9f9bb0600d8fc633d3b0954ddea9c44494df0d13f72f0e91536cd"
+    },
+    {
+      "export_name": "new_positive.jsonl",
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_continuation008/runs/actions-49006422744-1/new_positive.jsonl",
+      "blob": "8c12fdf6ea0fc9c4b7278cc2c261a8c1d77a6272",
+      "bytes": 451848,
+      "sha256": "5bf92673c44c0d8c2010447fb6c87c35303b90008df026c2b95df16808e72bf4"
+    }
+  ],
+  "result": {
+    "format": "MAIN60-XY-ORIGINAL-NOVELTY-V1",
+    "candidate_only": true,
+    "complete_source": false,
+    "native_or_public_certificate_replay": false,
+    "coverage_gain_measured": false,
+    "source_records": 35137,
+    "distinct_originals": 35137,
+    "forced_witnesses": 244,
+    "lines": 109,
+    "all_frame_cells_pointwise_fixed": true,
+    "all375_oriented_slots_checked": true,
+    "axis_map": [
+      1,
+      0,
+      2
+    ],
+    "mask_rule": "axes0/1 retain all five masks; axis2 transposes each 5x5 mask; plane numbers unchanged",
+    "original_axis_counts": [
+      20897,
+      13755,
+      485
+    ],
+    "mirror_axis_counts": [
+      13755,
+      20897,
+      485
+    ],
+    "existing_mirror_rows": 14,
+    "self_mirror_rows": 0,
+    "distinct_novel_mirror_rows": 35123,
+    "novel_axis_counts": [
+      13748,
+      20890,
+      485
+    ],
+    "union_distinct_rows": 70260,
+    "reply_images": {
+      "20->100": 74,
+      "100->20": 490,
+      "104->24": 1188,
+      "124->124": 28939,
+      "24->104": 3998,
+      "72->112": 50,
+      "93->93": 7,
+      "96->116": 47,
+      "21->101": 42,
+      "118->98": 2,
+      "108->48": 39,
+      "6->26": 17,
+      "112->72": 41,
+      "101->21": 43,
+      "116->96": 40,
+      "74->114": 1,
+      "48->108": 42,
+      "26->6": 18,
+      "78->18": 18,
+      "106->46": 1,
+      "18->78": 17,
+      "88->68": 1,
+      "61->61": 1,
+      "103->23": 2,
+      "95->115": 2,
+      "98->118": 1,
+      "43->83": 1,
+      "73->113": 2,
+      "23->103": 2,
+      "102->22": 1,
+      "107->47": 1,
+      "46->106": 1,
+      "99->119": 1,
+      "49->109": 1,
+      "47->107": 1,
+      "115->95": 2,
+      "113->73": 2,
+      "71->111": 1
+    },
+    "examples": [
+      {
+        "source": [
+          [
+            4,
+            20,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            4667840,
+            18535452,
+            6095706,
+            9467765,
+            31694801
+          ]
+        ],
+        "transformed": [
+          [
+            4,
+            31,
+            33,
+            60,
+            62,
+            91,
+            100
+          ],
+          1,
+          [
+            4667840,
+            18535452,
+            6095706,
+            9467765,
+            31694801
+          ]
+        ],
+        "witness": {
+          "i": 531,
+          "xy_i": 828806,
+          "axis": 0,
+          "xy_axis": 1,
+          "q": 20,
+          "xy_q": 100
+        }
+      },
+      {
+        "source": [
+          [
+            4,
+            31,
+            33,
+            60,
+            62,
+            91,
+            100
+          ],
+          1,
+          [
+            244168,
+            5953041,
+            11340632,
+            22288252,
+            25804277
+          ]
+        ],
+        "transformed": [
+          [
+            4,
+            20,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            244168,
+            5953041,
+            11340632,
+            22288252,
+            25804277
+          ]
+        ],
+        "witness": {
+          "i": 226466,
+          "xy_i": 20663,
+          "axis": 1,
+          "xy_axis": 0,
+          "q": 100,
+          "xy_q": 20
+        }
+      },
+      {
+        "source": [
+          [
+            4,
+            31,
+            33,
+            60,
+            62,
+            91,
+            100
+          ],
+          1,
+          [
+            244168,
+            5953041,
+            12387160,
+            30416309,
+            23934454
+          ]
+        ],
+        "transformed": [
+          [
+            4,
+            20,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            244168,
+            5953041,
+            12387160,
+            30416309,
+            23934454
+          ]
+        ],
+        "witness": {
+          "i": 151826,
+          "xy_i": 56,
+          "axis": 1,
+          "xy_axis": 0,
+          "q": 100,
+          "xy_q": 20
+        }
+      },
+      {
+        "source": [
+          [
+            4,
+            31,
+            33,
+            60,
+            62,
+            91,
+            100
+          ],
+          1,
+          [
+            244168,
+            5953041,
+            12387160,
+            30422453,
+            27629054
+          ]
+        ],
+        "transformed": [
+          [
+            4,
+            20,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            244168,
+            5953041,
+            12387160,
+            30422453,
+            27629054
+          ]
+        ],
+        "witness": {
+          "i": 257387,
+          "xy_i": 1155138,
+          "axis": 1,
+          "xy_axis": 0,
+          "q": 100,
+          "xy_q": 20
+        }
+      },
+      {
+        "source": [
+          [
+            4,
+            31,
+            33,
+            60,
+            62,
+            91,
+            100
+          ],
+          1,
+          [
+            244168,
+            5953044,
+            20775258,
+            30422261,
+            19259253
+          ]
+        ],
+        "transformed": [
+          [
+            4,
+            20,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            244168,
+            5953044,
+            20775258,
+            30422261,
+            19259253
+          ]
+        ],
+        "witness": {
+          "i": 157831,
+          "xy_i": 1286274,
+          "axis": 1,
+          "xy_axis": 0,
+          "q": 100,
+          "xy_q": 20
+        }
+      }
+    ],
+    "proposal_only": true
+  },
+  "native_or_public_certificate_replay": false,
+  "coverage_gain_measured": false
+}

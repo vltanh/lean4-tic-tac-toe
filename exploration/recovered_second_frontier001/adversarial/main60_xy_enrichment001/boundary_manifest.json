@@ -1,0 +1,69 @@
+{
+  "format": "MAIN60-XY-UNCHANGED-RUNTIME-BOUNDARY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "basis": "a1482e31362781393741d5f6f5033770f5822e12",
+  "new_prefix": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001",
+  "files": {
+    "geometry.py": {
+      "blob": "59cd8b4dd698b218a6e0c206174d72fa6dfb2328",
+      "bytes": 3644,
+      "sha256": "cad8cf6289b9a9a78c2d668685be6ca39c46d06380ac36cde405f05bbb60d5fa"
+    },
+    "enrich.py": {
+      "blob": "a98419577914be583052944d6d03178ba9b808be",
+      "bytes": 23007,
+      "sha256": "5b7f206b7fa2d57a6b5f1410a7bf660d027419613709b604e0170fde9887b617"
+    },
+    "driver.py": {
+      "blob": "9f7e7c2ee09581065154022b02ae368043604fb5",
+      "bytes": 25961,
+      "sha256": "74b4583bcd09507855dcee09a6cc4e851528c15c5656c52269ed1031309449a8"
+    },
+    "README.md": {
+      "blob": "489709756a970f2b887827fdf14ed8d6155d330f",
+      "bytes": 5231,
+      "sha256": "790dfb8e7127a15b836842bc8cd9ae41f65e599a88587dc92fafcb9a0dee4f66"
+    },
+    "authority.json": {
+      "blob": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+      "bytes": 30828,
+      "sha256": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40"
+    },
+    "workflow.yml": {
+      "blob": "74b2ba62b94a7fb5affad38677ce6ea0f76c320c",
+      "bytes": 7041,
+      "sha256": "143fa27c69d2b924682f291a19bad5d6bde5e3c85e37b54e071f174e95e685e4"
+    }
+  },
+  "unchanged_runtime_sources": {
+    "domains.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/domains.py",
+    "common.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/common.py",
+    "marking_v2.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/marking_v2.py",
+    "coverage.cpp": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/coverage.cpp",
+    "snapshot_stream001.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py",
+    "engine/engine.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/engine.py",
+    "engine/native_finder.cpp": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp",
+    "catalog001.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/catalog001.json",
+    "worker_v2_delta.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v2_delta.json",
+    "worker_v3_delta.json": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3_delta.json",
+    "worker.py": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py"
+  },
+  "acceptance_sequence": [
+    "frozen Coverage.probe(row)",
+    "frozen Coverage.check(ticket) at actual native witness",
+    "protected fsynced new original journal",
+    "frozen Coverage.commit(ticket) nonce/gain equality"
+  ],
+  "new_logic": [
+    "exact XY geometry and independent109-line/375-slot/tactical preflight",
+    "fresh full selector hash and zero-set census",
+    "targeted donor ranking from freshly rebuilt mirror tokens",
+    "durable4096/pass STARTs; separate positive/event hash chains",
+    "fresh public recheck on every new original replay",
+    "separate fresh final reconstruction, exact intersection on exhaustion"
+  ],
+  "native_Finder_queries": 0,
+  "old_proof_or_worker_files_changed": false,
+  "old_selectors_or_leases_imported": false
+}

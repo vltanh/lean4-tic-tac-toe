@@ -1,0 +1,123 @@
+{
+  "format": "MAIN60-XY-ENRICHMENT-READONLY-REVIEW-V1",
+  "reviewer": "components",
+  "result": "PASS",
+  "scope": "Exact XY geometry, fresh actual admission, immutable original baseline, independent reconstruction, new journal lease and interruption boundary. No native execution, Finder call, certificate replay or completed-source claim.",
+  "targets": {
+    "geometry.py": {
+      "git_blob": "59cd8b4dd698b218a6e0c206174d72fa6dfb2328",
+      "bytes": 3644,
+      "sha256": "cad8cf6289b9a9a78c2d668685be6ca39c46d06380ac36cde405f05bbb60d5fa"
+    },
+    "enrich.py": {
+      "git_blob": "a98419577914be583052944d6d03178ba9b808be",
+      "bytes": 23007,
+      "sha256": "5b7f206b7fa2d57a6b5f1410a7bf660d027419613709b604e0170fde9887b617"
+    },
+    "driver.py": {
+      "git_blob": "9f7e7c2ee09581065154022b02ae368043604fb5",
+      "bytes": 25961,
+      "sha256": "74b4583bcd09507855dcee09a6cc4e851528c15c5656c52269ed1031309449a8"
+    },
+    "authority.json": {
+      "git_blob": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+      "bytes": 30828,
+      "sha256": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40"
+    },
+    "diagnostic_delta.json": {
+      "git_blob": "737314b240ba636379c4875b57c3ec5d20faeac0",
+      "bytes": 891,
+      "sha256": "6fb6192f930a00fdbd0418c7ffaacda7183de61eaa6236816f6e44879de28f02"
+    }
+  },
+  "immutable_basis": "a1482e31362781393741d5f6f5033770f5822e12",
+  "independent_geometry": {
+    "format": "MAIN60-XY-INDEPENDENT-V8-GEOMETRY-REVIEW-V1",
+    "candidate_only": true,
+    "complete_source": false,
+    "independent_census": "components/main60_forcing_census001/geometry.js",
+    "motion_cells": 125,
+    "lines": 109,
+    "pointwise_fixed_frame": true,
+    "planar_slots": 375,
+    "axis_map": [
+      1,
+      0,
+      2
+    ],
+    "mask_basis_roundtrips": 25,
+    "raw_positions": 7160245,
+    "win_indices": 11,
+    "four_parents": 5223,
+    "quiet_forks": 54,
+    "counts": [
+      7154957,
+      11,
+      5223,
+      54
+    ],
+    "all_forced_and_safe_replies_equivariant": true,
+    "certificate_replay": false
+  },
+  "authority_checks": {
+    "prior_static_inputs": 75,
+    "prior_prepared_inputs": 88,
+    "prior_old_files_preserved": 74,
+    "current_static_files": 91,
+    "current_static_with_authority": 92,
+    "current_prepared_expected": 105,
+    "all_prior_report_closures_match": true,
+    "baseline_covered": 7111252,
+    "baseline_retained": 34942,
+    "baseline_total_originals": 35137,
+    "required_zeros": 48982,
+    "remaining_by_flag": {
+      "0": 45674,
+      "1": 11,
+      "2": 3299,
+      "3": 9
+    },
+    "new_suffix_records": 1414,
+    "new_suffix_distinct_rows": 1414,
+    "new_suffix_actual_colex_witnesses_checked": true,
+    "no_certificate_or_native_replay": true
+  },
+  "expected_baseline": {
+    "original_records": 35137,
+    "retained_rows": 34942,
+    "covered": 7111252,
+    "selector": {
+      "bytes": 28640980,
+      "sha256": "04f00811105186d9b38703045d513fe1db4a943e75ef78f973a5feeb2681599a"
+    },
+    "classification": {
+      "bytes": 7160245,
+      "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+    },
+    "positive_journal": {
+      "bytes": 11242455,
+      "sha256": "2153c6ab1b12484a9be400519d50066cdf0c636a28a839e22e45f99364e088f5"
+    },
+    "historical_reports_are_candidate_evidence_only": true
+  },
+  "checks": [
+    "All 74 prior008 immutable file pins are preserved and all 11 private runtime source mappings are identical. The exact prior 75-file static and 88-file prepared closures, generated copy provenance, report/manifest/selector relationships and old worker-lease subset were independently reconstructed from fetched texts.",
+    "Only one new original-journal suffix is added. Its 1,414 records, distinct row allocations, frame hashes, actual colex witnesses, legal replies and mandatory holes were independently checked in V8. No old selector bytes, worker input lease or attempt cursor seeds the new runtime.",
+    "The new static map has 91 files plus authority; the fresh preparation derives 105 current pins. All runtime loads must match the private paths and every repository Python module must belong to the current closure.",
+    "Every process reconstructs all 35,137 originals into empty Coverage and compares the full 28,640,980-byte selector hash, all 7,160,245 native/Python flags, exact covered/retained counts and zero classification. The historical selector is a comparison hash only.",
+    "XY fixes BASE and before-O6 pointwise, preserves all 109 lines, swaps axes 0/1 with unchanged masks and transposes the axis2 masks. All 375 planar slots, 25 mask basis roundtrips, 11 wins, 5,223 forced holes and 54 fork-safe reply sets agree independently.",
+    "The census derives U, U intersection XY(U), and donor tokens only from this fresh live selector. Donor tokens refer exclusively to the immutable first 34,942 retained rows; later append operations cannot change their meaning.",
+    "A positive mirrored row uses unchanged Coverage.probe, actual public certificate check, fsynced positive record and nonce commit. The actual first witness, marginal gain, donor row hash, selected gap and frame enter the record. Motion or a historical public_checked field never bypasses that admission for a new row.",
+    "START/DONE and positive journals have independent sequence/hash chains bound to a new lease. Resume validates event references and freshly rechecks every new original in journal order. A positive persisted before an interrupted commit or DONE remains recoverable. ZERO_GAIN is re-probed; incomplete final bytes are saved before truncation.",
+    "A separate fresh process rebuilds all journals before publishing a candidate snapshot. It requires intersection subset remaining subset U, exact full count/flag totals, and equality with U intersection XY(U) when selected donors are exhausted. Unresolved donors and partial results remain explicit.",
+    "The same 245,760 KiB live bound, 600-second reconstruction deadline, 170-second proposal deadline, 4,096 STARTs per phase and three-phase maximum remain. No Finder is instantiated.",
+    "The diagnostic-order correction is exactly one adjacent-line replacement; readiness is set only after the post-replay RSS check. Its authority update changes only the enrich.py pin. No native, admission, selector or limit code changes.",
+    "Candidate exports retain stopped new journals, torn bytes, census, input leases, reports and bounded log tails. Final pure-source and ordinary gates remain separate obligations even if the candidate symmetry target is reached."
+  ],
+  "explicitly_not_executed": [
+    "Full native baseline reconstruction or any new proposal.",
+    "The actual Python geometry preflight or fresh final selector gate.",
+    "Any local minimax, matching certificate or source/controller replay.",
+    "The workflow launch and artifact transport, which have a separate outer review."
+  ]
+}

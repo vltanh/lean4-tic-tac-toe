@@ -1,0 +1,69 @@
+{
+  "format": "MAIN60-XY-ROOT-LAUNCH-REVIEW-V1",
+  "status": "PASS",
+  "delivery": "0d5336247a8c8373b9884fcc203afb9874c40041",
+  "expected_research_parent": "77aadb5a87c8ee10d725f9db716b7e0f164cae4a",
+  "immutable_pool_basis": "a1482e31362781393741d5f6f5033770f5822e12",
+  "inputs": {
+    "format": "MAIN60-XY-ROOT-INPUT-CLOSURE-V1",
+    "status": "PASS",
+    "old008_inputs_unchanged": 74,
+    "old008_authority_unchanged": true,
+    "new008_recovered_inputs": 10,
+    "new_pinned_files": 6,
+    "static_files": 91,
+    "static_including_authority": 92,
+    "expected_prepared_inputs": 105,
+    "proof_or_saved_selector_inputs_added": false
+  },
+  "diagnostic_fix": {
+    "status": "PASS",
+    "exact_two_line_reorder": true,
+    "authority_only_core_pin_change": true,
+    "workflow_only_authority_pins_change": true,
+    "native_admission_and_limits_unchanged": true,
+    "final_authority": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+    "final_core": "a98419577914be583052944d6d03178ba9b808be",
+    "final_workflow": "74b2ba62b94a7fb5affad38677ce6ea0f76c320c"
+  },
+  "final_files": {
+    "status": "PASS",
+    "files": 13,
+    "bytes": 127957,
+    "all_final_pins_verified": true,
+    "core_review_pass": true,
+    "outer_review_pass": true
+  },
+  "core_audit": "3ef87981d15efe6d0f8389a8144515f082a17b8b",
+  "outer_audit": "61ccb3d7a100343d619d7da8a3354eec29caf63e",
+  "root_read_complete_driver_core_geometry_workflow": true,
+  "root_checked_borrowed008_helper_interfaces": true,
+  "all_public_premise_pins_match_current2004_protected_union": true,
+  "boundary_manifest_matches_final_pins": true,
+  "old_frozen_files_not_modified": true,
+  "fresh_original_only_rebuild_and_full_selector_gate_required": true,
+  "baseline": {
+    "originals": 35137,
+    "covered": 7111252,
+    "retained": 34942,
+    "quiet_gaps": 45674,
+    "four_gaps": 3299,
+    "fork_gaps": 9
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "rebuild_seconds": 600,
+    "proposal_seconds": 170,
+    "donor_proposals_per_pass": 4096,
+    "passes": 3,
+    "native_queries": 0,
+    "child_timeout_seconds": 900,
+    "run_budget_seconds": 3900
+  },
+  "actual_check_before_fsync_and_nonce_commit": true,
+  "independent_final_reconstruction_required": true,
+  "exact_intersection_required_if_all_donors_resolved": true,
+  "partial_evidence_retained": true,
+  "no_native_execution_by_root": true,
+  "no_source_or_opening_completion_claim": true
+}

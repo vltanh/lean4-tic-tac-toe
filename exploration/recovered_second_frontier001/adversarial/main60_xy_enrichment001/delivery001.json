@@ -1,0 +1,129 @@
+{
+  "format": "MAIN60-XY-ENRICHMENT-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "a1482e31362781393741d5f6f5033770f5822e12",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/driver.py": {
+      "blob": "9f7e7c2ee09581065154022b02ae368043604fb5",
+      "bytes": 25961,
+      "sha256": "74b4583bcd09507855dcee09a6cc4e851528c15c5656c52269ed1031309449a8"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/geometry.py": {
+      "blob": "59cd8b4dd698b218a6e0c206174d72fa6dfb2328",
+      "bytes": 3644,
+      "sha256": "cad8cf6289b9a9a78c2d668685be6ca39c46d06380ac36cde405f05bbb60d5fa"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/enrich.py": {
+      "blob": "a98419577914be583052944d6d03178ba9b808be",
+      "bytes": 23007,
+      "sha256": "5b7f206b7fa2d57a6b5f1410a7bf660d027419613709b604e0170fde9887b617"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/authority.json": {
+      "blob": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+      "bytes": 30828,
+      "sha256": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/README.md": {
+      "blob": "489709756a970f2b887827fdf14ed8d6155d330f",
+      "bytes": 5231,
+      "sha256": "790dfb8e7127a15b836842bc8cd9ae41f65e599a88587dc92fafcb9a0dee4f66"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/boundary_manifest.json": {
+      "blob": "7573c626952a9cf1b0ff1cf5189525f435104f9d",
+      "bytes": 3495,
+      "sha256": "392d85cd68f8d3d82353efa6bfbc9aa51471fe0d53ef52639a264f67276772df"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/diagnostic_delta001.json": {
+      "blob": "737314b240ba636379c4875b57c3ec5d20faeac0",
+      "bytes": 891,
+      "sha256": "6fb6192f930a00fdbd0418c7ffaacda7183de61eaa6236816f6e44879de28f02"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/static_checks.json": {
+      "blob": "f9ef355063fa9f8601c2a16c4abf762dec0c9c3c",
+      "bytes": 538,
+      "sha256": "e5f4e3f2e09ba42263161df57bb803806a4acb2bd62d5316392539f1104fc3b6"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/reviews/components_readonly001.json": {
+      "blob": "3ef87981d15efe6d0f8389a8144515f082a17b8b",
+      "bytes": 6946,
+      "sha256": "8967c5df869d9c09f430b768690d2d40db649e3c4e0d9c5feb8d7ec661c93ca1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/reviews/winning_attack_outer_readonly001.json": {
+      "blob": "61ccb3d7a100343d619d7da8a3354eec29caf63e",
+      "bytes": 5101,
+      "sha256": "933966af113f03ad4a100bc260dd48b6682864fcdf9a8ef8bd9531fa46fd7f8a"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/assessment/novelty.js": {
+      "blob": "6df01de1bc637bd149bccbb5660f46e68f7005d2",
+      "bytes": 5191,
+      "sha256": "fd1c77352c8ba8a239f32c15e98f9e5de33f72a5bf36931e3247054b960757d4"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/assessment/novelty.json": {
+      "blob": "6b55596155a68f15d99c08b5a6704d9c0e085486",
+      "bytes": 10083,
+      "sha256": "1e2659d3b4d027c4cd0d5248cdaf0e6ff4365ae1cfbf350071b30f53430f69ea"
+    },
+    ".github/workflows/main60_xy_enrichment001.yml": {
+      "blob": "74b2ba62b94a7fb5affad38677ce6ea0f76c320c",
+      "bytes": 7041,
+      "sha256": "143fa27c69d2b924682f291a19bad5d6bde5e3c85e37b54e071f174e95e685e4"
+    }
+  },
+  "scope": {
+    "original_records": 35137,
+    "expected_fresh_covered": 7111252,
+    "expected_fresh_retained": 34942,
+    "old_static_pins_unchanged": 74,
+    "new_static_inputs_including_authority": 92,
+    "new_prepared_inputs": 105,
+    "full_selector_hash_checked": {
+      "bytes": 28640980,
+      "sha256": "04f00811105186d9b38703045d513fe1db4a943e75ef78f973a5feeb2681599a"
+    },
+    "classification_hash_checked": {
+      "bytes": 7160245,
+      "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+    },
+    "donor_proposals_per_pass": 4096,
+    "passes": 3,
+    "proposal_seconds": 170,
+    "reconstruction_seconds": 600,
+    "child_seconds": 900,
+    "driver_seconds": 3900,
+    "rss_kib": 245760,
+    "native_Finder_queries": 0,
+    "old_selectors_or_worker_leases_imported": false,
+    "all_new_actual_witnesses_freshly_checked": true,
+    "final_fresh_reconstruction_required": true,
+    "exact_zero_intersection_required_on_exhaustion": true,
+    "partial_outputs_remain_incomplete": true,
+    "source_or_opening_completion_claim": false
+  },
+  "reviews": {
+    "geometry_admission_lease": {
+      "blob": "3ef87981d15efe6d0f8389a8144515f082a17b8b",
+      "bytes": 6946,
+      "sha256": "8967c5df869d9c09f430b768690d2d40db649e3c4e0d9c5feb8d7ec661c93ca1"
+    },
+    "launch_lifecycle_export": {
+      "blob": "61ccb3d7a100343d619d7da8a3354eec29caf63e",
+      "bytes": 5101,
+      "sha256": "933966af113f03ad4a100bc260dd48b6682864fcdf9a8ef8bd9531fa46fd7f8a"
+    }
+  },
+  "journal_export_bounds": {
+    "positive_record_max_bytes": 689,
+    "start_record_max_bytes": 405,
+    "done_record_max_bytes": 410,
+    "max_positive_bytes": 8466432,
+    "max_event_bytes": 10014720,
+    "per_file_cap": 16777216,
+    "logical_limit": 12288,
+    "note": "Conservative maximum decimal field widths and exact immutable journal schema; incomplete stopped lines are shorter than these full records. Full stored data remains in the artifact regardless of stdout."
+  },
+  "no_native_or_Python_execution_by_author": true,
+  "no_ref_changes": true,
+  "parent_controls_launch": true
+}

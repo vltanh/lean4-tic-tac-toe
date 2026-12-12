@@ -1,0 +1,35 @@
+{
+  "format": "MAIN24-H8-FANOUT002-ROOT-GROUP04-07-CHECK-V1",
+  "status": "PASS",
+  "delivery": "8a86ebe041994fe1c22114befcb48e99ccf647e7",
+  "all87_archive_paths_authenticated": true,
+  "original_logs_independently_fetched": 4,
+  "original_members": 75,
+  "original_gzip_and_job_logs_exact": true,
+  "all4_receipts_and_49_input_closures_checked": true,
+  "reviewed_structural_checker_reexecuted_by_root": [
+    5
+  ],
+  "remaining_structural_reexecutions": "Performed by winning_attack using the unchanged independently audited consumer; root authenticated all original member bytes and checked their receipt/closure/aggregate bindings.",
+  "all_old_payloads_unchanged_by_audited_consumer": true,
+  "two_retained_finite_children": 2,
+  "counts": {
+    "parents": 488,
+    "completed": 483,
+    "newly_completed": 189,
+    "partial": 5,
+    "resolved_bindings": 547,
+    "remaining_bindings": 6,
+    "cold_callbacks": 53831,
+    "cold_terminals": 53829,
+    "retained_finite_children": 2
+  },
+  "disjoint_from_previous_four_batches": true,
+  "whole_source_complete": false,
+  "native_or_local_game_replay_by_root": false,
+  "remaining_family": {
+    "complete_roots": 2173,
+    "partial_roots": 694,
+    "missing_H8_bindings": 1858
+  }
+}
