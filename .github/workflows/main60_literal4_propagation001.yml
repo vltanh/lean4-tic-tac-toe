@@ -20,7 +20,7 @@ jobs:
     env:
       TASK_PACKAGE: exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001
       TASK_OUTPUT: exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
-      TASK_DIAGNOSTICS: ${{ runner.temp }}/main60-literal4-diagnostics
+      TASK_DIAGNOSTICS: main60-literal4-diagnostics
       TASK_AUTHORITY_SHA256: '1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa'
       TASK_AUTHORITY_BLOB: '0ed62a7d6ac153475af5bf0474d13c5aef481210'
       TASK_PROPOSAL_SHA256: '50afa62b0da2d94982350eebcdcbfe42e58e62fda7cc8a98cc8384c0c1e17df0'
