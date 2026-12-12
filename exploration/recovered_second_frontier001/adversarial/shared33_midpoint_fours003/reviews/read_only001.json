@@ -1,0 +1,79 @@
+{
+  "format": "MIDPOINT56-EXTENSION003-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_replay_performed": false,
+  "native_execution_performed": false,
+  "scope": "Narrow delta from independently reviewed extension002: exact12353 originals, seed revalidation, recoverable candidate reconstruction, quiet-task export, bounded launch/export.",
+  "inputs": {
+    "authority.json": {
+      "blob": "5c4cc01eaa431526e06a2b0822afbb5a3b7ca82b",
+      "bytes": 7068,
+      "sha256": "d44d020e9166f112d4c4779b7aeeffa6d7460c1d06afcd3e66cdbbef6ba37e61"
+    },
+    "geometry.py": {
+      "blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    "boundary.py": {
+      "blob": "304bf81bb4fbe72c733c07dcc9a7b1f281d73271",
+      "bytes": 4341,
+      "sha256": "8b23c85413b87e4a8e7157ecb96813fbb6810ae40308b8d47ea86676927e67f2"
+    },
+    "prepare.py": {
+      "blob": "0d845af3d289d74924ee9a755ba8b335e3ccc8c2",
+      "bytes": 4309,
+      "sha256": "1342c77d53878ccdf5dc1017e861efdf7c26baf11fe08175193000a41d823641"
+    },
+    "materialize.py": {
+      "blob": "b67f78715ab6b62b0bb63f8a2418a7d5145b21c5",
+      "bytes": 28317,
+      "sha256": "a02b149f880e74e55c73540d7ded4dd1cdc231e6bf90856b38a6716745d62196"
+    },
+    "driver.py": {
+      "blob": "a9d6875b8b527e810cf3073d71d8abb7f57c3aa6",
+      "bytes": 15074,
+      "sha256": "235a816901249304776b9a6e569d06978a0e479c66c89122c4395044cc9d7c7f"
+    },
+    "README.md": {
+      "blob": "2b7afedeed27817a9be6db9a391a7406c17ea506",
+      "bytes": 4425,
+      "sha256": "b87462e2b11effe37a56901b9644b9bc270ae15a3e964a9d555e99cfa5c50e6f"
+    },
+    "seed_candidate.json": {
+      "blob": "3d391423733e8e7ff234aee315e872a06f0ba9ac",
+      "bytes": 290847,
+      "sha256": "270217ecfd73d1f79c05068dff72c80d37448b18195f4a74d39164f100a4afd2"
+    },
+    "proposal_manifest.json": {
+      "blob": "06d249c9db4c5400ca1dd200b5b9707ab7ea1d06",
+      "bytes": 2478,
+      "sha256": "4ac38f4b5fe0bdd0e8fc587b462013b41e63ac07640f340e5998df506c7f9d6e"
+    },
+    "workflow": {
+      "path": ".github/workflows/shared33_midpoint_finite003.yml",
+      "blob": "7ad072d016a9dc98f0ee3dc56257e3e0c1e360ab",
+      "bytes": 5042,
+      "sha256": "dd8f2921e4c2d628fd92f3a23a84c3d7f4a062566e5c98655beb6abc81018891"
+    }
+  },
+  "checks": [
+    "All ten reviewed immutable Git blobs read back exactly; Git SHA, byte size and SHA256 matched the install map.",
+    "All six candidate helper pins and all seventeen public primitive pins equal extension002. Geometry is byte-identical; boundary changes only the authority hash.",
+    "Prepare validates every original witness/row and the exact normalized870492-byte pool hash. Independently fetched normalized pool has12353 rows; the12.65MB historical journal wrapper was not independently reread in this delta audit.",
+    "Seed structural replay independently confirms12 direct roots,44 finite roots,4869 stored H8 leaves,15 UNKNOWN bindings and32 complete finite books. Forced root boards/replies match independent109-line hole checks. Actual certificates are not presumed valid: unchanged materializer freshly checks each used seed/shadow/final leaf.",
+    "Full original-only reconstruction scans all246905 selectors, derives all quiet zeros with exact colex/board checks and≤15 bound, preserves zero flag2 roots, and asserts the complete coverage partition. This is a candidate scope diagnostic, not a source certificate.",
+    "Retained table and little-endian uint32 selectors use the same1-based support tokens; classification bytes and counts are exact. Immutable reconstruction files are written under signal protection with fsync, hash-manifested, and never reused as proof or resume inputs.",
+    "Resume still replays only the exact input lease and freshly checks actual journal certificates. Existing h/q final-O-set equality and all111 child domains are unchanged.",
+    "Driver changes only checkpoint authority plus explicit binary-export inclusion. Managed group cleanup, stopped writer lock, full unknown/partial export, gzip/raw/member hashes and post-END completion marker remain unchanged.",
+    "Workflow changes only isolated003 paths/group/manifest/checkpoint pins; mandatory authentication and termination regression, two900-second passes,55-minute job, contents:read, pinned Actions and checksum-gated fallback remain as previously reviewed."
+  ],
+  "limitations": [
+    "Static review and structural V8 checks only; no Python/native/materialization/source replay.",
+    "Candidate counts and UNKNOWNs do not establish whole-midpoint completeness.",
+    "Cold source gate remains mandatory for every final actual policy."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "format": "MIDPOINT-FULL-SOURCE-GEOMETRY-DELIVERY-V1",
+  "complete_source": false,
+  "opening_claim": false,
+  "install_prefix": "exploration/recovered_second_frontier001/root_midpoint_source001/",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/__init__.py",
+      "blob": "b56cc09deebf33fa1d9a99efcab3a7957aba8ff3",
+      "bytes": 64,
+      "sha256": "fa2cdbfc43f933c304e92ce5784677130e927fc42b9a52dcecfd28a0780f40a9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/domains.py",
+      "blob": "bf65fe346232ced6f393f66e90c7b466eda02a83",
+      "bytes": 4592,
+      "sha256": "4daa04d3575f001274c22ee0c5882a985702222831d0df2e60c8033f7122bd08"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source.py",
+      "blob": "6dc9e1e8419180094a3698b4f26117c0e06b0ab5",
+      "bytes": 11695,
+      "sha256": "7c91e1873125f500b3a0fdd91ed7b1143970997445b54437b13e94d55d77ed58"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source_check.cpp",
+      "blob": "c7aef566a1888b19054de7b4b044eb40df357412",
+      "bytes": 6922,
+      "sha256": "5197d20eb039e87e44dcbfd8a4a20eef347d91d414470d9b73ec64d80abce703"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/verify.py",
+      "blob": "2d0ba3c79fcbbbdae1b7d47bc6ca92b76d8d5cfa",
+      "bytes": 12721,
+      "sha256": "b3d0bfb163d710229d9aa3c4c9f1ec12404be51dc481a2ac6e4a128bb82b9b1e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/finalize.py",
+      "blob": "a5dfd582eabb3c520e07b66dfa8a9ee362958c7c",
+      "bytes": 3319,
+      "sha256": "aeae2014e9e90ead3694634b633eee78b1204e3dc8a0cb9a32e54bc2bb6701ad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/README.md",
+      "blob": "3248b83d9f31f91343e517896111b2391c985f77",
+      "bytes": 2232,
+      "sha256": "60807a030bd21862b181afa1a8c7b963433a11feeb582a0c33ac5659108eed5b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/line_delta.json",
+      "blob": "a187d646dca93999c95dffb8d4f4706387867899",
+      "bytes": 5000,
+      "sha256": "13a899b1faf722f375915585ad77fc8a7e06a0f1cd9e1acf6be953f58cf42237"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/proposal_manifest.json",
+      "blob": "a5873ef2cd9bb0e2c86df438b712afe0160d1e6c",
+      "bytes": 5030,
+      "sha256": "5e9a1684a5be1cd3b1b9a6b06eb4c6952fe01309c1deb3bb124cbe60aed4fbc7"
+    },
+    {
+      "path": ".github/workflows/midpoint_full_source_geometry001.yml",
+      "blob": "a3cfe40936d79cc3dec4fc4093f3f7b316c915d7",
+      "bytes": 5804,
+      "sha256": "9f2414490c252d108217002338f79b3ba0d8299d5e7a1d7b80467e4411807c50"
+    }
+  ],
+  "review_required": "Exact frame/constants/format delta, source-completion boundary and geometry-only launch; no candidate source data yet."
+}

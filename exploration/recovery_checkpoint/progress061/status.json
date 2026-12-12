@@ -1,0 +1,39 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT061-V1",
+  "parent": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr": {
+    "number": 3,
+    "head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "successful_checks": 121,
+    "status": "open"
+  },
+  "midpoint56_extension003": {
+    "status": "launched by this checkpoint",
+    "originals": 12353,
+    "seed_direct_roots": 12,
+    "seed_complete_finite_roots": 32,
+    "seed_H8_leaves": 4869,
+    "seed_UNKNOWN_H8": 15,
+    "max_quiet_gaps": 15,
+    "reconstruction_table_and_selectors_exported": true,
+    "complete_source": false
+  },
+  "full_midpoint_source_gate": {
+    "code": "frozen new package with20 frame/label/census line changes from completed intercepted4 gate",
+    "independent_JS_geometry": {
+      "raw": 246905,
+      "quiet": 246849,
+      "four": 56,
+      "X_win": 0,
+      "fork": 0,
+      "classification_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351"
+    },
+    "geometry_workflow": "review draft; not launched",
+    "completed_source_data_present": false
+  },
+  "memory_gate": "passed in060; independently authenticated retry integration in preparation",
+  "proof_boundary": "Candidate original reconstruction and finite candidates do not complete the source or opening. Independent full actual replay remains mandatory."
+}

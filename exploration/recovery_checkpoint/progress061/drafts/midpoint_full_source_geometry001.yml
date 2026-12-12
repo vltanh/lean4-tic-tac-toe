@@ -1,0 +1,108 @@
+name: Exact midpoint full-source geometry gate
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/midpoint_full_source_geometry001.yml
+      - exploration/recovered_second_frontier001/root_midpoint_source001/proposal_manifest.json
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/__init__.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/domains.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source_check.cpp
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/finalize.py
+      - exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/verify.py
+permissions:
+  contents: read
+concurrency:
+  group: midpoint-full-source-geometry-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  independent-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      TASK_DIR: exploration/recovered_second_frontier001/root_midpoint_source001
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Authenticate exact new frame gate and public proof dependencies
+        id: authenticate
+        run: |
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import ast, hashlib, json, os
+          root = Path.cwd().resolve()
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          assert here.is_relative_to(root)
+          raw = (here/"proposal_manifest.json").read_bytes()
+          assert len(raw) == 5030
+          assert hashlib.sha256(raw).hexdigest() == "5e9a1684a5be1cd3b1b9a6b06eb4c6952fe01309c1deb3bb124cbe60aed4fbc7"
+          value = json.loads(raw)
+          assert value["format"] == "MIDPOINT-FULL-SOURCE-GEOMETRY-PROPOSAL-V1"
+          assert value["candidate_only"] is True and value["complete_source"] is False
+          assert value["source_data_present"] is False and value["opening_claim"] is False
+          for prefix, pins in ((here, value["files"]), (root, value["public_dependencies"])):
+              for name, pin in pins.items():
+                  path = prefix/name
+                  assert path.is_file() and not path.is_symlink()
+                  data = path.read_bytes()
+                  assert (len(data), hashlib.sha256(data).hexdigest()) == (pin["bytes"], pin["sha256"]), name
+                  if path.suffix == ".py":
+                      ast.parse(data, filename=str(path))
+          assert not (here/"source_proof/complete").exists()
+          print("Authenticated exact midpoint frame-only gate and17 public dependencies.")
+          PY
+      - name: Independently compare Python and native full-domain geometry
+        timeout-minutes: 12
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 660s python3 -B -u "$TASK_DIR/source_proof/verify.py" --geometry-only --report "$TASK_DIR/geometry_report001.json"
+      - name: Validate and export exact geometry-only receipt
+        run: |
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import base64, gzip, hashlib, json, os
+          root = Path.cwd().resolve()
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          raw = (here/"geometry_report001.json").read_bytes()
+          value = json.loads(raw)
+          assert value["complete_source"] is False and value["source_certificate_replay"] is False
+          assert value["native_geometry_matches_python"] is True
+          assert value["raw_positions"] == value["nonwinning_positions"] == 246905
+          assert value["quiet_positions"] == 246849 and value["current_four_positions"] == 56
+          assert value["quiet_fork_positions"] == 0 and value["excluded_X_win_indices"] == []
+          assert value["classification_sha256"] == "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351"
+          proposal = json.loads((here/"proposal_manifest.json").read_bytes())
+          expected = dict(proposal["public_dependencies"])
+          for name, pin in proposal["files"].items():
+              if name.startswith("source_proof/"):
+                  expected[str((here/name).relative_to(root))] = {k:pin[k] for k in ("bytes","sha256")}
+          assert value["proof_inputs"] == dict(sorted(expected.items()))
+          for name, pin in expected.items():
+              data = (root/name).read_bytes()
+              assert (len(data), hashlib.sha256(data).hexdigest()) == (pin["bytes"], pin["sha256"])
+          packed = gzip.compress(raw, mtime=0)
+          def meta(data):
+              return {"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest()}
+          header = {"gzip":meta(packed),"json":meta(raw),"geometry_only":True,"complete_source":False}
+          print("MIDPOINT_FULL_GEOMETRY_BEGIN "+json.dumps(header, sort_keys=True))
+          text = base64.b64encode(packed).decode()
+          for pos in range(0,len(text),4096):
+              print(text[pos:pos+4096])
+          print("MIDPOINT_FULL_GEOMETRY_END")
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: midpoint-full-source-geometry-${{ github.run_id }}
+          path: |
+            ${{ env.TASK_DIR }}/geometry_report001.json
+            ${{ env.TASK_DIR }}/proposal_manifest.json
+            ${{ env.TASK_DIR }}/line_delta.json
+          if-no-files-found: warn
+          retention-days: 30

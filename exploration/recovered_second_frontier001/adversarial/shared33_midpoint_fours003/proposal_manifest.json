@@ -1,0 +1,64 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-LAUNCH-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "files": {
+    "authority.json": {
+      "blob": "5c4cc01eaa431526e06a2b0822afbb5a3b7ca82b",
+      "bytes": 7068,
+      "sha256": "d44d020e9166f112d4c4779b7aeeffa6d7460c1d06afcd3e66cdbbef6ba37e61"
+    },
+    "geometry.py": {
+      "blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    "boundary.py": {
+      "blob": "304bf81bb4fbe72c733c07dcc9a7b1f281d73271",
+      "bytes": 4341,
+      "sha256": "8b23c85413b87e4a8e7157ecb96813fbb6810ae40308b8d47ea86676927e67f2"
+    },
+    "prepare.py": {
+      "blob": "0d845af3d289d74924ee9a755ba8b335e3ccc8c2",
+      "bytes": 4309,
+      "sha256": "1342c77d53878ccdf5dc1017e861efdf7c26baf11fe08175193000a41d823641"
+    },
+    "materialize.py": {
+      "blob": "b67f78715ab6b62b0bb63f8a2418a7d5145b21c5",
+      "bytes": 28317,
+      "sha256": "a02b149f880e74e55c73540d7ded4dd1cdc231e6bf90856b38a6716745d62196"
+    },
+    "driver.py": {
+      "blob": "a9d6875b8b527e810cf3073d71d8abb7f57c3aa6",
+      "bytes": 15074,
+      "sha256": "235a816901249304776b9a6e569d06978a0e479c66c89122c4395044cc9d7c7f"
+    },
+    "README.md": {
+      "blob": "2b7afedeed27817a9be6db9a391a7406c17ea506",
+      "bytes": 4425,
+      "sha256": "b87462e2b11effe37a56901b9644b9bc270ae15a3e964a9d555e99cfa5c50e6f"
+    },
+    "seed_candidate.json": {
+      "blob": "3d391423733e8e7ff234aee315e872a06f0ba9ac",
+      "bytes": 290847,
+      "sha256": "270217ecfd73d1f79c05068dff72c80d37448b18195f4a74d39164f100a4afd2"
+    }
+  },
+  "scope": "Fresh-lease extension from 12,353 exact originals and freshly rechecked extension002 candidates, with full recoverable candidate reconstruction; no source completion claim.",
+  "seed_durable_checkpoint": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "seed_remaining_unknown_H8": 15,
+  "seed_actual_certificates_rechecked": true,
+  "candidate_reconstruction_order": "reverse_input_original_order",
+  "maximum_quiet_H7_gap_count": 15,
+  "recoverable_reconstruction_files": [
+    "reconstruction_table.json",
+    "reconstruction.coverage",
+    "reconstruction.classification",
+    "reconstruction_manifest.json",
+    "quiet_tail.json"
+  ],
+  "saved_selectors_imported": false,
+  "source_validity_adopted": false,
+  "native_H7_or_H8_queries": 0
+}

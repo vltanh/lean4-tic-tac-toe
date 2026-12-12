@@ -1,0 +1,118 @@
+{
+  "format": "MIDPOINT-FULL-SOURCE-FRAME-DELTA-V1",
+  "donor_checkpoint": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "donor_prefix": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/",
+  "new_prefix": "exploration/recovered_second_frontier001/root_midpoint_source001/",
+  "changes": {
+    "domains.py": [
+      {
+        "line": 18,
+        "before": "BASE = frozenset((1,4,33,93))",
+        "after": "BASE = frozenset((1,33,63,93))"
+      },
+      {
+        "line": 19,
+        "before": "BEFORE = frozenset((0,31,62,63,120,124))",
+        "after": "BEFORE = frozenset((0,3,24,31,62,124))"
+      },
+      {
+        "line": 24,
+        "before": "COUNTS = (246845,0,60,0)",
+        "after": "COUNTS = (246849,0,56,0)"
+      },
+      {
+        "line": 125,
+        "before": "            'quiet_positions':246845,'single_four_positions':60,",
+        "after": "            'quiet_positions':246849,'single_four_positions':56,"
+      }
+    ],
+    "source.py": [
+      {
+        "line": 20,
+        "before": "FORMAT = 'SHARED-EARLY33-INTERCEPTED4-SOURCE-V1'",
+        "after": "FORMAT = 'SHARED-EARLY33-MIDPOINT-SOURCE-V1'"
+      },
+      {
+        "line": 21,
+        "before": "LATE_FORMAT = 'SHARED-EARLY33-INTERCEPTED4-FINITE-V1'",
+        "after": "LATE_FORMAT = 'SHARED-EARLY33-MIDPOINT-FINITE-V1'"
+      },
+      {
+        "line": 22,
+        "before": "VERIFIED = 'SHARED-EARLY33-INTERCEPTED4-VERIFIED-V1'",
+        "after": "VERIFIED = 'SHARED-EARLY33-MIDPOINT-VERIFIED-V1'"
+      },
+      {
+        "line": 94,
+        "before": "        raise MissingSourceContract('The complete shared-early33-intercepted4 main source receipt is missing.')",
+        "after": "        raise MissingSourceContract('The complete shared-early33-midpoint main source receipt is missing.')"
+      },
+      {
+        "line": 101,
+        "before": "    assert report['forced_initial_replies_checked'] == 60 and report['fork_positions_included'] == 0",
+        "after": "    assert report['forced_initial_replies_checked'] == 56 and report['fork_positions_included'] == 0"
+      }
+    ],
+    "source_check.cpp": [
+      {
+        "line": 34,
+        "before": "    for(int p:{1,4,33,93})base|=bit(p);",
+        "after": "    for(int p:{1,33,63,93})base|=bit(p);"
+      },
+      {
+        "line": 35,
+        "before": "    for(int p:{0,31,62,63,120,124})before|=bit(p);",
+        "after": "    for(int p:{0,3,24,31,62,124})before|=bit(p);"
+      },
+      {
+        "line": 107,
+        "before": "    require(index==total&&counts==std::array<std::uint64_t,4>{246845,0,60,0},\"exact census\");",
+        "after": "    require(index==total&&counts==std::array<std::uint64_t,4>{246849,0,56,0},\"exact census\");"
+      },
+      {
+        "line": 111,
+        "before": "        require(used.size()==rows.size()&&forced==60,\"complete used originals and forced replies\");",
+        "after": "        require(used.size()==rows.size()&&forced==56,\"complete used originals and forced replies\");"
+      },
+      {
+        "line": 117,
+        "before": "      <<\",\\\"raw_positions\\\":246905,\\\"nonwinning_positions\\\":246905,\\\"quiet_positions\\\":246845\"",
+        "after": "      <<\",\\\"raw_positions\\\":246905,\\\"nonwinning_positions\\\":246905,\\\"quiet_positions\\\":246849\""
+      },
+      {
+        "line": 118,
+        "before": "      <<\",\\\"current_fours\\\":60,\\\"quiet_forks\\\":0,\\\"excluded_X_wins\\\":0\"",
+        "after": "      <<\",\\\"current_fours\\\":56,\\\"quiet_forks\\\":0,\\\"excluded_X_wins\\\":0\""
+      }
+    ],
+    "verify.py": [
+      {
+        "line": 40,
+        "before": "    assert native['nonwinning_positions'] == s.d.NONWINNING and native['forced_replies_checked'] == 60",
+        "after": "    assert native['nonwinning_positions'] == s.d.NONWINNING and native['forced_replies_checked'] == 56"
+      },
+      {
+        "line": 120,
+        "before": "        with tempfile.TemporaryDirectory(prefix='shared-early33-intercepted4-main-proof-') as temp:",
+        "after": "        with tempfile.TemporaryDirectory(prefix='shared-early33-midpoint-main-proof-') as temp:"
+      },
+      {
+        "line": 155,
+        "before": "        assert looked_up == s.d.NONWINNING and rejected == 0 and forced_count == 60",
+        "after": "        assert looked_up == s.d.NONWINNING and rejected == 0 and forced_count == 56"
+      },
+      {
+        "line": 209,
+        "before": "        with tempfile.TemporaryDirectory(prefix='shared-early33-intercepted4-main-geometry-') as temp:",
+        "after": "        with tempfile.TemporaryDirectory(prefix='shared-early33-midpoint-main-geometry-') as temp:"
+      }
+    ],
+    "finalize.py": [
+      {
+        "line": 52,
+        "before": "    pending = Path(tempfile.mkdtemp(prefix='.shared-early33-intercepted4-candidate-',dir=out.parent))",
+        "after": "    pending = Path(tempfile.mkdtemp(prefix='.shared-early33-midpoint-candidate-',dir=out.parent))"
+      }
+    ]
+  }
+}
