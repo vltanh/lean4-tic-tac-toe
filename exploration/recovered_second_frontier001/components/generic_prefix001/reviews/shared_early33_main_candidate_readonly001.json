@@ -1,0 +1,73 @@
+{
+  "findings": [
+    "Exact four-variable colex rank is i+C(j,2)+C(k,3)+C(l,4). The packed window starts at the last three terms; its bit r is exactly the global coverage index start+r. The extra padding bounds all128-bit reads, and the rank mask removes irrelevant trailing positions.",
+    "Projected Hall cuts preserve board-to-variable membership. The three fixed ranks consume each allowance; if it is exhausted only the remaining rank outside that cut survives. Unsupported Hall instances use fresh full matching for every proposed deletion; the first staged witness is independently matched even on the supported path.",
+    "Only genuine X wins enter the initial marked bitmap. Later marks come only from this in-memory nonce commit; no prior saved coverage is loaded. Forced and fork roots stay eligible, and new query choices use the exact unique hole or three-cell fork-safe intersection.",
+    "Actual public witness acceptance, original-only reconstruction, fsynced journal-before-commit, lease/input rechecks and runtime restoration remain the reviewed donor boundaries. A final independent cold gate must replay all actual source matchings and local games.",
+    "The pinned pre-existing window regression exhausts three proposal rows against independent matching; this review inspected its logic and exact input pins without rerunning it."
+  ],
+  "format": "SHARED-EARLY33-MAIN-CANDIDATE-READONLY-REVIEW-V1",
+  "geometry": {
+    "quiet": 7154975,
+    "quiet_forks": 36,
+    "raw": 7160245,
+    "single_fours": 5223,
+    "wins": 11
+  },
+  "inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/copied_inputs.json": {
+      "bytes": 1664,
+      "sha256": "212efa9f14c08e4aea9bf28c2cfa97e9b01d162360d671e87acfd36b37d41ef7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/coverage.cpp": {
+      "bytes": 9492,
+      "sha256": "15018155c6a0b9e2f0d89f8463d528126ab02c167a7f7bb07c97fe4ff21cc9c6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/domains.py": {
+      "bytes": 6245,
+      "sha256": "aa7b245fc2d2cd1d34da2c6cda2cb7cf7ee3d5a1599ae0f26171ca4a5801840e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/marking.py": {
+      "bytes": 7225,
+      "sha256": "46ae2f488fe365445152bf6f57ed17ded79b3492fde3b33feb4af95679d07805"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/window_check.cpp": {
+      "bytes": 2745,
+      "sha256": "22e3a261316ab685913aa7026ec3f26de4fd3cfce5a69b113922c19a9b7f53e5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/window_fixture001.json": {
+      "bytes": 464,
+      "sha256": "d1f1291f44a8610be25d9c5d65e15500f5af83a3037b548ecf203ccc99da8751"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/window_fixture001.txt": {
+      "bytes": 145,
+      "sha256": "f24dfab513b859f48121bc1ffc8eaa0860cbbb611af54a3e09cd2c77b7779573"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/window_preflight001.json": {
+      "bytes": 3825,
+      "sha256": "55126dcbeb4caf87fb4b2c7233dfc98ce048480e53da130d5dcd738212adcb3a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/main/worker.py": {
+      "bytes": 13755,
+      "sha256": "bb4821253eafe6f1d04d845bd989b3b344ccf1bbf09425ca54de0225c0b888a9"
+    }
+  },
+  "native_regression_replayed_here": false,
+  "peer_edits": false,
+  "resource_followup": "The frozen worker currently sorts every uncovered index. A separate capped coprime agenda is recommended before sparse million-root query passes; this changes discovery scheduling only. Owner acknowledged and will preserve active bytes.",
+  "review_passed": true,
+  "source_claim": false,
+  "source_replay": false
+}

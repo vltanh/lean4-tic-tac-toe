@@ -1,0 +1,231 @@
+{
+  "compared_deltas": {
+    "endpoint": [
+      "coverage.cpp",
+      "domains.py",
+      "source_proof/domains.py",
+      "source_proof/finalize.py",
+      "source_proof/source.py",
+      "source_proof/verify.py",
+      "worker.py"
+    ],
+    "intercepted4": [
+      "coverage.cpp",
+      "domains.py",
+      "marking.py",
+      "source_proof/domains.py",
+      "source_proof/finalize.py",
+      "source_proof/source.py",
+      "source_proof/source_check.cpp",
+      "source_proof/verify.py",
+      "worker.py"
+    ],
+    "midpoint": [
+      "coverage.cpp",
+      "domains.py",
+      "marking.py",
+      "source_proof/domains.py",
+      "source_proof/finalize.py",
+      "source_proof/source.py",
+      "source_proof/source_check.cpp",
+      "source_proof/verify.py",
+      "worker.py"
+    ]
+  },
+  "complete_source_claim": false,
+  "findings": [
+    "The three exact frame constants and all Python/native forced counts agree with an independent full finite census; no win, double-four or quiet-fork is excluded.",
+    "Compared copied-input hashes bind all donor and current files. The two degree-three proof deltas change only frame/count/format/namespace fields; the degree-two endpoint changes only its frame/default name and labels. The mathematical admission, local minimax, actual matching, finite recursion, pure continuation and completed-receipt checks remain the reviewed algorithms.",
+    "The 192 line-preserving transformations explicitly remap both local cell masks and planar axis, then crop actual fixed X and O occupancy. Rows and separate mask unions remain candidate hints; every new row passes actual public witness checking before durable fsync and nonce commit.",
+    "Resume restores immutable original rows without importing saved selectors; final independent source gates must replay all retained local games, actual direct matchings, every finite terminal and required forced replies.",
+    "No controller/retiming closure, discovery coverage or completed-source assertion follows from this read-only review."
+  ],
+  "format": "SHARED-EARLY33-SMALL-CANDIDATE-SOURCE-READONLY-REVIEW-V1",
+  "independent_geometry": {
+    "endpoint": {
+      "quiet": 6441
+    },
+    "intercepted4": {
+      "four": 60,
+      "quiet": 246845
+    },
+    "midpoint": {
+      "four": 56,
+      "quiet": 246849
+    }
+  },
+  "independent_lines": 109,
+  "inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/copied_inputs.json": {
+      "bytes": 3486,
+      "sha256": "dbfccda8657479f01b4f3d590dbccbf51b32f6cf2fc350f3c7171f51b8870ce6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/coverage.cpp": {
+      "bytes": 6191,
+      "sha256": "cd9467a7ca91871676c498cb91bd1a00eae96fb1f957221d196077f1cb91e9ce"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/domains.py": {
+      "bytes": 4704,
+      "sha256": "47e02377943242a07886e3b3e0c8d725cdc82d55445b3f92bd3b39419696d23f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/marking.py": {
+      "bytes": 7025,
+      "sha256": "a679ebba84e7b66eaafc80e08c0c864705ff1506f9bf8d0a0697962978378f9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/source_proof/__init__.py": {
+      "bytes": 51,
+      "sha256": "ebc13b754fdc89a838137f2cef21c0485f65976810d82900165f6d961f8ebf55"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/source_proof/domains.py": {
+      "bytes": 4001,
+      "sha256": "76e0eb3c43b2446348fa6edb640ffbe84a092c3a09f754666585493b5d3204c0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/source_proof/finalize.py": {
+      "bytes": 3720,
+      "sha256": "09535c22f49fba66800b74079ecda8f0594036f7f127395a6b1f0b33977e89c5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/source_proof/source.py": {
+      "bytes": 11654,
+      "sha256": "dfa8c9218ade94a2c04995652ceb361d4efe396f707f1cfdffda9a240440bfbf"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/source_proof/verify.py": {
+      "bytes": 10467,
+      "sha256": "637123704b558a313670d736b78b7142bec4ff5a938d1cbde006579246d9638c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/endpoint/worker.py": {
+      "bytes": 13739,
+      "sha256": "ba1fb97188bc568d8ea1aa97d6b1ad2186609024ab00604319cc439ee8aee55d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/copied_inputs.json": {
+      "bytes": 3760,
+      "sha256": "6efd4cf7c9dac3f6a4bdea8088c3020dd3ca255a2060c6e3ec7740755edcd481"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/coverage.cpp": {
+      "bytes": 6622,
+      "sha256": "2a8d0578715de56778b246798cf0d66834a2c5990491547303e0d06a96056bdb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/domains.py": {
+      "bytes": 3071,
+      "sha256": "4eca98444e6508051a30f20c0d34cdbc6a76d03fff92a604f429e65850907222"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/marking.py": {
+      "bytes": 8654,
+      "sha256": "c9884d63a47d7268aa21f864e37281dd6b936e01e70ef5223ab14f86480c98ec"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/__init__.py": {
+      "bytes": 55,
+      "sha256": "7e6bc4114a221c9047d396d73cd238705ff546efaee8a856177658b18723912c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/domains.py": {
+      "bytes": 4593,
+      "sha256": "ed88421b9585fe4aff51db5b79960f56837cc67df1dd1fbfabf4f02812b42245"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/finalize.py": {
+      "bytes": 3323,
+      "sha256": "71a920d9e5a140f1c41191a1264351f650afbd7c6ebd2e7dae0d6fdce3df2c31"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/source.py": {
+      "bytes": 11711,
+      "sha256": "2895811a8176c2935395ccb91b5cbaccc129dd8813a54f2306e54db8c58a8f51"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/source_check.cpp": {
+      "bytes": 6923,
+      "sha256": "d9e8abbc9f1e0fa113c8d875c7f82a1f9627fb5a207230927732b176bb614785"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof/verify.py": {
+      "bytes": 12729,
+      "sha256": "5b7a702159e69e8820d4abc3a2498d03f6695ce9fcb96f6e5d4c8008b7c8bc9c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/worker.py": {
+      "bytes": 13755,
+      "sha256": "58c03f0c005197016996e3b0e46f188f0cc6552617bbfcc19c360d7efffa91cc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/copied_inputs.json": {
+      "bytes": 3760,
+      "sha256": "ca0fa715c2b48c47ad45c30c96b038b98685a4e835ece8f1d2a5feeea077f1bb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/coverage.cpp": {
+      "bytes": 6549,
+      "sha256": "03d9a722aa1392b8a3472409a672b08aa8391d67a953b978c77f167b6d822610"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/domains.py": {
+      "bytes": 3070,
+      "sha256": "2c21581d322929bf0a6a5fe616c7e6b18eb65c647c067ff3994b8419fbb61f71"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/marking.py": {
+      "bytes": 8554,
+      "sha256": "fc787152fe2de0f5b6b734fd52f530d2293346ecdd556e0e3e7fc6aa36b63a00"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/__init__.py": {
+      "bytes": 55,
+      "sha256": "7e6bc4114a221c9047d396d73cd238705ff546efaee8a856177658b18723912c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/domains.py": {
+      "bytes": 4592,
+      "sha256": "4daa04d3575f001274c22ee0c5882a985702222831d0df2e60c8033f7122bd08"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/finalize.py": {
+      "bytes": 3319,
+      "sha256": "aeae2014e9e90ead3694634b633eee78b1204e3dc8a0cb9a32e54bc2bb6701ad"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/source.py": {
+      "bytes": 11695,
+      "sha256": "7c91e1873125f500b3a0fdd91ed7b1143970997445b54437b13e94d55d77ed58"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/source_check.cpp": {
+      "bytes": 6922,
+      "sha256": "5197d20eb039e87e44dcbfd8a4a20eef347d91d414470d9b73ec64d80abce703"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/source_proof/verify.py": {
+      "bytes": 12721,
+      "sha256": "b3d0bfb163d710229d9aa3c4c9f1ec12404be51dc481a2ac6e4a128bb82b9b1e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint/worker.py": {
+      "bytes": 13739,
+      "sha256": "c2025bbb9ad10b27e422aa776b84c5c94093444572354fe2d70ee4403cafb68f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/seed_catalog.py": {
+      "bytes": 4306,
+      "sha256": "a8d25812107b580ca46d25b354726df5dab30b273430df030c128f0df9dfe94f"
+    }
+  },
+  "peer_edits": false,
+  "review_passed": true,
+  "source_replay": false
+}

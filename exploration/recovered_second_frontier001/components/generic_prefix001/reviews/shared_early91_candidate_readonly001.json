@@ -1,0 +1,129 @@
+{
+  "candidate_flag_counts": {
+    "all_three_actual4": [
+      113,
+      0,
+      0,
+      0,
+      0
+    ],
+    "corner20": [
+      6435,
+      0,
+      6,
+      0,
+      0
+    ],
+    "force90": [
+      234080,
+      0,
+      56,
+      0,
+      0
+    ],
+    "force92": [
+      234080,
+      0,
+      56,
+      0,
+      0
+    ],
+    "force94": [
+      234080,
+      0,
+      56,
+      0,
+      0
+    ],
+    "main24": [
+      7136248,
+      123,
+      4770,
+      120,
+      18984
+    ]
+  },
+  "completed_source_claim": false,
+  "findings": [
+    "The native extension enumerates exact colex degrees zero through four. Four sorted board cells fit in four seven-bit fields of uint32, and reconstruct the identical deletion mask; no candidate acceptance changes.",
+    "Actual wins and exactly 18,984 main24 carrier fours are the only skipped classes. The 4,770 outside fours and 120 quiet forks remain required; all flagged forks retain nonempty explicit safe-reply intersections. Carrier delegation remains a separate complete controller/source obligation.",
+    "The coprime bounded agenda changes candidate query order only. Forced replies and fork-safe choices are selected from the actual occupied board before querying. Every positive query and its native propagation witness retain fresh public certificate checks.",
+    "Original-row-only reconstruction remains explicitly candidate-only; saved selectors are not inputs. New admissions persist a checked journal record before native nonce commit under the writer lease and blocked deadline signal.",
+    "Independent geometry flags and their generator are in the candidate input identity. The native constructor compares every current classification against those flags. Old engine and marking-admission bytes match the completed donor; final proof must be independently implemented and replayed."
+  ],
+  "format": "SHARED-EARLY91-CANDIDATE-READONLY-REVIEW-V1",
+  "inputs": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/common.py": {
+      "bytes": 3980,
+      "sha256": "4dc6ef7f739d0d8c797c386bfcabecec0055975edba0fd46014601d2758389d3"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/copied_inputs.json": {
+      "bytes": 1774,
+      "sha256": "33618a0b4e09f9dbedffa430746ca49eabf3884691b6801cf689939d51663ac1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/coverage.cpp": {
+      "bytes": 8010,
+      "sha256": "fbb3d850ba8b8d6795b891c6aa73654c6e0a4333087ac096f50e5640d14b7331"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/domains.py": {
+      "bytes": 2536,
+      "sha256": "e6199510b06b2d631c55253fa50de406b1122ad75a6ce19ae177354e90922ebe"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/marking.py": {
+      "bytes": 7341,
+      "sha256": "c45443851519a24ee3f84c3904d94f973fcaea4dcb55e7587765b2a68f52220b"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/candidate/worker.py": {
+      "bytes": 15516,
+      "sha256": "66987d6d11b016e66032d4e7b3db9d86042b9593c07e17613cedfdff107786c6"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry.py": {
+      "bytes": 7499,
+      "sha256": "09181f3857c3107fa09c61a86457c26de14e457ff88b1c152f44fb2a5e1908a1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/all_three_actual4.flags": {
+      "bytes": 113,
+      "sha256": "951b1c95584b91fd8776e1d26b25d745ad5d508f6337686b9f7131d7c2f7096a"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/corner20.flags": {
+      "bytes": 6441,
+      "sha256": "3273a3b89bd78079d55dbf57fe6a509a8a22721084ec44eae714a5c4781c99e0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/force90.flags": {
+      "bytes": 234136,
+      "sha256": "e03c0f4bd7e76566736a4053172239ef459752bbd421e49a9548c718190be4f0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/force92.flags": {
+      "bytes": 234136,
+      "sha256": "577ac1b3d08f5fec02f3b543b7149d2037dee0c5e4c875c7f9867f89f3691046"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/force94.flags": {
+      "bytes": 234136,
+      "sha256": "0cc6f550f129cf2f55bdb012d67d937746462e5ac205558ba7d68593b9095e9e"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/main24.flags": {
+      "bytes": 7160245,
+      "sha256": "0554ca04970e72b10537cde09eb3dca0c74c3466167dc60ac2dba81be6357bd0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry002/report.json": {
+      "bytes": 6751,
+      "sha256": "8dfc94ad05c43ed67871115eed1416d8ed0277c6841736edee6936c69a5c6325"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/geometry_check.cpp": {
+      "bytes": 3924,
+      "sha256": "96b0897197c74552b3bd7b08181166c8a8715d92a2d47714753d68cbedf6123d"
+    }
+  },
+  "native_or_source_replay": false,
+  "peer_edits": false,
+  "quiet_fork_safe_reply_checks": 120,
+  "review_passed": true
+}

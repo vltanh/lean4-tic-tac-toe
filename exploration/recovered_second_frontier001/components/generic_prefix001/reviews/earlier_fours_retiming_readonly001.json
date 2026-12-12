@@ -1,0 +1,56 @@
+{
+  "binding_sha256": "6cfd8a3f1cc32d0f6a54f24dd9e9dbb2e45e4d6aa512fdaa80d8bfd786c8bfde",
+  "complete_guard_claim": false,
+  "fifth_counts": {
+    "compatible33_early91": 1,
+    "compatible33_normal": 114,
+    "forced_h_then33_early91": 366,
+    "forced_h_then33_normal": 2826,
+    "literal_forced123_fifths": 1,
+    "owned33_direct_H7_source_entries": 230,
+    "quiet_early33_shadow_swaps": 28
+  },
+  "findings": [
+    "All frozen reductions regenerate exactly. Independent line-carrier enumeration recovers all eight actual fourth and32 fifth current-four boards.",
+    "The sixth reply swaps preserve exact X/O sets and unique forced holes; the explicit absence of an immediate virtual O win makes the demanded block necessary. The28 erased-mark shadows belong to the quiet early33 fifth domain.",
+    "The two owned33 fifths enter the exact main/intercept4/midpoint H7 source frames with the declared XY correction; the remaining forced123 fifth stays an explicit literal premise.",
+    "The eight fourth-blocks preserve actual reply timing: eight direct fifth retimings,920 delegated next moves,104880 actual O6 wins, and eight exact M52 transports into first30 forced fifths.",
+    "No earlier-guard/controller completion is inferred. Complete normal, early91, quiet early33, literal and first30 contracts remain explicit, and quiet early33 excludes all three initial forced fifths to avoid a receipt cycle."
+  ],
+  "format": "EARLIER-FOUR-RETIMING-READONLY-REVIEW-V1",
+  "fourth_counts": {
+    "actual_O6_wins": 104880,
+    "direct_first1_fifth_retimings": 8,
+    "first1_fifth_policy_next_steps": 920,
+    "first30_forced_fifth_transports": 8
+  },
+  "geometry_only": true,
+  "independent_fifth_roots": 32,
+  "independent_fourth_roots": 8,
+  "independent_lines": 109,
+  "inputs": {
+    "exploration/recovered_second_frontier001/components/generic_prefix001/earlier_fours.json": {
+      "bytes": 22062,
+      "sha256": "52d2a83e3c189449b1827209a252ec8f3fa3864767879ed9bc46f0f2d59c173b"
+    },
+    "exploration/recovered_second_frontier001/components/generic_prefix001/earlier_fours.py": {
+      "bytes": 3773,
+      "sha256": "a619df40b68c05760d5efe178952b564923b5f4ea595ae225df642606174c322"
+    },
+    "exploration/recovered_second_frontier001/components/generic_prefix001/normal_geometry.py": {
+      "bytes": 8123,
+      "sha256": "d7902b62ff3e70df8ad9dafc1df1ad5ca9beef32dd43792284fde03bcb8e80f0"
+    },
+    "exploration/recovered_second_frontier001/root_earlier_fours001/retiming001.json": {
+      "bytes": 7308,
+      "sha256": "6720499d952781b2e016cd50706d553583f9f76658b690b9da0f10d68a8e2d21"
+    },
+    "exploration/recovered_second_frontier001/root_earlier_fours001/retiming_geometry.py": {
+      "bytes": 8485,
+      "sha256": "2d08a49f94ad73d5d77815d6dbdb1dcf31039fd2fafe4ae6e786102491e5355b"
+    }
+  },
+  "peer_edits": false,
+  "review_passed": true,
+  "source_replay": false
+}
