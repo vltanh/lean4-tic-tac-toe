@@ -1,0 +1,1547 @@
+{
+  "format": "SECOND30-ROOT-CONDITIONAL-PUBLICATION-MAP-V1",
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "file_count": 219,
+  "release": {
+    "bytes": 497619,
+    "git_blob": "2fffeb310b658863f133c4296b3b198933ec7962",
+    "sha256": "d7610d687d45ce0946c6c8b92beb39ad06d2d9d837e1327be2791172e8d2ac10"
+  },
+  "files": {
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/__init__.py",
+      "sha": "9ad644025c64a655dbbcdf1f9ef0d62ee44e0264",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verify.py",
+      "sha": "3394d948156017158bf97f96a1b2406b0309b751",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/__init__.py",
+      "sha": "65bfc52023422610756e9535957a63a85921bf79",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/late.json",
+      "sha": "10e4baa5bca8fef0179f9f552c03239c0c4c0038",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/source.coverage",
+      "sha": "c076a92ce9b372ff0269f498d3417a02cf707258",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/source.json",
+      "sha": "565787c567e5c75535767397ed2ee63037338005",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/late.json",
+      "sha": "10e4baa5bca8fef0179f9f552c03239c0c4c0038",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/source.coverage",
+      "sha": "0b04eb0b28df9903f445148fc9a5e18fb105d2e3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/source.json",
+      "sha": "1949d5dfb7defc72f5995fa7dad4c98c4cdcc0d6",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/late.json",
+      "sha": "10e4baa5bca8fef0179f9f552c03239c0c4c0038",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/source.coverage",
+      "sha": "df76b1627b5c9fa0e9ada6c38970549f809678d1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/source.json",
+      "sha": "2c8dacad5d72694bf90fae8fd29d5bb9af1690c1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/late.json",
+      "sha": "10e4baa5bca8fef0179f9f552c03239c0c4c0038",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/source.coverage",
+      "sha": "4c7f91371e3de633eb26fda8ce79f11f5327783c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/source.json",
+      "sha": "6d70e06331ddd246c11b5c521225f18dcb0c1638",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/late.json",
+      "sha": "a31090b05e492eb35fdbcc261c529fe037d0f2f9",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/source.coverage",
+      "sha": "dbea436b3dddbf090ae3bebea26b6457b6e69aa8",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/source.json",
+      "sha": "884abcc6b798d298d493f1d933037022536f261f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/domains.py",
+      "sha": "346870f4f96477bc5d0980cd9c741131bb4eb6d1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/finalize.py",
+      "sha": "98d0a6e48696dd8182f316bc3c4bff44780fb41b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/source.py",
+      "sha": "db70ba24251a0d8cacd73dd18f7eb8076d141abe",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/source_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/source_check.cpp",
+      "sha": "14c3f168358a37769dab88998b957329c6ff3745",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "sha": "3b7621408da285dabb70edc49aaf86ed246c4117",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/__init__.py",
+      "sha": "cb4bb12e8197698ad1df43de048808e117f25b9f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/domains.py",
+      "sha": "381f24b500d5e2d088a27869c1257f579522f4ce",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/geometry_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/geometry_check.cpp",
+      "sha": "60425445e1b02bc38025bfd17862a9c7d343f082",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verify.py",
+      "sha": "38dbb1ec69b7727827b71952aa0162af6fa1a65a",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/domains.py",
+      "sha": "4961dd39ef7b44ddd279f180594f3e42f206fb81",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/source.json",
+      "sha": "96ade009ecebaad13d727b097a9c84b1d0e090a6",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/domains.py",
+      "sha": "a64948ce27ddf53f224f05a9382cd925defd6ef5",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/finalize.py",
+      "sha": "cbf44a11426a6117a7a35314e8fff67356dbe4ef",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/source.py",
+      "sha": "543bf0bde67f44e1ffda9239b0ab60f0ef5b4c71",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/verify.py",
+      "sha": "cfb90aa7b7750970150ca605f0d99db8afe3f073",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/verify_double.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/verify_double.py",
+      "sha": "518f59296028c2f3d74e8a9eec643bd7d8ed6c72",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/__init__.py",
+      "sha": "d3791ac04416ecb151f5692f8aec49d4ca3ae8da",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/domains.py",
+      "sha": "5f018a5018e238e2b2176f26f11b77f4226227cc",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verify.py",
+      "sha": "b4d28a8262d5875020a1b61576f23fa03aacf4f7",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/__init__.py",
+      "sha": "25e6a33f41d4954e85fee89245ec3c1fac316600",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/counter.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/counter.py",
+      "sha": "4dd443bc600888d407d4ff3e78736b4a72ccbd2e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/__init__.py",
+      "sha": "175afeccd54894e70952f5b0d3c2cc9e44798f9b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/late.json",
+      "sha": "340c7b62bf9ac65e0afc95f7a9332b5a814ac782",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/source.coverage",
+      "sha": "61c4485921870fb2752ea18b1953d01cb214893d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/source.json",
+      "sha": "6cf5803bde3f5e5b0da36f2390df32b521bd7c12",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/late.json",
+      "sha": "6f22bb9b6dc26678d397dcadb9d8d53cf7c01c06",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/source.coverage",
+      "sha": "312a7cfc812e319010a011a338321e560453e4d1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/source.json",
+      "sha": "7ef0e6532e7efddbd2c708a3654165514b249d02",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/late.json",
+      "sha": "971fd8ecc28aa7edd53ea4f4e44ddfdd99f1be76",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/source.coverage",
+      "sha": "e2e04070585b97a9b53f214e2a9f09b6c0ad8b5e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/source.json",
+      "sha": "b6f72a54a64280cc8f646b684f9bbff841c4d042",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/late.json",
+      "sha": "50a631482a523fcd8d70b614faba5cdf19c5e664",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/source.coverage",
+      "sha": "91b2b59ece0c3a0fea830b8dc934a6de7dad8598",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/source.json",
+      "sha": "336e2ccdfca428ed9d1f907d433ae673b7cfcae2",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/late.json",
+      "sha": "cc6231f241bfc0377cc9f5f5292fb52faba3b97d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/source.coverage",
+      "sha": "0a01dffa0f137b25ec2a5eef72394045c2a46fb5",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/source.json",
+      "sha": "a55e439571f5674c890e9dbc64dd39b4c53ff219",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/domains.py",
+      "sha": "e3ec037f4e3ecbb588088b5da6c07dc7a0287f83",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/finalize.py",
+      "sha": "f1fd542dfc460cbbeb70fcba60c47c12220a332f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/source.py",
+      "sha": "7cfae9eba19902616440d85bf28e0dc1cbc6a8b4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "sha": "33e06a9e7e9c5a0e4d8ad5c7dcdedde20b628d57",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/__init__.py",
+      "sha": "48760837dee6ee6605bc809b74b07400c375f0af",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/geometry.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/geometry.json",
+      "sha": "684fa5bd1a61df8e11f602ad840158e1bcb074ff",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/source.py",
+      "sha": "bf52055674c0370f155706a46278808ed78a83c7",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/__init__.py",
+      "sha": "553cce00dd76c16681d9ac5453338d3b26a0377f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/domains.py",
+      "sha": "6a1ade1210930a35e7032e1dfbf5b6389ff81690",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/geometry_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/geometry_check.cpp",
+      "sha": "0941bdd0f2a98b6f1e258ef80b823ee270757545",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verify.py",
+      "sha": "d5c2ab593d9dd6bb535050dd90d979f23faafd52",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/__init__.py",
+      "sha": "89242841edc7d9a6bc015c4ca4a67bb2adc676f1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/census.cjs": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/census.cjs",
+      "sha": "a2e0b92629762128a3afda0e22042a6177978928",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/domains.py",
+      "sha": "8a31a6ec931d53213a1c5c712321c26d738fd207",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verify.py",
+      "sha": "89ef2188bb1608d0e4fa2886e995cf3c39df0abe",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/__init__.py",
+      "sha": "26faf986716faf93e18b1ebc2192d21721b813e9",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/late.json",
+      "sha": "d5e4ebe6e3df7673b1e6088d9b7c0b6fab61607c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/source.coverage",
+      "sha": "e2fe73bcf69f61367d0417bdce0aaeb9c0eb7345",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/source.json",
+      "sha": "cb1b9aae318cf49ceb7592b26b00f5a8b66514d3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/late.json",
+      "sha": "20e9c0807aa9a9775d40152fcb9f3b5531437aad",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/source.coverage",
+      "sha": "ad21890b02e2e1bda07fcd6fe4800801135b06dd",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/source.json",
+      "sha": "35edcdf1cc2e5997d026880bb488c992f4c8d4d0",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/late.json",
+      "sha": "14925850ff1d6d6a6b94bd9ffa49f38a5964cd31",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/source.coverage",
+      "sha": "ef6c552a3e8a98cc6a7bf749e582d598a3cb9c73",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/source.json",
+      "sha": "f29fbb043a0e3bf3bebebb295f9d1f7b4cfab711",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/late.json",
+      "sha": "b595a15f242d738137df1d8ffdeef6a4999c4cd3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/source.coverage",
+      "sha": "d066ea277bb1ed5fa2753ef642da230a53c954e0",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/source.json",
+      "sha": "b083d7ae742854892f8d4c2e9efbdb1f5c816d0e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/late.json",
+      "sha": "69a06479f7bd75036bbdc393e66c2a9406b38692",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/source.coverage",
+      "sha": "b3e7a23609b7d682308c51aeaf8a47478692f562",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/source.json",
+      "sha": "4312701830abd312c86f03e634fabff146d7806a",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/late.json",
+      "sha": "1b86d751cc00ce95423f3c15916f5fb3c55e3c0f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/source.coverage",
+      "sha": "357580eb53f84816df25b5bb762ed4f20f04c3ec",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/source.json",
+      "sha": "dbb288ff49957b3651b322c7a615d8a2855b2d8d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/late.json",
+      "sha": "14925850ff1d6d6a6b94bd9ffa49f38a5964cd31",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/source.coverage",
+      "sha": "9635b56d28e8cbf54e8be86fd3ece714ab7bb6f9",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/source.json",
+      "sha": "418195a2dc35c5b6f6682f1932aaaddc90f506f6",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/late.json",
+      "sha": "ba1dbe19e788382486dd293645a00b9962e4addf",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/source.coverage",
+      "sha": "93c5fa6b41892694cc9bf35613e0c93b31d6d37d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/source.json",
+      "sha": "ae7a3a78c4d872df1433e3d00ad57bc90ac06570",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/late.json",
+      "sha": "14925850ff1d6d6a6b94bd9ffa49f38a5964cd31",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/source.coverage",
+      "sha": "b27b0b5ab86ccf5ac130c48b8568050135f638af",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/source.json",
+      "sha": "19d521cdce084995ccd35e0fa84203355318e605",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/late.json",
+      "sha": "14925850ff1d6d6a6b94bd9ffa49f38a5964cd31",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/source.coverage",
+      "sha": "e2106eb73ffcb9e5369e8dceb5b5643df384cef4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/source.json",
+      "sha": "e4ae0aea6c33d9be0ea0216ac35f4b49b07f1dec",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/late.json",
+      "sha": "2df849407b01f80540c60804879346fc97140a91",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/source.coverage",
+      "sha": "c1ceaba7eeaf654a12c3ea79de4e4a297ef9f127",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/source.json",
+      "sha": "e219d722ec81cc65b56befbe50546a692f1cd3a2",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/late.json",
+      "sha": "14925850ff1d6d6a6b94bd9ffa49f38a5964cd31",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/source.coverage",
+      "sha": "cf40f76c67116716ee53b4b3465cc3cee1a5db2b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/source.json",
+      "sha": "7d8599cf647021f0234e3a44b473136152c768b0",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/late.json",
+      "sha": "ddc2cb5476accf63086642d3c7ba6a5c67963a17",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/source.coverage",
+      "sha": "4a260f910f8e46505ac5288d3c80913552e26104",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/source.json",
+      "sha": "c6c77dd94b3aaa5f4abb8d653801b4d14ffbad2c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/domains.py",
+      "sha": "2d74b2d3f0a90fb4704f16b9da2d37c1b10f85ac",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/finalize.py",
+      "sha": "6421ed4e1cc4089a020ed655e4239877d6f5d3f6",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/source.py",
+      "sha": "83b69483aa2d9011e25872aa124aad87087fa523",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/source_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/source_check.cpp",
+      "sha": "f88c360370cc830a173f185c571c99d788bc2192",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "sha": "f4a6ac26890d2f55dffc130f540ee6756a39823f",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/__init__.py",
+      "sha": "5ef3f8eba822080b931cdc98c62d76720f694354",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/domains.py",
+      "sha": "5b83f9c6829857da22f553c06c99e49b7b464caa",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/geometry_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/geometry_check.cpp",
+      "sha": "4e3714c7ab57f13c29ba36b50dcd209e2757a3c5",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/inventory_projection002.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/inventory_projection002.json",
+      "sha": "f2b356fc406b3653e5f7ba06fd306765ba86efc4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_second94/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_second94/__init__.py",
+      "sha": "23f7079983feba771896dc502126b02c50d6d42e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_second94/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_second94/domains.py",
+      "sha": "e04ea1faf59e6030f41833ecead1ca73e29a153c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_second94/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_second94/verify.py",
+      "sha": "508a2a979ad761fcbfddb509c8f382ec024f3841",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/__init__.py",
+      "sha": "3369b0ae491d668ec773e2d3ec5efcf772c366ab",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/domains.py",
+      "sha": "03a0f9a152ac7b4b6552a454d565eb7a323e5663",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verify.py",
+      "sha": "6f278e40a1e4e233a07d6c830c808ff2f393e744",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/__init__.py",
+      "sha": "79bbcc92e730852d236ead370442794db3108a2a",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/late.json",
+      "sha": "3d816d7711cb1e44ca9e31bac3709dec4f4b4246",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/source.coverage",
+      "sha": "c37e27bb3815717197a2c852a3b93f5aa4970eaf",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/source.json",
+      "sha": "16bee7aa7da2694babcb235b29fac93da685e36e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/domains.py",
+      "sha": "50689c32e05682743c808d9f99a523765755a59d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/finalize.py",
+      "sha": "a864d7ee4bb2e5351e4c88f51b1a0ca9b55f44db",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/source.py",
+      "sha": "e519ee5188978b506deceb90f8af8be07a7652da",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/verify.py",
+      "sha": "31420960f5137437fe2aa8ee4f29fdab120284e9",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/__init__.py",
+      "sha": "79bbcc92e730852d236ead370442794db3108a2a",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/late.json",
+      "sha": "9d04e2a4756718a5a602e7815ec0670e1af54446",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/source.coverage",
+      "sha": "4380707883e1b58b0f21ffbc8fcd56e09a84b441",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/source.json",
+      "sha": "bee7189f4236d2a60bd4d5bba7fc5950bdeb8ef5",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/domains.py",
+      "sha": "f63ddb4e4f9fe18fcb35cd3e900fe5a40e89bdd4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/finalize.py",
+      "sha": "92c1f09e27e1f6b385d58b9061eac2752ef7c177",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/source.py",
+      "sha": "e5ca55ca873b92080793bd4c52c3235c5b17ee48",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/verify.py",
+      "sha": "be33ad94941df1a703137cc1af765df161d2a57e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/__init__.py",
+      "sha": "bcd82ac6f4856ce7b4a0401a74aaa5ec4064c2bb",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/late.json",
+      "sha": "95473f702bdeb049a3b30ffcc5c35e7df5ebf1ea",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/source.coverage",
+      "sha": "4a38a81e33e866e3d1541e2c066c3ad0773729ba",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/source.json",
+      "sha": "f5577b613db77fd05424be07f9602eab36278de5",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/domains.py",
+      "sha": "142021fcfa4a1767cd6f27776c98277e1db8d02b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/finalize.py",
+      "sha": "67ba335e1c019a9baf600739e898c7b31eb52da2",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/source.py",
+      "sha": "787280c4ba6e224251292370f0174d79a30df531",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/source_check.cpp": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/source_check.cpp",
+      "sha": "d256d6a0c3d66ebdcb330f244b93b28d7ea70076",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/verify.py",
+      "sha": "cdf87798266801db54ad2a68ce1ed09fd6599590",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/__init__.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/__init__.py",
+      "sha": "79bbcc92e730852d236ead370442794db3108a2a",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/late.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/late.json",
+      "sha": "a39e5b7ba767ec03d03a8b22116d50fd8029595c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/source.coverage": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/source.coverage",
+      "sha": "fd4115517e3cb2f9ce9ea4cfdd5aa8896842a25d",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/source.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/source.json",
+      "sha": "71cbe3d5cc9325ce66d1d448bf20d2a921391d57",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/domains.py",
+      "sha": "3e15ac1ec4e404f376ce7ee96f798d09e90e9bde",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/finalize.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/finalize.py",
+      "sha": "a1852679e68b38a75d43cd3e3378a9fa2b24925e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/source.py",
+      "sha": "ebde3f913abe48dd62bbe3260440748c667b5d66",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/verify.py",
+      "sha": "170675a809c2b3b242d329b5342b331a4756e7b1",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "unchanged immutable source"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/controller.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/controller.py",
+      "sha": "37591ffcd4922eb6ac9b13620a5f973677a9c021",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/verified.json",
+      "sha": "3ec38855b8588c9de5e6ab3153727110342fec76",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/verified.json",
+      "sha": "103efb333cfa175b55d3eae0d6d582c9892d190b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/verified.json",
+      "sha": "90112524d1918c7a670b0e4c9f67f7fc7b501bb7",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/verified.json",
+      "sha": "549ea9c60e71af9e786309929f07a42bff39d597",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/verified.json",
+      "sha": "59e87ed942d62034995bd828e0522f69b3da7561",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/controller.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/controller.py",
+      "sha": "aee7bde0d36419a672666e9ea97b75b1d40b99ce",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verified.json",
+      "sha": "ad966a735267fd78d31677d4eb6ca9ff7e1092a4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double.py",
+      "sha": "e2c7f9f55426dc30a5265288be68e5531ef11451",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double_verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double_verified.json",
+      "sha": "270f504875c198f3d3882b41581c331c5a81538e",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/verified.json",
+      "sha": "0c372a1242f10d7b49885b8d2864f56fbae439f4",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/source.py",
+      "sha": "0b986a229ab53676e4266e267b6de7b608968cbf",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/controller.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/controller.py",
+      "sha": "f44281b75857784826a312a5e24349e76c26518b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verify.py",
+      "sha": "ed8f7b33a47e979b24454604632485912f8eeb46",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/verified.json",
+      "sha": "082235e9e72f2b8d7a859eff744635a6cc9d0ced",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/verified.json",
+      "sha": "1295c770423dfd2f20f0c21415e6624f8134c591",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/verified.json",
+      "sha": "bc0003ae7f6e53898bdcde35dfb3844e7f64b5f0",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/verified.json",
+      "sha": "5ad761ece86d2011eef0ead2708fe01af8abf939",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/verified.json",
+      "sha": "bf8e2cc613fe7fa8f859dc149ac82e991f5b6d58",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/domains.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/domains.py",
+      "sha": "6382d8e588bca181731471876ce3a8827af99820",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verify.py",
+      "sha": "0be8f0bddacb70f07247ef16c79fa00e89d5084c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/source.py",
+      "sha": "9e3780ebea34debbd86d144950aa8202c33b32e9",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/source.py",
+      "sha": "6c285cd9fcc35038557e03b459aae33fb102e792",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verified.json",
+      "sha": "641eae235fc4a4a2f86e34cae6aaf7a9de0d4f37",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/verified.json",
+      "sha": "f3806c47156382454d2a9b5dbf6ec3e8b617d675",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/verified.json",
+      "sha": "f14c6144c612d6cc30ec73e736c01cae53b86dcd",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/verified.json",
+      "sha": "1562841f216dcea58e03f491bf15251aee0fcc4b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/verified.json",
+      "sha": "3ddc9d001f30d30e17c623a87163a8d3a6f91e7b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/verified.json",
+      "sha": "668fda81f9a07d86253f65ac7550b17258982768",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/verified.json",
+      "sha": "b3884412b7887ac8f9f87cbf05938fe639d73e89",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/verified.json",
+      "sha": "fb6e9ec1ce3b9ff0219775f550472902edb68bd3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/verified.json",
+      "sha": "1fb2cd33596a676edec3002d1f70b173f1aa86c2",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/verified.json",
+      "sha": "711d8520b6c7fbfe4bfd2e628c3bf53983034b18",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/verified.json",
+      "sha": "f21c084b0b1a3e644aa227d9dbdecb109c0b8a57",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/verified.json",
+      "sha": "46f603a4f768ed8ace9dcd73d5d62e10bee795df",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/verified.json",
+      "sha": "1eaa80935fb54f8aa55eed907aa12624c214b2d6",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/verified.json",
+      "sha": "8deb7be1cdbdc510b9a9bf4a0e815db4dc02a499",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/strategy.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/strategy.py",
+      "sha": "f4e4e66c9c117cc1f90f9184a257564fc067e603",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/verify.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verify.py",
+      "sha": "aeb53cd7a3e150b3b7a57715d409d7e4e881f6e3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_second94/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_second94/source.py",
+      "sha": "bf84ddcc3970720ddab47ab6f59f5739996e73c3",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/source.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/source.py",
+      "sha": "45919b6025ce18df15a25dd13bf0c939106db7fe",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/verified.json",
+      "sha": "631e07bb397be41fb66b908bbae20924b9772c9c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/verified.json",
+      "sha": "227c61e4b57d6ea6ab575d3e8cc91ffbe08fe73c",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/verified.json",
+      "sha": "3c35c564eb604bd0f84a587a890174c7b67da548",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/verified.json",
+      "sha": "1a6bbd3cbbffbb358e11b8afad812675f5328a4b",
+      "mode": "100644",
+      "type": "blob",
+      "origin": "authenticated canonical run48951337010"
+    },
+    ".github/workflows/second30_composition.yml": {
+      "path": ".github/workflows/second30_composition.yml",
+      "sha": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha": "d16054a147222353735bd9ce68ef63fc1b6e8821",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/CURRENT_FRONTIER.md": {
+      "path": "ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "sha": "e208432298bf60493dae8025fe11be49d35c2655",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/README.md": {
+      "path": "ordinary-5x5x5/README.md",
+      "sha": "e562181ef5e5e68e35ed44ff6d0ddb887398121e",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/README.md": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/README.md",
+      "sha": "7ced677fc16151432bc9a149cc7e2573f00cc43a",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/ci.py": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/ci.py",
+      "sha": "3d18814625d69e17789f6ebc489eb84634e6d440",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/gate_manifest.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/gate_manifest.json",
+      "sha": "e36834cfd8e5d7b1fda947461b2af09d56263876",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "reviewed publication004 draft"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verified.json",
+      "sha": "928529054b31c3757f87166c427ca5c86a72b95e",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verified.json",
+      "sha": "f0d400c79dad752a3c56aca9417751cdae790182",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verified.json",
+      "sha": "c7177d4c6a37644f1bcbec28261caf122907f78e",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verified.json",
+      "sha": "ab4e67b33b19be990d0e68ca524c50de4c76ecc3",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/release.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/release.json",
+      "sha": "2fffeb310b658863f133c4296b3b198933ec7962",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verified.json",
+      "sha": "db8d5ab9f9e5cdaca8eb9433912802ce3066681a",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_opening30/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verified.json",
+      "sha": "4829bfe6ca4f6cbd80236b4f5e63a0228bbdb885",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/root_second94/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/root_second94/verified.json",
+      "sha": "e970079f9c6e91925550aacf794bc18f3c2c63ac",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    },
+    "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verified.json": {
+      "path": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verified.json",
+      "sha": "24db1619c6a92f1a16d0485b047376933d5bd276",
+      "type": "blob",
+      "mode": "100644",
+      "origin": "fresh canonical004 completion"
+    }
+  },
+  "final_guard_pending": true,
+  "publication_performed": false
+}

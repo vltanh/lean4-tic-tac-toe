@@ -1,0 +1,75 @@
+{
+  "format": "SECOND30-ROOT-RECOVERED-BUNDLE-CHECK-V1",
+  "source_run": 48957228457,
+  "relay_run": 48960708358,
+  "compressed": {
+    "bytes": 5408743,
+    "git_blob": "9af55d4fd2b000a98e0f78e38c1cf64d510c6e45",
+    "sha256": "bc48b57523559edd10749271c3e05de8fca1efdc473a074dccc6cf8ba80aba9d"
+  },
+  "raw": {
+    "bytes": 21004302,
+    "git_blob": "be3dca0fff44fbbbfd65aa7cba24cf1891a5ad54",
+    "sha256": "82764acd9d3ba2392bf6b1fb9ca19c55bee567a14bce2e4a68ad85fd08652f96"
+  },
+  "all_16_parts_verified": true,
+  "canonical_file_count": 212,
+  "canonical_file_bytes": 10142406,
+  "all_canonical_file_hashes_verified": true,
+  "prior_203_files_byte_identical": true,
+  "new_receipt_count": 8,
+  "release": {
+    "bytes": 497619,
+    "git_blob": "2fffeb310b658863f133c4296b3b198933ec7962",
+    "sha256": "d7610d687d45ce0946c6c8b92beb39ad06d2d9d837e1327be2791172e8d2ac10"
+  },
+  "recovery_file_count": 17,
+  "diagnostic_file_count": 20,
+  "all_recovery_and_diagnostic_hashes_verified": true,
+  "sealed004": {
+    "bytes": 1669006,
+    "sha256": "4a492105f39e5d5ec22bc521234760f91d97c494f4b2d86e15c0e041ede925d4"
+  },
+  "scope": {
+    "O2": [
+      31,
+      62
+    ],
+    "X2": [
+      1,
+      30
+    ],
+    "additional_second_O2": [
+      62,
+      91
+    ],
+    "additional_second_X2": [
+      1,
+      94
+    ],
+    "complete_first_position_claimed": false,
+    "complete_second_position": true,
+    "empty_board_claimed": false,
+    "fixed_O2_thirds": 659,
+    "fourth_interface_bindings": 14399,
+    "known_second_choices": [
+      0,
+      4,
+      30,
+      37,
+      57,
+      67,
+      87,
+      94,
+      120,
+      121,
+      123,
+      124
+    ],
+    "third_entry_bindings": 121,
+    "uniform_early_handoff_round_claimed": false
+  },
+  "source_games_replayed_by_this_root_check": false,
+  "final_publication_guard_pending": true,
+  "public_ref_changed": false
+}
