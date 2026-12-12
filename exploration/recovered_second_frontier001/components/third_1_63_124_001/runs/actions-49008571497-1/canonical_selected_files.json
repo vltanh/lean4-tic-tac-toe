@@ -1,0 +1,27 @@
+{
+  "ordinary-5x5x5/recovered_third_1_63_124/README.md": {
+    "bytes": 2369,
+    "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43",
+    "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2"
+  },
+  "ordinary-5x5x5/recovered_third_1_63_124/__init__.py": {
+    "bytes": 56,
+    "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4",
+    "git_blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8"
+  },
+  "ordinary-5x5x5/recovered_third_1_63_124/source.py": {
+    "bytes": 6134,
+    "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a",
+    "git_blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178"
+  },
+  "ordinary-5x5x5/recovered_third_1_63_124/verify.py": {
+    "bytes": 8451,
+    "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed",
+    "git_blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b"
+  },
+  "ordinary-5x5x5/recovered_third_1_63_124/verified.json": {
+    "bytes": 225185,
+    "sha256": "0a6d28910aa62e9c0b12cc7530d3bd443452ed2b0d35e4df0f3698e0aa0f21d9",
+    "git_blob": "59445b06507c984cd3f216d1c59db015dd288d23"
+  }
+}

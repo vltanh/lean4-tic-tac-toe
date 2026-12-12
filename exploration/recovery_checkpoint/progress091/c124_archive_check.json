@@ -1,0 +1,11 @@
+{
+  "format": "THIRD163124-ROOT-ARCHIVE-CHECK-V1",
+  "status": "PASS",
+  "delivery": "520a6f4ae2502b8582f9524f84e55acf10bedd94",
+  "files": 19,
+  "original_members": 13,
+  "original_log_exact": true,
+  "gzip_exact": true,
+  "extra_text_files_fetched_and_hashed": 4,
+  "all_git_blob_sha1_bytes_sha256_matched": true
+}

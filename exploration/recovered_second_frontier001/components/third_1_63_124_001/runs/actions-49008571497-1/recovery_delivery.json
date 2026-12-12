@@ -1,0 +1,160 @@
+{
+  "format": "THIRD163124-CANONICAL-RECOVERY-DELIVERY-V1",
+  "status": "Complete fresh ordinary gate and separate default passed; independent byte/pin/binding recovery passed.",
+  "run": 49008571497,
+  "job": 150741936092,
+  "head": "78b23957c55a2188d8701d0008bf50818e8a09db",
+  "attempt": 1,
+  "public_premise": "185ce4579e28b6cdbc4bf6e2bf839867ec5c86c8",
+  "target_prefix": "ordinary-5x5x5/recovered_third_1_63_124",
+  "files": {
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/README.md": {
+      "bytes": 2369,
+      "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43",
+      "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/__init__.py": {
+      "bytes": 56,
+      "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4",
+      "git_blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/source.py": {
+      "bytes": 6134,
+      "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a",
+      "git_blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/verified.json": {
+      "bytes": 225185,
+      "sha256": "0a6d28910aa62e9c0b12cc7530d3bd443452ed2b0d35e4df0f3698e0aa0f21d9",
+      "git_blob": "59445b06507c984cd3f216d1c59db015dd288d23"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/verify.py": {
+      "bytes": 8451,
+      "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed",
+      "git_blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/recovery/authority.json": {
+      "bytes": 254150,
+      "sha256": "34e5716b9ffcdd47de7beb49d57c0623df820eb17bf5efe5757a5d8992d86e75",
+      "git_blob": "aa09923b05d9cac8f5eb7df045b29046c3189780"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/default.log": {
+      "bytes": 71,
+      "sha256": "b4e8c28a05e0efa0991238d7591301e27f7ae11f120c38fed294662057216c0d",
+      "git_blob": "a60ef33a5254be0bc8b23813e8ad411cfc8ac9ff"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/default_performance.json": {
+      "bytes": 56,
+      "sha256": "d9dcd24e2553e3294fa79eacb30224a1dde826334463fca0b7600838e0ba2cc2",
+      "git_blob": "64eb3262be4f22528ff1813602623311d28633f7"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/default_verified.json": {
+      "bytes": 221149,
+      "sha256": "f4b3aa06863bc0327cd61f09f3bff1bf799ee303c63a0e697a84d1ac5154f941",
+      "git_blob": "fd040a4c64c4f99f7d1368dc065dd7e491e36501"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/gate.log": {
+      "bytes": 980,
+      "sha256": "2e9815a6d4b9691e218ace9808d141b4cda29143144ba42b01b84a5aa3e95d1d",
+      "git_blob": "cfcae082ef5db8f8dfb716dd606a2452bcc0e944"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/preparation.json": {
+      "bytes": 423168,
+      "sha256": "5ae54d0babd37777d58fc200df5da0316fed0e7313d22a188908fd0ce2898719",
+      "git_blob": "6b2b010d68ceb64eb5b6cd65e06b1d596796c4fd"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/release.json": {
+      "bytes": 213211,
+      "sha256": "a522b6a06427e6a47d72483dffa4b1ca6675671aab246deb76d40be159ff7618",
+      "git_blob": "de3e778473558efa96deacd9082599421c181dd9"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/status.json": {
+      "bytes": 163,
+      "sha256": "acf6f3b186bcef288119d7b2e15fa99016988fb37e336e6664c40cbd4176c94b",
+      "git_blob": "4aa43bb93ae10254de3b112b8957cdf4ed9214d4"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/job.log": {
+      "bytes": 822581,
+      "sha256": "032851145c720ba76ef91be716ca1d1cbed23f401ab8d8c98eb1049366d90ce4",
+      "git_blob": "dadba9566a4eb4dd50edd6965c3067bd6e63a17d"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/recovery_envelope.json": {
+      "bytes": 390,
+      "sha256": "cf7c857b80a29161c45e38b31e792db15f62cbe255849e72ea5b343f62fcaa69",
+      "git_blob": "8154f120a646e8750113586d67384999044ea36e"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/recovery_check.json": {
+      "bytes": 4341,
+      "sha256": "ba06a5390e5e74945a3259d877921eeb8403e29b550239d35a6acf67f39575b1",
+      "git_blob": "a3757bae26f4f8a61e7b4c922770ace42b05bc33"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/canonical_selected_files.json": {
+      "bytes": 1119,
+      "sha256": "e692452fbfa3a066a804938d5393a30b55dd4f48021ce07dccf62a28b5b4a4d0",
+      "git_blob": "ca28002b1ea622046b52bc91d5250c75dcb0e20e"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/github_observation.json": {
+      "bytes": 2687,
+      "sha256": "e1f20cec2d1223c7db67389c19737a4d7c7bbfd7b5fbe4b53fe9e630ee5697ba",
+      "git_blob": "87d804c9de09d304f9fd0775d5d8027c7733299e"
+    },
+    "exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/recovery_bundle.json.gz": {
+      "bytes": 582039,
+      "sha256": "6d765d747c710854aa88687008ca16a04c3cf96acd22e1429054cdea1d658e87",
+      "git_blob": "043d7617881d68e2bf2aa60f1f92494e7fc8eb62"
+    }
+  },
+  "file_count": 19,
+  "canonical_publication_files": {
+    "ordinary-5x5x5/recovered_third_1_63_124/README.md": {
+      "bytes": 2369,
+      "sha256": "376269aebbf06ecddec033e0ff354ef302f81ae8124bf1e16510d182a0507e43",
+      "git_blob": "593cf06cd5e80d91ebfb67fd1dd182d2d13152f2"
+    },
+    "ordinary-5x5x5/recovered_third_1_63_124/__init__.py": {
+      "bytes": 56,
+      "sha256": "dcf2160239a8e599a8fea870d7c29ec9f488f42f44e334b8f9226896d7bbd6d4",
+      "git_blob": "0a9ade364a87954e45fbc7dfa06485bf6c1b2eb8"
+    },
+    "ordinary-5x5x5/recovered_third_1_63_124/source.py": {
+      "bytes": 6134,
+      "sha256": "33ca761e180ffb1d9599185b108d3237bf8324a9c90b1e0634430a43d389245a",
+      "git_blob": "a2054d9f5ed5b63b347ed9c1a88562cf8898a178"
+    },
+    "ordinary-5x5x5/recovered_third_1_63_124/verify.py": {
+      "bytes": 8451,
+      "sha256": "b1df08d6d2af8c3cd908beaab8c8e78415d763644a97a34b789daaf113e849ed",
+      "git_blob": "e8116d5ea07c740f26134e34830038ec0eb8c87b"
+    },
+    "ordinary-5x5x5/recovered_third_1_63_124/verified.json": {
+      "bytes": 225185,
+      "sha256": "0a6d28910aa62e9c0b12cc7530d3bd443452ed2b0d35e4df0f3698e0aa0f21d9",
+      "git_blob": "59445b06507c984cd3f216d1c59db015dd288d23"
+    }
+  },
+  "validation": {
+    "all_thirteen_original_members_preserved": true,
+    "all_member_gzip_raw_sha256_verified": true,
+    "all_text_create_blob_and_readbacks_exact": true,
+    "gzip_git_object_sha_independently_recomputed": true,
+    "parent_inputs": 1426,
+    "proof_inputs": 1429,
+    "default_inputs": 1430,
+    "all_parent_pins_match_protected185": true,
+    "actual_X4_bindings": 119,
+    "binding_sha256": "2b005df7c9952b0f0e7cbaf8307cf491fbbb3a049b0ebb96c206564c68f698e5",
+    "full_ordinary_plays": 4,
+    "actual_OWIN_fixtures": 4,
+    "invalid_entry_rejections": 7
+  },
+  "scope": {
+    "complete_actual_third": true,
+    "whole_second_claimed": false,
+    "whole_first_claimed": false,
+    "empty_board_claimed": false,
+    "lean_formalization_claimed": false,
+    "local_python_native_or_source_replay": false,
+    "public_ref_changed": false
+  },
+  "installation_note": "All paths are archival research run outputs. Root separately controls publication of the five canonical files and any reviewed CI/docs/default/release overlay. Existing public proof inputs remain unchanged."
+}

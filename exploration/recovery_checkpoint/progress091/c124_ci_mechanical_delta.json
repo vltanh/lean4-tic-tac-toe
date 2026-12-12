@@ -1,0 +1,67 @@
+{
+  "format": "THIRD163124-PUBLIC-CI-MECHANICAL-DRAFT-V1",
+  "published": false,
+  "donor_ci": "1ecf6e9cf3d9cd139187469a3d87d518ac42c057",
+  "donor_workflow": "8f699eea16950d532b3d725c641dcbe8ad26deff",
+  "ci_replacements": [
+    {
+      "old": "\"\"\"Fresh byte-identical replay of one published third633 dependency gate.\"\"\"",
+      "new": "\"\"\"Fresh byte-identical replay of the published third163124 ordinary gate.\"\"\"",
+      "count": 1
+    },
+    {
+      "old": "PREFIX=\"ordinary-5x5x5/recovered_third_1_33_63\"",
+      "new": "PREFIX=\"ordinary-5x5x5/recovered_third_1_63_124\"",
+      "count": 1
+    },
+    {
+      "old": "GATES={\n \"early120\":(\"early120/verify.py\",[\"--frame\",\"early120\"],\"early120/complete/early120/verified.json\",900,23,\"complete_source\"),\n \"fourth124\":(\"fourth124/verify.py\",[],\"fourth124/verified.json\",4500,936,\"complete_ordinary_fourth\"),\n \"third633\":(\"opening/verify.py\",[],\"opening/verified.json\",2700,988,\"complete_ordinary_third\"),\n}",
+      "new": "GATES={\n \"third163124\":(\"verify.py\",[],\"verified.json\",2700,1429,\"complete_actual_third\"),\n}",
+      "count": 1
+    },
+    {
+      "old": "prefix=\"third633-ci-\"",
+      "new": "prefix=\"third163124-ci-\"",
+      "count": 1
+    }
+  ],
+  "workflow_replacements": [
+    {
+      "old": "Complete ordinary third 1 33 63",
+      "new": "Complete ordinary third 1 63 124"
+    },
+    {
+      "old": "third633_composition.yml",
+      "new": "third163124_composition.yml"
+    },
+    {
+      "old": "third633 gate",
+      "new": "third163124 gate"
+    },
+    {
+      "old": "gate: [early120, fourth124, third633]",
+      "new": "gate: [third163124]"
+    },
+    {
+      "old": "recovered_third_1_33_63/ci.py",
+      "new": "recovered_third_1_63_124/ci.py"
+    }
+  ],
+  "files": [
+    {
+      "path": "ordinary-5x5x5/recovered_third_1_63_124/ci.py",
+      "git_blob": "41a64905ba95b51bf2793e68bd0366adef799284",
+      "bytes": 4014,
+      "sha256": "ae11d1c6020c175bde747e0aed9ac03ef8d168ad199024827ee562cf328f3505"
+    },
+    {
+      "path": ".github/workflows/third163124_composition.yml",
+      "git_blob": "ff93ece7866170047667559efbab86c59bb6dce5",
+      "bytes": 1190,
+      "sha256": "62c440b121446dbada8965f54141d606aad59cb830591bbecef9aed379ef04b6"
+    }
+  ],
+  "logic_and_managed_child_behavior_unchanged": true,
+  "gate_invocation": "python3 -B -u ordinary-5x5x5/recovered_third_1_63_124/ci.py third163124",
+  "complete_gate_and_default_required_before_publication": true
+}
