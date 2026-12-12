@@ -17,6 +17,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Replay complete second-position gate
-        run: python3 -B -u exploration/recovered_third_1_91_120/opening_lifts/second_verify.py
+        run: python3 -B -u exploration/recovery_checkpoint/progress022/run_second_gate.py
       - name: Preserve exact generated receipts in the job log
         run: python3 -B -u exploration/recovery_checkpoint/progress022/emit_ci_receipts.py

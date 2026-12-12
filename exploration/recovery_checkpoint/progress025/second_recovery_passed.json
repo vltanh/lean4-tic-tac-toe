@@ -1,0 +1,37 @@
+{
+  "format": "SECOND120-RECOVERY-CI-PASSED-V1",
+  "complete_second_positions": true,
+  "empty_board_solved": false,
+  "first_move_class_complete": false,
+  "source_commit": "8ff7c63cc5fa630e843e13b1f88114f2d5c1f3ad",
+  "workflow_run": 48908436648,
+  "workflow_job": 150417302019,
+  "files": [
+    {
+      "bytes": 234315,
+      "git_blob": "070f9e9a61ab6d5d9ccffea8d1755d489bf52115",
+      "path": "exploration/recovered_third_1_91_120/opening_lifts/second_verified.json",
+      "sha256": "449f3245977efc3c1638ccc707a05932c6f7e3f9bb3a0fa23aec7ae2d56e51a2"
+    },
+    {
+      "bytes": 48,
+      "git_blob": "c8d872123a3e25bc65e9433459a28296fc7dacc8",
+      "path": "exploration/recovered_third_1_91_120/opening_lifts/second_performance.json",
+      "sha256": "14eb7277d2dea5a2275fa7d3b5634e9543b2c2a08f0ef7603143f54ccf113b7b"
+    }
+  ],
+  "completed_research_thirds_fixed_O2": 545,
+  "completed_research_second_choices": [
+    0,
+    4,
+    37,
+    57,
+    67,
+    87,
+    120,
+    121,
+    124
+  ],
+  "publication_head": "f7232aa80ceda17f7f09c7cc878d995440cc6618",
+  "canonical_publication_pending": true
+}
