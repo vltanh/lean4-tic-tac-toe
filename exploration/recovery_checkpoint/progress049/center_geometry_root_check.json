@@ -1,0 +1,23 @@
+{
+  "format": "CENTER-X-ROOT-STATIC-GEOMETRY-CHECK-V1",
+  "delivery_blob": "b3ac03abb139e33b4723b2ec9ce46ed19ee019b5",
+  "geometry": {
+    "git_blob": "178d5ce8cd9cc3a10e823c40052fe7571d625c41",
+    "bytes": 115402,
+    "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+  },
+  "lines": 109,
+  "motions": 192,
+  "O_witnesses": 124,
+  "X2_witnesses": 615,
+  "python_executed": false,
+  "opening_result": false,
+  "checks": [
+    "Regenerated all109 full straight winning lines in V8.",
+    "Checked each of192 distinct125-cell permutations fixes62 and preserves every winning line.",
+    "Checked124 concrete first-O witnesses form a disjoint complete cover.",
+    "Checked615 second-X witnesses cover all123 legal cells for each first-O representative.",
+    "Confirmed five Python files are byte-identical to the independent reviewed draft; only omitted geometry witness data were added."
+  ],
+  "proof_search_executed": false
+}

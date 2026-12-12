@@ -1,0 +1,72 @@
+{
+  "format": "SECOND30-READONLY-ARTIFACT-RELAY-DELIVERY-V1",
+  "installation_files": {
+    "exploration/recovery_checkpoint/second30_canonical/artifact_relay001/relay.py": {
+      "bytes": 20023,
+      "sha256": "de5ab9d1c70967f96d20688b56ba904491519b67e98d1251d1eb985136286d07",
+      "git_blob": "8296fe247ef9f733a3c921ef554781e93cb273ae",
+      "readback_exact": true
+    },
+    ".github/workflows/second30_artifact_relay.yml": {
+      "git_blob": "1cab994fb5f8ffa7968b21967e5cbae44e55616a",
+      "bytes": 4601,
+      "sha256": "fabf5e9e40fd50c77e4e876cf29a91ee062bbdb3a8d04dd091297bb4b32753c2",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/artifact_relay001/README.md": {
+      "git_blob": "2d145d5e68075be48fd7b3033d295985f330284f",
+      "bytes": 4353,
+      "sha256": "bd60040d7c922b35f1eefa928189dfed4efc0853eeaec62b77e2e0c3ca68cf0b",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/artifact_relay001/authority.json": {
+      "git_blob": "705d1ff977f1cc1d870bc0d2482a7fa8d3a989e4",
+      "bytes": 1228,
+      "sha256": "f053e60c180ebed111f5146aba800f1a310fd681c704c8813f537f6987288f95",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/artifact_relay001/reviews/authority_readonly001.json": {
+      "git_blob": "229f94a34f36d0d19df7d05726623d5c27ee5649",
+      "bytes": 4266,
+      "sha256": "0efa15d8cc2de12292e82e5ba00585e7eedf177a1ee1335d02c7e2338e9ace75",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/artifact_relay001/reviews/workflow_readonly001.json": {
+      "git_blob": "3802000446c68b1813669ef6aba43217628f7441",
+      "bytes": 3495,
+      "sha256": "2f8c6f1d0973c7d67996cb7aac131a9ab8cf6b9e726836faf5a4b6e408eb43f9",
+      "readback_exact": true
+    }
+  },
+  "source_run": 48957228457,
+  "source_head": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+  "source_artifact": 16610581743,
+  "source_zip": {
+    "bytes": 123055997,
+    "sha256": "f7de0bc4ec5200955a502f18b21f23414e6c9bcbd1e49d9fed237b44570f8655"
+  },
+  "target_member": "text_bundle.json.gz",
+  "source_completion_metadata_required": {
+    "canonical_gates": 39,
+    "prior_fresh_revalidated": 31,
+    "new_fresh": 8,
+    "files": 212
+  },
+  "strategy": {
+    "inspection_jobs": 1,
+    "minimum_part_jobs": 16,
+    "maximum_part_jobs": 128,
+    "maximum_part_bytes": 524288,
+    "maximum_concurrent_parts": 4,
+    "max_job_minutes": 20,
+    "exact_same_inspection_manifest_required": true
+  },
+  "review_status": "Two independent read-only PASS reviews plus root code inspection; source artifact has not been downloaded by this agent.",
+  "all_text_blobs_readback_exact": true,
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "git_refs_changed": false,
+  "publication_performed": false,
+  "next_step": "Root may install these six exact files and push the narrow relay trigger. Root retains all publication/ref authority. Reassemble exact byte ranges and verify full gzip/raw pins before the final publication guard.",
+  "frozen_guard_96MiB_limit_unchanged": true
+}

@@ -1,0 +1,176 @@
+name: Bounded central X ordinary attack pilot
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/center_x_attack_pilot.yml'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/authority.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/search.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/verify.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/preflight.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/driver.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/geometry.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/proposal_manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: center-x-positive-pilot-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  CENTER_PACKAGE: exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001
+  CENTER_MANIFEST_SHA256: 174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONNOUSERSITE: '1'
+  PYTHONHASHSEED: '0'
+jobs:
+  positive-pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        o: [0, 1, 2, 7, 12]
+    env:
+      CENTER_O: ${{ matrix.o }}
+    steps:
+      - name: Checkout this exact pilot
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate every executable and geometry before import
+        id: code
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          package = root / os.environ["CENTER_PACKAGE"]
+          manifest_path = package / "proposal_manifest.json"
+          raw = manifest_path.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["CENTER_MANIFEST_SHA256"]
+          data = json.loads(raw)
+          assert data["format"] == "CENTER-X-POSITIVE-PILOT-PROPOSAL-V1"
+          assert data["source_basis_ref"] == "5279888b1570ea6da9961609257b2dcfebdc423f"
+          expected = {"authority.py", "search.py", "verify.py", "preflight.py", "driver.py", "geometry.json"}
+          assert set(data["files"]) == expected
+          def checked(path, pin):
+              assert not path.is_symlink() and path.resolve().is_relative_to(root)
+              content = path.read_bytes()
+              assert len(content) == pin["bytes"]
+              assert hashlib.sha256(content).hexdigest() == pin["sha256"]
+              return content
+          for name, pin in data["files"].items():
+              content = checked(package / name, pin)
+              if name.endswith(".py"):
+                  compile(content.decode("utf-8"), str(package / name), "exec")
+          assert data["basis_inputs"]
+          for name, pin in data["basis_inputs"].items():
+              assert name.startswith(("TicTacToe/", "ordinary-5x5x5/")) and ".." not in Path(name).parts
+              checked(root / name, pin)
+          out = root / "_center_attack_runs" / (os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]) / ("o" + os.environ["CENTER_O"])
+          out.mkdir(parents=True, exist_ok=False)
+          (out / "bootstrap.json").write_text(json.dumps({
+              "format": "CENTER-X-PILOT-WORKFLOW-AUTHORITY-V1",
+              "checkout": os.environ["GITHUB_SHA"], "manifest_sha256": os.environ["CENTER_MANIFEST_SHA256"],
+              "all_code_and_basis_bytes_checked": True, "syntax_compilation_passed": True,
+              "python_preflight_still_required": True, "opening_result_claimed": False
+          }, sort_keys=True, indent=2) + "\n")
+          PY
+      - name: Mandatory geometry, ordinary-terminal and journal regressions
+        id: preflight
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          run_dir="$GITHUB_WORKSPACE/_center_attack_runs/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/o$CENTER_O"
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=15s 180s \
+            python3 -B -u "$GITHUB_WORKSPACE/$CENTER_PACKAGE/preflight.py" \
+              --manifest-sha256 "$CENTER_MANIFEST_SHA256" --report "$run_dir/preflight.json"
+      - name: Bounded positive-only search beyond the existing eleven-X horizon
+        id: search
+        timeout-minutes: 20
+        shell: bash
+        run: |
+          run_dir="$GITHUB_WORKSPACE/_center_attack_runs/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/o$CENTER_O"
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=20s 1080s \
+            python3 -B -u "$GITHUB_WORKSPACE/$CENTER_PACKAGE/driver.py" run \
+              --manifest-sha256 "$CENTER_MANIFEST_SHA256" --output "$run_dir" \
+              --preflight "$run_dir/preflight.json" --o "$CENTER_O" \
+              --seconds 900 --attempt-seconds 20 --nodes 50000 --seed 62001
+      - name: Independent fresh-process DAG replay if any proof snapshot exists
+        if: ${{ always() && steps.code.outcome == 'success' && steps.preflight.outcome == 'success' }}
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          run_dir="$GITHUB_WORKSPACE/_center_attack_runs/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/o$CENTER_O"
+          if test -f "$run_dir/proof.json"; then
+            env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=15s 120s \
+              python3 -B -u "$GITHUB_WORKSPACE/$CENTER_PACKAGE/verify.py" \
+                --proof "$run_dir/proof.json" --report "$run_dir/fresh_process_verified.json"
+          else
+            printf '%s\n' 'No proof snapshot survived; no positive or negative opening result is inferred.'
+          fi
+      - name: Independent locked raw recovery export after any stopped search
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B - <<'PY'
+          import base64
+          import fcntl
+          import gzip
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          folder = root / "_center_attack_runs" / (os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]) / ("o" + os.environ["CENTER_O"])
+          assert folder.resolve().is_relative_to(root / "_center_attack_runs")
+          def meta(raw):
+              return {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+          with (folder / "writer.lock").open("a+b") as lock:
+              fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+              files = {}
+              for path in sorted(folder.rglob("*")):
+                  if path.is_file() and path.name not in {"writer.lock", "last_export.json"}:
+                      assert not path.is_symlink()
+                      files[str(path.relative_to(folder))] = path.read_bytes()
+              current = {name: meta(raw) for name, raw in files.items()}
+              previous = folder / "last_export.json"
+              if previous.is_file() and json.loads(previous.read_bytes())["files"] == current:
+                  print("CENTER_ATTACK_RAW_FALLBACK exact final export already logged", flush=True)
+              else:
+                  label = "o" + os.environ["CENTER_O"] + "_independent_backup"
+                  payload = {"format": "CENTER-X-PILOT-RECOVERY-BUNDLE-V1", "label": label,
+                      "metadata": {"manifest_sha256": os.environ["CENTER_MANIFEST_SHA256"],
+                                   "raw_recovery_only": True, "opening_result_claimed": False},
+                      "files": {name: {**meta(raw), "encoding": "base64",
+                                       "content": base64.b64encode(raw).decode()}
+                                for name, raw in files.items()}}
+                  raw = (json.dumps(payload, sort_keys=True, separators=(",", ":")) + "\n").encode()
+                  zipped = gzip.compress(raw, compresslevel=9, mtime=0)
+                  content = base64.b64encode(zipped).decode()
+                  print("CENTER_ATTACK_BUNDLE_BEGIN " + json.dumps(
+                      {"label": label, "json": meta(raw), "gzip": meta(zipped),
+                       "base64_bytes": len(content), "chunks": (len(content) + 5999)//6000,
+                       "source_proof_claimed": False}, sort_keys=True), flush=True)
+                  for number, start in enumerate(range(0, len(content), 6000)):
+                      print("CENTER_ATTACK_BUNDLE_CHUNK " + label + " " + str(number) + " " + content[start:start+6000], flush=True)
+                  print("CENTER_ATTACK_BUNDLE_END " + label + " " + meta(raw)["sha256"], flush=True)
+          PY
+      - name: Preserve every raw proof, journal, plan and preflight artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: center-x-pilot-o${{ matrix.o }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: _center_attack_runs/${{ github.run_id }}-${{ github.run_attempt }}/o${{ matrix.o }}/
+          if-no-files-found: warn
+          retention-days: 30
+          compression-level: 0

@@ -1,0 +1,190 @@
+{
+  "format": "CENTER-X-POSITIVE-PILOT-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "scope": "Static mathematical, authority, persistence and launch review of the isolated positive-only ordinary X62 pilot. No Python/native search, source replay or Lean execution.",
+  "reviewed": {
+    "core_bundle": {
+      "git_blob": "f50e423dae52e5505ef9d85bf3249b1dff0326bb",
+      "bytes": 164066,
+      "sha256": "c5c01026d7060f773c8b2bb997011f56c79ad11ecf73164548d4497064860835"
+    },
+    "proposal": {
+      "git_blob": "4c290615ffb8470466aadcb840a506120218a548",
+      "bytes": 4413,
+      "sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d"
+    },
+    "workflow": {
+      "git_blob": "0e4417a5667948b385a76ba94100f6efb94097f2",
+      "bytes": 9789,
+      "sha256": "59387d4956efe1d6862ec915bcd91047af9944e00235454321a5c1e6e0c6a9eb"
+    },
+    "readme": {
+      "git_blob": "986f3f58ab5099eb5277fa4e710ce89cb53aca5c",
+      "bytes": 7133,
+      "sha256": "08e0f36ed22c113cb615f529b0a8c1d810e41e32a6c83a247925610663428ff3"
+    }
+  },
+  "exact_code_and_data_pins": {
+    "authority.py": {
+      "bytes": 1846,
+      "sha256": "e7f12fcb4f94a7bb43239ce9cf93484830bfdfac848cca7be08d2447d2080fa7"
+    },
+    "search.py": {
+      "bytes": 11164,
+      "sha256": "3062b6de8678d1365f102d5f9335db28af74d48ec3531cbea7a75d6e2bb603c7"
+    },
+    "verify.py": {
+      "bytes": 9183,
+      "sha256": "65378bbfc16518141e3265cb2047cd519a34d86361df5bcb70a52eea1763f386"
+    },
+    "preflight.py": {
+      "bytes": 6096,
+      "sha256": "886683d2bb2994c7786d5ccae5a276600d9462c8c83ccb443d270c5ad794c5f8"
+    },
+    "driver.py": {
+      "bytes": 12614,
+      "sha256": "a960aef9e171fbea629164201940cf841ea65224cd6904b60572ae8ac4a0f85e"
+    },
+    "geometry.json": {
+      "bytes": 115402,
+      "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+    }
+  },
+  "immutable_basis_pins": {
+    "ordinary-5x5x5/FiveCube/Board.lean": {
+      "bytes": 5812,
+      "sha256": "480929caf2492ffe73628a6e407646e7291c40e7202d4b73a24ce16202a9e9f3",
+      "git_blob": "b258b7e0455b2a403daad83cd1e2a17ff2d6d482"
+    },
+    "ordinary-5x5x5/FiveCube/Openings.lean": {
+      "bytes": 5731,
+      "sha256": "786a829f2c74b8f342c80591862eec2b17f6a1f21382820d3f9e264ed5c3468e",
+      "git_blob": "6ac9065de1f2a653d65e683ac0e25471409ebe87"
+    },
+    "ordinary-5x5x5/FiveCube/Census.lean": {
+      "bytes": 2394,
+      "sha256": "c09ad645317b86ea136a18a662202324fefc9fe66acb19e3e52b08117f1a3a04",
+      "git_blob": "3ebb3e946fb6cda4345380631934413ae4bc6813"
+    },
+    "ordinary-5x5x5/FiveCube/Greedy.lean": {
+      "bytes": 8547,
+      "sha256": "c42bc98c1959249e8cd13f296adbef8816ec93971bc0f5cbb6c963ec41eab25a",
+      "git_blob": "eaaf10fb75ebc957a81c67fdb668d89c2ed9f2e2"
+    },
+    "TicTacToe/Common/Ordinary.lean": {
+      "bytes": 3038,
+      "sha256": "8827d036623b19dcebdf696faff98bae0f1dc63c71db5c89d34121139e355836",
+      "git_blob": "78164419ab50f7cc5fc371b05d9553a151a96f08"
+    },
+    "TicTacToe/Common/OrdinaryMoves.lean": {
+      "bytes": 7880,
+      "sha256": "0b525bb797d25d52fdf865dc35b6a25da56cf7fad1a5316847700b0946ba6160",
+      "git_blob": "9bec08358a62d87e763f3f0dca8f3d04ec3e75cc"
+    },
+    "TicTacToe/Common/OrdinaryAcross.lean": {
+      "bytes": 8100,
+      "sha256": "638cbab9c2dfa1c7861d6266f1bacdc99c52f1f92a604c37c3e9f2f384dc64d0",
+      "git_blob": "555a2651bc74da878ae07b0faf74074761174b44"
+    },
+    "TicTacToe/Common/OrdinaryNode.lean": {
+      "bytes": 9143,
+      "sha256": "c4d52ffba6cf1d59b7503f1ea096cc2bd47a21d9b3066259ec2cb185683b65a8",
+      "git_blob": "098206c782f06792f23173a2eecf3bbf1b0f6227"
+    },
+    "ordinary-5x5x5/ELEVEN.md": {
+      "bytes": 12032,
+      "sha256": "37519fe444752dda640b23f228893883514df3881f95915dc1780d38ad26df7b",
+      "git_blob": "1f7990d1fd0b0c167cc9aa29fd4d8083ffb70dd6"
+    },
+    "ordinary-5x5x5/CORE-STRUCTURE.md": {
+      "bytes": 3761,
+      "sha256": "403ca05de299c29f8c6849441c6745914be0d90c94d8df99146b82d1aff165b7",
+      "git_blob": "7ad7854f1614753b8b411f61b1cee5ccbde83b4b"
+    },
+    "ordinary-5x5x5/CORE-THREAT.md": {
+      "bytes": 5332,
+      "sha256": "32cadc2afa4a15adc89fd4e1468af4df87c5b98f55eaca1448210e29c881f561",
+      "git_blob": "67634a2ed4590745132d2171f552320c4f2a1153"
+    },
+    "ordinary-5x5x5/POTENTIAL.md": {
+      "bytes": 2883,
+      "sha256": "80d8bfa3e1e8b48f402bba8d1886d13940c3474a46fcb39479083cdc1a5f17b6",
+      "git_blob": "ff48e12ff0f5e1f4f45ad58ee85e3d0267686149"
+    }
+  },
+  "independent_js_checks": {
+    "independent_js_only": true,
+    "python_not_executed": true,
+    "lines": 109,
+    "motions": 192,
+    "orbits": [
+      {
+        "o": 0,
+        "orbit": 16,
+        "stabilizer": 12,
+        "x2": 22
+      },
+      {
+        "o": 1,
+        "orbit": 48,
+        "stabilizer": 4,
+        "x2": 46
+      },
+      {
+        "o": 2,
+        "orbit": 24,
+        "stabilizer": 8,
+        "x2": 31
+      },
+      {
+        "o": 7,
+        "orbit": 24,
+        "stabilizer": 8,
+        "x2": 26
+      },
+      {
+        "o": 12,
+        "orbit": 12,
+        "stabilizer": 16,
+        "x2": 22
+      }
+    ],
+    "x2_reps": 147,
+    "template_count": 72,
+    "greedy_trace_legal": true,
+    "greedy_policy_only_fork_after_x26": true,
+    "core_counterexample_actual_owin7": true,
+    "force_branch_fixture_legal_o_replies": 108,
+    "force_depth": 3,
+    "fork_depth": 2,
+    "missing_witness_fields": false,
+    "corrected_witness_delta": {
+      "witness_only_geometry": true,
+      "o_witnesses": 124,
+      "x2_witnesses": 615,
+      "python_unchanged": true
+    },
+    "all_twelve_immutable_basis_bytes_fetched_and_matched": true
+  },
+  "resolved_finding": {
+    "original_bundle": "22317b8cfac8cb06ada1ca497dafb7c5589d03f8",
+    "issue": "The original geometry lacked orbit_witnesses and X2 witnesses required by geometry_check, so mandatory preflight would raise KeyError.",
+    "resolution": "Only geometry witness fields were added; every one of the 124 O1 and 615 X2 cell maps was independently checked. The five Python files are byte-identical. Proposal and workflow now bind the corrected geometry."
+  },
+  "checked_boundaries": [
+    "Checker independently regenerates 109 ordinary winning lines and authenticates canonical node hashes. Every node has equal disjoint physical X/O sets, a legal X move, no previously completed game and an exact permitted shape.",
+    "Immediate X wins terminate before any O move. Forks require two distinct legal X finishers and no immediate O win. Forced-block compression checks the X finisher, excludes every immediate O win and retains the exact blocked child; every other reply loses on the next X move.",
+    "General branch nodes exhaust every legal O reply, check exact child occupied sets, reject missing/cyclic/wrong-board children and derive the remaining-X depth. A full board without X win cannot be a positive leaf.",
+    "All 192 concrete permutations preserve the independently generated full line set and fix 62. Five first-O orbits exactly exhaust 124 replies. Stabilizer orbits exhaust all 123 second-X choices for each representative, totaling 147 representatives.",
+    "Selective X beams, heuristic templates, depth/node/time/journal limits and cached misses can only prevent discovery. They never establish losses, refutations or missing-child success. Root proof status is positive only when the exact X62/O-representative root is checked.",
+    "Every admitted or replayed positive record receives an independent physical-board DAG check before durable acceptance. Children are present first; fsync precedes the proved-state update. Torn suffixes are preserved separately and truncated only after all complete records pass.",
+    "Snapshots freshly traverse all retained nodes; late-board lemmas remain exact-board statements and do not imply an opening result. A five-orbit aggregate requires five independently positive roots and exact line-preserving transport, and explicitly remains an external Python result rather than Lean replay.",
+    "Proposal hashes bind all six local files and twelve immutable primary inputs. Workflow checks bytes and Python syntax before import, requires independent preflight and fresh-process final checking, and pins its Actions with contents:read and no ref writes.",
+    "The driver owns one exclusive output lock and runs search in-process. Signal/deadline stops preserve UNKNOWN and execute stopped snapshots; final and independent fallback exports preserve journals, policies, plans and interrupted suffixes. Raw fallback carries no proof claim."
+  ],
+  "limitations": [
+    "Python preflight and all bounded Actions jobs are still required; this review did not execute them.",
+    "No opening win, loss, complete defensive source or Lean theorem is certified by this review.",
+    "Hard process/job termination can interrupt an individual export; complete envelope hashes and unconditional artifact recovery remain necessary before restoring bytes."
+  ]
+}

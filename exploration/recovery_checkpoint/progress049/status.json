@@ -1,0 +1,46 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-CHECKPOINT-V1",
+  "checkpoint": 49,
+  "parent": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "public_pr_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "ordinary_5x5x5_solved": false,
+  "complete_first_move_class": false,
+  "new_concrete_lean_instance": false,
+  "public_scope_changed": false,
+  "canonical": {
+    "run_id": 48957228457,
+    "status": "completed",
+    "conclusion": "success",
+    "prior_fresh_receipts_revalidated": 31,
+    "new_fresh_gates": 8,
+    "total": 39,
+    "artifact_id": 16610581743,
+    "full_bundle_recovered_by_root": false,
+    "relay_to_recover_exact_bytes": true,
+    "release_guard_pending": true,
+    "publication_pending": true
+  },
+  "center_attack": {
+    "first_X": 62,
+    "first_O_representatives": [
+      0,
+      1,
+      2,
+      7,
+      12
+    ],
+    "all_124_O_witnesses_checked": true,
+    "all_615_X2_witnesses_checked": true,
+    "independent_static_review": "PASS",
+    "mandatory_runtime_preflight_pending": true,
+    "maximum_search_seconds_each": 900,
+    "positive_only": true,
+    "opening_result": null
+  },
+  "candidate_runs": {
+    "quiet33": 48959622353,
+    "main60": 48959622395,
+    "main24": 48959622381
+  },
+  "truth_boundary": "Canonical Actions success authorizes recovery and final release validation, not an empty-board claim. The center-X pilot treats every resource limit or selective-search miss as UNKNOWN. PR #3 remains open."
+}

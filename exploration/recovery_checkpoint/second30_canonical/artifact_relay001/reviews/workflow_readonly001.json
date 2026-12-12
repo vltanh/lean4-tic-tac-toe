@@ -1,0 +1,36 @@
+{
+  "format": "SECOND30-ARTIFACT-RELAY-WORKFLOW-READONLY-REVIEW-V1",
+  "reviewer": "winning_attack",
+  "verdict": "PASS",
+  "scope": "Static workflow, CLI, permissions, redirect handling and export-size review; no artifact download, source import, proof replay or publication.",
+  "inputs": {
+    "relay.py": {
+      "git_blob": "8296fe247ef9f733a3c921ef554781e93cb273ae",
+      "bytes": 20023,
+      "sha256": "de5ab9d1c70967f96d20688b56ba904491519b67e98d1251d1eb985136286d07"
+    },
+    ".github/workflows/second30_artifact_relay.yml": {
+      "git_blob": "1cab994fb5f8ffa7968b21967e5cbae44e55616a",
+      "bytes": 4601,
+      "sha256": "fabf5e9e40fd50c77e4e876cf29a91ee062bbdb3a8d04dd091297bb4b32753c2"
+    }
+  },
+  "checks": [
+    "Both jobs authenticate the exact relay SHA before executing it. The inspect job's exact manifest hash and bounded dynamic matrix pass through needs:inspect; every part reauthenticates the same artifact and recomputes that manifest before emitting bytes.",
+    "CLI modes and arguments match the workflow exactly. Inspection takes no part arguments; each part requires the inspected manifest SHA and an in-range integer index. Output directories must be fresh.",
+    "Only contents:read and actions:read are granted. Checkout credentials are not retained; checkout/setup/upload Actions are pinned. Triggers cover only the workflow and relay script, not resulting artifacts.",
+    "The source run, attempt, head, repository, artifact ID/name/digest/length and download URL are exact constants. Downloads are bounded to the pinned ZIP length and independently SHA256 checked before parsing.",
+    "The GitHub token is attached as an unredirected Authorization header only to the constant API origin. Redirects require HTTPS without user information or unusual ports and strip Authorization defensively. Error output contains only exception type, avoiding signed URL or header leakage.",
+    "The ZIP is inspected without extracting executable files. Only the exact three expected members are accepted, with duplicate/encrypted/directory entries rejected. Gzip/JSON reads are bounded, canonical files and metadata are checked as bytes, and no recovered source code is imported or executed.",
+    "The relay distinguishes 31 earlier fresh canonical receipts plus eight new receipts from an all-39 replay in this run. Publication/ref mutation and new source-gate replay are explicitly false.",
+    "Part count is at least16 and at most128. Every compressed slice is at most524288 bytes, with offset, length and SHA256; its base64 is at most699052 bytes before small JSON/chunk metadata. The shared matrix is below GitHub's256-job limit and at most four part jobs run concurrently.",
+    "Each job is capped at20 minutes, with a15-minute relay step. Artifact uploads remain unconditional and preserve only the exact manifest/part or inspection data.",
+    "The192MiB raw text guard bounds relay parsing. Whether the result also fits the older96MiB publication guard is recorded explicitly; the relay does not waive that later publication requirement."
+  ],
+  "limits": [
+    "The separate authority review covers the completed canonical receipt-chain premise. This review did not download or replay that chain.",
+    "A complete part set must be reassembled by its authenticated offsets and checked against the full compressed/raw digests before installation.",
+    "Transporting exact completed bytes is not itself a new mathematical gate."
+  ],
+  "findings": []
+}

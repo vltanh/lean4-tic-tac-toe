@@ -1,0 +1,123 @@
+{
+  "format": "CENTER-X-POSITIVE-PILOT-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "source_basis_ref": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "install_directory": "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/authority.py": {
+      "git_blob": "e5cba87943071ba1049db324f02e8beb55069412",
+      "bytes": 1846,
+      "sha256": "e7f12fcb4f94a7bb43239ce9cf93484830bfdfac848cca7be08d2447d2080fa7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/search.py": {
+      "git_blob": "b5ae40916108ae9ad69377179eb29573977b0aa5",
+      "bytes": 11164,
+      "sha256": "3062b6de8678d1365f102d5f9335db28af74d48ec3531cbea7a75d6e2bb603c7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/verify.py": {
+      "git_blob": "6f6a70e394b21caa9131828b2c5da1e6334fbe8f",
+      "bytes": 9183,
+      "sha256": "65378bbfc16518141e3265cb2047cd519a34d86361df5bcb70a52eea1763f386"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/preflight.py": {
+      "git_blob": "9c5b7559c361b64b6eead2469776e8c2915b29fe",
+      "bytes": 6096,
+      "sha256": "886683d2bb2994c7786d5ccae5a276600d9462c8c83ccb443d270c5ad794c5f8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/driver.py": {
+      "git_blob": "ec41897cb37fa9da3d338b07dcbb29f9a528801f",
+      "bytes": 12614,
+      "sha256": "a960aef9e171fbea629164201940cf841ea65224cd6904b60572ae8ac4a0f85e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/geometry.json": {
+      "git_blob": "178d5ce8cd9cc3a10e823c40052fe7571d625c41",
+      "bytes": 115402,
+      "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/proposal_manifest.json": {
+      "git_blob": "4c290615ffb8470466aadcb840a506120218a548",
+      "bytes": 4413,
+      "sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d"
+    },
+    ".github/workflows/center_x_attack_pilot.yml": {
+      "git_blob": "0e4417a5667948b385a76ba94100f6efb94097f2",
+      "bytes": 9789,
+      "sha256": "59387d4956efe1d6862ec915bcd91047af9944e00235454321a5c1e6e0c6a9eb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/README.md": {
+      "git_blob": "986f3f58ab5099eb5277fa4e710ce89cb53aca5c",
+      "bytes": 7133,
+      "sha256": "08e0f36ed22c113cb615f529b0a8c1d810e41e32a6c83a247925610663428ff3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/repository_assessment.json": {
+      "git_blob": "2b14aa2d9df622ce2da02857576417035f3afe09",
+      "bytes": 6937,
+      "sha256": "da4942a03fc12fb1a7d63e5b123b376c757dc01d3cf1f301d14ca33ae62e6993"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/reviews/adversarial_readonly.json": {
+      "git_blob": "39842a4a8e49b6df469e16c7cb6d78117b30ef70",
+      "bytes": 8998,
+      "sha256": "cad4c3ccf8cbfdfaac4ad504aa1477f47a076eada22b2c6a6a7f2fde5d0e597e"
+    }
+  },
+  "core_bundle": {
+    "git_blob": "f50e423dae52e5505ef9d85bf3249b1dff0326bb",
+    "bytes": 164066,
+    "sha256": "c5c01026d7060f773c8b2bb997011f56c79ad11ecf73164548d4497064860835"
+  },
+  "proposal_manifest": {
+    "git_blob": "4c290615ffb8470466aadcb840a506120218a548",
+    "bytes": 4413,
+    "sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d"
+  },
+  "workflow_path": ".github/workflows/center_x_attack_pilot.yml",
+  "authority": {
+    "mutates_only_new_pilot_files": true,
+    "git_ref_changes": false,
+    "publication_changes": false,
+    "existing_source_or_receipt_changes": false
+  },
+  "execution": {
+    "python_preflight_executed": false,
+    "python_root_search_executed": false,
+    "pure_v8_geometry_and_tactical_regressions_passed": true,
+    "complete_center_opening_claimed": false
+  },
+  "planned_jobs": {
+    "first_o_representatives": [
+      0,
+      1,
+      2,
+      7,
+      12
+    ],
+    "max_search_seconds_each": 900,
+    "mandatory_preflight": true,
+    "unknown_on_any_search_limit": true
+  },
+  "install_instructions": [
+    "Fetch each unreferenced UTF-8 blob, verify bytes/SHA256, and install only at its exact files-map path.",
+    "Do not add namespace ancestor initializers or modify any completed source inputs.",
+    "The workflow authenticates the exact proposal hash before running Python and retains read-only repository permissions.",
+    "After any job, parse complete gzip/base64 envelopes or artifacts, verify all hashes and independently replay proof.json; raw recovery files alone carry no proof claim.",
+    "Only five individually proved representative roots plus a successful fresh aggregate replay can establish an external-checker center-opening result. This delivery contains no such result.",
+    "The delivery manifest itself may be stored as delivery.json in the package; its own hash is supplied separately and intentionally excluded from its files map."
+  ],
+  "review_status": "PASS independent static mathematical, authority, persistence and launch review; Python/native preflight and search remain unexecuted.",
+  "review": {
+    "git_blob": "39842a4a8e49b6df469e16c7cb6d78117b30ef70",
+    "bytes": 8998,
+    "sha256": "cad4c3ccf8cbfdfaac4ad504aa1477f47a076eada22b2c6a6a7f2fde5d0e597e"
+  },
+  "final_crosschecks": {
+    "final_six_file_crosschecks": true,
+    "manifest_sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d",
+    "o_witnesses": 124,
+    "x2_witnesses": 615,
+    "python_not_executed": true
+  },
+  "superseded_core_bundle": "22317b8cfac8cb06ada1ca497dafb7c5589d03f8",
+  "resolved_review_finding": "The earlier geometry omitted explicit witness fields required by preflight. Only witness data and dependent hashes changed; the five Python files stayed byte-identical.",
+  "file_count": 11,
+  "total_bytes": 193575
+}

@@ -1,0 +1,62 @@
+{
+  "format": "SECOND30-ARTIFACT-RELAY-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "scope": "Static authority, ZIP/member selection, metadata and exact-byte relay review. No archive download, source replay, receipt adoption, publication or Git ref mutation.",
+  "reviewed": {
+    "driver": {
+      "git_blob": "8296fe247ef9f733a3c921ef554781e93cb273ae",
+      "bytes": 20023,
+      "sha256": "de5ab9d1c70967f96d20688b56ba904491519b67e98d1251d1eb985136286d07"
+    },
+    "workflow": {
+      "git_blob": "1cab994fb5f8ffa7968b21967e5cbae44e55616a",
+      "bytes": 4601,
+      "sha256": "fabf5e9e40fd50c77e4e876cf29a91ee062bbdb3a8d04dd091297bb4b32753c2"
+    }
+  },
+  "independently_read_api_metadata": {
+    "run": {
+      "id": 48957228457,
+      "head_sha": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8",
+      "run_attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "repository": "vltanh/lean4-tic-tac-toe"
+    },
+    "artifact": {
+      "id": 16610581743,
+      "name": "second30-canonical-continue-48957228457-1",
+      "size_in_bytes": 123055997,
+      "digest": "sha256:f7de0bc4ec5200955a502f18b21f23414e6c9bcbd1e49d9fed237b44570f8655",
+      "expired": false,
+      "workflow_run": {
+        "id": 48957228457,
+        "repository_id": 1489375267,
+        "head_repository_id": 1489375267,
+        "head_branch": "research/five-cube-recovery-checkpoint",
+        "head_sha": "b0e2c64be5a6921c3cdcffbdfc80ebdbce0a9fe8"
+      }
+    }
+  },
+  "gate_contract_comparison": {
+    "exact39_ids_receipt_paths_complete_fields": true,
+    "documented_early33_module_only": true,
+    "compared_to_reviewed_continuation004_gates_blob": "daed7b48446fb99f3df5fe5aa72c22a09a3e5fd6"
+  },
+  "checked_boundaries": [
+    "Each inspect/part job authenticates exact successful run/head/attempt and artifact ID/name/size/digest before downloading, then checks the complete pinned ZIP length/SHA256.",
+    "Only summary.json and text_bundle.json.gz are decompressed from the authenticated ZIP; the large tar archive is not extracted. Duplicate/path-traversal/encrypted ZIP members are rejected, and gzip raw bytes have an explicit cap.",
+    "All decoded publication members are unique safe paths below the new canonical prefix and match their own metadata plus summary pins. The 212-file set equals the release's 211 proof files plus release.json; all release pins are checked.",
+    "Complete39 metadata requires no failed/omitted files, exact public/research bases, 31 revalidated prior fresh receipts from the named earlier run and eight scheduled/passed current gates. No claim that all39 ran in one job is accepted.",
+    "Every exact receipt has its required complete field, no unresolved list and nonempty proof_inputs; canonical receipt pins and unchanged semantic-comparison metadata match the reviewed gate map.",
+    "The relay does not replace the publication validator or replay proof inputs. Existing archives remain explicit premises, and the relay flags itself as byte authentication rather than a new proof gate.",
+    "The inspection emits a deterministic manifest of the full compressed/raw/release hashes and consecutive disjoint byte ranges. Each part re-downloads/revalidates the same ZIP and requires exactly the inspection-manifest SHA256 before emitting its own range.",
+    "At least16 parts are used, dynamically increased to keep each compressed range at most512KiB. Base64 chunks are labelled by part/index/hash; complete concatenation still requires all ranges and the full compressed/raw hashes.",
+    "API token is an unredirected header and stripped on HTTPS redirects; failures emit only exception type. No signed URL or authorization value is logged.",
+    "Workflow pins Actions, uses only contents:read/actions:read, authenticates driver before execution, has exact code-only triggers and unconditionally preserves partial metadata/parts as artifacts."
+  ],
+  "limitations": [
+    "This review independently checked live run/artifact metadata, not the 123MB ZIP contents. Runtime must still pass all pinned archive/member/manifest assertions.",
+    "Final publication remains gated by the previously reviewed release/pin validator and root's exact reconstruction; successful relay alone is not publication approval."
+  ]
+}
