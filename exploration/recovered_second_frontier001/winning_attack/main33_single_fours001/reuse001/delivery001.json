@@ -1,0 +1,136 @@
+{
+  "format": "MAIN33-FOUR88-REUSE-DELIVERY-V1",
+  "status": "READONLY-REVIEWED-READY-FOR-FRESH-REPLAY",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "4792208b0355b8487b38dbe05830397c007a681e",
+  "install_prefix": "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001",
+  "workflow": ".github/workflows/main33_four88_reuse001.yml",
+  "files": {
+    ".github/workflows/main33_four88_reuse001.yml": {
+      "git_blob": "cd83da67cbfe93774d6481b9d4fb150f9256fff8",
+      "bytes": 7377,
+      "sha256": "bc98ded02dae5284a3d5323d98612182fec7999bdc24b0bb526892006ed76ed1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/README.md": {
+      "git_blob": "d1dc320401a8dd5e0054e5196dd9ab2fe769e3f1",
+      "bytes": 4557,
+      "sha256": "b8313b2297b647103f959b682b985acc70fe4db88194a8e613fd905c66f269dc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/authority.json": {
+      "git_blob": "6351812f75ec64e53728dc88cdad783dd8c87baa",
+      "bytes": 11317,
+      "sha256": "594f04cd7b32730e3809633400a5a0ddfe642ac1759beef080072a0ebd066fbb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/boundary.py": {
+      "git_blob": "d7e6f954875f458b69b69ca93aaf8c380d85758d",
+      "bytes": 4828,
+      "sha256": "def31bf81152d3953d62cbf2aa1dad573764905d663bc9e009d2242c2483f86e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/cold.py": {
+      "git_blob": "7716a1f958de7b105e7750d3566f89296e4179eb",
+      "bytes": 9041,
+      "sha256": "cd2bc792c066a437dfe581dea24cd7e056f67af527ef9f33ef82dc4f9ea10e60"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/dependencies.json": {
+      "git_blob": "47926036c2f09363860c2735041243e266ce6fcf",
+      "bytes": 2863,
+      "sha256": "b4bd00b82d2ee42c4a2209d34bdfc065d5a4d3b53ac3b0b6636d7446a7b63391"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/driver.py": {
+      "git_blob": "4e2cd3590a6301996139bcf147ca48436fcb3193",
+      "bytes": 8717,
+      "sha256": "9cc9ee60da3e065aaac434dda711d7e28cf5dd9d90afaf4666298681cef41770"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/geometry.py": {
+      "git_blob": "e8973b4494ad0ef45e7f18c25fb6f2e639b6ec15",
+      "bytes": 8478,
+      "sha256": "6dadfd900db0d39f693354e8c2703745ea893409418a26baafa51359f1011ec3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/prepare.py": {
+      "git_blob": "852a249e9a48cc61a8ecab531a0d0482c7eda997",
+      "bytes": 7471,
+      "sha256": "02a0dcfee4c991d11c302688e0de848be50ff22b95d2c1082a1fc3bfd8921e7c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/reconstruct.py": {
+      "git_blob": "89b57dcc14103db65be66442a587eea37a96102f",
+      "bytes": 8543,
+      "sha256": "408e59c1801291798614e655f78fcdc5bd6e0102e2c4e1d046ab4f8004d8217c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/reviews/components_launch_readonly001.json": {
+      "git_blob": "4571c48759e161bc2ebec82439c3e09ba8a9c00f",
+      "bytes": 5367,
+      "sha256": "98ec5f206598c3b40d39d23ebf7a40a6dea723b8e3e7ee078375eade57991c92"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/reviews/core_adversarial_readonly001.json": {
+      "git_blob": "2f3427fe0b8e3e8dd686449a5f2c571a768723cb",
+      "bytes": 6233,
+      "sha256": "67ea8f66a731b6c5d0bf555ee9812806bac6a137df55e8177fbabb5e48a0462a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/snapshot_stream001.py": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    }
+  },
+  "expected": {
+    "cold_roots": 88,
+    "actual_H8_bindings": 9768,
+    "successful_original_records": 26020,
+    "fresh_retained_originals": 26008,
+    "fresh_candidate_coverage": 7027207,
+    "fresh_four_zeros": 3342,
+    "current_zero_intersection_not_yet_known": true
+  },
+  "instructions": [
+    "Install exactly the files mapping below; preserve all existing proof bytes and absent namespace ancestor initializers.",
+    "The seven assessment files and assessment delivery are already durable at31425ab12a7e7406567e1dd41b190adda24f8d02. The new authority authenticates the three data files used here along with all other35 inputs.",
+    "Parent alone installs or launches .github/workflows/main33_four88_reuse001.yml. No ref operation was performed by this agent.",
+    "Fresh original-only reconstruction must pass before the independent cold88 replay. No candidate selector or old source receipt is adopted.",
+    "Recover MAIN33_FOUR88_BEGIN/CHUNK/END logs after completion; authenticate gzip/raw/member hashes and all21 cold proof inputs. Candidate array/table bytes are artifact-only with exact metadata.",
+    "A passing receipt certifies only the88 exact H7 roots with9,768 pure H8 leaves. Current-zero membership remains a separate freshly reconstructed diagnostic; no whole-main33 or opening claim follows."
+  ],
+  "file_count": 13,
+  "total_bytes": 87710,
+  "native_or_source_replay_performed": false,
+  "ready_for_parent_install_and_launch": true,
+  "related_assessment_reviews": {
+    "exploration/recovered_second_frontier001/adversarial/reviews/main33_single_fours_readonly001.json": {
+      "git_blob": "2d033472a4be6ee999345b98c9b7f6ef1dc2791d",
+      "bytes": 6924,
+      "sha256": "db487f209da70f319cd23d640f0cc7407d5d78620da992d313112650cc6fe720"
+    },
+    "exploration/recovered_second_frontier001/adversarial/reviews/main33_single_fours_geometry_check001.js": {
+      "git_blob": "2cb4955597e876624effd9b481f8e313cdf6865e",
+      "bytes": 5275,
+      "sha256": "4c7a4db4916a25c012280d8945fc06a4cb57d41a5ee3b5c848ece42c68f466a8"
+    }
+  },
+  "peers": {
+    "core": {
+      "git_blob": "2f3427fe0b8e3e8dd686449a5f2c571a768723cb",
+      "bytes": 6233,
+      "sha256": "67ea8f66a731b6c5d0bf555ee9812806bac6a137df55e8177fbabb5e48a0462a"
+    },
+    "authority_cli_export": {
+      "git_blob": "4571c48759e161bc2ebec82439c3e09ba8a9c00f",
+      "bytes": 5367,
+      "sha256": "98ec5f206598c3b40d39d23ebf7a40a6dea723b8e3e7ee078375eade57991c92"
+    }
+  },
+  "expected_outputs": [
+    "geometry.json",
+    "source.json",
+    "prepared.json",
+    "reconstruction.json",
+    "all_zero_fours.json",
+    "intersection.json",
+    "verified.json",
+    "verification_performance.json"
+  ],
+  "artifact_only_candidate_outputs": [
+    "fresh.coverage",
+    "classification.bin",
+    "retained_originals.json"
+  ]
+}

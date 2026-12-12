@@ -1,0 +1,123 @@
+{
+  "format": "MAIN33-FOUR88-REUSE-CORE-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/geometry.py": {
+      "git_blob": "e8973b4494ad0ef45e7f18c25fb6f2e639b6ec15",
+      "bytes": 8478,
+      "sha256": "6dadfd900db0d39f693354e8c2703745ea893409418a26baafa51359f1011ec3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/boundary.py": {
+      "git_blob": "d7e6f954875f458b69b69ca93aaf8c380d85758d",
+      "bytes": 4828,
+      "sha256": "def31bf81152d3953d62cbf2aa1dad573764905d663bc9e009d2242c2483f86e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/prepare.py": {
+      "git_blob": "852a249e9a48cc61a8ecab531a0d0482c7eda997",
+      "bytes": 7471,
+      "sha256": "02a0dcfee4c991d11c302688e0de848be50ff22b95d2c1082a1fc3bfd8921e7c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/reconstruct.py": {
+      "git_blob": "89b57dcc14103db65be66442a587eea37a96102f",
+      "bytes": 8543,
+      "sha256": "408e59c1801291798614e655f78fcdc5bd6e0102e2c4e1d046ab4f8004d8217c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/cold.py": {
+      "git_blob": "7716a1f958de7b105e7750d3566f89296e4179eb",
+      "bytes": 9041,
+      "sha256": "cd2bc792c066a437dfe581dea24cd7e056f67af527ef9f33ef82dc4f9ea10e60"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/dependencies.json": {
+      "git_blob": "47926036c2f09363860c2735041243e266ce6fcf",
+      "bytes": 2863,
+      "sha256": "b4bd00b82d2ee42c4a2209d34bdfc065d5a4d3b53ac3b0b6636d7446a7b63391"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main33_single_fours001/reuse001/authority.json": {
+      "git_blob": "6351812f75ec64e53728dc88cdad783dd8c87baa",
+      "bytes": 11317,
+      "sha256": "594f04cd7b32730e3809633400a5a0ddfe642ac1759beef080072a0ebd066fbb"
+    }
+  },
+  "unchanged_stream_helper": {
+    "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+    "bytes": 2918,
+    "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+  },
+  "prior_independent_geometry_and_data_audit": {
+    "blob": "2d033472a4be6ee999345b98c9b7f6ef1dc2791d",
+    "bytes": 6924,
+    "sha256": "db487f209da70f319cd23d640f0cc7407d5d78620da992d313112650cc6fe720"
+  },
+  "independent_checks": {
+    "own_code_pins_match": true,
+    "public17_pins_match": true,
+    "old_and_new_colex_checked": 88,
+    "root_geometry": {
+      "all_root_flags_and_forced_bindings_equal": true,
+      "counts": [
+        7154975,
+        11,
+        5223,
+        36
+      ],
+      "classification_sha256": "a0ff4d74b225df3c8d2b6a538a066f0fcaa39edddd6a8260eee002c51ed08da1",
+      "children": {
+        "parents": 5223,
+        "H8_bindings": 579753,
+        "distinct_actual_H8": 306249,
+        "quiet": 579609,
+        "single_four": 144,
+        "parents_with_forced_child": 72,
+        "other": 0,
+        "empty": 0
+      },
+      "forced_before_boards": 72,
+      "forced_final_groups": 36,
+      "quiet_H9_ordered": 15696,
+      "quiet_H9_distinct": 3924,
+      "same_mark_four_subsets": [
+        52,
+        52,
+        52
+      ],
+      "old_books": {
+        "30": 27,
+        "121": 32,
+        "123": 29
+      },
+      "terminal_occurrences": 9768,
+      "policies_preserved": true,
+      "actual_local_games_replayed": false,
+      "current_zero_membership_reconstructed": false
+    }
+  },
+  "findings": [
+    "Python geometry regenerates the109-line board, all5,223 nonwinning four roots,11 wins and36 quiet forks. Its colex rank/unrank and all88 legacy degree-three maps agree with independently checked actual boards; the full classification digest is bound.",
+    "Preparation authenticates the three original book files, strict fixed121 decoded bytes, exact proposed policy objects and old/current key inventory. It copies only four authenticated candidate-kernel members plus the unchanged stream helper; no old selector, lease or cursor is installed.",
+    "The successful pool is exactly the23,586 seed originals plus2,434 main_0 suffix originals. Every input record is structurally checked against its actual colex witness and fixed frame; duplicates fail. Candidate reconstruction starts empty and requires26,020 probes,26,008 retained originals and7,027,207 covered states.",
+    "Reconstruction compares all native/Python classification bytes, scans every four index, emits all3,342 zero tasks and the complete88-root zero/already-direct partition, and freshly checks one actual certificate of each retained quiet/four/fork class. Historical public_checked labels and un-replayed originals remain candidate hints.",
+    "The retained original archive is serialized after native coverage closes; selector output streams in bounded chunks. The public240MiB boundary, rebuild alarm, frozen helper and restoration checks remain active.",
+    "The independent cold checker imports no candidate preparation, native coverage or old source family. It exhausts all111 children of each exact root, checks every one of9,768 actual H8 pure certificates, and continues two policies to full-board DRAW without an OWIN shortcut.",
+    "Cold success is written only after normal/nested-exception restoration, loaded Python input closure and all21 proof pins are rechecked. Source completeness and opening completeness remain explicitly false."
+  ],
+  "runtime_expectations": {
+    "fresh_original_only_reconstruction_required": true,
+    "exact_old_pool_records": 26020,
+    "retained_originals": 26008,
+    "candidate_coverage": 7027207,
+    "current_four_zeros": 3342,
+    "subset_roots": 88,
+    "actual_terminal_occurrences": 9768,
+    "max_reply_remaining": 1
+  },
+  "limits": {
+    "native_or_Python_execution": false,
+    "large_seed_archive_download_or_replay": false,
+    "public_local_game_replay": false,
+    "current_zero_intersection_known": false,
+    "whole_main33_claim": false,
+    "outer_launch_review_delegated_to_components": true,
+    "ref_or_peer_file_changes": false
+  },
+  "blocking_findings": []
+}

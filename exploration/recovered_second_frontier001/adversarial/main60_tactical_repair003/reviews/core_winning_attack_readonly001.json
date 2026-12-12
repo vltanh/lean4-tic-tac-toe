@@ -1,0 +1,128 @@
+{
+  "format": "MAIN60-FINAL-FIVE-REPAIR-CORE-READONLY-REVIEW-V1",
+  "reviewer": "winning_attack",
+  "result": "PASS",
+  "inputs": {
+    "boundary": {
+      "git_blob": "2770ad85229291b287c21778e190311c517edc9a",
+      "bytes": 11915,
+      "sha256": "e706a72f2a36d67b4e4e6580a7e09df7e2e2dd9199006391f840c6e85204bc10"
+    },
+    "repair": {
+      "git_blob": "d909a4a8ad22ddcf903e345acd13d1b5dedc15f3",
+      "bytes": 19844,
+      "sha256": "b3f76c53c8c8ecb2aaa2a471e00cd4cf428a76e465ba89a7eba06a3e22089960"
+    },
+    "authority": {
+      "git_blob": "100d6e2bb7fffc79c7ebd88602faf66813d6a07c",
+      "bytes": 18887,
+      "sha256": "9f2df1c9ba9edc0b5b16b3cb99d7051f138618bbf74242d7f5a7fed064791123"
+    },
+    "delta": {
+      "git_blob": "dbec8fae2d773c6fb773811e3931a8fc7f023c98",
+      "bytes": 7549,
+      "sha256": "04b330a5ffe6d055d42884b5a55359c195b9d41fc9ba4858be6806619a4846b1"
+    },
+    "old_boundary": {
+      "git_blob": "1635548175ba1819d7e43964f02199a2171e6aad",
+      "bytes": 9199,
+      "sha256": "400947e82ac4d044bb0e0d24d155a46f15e0572e005110cac35bc49561965a0d"
+    },
+    "old_repair": {
+      "git_blob": "2435ddd197d16a27804f5b20c28b7dea38cdd8f8",
+      "bytes": 19507,
+      "sha256": "92a51c6479ce84a98d6649b93b753c56bc2dde02feeaec0da42807536e0f6f1f"
+    },
+    "old_authority": {
+      "git_blob": "7315c61149e59ef9e596e969046ff701d31f8e18",
+      "bytes": 14458,
+      "sha256": "b1ee3f3d9cb47f8098cb14993b46dda43e49adfa79d4529de332295a797abc80"
+    },
+    "seed_candidate": {
+      "git_blob": "1f1788f349d2a05ada30d62d504776eb2c477651",
+      "bytes": 67280,
+      "sha256": "4d8f703d1e2046c02d8d0eb8d5f68abf07ff10637b9a17ebb36c2ccd0d5fed81"
+    },
+    "seed_missing": {
+      "git_blob": "072bee04795b42c5672c1980f7a958a325c20a94",
+      "bytes": 895,
+      "sha256": "c07fd8e8ea78e9176d24a60334d1b19e1bf6c14e177a25303abe425641900f2e"
+    },
+    "seed_report": {
+      "git_blob": "a917dc4d39a316804890b8a38bf056c08a26653f",
+      "bytes": 9132,
+      "sha256": "aab5440fbb0239203d5a25c929e44440277598abe7001c0b5dd266932a31b295"
+    },
+    "seed_attempts": {
+      "git_blob": "c28c3f106557d80904f11310b0c6d2fb691e9daf",
+      "bytes": 158182,
+      "sha256": "67dd9fa910700f9c6bc0e33eb84888484c69c0100b12bbe6245a975f102c5ea8"
+    }
+  },
+  "mechanical_delta": {
+    "boundary": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "repair": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "independent_seed_and_history": {
+    "seed_known_bindings": 1105,
+    "seed_unknown_bindings": 5,
+    "distinct_actual_boards": 1105,
+    "complete_roots": 7,
+    "unknown_boards": 5,
+    "unknown_mixed_with_known": false,
+    "old_attempt_records": 199,
+    "old_attempt_hash_chain_valid": true,
+    "old_reply_exclusions": {
+      "0,1,5,11,15,45,95,120|4,20,31,33,60,62,91": [
+        27
+      ],
+      "0,1,5,15,16,45,95,120|4,20,31,33,60,62,91": [
+        27
+      ],
+      "0,1,5,15,27,45,95,120|4,20,31,33,60,62,91": [
+        29
+      ],
+      "0,1,51,76,78,104,120,124|4,26,31,33,60,62,91": [
+        100
+      ],
+      "0,1,51,78,101,104,120,124|4,26,31,33,60,62,91": [
+        100
+      ]
+    }
+  },
+  "observations": [
+    "All declared boundary and repair substitutions, plus the one new prior_replies function, mechanically reproduce the complete final files. The actual checker, admission, O-order persistence, protected append/install, native kernel and original mask proposal paths are unchanged.",
+    "The exact pinned seed has10 roots,1,110 total bindings,1,105 known bindings and5 missing bindings on5 distinct actual boards. Independent V8 structural reconstruction found no group mixing known and unknown bindings and exactly7 complete candidate roots.",
+    "The full199-record old attempt journal and hash chain were independently checked against its report, exact actual-board groups and profile parameters. Each remaining board previously tried exactly one reply:27,27,29,100,100. These are scheduling exclusions only.",
+    "Every seed and resumed positive actual H8 certificate remains freshly checked before installation. New proposals require the same actual occupied-board check before the protected fsynced positive record and atomic duplicate-binding installation.",
+    "The new scheduler tries up to eight distinct new legal replies per board/profile and excludes replies already attempted in any new profile. At most40 queries/profile and120 total are permitted, with unchanged170-second profile budgets and240MiB RSS boundary. Missing or exhausted choices remain UNKNOWN.",
+    "The new lease records the exact seed and previous-reply exclusions. Old attempts are authenticated as hints; no old worker lease, selector or validity result is adopted. Every admitted actual leaf retains its exact X/O and all111-child completeness requirement.",
+    "All existing public/native/common/domain input pins match the reviewed002 authority; no Coverage allocation or H9 query was introduced. The new conditional cold verifier and outer workflow are separate review boundaries."
+  ],
+  "stable_dependency_count": 21,
+  "read_only": true,
+  "python_native_execution": false,
+  "source_replay": false,
+  "proof_completion_claim": false,
+  "refs_mutated": false
+}

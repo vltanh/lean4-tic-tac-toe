@@ -1,0 +1,120 @@
+{
+  "format": "MAIN24-FANOUT-ROOT-RECOVERY-V1",
+  "source_head": "0dafe7a2944d64965cf4f9e714ec5324f9a4fd6c",
+  "run": 48991559481,
+  "attempt": 1,
+  "batch": 6,
+  "header": {
+    "candidate_complete_roots": 73,
+    "candidate_only": true,
+    "chunks": 588,
+    "cold_checked_roots": 73,
+    "complete_source": false,
+    "format": "MAIN24-FOUR-LOG-ENVELOPE-V1",
+    "gzip": {
+      "bytes": 1804864,
+      "sha256": "b07cfa884af29260e4c3391a4ee977f89a61a593674b06606be956c882c11bc1"
+    },
+    "json": {
+      "bytes": 12873489,
+      "sha256": "61a614ec35a10935561e13cfa45f1ae6610037428997f16e40359a697efdb3b3"
+    },
+    "members": 11
+  },
+  "checks": {
+    "roots": 122,
+    "actual_H8_bindings": 13400,
+    "unknown_H8_bindings": 142,
+    "complete_candidate_roots": 73,
+    "journal_records": 13220,
+    "journal_bound_children": 13400,
+    "actual_partitions_and_full_journal_chains_checked": true,
+    "batch": 6,
+    "eligible_roots": 2803,
+    "old64_intersection": 64,
+    "cold_roots": 73,
+    "cold_callbacks": 8103,
+    "cold_terminals": 8103,
+    "cold_terminal_digest": "ccb42f10855030ec133624d03a612a1098ccb3b46f9622482d8f6fb39686070c",
+    "cold_proof_inputs": 46,
+    "whole_source_complete": false
+  },
+  "all_member_raw_and_gzip_hashes_checked": true,
+  "root_check": "Independent 109-line geometry, exact disjoint parent selection, all actual reply partitions, positive journal chains and actual bindings, complete cold terminal digest and exact 46-input closure.",
+  "limitation": "Local certificate validity is established by the reviewed fresh Actions public checker.",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/all_zero_fours.json",
+      "blob": "d08bfca8eb164f19781236c3900e777a5c6974fb",
+      "bytes": 253477,
+      "sha256": "92d5c4a826ea54aad6df3b09804cf61b91317641b13f8992739c2c62d84c7506"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/candidate.json",
+      "blob": "89ee713a65d2934a2bf019c831d0b945fb9b0303",
+      "bytes": 800053,
+      "sha256": "3e6a28851d678bb9089e67e692d967e88c891505f5c384f9ad23191c24a00eda"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/inputs.json",
+      "blob": "b09075fbdbb21e43c66d81f6bd0efc8235cb0934",
+      "bytes": 16110,
+      "sha256": "b0bf5275f9ee079e56cf4a50fe5d64ba71892fbc3c5631e0d83287d53ac43bf4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/positive.jsonl",
+      "blob": "d78171fec9210c1e78ff0a06231da87babac1196",
+      "bytes": 8485999,
+      "sha256": "e7e7016a350c3844da7e42bfda20012f01596b35c41efc246ab31c25908bf711"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/report.json",
+      "blob": "198a1412aa05a4db6e1b89cc3ce4b51824b30afe",
+      "bytes": 16549,
+      "sha256": "2269ca2881ced268178a5c63509e6eefa0b42ed9db3890047ed96b4a0fd70f0c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/verification_performance.json",
+      "blob": "3e2864b479045670fb46c97911f28148380cd8e1",
+      "bytes": 96,
+      "sha256": "2722e399f48f3ab0283b28b8ed430702aae96ff9f339678861d089512101b5b1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/materialized/verified.json",
+      "blob": "7c1fc84412b0b192203f3b546fb18e4fe98f90c5",
+      "bytes": 11969,
+      "sha256": "a91c7817e8fdc457212a493cb66c7b77543db45c50ff01f174fb1d5648e0c9e8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/preflight.json",
+      "blob": "f4b0659e97942ff20a297f5e3319d70d27a6c1cc",
+      "bytes": 16389,
+      "sha256": "b7dc595151a22fcf1a3b6b8b4870c056e61208aef2f3cc599c07aaee09d1c23b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/preparation_manifest.json",
+      "blob": "b9181e19629b14e7fd97854f57e3d9373b782d5f",
+      "bytes": 14029,
+      "sha256": "cc0c90339336ac9df8a3410e74637677f2b8a3521fb585eb71657749a4a92e9d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/reconstruction.json",
+      "blob": "1b0379dd5948b4c413148c5cdb2b8172c7888f8b",
+      "bytes": 16432,
+      "sha256": "48c72537f5346010944f72ad2185ee5f49f87e66385b310787e1959c921e9d7b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/runs/actions-48991559481-1-batch6/targets.json",
+      "blob": "c395d861ca727e785fab2f4ca3e5d6abbccf94d7",
+      "bytes": 11589,
+      "sha256": "441edacfd9f3571cfdba70df3d51eeac348602983f59e4669e80e4ecc0406a59"
+    }
+  ],
+  "archive": {
+    "path": "exploration/recovery_checkpoint/progress077/main24_fanout_batch06.json.gz",
+    "blob": "132086006273825330dfdc77f8eb4206ca86ebc7",
+    "bytes": 1804864,
+    "sha256": "b07cfa884af29260e4c3391a4ee977f89a61a593674b06606be956c882c11bc1"
+  },
+  "whole_source_complete": false
+}

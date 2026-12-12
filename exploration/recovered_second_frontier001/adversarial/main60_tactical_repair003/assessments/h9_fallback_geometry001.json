@@ -1,0 +1,166 @@
+{
+  "format": "MAIN60-FORK-FIVE-H9-GEOMETRY-V1",
+  "geometry_only": true,
+  "source_complete": false,
+  "lines": 109,
+  "actual_H8_boards": 5,
+  "all_legal_O8_X9_bindings": 59950,
+  "per_board": [
+    {
+      "binding": [
+        2235843,
+        11
+      ],
+      "x8": [
+        0,
+        1,
+        5,
+        11,
+        15,
+        45,
+        95,
+        120
+      ],
+      "before_o7": [
+        4,
+        20,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_O8_replies": 110,
+      "X9_per_reply": 109,
+      "ordered_X9": 11990,
+      "all_quiet": true
+    },
+    {
+      "binding": [
+        2235843,
+        16
+      ],
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        16,
+        45,
+        95,
+        120
+      ],
+      "before_o7": [
+        4,
+        20,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_O8_replies": 110,
+      "X9_per_reply": 109,
+      "ordered_X9": 11990,
+      "all_quiet": true
+    },
+    {
+      "binding": [
+        2235843,
+        27
+      ],
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        27,
+        45,
+        95,
+        120
+      ],
+      "before_o7": [
+        4,
+        20,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_O8_replies": 110,
+      "X9_per_reply": 109,
+      "ordered_X9": 11990,
+      "all_quiet": true
+    },
+    {
+      "binding": [
+        3381507,
+        124
+      ],
+      "x8": [
+        0,
+        1,
+        51,
+        76,
+        78,
+        104,
+        120,
+        124
+      ],
+      "before_o7": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_O8_replies": 110,
+      "X9_per_reply": 109,
+      "ordered_X9": 11990,
+      "all_quiet": true
+    },
+    {
+      "binding": [
+        3454257,
+        124
+      ],
+      "x8": [
+        0,
+        1,
+        51,
+        78,
+        101,
+        104,
+        120,
+        124
+      ],
+      "before_o7": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_O8_replies": 110,
+      "X9_per_reply": 109,
+      "ordered_X9": 11990,
+      "all_quiet": true
+    }
+  ],
+  "pure_certificate_existence_inferred": false,
+  "missing_input": {
+    "git_blob": "072bee04795b42c5672c1980f7a958a325c20a94",
+    "bytes": 895,
+    "sha256": "c07fd8e8ea78e9176d24a60334d1b19e1bf6c14e177a25303abe425641900f2e"
+  },
+  "generator": {
+    "blob": "09a8f74dfe05acefd605af90489052524f4d9368",
+    "bytes": 1575,
+    "sha256": "23196772d350a2378f15f2230c44d70d157ed58c1fe04cdad75beb73cf19e8ed"
+  }
+}
