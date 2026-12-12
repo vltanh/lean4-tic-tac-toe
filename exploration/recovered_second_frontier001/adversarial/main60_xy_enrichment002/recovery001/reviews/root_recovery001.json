@@ -1,0 +1,94 @@
+{
+  "format": "MAIN60-XY002-ROOT-RECOVERY-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "root",
+  "source_head": "66acf82e78fc5e21da665c7fed861545e12162fb",
+  "source_run": 49024954626,
+  "source_job": 150795200511,
+  "consumer": {
+    "blob": "46675cb6e37eba6ce547e0ebd1d672dc0a6bae36",
+    "bytes": 51734,
+    "sha256": "c53ea41fdc3cf5477a0ed3e9ee61329641c0e60f182d56ffae12089e1549df63"
+  },
+  "mechanical_delta": {
+    "edits": 50,
+    "exact_reproduction": true,
+    "donor": {
+      "blob": "7b38fb4afc004de94ea379a86785c5e0bf2ec361",
+      "bytes": 44610,
+      "sha256": "d583d324e3d3d89c5fe55b0ad51f4e1506219872709c0d689dcdf53003dd0d31"
+    },
+    "result": {
+      "blob": "46675cb6e37eba6ce547e0ebd1d672dc0a6bae36",
+      "bytes": 51734,
+      "sha256": "c53ea41fdc3cf5477a0ed3e9ee61329641c0e60f182d56ffae12089e1549df63"
+    }
+  },
+  "actual_original_log_independently_fetched": true,
+  "observed_run_and_job_success": true,
+  "exact_consumer_executed": true,
+  "complete_envelopes": 2,
+  "identical_compressed_payloads": true,
+  "transport_BOM_lines": [
+    1,
+    914
+  ],
+  "original_log_preserved_unchanged": true,
+  "all_21_members_independently_authenticated": true,
+  "all_34_delivered_files_authenticated": true,
+  "independent_summary_matches": true,
+  "reviewed_changes": [
+    "Exact 151-input historical closure from successful checkpoint100 and 175 prepared inputs.",
+    "New 14-piece original seed order and immutable historical bootstrap.",
+    "Fresh 9,085-zero census, 1,998-donor bound and exact 7,087-position intersection.",
+    "Final source-journal bijection, full-array receipt pins, remaining classifications and actual witness legality.",
+    "Numbered envelopes and narrowly scoped single BOM before a timestamp; payload bytes remain unchanged.",
+    "Producer 54-case regression and script inspected; no duplicate root regression run."
+  ],
+  "regressions": {
+    "script": "acd2d6adee1892d94a63ec4e51d18284a945a4a4",
+    "result": "23c5ed8f130ff71ceeb8a714b64a1da234f84082",
+    "positive": 9,
+    "negative": 45,
+    "root_reexecuted": false
+  },
+  "accepted": {
+    "originals": 45685,
+    "retained": 45490,
+    "covered": 7153147,
+    "new_originals": 1859,
+    "new_positions": 1998,
+    "remaining": 7087,
+    "quiet": 3962,
+    "single_four": 3121,
+    "fork": 4,
+    "Finder_queries": 0,
+    "final_live_RSS_KiB": 135148
+  },
+  "final_array_pins": {
+    "classification.bin": {
+      "bytes": 7160245,
+      "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+    },
+    "remaining.json": {
+      "bytes": 108753,
+      "sha256": "9a6d8a2a5b0b66a113ee645c027b7aa2f11657bed8952bf45b9abaa44e9b060a"
+    },
+    "retained.json": {
+      "bytes": 3266233,
+      "sha256": "aeb28b65d0a2aa0f46a8da6b11d1e69781486e2ddaabbc98491abb5c2b880628"
+    },
+    "selector.bin": {
+      "bytes": 28640980,
+      "sha256": "45eaddffe5f281850cb8fe118337ce05a5dd2aaa6447d2b5a376931cee62e79d"
+    }
+  },
+  "scope": {
+    "native_or_certificate_replay_in_recovery": false,
+    "source_fresh_replay_required_and_observed": true,
+    "whole_main60_complete": false,
+    "first_move_class_complete": false,
+    "whole_game_solved": false,
+    "concrete_Lean_instance": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format": "MAIN60-XY002-COMPACT-DONOR-CHECK-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "piece_manifest": {
+    "blob": "eaa6e1d4608123a8b90fe307639366cf6b0a0b13",
+    "bytes": 13306,
+    "sha256": "ebb472a658381ac2e30023326f753871faf19d7a5c0a151c5f488c9e18573330"
+  },
+  "combined": {
+    "blob": "dd66c37981c41ebaf7be9c40a9b82fcab1ecbf59",
+    "bytes": 2522336,
+    "sha256": "c4560cc7de4f9a44a405aa2ea1eeb75c3bdbf547f1da9caf2d6277bfc2d3d2ad",
+    "rows": 35137
+  },
+  "all_13_source_hashes_and_git_identities_checked": true,
+  "all_actual_witness_shapes_checked": true,
+  "ordered_35137_rows_match_prior_consumer_pin": true,
+  "duplicate_allocations": 0,
+  "native_or_certificate_replay": false
+}

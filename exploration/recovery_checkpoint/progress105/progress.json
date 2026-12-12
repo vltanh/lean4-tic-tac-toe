@@ -1,0 +1,28 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-PROGRESS105-V1",
+  "previous_research_head": "9588b4521e9d25f698d3db5b1face38300316f82",
+  "accepted_main60": {
+    "originals": 45685,
+    "retained": 45490,
+    "covered": 7153147,
+    "new_originals": 1859,
+    "new_positions": 1998,
+    "remaining": 7087,
+    "quiet": 3962,
+    "single_four": 3121,
+    "fork": 4,
+    "Finder_queries": 0,
+    "final_live_RSS_KiB": 135148
+  },
+  "main24_forcing_family": {
+    "complete": 2867,
+    "partial": 0,
+    "missing_H8": 0
+  },
+  "pilot_strict_recovery_pending": true,
+  "cross_pool_actual_checks_pending": true,
+  "public_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "public_CI_jobs_success": 127,
+  "whole_game_solved": false,
+  "concrete_Lean_instance": false
+}

@@ -1,0 +1,316 @@
+{
+  "format": "MAIN60-XY002-CONSUMER-REGRESSION-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "consumer": {
+    "bytes": 51734,
+    "sha256": "c53ea41fdc3cf5477a0ed3e9ee61329641c0e60f182d56ffae12089e1549df63",
+    "git_blob": "46675cb6e37eba6ce547e0ebd1d672dc0a6bae36"
+  },
+  "tests": 54,
+  "positive_tests": 9,
+  "negative_tests": 45,
+  "results": [
+    {
+      "name": "valid partial metadata",
+      "passed": true
+    },
+    {
+      "name": "two numbered envelopes",
+      "passed": true
+    },
+    {
+      "name": "single BOM before timestamp",
+      "passed": true
+    },
+    {
+      "name": "CRLF timestamp lines",
+      "passed": true
+    },
+    {
+      "name": "truncated retry retained as incomplete",
+      "passed": true
+    },
+    {
+      "name": "duplicate numbered chunk",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "missing numbered chunk",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "numbered chunk jump",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "END digest contradiction",
+      "rejected": true,
+      "error": "END gzip binding"
+    },
+    {
+      "name": "BOM inside payload marker",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "BOM after timestamp",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "two leading BOMs",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "untimestamped BOM",
+      "rejected": true,
+      "error": "complete envelope count"
+    },
+    {
+      "name": "gzip hash mutation",
+      "rejected": true,
+      "error": "gzip SHA/size"
+    },
+    {
+      "name": "raw hash mutation",
+      "rejected": true,
+      "error": "raw JSON SHA/size"
+    },
+    {
+      "name": "member count mutation",
+      "rejected": true,
+      "error": "export member count"
+    },
+    {
+      "name": "wrong run",
+      "rejected": true,
+      "error": "run/head/output identity"
+    },
+    {
+      "name": "wrong head",
+      "rejected": true,
+      "error": "run/head/output identity"
+    },
+    {
+      "name": "wrong output",
+      "rejected": true,
+      "error": "run/head/output identity"
+    },
+    {
+      "name": "static pin omitted",
+      "rejected": true,
+      "error": "export exact scope/closure"
+    },
+    {
+      "name": "source promotion",
+      "rejected": true,
+      "error": "export scope"
+    },
+    {
+      "name": "native query promotion",
+      "rejected": true,
+      "error": "export exact scope/closure"
+    },
+    {
+      "name": "invented fresh summary",
+      "rejected": true,
+      "error": "compact fresh candidate summary"
+    },
+    {
+      "name": "unsafe member path",
+      "rejected": true,
+      "error": "safe path"
+    },
+    {
+      "name": "partial cannot satisfy successful request",
+      "rejected": true,
+      "error": "successful bounded result"
+    },
+    {
+      "name": "actual preparation and seed as partial",
+      "passed": true
+    },
+    {
+      "name": "preparation copy pin",
+      "rejected": true,
+      "error": "private copy bytes"
+    },
+    {
+      "name": "historical closure omitted",
+      "rejected": true,
+      "error": "preparation/historical closure"
+    },
+    {
+      "name": "historical bootstrap rewritten",
+      "rejected": true,
+      "error": "exact immutable bootstrap copy"
+    },
+    {
+      "name": "seed original count",
+      "rejected": true,
+      "error": "exact seed"
+    },
+    {
+      "name": "seed source order",
+      "rejected": true,
+      "error": "ordered seed source paths"
+    },
+    {
+      "name": "seed old selector premise",
+      "rejected": true,
+      "error": "seed boundary"
+    },
+    {
+      "name": "seed source hash",
+      "rejected": true,
+      "error": "exact source piece"
+    },
+    {
+      "name": "seed without preparation",
+      "rejected": true,
+      "error": "seed prep"
+    },
+    {
+      "name": "later deletion preparation.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: preparation.json"
+    },
+    {
+      "name": "later deletion historical_bootstrap/bootstrap.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: historical_bootstrap/bootstrap.json"
+    },
+    {
+      "name": "later deletion seed.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: seed.json"
+    },
+    {
+      "name": "later deletion geometry.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: geometry.json"
+    },
+    {
+      "name": "later deletion census.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: census.json"
+    },
+    {
+      "name": "later deletion work/inputs.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: work/inputs.json"
+    },
+    {
+      "name": "later deletion run_plan.json",
+      "rejected": true,
+      "error": "prior protected member disappeared: run_plan.json"
+    },
+    {
+      "name": "later deletion work/positive.jsonl",
+      "rejected": true,
+      "error": "prior journal disappeared: work/positive.jsonl"
+    },
+    {
+      "name": "later deletion work/events.jsonl",
+      "rejected": true,
+      "error": "prior journal disappeared: work/events.jsonl"
+    },
+    {
+      "name": "journal prefix changed",
+      "rejected": true,
+      "error": "later journal lost complete records"
+    },
+    {
+      "name": "journal complete prefix extended",
+      "passed": true
+    },
+    {
+      "name": "duplicate JSON key",
+      "rejected": true,
+      "error": "duplicate JSON key"
+    },
+    {
+      "name": "unsafe colex integer",
+      "rejected": true,
+      "error": "colex range"
+    },
+    {
+      "name": "missing historical reference",
+      "rejected": true,
+      "error": "historical reference texts keys"
+    },
+    {
+      "name": "historical receipt bytes changed",
+      "rejected": true,
+      "error": "exact historical verified"
+    },
+    {
+      "name": "actual9085 census and7087 intersection",
+      "passed": true
+    },
+    {
+      "name": "census mirror contradiction",
+      "rejected": true,
+      "error": "independent colex involution"
+    },
+    {
+      "name": "intersection entry dropped",
+      "rejected": true,
+      "error": "exact intersection/donor census"
+    },
+    {
+      "name": "actual journal hash chains",
+      "passed": true
+    },
+    {
+      "name": "journal hash chain mutation",
+      "rejected": true,
+      "error": "journal hash-chain/lease"
+    }
+  ],
+  "actual_input_members": [
+    {
+      "name": "preparation.json",
+      "bytes": 57862,
+      "sha256": "eb404201cdaab0b3469e7ff2baa46ce748e0040e70da28fce9dd24873896cbd1"
+    },
+    {
+      "name": "historical_bootstrap/bootstrap.json",
+      "bytes": 49894,
+      "sha256": "98cc6ec5a442f20e99904fc316b63faebd512ff7e0a120d2fd610d0d6be2cf01"
+    },
+    {
+      "name": "seed.json",
+      "bytes": 39030,
+      "sha256": "63fe7cc7151f521c8a715b1318618a5277c0e165d37e9481b65a3878404f00d4"
+    },
+    {
+      "name": "census.json",
+      "bytes": 274569,
+      "sha256": "bec3ee5eab087265662630e2741107a3bdab9e17df55b97068016b800a61fcea"
+    },
+    {
+      "name": "work/inputs.json",
+      "bytes": 35344,
+      "sha256": "2a9dec20fce7893cdb584dc154982653514ca007ba9c5d22c1f22380d447ba78"
+    },
+    {
+      "name": "work/positive.jsonl",
+      "bytes": 1239993,
+      "sha256": "3a753200d0c6a2f6e972d09d10f36d94db5cc5dedb06b0aef932613862c7dab9"
+    },
+    {
+      "name": "work/events.jsonl",
+      "bytes": 1630669,
+      "sha256": "506c3db60223d6e64d058378b54220c75c2200403d82daacc821fcbad39d703b"
+    }
+  ],
+  "partial_metadata_fixture_only": true,
+  "native_or_certificate_replay": false,
+  "source_or_opening_completion_claim": false
+}
