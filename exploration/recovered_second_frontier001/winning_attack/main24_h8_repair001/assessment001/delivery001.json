@@ -1,0 +1,28 @@
+{
+  "format": "MAIN24-BATCH19-PILOT-ASSESSMENT-DELIVERY-V1",
+  "scope": "Geometry and bounded plan only; no native queries or source proof replay.",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair001/assessment001/geometry.js": {
+      "git_blob": "8dd94c18ce9208e22df228c622768fd5e78342c6",
+      "bytes": 4624,
+      "sha256": "2d75e5f639f8c9929b53fe0f4697004a35525d0762480cae46f295d52faf5bb4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair001/assessment001/geometry.json": {
+      "git_blob": "d1a4a6ceaa5ab3aebec5ec7ad02f501bbe6b8fd9",
+      "bytes": 48604,
+      "sha256": "66bf2a4f6a446ca753421fee7b1ed08f36bb67642b31eaed0f058ddb0263af47"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair001/assessment001/proposal.json": {
+      "git_blob": "222910dc16c90175f45878f0c9a128e4c0fe1711",
+      "bytes": 7718,
+      "sha256": "05fa0f65dd6bb4b219ea6dd23afcbf5128463f8bbc1fa26ef1e2f8a4807d63e6"
+    }
+  },
+  "source_candidate": {
+    "git_blob": "e0f1841168fb24abdb80bb9154e100f37e718341",
+    "bytes": 808956,
+    "sha256": "0d222421430c7890800402081fe7e5dca92e9bcb0fec545e34c5954303f63e0b"
+  },
+  "queries_run": 0,
+  "source_or_opening_claim": false
+}

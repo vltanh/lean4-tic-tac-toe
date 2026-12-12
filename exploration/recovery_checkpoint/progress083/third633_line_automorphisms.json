@@ -1,0 +1,99 @@
+{
+  "format": "THIRD633-LINE-AUTOMORPHISM-EXPLORATION-V1",
+  "line_count": 109,
+  "generated_line_automorphisms": 192,
+  "all_109_lines_preserved": true,
+  "distinct_marked_positions": 96,
+  "with_X1_1_O1_62": [
+    {
+      "x": [
+        1,
+        33,
+        63
+      ],
+      "o": [
+        31,
+        62
+      ],
+      "reply": 0,
+      "representatives": [
+        {
+          "rank": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "perm": [
+            0,
+            1,
+            2
+          ],
+          "bits": 0
+        },
+        {
+          "rank": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "perm": [
+            1,
+            0,
+            2
+          ],
+          "bits": 0
+        }
+      ]
+    },
+    {
+      "x": [
+        1,
+        63,
+        93
+      ],
+      "o": [
+        62,
+        91
+      ],
+      "reply": 4,
+      "representatives": [
+        {
+          "rank": [
+            0,
+            3,
+            2,
+            1,
+            4
+          ],
+          "perm": [
+            0,
+            1,
+            2
+          ],
+          "bits": 4
+        },
+        {
+          "rank": [
+            0,
+            3,
+            2,
+            1,
+            4
+          ],
+          "perm": [
+            1,
+            0,
+            2
+          ],
+          "bits": 4
+        }
+      ]
+    }
+  ],
+  "policy_wrapper_executed": false,
+  "opening_inventory_claim": false
+}
