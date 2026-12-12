@@ -1,0 +1,118 @@
+name: Recover exact failed main60 XY artifact
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main60_xy_failure_relay001.yml'
+      - 'exploration/recovery_checkpoint/main60_xy_failure_relay001/relay.py'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: main60-xy-failure-relay001-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  DRIVER: exploration/recovery_checkpoint/main60_xy_failure_relay001/relay.py
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      parts: ${{ steps.observe.outputs.parts }}
+      count: ${{ steps.observe.outputs.count }}
+      selection_sha256: ${{ steps.observe.outputs.selection_sha256 }}
+    steps:
+      - name: Checkout the immutable read-only relay
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate exact relay bytes before execution
+        timeout-minutes: 1
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import ast,hashlib,os
+          from pathlib import Path
+          path=Path(os.environ["DRIVER"])
+          assert path.is_file() and not path.is_symlink()
+          raw=path.read_bytes()
+          assert len(raw)==23931
+          assert hashlib.sha256(raw).hexdigest()=="2aa8083f95f76f73765ac7d52e8e6e281592999a2eb08e118cd8dc729ced9233"
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="9d48a0e84a4fb37d3098af70900fdd19b2e119f6"
+          ast.parse(raw,filename=str(path))
+          PY
+      - name: Read exact metadata traceback and original stdout provenance
+        id: observe
+        timeout-minutes: 16
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 900s python3 -B -u "$DRIVER" observe --output main60-xy-observation
+      - name: Preserve exact observation selected gzip and original log archive
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-xy-failure-observation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: main60-xy-observation/
+          retention-days: 30
+          compression-level: 6
+          if-no-files-found: warn
+  parts:
+    needs: observe
+    if: ${{ needs.observe.outputs.count != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: ${{ fromJSON(needs.observe.outputs.parts) }}
+    steps:
+      - name: Checkout the immutable read-only relay
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate exact relay bytes before execution
+        timeout-minutes: 1
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import ast,hashlib,os
+          from pathlib import Path
+          path=Path(os.environ["DRIVER"])
+          assert path.is_file() and not path.is_symlink()
+          raw=path.read_bytes()
+          assert len(raw)==23931
+          assert hashlib.sha256(raw).hexdigest()=="2aa8083f95f76f73765ac7d52e8e6e281592999a2eb08e118cd8dc729ced9233"
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="9d48a0e84a4fb37d3098af70900fdd19b2e119f6"
+          ast.parse(raw,filename=str(path))
+          PY
+      - name: Relay one exact bounded gzip byte range
+        timeout-minutes: 11
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PART: ${{ matrix.part }}
+          SELECTION_SHA256: ${{ needs.observe.outputs.selection_sha256 }}
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 600s python3 -B -u "$DRIVER" part --part "$PART" --selection-sha256 "$SELECTION_SHA256" --output "main60-xy-part-$PART"
+      - name: Preserve the exact relayed bytes and metadata
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-xy-failure-part-${{ matrix.part }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: main60-xy-part-*/
+          retention-days: 30
+          compression-level: 6
+          if-no-files-found: warn

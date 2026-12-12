@@ -1,0 +1,55 @@
+{
+  "format": "MAIN24-H8-FANOUT002-FINAL-EVIDENCE-DELIVERY-V1",
+  "source_run": 49006650322,
+  "source_head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/final_index.json": {
+      "git_blob": "30518d37113a13fc3c783473bf2007ede67472b7",
+      "bytes": 84946,
+      "sha256": "7d360b44795e949eb38b3338d844eb56d8ab9bb3a275adbb2e5750924ab870ba"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/global_residuals.json": {
+      "git_blob": "bb6f80ef840143649bb3b57fde85f9cc57812d5c",
+      "bytes": 57263,
+      "sha256": "c50c3d80d2161dee3ad9886592bfc272e50970014867f8fb25f570c65999eb60"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/h9_geometry.json": {
+      "git_blob": "f9ff1b85c45e5e8d8ca1d7cdb0cd73ce7dda1f7f",
+      "bytes": 895240,
+      "sha256": "e618b753ebe58337c2d430d0253b7f6af2571d8e5e5653b083fa4f766a030ddd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/h9_geometry.js": {
+      "git_blob": "2d8a8ec6ca8e01cf9bc7195922f5554ea44a64bd",
+      "bytes": 2691,
+      "sha256": "e35f40ef1b28049ffd201014f4cbe72455244888385a71c99cbd11061134d95f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/residual_aggregate.js": {
+      "git_blob": "df9a175b36de73ee6190244a5a75ddc325f9e120",
+      "bytes": 2379,
+      "sha256": "9a66c9c4dcb42206c5820d11a9fcbbba249b15781a9c57caee1a7077d8b03bf9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/post_motion_screen.json": {
+      "git_blob": "10469fb676078d6a5637abe0cc483d7457f65f0c",
+      "bytes": 191,
+      "sha256": "2bfc4d47c8fb4c32daba384c90a74c6e97622d6131765a4103921160b0ef166e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/final/README.md": {
+      "git_blob": "c17b8313c76d438f71f37a027d629761969ed209",
+      "bytes": 2985,
+      "sha256": "c79bb4ba37b1b0b04e5f7af01a8114179756d9430b730752e86fca22635cebb8"
+    }
+  },
+  "summary": {
+    "four_gap_roots": 2867,
+    "previous_cold64": 64,
+    "previous_pilot19": 122,
+    "complete": 2834,
+    "partial": 33,
+    "remaining_H8_bindings": 51,
+    "newly_completed_parents": 1029,
+    "resolved_H8_bindings": 2862
+  },
+  "original_outputs_unchanged": true,
+  "refs_mutated": false,
+  "source_completion_claim": false
+}
