@@ -1,0 +1,35 @@
+{
+  "checks": [
+    "Exact sealed001 SHA and completed research commit/outer-receipt pins authenticate the source artifact.",
+    "Only the three geometry code input keys move from research to canonical prefixes; their bytes and every non-pin geometry field are required identical.",
+    "Every gate lock and the state lock are acquired before mutations; completed receipts may not pin the changed artifact, and no final second receipt may exist.",
+    "Independent canonical Python/native geometry regenerates the exact predicted artifact before plan replacement; inputs are checked before and after.",
+    "Each retained completed receipt is validated against the new plan, transitive current byte pins, original semantic baseline and recorded receipt hash; runner state bytes stay unchanged.",
+    "Original plan/state/geometry are preserved, new manifests/reports use new paths, and no executable proof input or completed receipt is edited.",
+    "Failure leaves no completed canonical claim; the unchanged final full gate must pass before publication."
+  ],
+  "executed_migration": false,
+  "format": "SECOND123-CANONICAL-GEOMETRY-MIGRATION-READONLY-V1",
+  "passed": true,
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/root_opening123/geometry.py": {
+      "bytes": 3688,
+      "sha256": "a8299a417167ae61411a5cbff0ebbfe4ee9465484dc09d83a7684fd0d018143d"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gates.py": {
+      "bytes": 4979,
+      "sha256": "5140a7b82e846a928d74a27e23d98e2a1d16c30106ef75cd9db454de55aa88da"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/migrate_geometry001.py": {
+      "bytes": 9021,
+      "sha256": "19699e0564420a20353c179dd12b47686791ae8791e70b2e99b17a1550540aad"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/recover_canonical.py": {
+      "bytes": 33057,
+      "sha256": "510cf0944dd3109e4f85edb22b1123e4656bc065eed5c6b8b0f6c33aa0d83b99"
+    }
+  },
+  "scope": "Explicit three proof-input key relocation only; final second123 gate remains required.",
+  "source_or_archive_replay": false
+}

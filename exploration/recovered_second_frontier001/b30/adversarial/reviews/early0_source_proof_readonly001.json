@@ -1,0 +1,74 @@
+{
+  "all_raw_states_require_defense": true,
+  "exact_frames_match_independent_reduction": true,
+  "format": "B30-EARLY0-H7-PROOF-DELTA-READONLY-V1",
+  "frames": 13,
+  "no_wins_or_forks": true,
+  "ordinary_union_excluded": true,
+  "passed": true,
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/early0_preemptive_readonly001.json": {
+      "bytes": 5420,
+      "sha256": "195a35629b2c3020eb616b851bcd63c21c76a3238c125b70e63230d543a77a87"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/__init__.py": {
+      "bytes": 73,
+      "sha256": "d90db494c5d5dd0fc1d203eaccbffad942e053402ca5ddedfe8a9cce36fa0210"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/domains.py": {
+      "bytes": 6963,
+      "sha256": "0cc1b3eea46bfdc2a5bc888a6574c06ce78492f22649e8641e8957a0931f983f"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/finalize.py": {
+      "bytes": 3437,
+      "sha256": "0a6bfd8734f0c61afe35a8e02d4037e12d76196d849e9d6c56a6b92c44ddc06b"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/source.py": {
+      "bytes": 12043,
+      "sha256": "eca28372a48fcf8ceb93246fe9073815d5a0cb133925bb2593310ef189a9ffe9"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/source_check.cpp": {
+      "bytes": 9912,
+      "sha256": "4be7fe98d0e40450e69957afa4ce65e133dc2862c8141a419b6ceeff6b025432"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/verify.py": {
+      "bytes": 13569,
+      "sha256": "efc922f396536fcd43149ffce531be528f1ffbf3b65c11d27338a224285cbccd"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/__init__.py": {
+      "bytes": 58,
+      "sha256": "22f4f5fb6b671caea0384188316033bd7c5a04fec1ca2b8f90c6814eddbecec0"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/domains.py": {
+      "bytes": 7046,
+      "sha256": "5ed4e761c222e765ed9ebadcf932bc7962e2082695dfc604d9bb900de729a5c7"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/finalize.py": {
+      "bytes": 3432,
+      "sha256": "ba4ddd398da41677d372310d6538af7b3b7e693d54e7b6269c94d1f87bcfadd3"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/source.py": {
+      "bytes": 12053,
+      "sha256": "503ad095f4585edc6dc08d12840e2e7fd07015dc18c314db547cde153d398920"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/source_check.cpp": {
+      "bytes": 9949,
+      "sha256": "69aa6b350ac8e05aaee8a271cf353ebd3ad4800ee80ce9e71c0fc7e159132410"
+    },
+    "exploration/recovered_second_frontier001/root_early124/source_proof/verify.py": {
+      "bytes": 13559,
+      "sha256": "7fd17bee37e1eaa3b343edaa7fba448424aabdedf82208673f681f5613242b1c"
+    }
+  },
+  "required_H7_roots": 526693,
+  "review": [
+    "Only exact frame/domain constants, labels, and win-exclusion removal differ from the completed early124 boundary.",
+    "Python and native frame tables agree; all52/48/3/3 current-four entries remain required and the pure source must play their unique holes.",
+    "Fresh original local games and all-state crossing matching are retained; zero tokens must equal the finite registry, and all recursive legal children/actual forced replies are exhausted.",
+    "Opaque finite children retain exact occupied sets and decreasing depth; virtual O wins do not terminate, and DRAW remains full-board only.",
+    "Default completed receipts, all transitive input pins, bounded public runtime and nested restoration are unchanged."
+  ],
+  "source_or_native_replay": false,
+  "source_or_opening_complete": false
+}

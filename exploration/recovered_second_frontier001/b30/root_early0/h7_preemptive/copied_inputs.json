@@ -1,0 +1,39 @@
+{
+  "candidate_only": true,
+  "changes": [
+    "Explicit new H7 frame specifications; common geometry routines copied unchanged.",
+    "Generic candidate runtime copied unchanged.",
+    "Worker uses published early33_121 masks only as hints and new discovery format labels."
+  ],
+  "format": "B30-EARLY0-H7-DISCOVERY-PROVENANCE-V1",
+  "source_inputs": {
+    "exploration/recovered_second_frontier001/root_early124/candidate/common.py": {
+      "bytes": 4015,
+      "sha256": "afcaacb46bfa7fd8f28d331e11062fe8f6ecfc221c1362d01c88ebf9bfcf4190"
+    },
+    "exploration/recovered_second_frontier001/root_early124/candidate/coverage.cpp": {
+      "bytes": 7098,
+      "sha256": "b2af03b327bbdcaeaa3f3a74dcff0315eb2c54e8389d1296a6470f431c90392f"
+    },
+    "exploration/recovered_second_frontier001/root_early124/candidate/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/root_early124/candidate/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/root_early124/candidate/marking.py": {
+      "bytes": 7577,
+      "sha256": "b9df834e7ea670062029b49f92cf4947f6dfa56a59497e26537d2d125e6f91de"
+    },
+    "exploration/recovered_second_frontier001/root_early124/candidate/worker_v2.py": {
+      "bytes": 14957,
+      "sha256": "c83fa2dd3766a6c060a3fd15378200f5840e6269be50cb7364ff83bc0c461845"
+    },
+    "exploration/recovered_second_frontier001/root_early124/domains.py": {
+      "bytes": 6696,
+      "sha256": "ed13c96962682b3a8d7dc349efe596ca7737a855cbbe96240137baebbcfe113b"
+    }
+  }
+}
