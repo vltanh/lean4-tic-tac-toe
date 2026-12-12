@@ -1,6 +1,6 @@
-# Bounded main60 forcing seed pilot — unbound draft
+# Bounded main60 forcing seed pilot
 
-This package prepares an exact finite-response assessment for at most 128 unresolved main60 single-four H7 parents. It contains no Finder and makes no complete main60 or opening claim. The current authority and workflow are templates: the failed XY run has not supplied an accepted final pool, and the template fails before executing a phase.
+This package prepares an exact finite-response assessment for at most 128 unresolved main60 single-four H7 parents. It contains no Finder and makes no complete main60 or opening claim. The bound pool is the independently completed fresh-only reconstruction at checkpoint 100 `9ecab291a6d2570f346a71c80432beb516c20c49`. This package has not yet run.
 
 ## Exact domain and preserved premise
 
@@ -10,7 +10,9 @@ The existing completed 45 parents and all 4,995 child payloads remain byte-ident
 
 ## Preparation and selection
 
-A final launch must bind the immutable recovered original journals, all source metadata, and a successful independent fresh reconstruction. Preparation validates every journal row and its witness, rebuilds from empty using unchanged native Coverage, and requires the full selector, native/Python flags, retained row order and counts to equal the authenticated fresh report. Saved selectors are never input. Only flags for actual X wins are excluded; there are no main24 carrier exclusions.
+The original XY run 49012155102 remains recorded as failed. Separate fresh-only run 49020563251/job 150780937624 accepted all 43,826 original records, retained 43,631 rows and measured 7,151,149 covered positions with 9,085 required zeros: 5,915 quiet, 3,165 single fours and 5 forks. Its completed receipt SHA256 is `a6bb586366077fbcf6d670c7aca4b4373e5df7b79ec0000f566f320c682515ce`. It ran 339.854 seconds at a final 207,268 KiB under the unchanged 240 MiB limit.
+
+Preparation binds the exact original journals, preserved failed metadata and all 151 current fresh-receipt inputs. A separate authentication/restoration stage executes only the unchanged fresh-check helper's `bootstrap` command. It reconstructs 18 archived records, 12 exact private runtime copies and the original 35,137-row baseline journal from authenticated checkpoint 100 inputs. The resulting 31 files and bootstrap report must match their accepted hashes before pilot code runs. It does not rerun XY proposals or the prior fresh native gate. Preparation validates every journal row and its witness, rebuilds from empty using unchanged native Coverage, and requires the full selector, native/Python flags, retained row order and counts to equal the authenticated fresh report. Saved selectors are never input. Only flags for actual X wins are excluded; there are no main24 carrier exclusions.
 
 Selection intersects the exact fresh flag-2 zero census with the independently enumerated 5,223 roots, removes the 45 known roots, includes every still-unresolved tactical parent first, and fills the remaining capacity deterministically across the other roots. The selected indices, priority order and all physical obligations are frozen in the new lease.
 
@@ -28,12 +30,12 @@ The bounded order attempts forced H8 flat endpoints first, then their H9 tails, 
 
 ## Limits and launch sequence
 
-All native/certificate phases keep the 240 MiB live limit. Bootstrap is capped at 300 seconds, preflight at 600, original-only reconstruction at 900, materialization at 900, independent cold replay at 1,800, and each final export at 300. The workflow has a 110-minute job reserve and uses GNU timeout process groups, including bounded termination escalation, before locked export.
+All native/certificate phases keep the 240 MiB live limit. Bootstrap is capped at 300 seconds, preflight at 600, original-only reconstruction at 900, materialization at 900, independent cold replay at 1,800, and each final export at 300. The workflow has a 120-minute job reserve and uses GNU timeout process groups, including bounded termination escalation, before locked export.
 
-After final authority binding, the sequential commands are `prepare.py bootstrap`, `preflight.py`, `prepare.py reconstruct`, `materialize.py --seconds 900`, `driver.py status`, conditional `cold.py --seconds 1800`, and `driver.py export`. Every command takes `--authority-sha256` and the same fresh `--output` below this package's `runs/`. No source code or old worker lease is edited or reused.
+After the bounded 300-second data-restoration stage, the sequential commands are `prepare.py bootstrap`, `preflight.py`, `prepare.py reconstruct`, `materialize.py --seconds 900`, `driver.py status`, conditional `cold.py --seconds 1800`, and `driver.py export`. Every command takes `--authority-sha256` and the same fresh `--output` below this package's `runs/`. No source code or old worker lease is edited or reused.
 
 ## Lossless recovery and current status
 
 After writers stop, export takes the writer lock and preserves all new journal bytes, torn suffixes, complete and partial policies, exact residuals, leases, reports and any cold receipt. A malformed partial snapshot is retained verbatim with a validation error; it cannot produce a positive completion label. Reproducible selector/flags/retained arrays and the full logs remain in the artifact, with exact pins and bounded log tails in the final gzip. A post-END marker permits safe retry of an interrupted envelope. Export requires authenticated code; artifact upload is unconditional.
 
-The two core reviews and shared-helper review are static checks. No Python/native replay or pilot execution has occurred during preparation. The final XY pool, any separately justified recovery-only reconstruction, and the outer authority/launcher remain a separate review and binding step. Root controls all refs and launches.
+The geometry, shadow helper, original-only preparation, materializer, cold checker and export driver retain their reviewed bytes. Only `boundary.validate_pool` changes to authenticate the separate fresh-only receipt; `pool_delta002.json` records the exact replacement. The latest authority and outer launcher require their own review. Static preparation has not executed Python, native code or a pilot gate. Root controls all refs and launches.

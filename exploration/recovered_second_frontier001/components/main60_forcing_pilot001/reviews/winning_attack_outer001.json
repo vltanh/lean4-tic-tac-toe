@@ -1,0 +1,98 @@
+{
+  "format": "MAIN60-FORCING-PILOT-OUTER-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Exact outer authentication, CLI, GNU process-group bounds, conditional cold scheduling and stopped partial/full export. No native, certificate, source, or worker execution.",
+  "reviewed_files": {
+    "workflow": {
+      "git_blob": "c54091f9465d23214af4d8cc694e3074e3173082",
+      "bytes": 13557,
+      "sha256": "0e118f18b775a51463e6f91756b7229a622dd2f932f7c4fc52ba0787c4e8ea25"
+    },
+    "authority": {
+      "git_blob": "33ed3e6428f12296945ccef179f91bce99363718",
+      "bytes": 60198,
+      "sha256": "f0dd6aa7d17f4537eb3384ab7ec3d4cbe30e41cc5d12e9d43dcdc26598ad39c0"
+    },
+    "proposal": {
+      "git_blob": "191d7834664f4876a6b6505f6c0feb7ca6949b78",
+      "bytes": 5127,
+      "sha256": "02e4a544342f0441a89262e22c2692491a4fb0f0b7861ba8eb2494e6ee229a80"
+    },
+    "readme": {
+      "git_blob": "d10dc7ae3de334e2b7fc81e9361b1add15a8ef58",
+      "bytes": 6798,
+      "sha256": "833caaa888d6a3b4b546e41859447ea650e3e98f9d4079b3b319f5c7306225c4"
+    },
+    "driver": {
+      "git_blob": "49690ffb71641d8839cea5dca9702a673369daca",
+      "bytes": 11829,
+      "sha256": "a6dbf82855ac6fd818bba6a1bfe5f6f54a60a5890f3091cdbb55b86f67bcce3d"
+    },
+    "boundary": {
+      "git_blob": "f6c36501ae3a6780a5cc49736ff51e6bd0cb19c1",
+      "bytes": 27483,
+      "sha256": "8805ae451e9d79c019ad991f7a2e5ade03d0c83f37db506418f748dfbfff0888"
+    },
+    "prepare": {
+      "git_blob": "f8d6837242f19f7b0cb1c1554973cba9d318564e",
+      "bytes": 10545,
+      "sha256": "44843553d4c89c30cbeb3491479160ac478f79f1014e544f6e5dadeb3e0c11fe"
+    },
+    "preflight": {
+      "git_blob": "6b197bd78288888cd4b72e55edb88a8f3a01aeff",
+      "bytes": 8882,
+      "sha256": "338280121edf7ed31d9a45e90c144d16c6279d5371f2d117ed419979478dbd43"
+    }
+  },
+  "package": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001",
+  "workflow_path": ".github/workflows/main60_forcing_pilot001.yml",
+  "boundary_counts": {
+    "authority_files": 172,
+    "existing_before_restore": 141,
+    "exact_restored_old_run_files": 31,
+    "inclusive_authority": 173,
+    "accepted_fresh_receipt_inputs": 151,
+    "maximum_selected_parents": 128,
+    "native_game_queries": 0,
+    "rss_kib": 245760
+  },
+  "checks": [
+    "The proposal's eleven own-file pins equal the authority's ten package entries plus the authority file itself. All fetched review files match their Git blob, byte count and SHA256.",
+    "Pre-import authentication pins authority/proposal and parses each new executable. It checks checkpoint100 equality for existing non-package files, both required ancestor commits and all initializer absences. Only the exact 18 archived records plus13 reconstructed old-run files may be absent at that stage.",
+    "Restoration runs only the unchanged fresh-check bootstrap command under its pinned authority. Its bootstrap report must match the accepted report byte-for-byte. Every one of the172 inputs is then rehashed, and driver.authenticate checks the same complete current closure before pilot execution.",
+    "The workflow uses pinned checkout/setup/upload Actions, contents:read, no persisted checkout credentials, narrow code/manifest path triggers and cancel-in-progress:false. Output and restore paths contain run and attempt IDs.",
+    "The literal CLI commands match the inspected prepare/preflight/driver entry points. Sequential fresh bootstrap, geometry/actual preflight, original-only reconstruction, bounded materialization, status and optional cold replay share one fresh output.",
+    "GNU timeout is used without --foreground and escalates TERM to KILL after15seconds. Each computational stage has a smaller explicit process limit than its workflow step. Status/export spawn no native process. The overall120-minute job leaves margin beyond the bounded phase sum.",
+    "Status derives readiness recursively, checks the saved journal pin and successful materializer restoration, and emits count through GITHUB_OUTPUT. The cold step requires successful earlier stages and nonzero count; zero completed roots are retained as candidate data.",
+    "Both exports require successful restoration and full authentication. Export obtains the materializer's nonblocking writer lock, rechecks current static inputs and any cold proof closure, and preserves malformed partial snapshots as raw evidence with no completion label.",
+    "Every new policy, positive journal and torn suffix is included in the bounded gzip member map. Full logs and reproducible preparation arrays remain in the unconditional artifact; the log envelope includes their exact metadata and bounded diagnostic tails. This distinction is explicit.",
+    "The post-END marker is written only after flushed emission. An interrupted export is retried against immutable bundle/header bytes; an oversized log export fails instead of truncating data, while artifact upload remains unconditional.",
+    "The unchanged driver checks actual receipt scope, recursive completed/UNKNOWN partitions, depth<=2, current candidate/journal pins and independent cold flags. No whole main60 or opening result is promoted by this launcher."
+  ],
+  "phase_process_caps_seconds": {
+    "restore": 300,
+    "bootstrap": 300,
+    "preflight": 630,
+    "reconstruction": 930,
+    "materialization": 960,
+    "status": 60,
+    "cold": 1830,
+    "export": 300,
+    "retry_export": 300
+  },
+  "internal_caps_seconds": {
+    "bootstrap": 300,
+    "preflight": 600,
+    "reconstruction": 900,
+    "materialization": 900,
+    "cold": 1800,
+    "export": 300
+  },
+  "prior_math_boundary": "Existing geometry/materialization/shared-shadow and cold reviews remain separate; this review does not replay those sources or reissue their mathematical result.",
+  "fresh_pool_receipt_authority_review": "Delegated independently to adversarial; this outer review checks the pinned integration and restoration ordering.",
+  "static_execution": false,
+  "native_execution": false,
+  "source_replay": false,
+  "ref_mutation": false
+}

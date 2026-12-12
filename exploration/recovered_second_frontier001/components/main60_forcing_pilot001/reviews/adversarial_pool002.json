@@ -1,0 +1,60 @@
+{
+  "format": "MAIN60-FORCING-PILOT-FRESH-POOL-READONLY-REVIEW-V1",
+  "reviewer": "adversarial",
+  "status": "PASS",
+  "source_checkpoint": "9ecab291a6d2570f346a71c80432beb516c20c49",
+  "scope": "Narrow validate_pool replacement plus exact current authority and archive-restoration gate. No native, candidate propagation, certificate, cold-source, or ordinary-controller replay.",
+  "inputs": {
+    "boundary.py": {
+      "git_blob": "f6c36501ae3a6780a5cc49736ff51e6bd0cb19c1",
+      "bytes": 27483,
+      "sha256": "8805ae451e9d79c019ad991f7a2e5ade03d0c83f37db506418f748dfbfff0888"
+    },
+    "donor_boundary.py": {
+      "git_blob": "42270af64082140184f05bc9295e2c7ea4f19e41",
+      "bytes": 19525,
+      "sha256": "a35ac2997adadf67c720e36d16688b8b8377c723790b8a3ffd87bbf0c5e1f309"
+    },
+    "delta.json": {
+      "git_blob": "58b8e01290019f24117373aa0222f56a9dcd8d07",
+      "bytes": 25537,
+      "sha256": "09162862a86b2987a655da646c5d56f83827ed9b38331689b7b4057083d40532"
+    },
+    "authority.json": {
+      "git_blob": "33ed3e6428f12296945ccef179f91bce99363718",
+      "bytes": 60198,
+      "sha256": "f0dd6aa7d17f4537eb3384ab7ec3d4cbe30e41cc5d12e9d43dcdc26598ad39c0"
+    },
+    "workflow.yml": {
+      "git_blob": "c54091f9465d23214af4d8cc694e3074e3173082",
+      "bytes": 13557,
+      "sha256": "0e118f18b775a51463e6f91756b7229a622dd2f932f7c4fc52ba0787c4e8ea25"
+    }
+  },
+  "mechanical_checks": {
+    "blob": "d554da9f93d08bc52f1f46bd134e0c99ca91f5d7",
+    "bytes": 1113,
+    "sha256": "090dcbd5e236c220c755274785e8bc9b58b3e74765cb7eac19bee1f432882a11"
+  },
+  "findings": [
+    "The fetched19525-byte donor plus the sole declared validate_pool replacement exactly reproduces the complete27483-byte final boundary. All functions outside this authority validator are byte-identical.",
+    "The original XY run remains explicitly failed, with its old lease and immutable18-member archive distinguished from the successful fresh-only computation. The validator cannot promote the original failed result.",
+    "Rebuilt the118 static,105 original prepared,150 pre-lease and151 successful receipt maps from the accepted actual output; every151 entry is present with identical bytes/SHA in the pilot authority.",
+    "Independently reconstructed the exact31 restored files from18 source records and13 generated runtime/seed files. The172-file authority partitions into141 existing files and those31 exact restorations.",
+    "All six successful bootstrap/lease/receipt/manifest/completion/remaining member Git identities, sizes andSHA256 values match the independently recovered actual result. The expected43,826/43,631/7,151,149 and5,915quiet/3,165four/5fork values agree.",
+    "The original13 pieces followed by the exact8,689-row XY positive journal preserve ordered allocation provenance. Attempts, selectors and retained arrays are not loaded as a reconstruction premise.",
+    "The workflow authenticates existing code and exact restoration map before calling the unchanged checker bootstrap into a new pilot-forcing output. It byte-compares the new bootstrap with accepted100 and rehashes all172 files before pilot authentication.",
+    "Successful receipt/file/pin closure, current memory fields, unchanged source/lease status and full-array expected hashes are checked before the unchanged original-only reconstruction selects any roots.",
+    "Existing45 finite policies and all geometry/materializer/cold/admission code are outside this one-function delta. No broader main60 completion is asserted."
+  ],
+  "limits": {
+    "max_parents": 128,
+    "native_queries": 0,
+    "rss_kib": 245760,
+    "reconstruction_seconds": 900,
+    "cold_seconds": 1800
+  },
+  "boundary": "Full original-only native reconstruction and actual checked materialization remain mandatory at execution; the audit itself supplies no new coverage or certificate validity.",
+  "not_reviewed_here": "The full outer scheduler, process cleanup and log transport are assigned to the independent outer reviewer.",
+  "no_source_completion_claim": true
+}

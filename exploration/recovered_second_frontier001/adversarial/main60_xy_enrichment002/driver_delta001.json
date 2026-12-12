@@ -1,0 +1,133 @@
+{
+  "format": "MAIN60-XY002-DRIVER-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "original": {
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/driver.py",
+    "git_blob": "9f7e7c2ee09581065154022b02ae368043604fb5",
+    "bytes": 25961,
+    "sha256": "74b4583bcd09507855dcee09a6cc4e851528c15c5656c52269ed1031309449a8"
+  },
+  "private": {
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/driver.py",
+    "git_blob": "fd6b74f038c680c3919d2004481c0daeb221781f",
+    "bytes": 22963,
+    "sha256": "2699a529b66723a222c2574993bfdcb77fb9ff57d431410149bb196b174a8856"
+  },
+  "replacements": [
+    {
+      "before": "\"\"\"Original-only main60 XY enrichment with no Finder queries.\n\nThe historical selector is never an input: every process rebuilds from the\nexact historical original journal, then freshly checks all new mirrored rows.\n\"\"\"",
+      "after": "\"\"\"Continue the verified main60 XY pool to its exact remaining image union.\n\nThe successful fresh receipt is authenticated separately from the original\nfailed run. Every pass reconstructs originals, never a saved selector.\n\"\"\"",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"format\"]==\"MAIN60-XY-ENRICHMENT-AUTHORITY-V1\"",
+      "after": "assert spec[\"format\"]==\"MAIN60-XY002-ENRICHMENT-AUTHORITY-V1\"",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"source_checkpoint\"]==\"a1482e31362781393741d5f6f5033770f5822e12\"",
+      "after": "assert spec[\"source_checkpoint\"]==\"9ecab291a6d2570f346a71c80432beb516c20c49\"",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"expected_rows\"]==35137 and spec[\"expected_duplicate_rows\"]==0\n    assert spec[\"expected_rebuild\"]=={\"records\":35137,\"covered\":7111252,\"retained_originals\":34942}\n    assert spec[\"expected_positive\"]=={\"bytes\":11242455,\n        \"sha256\":\"2153c6ab1b12484a9be400519d50066cdf0c636a28a839e22e45f99364e088f5\"}\n    assert spec[\"expected_selector\"]=={\"bytes\":28640980,\n        \"sha256\":\"04f00811105186d9b38703045d513fe1db4a943e75ef78f973a5feeb2681599a\"}",
+      "after": "assert spec[\"expected_rows\"]==43826 and spec[\"expected_duplicate_rows\"]==0\n    assert spec[\"expected_rebuild\"]=={\"records\":43826,\"covered\":7151149,\"retained_originals\":43631}\n    assert spec[\"expected_positive_bytes\"]==17002825\n    assert spec[\"expected_remaining_by_flag\"]=={\"0\":5915,\"1\":11,\"2\":3165,\"3\":5}\n    assert spec[\"expected_selector\"]=={\"bytes\":28640980,\n        \"sha256\":\"69961df8ede97f1e2e1b8e98869cbc1cfa6d4cbdfc2ae1854b37d7daed1e83c3\"}\n    assert spec[\"expected_retained\"]=={\"bytes\":3132634,\n        \"sha256\":\"71a3034361728d31f6451afd0408af6a79edfa9ed368b554e8f97a6945f2188b\"}",
+      "occurrences": 1
+    },
+    {
+      "before": "assert len(spec[\"positive_pieces\"])==13 and len(spec[\"runtime_copies\"])==11",
+      "after": "assert len(spec[\"positive_pieces\"])==14 and len(spec[\"runtime_copies\"])==11\n    assert spec[\"positive_pieces\"][-1]==spec[\"prior_xy\"][\"source_positive\"]",
+      "occurrences": 1
+    },
+    {
+      "before": "def prior008(spec):\n    p=spec[\"prior008\"];prefix=\"exploration/recovered_second_frontier001/adversarial/main60_continuation008\"\n    out=prefix+\"/runs/actions-49006422744-1\"\n    old=read(safe(p[\"authority\"]).read_bytes())\n    assert old[\"format\"]==\"MAIN60-VERIFIED-MEMORY-CONTINUATION008-AUTHORITY-V1\"\n    assert old[\"prefix\"]==prefix and old[\"source_checkpoint\"]==\"6e5e0eda9cad27a3b1ca6cc3d50f9456f3c7ffa0\"\n    assert len(old[\"files\"])==74 and old[\"runtime_copies\"]==spec[\"runtime_copies\"]\n    fixed={**{n:part(v) for n,v in old[\"files\"].items()},p[\"authority\"]:meta(safe(p[\"authority\"]))}\n    assert len(fixed)==75\n    assert all(n in spec[\"files\"] and part(spec[\"files\"][n])==v for n,v in fixed.items())\n    prep=read(safe(p[\"preparation\"]).read_bytes())\n    assert prep[\"format\"]==\"MAIN60-CONTINUATION008-PREPARATION-V1\"\n    assert prep[\"inputs\"]==fixed and prep[\"candidate_only\"] is True and prep[\"complete_source\"] is False\n    copies={out+\"/runtime/\"+n:part(old[\"files\"][source]) for n,source in old[\"runtime_copies\"].items()}\n    provenance=encoded({\"format\":\"MAIN60-CONTINUATION008-PRIVATE-COPIES-V1\",\n        \"candidate_only\":True,\"complete_source\":False,\"mapping\":old[\"runtime_copies\"],\n        \"source_inputs\":fixed,\"old_runtime_or_lease_reused\":False})\n    copies[out+\"/runtime/copied_inputs.json\"]=meta_bytes(provenance)\n    assert prep[\"copies\"]==copies\n    prepared={**fixed,p[\"preparation\"]:meta(safe(p[\"preparation\"])),**copies}\n    assert len(prepared)==88\n    seed=read(safe(p[\"seed\"]).read_bytes())\n    assert seed[\"format\"]==\"MAIN60-CONTINUATION008-SEED-V1\" and seed[\"inputs\"]==prepared\n    assert seed[\"original_records\"]==33723 and seed[\"attempt_records\"]==30971\n    assert seed[\"duplicate_originals\"]==0 and seed[\"positive_prefix\"]==part(spec[\"positive_checkpoints\"][\"12\"])\n    assert seed[\"worker_lease_or_selector_seeded\"] is False\n    union=read(safe(p[\"union\"]).read_bytes())\n    assert union[\"format\"]==\"MAIN60-CONTINUATION008-FRESH-UNION-V1\" and union[\"inputs\"]==prepared\n    assert union[\"seed\"]==meta(safe(p[\"seed\"]))\n    assert union[\"input_originals\"]==33723 and union[\"covered\"]==7102469 and union[\"retained_originals\"]==33528\n    assert union[\"statistics\"][\"probes\"]==33723 and union[\"runtime_restored\"] is True\n    assert union[\"rss_ceiling_kib\"]==245760 and union[\"no_old_selector_or_source_validity_premise\"] is True\n    zero=read(safe(p[\"zero\"]).read_bytes())\n    assert zero[\"format\"]==\"MAIN60-CONTINUATION008-ZERO-QUERY-PASS-V1\" and zero[\"inputs\"]==prepared\n    assert zero[\"union_report\"]==meta(safe(p[\"union\"])) and zero[\"worker_lease\"]==meta(safe(p[\"worker_inputs\"]))\n    assert zero[\"covered\"]==7102469 and zero[\"retained_originals\"]==33528\n    assert zero[\"all_selector_flags_and_rows_equal\"] is True and zero[\"original_seed_unchanged\"] is True\n    old_lease=read(safe(p[\"worker_inputs\"]).read_bytes())\n    assert old_lease[\"format\"]==\"SHARED-EARLY0-MAIN60-DISCOVERY-INPUTS-V1\"\n    assert all(prepared.get(n)==v for n,v in old_lease[\"inputs\"].items())\n    result=read(safe(p[\"result\"]).read_bytes())\n    assert result[\"format\"]==\"MAIN60-CONTINUATION008-RUN-RESULT-V1\"\n    assert result[\"candidate_only\"] is True and result[\"complete_source\"] is False\n    assert result[\"error\"] is None and result[\"rounds_requested\"]==result[\"rounds_passed\"]==3\n    assert result[\"profile\"]==old[\"profile\"] and len(result[\"rounds\"])==3\n    assert sum(z[\"queries\"] for z in result[\"rounds\"])==1536\n    assert sum(z[\"positive_queries\"] for z in result[\"rounds\"])==1414\n    assert max(z[\"rss\"] for z in result[\"rounds\"])==219572\n    for k,z in enumerate(result[\"rounds\"]):\n        assert z[\"round\"]==k+1 and 0<=z[\"positive_queries\"]<=z[\"queries\"]<=512\n        assert z[\"rss\"]<=245760 and z[\"parameters\"][\"search_budget_seconds\"]==170\n        assert z[\"snapshot\"]==out+\"/work/snapshots/pass%03d\"%(3+2*k)\n    final=result[\"rounds\"][-1]\n    assert final[\"covered\"]==7111252 and final[\"retained_originals\"]==34942\n    assert final[\"positive\"]==spec[\"expected_positive\"]\n    assert final[\"remaining_by_flag\"]=={\"0\":45674,\"1\":11,\"2\":3299,\"3\":9}\n    manifest=read(safe(p[\"manifest\"]).read_bytes())\n    report=read(safe(p[\"report\"]).read_bytes())\n    assert manifest[\"candidate_only\"] is True and manifest[\"complete_source\"] is False\n    assert meta(safe(p[\"manifest\"]))==final[\"manifest\"]\n    assert manifest[\"files\"][\"report.json\"]==meta(safe(p[\"report\"]))\n    assert manifest[\"files\"][\"table.coverage\"]==spec[\"expected_selector\"]\n    assert manifest[\"files\"][\"classification.bin\"]==spec[\"expected_classification\"]\n    assert report[\"covered\"]==7111252 and report[\"retained_originals\"]==34942\n    assert report[\"remaining_by_flag\"]==final[\"remaining_by_flag\"]\n    assert report[\"imports_done\"] is True and report[\"rejected_actual_candidates\"]==0\n    return {\"run_id\":49006422744,\"job_id\":150734977394,\n        \"source_head\":\"0b4c9eece4527ab67aedbe751df92c9901e9ae55\",\n        \"static_inputs\":75,\"prepared_inputs\":88,\"candidate_only\":True,\"complete_source\":False,\n        \"final_originals\":35137,\"covered\":7111252,\"retained_originals\":34942,\n        \"new_actual_originals\":1414,\"native_queries\":1536,\"final_rss_kib\":219572,\n        \"fresh_rebuild_rss_kib\":119624,\"old_leases_or_selectors_reused\":False,\n        \"roles\":{key:meta(safe(path)) for key,path in p.items()}}\n\n",
+      "after": "def prior_xy(spec,out):\n    helper=load(HERE/\"bootstrap002.py\",\"main60_xy002_history\")\n    return helper.setup(spec,out/\"historical_bootstrap\",sys.modules[__name__])\n",
+      "occurrences": 1
+    },
+    {
+      "before": "provenance={\"format\":\"MAIN60-XY-PRIVATE-COPIES-V1\"",
+      "after": "provenance={\"format\":\"MAIN60-XY002-PRIVATE-COPIES-V1\"",
+      "occurrences": 1
+    },
+    {
+      "before": "def prepared(spec,out):\n    report=read((out/\"preparation.json\").read_bytes())\n    assert report[\"format\"]==\"MAIN60-XY-PREPARATION-V1\"\n    assert report[\"candidate_only\"] is True and report[\"complete_source\"] is False\n    assert report[\"inputs\"]==inputs(spec)\n    _,copies=copy_metadata(spec,out)\n    assert report[\"copies\"]==copies\n    pins={**report[\"inputs\"],str((out/\"preparation.json\").relative_to(ROOT)):meta(out/\"preparation.json\"),**copies}\n    recheck(pins)\n    return pins\n\n",
+      "after": "def prepared(spec,out):\n    report=read((out/\"preparation.json\").read_bytes())\n    assert report[\"format\"]==\"MAIN60-XY002-PREPARATION-V1\"\n    assert report[\"candidate_only\"] is True and report[\"complete_source\"] is False\n    assert report[\"inputs\"]==inputs(spec)\n    _,copies=copy_metadata(spec,out)\n    assert report[\"copies\"]==copies\n    previous=spec[\"prior_xy\"]\n    old=read(safe(previous[\"verified\"]).read_bytes())\n    assert report[\"history_inputs\"]==old[\"inputs\"] and len(old[\"inputs\"])==151\n    expected_history={str((out/\"historical_bootstrap/bootstrap.json\").relative_to(ROOT)):\n        meta(safe(previous[\"bootstrap\"]))}\n    assert report[\"history_bootstrap\"]==expected_history\n    pins={}\n    for part_map in (report[\"inputs\"],report[\"history_inputs\"],expected_history,copies,\n                    {str((out/\"preparation.json\").relative_to(ROOT)):meta(out/\"preparation.json\")}):\n        for name,pin in part_map.items():\n            assert name not in pins or pins[name]==pin,name\n            pins[name]=pin\n    recheck(pins)\n    return dict(sorted(pins.items()))\n",
+      "occurrences": 1
+    },
+    {
+      "before": "def prepare(spec,out):\n    assert not out.exists()\n    fixed=inputs(spec);old=bridge(spec)\n    premise=old.operational_premise(spec);prior=prior008(spec)\n    out.mkdir(parents=True)\n    for name,source in spec[\"runtime_copies\"].items():\n        rel=Path(name);assert not rel.is_absolute() and \"..\" not in rel.parts\n        exact(out/\"runtime\"/rel,safe(source).read_bytes())\n    provenance,copies=copy_metadata(spec,out)\n    exact(out/\"runtime/copied_inputs.json\",encoded(provenance))\n    exact(out/\"preparation.json\",encoded({\"format\":\"MAIN60-XY-PREPARATION-V1\",\n        \"candidate_only\":True,\"complete_source\":False,\"inputs\":fixed,\"copies\":copies,\n        \"operational_premise\":premise,\"prior008\":prior}))\n    pins,r,_,_=runtime(spec,out)\n    (out/\"work\").mkdir()\n    target=out/\"seed/positive.jsonl\";target.parent.mkdir()\n    seen=set();count=0;total=0;h=hashlib.sha256();checkpoints={}\n    with target.open(\"xb\") as output:\n        for number,name in enumerate(spec[\"positive_pieces\"],1):\n            with safe(name).open(\"rb\") as source:\n                for line in source:\n                    row=old.original(line,r);key=r.encoded(row)\n                    assert key not in seen;seen.add(key)\n                    x=r.d.decode(read(line)[\"witness\"])\n                    holes=r.d.holes(x)\n                    q,=frozenset(row[0])-r.d.BEFORE\n                    assert not holes or holes=={q}\n                    assert output.write(line)==len(line)\n                    h.update(line);count+=1;total+=len(line)\n            if str(number) in spec[\"positive_checkpoints\"]:\n                got={\"records\":count,\"bytes\":total,\"sha256\":h.hexdigest()}\n                assert got==spec[\"positive_checkpoints\"][str(number)]\n                checkpoints[str(number)]=got\n        output.flush();os.fsync(output.fileno())\n    assert count==35137 and meta(target)==spec[\"expected_positive\"]\n    seen.clear();gc.collect()\n    exact(out/\"seed.json\",encoded({\"format\":\"MAIN60-XY-SEED-V1\",\"candidate_only\":True,\n        \"complete_source\":False,\"inputs\":pins,\"original_records\":count,\n        \"duplicate_originals\":0,\"positive_seed\":meta(target),\"checkpoints\":checkpoints,\n        \"saved_selector_or_worker_lease_seeded\":False,\"attempts_seeded\":False,\n        \"native_queries\":0,\"union_coverage_claim\":False}))\n    recheck(pins)\n    print(encoded({\"phase\":\"prepare\",\"original_records\":count,\n        \"positive_seed\":meta(target),\"native_queries\":0}).decode(),end=\"\",flush=True)\n\n\ndef seed_check(spec,out):\n    pins=prepared(spec,out);seed=read((out/\"seed.json\").read_bytes())\n    assert seed[\"format\"]==\"MAIN60-XY-SEED-V1\" and seed[\"inputs\"]==pins\n    assert seed[\"candidate_only\"] is True and seed[\"complete_source\"] is False\n    assert seed[\"original_records\"]==35137 and seed[\"duplicate_originals\"]==0\n    assert seed[\"positive_seed\"]==spec[\"expected_positive\"]==meta(out/\"seed/positive.jsonl\")\n    assert seed[\"checkpoints\"]==spec[\"positive_checkpoints\"]\n    assert seed[\"saved_selector_or_worker_lease_seeded\"] is False and seed[\"attempts_seeded\"] is False\n    return pins,seed\n\n",
+      "after": "def prepare(spec,out):\n    assert not out.exists()\n    fixed=inputs(spec);old=bridge(spec)\n    out.mkdir(parents=True)\n    previous=prior_xy(spec,out)\n    for name,source in spec[\"runtime_copies\"].items():\n        rel=Path(name);assert not rel.is_absolute() and \"..\" not in rel.parts\n        exact(out/\"runtime\"/rel,safe(source).read_bytes())\n    provenance,copies=copy_metadata(spec,out)\n    exact(out/\"runtime/copied_inputs.json\",encoded(provenance))\n    exact(out/\"preparation.json\",encoded({\"format\":\"MAIN60-XY002-PREPARATION-V1\",\n        \"candidate_only\":True,\"complete_source\":False,\"inputs\":fixed,\"copies\":copies,\n        \"history_inputs\":previous[\"history_inputs\"],\n        \"history_bootstrap\":previous[\"history_bootstrap\"],\"prior_xy\":previous[\"summary\"]}))\n    pins,r,_,_=runtime(spec,out)\n    (out/\"work\").mkdir()\n    target=out/\"seed/positive.jsonl\";target.parent.mkdir()\n    seen=set();count=0;total=0;h=hashlib.sha256();checkpoints={};pieces=[]\n    with target.open(\"xb\") as output:\n        for number,name in enumerate(spec[\"positive_pieces\"],1):\n            pin=meta(safe(name));assert pins.get(name)==pin\n            before=count\n            with safe(name).open(\"rb\") as source:\n                for line in source:\n                    row=old.original(line,r);key=r.encoded(row)\n                    assert key not in seen;seen.add(key)\n                    x=r.d.decode(read(line)[\"witness\"])\n                    holes=r.d.holes(x)\n                    q,=frozenset(row[0])-r.d.BEFORE\n                    assert not holes or holes=={q}\n                    assert output.write(line)==len(line)\n                    h.update(line);count+=1;total+=len(line)\n            pieces.append({\"path\":name,\"pin\":pin,\"records\":count-before})\n            if str(number) in spec[\"positive_checkpoints\"]:\n                got={\"records\":count,\"bytes\":total,\"sha256\":h.hexdigest()}\n                assert got==spec[\"positive_checkpoints\"][str(number)]\n                checkpoints[str(number)]=got\n        output.flush();os.fsync(output.fileno())\n    assert count==43826 and total==spec[\"expected_positive_bytes\"]==17002825\n    assert pieces[-1][\"records\"]==8689 and pieces[-1][\"pin\"]=={\n        \"bytes\":5760370,\"sha256\":\"2a4e08fdc90ebae6366c8a3f9f74e4e61a0afefc484ffff37211d50ed6dcd3e0\"}\n    seed_pin={\"bytes\":total,\"sha256\":h.hexdigest()}\n    assert meta(target)==seed_pin\n    seen.clear();gc.collect()\n    exact(out/\"seed.json\",encoded({\"format\":\"MAIN60-XY002-SEED-V1\",\"candidate_only\":True,\n        \"complete_source\":False,\"inputs\":pins,\"original_records\":count,\n        \"duplicate_originals\":0,\"positive_seed\":seed_pin,\"checkpoints\":checkpoints,\"pieces\":pieces,\n        \"ordered_authenticated_piece_concatenation\":True,\"successful_fresh_receipt\":meta(safe(spec[\"prior_xy\"][\"verified\"])),\n        \"saved_selector_or_worker_lease_seeded\":False,\"attempts_seeded\":False,\n        \"native_queries\":0,\"union_coverage_claim\":False}))\n    recheck(pins)\n    print(encoded({\"phase\":\"prepare\",\"original_records\":count,\n        \"positive_seed\":seed_pin,\"native_queries\":0}).decode(),end=\"\",flush=True)\n\n\ndef seed_check(spec,out):\n    pins=prepared(spec,out);seed=read((out/\"seed.json\").read_bytes())\n    assert seed[\"format\"]==\"MAIN60-XY002-SEED-V1\" and seed[\"inputs\"]==pins\n    assert seed[\"candidate_only\"] is True and seed[\"complete_source\"] is False\n    assert seed[\"original_records\"]==43826 and seed[\"duplicate_originals\"]==0\n    assert seed[\"positive_seed\"]==meta(out/\"seed/positive.jsonl\")\n    assert seed[\"positive_seed\"][\"bytes\"]==spec[\"expected_positive_bytes\"]==17002825\n    assert seed[\"checkpoints\"]==spec[\"positive_checkpoints\"]\n    assert seed[\"ordered_authenticated_piece_concatenation\"] is True\n    assert seed[\"successful_fresh_receipt\"]==meta(safe(spec[\"prior_xy\"][\"verified\"]))\n    assert len(seed[\"pieces\"])==14 and [z[\"path\"] for z in seed[\"pieces\"]]==spec[\"positive_pieces\"]\n    assert sum(z[\"records\"] for z in seed[\"pieces\"])==43826 and seed[\"pieces\"][-1][\"records\"]==8689\n    assert all(z[\"pin\"]==pins[z[\"path\"]]==meta(safe(z[\"path\"])) for z in seed[\"pieces\"])\n    assert seed[\"saved_selector_or_worker_lease_seeded\"] is False and seed[\"attempts_seeded\"] is False\n    return pins,seed\n\n",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-XY-FRESH-RECONSTRUCTION-V1",
+      "after": "MAIN60-XY002-FRESH-RECONSTRUCTION-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-XY-PLAN-V1",
+      "after": "MAIN60-XY002-PLAN-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-XY-RUN-RESULT-V1",
+      "after": "MAIN60-XY002-RUN-RESULT-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-XY-EXPORT-V1",
+      "after": "MAIN60-XY002-EXPORT-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "MAIN60-XY-LOG-ENVELOPE-V1",
+      "after": "MAIN60-XY002-LOG-ENVELOPE-V1",
+      "occurrences": 1
+    },
+    {
+      "before": "for name in (\"preparation.json\",\"seed.json\",\"geometry.json\",\"census.json\",\"run_plan.json\",",
+      "after": "for name in (\"preparation.json\",\"historical_bootstrap/bootstrap.json\",\"seed.json\",\"geometry.json\",\"census.json\",\"run_plan.json\",",
+      "occurrences": 1
+    },
+    {
+      "before": "print(\"MAIN60_XY_ENRICHMENT001_BEGIN \"+encoded(header).decode().strip(),flush=True)\n    text=base64.b64encode(packed).decode()\n    for i in range(0,len(text),4096):print(text[i:i+4096],flush=True)\n    print(\"MAIN60_XY_ENRICHMENT001_END\",flush=True)",
+      "after": "print(\"MAIN60_XY_ENRICHMENT002_BEGIN \"+encoded(header).decode().strip(),flush=True)\n    text=base64.b64encode(packed).decode()\n    for i in range(0,len(text),4096):\n        print(\"MAIN60_XY_ENRICHMENT002_CHUNK \"+str(i//4096)+\" \"+text[i:i+4096],flush=True)\n    print(\"MAIN60_XY_ENRICHMENT002_END \"+header[\"gzip\"][\"sha256\"],flush=True)",
+      "occurrences": 1
+    },
+    {
+      "before": "core=load(HERE/\"enrich.py\",\"main60_xy_enrichment_core\")",
+      "after": "core=load(HERE/\"enrich.py\",\"main60_xy002_enrichment_core\")",
+      "occurrences": 1
+    },
+    {
+      "before": "geometry=load(HERE/\"geometry.py\",\"main60_xy_geometry\")",
+      "after": "geometry=load(safe(spec[\"geometry\"]),\"main60_xy002_geometry\")",
+      "occurrences": 1
+    },
+    {
+      "before": "args=parser.parse_args();spec=authenticate(args.authority_sha256)",
+      "after": "args=parser.parse_args();sys.dont_write_bytecode=True\n    spec=authenticate(args.authority_sha256)",
+      "occurrences": 1
+    },
+    {
+      "before": "BRIDGE=load(path,\"main60_xy_frozen008_bridge\")",
+      "after": "BRIDGE=load(path,\"main60_xy002_frozen008_bridge\")",
+      "occurrences": 1
+    }
+  ],
+  "additional_helper": {
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/bootstrap002.py",
+    "blob": "06fb4eb7e65778a12e0b3186ebb10c9b5bdf0fa3",
+    "bytes": 11061,
+    "sha256": "d6360f3a0c44a021f5a8c99dfbf12678b3203c36dc56c0269639456a457bfef7"
+  },
+  "unchanged_core_draft": {
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/draft001/enrich.py",
+    "git_blob": "9f1a13aa62f375d2cf345b9a5e5532defd5ac6ee",
+    "bytes": 24125,
+    "sha256": "28d9712d6a7360bade490037a5c2cdf198c481742efa2b42b1760b876877e8bc"
+  },
+  "no_native_run": true,
+  "scope": "New receipt-bound pool and output; no admission, native, RSS, deadline, or Finder-query change. Numbered export framing only. New bridge alias is distinct from the unchanged nested historical001 bridge."
+}

@@ -1,0 +1,94 @@
+{
+  "format": "MAIN60-XY002-OUTER-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "winning_attack",
+  "basis": "9ecab291a6d2570f346a71c80432beb516c20c49",
+  "scope": "Read-only CLI, lifecycle, current-pin completion and numbered export boundary. Successful151-input receipt and seed/restoration mathematics are covered separately by components.",
+  "reviewed_files": {
+    "driver": {
+      "git_blob": "fd6b74f038c680c3919d2004481c0daeb221781f",
+      "bytes": 22963,
+      "sha256": "2699a529b66723a222c2574993bfdcb77fb9ff57d431410149bb196b174a8856"
+    },
+    "authority": {
+      "git_blob": "ef4e5e5abb9e719287bceb91cdcb91242b957159",
+      "bytes": 43388,
+      "sha256": "6df2f28bf1719db65a101b5b10c2f395820c72634dc6cde46ff92393dcba4ee6"
+    },
+    "workflow": {
+      "git_blob": "7959bb268d171a2c9bbafc7bd64edbdba2db8d93",
+      "bytes": 7324,
+      "sha256": "5b0c683bd4f4528645237613e1c17457b2b427f5f499c4cba9f7d0f375b1424d"
+    },
+    "driver_delta": {
+      "git_blob": "db22b955e2b37da743b1ff1b2ceeb6eff4866a5a",
+      "bytes": 22071,
+      "sha256": "5c7e4d8126e9333b7ec75f6ed6170cad62c4c3940127d035edf4ac2f558dfff4"
+    },
+    "workflow_delta": {
+      "git_blob": "831f13b62e6c14260571badea8c603055ead8db5",
+      "bytes": 3302,
+      "sha256": "e038369e610a0db273b150aa056ec75b6871934da94e06684457df514f82ef80"
+    },
+    "delivery": {
+      "git_blob": "ecbf3c406b47768518c07e8c6a2d4bbb8e0fbb92",
+      "bytes": 2651,
+      "sha256": "e377e6b523581d2c7547234c5cbdce9441ea72a539274a32c4dbe4bab1f6e118"
+    }
+  },
+  "additional_reviewed_files": {
+    "README": {
+      "git_blob": "46de063fa92df12f8dc960a725940c2ad5674656",
+      "bytes": 3525,
+      "sha256": "a14b3f93e4336b2fe3a24e51ad9c49b4109edb2caee9d6a06ad57e009439a3b4"
+    },
+    "original_driver": {
+      "git_blob": "9f7e7c2ee09581065154022b02ae368043604fb5",
+      "bytes": 25961,
+      "sha256": "74b4583bcd09507855dcee09a6cc4e851528c15c5656c52269ed1031309449a8"
+    },
+    "original_workflow": {
+      "git_blob": "74b2ba62b94a7fb5affad38677ce6ea0f76c320c",
+      "bytes": 7041,
+      "sha256": "143fa27c69d2b924682f291a19bad5d6bde5e3c85e37b54e071f174e95e685e4"
+    }
+  },
+  "complementary_review": {
+    "git_blob": "d48658a711c7886cafe2fbe0dc679842bca7a4cb",
+    "bytes": 4334,
+    "sha256": "b4c69effb6427ff0ebeb403a8b2ae4f31ae98a4df958e09f93278ce65e599af5"
+  },
+  "mechanical_checks": {
+    "driver": {
+      "edits": 20,
+      "exact_reproduction": true
+    },
+    "workflow": {
+      "edits": 13,
+      "exact_reproduction": true
+    },
+    "final_alias_only": true
+  },
+  "findings": [
+    "All final fetched text was checked against its Git identity, byte count and SHA256. The20 driver replacements and13 workflow replacements reproduce the final files exactly from the frozen001 donors.",
+    "The final driver differs from the previously read002 draft only in the private bridge module alias.002 uses main60_xy002_frozen008_bridge, avoiding collision when the unchanged historical checker loads001. The bridge remains cached per002 driver process; its lifecycle and managed children share that instance.",
+    "Mandatory pre-import workflow authentication binds the exact authority and129 listed inputs, verifies HEAD equals the observed workflow commit and requires immutable100 ancestry. Existing historical files are compared byte-for-byte with100; executable new files are compiled after authentication. No ref or publication operation is present.",
+    "Prepared completion still requires130 current static pins, the exact151-input successful history closure, collision-equal union maps, private copies and preparation metadata. Every phase and final status rechecks the prepared map. Historical restoration and accepted original-only baseline are not replaced by candidate metadata.",
+    "The CLI accepts only prepare, phase, check, run, export and termination-preflight, with an exact authority hash and output strictly beneath this package's runs directory. Driver/child locks and the common writer lock separate active writing from exported snapshots.",
+    "SIGTERM/SIGINT use the unchanged reviewed lifecycle helper. Managed groups stop/reap on unwind; export executes under the cleanup flag and writer lock. The final alias change does not alter managed-child or scheduler logic.",
+    "Bounds remain240MiB, zero Finder queries, at most4096 donor proposals in each of three170-second phases,900-second managed children and3900-second scheduler. A phase starts only with1900 seconds left; a separate final fresh check requires1000 seconds remaining. The110-minute job and70-minute run step leave bounded preparation/export margins.",
+    "A successful latest candidate summary requires a current fresh-check manifest, exact five snapshot files, current prepared pins, current journal hashes, restored runtime, no saved-selector input and final integer RSS within245760KiB. A missing/stale snapshot becomes explicit diagnostics rather than fresh coverage.",
+    "Export preserves both complete and torn journal bytes, phase/progress/lease/census/preparation reports and bounded log tails. Full logs, seed, selectors, retained tables and runtime remain in the unconditional artifact. Each exported member is byte/hash-bound and bounded to16MiB, raw JSON to64MiB; deterministic gzip carries full raw/gzip hashes.",
+    "The new numbered BEGIN/CHUNK/END framing preserves exact gzip bytes, ordered chunk indices and final chunk count. The completion marker is written only after the END line is flushed. Normal, fallback and retry exports require successful code authentication; no incomplete or absent fresh snapshot becomes a source-completion claim.",
+    "Workflow pins all three Actions, uses contents:read, persist-credentials:false, narrow code paths and separate noncancelling concurrency. Output directories do not retrigger the workflow. Artifact upload remains unconditional."
+  ],
+  "not_claimed": [
+    "No Python/native or source/certificate replay.",
+    "No independent repetition of the complementary151-input mathematical seed review.",
+    "No result or future coverage gain from this unlaunched package.",
+    "No complete-source, opening or game-value claim."
+  ],
+  "complete_source": false,
+  "no_native_execution": true,
+  "no_ref_mutation": true
+}

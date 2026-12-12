@@ -1,0 +1,82 @@
+{
+  "format": "MAIN60-XY002-WORKFLOW-DELTA-V1",
+  "original": {
+    "bytes": 7041,
+    "sha256": "143fa27c69d2b924682f291a19bad5d6bde5e3c85e37b54e071f174e95e685e4",
+    "git_blob": "74b2ba62b94a7fb5affad38677ce6ea0f76c320c"
+  },
+  "private": {
+    "bytes": 7324,
+    "sha256": "5b0c683bd4f4528645237613e1c17457b2b427f5f499c4cba9f7d0f375b1424d",
+    "git_blob": "7959bb268d171a2c9bbafc7bd64edbdba2db8d93"
+  },
+  "replacements": [
+    {
+      "before": "name: Enrich main60 by exact XY proposals without Finder",
+      "after": "name: Finish the verified main60 XY image union",
+      "occurrences": 1
+    },
+    {
+      "before": "main60_xy_enrichment001",
+      "after": "main60_xy_enrichment002",
+      "occurrences": 8
+    },
+    {
+      "before": "main60-xy-enrichment001",
+      "after": "main60-xy-enrichment002",
+      "occurrences": 2
+    },
+    {
+      "before": "      - 'exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/geometry.py'",
+      "after": "      - 'exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/bootstrap002.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/driver_delta001.json'",
+      "occurrences": 1
+    },
+    {
+      "before": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+      "after": "ef4e5e5abb9e719287bceb91cdcb91242b957159",
+      "occurrences": 1
+    },
+    {
+      "before": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40",
+      "after": "6df2f28bf1719db65a101b5b10c2f395820c72634dc6cde46ff92393dcba4ee6",
+      "occurrences": 1
+    },
+    {
+      "before": "assert spec[\"format\"]==\"MAIN60-XY-ENRICHMENT-AUTHORITY-V1\"",
+      "after": "assert spec[\"format\"]==\"MAIN60-XY002-ENRICHMENT-AUTHORITY-V1\"",
+      "occurrences": 1
+    },
+    {
+      "before": "a1482e31362781393741d5f6f5033770f5822e12",
+      "after": "9ecab291a6d2570f346a71c80432beb516c20c49",
+      "occurrences": 1
+    },
+    {
+      "before": "          assert len(spec[\"files\"])==91",
+      "after": "          subprocess.run([\"git\",\"-C\",str(root),\"merge-base\",\"--is-ancestor\",\n              spec[\"source_checkpoint\"],os.environ[\"GITHUB_SHA\"]],check=True,timeout=30)\n          assert len(spec[\"files\"])==129",
+      "occurrences": 1
+    },
+    {
+      "before": "print(\"Exact91 inputs authenticated. Rebuild35137 originals to7111252; at most12288 XY donor proposals, zero Finder queries.\",flush=True)",
+      "after": "print(\"Exact 129 inputs authenticated. Rebuild 43,826 originals to 7,151,149; at most 1,998 additional positions, zero Finder queries.\",flush=True)",
+      "occurrences": 1
+    },
+    {
+      "before": "Prepare the exact original-only baseline and new lease",
+      "after": "Restore immutable history and prepare the verified original pool",
+      "occurrences": 1
+    },
+    {
+      "before": "Rebuild and try at most12288 mirrored donors with zero Finder queries",
+      "after": "Rebuild and exhaust the bounded remaining XY donor set",
+      "occurrences": 1
+    },
+    {
+      "before": "Always export stopped new journals census and diagnostics",
+      "after": "Always export numbered stopped journals census and diagnostics",
+      "occurrences": 1
+    }
+  ],
+  "no_native_run": true,
+  "no_repository_ref_mutation": true
+}

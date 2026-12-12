@@ -123,7 +123,7 @@ def module(path,name):
     return value
 
 def validate_pool(spec):
-    """Authenticate the immutable XY reports; never load their selector."""
+    """Authenticate failed XY data and its separate fresh-only receipt; no selector input."""
     p=spec["pool"]
     xy=module(safe(p["driver"]),"main60_pilot_xy_authority")
     old=xy.authenticate(p["authority_sha256"])
@@ -158,27 +158,135 @@ def validate_pool(spec):
     assert lease["census"]==meta(safe(p["census"])) and lease["geometry"]==meta(safe(p["geometry"]))
     assert lease["limits"]==old["limits"] and lease["original_only_reconstruction"] is True
     assert lease["saved_selectors_used"] is False and lease["native_queries"]==0
-    pointer=load(safe(p["latest"]));report=load(safe(p["report"]));manifest=load(safe(p["manifest"]))
-    snapshot=(ROOT/pointer["snapshot"]).resolve()
-    assert snapshot.parent==run and snapshot.name.startswith("check")
-    assert p["report"]==str((snapshot/"report.json").relative_to(ROOT))
-    assert p["manifest"]==str((snapshot/"manifest.json").relative_to(ROOT))
-    assert pointer["manifest"]==meta(safe(p["manifest"]))
-    assert manifest["candidate_only"] is True and manifest["complete_source"] is False
-    assert set(manifest["files"])=={"selector.bin","classification.bin","retained.json","remaining.json","report.json"}
-    assert manifest["files"]["report.json"]==meta(safe(p["report"]))
-    assert report["files"]=={n:v for n,v in manifest["files"].items() if n!="report.json"}
-    assert report["format"]=="MAIN60-XY-FRESH-RECONSTRUCTION-V1" and report["inputs"]==prepared
+    # The failed source and the separate fresh-only result are distinct premises.
+    result=load(safe(p["run_result"]))
+    assert result["format"]=="MAIN60-XY-RUN-RESULT-V1"
+    assert result["candidate_only"] is True and result["complete_source"] is False
+    assert result["fresh_final_reconstruction_passed"] is False and result["error"] is not None
+    assert result["passes_finished"]==result["passes_requested"]==3
+    assert result["native_queries"]==0 and result["limits"]==old["limits"]
+    f=p["fresh_check"]
+    assert f["kind"]=="MAIN60-XY-RECOVERY-FRESH-CHECK-V1"
+    assert f["authority_sha256"]=="911e96339878f38bbe516c20fe6c3557cd3eeca7515a5f5d8dc36b1b22999603"
+    fresh_raw=safe(f["authority"]).read_bytes()
+    assert hashlib.sha256(fresh_raw).hexdigest()==f["authority_sha256"]
+    fresh=read(fresh_raw)
+    assert fresh["format"]=="MAIN60-XY-FRESH-CHECK-AUTHORITY-V1"
+    assert fresh["bound"] is True and fresh["candidate_only"] is True and fresh["complete_source"] is False
+    assert fresh["source_checkpoint"]=="34f6257d7639b6d59a4b10f0021e3c0d34372046"
+    assert fresh["prefix"]=="exploration/recovered_second_frontier001/components/main60_xy_fresh_check001"
+    assert fresh["source"]["run_prefix"]==p["run_prefix"]
+    assert fresh["source"]["authority"]==p["authority"] and fresh["source"]["driver"]==p["driver"]
+    fresh_fixed={n:part(pin) for n,pin in fresh["files"].items()}
+    fresh_fixed[f["authority"]]=meta(safe(f["authority"]))
+    assert len(fresh_fixed)==118 and all(inputs(spec).get(n)==pin for n,pin in fresh_fixed.items())
+    recheck(fresh_fixed)
+    def union(*maps):
+        combined={}
+        for values in maps:
+            for name,pin in values.items():
+                pin=part(pin)
+                assert name not in combined or combined[name]==pin,name
+                combined[name]=pin
+        return dict(sorted(combined.items()))
+    original_records={p["run_prefix"]+"/"+name:part(pin)
+                      for name,pin in fresh["bundle"]["members"].items()}
+    assert len(original_records)==18
+    restored=union(original_records,copies,
+                   {p["run_prefix"]+"/seed/positive.jsonl":old["expected_positive"]})
+    assert len(restored)==31 and p["restored_inputs"]==restored
+    assert all(inputs(spec).get(n)==pin for n,pin in restored.items())
+    recheck(restored)
+    fresh_out=ROOT/f["run_prefix"]
+    assert fresh_out.resolve()==fresh_out and fresh_out.is_relative_to(ROOT/fresh["prefix"]/"runs")
+    assert fresh_out.name=="actions-"+str(f["run_id"])+"-"+str(f["attempt"])
+    expected_paths={"bootstrap":"bootstrap.json","lease":"inputs.json","report":"verified.json",
+                    "manifest":"manifest.json","completion":"completion.json","remaining":"check/remaining.json"}
+    assert all(f[name]==str((fresh_out/relative).relative_to(ROOT)) for name,relative in expected_paths.items())
+    assert p["report"]==f["report"] and p["manifest"]==f["manifest"] and p["remaining"]==f["remaining"]
+    boot=load(safe(f["bootstrap"]));fresh_lease=load(safe(f["lease"]))
+    report=load(safe(f["report"]));manifest=load(safe(f["manifest"]));completion=load(safe(f["completion"]))
+    assert boot["format"]=="MAIN60-XY-FRESH-CHECK-BOOTSTRAP-V1"
+    assert boot["candidate_only"] is True and boot["complete_source"] is False
+    assert boot["inputs"]==fresh_fixed and boot["source_records"]==original_records
+    generated=union(copies,{p["run_prefix"]+"/seed/positive.jsonl":old["expected_positive"]})
+    assert boot["restored_generated"]==generated and boot["original_source_inputs"]==prepared
+    assert boot["original_lease"]==meta(safe(p["lease"]))
+    assert boot["failed_output_and_lease_preserved"] is True and boot["worker_or_saved_selector_resumed"] is False
+    assert boot["native_queries"]==boot["search_passes"]==0
+    original_failure=boot["original_failure"]
+    assert original_failure["original_source_run"]==49012155102
+    assert original_failure["original_source_job"]==150753762903
+    assert original_failure["original_source_head"]=="516834451056c011452d2bcf6402ddc59f122d4f"
+    assert original_failure["original_run_failed"] is True
+    assert original_failure["original_fresh_final_reconstruction_passed"] is False
+    assert original_failure["original_result"]==meta(safe(p["run_result"]))
+    assert original_failure["search_phases_reexecuted"]==0
+    before_lease=union(fresh_fixed,prepared,original_records,generated,
+                       {f["bootstrap"]:meta(safe(f["bootstrap"]))})
+    assert len(before_lease)==150
+    assert fresh_lease["format"]=="MAIN60-XY-RECOVERY-FRESH-CHECK-LEASE-V1"
+    assert fresh_lease["candidate_only"] is True and fresh_lease["complete_source"] is False
+    assert fresh_lease["inputs"]==before_lease and fresh_lease["original_failed_run"]==original_failure
+    assert fresh_lease["original_lease"]==meta(safe(p["lease"]))
+    assert fresh_lease["no_saved_selector_input"] is True and fresh_lease["no_search_phase"] is True
+    assert fresh_lease["original_lease_authenticated_not_resumed"] is True
+    fresh_inputs=union(before_lease,{f["lease"]:meta(safe(f["lease"]))})
+    assert len(fresh_inputs)==151 and report["inputs"]==fresh_inputs
+    assert all(inputs(spec).get(n)==pin for n,pin in fresh_inputs.items())
+    recheck(fresh_inputs)
+    assert report["format"]=="MAIN60-XY-RECOVERY-FRESH-CHECK-V1"
+    assert report["complete_fresh_candidate_reconstruction"] is True
     assert report["candidate_only"] is True and report["complete_source"] is False
-    assert report["seed"]==meta(safe(p["seed"])) and report["lease"]==meta(safe(p["lease"]))
+    assert report["original_source_inputs"]==prepared and report["original_failure"]==original_failure
+    assert report["original_failed_result_unchanged"] is True and report["original_failed_lease_unchanged"] is True
+    assert report["fresh_check_lease"]==meta(safe(f["lease"]))
+    assert report["seed"]==meta(safe(p["seed"])) and report["original_lease"]==meta(safe(p["lease"]))
     assert report["census"]==meta(safe(p["census"]))
     assert report["all_new_originals_freshly_rechecked"] is True and report["saved_selectors_used"] is False
-    assert report["native_queries"]==0 and report["runtime_restored"] is True
-    assert report["rss_ceiling_kib"]==245760 and report["final_rss"]["current_rss_kib"]<=245760
-    for name in ("positive.jsonl","events.jsonl"):
-        assert report["journals"][name]==meta(safe(p["journals"][name]))
+    assert report["original_candidate_gain_claim_freshly_reproduced"] is True
+    assert report["native_queries"]==report["search_phases_reexecuted"]==0
+    assert report["runtime_restored"] is True and report["source_or_opening_completion_claim"] is False
+    assert report["rss_ceiling_kib"]==245760 and report["gc_cadence"]==64
+    assert report["setup_deadline_seconds"]==600 and report["child_timeout_seconds"]==900
+    assert report["live_RSS_check_after_each_accepted_row"] is True and report["final_full_gc"] is True
+    for key in ("before_clear","after_clear","final_rss"):
+        memory=report[key]
+        assert set(memory)=={"current_rss_kib","cyclic_objects_collected"}
+        assert type(memory["current_rss_kib"]) is int and 0<=memory["current_rss_kib"]<=245760
+        assert type(memory["cyclic_objects_collected"]) is int and memory["cyclic_objects_collected"]>=0
+    loaded=report["loaded_repository_python"]
+    assert report["loaded_repository_python_inputs_bound"] is True
+    assert loaded==sorted(set(loaded)) and all(name in fresh_inputs for name in loaded)
+    journal_pins={name:meta(safe(p["journals"][name])) for name in ("positive.jsonl","events.jsonl")}
+    assert report["journals"]==fresh_lease["journals"]==journal_pins
+    names={"baseline_selector.bin","baseline_retained.json","selector.bin",
+           "classification.bin","retained.json","remaining.json"}
+    assert set(report["files"])==names
+    assert manifest=={"format":"MAIN60-XY-RECOVERY-FRESH-CHECK-MANIFEST-V1",
+        "candidate_only":True,"complete_source":False,
+        "files":{**{"check/"+name:pin for name,pin in report["files"].items()},
+                 "verified.json":meta(safe(f["report"]))}}
+    assert report["files"]["baseline_selector.bin"]==old["expected_selector"]
+    assert report["files"]["classification.bin"]==old["expected_classification"]
+    assert report["baseline"]["input_originals"]==35137 and report["baseline"]["retained_originals"]==34942
+    assert report["baseline"]["covered"]==7111252
+    assert report["baseline"]["selector"]==old["expected_selector"]
+    assert report["baseline"]["classification"]==old["expected_classification"]
+    assert report["baseline"]["retained_rows"]==report["files"]["baseline_retained.json"]
+    assert completion["format"]=="MAIN60-XY-RECOVERY-FRESH-CHECK-COMPLETION-V1"
+    assert completion["candidate_only"] is True and completion["complete_source"] is False
+    assert completion["fresh_reconstruction_passed"] is True and completion["source_or_opening_completion_claim"] is False
+    assert completion["successful_check_step_required_by_workflow"] is True
+    assert completion["inputs"]==fresh_fixed and completion["verified"]==meta(safe(f["report"]))
+    assert completion["manifest"]==meta(safe(f["manifest"])) and completion["output"]==f["run_prefix"]
+    assert str(completion["new_source_run"])==str(f["run_id"]) and str(completion["new_source_attempt"])==str(f["attempt"])
+    assert completion["new_source_head"]==f["head"]
+    assert completion["original_source_run"]==49012155102 and completion["original_source_job"]==150753762903
+    assert completion["original_fresh_final_reconstruction_passed"] is False
+    assert completion["native_queries"]==completion["search_phases_reexecuted"]==0
     remaining=load(safe(p["remaining"]))
-    assert manifest["files"]["remaining.json"]==meta(safe(p["remaining"]))
+    assert report["files"]["remaining.json"]==meta(safe(p["remaining"]))
     assert remaining["candidate_only"] is True and remaining["complete_source"] is False
     ranks=remaining["indices"]
     assert ranks==sorted(set(ranks)) and all(type(i) is int and 0<=i<g.TOTAL for i in ranks)
@@ -188,17 +296,15 @@ def validate_pool(spec):
     assert report["symmetry_target_reached"]==(ranks==remaining["intersection"])
     if report["selected_donors_exhausted"]:
         assert ranks==remaining["intersection"] and remaining["selected_donors_not_resolved"]==[]
-    result=load(safe(p["run_result"]))
-    assert result["format"]=="MAIN60-XY-RUN-RESULT-V1"
-    assert result["candidate_only"] is True and result["complete_source"] is False
-    assert result["fresh_final_reconstruction_passed"] is True and result["error"] is None
-    assert result["native_queries"]==0 and result["limits"]==old["limits"]
     expected=p["expected"]
     assert expected=={
         "original_records":report["input_originals"],"retained_originals":report["retained_originals"],
         "covered":report["covered"],"remaining_by_flag":report["remaining_by_flag"],
         "selector":report["files"]["selector.bin"],"classification":report["files"]["classification.bin"],
         "retained_rows":report["files"]["retained.json"],"required_zeros":len(ranks)}
+    assert completion["fresh_candidate"]=={"input_originals":expected["original_records"],
+        "retained_originals":expected["retained_originals"],"covered":expected["covered"],
+        "remaining_by_flag":expected["remaining_by_flag"],"remaining_required":expected["required_zeros"]}
     assert expected["classification"]==old["expected_classification"]
     assert expected["original_records"]==35137+report["new_originals"]
     assert expected["retained_originals"]==34942+report["new_originals"]
@@ -235,7 +341,9 @@ def validate_pool(spec):
     return {"source_run":p["run_prefix"],"old_inputs":len(prepared),
             "original_records":expected["original_records"],"new_xy_originals":len(parsed["positive"]),
             "covered":expected["covered"],"retained_originals":expected["retained_originals"],
-            "old_selector_or_lease_reused":False,"expected":expected}
+            "old_selector_or_lease_reused":False,"expected":expected,
+            "original_failed_status_preserved":True,"fresh_check_run":f["run_prefix"],
+            "fresh_check_receipt":meta(safe(f["report"])),"fresh_check_inputs":len(fresh_inputs)}
 
 def legacy45(spec):
     source=safe(spec["legacy45"]["source"]);receipt=safe(spec["legacy45"]["receipt"])

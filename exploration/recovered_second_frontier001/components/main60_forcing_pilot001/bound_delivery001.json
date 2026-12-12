@@ -1,0 +1,155 @@
+{
+  "format": "MAIN60-FORCING-PILOT-BOUND-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "basis_checkpoint": "9ecab291a6d2570f346a71c80432beb516c20c49",
+  "prefix": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001",
+  "files": {
+    ".github/workflows/main60_forcing_pilot001.yml": {
+      "git_blob": "c54091f9465d23214af4d8cc694e3074e3173082",
+      "bytes": 13557,
+      "sha256": "0e118f18b775a51463e6f91756b7229a622dd2f932f7c4fc52ba0787c4e8ea25"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/README.md": {
+      "git_blob": "d10dc7ae3de334e2b7fc81e9361b1add15a8ef58",
+      "bytes": 6798,
+      "sha256": "833caaa888d6a3b4b546e41859447ea650e3e98f9d4079b3b319f5c7306225c4"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/authority.json": {
+      "git_blob": "33ed3e6428f12296945ccef179f91bce99363718",
+      "bytes": 60198,
+      "sha256": "f0dd6aa7d17f4537eb3384ab7ec3d4cbe30e41cc5d12e9d43dcdc26598ad39c0"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/boundary.py": {
+      "git_blob": "f6c36501ae3a6780a5cc49736ff51e6bd0cb19c1",
+      "bytes": 27483,
+      "sha256": "8805ae451e9d79c019ad991f7a2e5ade03d0c83f37db506418f748dfbfff0888"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/cold.py": {
+      "git_blob": "f5f8851f892025aa40e5bb8136b1c54033bc8440",
+      "bytes": 14077,
+      "sha256": "969041357f049dbba328065f9da0ece41e5ac31f9cc9900c17fe15bb9edbf204"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/driver.py": {
+      "bytes": 11829,
+      "sha256": "a6dbf82855ac6fd818bba6a1bfe5f6f54a60a5890f3091cdbb55b86f67bcce3d",
+      "git_blob": "49690ffb71641d8839cea5dca9702a673369daca"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/geometry.py": {
+      "git_blob": "a3d6121cede1596c92b4a2c2240f38fad269a10a",
+      "bytes": 10843,
+      "sha256": "3ec539f89ec2511eddcdf756e161787d5ca0bdcd8d2d4e5f66a880ec2edb8140"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/materialize.py": {
+      "git_blob": "d4226c6f6c083b41377e2527fd3315505f169beb",
+      "bytes": 20763,
+      "sha256": "9596aca874011d1abd8543e22d9d34f6edf2cdc5554de3b8b96026a2d9acbcaf"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/pool_delta002.json": {
+      "git_blob": "58b8e01290019f24117373aa0222f56a9dcd8d07",
+      "bytes": 25537,
+      "sha256": "09162862a86b2987a655da646c5d56f83827ed9b38331689b7b4057083d40532"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/preflight.py": {
+      "git_blob": "6b197bd78288888cd4b72e55edb88a8f3a01aeff",
+      "bytes": 8882,
+      "sha256": "338280121edf7ed31d9a45e90c144d16c6279d5371f2d117ed419979478dbd43"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/prepare.py": {
+      "git_blob": "f8d6837242f19f7b0cb1c1554973cba9d318564e",
+      "bytes": 10545,
+      "sha256": "44843553d4c89c30cbeb3491479160ac478f79f1014e544f6e5dadeb3e0c11fe"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/proposal.json": {
+      "git_blob": "191d7834664f4876a6b6505f6c0feb7ca6949b78",
+      "bytes": 5127,
+      "sha256": "02e4a544342f0441a89262e22c2692491a4fb0f0b7861ba8eb2494e6ee229a80"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/reviews/adversarial_pool002.json": {
+      "git_blob": "ff26c82a30dad5ac6f223bebe506028a0316d25b",
+      "bytes": 4036,
+      "sha256": "4700eb1e346c2dcce9db32cebe9277aa3a280a6128b41118dde0afb073422964"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/reviews/adversarial_pool_checks002.json": {
+      "git_blob": "d554da9f93d08bc52f1f46bd134e0c99ca91f5d7",
+      "bytes": 1113,
+      "sha256": "090dcbd5e236c220c755274785e8bc9b58b3e74765cb7eac19bee1f432882a11"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/reviews/winning_attack_outer001.json": {
+      "git_blob": "03cfbbe388b6eb5704a5637fd4105d73352074f1",
+      "bytes": 6092,
+      "sha256": "a3514eee9b6e6aee4fc700ccf4b845243520d4734e9f84385e713ee61dc9b7f8"
+    },
+    "exploration/recovered_second_frontier001/components/main60_forcing_pilot001/shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    }
+  },
+  "file_count": 16,
+  "workflow_path": ".github/workflows/main60_forcing_pilot001.yml",
+  "authority": {
+    "git_blob": "33ed3e6428f12296945ccef179f91bce99363718",
+    "bytes": 60198,
+    "sha256": "f0dd6aa7d17f4537eb3384ab7ec3d4cbe30e41cc5d12e9d43dcdc26598ad39c0"
+  },
+  "pool_receipt": {
+    "git_blob": "912014eec274131afb9fe7cb3275703f559fa3bc",
+    "bytes": 56496,
+    "sha256": "a6bb586366077fbcf6d670c7aca4b4373e5df7b79ec0000f566f320c682515ce"
+  },
+  "pool_originals": 43826,
+  "pool_retained": 43631,
+  "pool_covered": 7151149,
+  "pool_remaining": {
+    "quiet": 5915,
+    "four": 3165,
+    "fork": 5
+  },
+  "input_closure": {
+    "authority_files": 172,
+    "existing_before_restore": 141,
+    "exact_restored": 31,
+    "inclusive_authority": 173,
+    "current_prior_receipt": 151
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 600,
+    "reconstruction_seconds": 900,
+    "materialization_seconds": 900,
+    "cold_seconds": 1800,
+    "export_seconds": 300,
+    "maximum_parents": 128,
+    "native_queries": 0
+  },
+  "job_timeout_minutes": 120,
+  "changes": {
+    "boundary": "Only validate_pool changes; exact one-function delta in pool_delta002.json.",
+    "readme": "Binds the accepted fresh-only result and describes authenticated restoration.",
+    "new_authority_and_workflow": "Adds bound authority/proposal and reviewed workflow. Data-only restore precedes full current authentication.",
+    "preserved": [
+      "geometry.py",
+      "shadow_exchange.py",
+      "prepare.py",
+      "preflight.py",
+      "materialize.py",
+      "cold.py",
+      "driver.py",
+      "All five runtime/native donors",
+      "Existing45 finite payloads and receipt",
+      "Failed original XY result and lease",
+      "Successful fresh-only result and lease"
+    ]
+  },
+  "reviews": {
+    "pool": "ff26c82a30dad5ac6f223bebe506028a0316d25b",
+    "outer": "03cfbbe388b6eb5704a5637fd4105d73352074f1",
+    "prior_corrected_core": "4a1837a8f30bc3cc375bcbe77f9449e55a244e77",
+    "prior_cold": "5ec4e76cc032b21850b72cd61f9b3596c156fd8c",
+    "prior_shared_helper": "c7e985acee111b6c8480939a8fc67e5260058254"
+  },
+  "execution": "None. Root alone reviews, commits and launches.",
+  "scope": "Fresh no-Finder materialization of at most128 current single-four zeros, tactical first, exact45 excluded. Every111 child and required109 H9 obligation retained. Only an independently completed exact subset may receive a cold receipt; no whole source or opening claim."
+}
