@@ -1,0 +1,30 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "format": "MAIN60-CANDIDATE-JOURNAL-PREFIX-RECOVERY-V1",
+  "fresh_actual_certificate_replay_still_required": true,
+  "journals": {
+    "attempts": {
+      "complete_records": 5026,
+      "observed_source_bytes": 2106806,
+      "partial_tail_omitted": 0,
+      "saved_prefix": {
+        "bytes": 2106806,
+        "path": "exploration/recovery_checkpoint/progress041/main60_attempts_prefix001.jsonl",
+        "sha256": "3a71f9d597f71913bcd8bddff4ace2a32552f29c6a91503924746f7b744412ac"
+      },
+      "source_path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/discovery003/attempts.jsonl"
+    },
+    "positive": {
+      "complete_records": 10295,
+      "observed_source_bytes": 3306245,
+      "partial_tail_omitted": 0,
+      "saved_prefix": {
+        "bytes": 3306245,
+        "path": "exploration/recovery_checkpoint/progress041/main60_positive_prefix001.jsonl",
+        "sha256": "283d475a8d93e4c04c4884b9a6412ea5a615ca4e3a4903b0399c620b95e24b55"
+      },
+      "source_path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/discovery003/positive.jsonl"
+    }
+  }
+}

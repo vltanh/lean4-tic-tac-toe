@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe/exploration/recovery_checkpoint/second30_canonical/replay001/recover_canonical.py", line 683, in <module>
+    main()
+  File "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe/exploration/recovery_checkpoint/second30_canonical/replay001/recover_canonical.py", line 663, in main
+    seal(args)
+  File "/workspace/scratch/039dbd639a90/lean4-tic-tac-toe/exploration/recovery_checkpoint/second30_canonical/replay001/recover_canonical.py", line 220, in seal
+    assert outer['format'] == 'SECOND30-SECOND94-COMPLETED-INVENTORY-TRANSPORT-V1'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

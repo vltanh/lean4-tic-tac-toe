@@ -1,0 +1,38 @@
+{
+  "base_sha": "9619aef47cacd25137b1a13f568d0e3023c66b22",
+  "base_tree_sha": "a23d4f52aad4702208145cce9cff1417b2fb11e4",
+  "branch_name": "research/ordinary-five-cube",
+  "changed_file_count": 183,
+  "complete_first_position": false,
+  "complete_second_position": {
+    "O2": [
+      31,
+      62
+    ],
+    "X2": [
+      1,
+      123
+    ]
+  },
+  "empty_board_solved": false,
+  "known_second_choices": [
+    0,
+    4,
+    37,
+    57,
+    67,
+    87,
+    120,
+    121,
+    123,
+    124
+  ],
+  "new_canonical_gates": 33,
+  "repository_full_name": "vltanh/lean4-tic-tac-toe",
+  "third_inventory": 654,
+  "total_bytes": 10362635,
+  "unique_runtime_proof_inputs": 1718,
+  "sha": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "tree_sha": "57aee50c09dcd12c982cc13a2dd2f517b02cd9da",
+  "ci_status": "Pending new-head CI; all33 canonical local gates complete"
+}

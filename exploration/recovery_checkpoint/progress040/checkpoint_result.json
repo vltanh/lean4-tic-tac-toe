@@ -1,0 +1,29 @@
+{
+  "base_sha": "cf3fdc30ffd4e03eaad53df8de090a92cd073634",
+  "base_tree_sha": "68a29badb6d7c85a4ba91c36daee764e682e0d95",
+  "branch_name": "research/five-cube-recovery-checkpoint",
+  "canonical_inventory654_still_required": true,
+  "canonical_second123_gates_complete": 32,
+  "changed_file_count": 71,
+  "complete_early91_all_three_literal_H7_positions": 113,
+  "complete_literal_X5": [
+    1,
+    3,
+    33,
+    63,
+    93
+  ],
+  "earlier40_retimings_are_conditional": true,
+  "empty_board_solved": false,
+  "literal_forced_O5": 123,
+  "literal_pure_H7_positions": 6554,
+  "literal_seventh_bindings": 12995,
+  "literal_sixth_bindings": 115,
+  "new_kernel_checked_Lean_instance": false,
+  "repository_full_name": "vltanh/lean4-tic-tac-toe",
+  "scope": "All32 canonical second123 gates and exact release; complete literal forced123 fifth; earlier40 and first30 exact conditional reductions; frozen shared normal draft and one completed early91 literal.",
+  "shared_normal_controller_still_requires_early91_and_full_gate": true,
+  "total_bytes": 5903252,
+  "sha": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "tree_sha": "356c122ff9e9ea2b59108f289cdd284545cde0d0"
+}

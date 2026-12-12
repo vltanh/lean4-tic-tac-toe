@@ -1,0 +1,303 @@
+{
+  "archive": {
+    "bytes": 9390098,
+    "path": "exploration/recovery_checkpoint/progress041/four_final_and_shadows001.tar.gz",
+    "sha256": "f45c8d818802a51c7edfb95d78b4889405c5788498189806533fe18d053f6488"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "decompressed_hashes_checked": true,
+  "file_count": 72,
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/classification.bin": {
+      "bytes": 7160245,
+      "sha256": "2f1ac67b6fbfed6b6f02f237dfd858c0daa708e462411daacdea102a38b842e0"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/manifest.json": {
+      "bytes": 496,
+      "sha256": "eed5e41650f17866d1970ab7e663d409ba44ed649b1d88c14fb0c66559a3615f"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/report.json": {
+      "bytes": 788,
+      "sha256": "73dc370212c2c996b5e40e427b408b3c0b433f21b5f4b7d5dc7489ab695465ab"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/table.coverage": {
+      "bytes": 28640980,
+      "sha256": "c0431e7d775eed2840ff74cea3694349f4fd5abac576c8d2f787073cc40184e8"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/table.json": {
+      "bytes": 1239419,
+      "sha256": "1657da91cf2a942d2cf3e92ba2f75efc517f47d82e34709141f1491599f8deee"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/catalog.json": {
+      "bytes": 72838,
+      "sha256": "3baafc275f882c9b87c0bb9cfbc995ba27907dfa0b7b7a944a93f3c39328ad80"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/positive.jsonl": {
+      "bytes": 2259290,
+      "sha256": "3d99cba1d7feacbdef14d6daeb2842a8e3787e55af222b689cf0eb696cc64e7f"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/report.json": {
+      "bytes": 17384,
+      "sha256": "bb56dc10f93727041eba37e677bdf963e15e0147d0f5976f45c1441518943ae5"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1091.json": {
+      "bytes": 6576,
+      "sha256": "8aac62a1279e8550077a9df99491c3d374d70dcba6ea76c41ecdaef7e400bcae"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1092.json": {
+      "bytes": 6517,
+      "sha256": "515f65a0c390f2b3a2615c54763fd1aee451cc88f00c53cd95f017530f3ee2df"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1093.json": {
+      "bytes": 5730,
+      "sha256": "f1ab03e326800c2be9d0c32de1b20c82184259fed0af34fbb5f54f27c588e79c"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1094.json": {
+      "bytes": 5871,
+      "sha256": "b9292503feafb7753005e903b59e9bb828b32a14430c42d973ac930f2153ada9"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1099.json": {
+      "bytes": 4927,
+      "sha256": "1d57989cdce953213d703f2a60bb65bee2e9a0d417efaec72431c13dfeef0bf0"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1104.json": {
+      "bytes": 5521,
+      "sha256": "275ff5e72ab62ca845402d8d8a9bf9a8da82cbb914ab3048f0ed71499472a0c3"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1110.json": {
+      "bytes": 5342,
+      "sha256": "b5460fce8735ece9bea24632797ea0bc75e361252985490f4707a3cf942182f5"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1117.json": {
+      "bytes": 5660,
+      "sha256": "c05dc53484d1fb3ca7147dbaa924aa54d96a18a4fb50ca8f7e363e0bf3a44671"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1138.json": {
+      "bytes": 6025,
+      "sha256": "30854606e3ca3755f512550606f0075a9037dff346da7f490414bad59ce04d47"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1161.json": {
+      "bytes": 5292,
+      "sha256": "7eb4ff9b33d24d648d58eff7632f0e35fc49d7a079e74559a00d29d848656576"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1206.json": {
+      "bytes": 3289,
+      "sha256": "771861c47f8d9f14846a5ed228d655f2ec92efba669ac60ce60a53db132ec56e"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1261.json": {
+      "bytes": 5998,
+      "sha256": "090af0aea921fdd3b5171c0281d8b6c8b2639896281ba63b5a9b0e37636c3cc9"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1327.json": {
+      "bytes": 5402,
+      "sha256": "b56dc502eb370327b5bf770bf2aafc28d3d41dc04caa97768b837fe158b9b38a"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1495.json": {
+      "bytes": 6292,
+      "sha256": "0ab41c90dd75ee317d30fed9eaa922cd52b3b57019716c9a09aad8a34bb33ed7"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/1769.json": {
+      "bytes": 6168,
+      "sha256": "ab45682854835a666820165af4588e9da668d7b3af1a1d68362bc4caf16abd10"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/2001.json": {
+      "bytes": 5955,
+      "sha256": "3016c9fcdfc0b80ad6f98aa77776de9155f02f577e79d13de22e528e8034b4cf"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/2224.json": {
+      "bytes": 5204,
+      "sha256": "141b8aa370b1ca6f0970e0b1ca5652072350982dc5c4be1d0afd36216f355ff3"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/2379.json": {
+      "bytes": 6051,
+      "sha256": "1d7b508361d0cdf5b6617dc6140bb1e84112c1798477d2575de39a134c3ac8fd"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/2784.json": {
+      "bytes": 4972,
+      "sha256": "2937fd20469f9955ad5efc66de129d5d77465b6e29fc50f7f67c4dd9a53d2795"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/2939.json": {
+      "bytes": 6418,
+      "sha256": "7f21c69b644cb562bfe0a5afb240dbeee0f1723a8df30a6c78d34a2bcd55e5fc"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3044.json": {
+      "bytes": 6310,
+      "sha256": "49505350767c31eb768acb3416e83a9b5e07a30be53c071fe4c24d3fa7cb95ad"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3058.json": {
+      "bytes": 6343,
+      "sha256": "f111ae530815deb3432a7d40858b55ebaca45f8af0e903b504f2cac61d8e8560"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3197.json": {
+      "bytes": 6462,
+      "sha256": "4bab613c5c4ba991e26484d1431b7ad70a50641dc53d106c8e871926c84a1b67"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/34.json": {
+      "bytes": 6553,
+      "sha256": "e43f9d00f35bce0f2f5885cd84b8fc1d665247a5e520974241fbbe073b156262"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3441.json": {
+      "bytes": 6637,
+      "sha256": "68815a8787dea019cf47aff74150ff0d640de2bfd6854b4053d008a8be4561ed"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3464.json": {
+      "bytes": 6288,
+      "sha256": "3cdfb25cb303e0adda2f4ee3ea1ab705735878ae760938b44aa2eddc86e23646"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3471.json": {
+      "bytes": 6633,
+      "sha256": "6816d47fdbd41afababbfb59c4cc19c8fc056b2c7eb6e992809d9e3224a4a78a"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3475.json": {
+      "bytes": 6081,
+      "sha256": "33cb11b37c02a1a4d8f09162108cb590947407dd902a71cc7c7659bd41be21ca"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/3974.json": {
+      "bytes": 6589,
+      "sha256": "03b595512a55e6c3b476f7a81d2bb526e50dcd38389cb94c63d7c013abc2bf54"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4246.json": {
+      "bytes": 6587,
+      "sha256": "6d6b0902f4cf2577a58f43d8732edfceacbca8b53caf675fd3129f585addde21"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4247.json": {
+      "bytes": 6566,
+      "sha256": "8e5a603732b61438c9e024f20c5cea9783fadf49e389c7305a2a382bbc2de96d"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4248.json": {
+      "bytes": 5972,
+      "sha256": "9b5e6fba631b038bc76a29f3db3a2dcb6c41d5fd47e5c12d35fb1e40baa42758"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4249.json": {
+      "bytes": 6135,
+      "sha256": "e31b8b271385371069c37c89253866cb0a2de4ccf7375a51d4d0148a5463a8cb"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4254.json": {
+      "bytes": 5972,
+      "sha256": "cbf4b3922a487e542f14505a0928f2ec7734e0b8b9e200fbec497889d52c818e"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4259.json": {
+      "bytes": 4961,
+      "sha256": "66c9ef68e2ed27df8d43b640c7158b5f1c0b623172ccbfc859c8e3b4e8ad386f"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4265.json": {
+      "bytes": 5492,
+      "sha256": "827a701df2c37296d06dd655c52cab1e1359098cac91f14047921a5870a0a67e"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4272.json": {
+      "bytes": 6241,
+      "sha256": "1b7e67124f0d9ac5f9643b67aea2e19bbcb93f38e85a49a4b33e8a84a4b73176"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4276.json": {
+      "bytes": 6585,
+      "sha256": "deb08e8d6589c6b96e82351e4e0113c240e39fac91a94eba617da53feb5cace7"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4277.json": {
+      "bytes": 6563,
+      "sha256": "4511ff7b73a7a8b576dfb00c5dfb708c6fea70f22db0a82728c9e24f593cbf32"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4278.json": {
+      "bytes": 6354,
+      "sha256": "dad16547e9404b610b2c2b027a89ff1164742a9042f3782df27c6f9e8034263c"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4279.json": {
+      "bytes": 6507,
+      "sha256": "fc63a418c8d00412e0dc2947cdf276166f0f49b769973bc937b25ce93c245c4e"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4281.json": {
+      "bytes": 6372,
+      "sha256": "ff870275b36c4d2bada77ded8f818e056ad37642e36727a1f202fef7b6307d33"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4282.json": {
+      "bytes": 5744,
+      "sha256": "50aa3e5a68b6522d48c5afd4c8344d7dcb3fe3e9f56db210df53281fb3136ab0"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4283.json": {
+      "bytes": 6214,
+      "sha256": "ad0a595f617df1dda7b69f5b11d0d0596b03a068cedfbae0f74585db148416bb"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4284.json": {
+      "bytes": 6406,
+      "sha256": "3c5170dbd24f03520faaf429c5536f5af5981fe1b7d7d712b2d2f16ce26f6b34"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4289.json": {
+      "bytes": 5782,
+      "sha256": "7d681d4f981f849991c2e33d1e237bdd0f129c857d04f246e6a837e6b601f71d"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4294.json": {
+      "bytes": 5946,
+      "sha256": "7654e69ae73f7644c6b51e58371a7a9e37382e4ff584180d706b3fb8f0a1dcc6"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4299.json": {
+      "bytes": 5465,
+      "sha256": "37616a72052e29350cdcf0d9c668492b79e44235acd0e5d78f23d8fae79f8b60"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4304.json": {
+      "bytes": 5572,
+      "sha256": "add9bedbb3bdadcd5cf797c8f5b42d2051dd36d55876fdef09365d16dbe9089b"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4310.json": {
+      "bytes": 6502,
+      "sha256": "21f033903035f26e028dd7c0b702c6e679d8d78dee119193b2467ce939816655"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4315.json": {
+      "bytes": 6239,
+      "sha256": "6cf676f31f822e43ba21db7d8108ff53e8454a4f0a7b5e1e03f57d11be9ec669"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4322.json": {
+      "bytes": 6063,
+      "sha256": "ccb6e9064784497c101fa9bb101bbbc1c9f969ee3eb859e5c63b7c620db088fe"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4327.json": {
+      "bytes": 6330,
+      "sha256": "9705a95294c97278287ad05018e7b6ba06aa4619f2c8ecba5a4720be52cc8eff"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4426.json": {
+      "bytes": 6394,
+      "sha256": "d3358adc7f8bc1900a8c985772ba24d3e86ff56a3f02e40a21e9a2d32d30f840"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/4431.json": {
+      "bytes": 6393,
+      "sha256": "e30f1b8a90fd42cd1b7289b28e8e5368e504946e0c374dd852778b6a24e3728d"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/494.json": {
+      "bytes": 6656,
+      "sha256": "076b37677e2e40a9079c4be2991fa5dbc77720b24df7c279fdc5af0c5dfcfbad"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/54.json": {
+      "bytes": 6443,
+      "sha256": "8f0ec84f5a9c590f2151c480804541b3ab562b377fc5bbc6df779dfb7b434f18"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/64.json": {
+      "bytes": 5950,
+      "sha256": "c7b9385f587576973e7c60736d8e8208750f0a48f8790c34d797497fdf0bf4ae"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/659.json": {
+      "bytes": 6169,
+      "sha256": "d8053bcf476a3791da68e7707fcac1d5a2e84d022ecf1d1e94b9d13aa55cedc2"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/68.json": {
+      "bytes": 6640,
+      "sha256": "2444aad253eecf7bf4220cf896e1fe1bc35789d2117d2e8f19bc845723195707"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/69.json": {
+      "bytes": 5918,
+      "sha256": "86bc8ef1a41da2ca61582bb1cb14bffc54c186a12e7bd4ea7ad11c8a94b97252"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/704.json": {
+      "bytes": 6054,
+      "sha256": "5e2bcf3a7ccd5c7174ee9b27287b0c6cbb51a597315b1bb63f82b74120cf0504"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/713.json": {
+      "bytes": 6607,
+      "sha256": "0c2ec26faacdc28854ee22e0307b9aeaaaaf8a85c5ca44247e060f265006e0f7"
+    },
+    "exploration/recovered_second_frontier001/root_shared91_fours001/shadow001/roots/714.json": {
+      "bytes": 6673,
+      "sha256": "6c9d46a555eb5fa88e4cf82a45c9fb3ccb4db9a212d125796168f996f843ea11"
+    }
+  },
+  "format": "ROOT-FOUR-SNAPSHOT-RECOVERY-V1",
+  "snapshot_coverage_is_not_proof": true
+}

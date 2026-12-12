@@ -1,0 +1,29 @@
+{
+  "canonical_replay_started": false,
+  "code_compile_passed": true,
+  "copied_input_count": 172,
+  "draft_sha256": "34af6694d629b48ff13787620b86a3815598cda515a0e16139f33ae3eb184dd5",
+  "exact_code_relocations": 14,
+  "format": "SECOND30-CANONICAL-HELPER-CODE-V1",
+  "gate_count": 39,
+  "helper_files": {
+    "ci.py": {
+      "bytes": 2491,
+      "sha256": "c544a90757a008501522664fa792119023b6be3d294ff4df261d67bc1aacca34"
+    },
+    "gates.py": {
+      "bytes": 27450,
+      "sha256": "70475444dee3ed76cff3c8a3820421c530062d8c72a18e6a769480a0713c1ea6"
+    },
+    "make_public_release.py": {
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72"
+    },
+    "recover_canonical.py": {
+      "bytes": 33062,
+      "sha256": "eb6aa44f6b0009ee785dca58b33390a3d23222b710b94b19668aab88ba5ffc28"
+    }
+  },
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "source_receipts_copied": false
+}
