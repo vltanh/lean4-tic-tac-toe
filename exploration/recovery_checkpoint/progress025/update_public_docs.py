@@ -74,7 +74,7 @@ The transport keeps each opaque canonical source state unchanged.
 
 | Package | Exact initial scope | Initial finite policy depth |
 |---|---|---|
-| `normal31_main/source_proof` | 246,905 X7 states containing {1,91,93,120}, before O6={0,31,33,62,90,124}; 246,863 direct policies and 42 finite books | At most 1 after O7 |
+| `normal31_main/source_proof` | 246,905 X7 states containing {1,91,93,120}, against O6={0,31,33,62,90,124}; 246,863 direct policies and 42 finite books | At most 1 after O7 |
 | `peer_early90/source_proof` | 6,441 early90 positions and 113 owned94 positions | Pure after O7 |
 | `peer_pivot24_owned124/source_proof` | Quiet H7 frames for markers 43,81,100: 6,322,6,322,6,319 positions | At most 1 after O7 |
 | `peer_pivot24_early0/source_proof` | Quiet H7 frames for markers 43 and 81: 6,319 positions each | At most 1 after O7 |

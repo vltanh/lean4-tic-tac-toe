@@ -1,0 +1,22 @@
+{
+  "findings": [
+    "Every shadow retains the exact source base and receives a public actual X7/O7 check before its defensive response is used. A virtual O reply occupying any actual X8 cell is rejected.",
+    "Both proposed reply orders bind the same final actual O8 set. Each actual terminal is independently passed through the public certificate checker before persistence; no monotonicity or saved-selector premise is used.",
+    "Each persisted entry has legal first and second O replies, the exact actual X8 board, and a flat pure certificate. Journal fsync precedes in-memory admission under the alarm mask.",
+    "Only exact 111-child books enter the exported entries map. Partial books retain explicit unknown children and every export remains candidate_only with complete_source false.",
+    "The bounded native fallback retains UNKNOWN honestly. Runtime and every pinned input are restored/rechecked before the final snapshot.",
+    "Default CLI requires a fresh output directory. The internal journal-replay branch is not a promise of resumable CLI behavior; final source replay remains separate."
+  ],
+  "format": "SECOND123-FINITE-SHADOW-CANDIDATE-READONLY-V1",
+  "native_search_run": false,
+  "passed": true,
+  "peer_files_edited": false,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/finite_shadow.py": {
+      "bytes": 10629,
+      "sha256": "727166bfc1aec3ea6025b784e9fe0086fefb5f9d0d41518dd96d364830b88660"
+    }
+  },
+  "scope": "Bounded one-response candidate discovery; no source completeness result",
+  "source_replay": false
+}

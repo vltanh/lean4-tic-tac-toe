@@ -1,0 +1,91 @@
+{
+  "candidate_only": true,
+  "complete_source": false,
+  "frames": {
+    "early4_64": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 70,
+      "rounds": 2
+    },
+    "early4_64_93_h8": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 67,
+      "rounds": 1
+    },
+    "early4_91": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 69,
+      "rounds": 2
+    },
+    "early4_9193_axis": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 68,
+      "rounds": 2
+    },
+    "early4_9193_axis92": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 68,
+      "rounds": 2
+    },
+    "early4_main": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 70,
+      "rounds": 1
+    },
+    "early91_axis63": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 66,
+      "rounds": 2
+    },
+    "early91_axis6392": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 66,
+      "rounds": 2
+    },
+    "early91_axis92": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 67,
+      "rounds": 2
+    },
+    "early91_axis9290": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 67,
+      "rounds": 2
+    },
+    "early91_axis_main": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 67,
+      "rounds": 2
+    },
+    "early91_main": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 68,
+      "rounds": 2
+    },
+    "late93": {
+      "color_refinement_compatible": false,
+      "isomorphism": "EXCLUDED_BY_COLOR_REFINEMENT",
+      "raw_X_live_edges": 69,
+      "rounds": 1
+    }
+  },
+  "ordinary_O_wins_preserved_claimed": false,
+  "scope": "Only X-live incidence after fixed O marks. A positive alone cannot transport an ordinary O-win terminal.",
+  "source": {
+    "bytes": 4078,
+    "path": "ordinary-5x5x5/early124_121/domains.py",
+    "sha256": "958f499573043ebf19837fddad1a97ce0bf4e8cd9c5b0b9b9af9a963125a3c20"
+  }
+}

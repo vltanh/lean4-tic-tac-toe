@@ -1,0 +1,60 @@
+{
+  "complete_source": true,
+  "earlier_opening_claim": false,
+  "files": {
+    "complete/source.json": {
+      "bytes": 14191,
+      "sha256": "13e02584bc0bae00b9d7f3c4db5f6777e6fd4b13b8668e85dc433d6727d6c02c"
+    },
+    "complete/verified.json": {
+      "bytes": 3581,
+      "sha256": "1855b9e389d7c713cdb461e102ff4753d1249986aa9edac76dac7d42ee7d3f28"
+    },
+    "domains.py": {
+      "bytes": 3702,
+      "sha256": "19f2a2c9c85de27afe7477593c95b23fdc37143b5f2435436d142b3431702d6b"
+    },
+    "finalize.py": {
+      "bytes": 1818,
+      "sha256": "dd892418b06e0b9414b52ffe991d0f74a6a0f4aab207817f1a155c34e915d78e"
+    },
+    "recovered001/candidate.json": {
+      "bytes": 27151,
+      "sha256": "974db91036f453172a1ca0af7234c7042d049e7a157663bd1bf3e94a1c5182be"
+    },
+    "recovered001/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "recovered001/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "recovered001/materialize.py": {
+      "bytes": 6530,
+      "sha256": "9784152cc7ac72625ff6c67332672d102d21f3d1fd455cabca654bdd8b0be35e"
+    },
+    "recovered001/positive.jsonl": {
+      "bytes": 22228,
+      "sha256": "959e033e91542e5cfac219514b4af668a22c146162f47f80d676f3196df2192f"
+    },
+    "source.py": {
+      "bytes": 6009,
+      "sha256": "fb7b2554d1a27443af7805d4b4fa0e322f3a531cf079c2a5f2a360a50fc33ee1"
+    },
+    "verify.py": {
+      "bytes": 7227,
+      "sha256": "e7b4fe79ab769c8a66f419d87c7cf106bc7aec3cd5b0455cc98800b1960d7b12"
+    }
+  },
+  "first91": 32,
+  "format": "SECOND123-NORMAL-GUARDS-RECOVERED-RELEASE-V1",
+  "fresh_actual_checks": 205,
+  "full_board_DRAWs": 2,
+  "max_reply_remaining": 0,
+  "occupied_mate": 64,
+  "occupied_orders": 96,
+  "positions": 96,
+  "prior_lost_receipt_not_used_as_a_premise": true,
+  "runtime_restored": true
+}

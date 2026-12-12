@@ -1,0 +1,60 @@
+{
+  "format": "SECOND123-NORMAL-CONTROLLER-COMPLETE-GIT-DELIVERY-V1",
+  "base": "exploration/recovered_second_frontier001/adversarial/normal_controller",
+  "complete_normal_controller": true,
+  "complete_second_opening": false,
+  "default_family_and_actual_prefix_passed": true,
+  "source_archives_replayed": false,
+  "no_ref_changes": true,
+  "runtime": {
+    "seconds": 117.793103265,
+    "peak_rss_kib": 132244
+  },
+  "receipt_sha256": "40c55f2ee1d96b94ce3eb37a722e8e2cbfc63f5906d58769bd8ccfc7a3a1d9b0",
+  "release_sha256": "ccbdba109c4646d6249a47f755358c2155d56da749d02a3ce6e7e536b48babb9",
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/__init__.py": {
+      "blob": "298bc31b89079a1fa6af92a876033bee3543f21f",
+      "bytes": 61,
+      "sha256": "1dbbcc34b7d0fd776b6e11d45d9b2e13ea21454ea8bebe48757746f38c589578"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/domains.py": {
+      "blob": "718dc5fbb77712a003b5c909f5c4bc899c67d928",
+      "bytes": 2846,
+      "sha256": "c9125b3f7bea1607c43ffa4734e98d1688316f86e3c142516c4d0eb41407a3d1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/controller.py": {
+      "blob": "77194091bfa24597f20c833f9f4f280b4e5923bd",
+      "bytes": 9202,
+      "sha256": "0ad4e969dc0da80566fe33c6696b73a5a6b00a923ffd6fc2bd4bd6a2cf18ac26"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/geometry_check.cpp": {
+      "blob": "fe74b25700f67da3318819a68ce29bd7c32dc569",
+      "bytes": 9066,
+      "sha256": "bda0c5b8d0e767a50ffd93cdeabff9486611973804d39be11a6e64337be180b8"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/verify.py": {
+      "blob": "0dddc9f262aa2df4fb11fe32c42d77282fa8a60c",
+      "bytes": 13298,
+      "sha256": "9e8397d11064c47cf525d4f4d9dfc462cd6e3dbad3d78e4bf8b8f9fe0770e7d7"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/verified.json": {
+      "blob": "118c09e2d5c9992f3f5f84a95801467b27a5db5d",
+      "bytes": 21246,
+      "sha256": "40c55f2ee1d96b94ce3eb37a722e8e2cbfc63f5906d58769bd8ccfc7a3a1d9b0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/README.md": {
+      "blob": "88af5a3e0ef2051deb9e5c582336c4759322afb2",
+      "bytes": 2036,
+      "sha256": "539349440af4be12edc4bc7d05def90e78f2678fcfa4c441d3c8467bf2034539"
+    },
+    "exploration/recovered_second_frontier001/adversarial/normal_controller/release.json": {
+      "blob": "163f67a19fef01344287ab0c86382c79e995fd1f",
+      "bytes": 1663,
+      "sha256": "ccbdba109c4646d6249a47f755358c2155d56da749d02a3ce6e7e536b48babb9"
+    }
+  },
+  "transitive_completed_guard_delivery": "bc23d0884e1e1e0b03366b011e4c01aafe6af0cb",
+  "transitive_completed_double123_delivery": "c049cb3e9e2a6cc4d27fe38e9399d58f61c6e413"
+}
+

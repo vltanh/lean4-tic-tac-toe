@@ -1,0 +1,54 @@
+{
+  "complete_second_claimed": false,
+  "controller_replay": false,
+  "findings": [
+    "O5=3 exactly handles the X5=63 carrier interception; all other fifths choose legal O5=63. Every actual sixth prefix is nonwinning and four-free before the selected O6.",
+    "The only XY branch is the midpoint prefix with X6 owning24. XY fixes the earlier actual base/O marks, swaps24 with104, preserves every line, and binds exactly the midpoint source frame.",
+    "Source payloads are kept opaque in canonical coordinates; motions are applied only to actual marks, replies and new arrivals. Exact child x/o equality is checked before adoption.",
+    "The one-time source callback cache is keyed by full frame and canonical seven-X board, whose six-O frame and immutable reply selection are fixed. Repeated setup histories carry no pending policy into that lookup.",
+    "Remaining depth is inherited from validated source receipts and finite children. Actual O wins are recognized only after the actual legal reply; a missing reply is accepted only for full-board DRAW.",
+    "Default Family requires its own exact completed composition receipt and all four default completed source providers. Candidate geometry supplies no completion shortcut.",
+    "The verifier exhausts every prefix and source-domain image, checks exact forced replies and finite continuations, and restores runtime/input pins after checking ordinary fixtures."
+  ],
+  "format": "SECOND123-EARLY33-CONTROLLER-READONLY-AUDIT-V1",
+  "independent_prefix_geometry": {
+    "XY_midpoint_histories": 1,
+    "distinct_source_domains": {
+      "endpoint": 113,
+      "intercepted4": 6441,
+      "main": 246905,
+      "midpoint": 6441
+    },
+    "fifth_roots": 117,
+    "lines": 109,
+    "routes": {
+      "endpoint": 2,
+      "intercepted4": 228,
+      "main": 13110,
+      "midpoint": 115
+    },
+    "seventh_bindings": 1520415,
+    "sixth_histories": 13455
+  },
+  "passed": true,
+  "peer_files_edited": false,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/controller/__init__.py": {
+      "bytes": 83,
+      "sha256": "ef6cdb94d2679e7e932ac36a23fec7ec6572b4e4b27e483796a5cf13eaad0eb9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/controller/domains.py": {
+      "bytes": 2520,
+      "sha256": "723052e181b87e217734bb4e59f7301c0d5017835242dd921cc218970b3689a5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/controller/source.py": {
+      "bytes": 6446,
+      "sha256": "67c7f159724d2fcfbbf781550eb441508b0be2b5847a9502044d98516fbc85dc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/controller/verify.py": {
+      "bytes": 10136,
+      "sha256": "354d17eebc5867656ac0147eb323274da6644d2d4aa6ea204702a4667d71c7b4"
+    }
+  },
+  "source_certificate_replay": false
+}
