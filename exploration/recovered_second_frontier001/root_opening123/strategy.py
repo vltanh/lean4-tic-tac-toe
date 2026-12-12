@@ -153,9 +153,12 @@ class _SourceBoundFamily:
     def start(self):
         return {'kind':'second','reply':31,'x':sorted(d.X2),'o':sorted(d.O2)}
 
-    def wrap(self,name,inner):
+    def wrap(self,name,q,inner):
         x,o = d.cells(inner['x']),d.cells(inner['o'])
-        q,kind = inner['reply'],inner['kind']
+        kind = inner.get('kind',inner.get('mode'))
+        assert isinstance(kind,str)
+        if 'reply' in inner:
+            assert inner['reply'] == q
         result = {'kind':kind if kind in ('OWIN','DRAW') else 'delegate',
                   'reply':q,'x':sorted(x),'o':sorted(o)}
         if result['kind'] == 'delegate':
@@ -168,7 +171,8 @@ class _SourceBoundFamily:
         if kind == 'second':
             assert node == self.start()
             if xp in d.PRIOR_THIRDS:
-                return self.wrap('prior',self.provider('prior').start(xx))
+                child = self.provider('prior').start(xx)
+                return self.wrap('prior',child['reply'],child)
             assert xp in d.NEW_THIRDS
             return {'kind':'fourth','reply':0,'third':xp,'x':sorted(xx),'o':sorted(o|{0})}
         if kind == 'fourth':
@@ -180,8 +184,7 @@ class _SourceBoundFamily:
         if kind == 'early124_fifth':
             assert len(x) == 4 and d.X2 | {124} <= x and o == d.EARLY124_O4
             q,child = self.provider('early124').start(xx)
-            assert child['reply'] == q
-            return self.wrap('early124',child)
+            return self.wrap('early124',q,child)
         if kind == 'normal_fifth':
             assert len(x) == 4 and d.X2 <= x and o == d.NORMAL_O4
             route,q = d.fifth_route(xx)
@@ -189,26 +192,24 @@ class _SourceBoundFamily:
                 return {'kind':'OWIN','reply':q,'x':sorted(xx),'o':sorted(o|{q})}
             if route == 'early33':
                 q,child = self.provider('early33').start(xx)
-                assert child['reply'] == q
-                return self.wrap('early33',child)
+                return self.wrap('early33',q,child)
             assert route == 'normal_x6' and q == 33
             return {'kind':'normal_sixth','reply':33,'x':sorted(xx),'o':sorted(o|{33})}
         if kind == 'normal_sixth':
             assert len(x) == 5 and d.A <= x and o == d.NORMAL_O5
             name = d.sixth_route(xx)
             q,child = self.provider(name).start(xx)
-            assert child['reply'] == q
-            return self.wrap(name,child)
+            return self.wrap(name,q,child)
         assert kind == 'delegate'
         name,inner = node['source'],node['inner']
-        assert self.wrap(name,inner) == node
+        assert self.wrap(name,node['reply'],inner) == node
         family = self.provider(name)
         if name == 'prior':
             child = family.advance(deepcopy(inner),xp)
+            q = child['reply']
         else:
             q,child = family.step(deepcopy(inner),xp)
-            assert child['reply'] == q
-        return self.wrap(name,child)
+        return self.wrap(name,q,child)
 
     def advance(self,node,xp):
         node = deepcopy(node)

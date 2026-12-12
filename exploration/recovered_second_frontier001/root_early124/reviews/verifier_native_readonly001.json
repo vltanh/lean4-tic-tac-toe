@@ -1,0 +1,54 @@
+{
+  "checks": [
+    "C++ independently enumerates all 109 lines, checks line intersections and both board motions.",
+    "All 118 X4 roots, 6903 unordered X5 boards and 793845 X5/X6 histories are enumerated in both languages.",
+    "The one genuine winning normal H7 board is excluded by all four forced O6 predecessors, not by a bounded search miss.",
+    "Every pending table board has no current X four; each legal next X insertion is nonwinning and belongs to its completed full source frame.",
+    "All 36 first-block and 48 late-block roots are exact, and every actual continuation has the required forced virtual reply and identical final occupied sets.",
+    "The normal H8 domain is bound to the completed transformed universal source explicitly, without claiming a fresh replay of that larger archive.",
+    "The XY corner motion preserves all lines and transports actual state and certificates together.",
+    "Actual O wins and full-board draws are checked separately from opaque virtual source terminal states.",
+    "Full fixtures exercise table wrappers, finite payloads and corner variants, while completed source gates supply their exhaustive lookup premises.",
+    "Current source contracts, loaded repository Python files and resource-state restoration are checked by the gate."
+  ],
+  "finding": "No coverage gap found in the reviewed composition logic.",
+  "format": "SECOND123-EARLY124-VERIFIER-NATIVE-READONLY-REVIEW-V1",
+  "fresh_full_gate_receipt": {
+    "bytes": 34767,
+    "git_blob": "ae6ceb684934c7695ba06edc725ebd5818bbebda",
+    "path": "exploration/recovered_second_frontier001/root_early124/controller_proof/verified.json",
+    "sha256": "69145a319799467b1664eb2062a2cd62a9d54cc4ab89e4182539e8caf16841c8"
+  },
+  "lean_kernel_checked": false,
+  "reviewed_files": {
+    "exploration/recovered_second_frontier001/root_early124/controller_proof/__init__.py": {
+      "bytes": 72,
+      "git_blob": "4cf3274eec3825c5fb577c5c49c30a0589e56268",
+      "sha256": "699b702ca247f919cf5714206259cf30c310d83f216e6cc6015475b377ac9c0f"
+    },
+    "exploration/recovered_second_frontier001/root_early124/controller_proof/controller.py": {
+      "bytes": 12641,
+      "git_blob": "8df8c74597b4c040c9d408170f3133746f0060c8",
+      "sha256": "8746e2702e67e03a5fbe069688d39b26a6a8deccc84ad6bb9d7ef5f5354af2a9"
+    },
+    "exploration/recovered_second_frontier001/root_early124/controller_proof/domains.py": {
+      "bytes": 6673,
+      "git_blob": "8f25ae8b20277250b4429f3b142250ab56326098",
+      "sha256": "255668042626fe6231fdcc2ee0e6c73ff1d5e641fcbded50169e56969e6c71b4"
+    },
+    "exploration/recovered_second_frontier001/root_early124/controller_proof/routing.cpp": {
+      "bytes": 15670,
+      "git_blob": "c72c4d837b3d306ce6e8a2e06b2895227d696a56",
+      "sha256": "f76739a19acd33bc7eb92cc7c60de02f2722770fb0ecc0a49bf9f91a07596e82"
+    },
+    "exploration/recovered_second_frontier001/root_early124/controller_proof/verify.py": {
+      "bytes": 16735,
+      "git_blob": "abb9e3df882e2ee3e1263a1c7b87a8374a348a06",
+      "sha256": "7683b6c02d1f92d7255377b3a8896ed27b5cea05fed5c5e8702864699e1c9b07"
+    }
+  },
+  "reviewer": "root",
+  "runtime_review_delegated": "winning_attack",
+  "scope": "Read-only source audit of the independent C++ census and Python composition gate.",
+  "whole_second_position_claimed": false
+}

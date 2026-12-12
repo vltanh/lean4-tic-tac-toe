@@ -32,7 +32,7 @@ Head: `9619aef47cacd25137b1a13f568d0e3023c66b22`.
 
 All **20 source and composition gates passed freshly in the canonical publication tree**. All 20 receipts agree with their research references except for explicitly recorded path/import metadata and the corrected theorem namespace. Every runtime proof input is public and hash-checked. The [release manifest](https://github.com/vltanh/lean4-tic-tac-toe/blob/research/ordinary-five-cube/ordinary-5x5x5/recovered_third_1_91_120/release.json) records the exact changes and comparisons.
 
-The [new 20-job workflow](https://github.com/vltanh/lean4-tic-tac-toe/blob/research/ordinary-five-cube/.github/workflows/third31_composition.yml) reruns each full gate in a fresh process and byte-compares its deterministic receipt. The two distinct module-output modes also passed local CI-wrapper smoke replays. **CI at this new head is running.** The preceding public head passed all 29 of its CI jobs.
+The [new 20-job workflow](https://github.com/vltanh/lean4-tic-tac-toe/blob/research/ordinary-five-cube/.github/workflows/third31_composition.yml) reruns each full gate in a fresh process and byte-compares its deterministic receipt. The two distinct module-output modes also passed local CI-wrapper smoke replays. **All 49 CI jobs at this head passed**, including all 20 new source and composition jobs and the Lean build.
 
 Replay the new complete opening gates from the repository root:
 
