@@ -13,15 +13,25 @@ continuations, conditional reductions, and the remaining opening obligations.
 
 ## Logical reductions in the verifier
 
-The completed [owned124 opening lifts](owned124_openings/README.md) add
-**6,922 fourth positions and 135 third positions**, giving an exact union
-of **52,749 fourths and 544 thirds**. The replay binds all 273,819 canonical
+The completed [third and second-position composition](recovered_third_1_91_120/README.md)
+defends `X3={1,91,120}` against `O2={33,62}`, by playing O3=31.
+All 119 fourth entries, 13,923 fourth/fifth histories and 7,020 distinct
+source starts are bound. The second adapter checks all 242 third entries
+and 28,798 fourth interfaces in both coordinate orientations, completing
+X2=120/O2=33 and X2=124/O2=93 after X1=1/O1=62. The known second-X
+choices are now **{0,4,37,57,67,87,120,121,124}**. No entire first-move
+class is complete. The fixed-O2={33,62} inventory now has **545 thirds**;
+the fixed-O3={33,62,91} inventory remains **52,749 fourths**.
+
+The earlier [owned124 opening lifts](owned124_openings/README.md) added
+**6,922 fourth positions and 135 third positions**, bringing their source
+union to **52,749 fourths and 544 thirds**. The replay binds all 273,819 canonical
 fifth starts, 902,304 transported fourth/fifth histories, 226,980 histories
 through earlier fourth sources, and 16,065 new third/fourth histories.
 All 24 stabilizers of O3=`{33,62,91}` are checked against the 109 winning
-lines. The fixed-O3=91 subfamily now has 425 thirds. These additions leave
-the seven complete second-X choices unchanged; the third `{1,91,120}`
-is still needed for the second-X=120 route.
+lines. The fixed-O3=91 subfamily retains 425 thirds. Those earlier additions
+left the then-seven complete second-X choices unchanged. The separate
+O3=31 third and its two second-position consequences are completed above.
 
 The [owned124 controller](owned124_controller/README.md) now defends all
 **6,903 fifth positions** containing `{1,120,124}`, before O5 against
