@@ -1,0 +1,110 @@
+{
+  "format": "MAIN24-H9-COMPLEMENT-OUTER-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Exact authority/CLI, managed child lifecycle, bounded cold reserve, completion/export and Actions launch; complements the separate core mathematical review. No candidate or source execution.",
+  "files": {
+    "driver": {
+      "git_blob": "749080b129e12f8878cd6e6523068e6daf460909",
+      "bytes": 15794,
+      "sha256": "4910f87f51bfa5793c9a8e063faa8393468efd9bccd666904fb5612720c7f505"
+    },
+    "authority": {
+      "git_blob": "14fba2a8cd241757d33dca0db2bd6ce8dc01714f",
+      "bytes": 54965,
+      "sha256": "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5"
+    },
+    "workflow": {
+      "git_blob": "75e9bda5d7beceab57d719a9f7e784ab520ef353",
+      "bytes": 10876,
+      "sha256": "fc04acbe978fd71bc69e056dbdff08429c1a5b719324303c97a17203d640a598"
+    },
+    "proposal": {
+      "git_blob": "cd9d1d39fa244d01297b72422eb30445e9ed571f",
+      "bytes": 7966,
+      "sha256": "0c733da595dabf7f3b4c925ef71d2c81143e3021ca3488d22256ffe1c148d9ef"
+    },
+    "readme": {
+      "git_blob": "15f741c149b88bae2a7c285c51abdd496ca1044e",
+      "bytes": 6500,
+      "sha256": "1d24f8e58220c9436a659ad2bd8e989e5d490c7256589969714291b42c2ce1c7"
+    }
+  },
+  "core_review": {
+    "git_blob": "677f2e5e28de2a6ef54cb31b00bc098b0d22c0c0",
+    "bytes": 7160,
+    "sha256": "07e99eccafe65a023c93ab0442491a404455179c781839983b7ac2513999f681"
+  },
+  "basis_commit": "37f5201f66404bd2b53d49f5c6fd50a45bec10e1",
+  "exact_scope": {
+    "parents": 33,
+    "known_H8_bindings": 3612,
+    "missing_H8_bindings": 51,
+    "pre_O8_boards": 27,
+    "post_O8_boards": 15,
+    "flat_graft_poststates": 3,
+    "finite_poststates": 12,
+    "H9_physical_children": 1308,
+    "retained_finite_children": 0
+  },
+  "authenticated_contract": {
+    "files": 105,
+    "basis_files": 92,
+    "new_files": 13,
+    "generated_pins": 13,
+    "authority_closure": 106,
+    "proposal_exact_new_files_with_authority": 14,
+    "core_file_pins_matched": 11,
+    "historical_candidate_pools": 23,
+    "private_engine_copies_byte_hash_equal": true,
+    "source_run": 49006650322,
+    "source_head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+    "source_attempt": 1
+  },
+  "findings": [
+    "Fetched and recomputed byte/SHA256 pins for the final driver, authority, proposal, workflow and README. The authority reproduces all eleven frozen core pins; the proposal is exactly its thirteen new files plus authority. All92 prior paths are a unique subset, compared byte-for-byte to immutable096 by the trusted pre-import workflow.",
+    "Exact33-parent/3612-preserved-payload/51-missing-binding scope is consistent across authority, proposal, workflow and the independent core audit. The source batch19 candidate remains explicitly distinct in the23 proposal pools. No old candidate selector or local validity is adopted.",
+    "Read every called CLI. Bootstrap has no output argument and authenticates thirteen generated files after restoration. Preflight creates the new output only after fresh actual seed/graft checks; prepare reconstructs the original-only pool; shadow/native/cold execute in separate fresh processes with the same exact authority and output.",
+    "Mechanically compared request_stop, stop and managed_process to the reviewed fanout donor: all three are byte-identical. The real-signal registration/wait regression differs only in its output tag. Signal deferral closes the registration window; cleanup kills the process group even after its leader exits and reaps before locked export.",
+    "The driver caps the pre-cold interval at4200s and the whole phase budget at6000s. Optional native rounds require a full900s window before that boundary; the cold child retains1800s. Native profiles and persistent query limits remain exactly three170s/128-start rounds,384 total,240MiB and noH10. The120-minute job leaves recovery time beyond the100-minute phase budget.",
+    "Status after each materialization requires a complete seed/journal replay, runtime restoration and no error. A source-completion claim is never emitted. The independent cold verifier remains responsible for exact completed parents, fresh known-terminal replay and explicit UNKNOWN complement.",
+    "Export takes a nonblocking writer lock after all managed children stop. It preserves seed, obligations, hints, preparation/reconstruction data, all positive/attempt/result journals, partial policies, torn/pending files, reports and full phase logs. Original payload preservation is structurally rechecked; any cold receipt rehashes its current proof closure.",
+    "The gzip envelope hashes every member and full raw/compressed bytes. Its log marker is written only after END; the authenticated fallback retries an interrupted emission. Unconditional artifacts include raw output plus external bootstrap/preflight logs, including failures before the output directory exists.",
+    "Workflow pins checkout/setup-python/upload-artifact, uses contents:read and no persisted credentials, authenticates authority/proposal and all prior/new inputs before imports, and uses narrow package triggers. It performs no ref, publication or external-message writes."
+  ],
+  "comparisons": {
+    "lifecycle_donor": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/driver.py",
+      "git_blob": "aaa9dd2a46e1f042a4424807a7c9a1da3a18459c",
+      "bytes": 13811,
+      "sha256": "80b811659113132258c301a96afdfd8949543a4e3df5f7aac06b88f5802d1c4d"
+    },
+    "unchanged_functions": [
+      "request_stop",
+      "stop",
+      "managed_process"
+    ],
+    "termination_preflight_only_output_label_changed": true,
+    "child_cli_contracts_checked": [
+      "prepare.py --bootstrap",
+      "preflight.py",
+      "prepare.py",
+      "materialize.py --phase shadow",
+      "materialize.py --phase native --profile 0|1|2",
+      "verify.py"
+    ],
+    "authority_proposal_own_map_exact": true,
+    "all_core_pins_exact": true,
+    "unchanged_native_copy_hashes": true
+  },
+  "execution": {
+    "Python": false,
+    "native": false,
+    "certificate_replay": false,
+    "Actions": false,
+    "ref_writes": false
+  },
+  "findings_requiring_change": [],
+  "limitations": "This is a static launch boundary review. It does not establish any new H9 certificate, completed parent, source or opening. Runtime preflight, bounded repair and independent cold replay remain required.",
+  "suggested_path": "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/reviews/components_outer_readonly001.json"
+}

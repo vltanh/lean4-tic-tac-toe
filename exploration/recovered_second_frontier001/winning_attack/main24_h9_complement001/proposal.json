@@ -1,0 +1,216 @@
+{
+  "format": "MAIN24-H9-COMPLEMENT-LAUNCH-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "prefix": "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001",
+  "basis_commit": "37f5201f66404bd2b53d49f5c6fd50a45bec10e1",
+  "source_run": 49006650322,
+  "source_attempt": 1,
+  "source_head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+  "authority": {
+    "git_blob": "14fba2a8cd241757d33dca0db2bd6ce8dc01714f",
+    "bytes": 54965,
+    "sha256": "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5"
+  },
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/boundary.py": {
+      "git_blob": "93f78cad948883e1a3c06f0f83b96eff0b038233",
+      "bytes": 12936,
+      "sha256": "0e45bd54f0e4d1e66190c2b9c487a7b197eed84605c2f127822c7c2010280daa"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/driver.py": {
+      "git_blob": "749080b129e12f8878cd6e6523068e6daf460909",
+      "bytes": 15794,
+      "sha256": "4910f87f51bfa5793c9a8e063faa8393468efd9bccd666904fb5612720c7f505"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/engine/engine.py": {
+      "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/engine/native_finder.cpp": {
+      "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/geometry.py": {
+      "git_blob": "5dcfe6d3932b9ca2a534762b36a88fc2e4a8c153",
+      "bytes": 8083,
+      "sha256": "9ab049f550f54baab183b23795484c3020be4ad032c23597bf8e6853bbaaf354"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/materialize.py": {
+      "git_blob": "0d79948daf232ab2ee89e95e702e20d7653a0013",
+      "bytes": 26793,
+      "sha256": "19a2f7e1e5b6d7a886cc812a0c0d596c07a102a95c4746ba70fc0dc4989c3fb0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/preflight.py": {
+      "git_blob": "a9686c1d9d4a1239ba40c1e0876a19aa2b5718eb",
+      "bytes": 3056,
+      "sha256": "9e1508c19195e7798619fe326ada6edcb7b7c89d12be4ca414ed8b762e9cffdb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/prepare.py": {
+      "git_blob": "00878efbd9c21dc7d9837f89dd1b2b56a11291e1",
+      "bytes": 10108,
+      "sha256": "4cc6e6c21dbf17ad70e516df784115e21460754f761ebc3b3815f443716ec4db"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/README.md": {
+      "git_blob": "15f741c149b88bae2a7c285c51abdd496ca1044e",
+      "bytes": 6500,
+      "sha256": "1d24f8e58220c9436a659ad2bd8e989e5d490c7256589969714291b42c2ce1c7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/schedule.py": {
+      "git_blob": "79f84f982102d4565248f08e8ec85d6b8529e3c1",
+      "bytes": 1897,
+      "sha256": "37fb07710afe59cdacb8f51f0e91aba13da76a86faeaaefb646cc351289b2c9d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/seed.json": {
+      "git_blob": "5206a6d84b2c9a9d2dae55b845abe72137dd762f",
+      "bytes": 248270,
+      "sha256": "98d93ccb978f76e9b0ce4c4990c2e3f278a1ce16a174caede2b7dd6a2306b7fd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/verify.py": {
+      "git_blob": "f24ee2e07d821762dd014312fe434aea6507bfc2",
+      "bytes": 26211,
+      "sha256": "98e13af7a02c546fa4ef4b614563b83771ae2267b252e6d7e1add737c711d949"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/authority.json": {
+      "git_blob": "14fba2a8cd241757d33dca0db2bd6ce8dc01714f",
+      "bytes": 54965,
+      "sha256": "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5"
+    }
+  },
+  "scope": {
+    "parents": 33,
+    "known_H8_bindings": 3612,
+    "missing_H8_bindings": 51,
+    "pre_O8_boards": 27,
+    "post_O8_boards": 15,
+    "flat_graft_poststates": 3,
+    "finite_poststates": 12,
+    "H9_physical_children": 1308,
+    "retained_finite_children": 0
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "setup_seconds": 600,
+    "shadow_seconds": 900,
+    "search_seconds": 170,
+    "queries_per_round": 128,
+    "replies_per_board_per_round": 8,
+    "round_process_seconds": 900,
+    "maximum_rounds": 3,
+    "maximum_native_queries": 384,
+    "maximum_root_remaining": 2,
+    "H10_expansion": false
+  },
+  "run_limits": {
+    "driver_seconds": 6000,
+    "search_deadline_seconds": 4200,
+    "cold_seconds": 1800,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 650,
+    "prepare_seconds": 1100,
+    "shadow_process_seconds": 1600,
+    "native_process_seconds": 900,
+    "export_member_bytes": 16777216,
+    "export_total_bytes": 33554432,
+    "export_json_bytes": 50331648,
+    "export_gzip_bytes": 6291456
+  },
+  "phases": [
+    {
+      "name": "bootstrap",
+      "process_seconds": 300,
+      "generated_files": 13,
+      "native_queries": 0
+    },
+    {
+      "name": "preflight",
+      "process_seconds": 650,
+      "actual_prior_payloads": 3612,
+      "actual_grafts": 3,
+      "native_queries": 0
+    },
+    {
+      "name": "prepare",
+      "process_seconds": 1100,
+      "retained_originals": 36207,
+      "covered": 7075726,
+      "zero_four_roots": 2867,
+      "native_queries": 0
+    },
+    {
+      "name": "shadow",
+      "process_seconds": 1600,
+      "setup_seconds": 600,
+      "search_seconds": 900,
+      "native_queries": 0
+    },
+    {
+      "name": "native",
+      "profiles": [
+        0,
+        1,
+        2
+      ],
+      "optional": true,
+      "each_process_seconds": 900,
+      "each_search_seconds": 170,
+      "each_start_limit": 128,
+      "total_start_limit": 384
+    },
+    {
+      "name": "cold",
+      "process_seconds": 1800,
+      "mandatory_after_materialization": true,
+      "scope": "recursively complete subset; all known partial leaves also freshly replayed"
+    }
+  ],
+  "whole_driver_seconds": 6000,
+  "search_deadline_seconds": 4200,
+  "cold_reserve_seconds": 1800,
+  "workflow_step_minutes": 105,
+  "workflow_job_minutes": 120,
+  "commands": {
+    "run": [
+      "python3",
+      "-B",
+      "-u",
+      "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/driver.py",
+      "run",
+      "--authority-sha256",
+      "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5",
+      "--output",
+      "<absolute-new-runs/actions-RUN-ATTEMPT>"
+    ],
+    "fallback": [
+      "python3",
+      "-B",
+      "-u",
+      "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/driver.py",
+      "export",
+      "--authority-sha256",
+      "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5",
+      "--output",
+      "<same-output>"
+    ]
+  },
+  "ordinary_actual_semantics": true,
+  "old_receipts_not_adopted": true,
+  "all_prior_3612_payloads_retained": true,
+  "exact_51_alias_map": true,
+  "new_H10_expansion": false,
+  "only_actual_flat_H8_grafts_or_H9_admissions": true,
+  "partial_outputs_recoverable": true,
+  "envelope_prefix": "MAIN24_H9_BUNDLE",
+  "complete_result_expected_terminals": 8847,
+  "complete_result_expected_callbacks": 8895,
+  "actual_recursive_count_authoritative": true,
+  "new_opening_or_whole_main_claim": false,
+  "root_owns_launch_and_refs": true
+}

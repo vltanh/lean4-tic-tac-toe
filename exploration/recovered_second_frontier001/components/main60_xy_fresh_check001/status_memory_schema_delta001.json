@@ -1,0 +1,26 @@
+{
+  "format": "MAIN60-XY-FRESH-CHECK-STATUS-MEMORY-SCHEMA-DELTA-V1",
+  "old_driver": {
+    "git_blob": "5c89f2f266f3c6b6e781417fb67508ac5980730a",
+    "bytes": 15681,
+    "sha256": "c94b571b18b896a77a9c6a17b99d2641225beaf5850fda53828593f71885fe93"
+  },
+  "new_driver": {
+    "git_blob": "44196aaf7b947769c04f286c8dd678b8e615e287",
+    "bytes": 15984,
+    "sha256": "a2a5dab281183154b442ab086672d9de2be86908c1c7a084fd1a652b8e1569d9"
+  },
+  "before": "    assert all(report[k]<=245760 for k in (\"before_clear\",\"after_clear\",\"final_rss\"))\n",
+  "after": "    for key in (\"before_clear\",\"after_clear\",\"final_rss\"):\n        memory=report[key]\n        assert isinstance(memory,dict) and set(memory)=={\"current_rss_kib\",\"cyclic_objects_collected\"}\n        assert type(memory[\"current_rss_kib\"]) is int and 0<=memory[\"current_rss_kib\"]<=245760\n        assert type(memory[\"cyclic_objects_collected\"]) is int and memory[\"cyclic_objects_collected\"]>=0\n",
+  "reason": "Frozen collect_and_check returns a two-field performance dictionary; compare its live RSS field and validate both types. No checker/replay/limit change.",
+  "private_replay": {
+    "bytes": 23171,
+    "sha256": "558381909be7768dd04b48cf98060f09bc260483768beae38fb4d7e4d63f946f",
+    "git_blob": "9b31a67e0b33474381a445815ba1aeef033e86d2"
+  },
+  "check": {
+    "bytes": 25771,
+    "sha256": "51334915f93bd7542267d034f424171a205bdc13c004c1124ba468d5ecdd2b64",
+    "git_blob": "2c71625b7d6841673239b606cea6a8e8255b44e4"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "format": "MAIN24-H9-COMPLEMENT-CORE-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Frozen mathematical domain, preserved finite policy structure, candidate admission and independent cold subset boundary. Authority and outer launcher are pending and outside this review.",
+  "map": {
+    "git_blob": "3ee3ac4df34b3120d7dc49fc7d6a361de3cad3e3",
+    "bytes": 2551,
+    "sha256": "caf91c92585725825d9d067f3a9b12455f16d09a29332b401470bc55a7b5945e"
+  },
+  "files": {
+    "geometry.py": {
+      "git_blob": "5dcfe6d3932b9ca2a534762b36a88fc2e4a8c153",
+      "bytes": 8083,
+      "sha256": "9ab049f550f54baab183b23795484c3020be4ad032c23597bf8e6853bbaaf354"
+    },
+    "boundary.py": {
+      "git_blob": "93f78cad948883e1a3c06f0f83b96eff0b038233",
+      "bytes": 12936,
+      "sha256": "0e45bd54f0e4d1e66190c2b9c487a7b197eed84605c2f127822c7c2010280daa"
+    },
+    "prepare.py": {
+      "git_blob": "00878efbd9c21dc7d9837f89dd1b2b56a11291e1",
+      "bytes": 10108,
+      "sha256": "4cc6e6c21dbf17ad70e516df784115e21460754f761ebc3b3815f443716ec4db"
+    },
+    "preflight.py": {
+      "git_blob": "a9686c1d9d4a1239ba40c1e0876a19aa2b5718eb",
+      "bytes": 3056,
+      "sha256": "9e1508c19195e7798619fe326ada6edcb7b7c89d12be4ca414ed8b762e9cffdb"
+    },
+    "materialize.py": {
+      "git_blob": "0d79948daf232ab2ee89e95e702e20d7653a0013",
+      "bytes": 26793,
+      "sha256": "19a2f7e1e5b6d7a886cc812a0c0d596c07a102a95c4746ba70fc0dc4989c3fb0"
+    },
+    "schedule.py": {
+      "git_blob": "79f84f982102d4565248f08e8ec85d6b8529e3c1",
+      "bytes": 1897,
+      "sha256": "37fb07710afe59cdacb8f51f0e91aba13da76a86faeaaefb646cc351289b2c9d"
+    },
+    "verify.py": {
+      "git_blob": "f24ee2e07d821762dd014312fe434aea6507bfc2",
+      "bytes": 26211,
+      "sha256": "98e13af7a02c546fa4ef4b614563b83771ae2267b252e6d7e1add737c711d949"
+    },
+    "seed.json": {
+      "git_blob": "5206a6d84b2c9a9d2dae55b845abe72137dd762f",
+      "bytes": 248270,
+      "sha256": "98d93ccb978f76e9b0ce4c4990c2e3f278a1ce16a174caede2b7dd6a2306b7fd"
+    },
+    "shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    },
+    "engine/engine.py": {
+      "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "engine/native_finder.cpp": {
+      "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    }
+  },
+  "independent_geometry": {
+    "generator": {
+      "blob": "b14e6b5825ec792cc4cf2bc76ee01f94f8d7af31",
+      "bytes": 5074,
+      "sha256": "15860e6bdb4ca00383dcb86bea35282806bae2bb302e4edd6083e2e5a707baa8"
+    },
+    "result": {
+      "blob": "2092cec95db114c0e1da3310b1dc799d69d45336",
+      "bytes": 8365,
+      "sha256": "57279bad638c6e53e11966400f35f9f11ef626c99f58c427367a78d15441dd20"
+    },
+    "lines": 109,
+    "parents": 33,
+    "retained_payloads": 3612,
+    "missing_bindings": 51,
+    "pre_O8_boards": 27,
+    "post_O8_boards": 15,
+    "flat_graft_poststates": 3,
+    "finite_poststates": 12,
+    "finite_aliases": 48,
+    "distinct_required_H9_children": 1308,
+    "ordered_required_H9_children": 5232,
+    "all_15_poststates_quiet_child_checks": 1635,
+    "expected_complete_terminal_occurrences": 8847,
+    "expected_complete_callbacks": 8895
+  },
+  "findings": [
+    "The exact seed maps all 33 colex roots to nondelegated main24 single-four parents. Independently regenerated all 109 lines, each 111-way H8 partition and each missing forced reply; the 51 aliases form 27 actual pre-O8 and 15 actual post-O8 boards.",
+    "Three distinct post-O8 boards have exact flat donors; the other twelve share one 109-way H9 book each across 48 parent aliases. Every required H9 child is independently quiet and legal. There is no H10 expansion, early-terminal assumption or omitted X reply.",
+    "Boundary and cold verifier both bind the seed to its historical candidate/receipt identities and preserve every one of the 3,612 original child payloads byte-for-value. Those old receipts select provenance; each actual old terminal is freshly replayed in the new preflight and cold gate.",
+    "Flat graft admission uses exact post-O8 board equality and fresh public actual-certificate checking. H7/H8 deletion-shadow offers retain the reviewed exact final-O-set exchange helper. Every actual H9 final certificate receives a separate fresh public check before protected journal fsync and installation.",
+    "All shared aliases are installed from one admitted actual node. The durable positive journal reconstructs the exact candidate, including partial H9 books. Current UNKNOWN children remain explicit; only roots with no recursive missing child enter the completed subset.",
+    "Native proposals are flat only. A protected durable START precedes Finder; per-profile 128, total 384 and persistent per-board/profile eight-start bounds survive resume. New reply attempts cannot erase old attempts or install unchecked positives. Budget, interrupt and UNKNOWN paths preserve the journals and finite partial policies.",
+    "Original-only H7 reconstruction supplies proposal hints only, with exact live selector/flag census and no old validity/cache premise. Each used shadow is freshly checked; native support masks only change proposal ordering. The private engine and shadow helper are the same pinned reviewed bytes.",
+    "The independent verifier imports no discovery code. It independently regenerates the obligations and journals, requires an exact candidate/journal bijection and unchanged old payloads, then freshly replays every known actual terminal, including partial parents. Completed-subset digests count only complete parents; recursive maximum remaining depth is two.",
+    "Pure continuation fixtures follow the supplied finite nodes and then the public pure response to a full board, distinguishing actual OWIN from DRAW without a virtual OWIN shortcut. Normal/nested-exception runtime restoration, all loaded Python pins and final input rehashes remain mandatory."
+  ],
+  "checks_performed": {
+    "all_11_git_sha256_sizes_recomputed": true,
+    "full_domain_boundary_prepare_materializer_schedule_preflight_verifier_read": true,
+    "unchanged_native_engine_and_shadow_helper_pins_checked": true,
+    "independent_pure_V8_geometry": true,
+    "source_archive_replay": false,
+    "Python_execution": false,
+    "native_execution": false,
+    "certificate_replay": false,
+    "opening_completion_claim": false
+  },
+  "findings_requiring_change": [],
+  "limits": "This static review establishes the scoped code boundary, not a completed set of new books. All native attempts, exact-data preflight and cold replay remain future Actions gates. The final external authority/launcher needs its separate pin/lifecycle review.",
+  "suggested_path": "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/reviews/adversarial_core_readonly001.json"
+}

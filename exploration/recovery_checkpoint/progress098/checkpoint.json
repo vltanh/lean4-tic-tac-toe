@@ -1,0 +1,43 @@
+{
+  "format": "FIVE-CUBE-PROGRESS098-V1",
+  "basis_commit": "34f6257d7639b6d59a4b10f0021e3c0d34372046",
+  "public_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "public_CI": {
+    "jobs": 127,
+    "passed": 127,
+    "workflows": 13
+  },
+  "main24_family": {
+    "complete": 2834,
+    "partial": 33,
+    "missing_H8_bindings": 51
+  },
+  "new_launches": [
+    ".github/workflows/main60_xy_fresh_check001.yml",
+    ".github/workflows/main24_h9_complement001.yml"
+  ],
+  "main60_fresh_only": {
+    "recovered_positives": 8689,
+    "source_run": 49012155102,
+    "source_conclusion": "failure",
+    "separate_fresh_replay": "Pending",
+    "native_search_queries": 0,
+    "candidate_gain_accepted": false
+  },
+  "main24_h9": {
+    "parents": 33,
+    "known_payloads_preserved": 3612,
+    "missing_bindings": 51,
+    "flat_proposals": 3,
+    "finite_books": 12,
+    "physical_H9_children": 1308,
+    "maximum_native_queries": 384,
+    "new_H10_expansion": false,
+    "independent_cold_result": "Pending"
+  },
+  "all_deliveries_root_hash_checked": true,
+  "both_core_and_outer_peer_reviews_passed": true,
+  "whole_game_solved": false,
+  "complete_first_move_classes": 0,
+  "new_lean_instance": false
+}
