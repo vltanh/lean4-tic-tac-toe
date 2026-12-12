@@ -1,0 +1,67 @@
+{
+  "format": "MAIN24-H9-ROOT-ACCEPTANCE-V1",
+  "source": {
+    "run": 49021184847,
+    "attempt": 1,
+    "job_id": 150782939337,
+    "head": "1efed80f2164d11688b293434592886471c6ca34",
+    "observed_conclusion": "success"
+  },
+  "consumer": {
+    "checker": "4f7fb06b4d635f207c532b47bf0733d6e4c12d40",
+    "decoder": "66524178ee751ed4bf1b4ca1a77f3c8840266ea1",
+    "common": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+    "codec": "6a0340f29a835aa4fbe5558e911e11eb0abfa4fe",
+    "helpers": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+    "git_identity": "4f693b1f5f76ef88b64b7b3f3723e01fb6d1701a"
+  },
+  "root_actual_original_log_retrieved": true,
+  "root_actual_consumer_executed": true,
+  "independent_recovery_result_exactly_agrees": true,
+  "complete_envelopes": 1,
+  "incomplete_envelopes": 0,
+  "all_21_original_members_verified": true,
+  "unchanged_binary_gzip_identity_verified": true,
+  "all_43_delivered_files_authenticated": true,
+  "prior_index": {
+    "git_blob": "30518d37113a13fc3c783473bf2007ede67472b7",
+    "sha256": "7d360b44795e949eb38b3338d844eb56d8ab9bb3a275adbb2e5750924ab870ba",
+    "bytes": 84946
+  },
+  "exact_prior_partial_set_equals_new_cold_subset": true,
+  "family": {
+    "total": 2867,
+    "previous_complete": 2834,
+    "new_complete": 33,
+    "complete": 2867,
+    "partial": 0,
+    "remaining_H8_bindings": 0
+  },
+  "cold": {
+    "receipt_git_blob": "422cd500b1c9c5f0ab6e284ec9b4a5bea66fe6c2",
+    "terminals": 8847,
+    "callbacks": 8895,
+    "finite_nodes": 81,
+    "digest": "1301a75bc059bc29889f44834a0ded4ddc9b81807baca24b6c851d03753aee45",
+    "proof_inputs": 119,
+    "maximum_remaining": 2,
+    "Finder_queries": 0,
+    "retained_old_payloads": 3612
+  },
+  "reviews": {
+    "parser": "49a8b9af748d16482e83a0203ef35b47fb99ae1b",
+    "structural": "2a2c2364f6cf9e32fe5c1e38300e169e4936900e",
+    "both_PASS": true,
+    "root_duplicate_synthetic_suite_not_run": true
+  },
+  "scope": {
+    "native_or_certificate_replay_in_recovery": false,
+    "actual_certificate_and_pure_continuation_gates": "Successful source job",
+    "quiet_positions_remaining": 62486,
+    "fork_positions_remaining": 59,
+    "whole_main24_complete": false,
+    "source_composition_pending": true,
+    "whole_game_solved": false,
+    "concrete_Lean_instance": false
+  }
+}

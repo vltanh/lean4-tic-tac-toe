@@ -1,0 +1,213 @@
+{
+  "format": "MAIN24-H9-RECOVERY-STRUCTURAL-REGRESSION-V1",
+  "synthetic_only": true,
+  "zero_masks_never_checked_or_claimed_valid": true,
+  "native_or_certificate_replay": false,
+  "baseline": {
+    "parents": 33,
+    "terminals": 8847,
+    "callbacks": 8895,
+    "finite_nodes": 81
+  },
+  "negative_cases": 31,
+  "positive_cases": 4,
+  "results": [
+    {
+      "name": "synthetic complete structure",
+      "accepted": true,
+      "synthetic_only": true
+    },
+    {
+      "name": "wrong observed head",
+      "rejected": true,
+      "reason": "Observed completed job"
+    },
+    {
+      "name": "wrong workflow pin",
+      "rejected": true,
+      "reason": "Pinned corrected workflow"
+    },
+    {
+      "name": "wrong output path",
+      "rejected": true,
+      "reason": "Export actual run/output"
+    },
+    {
+      "name": "static input removed",
+      "rejected": true,
+      "reason": "Export static pins"
+    },
+    {
+      "name": "exported seed changed",
+      "rejected": true,
+      "reason": "Unchanged exported seed bytes"
+    },
+    {
+      "name": "obligation alias removed",
+      "rejected": true,
+      "reason": "Exact exported obligations"
+    },
+    {
+      "name": "preflight terminal digest",
+      "rejected": true,
+      "reason": "Independent preflight terminal digest"
+    },
+    {
+      "name": "prepared closure removed",
+      "rejected": true,
+      "reason": "Preparation closure"
+    },
+    {
+      "name": "lease closure removed",
+      "rejected": true,
+      "reason": "Lease identity"
+    },
+    {
+      "name": "active journal torn",
+      "rejected": true,
+      "reason": "Torn active journal positive"
+    },
+    {
+      "name": "positive chain sequence",
+      "rejected": true,
+      "reason": "Exact raw journal chain"
+    },
+    {
+      "name": "positive aliases removed",
+      "rejected": true,
+      "reason": "One physical H9 admission/all aliases"
+    },
+    {
+      "name": "positive actual board",
+      "rejected": true,
+      "reason": "Journal exact actual sets"
+    },
+    {
+      "name": "unchanged donor certificate",
+      "rejected": true,
+      "reason": "Unchanged exact donor graft"
+    },
+    {
+      "name": "shadow exact final O set",
+      "rejected": true,
+      "reason": "Exact final virtual board"
+    },
+    {
+      "name": "shadow token identity",
+      "rejected": true,
+      "reason": "Exact H7 shadow token"
+    },
+    {
+      "name": "old payload changed",
+      "rejected": true,
+      "reason": "Exact journal-to-candidate equality"
+    },
+    {
+      "name": "H9 child silently removed",
+      "rejected": true,
+      "reason": "Exact journal-to-candidate equality"
+    },
+    {
+      "name": "finite board rebound",
+      "rejected": true,
+      "reason": "Exact journal-to-candidate equality"
+    },
+    {
+      "name": "false missing list",
+      "rejected": true,
+      "reason": "Exact physical residuals and all aliases"
+    },
+    {
+      "name": "cold subset changed",
+      "rejected": true,
+      "reason": "Exact cold domain"
+    },
+    {
+      "name": "cold terminal digest",
+      "rejected": true,
+      "reason": "Independent completed-subset recursive digest"
+    },
+    {
+      "name": "all-known digest",
+      "rejected": true,
+      "reason": "Independent all-known recursive digest"
+    },
+    {
+      "name": "finite callback omitted",
+      "rejected": true,
+      "reason": "Independent completed-subset recursive digest"
+    },
+    {
+      "name": "cold closure removed",
+      "rejected": true,
+      "reason": "Cold input closure/admissions"
+    },
+    {
+      "name": "unbound loaded module",
+      "rejected": true,
+      "reason": "Loaded cold Python closure"
+    },
+    {
+      "name": "H10 allowance",
+      "rejected": true,
+      "reason": "Cold mathematical scope"
+    },
+    {
+      "name": "whole source overclaim",
+      "rejected": true,
+      "reason": "Cold mathematical scope"
+    },
+    {
+      "name": "pure fixture count",
+      "rejected": true,
+      "reason": "Continued pure response count"
+    },
+    {
+      "name": "actual terminal mismatch",
+      "rejected": true,
+      "reason": "Actual terminal distinction"
+    },
+    {
+      "name": "unknown proof accepted as success",
+      "rejected": true,
+      "reason": "Successful job requires full driver/cold evidence"
+    },
+    {
+      "name": "complete candidate without cold receipt",
+      "accepted": true,
+      "cold": false
+    },
+    {
+      "name": "incoherent interrupted snapshot retained",
+      "accepted": true,
+      "cold": false
+    },
+    {
+      "name": "pre-candidate failure retained",
+      "accepted": true,
+      "cold": false
+    }
+  ],
+  "inputs": {
+    "checker": {
+      "git_blob": "4f7fb06b4d635f207c532b47bf0733d6e4c12d40",
+      "bytes": 40675,
+      "sha256": "ca20a75b08c295989e7a025816014a03ca7e1da803646e7ab0cce4a6ec28cf03"
+    },
+    "common": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "fixture": {
+      "git_blob": "9472909d2bcdd9a1169f34ab70d19164fff3b7a6",
+      "bytes": 14179,
+      "sha256": "70d4b9f5416f962cba138f4fc6b7e60a6cbaa3521b7ca58bf18023b2509a5bc4"
+    },
+    "script": {
+      "git_blob": "e1cd00c421b7ecac9b63a5eaf39cd97854cd3c7a",
+      "bytes": 7413,
+      "sha256": "d0b6196c427817e08c13ff0d1d2d5d5dfc1d7a8f4c41ffd975b5b0ef889a66bd"
+    }
+  }
+}

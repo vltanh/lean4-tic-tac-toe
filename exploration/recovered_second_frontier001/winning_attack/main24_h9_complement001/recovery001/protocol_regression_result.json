@@ -1,0 +1,133 @@
+{
+  "format": "MAIN24-H9-RECOVERY-PROTOCOL-REGRESSION-V1",
+  "synthetic_only": true,
+  "source_or_certificate_replay": false,
+  "positive_retry_cases": 5,
+  "torn_only_case": 1,
+  "protocol_mutations": 16,
+  "strict_JSON_mutations": 8,
+  "results": [
+    {
+      "name": "single complete",
+      "accepted": true
+    },
+    {
+      "name": "identical complete retries",
+      "accepted": true
+    },
+    {
+      "name": "torn diagnostic boundary then retry",
+      "accepted": true
+    },
+    {
+      "name": "begin-only diagnostic boundary then retry",
+      "accepted": true
+    },
+    {
+      "name": "complete then torn retry",
+      "accepted": true
+    },
+    {
+      "name": "torn only retains need for artifact",
+      "accepted": true,
+      "authenticated_bundle": false
+    },
+    {
+      "name": "cold count above33",
+      "rejected": true,
+      "reason": "Cold count"
+    },
+    {
+      "name": "malformed protocol",
+      "rejected": true,
+      "reason": "Malformed envelope protocol line"
+    },
+    {
+      "name": "orphan chunk",
+      "rejected": true,
+      "reason": "Chunk outside envelope"
+    },
+    {
+      "name": "orphan END",
+      "rejected": true,
+      "reason": "Envelope END"
+    },
+    {
+      "name": "out-of-order chunk",
+      "rejected": true,
+      "reason": "Chunk order"
+    },
+    {
+      "name": "missing chunk",
+      "rejected": true,
+      "reason": "Chunk order"
+    },
+    {
+      "name": "conflicting header retry",
+      "rejected": true,
+      "reason": "Conflicting export headers"
+    },
+    {
+      "name": "incorrect gzip digest",
+      "rejected": true,
+      "reason": "Envelope END"
+    },
+    {
+      "name": "incorrect raw digest",
+      "rejected": true,
+      "reason": "Exact byte/hash mismatch"
+    },
+    {
+      "name": "incorrect member count",
+      "rejected": true,
+      "reason": "Member count"
+    },
+    {
+      "name": "corrupt gzip CRC",
+      "rejected": true,
+      "reason": "gzip crc"
+    },
+    {
+      "name": "corrupt gzip size",
+      "rejected": true,
+      "reason": "gzip size"
+    },
+    {
+      "name": "member checksum changed",
+      "rejected": true,
+      "reason": "Exact byte/hash mismatch"
+    },
+    {
+      "name": "unexpected file",
+      "rejected": true,
+      "reason": "Unexpected export member"
+    },
+    {
+      "name": "path traversal",
+      "rejected": true,
+      "reason": "Flat safe member path"
+    },
+    {
+      "name": "unsupported envelope scope",
+      "rejected": true,
+      "reason": "Envelope scope"
+    }
+  ],
+  "inputs": {
+    "decoder": {
+      "git_blob": "66524178ee751ed4bf1b4ca1a77f3c8840266ea1",
+      "bytes": 4632,
+      "sha256": "d591e065bda63074b5f7fc501215686717177061c825b3358768e402431c37f8"
+    },
+    "common": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "script": {
+      "git_blob": "8cf1797139a7645967316ead557345a4bb723b5d",
+      "bytes": 4564,
+      "sha256": "dde989c9a6ec6b89e8c780eb35b4cf57ed71909d7bfd2817545f12f553826e40"
+    }
+  }
+}

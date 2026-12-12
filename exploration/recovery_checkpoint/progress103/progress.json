@@ -1,0 +1,31 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-PROGRESS103-V1",
+  "previous_head": "66acf82e78fc5e21da665c7fed861545e12162fb",
+  "family": {
+    "total": 2867,
+    "previous_complete": 2834,
+    "new_complete": 33,
+    "complete": 2867,
+    "partial": 0,
+    "remaining_H8_bindings": 0
+  },
+  "scope": {
+    "native_or_certificate_replay_in_recovery": false,
+    "actual_certificate_and_pure_continuation_gates": "Successful source job",
+    "quiet_positions_remaining": 62486,
+    "fork_positions_remaining": 59,
+    "whole_main24_complete": false,
+    "source_composition_pending": true,
+    "whole_game_solved": false,
+    "concrete_Lean_instance": false
+  },
+  "public_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "main60_accepted": {
+    "covered": 7151149,
+    "remaining": 9085
+  },
+  "main60_running": [
+    49024954626,
+    49024954612
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "MAIN24-H9-RECOVERY-PARSER-PROTOCOL-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "components",
+  "scope": "Exact decoder delta, envelope/byte-preservation boundary, producer member schema and lossless recovery protocol. Structural certificate/policy checker is a separate peer review.",
+  "inputs": {
+    "decoder": {
+      "git_blob": "66524178ee751ed4bf1b4ca1a77f3c8840266ea1",
+      "bytes": 4632,
+      "sha256": "d591e065bda63074b5f7fc501215686717177061c825b3358768e402431c37f8"
+    },
+    "common": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "donor": {
+      "git_blob": "40881597cde318c3f2367dd0993c3517b06e11d2",
+      "bytes": 4560,
+      "sha256": "83307145023ca7a15adc7c44cde8fa9ea8acfc143662f8dac990910e1874f777"
+    },
+    "delta": {
+      "git_blob": "c274573492cda75be881b62b2f2b5e8da6ecd25a",
+      "bytes": 2058,
+      "sha256": "0d5153ae1d7ed8fba55ce48901c14781c3d1ea583b19891efe8baf2474405320"
+    },
+    "protocol": {
+      "git_blob": "d60d1873e9e9170badbcd7309b5259f6f2cf19bf",
+      "bytes": 5228,
+      "sha256": "7bba46875baa92c7fff2b9e92bacad991d65ab8a4a02a232b649d9cd39fc54aa"
+    },
+    "regression": {
+      "git_blob": "8cf1797139a7645967316ead557345a4bb723b5d",
+      "bytes": 4564,
+      "sha256": "dde989c9a6ec6b89e8c780eb35b4cf57ed71909d7bfd2817545f12f553826e40"
+    },
+    "result": {
+      "git_blob": "204613393c4aa2046808b92b9b9bc9547e77148e",
+      "bytes": 3122,
+      "sha256": "b4e7b5352b5c94dd49dfce624bde6e36eea91d73eaf69088f3f619ef4ac0d87d"
+    },
+    "producer_driver": {
+      "git_blob": "749080b129e12f8878cd6e6523068e6daf460909",
+      "bytes": 15794,
+      "sha256": "4910f87f51bfa5793c9a8e063faa8393468efd9bccd666904fb5612720c7f505"
+    }
+  },
+  "checks": [
+    "Authenticated every listed UTF-8 blob by byte length, SHA256 and independently computed Git identity.",
+    "Applied all seven declared single-occurrence replacements to reviewed40881597 donor and reproduced66524178 exactly; common remains byte-identical7df5e7cd including final LF.",
+    "Compared the fixed17 member names and log/torn/next/pending allowances directly with the frozen producer's export() implementation. Flat paths reject separators, control characters and traversal; bounded member/count/raw/gzip totals agree with the producer.",
+    "Numbered4096-character chunks, strict base64, gzip CRC and size, full compressed/raw SHA256, every member hash and exact header/member/cold-subset length checks precede structural interpretation.",
+    "Diagnostic-delimited interrupted retries retain diagnostics and require identical header/content on complete retry; orphan chunks, malformed protocol, conflicting headers/complete exports and torn-only completion claims fail closed.",
+    "Independently reran the supplied pure-V8 protocol suite: five complete/retry cases, one torn-only evidence case,16 malformed-envelope mutations and eight strict-JSON mutations. Every returned field and failure reason matches the recorded result.",
+    "Protocol requires original job log and observed API/workflow identity preservation, unchanged gzip and every member before any semantic status, binary-safe storage when UTF-8 cannot round-trip, and a separate explicit result map.",
+    "Candidate data, incoherent raw evidence, a valid exact-subset cold receipt and job success remain distinct. Malformed present receipts must reject even in preservation mode; no full-main24 or opening result follows."
+  ],
+  "limits": {
+    "python_or_native_execution": false,
+    "actual_result_recovered_in_this_review": false,
+    "source_or_certificate_replay": false,
+    "mathematical_checker_scope_reviewed_here": false
+  },
+  "observed_target_binding": {
+    "run": 49021184847,
+    "job": 150782939337,
+    "attempt": 1,
+    "head": "1efed80f2164d11688b293434592886471c6ca34",
+    "note": "Read from frozen protocol; real API observations remain mandatory for actual recovery."
+  }
+}

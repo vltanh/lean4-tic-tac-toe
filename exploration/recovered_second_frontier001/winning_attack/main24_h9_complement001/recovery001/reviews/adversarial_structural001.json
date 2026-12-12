@@ -1,0 +1,81 @@
+{
+  "format": "MAIN24-H9-RECOVERY-STRUCTURAL-READONLY-REVIEW-V1",
+  "reviewer": "adversarial",
+  "result": "PASS",
+  "scope": "Mathematical domain, retained payloads, journal/actual-board identities, exact recursive digests and completed-subset scope. Protocol decoder and raw storage are separate reviews.",
+  "inputs": {
+    "check.js": {
+      "git_blob": "4f7fb06b4d635f207c532b47bf0733d6e4c12d40",
+      "bytes": 40675,
+      "sha256": "ca20a75b08c295989e7a025816014a03ca7e1da803646e7ab0cce4a6ec28cf03"
+    },
+    "common.js": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "authority.json": {
+      "git_blob": "14fba2a8cd241757d33dca0db2bd6ce8dc01714f",
+      "bytes": 54965,
+      "sha256": "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5"
+    },
+    "seed.json": {
+      "git_blob": "5206a6d84b2c9a9d2dae55b845abe72137dd762f",
+      "bytes": 248270,
+      "sha256": "98d93ccb978f76e9b0ce4c4990c2e3f278a1ce16a174caede2b7dd6a2306b7fd"
+    },
+    "workflow.yml": {
+      "git_blob": "d85db628c07a9e4c5420f2e95534ada55849b720",
+      "bytes": 11334,
+      "sha256": "ab65dee52188cbd1ee229da6e175fbf03e63d2504deecdf4e28148441e4e0f0e"
+    },
+    "fixture.js": {
+      "git_blob": "9472909d2bcdd9a1169f34ab70d19164fff3b7a6",
+      "bytes": 14179,
+      "sha256": "70d4b9f5416f962cba138f4fc6b7e60a6cbaa3521b7ca58bf18023b2509a5bc4"
+    },
+    "regression.js": {
+      "git_blob": "e1cd00c421b7ecac9b63a5eaf39cd97854cd3c7a",
+      "bytes": 7413,
+      "sha256": "d0b6196c427817e08c13ff0d1d2d5d5dfc1d7a8f4c41ffd975b5b0ef889a66bd"
+    },
+    "regression.json": {
+      "git_blob": "a7973f89cf1c392985f640228c4196b9bcc65b3a",
+      "bytes": 5430,
+      "sha256": "227bc399a196b0adfc2557d12a946a85c1ff1653b560292636940d1ffaea9209"
+    }
+  },
+  "independent_geometry": {
+    "source": {
+      "blob": "cdee1ae0a287a08e7c7afbd9a4018d22fe7a0977",
+      "bytes": 3954,
+      "sha256": "bac924e44c2841477ae4a137498e74914640b91a7d781269a0cc4f21fcbc0ed3"
+    },
+    "result": {
+      "blob": "34fcb73c55bca9a610a1a0e81df7881d1292d545",
+      "bytes": 436,
+      "sha256": "884f258c120d05b3e2bca7f825c8065f464ac53ec656a5a4fef01f1ffd8cc574"
+    }
+  },
+  "findings": [
+    "Independently regenerated109 winning lines from endpoint pairs, not the checker's direction/start loops. Recomputed every33 colex root,3,612 retained actual H8 payload shapes/safe replies and all51 forced residual aliases.",
+    "The51 bindings group into27 actual pre-O8 boards and15 post-O8 boards. Three exact flat grafts each have one alias; the twelve finite posts have48 aliases and exactly1,308 distinct quiet H9 children. This independently gives8,847 terminal occurrences,8,895 callbacks and81 finite nodes on completion.",
+    "Read the entire40,675-byte structural checker. It binds exact authority/seed/workflow hashes and observed launch/run/job context; all exported member hashes are validated before recovered data is used.",
+    "The106 static,122 prepared,112 materializer-lease and119 recursive cold maps are built from named inputs and current member pins. Required original-only reconstruction, candidate-only hint and explicit no-H10 scope are preserved.",
+    "Seed and candidate partitions exhaust every111 H8 and required109 H9 child. Reconstruction begins from the exact seed; three flat grafts and every new physical H9 leaf are installed across all exact aliases. All3,612 old descendants must remain equal.",
+    "Each raw journal is hash chained to its exact lease. Actual boards, safe replies, native start/result links, prior checked-proposal propagation and one/two-deletion shadow insertion/final-O equality are checked. Persistent384 starts,128 per profile and8 per board/profile remain enforced.",
+    "Every new recovered child is flat. Recursive shape checks bind the node's full X/O board, reject missing/duplicate child partitions and enforce maximum remaining depth2. Unsupported or absent data cannot be silently promoted.",
+    "The checker independently traverses actual sorted child order to derive both all-known and completed-subset terminal digests, callbacks, finite-node counts and remaining-depth maps. It requires exact agreement with the cold receipt and all119 pins.",
+    "Pure full-board fixture counts are tied to actual finite prefix depth; OWIN timing is distinguished from a full-board DRAW. Pure continuation and local certificate validity are explicitly not replayed by this V8 consumer.",
+    "A missing receipt yields no completed subset. Incoherent interrupted snapshots may be preserved only as unvalidated data. An observed successful job requires the full driver/lifecycle/cold evidence; all33 completion is confined to the exact selected subset."
+  ],
+  "validation_scope": {
+    "independent_endpoint_and_actual_board_census_executed": true,
+    "supplied_31_negative_and_4_positive_regression_reviewed": true,
+    "supplied_full_regression_independently_reexecuted": false,
+    "duplicate_regression_attempt": "Stopped before completion; contributes no validation evidence. The independent small geometry census above completed.",
+    "actual_result_bundle_reexecuted": false,
+    "python_native_certificate_or_source_replay": false
+  },
+  "no_whole_main24_or_opening_claim": true
+}
