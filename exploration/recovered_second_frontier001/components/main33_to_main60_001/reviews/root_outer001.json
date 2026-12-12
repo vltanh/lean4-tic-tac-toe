@@ -1,0 +1,186 @@
+{
+  "format": "MAIN33-TO-MAIN60-ROOT-OUTER-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "root",
+  "basis": {
+    "commit": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+    "tree": "6c856043adc1abe3d0ee7dd9b8d2fcc6be2c4383"
+  },
+  "authority": {
+    "git_blob": "faa5d6c2b386164e29ba89f07e06ed62e7f95175",
+    "bytes": 76214,
+    "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+  },
+  "driver": {
+    "git_blob": "43cd905abfc825959e8b548d27f081ffc99d857b",
+    "bytes": 29744,
+    "sha256": "2dee9f84e6d148bb8d39e8daeb9b0afa02aaaaa12afc422fb00d9667d5d4e1d9"
+  },
+  "workflow": {
+    "git_blob": "130b4b676ebadb73e3e7f3700f651fb8633fcdba",
+    "bytes": 7220,
+    "sha256": "4867f4ba260e5a0abd70571a09c3a44ae796c33ecd278ac3b1e94d1c36076f27"
+  },
+  "proposal": {
+    "git_blob": "52eedc1958c6155d0b4a05628e8250ed67f3b589",
+    "bytes": 4967,
+    "sha256": "46b686a39f61f3267f6de95f0ded55d1f80428ba56f6d350f5a75a0924f84e5b"
+  },
+  "corrective_delta": {
+    "git_blob": "c6b6b7d05230859ba0609e05ef5115ff2a671297",
+    "bytes": 3709,
+    "sha256": "8f78f2d3436a97a3a922d920ebd2436a71fdc4a5b1655cdd17b3487d7498e21f"
+  },
+  "independent_checks": {
+    "all_original_14_file_bytes_authenticated": true,
+    "driver_exact_sequential_edits": 17,
+    "workflow_exact_block_edits": 1,
+    "proposal_only_workflow_pin_changed": true,
+    "static_pin_shapes": {
+      "byte_sha_only": 17,
+      "with_git": 155
+    },
+    "immutable_existing_files": 164,
+    "existing_git_pins_verified_by_identical_tree": 147,
+    "existing_public_byte_sha_pins_independently_fetched_hashed_and_git_checked": [
+      {
+        "path": "ordinary-5x5x5/bulk_verify/check.cpp",
+        "bytes": 16843,
+        "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d",
+        "git_blob": "35fff1f2489203eb1925c769b72307d3ca4456b9"
+      },
+      {
+        "path": "ordinary-5x5x5/bulk_verify/verify.py",
+        "bytes": 8800,
+        "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a",
+        "git_blob": "6e9874e8e255706bf9c7db357e3267765d435959"
+      },
+      {
+        "path": "ordinary-5x5x5/delayed_counter/response.py",
+        "bytes": 5686,
+        "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2",
+        "git_blob": "6de92fbacedeb676febd62e1ddd0ba8e3383adc9"
+      },
+      {
+        "path": "ordinary-5x5x5/early81_guard/__init__.py",
+        "bytes": 54,
+        "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72",
+        "git_blob": "d9e0d31f4739059fdd8ca5deb4cbf31b75cf9ece"
+      },
+      {
+        "path": "ordinary-5x5x5/early81_guard/proof.py",
+        "bytes": 5213,
+        "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5",
+        "git_blob": "04ff34a08ebddda67d1591389942d072fad39dfd"
+      },
+      {
+        "path": "ordinary-5x5x5/endpoint0_120/__init__.py",
+        "bytes": 72,
+        "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800",
+        "git_blob": "4105e808a989da4fb045fbead516346c615614c6"
+      },
+      {
+        "path": "ordinary-5x5x5/endpoint0_120/domains.py",
+        "bytes": 2375,
+        "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039",
+        "git_blob": "52f3957d04cb46576dce5e387c15ca2440a37ba0"
+      },
+      {
+        "path": "ordinary-5x5x5/endpoint0_120/proof.py",
+        "bytes": 2944,
+        "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16",
+        "git_blob": "9efc6c0ec6657967f055a1bb0916d4e1df250ec6"
+      },
+      {
+        "path": "ordinary-5x5x5/four_round/verify.py",
+        "bytes": 5396,
+        "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4",
+        "git_blob": "6a603b09f9e5fdaf7b056f70f9c0f21e6bb10ad4"
+      },
+      {
+        "path": "ordinary-5x5x5/last4_early104_guards/__init__.py",
+        "bytes": 63,
+        "sha256": "22f373841fe85ada0316e5c144181483f3bae9533d9440425a17b262cd30fcc8",
+        "git_blob": "072cc7fef95b2b8dbc8e9877f80fc7d15c151fa1"
+      },
+      {
+        "path": "ordinary-5x5x5/last4_early104_guards/domains.py",
+        "bytes": 6318,
+        "sha256": "f879545eea7eb6b492edd4aed4427db7e3e7d1258def8c4f84c673de81a1d59d",
+        "git_blob": "d2159499d556dba8875e1f950fda0a16ec1b2533"
+      },
+      {
+        "path": "ordinary-5x5x5/last4_early104_guards/runtime.py",
+        "bytes": 3892,
+        "sha256": "51f362b5927506ca5c04a4b098f8ff301e5c4023f9c232aaee0a06a91dee3aef",
+        "git_blob": "058b2b95fe4ccd7a05d419c95420a81daddf3d6b"
+      },
+      {
+        "path": "ordinary-5x5x5/matching_reduction/hall_components.hpp",
+        "bytes": 6990,
+        "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519",
+        "git_blob": "fa073a030a6f9d0af8cc8caf3a7a6d288295b792"
+      },
+      {
+        "path": "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py",
+        "bytes": 10332,
+        "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4",
+        "git_blob": "0dcc118a20951bd3f9f531ae599384ffd551b23d"
+      },
+      {
+        "path": "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py",
+        "bytes": 15635,
+        "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2",
+        "git_blob": "a0a601c64cafa7d758068f56e3b44f3e3762ccd9"
+      },
+      {
+        "path": "ordinary-5x5x5/three_round/lift_response.py",
+        "bytes": 5704,
+        "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d",
+        "git_blob": "81fb31a8f0ba6e35339d317a9800371248e5a414"
+      },
+      {
+        "path": "ordinary-5x5x5/three_round/verify.py",
+        "bytes": 10913,
+        "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78",
+        "git_blob": "51a4de0545680a6ab9e9de60427fc36b0bac29c4"
+      }
+    ],
+    "geometry_lines": 109,
+    "geometry_point_images": 500,
+    "geometry_line_images": 436,
+    "geometry_planar_bit_roundtrips": 1500,
+    "public_head_observed": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b"
+  },
+  "peer_core": {
+    "git_blob": "921d0941ecd10c2e03a6c657d6e44f8f11a47b12"
+  },
+  "peer_history": {
+    "git_blob": "32296441c0d53e3b0a7d7005740fc5b5a0034aca",
+    "scope": "History, authority and core remain exact; its original workflow pin is superseded by the one-block correction above."
+  },
+  "checks": [
+    "Read the full driver, workflow and preflight; reviewed exact authority, proposal, core and history audit bindings.",
+    "Immutable basis authentication precedes all repository imports. Byte/SHA checks are mandatory for all 172 static files; Git identity is additionally checked for 155 pins that supply it.",
+    "All 164 historical static files independently match checkpoint105. New executable hashes and authority remain unchanged by the workflow correction.",
+    "Preparation creates a private output, checks the accepted175 history and current173 static maps, and rehashes the derived224 closure. Exact15-piece original concatenation and complete baseline array hashes precede proposals.",
+    "Actual target public validity, native witness validity, positive fsync and target nonce assignment are separate admission gates. Support-screen eligibility cannot admit a row.",
+    "Three phases each bound128 donors and four targets, 170-second proposal time and600-second reconstruction. Child900 and run3900 second bounds,240MiB memory and zero Finder remain unchanged.",
+    "Supervisor reserves a separate fresh final reconstruction; missing completion remains candidate-only. Child processes share the same reviewed current lifecycle alias and use distinct writer/driver locks.",
+    "Only run/fallback export writes the completion marker. Preparation and preflight cannot leave an older marker that suppresses later recovery. Normal export retains originals, events, torn bytes, failure status and complete snapshot metadata.",
+    "Pinned Actions have read-only contents, no persisted credentials, noncancel concurrency and narrow path triggers. External process-group TERM/KILL timeouts, guarded fallback export and unconditional artifact preservation remain.",
+    "Found and rejected an unconditional Git-pin shape assumption before launch; exact one-block fix now supports the two historical pin shapes without weakening byte/SHA or immutable-basis comparisons."
+  ],
+  "execution": {
+    "pure_v8_hashes_geometry_and_exact_deltas": true,
+    "git_immutable_tree_identity": true,
+    "python_native_or_certificate_replay": false,
+    "coverage_gain_claim": false,
+    "whole_source_or_opening_claim": false,
+    "refs_changed": false
+  },
+  "limitations": [
+    "Actions must execute the mandatory native/public preflight and fresh baseline/final replay.",
+    "This review admits a bounded experiment, not any new winning or drawing strategy."
+  ]
+}

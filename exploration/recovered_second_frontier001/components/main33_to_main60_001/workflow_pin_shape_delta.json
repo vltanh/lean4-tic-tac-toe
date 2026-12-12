@@ -1,0 +1,88 @@
+{
+  "format": "MAIN33-TO-MAIN60-WORKFLOW-PIN-SHAPE-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "reason": "The unchanged authority has 17 historical two-key byte/SHA pins. The pre-import workflow incorrectly required a Git ID for every pin.",
+  "authority": {
+    "git_blob": "faa5d6c2b386164e29ba89f07e06ed62e7f95175",
+    "bytes": 76214,
+    "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+  },
+  "workflow": {
+    "donor": {
+      "git_blob": "88b15b7d55d84237115afff6e4884ebbc541710b",
+      "bytes": 7157,
+      "sha256": "f9cd07e9d70c231a3cd05b61d1ea1e7891e339fb7ea08ad19d7377ff063f09fd"
+    },
+    "result": {
+      "git_blob": "130b4b676ebadb73e3e7f3700f651fb8633fcdba",
+      "bytes": 7220,
+      "sha256": "4867f4ba260e5a0abd70571a09c3a44ae796c33ecd278ac3b1e94d1c36076f27"
+    },
+    "edits": [
+      {
+        "before": "          def check(raw,pin):\n              assert set(pin)=={\"bytes\",\"sha256\",\"git_blob\"}\n              assert len(raw)==pin[\"bytes\"] and hashlib.sha256(raw).hexdigest()==pin[\"sha256\"]\n              assert hashlib.sha1(b\"blob \"+str(len(raw)).encode()+b\"\\0\"+raw).hexdigest()==pin[\"git_blob\"]\n",
+        "after": "          def check(raw,pin):\n              assert set(pin) in ({\"bytes\",\"sha256\"},{\"bytes\",\"sha256\",\"git_blob\"})\n              assert len(raw)==pin[\"bytes\"] and hashlib.sha256(raw).hexdigest()==pin[\"sha256\"]\n              if \"git_blob\" in pin:\n                  assert hashlib.sha1(b\"blob \"+str(len(raw)).encode()+b\"\\0\"+raw).hexdigest()==pin[\"git_blob\"]\n",
+        "occurrences": 1
+      }
+    ]
+  },
+  "proposal": {
+    "donor": {
+      "git_blob": "c9d59b4807686286366bb6edc444c96643b736d6",
+      "bytes": 4967,
+      "sha256": "03ab09b25d919a31c6e353a5a7b295337331180bbdddd58a85f9416cd3cc1a0d"
+    },
+    "result": {
+      "git_blob": "52eedc1958c6155d0b4a05628e8250ed67f3b589",
+      "bytes": 4967,
+      "sha256": "46b686a39f61f3267f6de95f0ded55d1f80428ba56f6d350f5a75a0924f84e5b"
+    },
+    "changed_fields": [
+      "workflow.git_blob",
+      "workflow.bytes",
+      "workflow.sha256"
+    ]
+  },
+  "shape_inventory": {
+    "all_two_key": 17,
+    "all_three_key": 155,
+    "immutable_existing_two_key": 17,
+    "immutable_existing_three_key": 147,
+    "new_three_key": 8,
+    "two_key_paths": [
+      "ordinary-5x5x5/bulk_verify/check.cpp",
+      "ordinary-5x5x5/bulk_verify/verify.py",
+      "ordinary-5x5x5/delayed_counter/response.py",
+      "ordinary-5x5x5/early81_guard/__init__.py",
+      "ordinary-5x5x5/early81_guard/proof.py",
+      "ordinary-5x5x5/endpoint0_120/__init__.py",
+      "ordinary-5x5x5/endpoint0_120/domains.py",
+      "ordinary-5x5x5/endpoint0_120/proof.py",
+      "ordinary-5x5x5/four_round/verify.py",
+      "ordinary-5x5x5/last4_early104_guards/__init__.py",
+      "ordinary-5x5x5/last4_early104_guards/domains.py",
+      "ordinary-5x5x5/last4_early104_guards/runtime.py",
+      "ordinary-5x5x5/matching_reduction/hall_components.hpp",
+      "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py",
+      "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py",
+      "ordinary-5x5x5/three_round/lift_response.py",
+      "ordinary-5x5x5/three_round/verify.py"
+    ]
+  },
+  "invariants": {
+    "all_byte_sha_checks_preserved": true,
+    "git_check_required_when_present": true,
+    "other_pin_key_sets_rejected": true,
+    "immutable_basis_comparison_preserved": true,
+    "authority_and_executable_files_unchanged": true,
+    "closure_counts_unchanged": true,
+    "all_bounds_unchanged": true
+  },
+  "execution": {
+    "python": false,
+    "native": false,
+    "source_replay": false,
+    "ref_changes": false
+  }
+}

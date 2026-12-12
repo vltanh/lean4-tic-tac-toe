@@ -1,0 +1,32 @@
+{
+  "format": "MAIN60-PILOT-ROOT-REPLAY-STATUS-V1",
+  "status": "PASS",
+  "structural_result": {
+    "bytes": 6242,
+    "sha256": "dcb2a98febe34bc597d05a7dc306e2914951c839923ed595df6dabc875a266fb",
+    "git_blob": "db0bf2347d739b509052f9bb5ed990f5c77d1b0f"
+  },
+  "transport": {
+    "complete_envelopes": 1,
+    "incomplete_envelopes": 0,
+    "envelope_attempts": [
+      {
+        "complete": true,
+        "begin_line": 531,
+        "end_line": 1583,
+        "chunks_received": 1051
+      }
+    ],
+    "member_count": 20,
+    "original_member_paths": 19,
+    "journal_ranges": 17,
+    "all_member_and_range_git_sha256_pins_equal": true
+  },
+  "original_log": {
+    "bytes": 4435356,
+    "sha256": "4b83fa9b1b43b6f117c2df950326018154bff8a77b402f5010978c0b1f83db7b",
+    "git_blob": "a63427f02c8f25d3d58cfae740eb429520921d98"
+  },
+  "scope": "Original API/log independently fetched; full structural consumer executed and all raw member/range hashes independently reproduced. Complete archival checkpoint and root acceptance follow separately. No local-game or native replay repeated by this consumer.",
+  "whole_main60_complete": false
+}

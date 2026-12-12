@@ -1,0 +1,144 @@
+{
+  "format": "MAIN33-TO-MAIN60-HISTORY-AUTHORITY-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "adversarial",
+  "source_checkpoint": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+  "scope": "Final accepted002 history, exact original seed, restored input closure and authority binding. The unchanged transport/admission core has a separate review; root reviews outer launch.",
+  "files": {
+    "authority": {
+      "git_blob": "faa5d6c2b386164e29ba89f07e06ed62e7f95175",
+      "bytes": 76214,
+      "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+    },
+    "history": {
+      "git_blob": "e741b2e5c52afe8485956bf365fa72c8b629ee23",
+      "bytes": 13576,
+      "sha256": "4ca686449186fa5bf45dba1a3ec8212efc33af7ed40c3b823808909e1ca13a33"
+    },
+    "driver": {
+      "git_blob": "43cd905abfc825959e8b548d27f081ffc99d857b",
+      "bytes": 29744,
+      "sha256": "2dee9f84e6d148bb8d39e8daeb9b0afa02aaaaa12afc422fb00d9667d5d4e1d9"
+    },
+    "driver_delta": {
+      "git_blob": "007289c619a8359e1f223dba1c0b3277e1008c4f",
+      "bytes": 40849,
+      "sha256": "eb568486e06c107184687094ee3ec957175205ab7142c18aba478cbe54d3875b"
+    },
+    "workflow": {
+      "git_blob": "88b15b7d55d84237115afff6e4884ebbc541710b",
+      "bytes": 7157,
+      "sha256": "f9cd07e9d70c231a3cd05b61d1ea1e7891e339fb7ea08ad19d7377ff063f09fd"
+    },
+    "proposal": {
+      "git_blob": "c9d59b4807686286366bb6edc444c96643b736d6",
+      "bytes": 4967,
+      "sha256": "03ab09b25d919a31c6e353a5a7b295337331180bbdddd58a85f9416cd3cc1a0d"
+    },
+    "readme": {
+      "git_blob": "31cdbf6e7d924a103aef347a5cffc28320d3893d",
+      "bytes": 5548,
+      "sha256": "1524bdf681853c05e4ae2694f7fbf092744ed7cd08805d3db8fb35589527364f"
+    }
+  },
+  "prior_core_audit": {
+    "git_blob": "921d0941ecd10c2e03a6c657d6e44f8f11a47b12",
+    "bytes": 7131,
+    "sha256": "418c4fb2bd8d97fb1496a046b4d2b73f30fe2426fd81d0b9e9cbd013296adfd9"
+  },
+  "independent_checks": {
+    "script": {
+      "git_blob": "96ad6d37b6c2f0986f7247f97a82e60e29511561",
+      "bytes": 6387,
+      "sha256": "b3730299116bd860850582a9caa08f163875eeb7734ea70e37268d51b2f07bf0"
+    },
+    "result": {
+      "git_blob": "71b6d9afa6ed35257ce7511cb920df4c32e82f3c",
+      "bytes": 867,
+      "sha256": "e2d24b2ddb2ec93f500bb52ae488a0d7ee651e64a96b2c95ebb0fe15a24403ab"
+    }
+  },
+  "mechanical_result": {
+    "format": "MAIN33-TO-MAIN60-HISTORY-BINDING-CHECK-V1",
+    "verdict": "PASS",
+    "source_checkpoint": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+    "old_static": 130,
+    "static": 173,
+    "existing_basis": 164,
+    "own_files": 8,
+    "accepted_members": 21,
+    "history": 175,
+    "overlap": 132,
+    "union": 216,
+    "private_bootstrap": 1,
+    "private_copies": 6,
+    "preparation": 1,
+    "prepared": 224,
+    "driver_edits": 17,
+    "original_pieces": 15,
+    "baseline": {
+      "input_originals": 45685,
+      "retained_originals": 45490,
+      "covered": 7153147,
+      "remaining": 7087,
+      "quiet": 3962,
+      "fours": 3121,
+      "forks": 4
+    },
+    "catalog_rows": 26020,
+    "catalog_inputs": 5,
+    "all_new_own_pins": true,
+    "accepted_member_pins": true,
+    "native_execution": false,
+    "certificate_replay": false,
+    "bulk_catalog_or_journal_reexecution": false,
+    "refs_changed": false
+  },
+  "accepted_source": {
+    "run": 49024954626,
+    "job": 150795200511,
+    "head": "66acf82e78fc5e21da665c7fed861545e12162fb",
+    "report": {
+      "git_blob": "0d8131985eb72713b865277e0ab73a52a26b1b44",
+      "bytes": 40179,
+      "sha256": "3db1b0a2350d77b762a3f6527c2b7ed60fbe5609d68fd78034655bff160045f3"
+    },
+    "root_acceptance": {
+      "git_blob": "bfc3251a03b65503012a066cf9a0877e58cf91b1",
+      "bytes": 3228,
+      "sha256": "7c7bfb3347f1d0c5282341916748b9ac3126b81f3d13b30662daace726767360"
+    },
+    "previous_full_structural_consumer": "46675cb6e37eba6ce547e0ebd1d672dc0a6bae36",
+    "original_failure_preserved": true,
+    "successful_fresh100_required": true,
+    "accepted002_required": true,
+    "historical_candidate_receipts_do_not_complete_source": true
+  },
+  "checks": [
+    "Reproduced all 17 declared driver edits against the exact frozen self-XY002 donor. All eight own file pins and external authority/workflow/proposal pins agree.",
+    "All 130 historical static inputs remain identical. Independently rehashed all 21 accepted002 exported member texts and matched every final authority pin; report, seed and lease agree on the exact 175-input historical closure.",
+    "The 173 current static and 175 historical input maps have 132 equal overlaps and 216 distinct paths. One byte-identical historical-bootstrap alias, six private runtime/provenance copies and the preparation record produce exactly 224 inputs. Conflicting overlapping pins fail.",
+    "The history adapter calls only the unchanged restoration/bootstrap and metadata/seed validators in a new private directory. Existing original failed001, successful fresh100 and accepted002 outputs are only accepted byte-for-byte. Missing historical runtime/seed files are recreated exactly and all 175 inputs are rehashed.",
+    "The final driver uses main33_to_main60_frozen008_bridge; the history driver and helper use distinct accepted_xy002/history100 aliases. The nested frozen source bridge remains separate. Current signal cleanup and bounded children use the same current lifecycle module instance.",
+    "The seed retains the exact old 14-piece order and adds only accepted002's 1,859-record journal. The 15 pieces yield 45,685 distinct structurally checked original allocations and 18,242,818 bytes. The old cumulative checkpoints, per-piece counts/hashes, current lease and full seed hash are authenticated. No old selector, retained array, worker lease or scheduling attempt reconstructs the pool.",
+    "The independent fresh baseline must reproduce 45,685 input rows, 45,490 retained rows, 7,153,147 covered positions and all complete selector/classification/ordered-retained hashes. The exact 7,087 remaining positions retain 3,962 quiet, 3,121 single-four and four fork classifications.",
+    "All five original catalog inputs match the authenticated extraction report and extractor authority. Catalog identity, ordered row hash, 26,020 rows and 23,586 + 2,434 source order agree. The support screen and its root records remain proposal-only; no historical source validity or screen match bypasses the actual target/public/native checks.",
+    "The full history adapter validates the accepted002 report/manifest/result/lease, exact 1,859 positive and 3,997 event chains, donor origins, START/DONE links, selected gaps, 1,998 reproduced gain and full donor resolution. Final current receipt admission remains conditional on its own separate fresh replay.",
+    "Workflow hash-authentication requires all 164 existing static paths to match immutable checkpoint105 and all eight new files to match their exact pins before imports. The current proof scope stays candidate-only, native Finder queries remain zero, the 240 MiB ceiling and 600/170/900/3900 second bounds remain fixed.",
+    "Output export retains raw positive/events, torn suffixes, partial reports, bounded log tails and explicit failed or incomplete fresh status. No source or opening completion is inferred."
+  ],
+  "execution": {
+    "pure_v8_hash_and_metadata_checks": true,
+    "full_driver_delta_reproduced": true,
+    "python_execution": false,
+    "native_execution": false,
+    "certificate_replay": false,
+    "bulk_catalog_or_original_journal_reexecution_in_this_review": false,
+    "immutable_basis_bytes_rechecked_by_launch_workflow": true,
+    "git_ref_changes": false
+  },
+  "qualifications": [
+    "The 164-file immutable checkout comparison and new baseline reconstruction execute in the proposed Actions job. This review reuses the previously authenticated accepted002 output and checks its exact current binding; it does not duplicate native coverage replay.",
+    "No measured cross-pool gain is claimed. All proposal failures remain UNKNOWN and a missing final fresh check leaves partial candidate evidence."
+  ]
+}

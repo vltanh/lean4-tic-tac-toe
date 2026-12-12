@@ -1,0 +1,131 @@
+{
+  "format": "MAIN33-TO-MAIN60-BOUNDED-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "prefix": "exploration/recovered_second_frontier001/components/main33_to_main60_001",
+  "basis": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+  "authority": {
+    "git_blob": "faa5d6c2b386164e29ba89f07e06ed62e7f95175",
+    "bytes": 76214,
+    "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+  },
+  "workflow": {
+    "path": ".github/workflows/main33_to_main60_actual001.yml",
+    "git_blob": "130b4b676ebadb73e3e7f3700f651fb8633fcdba",
+    "bytes": 7220,
+    "sha256": "4867f4ba260e5a0abd70571a09c3a44ae796c33ecd278ac3b1e94d1c36076f27"
+  },
+  "code": {
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/driver.py": {
+      "git_blob": "43cd905abfc825959e8b548d27f081ffc99d857b",
+      "bytes": 29744,
+      "sha256": "2dee9f84e6d148bb8d39e8daeb9b0afa02aaaaa12afc422fb00d9667d5d4e1d9"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/cross_geometry.py": {
+      "git_blob": "e0e394da918af62fae9d1e74260c77fce195f051",
+      "bytes": 9638,
+      "sha256": "c2d6efb47ff8e9e8eca3ddebd4a2e94b2691cc7127146b7f3a79538b061181b4"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/admission.py": {
+      "git_blob": "51c61b2147643631b099fe68a9d5f670be9cebda",
+      "bytes": 2727,
+      "sha256": "674a1139e4033d113754d03d5237fdf8642464c622fbe002be28890c86309d93"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/enrich.py": {
+      "git_blob": "1787712c86eebf17fa343b55241cbfc18bc339e7",
+      "bytes": 24311,
+      "sha256": "4f51695d4f1a3f4945c4505913f8119e3d087971705d973c3024aa77386eb22a"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/preflight.py": {
+      "git_blob": "ba0b8ced3998661c5988b152c2b55b19a7779bc8",
+      "bytes": 6205,
+      "sha256": "6cdbd619808f3c67e47ff6f15aa608016fe365996da3aa51d84b6f0322a94707"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/history.py": {
+      "git_blob": "e741b2e5c52afe8485956bf365fa72c8b629ee23",
+      "bytes": 13576,
+      "sha256": "4ca686449186fa5bf45dba1a3ec8212efc33af7ed40c3b823808909e1ca13a33"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/README.md": {
+      "git_blob": "31cdbf6e7d924a103aef347a5cffc28320d3893d",
+      "bytes": 5548,
+      "sha256": "1524bdf681853c05e4ae2694f7fbf092744ed7cd08805d3db8fb35589527364f"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/driver_delta.json": {
+      "git_blob": "007289c619a8359e1f223dba1c0b3277e1008c4f",
+      "bytes": 40849,
+      "sha256": "eb568486e06c107184687094ee3ec957175205ab7142c18aba478cbe54d3875b"
+    }
+  },
+  "accepted_pool": {
+    "report": {
+      "git_blob": "0d8131985eb72713b865277e0ab73a52a26b1b44",
+      "bytes": 40179,
+      "sha256": "3db1b0a2350d77b762a3f6527c2b7ed60fbe5609d68fd78034655bff160045f3"
+    },
+    "root_acceptance": {
+      "git_blob": "bfc3251a03b65503012a066cf9a0877e58cf91b1",
+      "bytes": 3228,
+      "sha256": "7c7bfb3347f1d0c5282341916748b9ac3126b81f3d13b30662daace726767360"
+    },
+    "run": 49024954626,
+    "job": 150795200511,
+    "head": "66acf82e78fc5e21da665c7fed861545e12162fb",
+    "originals": 45685,
+    "retained": 45490,
+    "covered": 7153147,
+    "remaining": 7087
+  },
+  "donor_catalog": {
+    "git_blob": "11cbaf5c9077fa1b8452e469b6da537b45ed5eb0",
+    "bytes": 1853272,
+    "sha256": "035eed8b68e01d9f35774dab497f2a58ac33740b87297910c6cbcb5a75b183f9"
+  },
+  "support_screen": {
+    "git_blob": "1fdf5c7db37e031a83e34a92cd8f2ad29945d93d",
+    "bytes": 1177241,
+    "sha256": "eb3a521b01bf6978f8ae95e6bc9b6bdbf6d33573425175f0b46d021d561adab3"
+  },
+  "closures": {
+    "static_inputs": 173,
+    "immutable_existing_files": 164,
+    "accepted_history_inputs": 175,
+    "prepared_inputs": 224
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "rebuild_seconds": 600,
+    "proposal_seconds": 170,
+    "donor_proposals_per_pass": 128,
+    "actual_targets_per_donor": 4,
+    "passes": 3,
+    "native_queries": 0,
+    "child_timeout_seconds": 900,
+    "run_budget_seconds": 3900,
+    "preflight_timeout_seconds": 600
+  },
+  "commands": [
+    {
+      "mode": "prepare",
+      "timeout_seconds": 600
+    },
+    {
+      "mode": "preflight",
+      "timeout_seconds": 600
+    },
+    {
+      "mode": "run",
+      "timeout_seconds": 4200,
+      "internal_budget_seconds": 3900,
+      "phases": 3
+    },
+    {
+      "mode": "export",
+      "timeout_seconds": 300,
+      "always_if_authenticated": true
+    }
+  ],
+  "review_scope": "Original-only baseline; ranked donor hints; actual target then native public witness; fsync/nonce and exact target token; separate fresh reconstruction; no Finder or source claim.",
+  "native_or_source_execution_during_preparation": false,
+  "git_ref_changes": false
+}
