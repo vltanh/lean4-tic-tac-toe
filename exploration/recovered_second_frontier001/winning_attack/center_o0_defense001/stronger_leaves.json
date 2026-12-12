@@ -1,0 +1,37 @@
+{
+  "format": "CENTER-O0-STRONGER-LEAF-ASSESSMENT-V1",
+  "current_checker_accepts_flat": false,
+  "current_checker_native_or_python_execution": false,
+  "center_incidence": 13,
+  "maximum_incidence_cells": [
+    62
+  ],
+  "every_full_line_automorphism_fixes_center": true,
+  "flat_eligibility": "An actual equal-turn nonterminal X/O board, free five-plane supports, winning local games for every live planar target, and two free disjoint crossing cells for every live cross target outside the supports.",
+  "pairing_density_bound_applies_to_flat": false,
+  "existing_O62_source_transport_to_X62_possible": false,
+  "existing_masks_are_proposals_only": true,
+  "required_fresh_checker": "ordinary-5x5x5/three_round/verify.py:check_cert",
+  "required_pure_response": "ordinary-5x5x5/delayed_counter/response.py:defensive_response",
+  "source_pins": {
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    }
+  },
+  "recommended_next_test": "A possible next bounded experiment is a few fresh flat-certificate proposals for these three actual O11 parents, followed by cold public local-game/matching replay. Do not expand the opening tree until a materially earlier leaf frontier is established.",
+  "new_flat_certificate_claimed": false,
+  "opening_value_claimed": false
+}

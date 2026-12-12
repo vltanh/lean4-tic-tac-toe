@@ -1,0 +1,112 @@
+{
+  "format": "CENTER-O0-RETENTION-AND-BOUNDED-ADMISSION-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Read-only checker/generator/data/README boundary; no bounded search rerun or mathematical certificate replay.",
+  "files": {
+    "checker_v8.js": {
+      "git_blob": "52e3ca07372a473a52d73e376bf69a8e41fb4c69",
+      "bytes": 10377,
+      "sha256": "b012d713482ab0c5a536f60b2b0c1938b2d0e10dd17adadeb8134d5a3f11a8ac"
+    },
+    "feasibility_v8.js": {
+      "git_blob": "338cc5fbf5e71141f8d2518c6fd13a23fafdd1dc",
+      "bytes": 7761,
+      "sha256": "dd4b38c0b8786626b3fa1e6e1f8c4431012466a7f4440ab22a87bc1542786706"
+    },
+    "dag.json": {
+      "git_blob": "c602ad2d73006521925e33416a61e89207f43b06",
+      "bytes": 325896,
+      "sha256": "19b8e02b530dde711101b6d7529b8dc24d053e32165a168134767dfae07ae01d"
+    },
+    "feasibility_report.json": {
+      "git_blob": "dfa19f410d7160b5dabaac5c4d24e2b784787873",
+      "bytes": 7440,
+      "sha256": "aa99491196725c38a5946be5263b5c78034127c6e7a178d6a7db06bdf41c4010"
+    },
+    "README.md": {
+      "git_blob": "3af8858c33f6dfec997b8fd4ad5227c16702a3a4",
+      "bytes": 7166,
+      "sha256": "56d7c1a36f06232aed5afb74ab6973ad744a1dbd609e24fc47881f7499cfeec4"
+    },
+    "assessment/assessment.json": {
+      "git_blob": "9cdca95d164dbee6c573789c77f119da8b1af368",
+      "bytes": 35582,
+      "sha256": "ee83b127f56e137c357bb0491207573a933a303a49a516ade5d6438aae96fb57"
+    }
+  },
+  "retention": {
+    "root_tasks": 22,
+    "exact_representatives": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      12,
+      14,
+      24,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      39,
+      44,
+      49,
+      64,
+      74,
+      124
+    ],
+    "retained_assessment_tasks_bytewise_equal_as_JSON": true,
+    "retained_assessment_motions_bytewise_equal_as_JSON": true,
+    "distinct_legal_motion_witnesses": 123,
+    "all_statuses": "UNKNOWN",
+    "all_search_performed": false,
+    "opening_proof_nodes": 0
+  },
+  "bounded_selection": {
+    "screen": "Exactly121 deletions of one noninitial X and one noninitial O from the one pinned late fixture; finite matching oracle only.",
+    "selection": "Stable density/drop-O/drop-X order, selecting at most three distinct dropped-O marks.",
+    "per_parent_limits": {
+      "matching_queries": 4000,
+      "milliseconds": 10000
+    },
+    "budget_behavior": "Limits are checked before each X child and before every O proposal; any unclosed child remains explicit UNKNOWN and no parent proof node is installed.",
+    "finite_book_admission": "A parent enters the DAG only after all103 legal X children have concrete actual O replies and pairing/O-win leaves, followed by the independent checker."
+  },
+  "data_scope": {
+    "late_parents": 3,
+    "children_each": 103,
+    "dag_nodes": 1052,
+    "fixture_and_late_claims": 7,
+    "opening_tasks_closed": 0,
+    "source_or_empty_board_claim": false
+  },
+  "reproducibility": {
+    "generator_has_no_external_IO": true,
+    "fixture_and_selection_deterministic": true,
+    "draw_fixture_seed": 12417,
+    "draw_trials_bound": 20000,
+    "timing_portability": "Date.now affects only bounded search completion/timing; the retained positive DAG is independently checkable. No identical wall-time claim.",
+    "existing_independent_replay": "The frozen release separately records adversarial's mathematical replay and mutation review; this audit does not substitute for it."
+  },
+  "checks": [
+    "Exact22 tasks and123 motion witnesses survive unchanged from assessment into exported proof.",
+    "UNKNOWN statuses do not acquire a certificate merely from matching failure, budget exhaustion, fixture reachability, or a late-parent success.",
+    "Each positive candidate pairing is checked at its actual board before book admission; the final DAG checker requires all legal X edges and legal actual O transitions.",
+    "The source fixture is freshly paired and checked; its provenance alone is not adopted as validity.",
+    "No opening task is queried or relabelled; the three positive boards each have11 marks per player.",
+    "README correctly limits claims, distinguishes finite pairing closure from opening search, and states that timing is observed rather than guaranteed."
+  ],
+  "execution": {
+    "structural_JSON_and_motion_witness_checks": true,
+    "generator_executed": false,
+    "certificate_checker_replayed": false,
+    "native_or_python_executed": false,
+    "files_modified": false
+  }
+}

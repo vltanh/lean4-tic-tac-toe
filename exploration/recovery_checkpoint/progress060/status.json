@@ -1,0 +1,77 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT060-V1",
+  "parent": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "public_pr": {
+    "number": 3,
+    "head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "successful_checks": 121,
+    "status": "open"
+  },
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "snapshot_memory_gate": {
+    "run": 48973675842,
+    "job": 150630027268,
+    "status": "PASS",
+    "covered": 7039343,
+    "consumed_originals": 27639,
+    "retained_originals": 27469,
+    "selector_bytes": 28640980,
+    "selector_sha256": "0ab4d5bc9c0f63f897e4b320a0eff497b18202730b0a07fc56bdde0f25f0b6e3",
+    "stream_seconds": 4.349296225000003,
+    "live_chunk_rss_kib": [
+      106636,
+      106636,
+      106636,
+      106636,
+      106636,
+      106636,
+      106636,
+      106636
+    ],
+    "rss_limit_kib": 245760,
+    "worker_smoke_queries": 0,
+    "worker_smoke_seconds": 13.962640979000014,
+    "worker_smoke_rss_kib": 212912,
+    "complete_source": false
+  },
+  "midpoint_forced56": {
+    "run": 48973675838,
+    "job": 150630027053,
+    "original_hints": 9600,
+    "direct_H7_roots": 12,
+    "complete_finite_roots": 32,
+    "candidate_complete_roots": 44,
+    "stored_H8_leaves": 4869,
+    "UNKNOWN_H8": 15,
+    "incomplete_roots": 12,
+    "native_queries": 0,
+    "elapsed_seconds": 99.916437,
+    "complete_source": false,
+    "next": "Separately pinned12353-row reconstruction with all freshly checked002 leaves retained; independent cold56 gate only after zero UNKNOWN."
+  },
+  "midpoint_quiet_tail": {
+    "best_prior_candidate_coverage": 246846,
+    "total": 246905,
+    "remaining_quiet_candidates": 15,
+    "merged_originals": 12353,
+    "exact_new_union_coverage_unknown": true,
+    "subset_repair": "in preparation"
+  },
+  "central_O_defense": {
+    "complete_late_positions": 3,
+    "legal_X_children_each": 103,
+    "full_DAG_nodes": 1052,
+    "pair_occurrences": 14832,
+    "independent_root_JS_checkers": 2,
+    "negative_mutations_rejected": 21,
+    "opening_tasks_unknown": 22,
+    "opening_tasks_closed": 0
+  },
+  "cold56_checker": {
+    "status": "reviewed static draft preserved",
+    "completed_receipt": null
+  },
+  "proof_boundary": "The exact late-board DAG is a bounded JavaScript proof; all large source searches remain candidates. No opening result or new Lean instance is claimed."
+}

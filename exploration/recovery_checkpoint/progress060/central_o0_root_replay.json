@@ -1,0 +1,55 @@
+{
+  "format": "CENTER-O0-DEFENSE-ROOT-REPLAY-V1",
+  "release": "f0d1c44160dfa1ab2848b8bd2ba69cf66d941727",
+  "recovery": "41ba4235a4fcc9ca69346a7ec8ddbb2eee0b38f9",
+  "all17file_hashes_verified": true,
+  "supplied_checker": {
+    "format": "CENTER-O0-POSITIVE-DEFENSE-CHECKED-V1",
+    "positive_nodes": 1052,
+    "node_kinds": {
+      "pairing": 309,
+      "choose_o": 523,
+      "all_x": 6,
+      "transport": 1,
+      "o_win": 212,
+      "draw": 1
+    },
+    "explicit_edges": 1046,
+    "pair_occurrences": 14832,
+    "max_dag_depth": 5,
+    "late_or_fixture_claims": 7,
+    "root_tasks": 22,
+    "root_motion_witnesses": 123,
+    "certified_opening_tasks": 0,
+    "unknown_opening_tasks": 22,
+    "central_o0_nonloss": false,
+    "whole_game_claimed": false,
+    "all_actual_terminals_and_edges_checked": true,
+    "all_X_children_exhausted": true
+  },
+  "independent_endpoint_geometry_checker": {
+    "lines": 109,
+    "nodes": 1052,
+    "kinds": {
+      "pairing": 309,
+      "choose_o": 523,
+      "all_x": 6,
+      "transport": 1,
+      "o_win": 212,
+      "draw": 1
+    },
+    "edges": 1046,
+    "pair_occurrences": 14832,
+    "maximum_exact_DAG_height": 5,
+    "claims": 7,
+    "opening_tasks": 22,
+    "opening_witnesses": 123,
+    "certified_opening_tasks": 0,
+    "unknown_opening_tasks": 22
+  },
+  "negative_mutations_rejected": 21,
+  "all_peer_results_match": true,
+  "execution": "Pure JavaScript in tool runtime; no Python/native/Lean run",
+  "opening_tasks_closed": 0,
+  "ordinary_empty_board_solved": false
+}

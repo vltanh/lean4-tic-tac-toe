@@ -1,0 +1,50 @@
+{
+  "format": "SHARED33-MIDPOINT56-COLD-CHECKER-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Static proof-boundary review plus independent pure-JavaScript geometry only. No Python/native execution, source archive replay, source completion or opening claim.",
+  "inputs": {
+    "domains.py": {
+      "git_blob": "bfef431082549b6c91dc7ae08e5865c9b4592536",
+      "bytes": 4097,
+      "sha256": "7836068d42dc80f332582d062b4e25205e034091935909a64b35f357c02cde8d"
+    },
+    "dependencies.json": {
+      "git_blob": "138c00930a03d8ad7e4fb1d798b616d1ed22da13",
+      "bytes": 3033,
+      "sha256": "c959cb3b204630bcc64c6855feb072a0fe34c5c086293ad7632e8a7bb3f62ee0"
+    },
+    "verify.py": {
+      "git_blob": "bbe193d3070a3584167b29d1667bce03e9323853",
+      "bytes": 12957,
+      "sha256": "30eac7bb8b1ddceb40b33e0795cab518619846f977c34f0f19f703ffa33c30a6"
+    }
+  },
+  "public_dependency_files": 17,
+  "public_dependency_readback_ref": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "public_dependency_hashes_matched": true,
+  "independent_geometry": {
+    "raw": 246905,
+    "counts": [
+      246849,
+      0,
+      56,
+      0
+    ],
+    "roots": 56,
+    "distinct_actual_children": 6216,
+    "flags_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351"
+  },
+  "findings": [],
+  "reviewed": [
+    "Independent 109-line geometry and all 246,905 degree-three colex roots retain exactly the 56 unique-four roots; all 6,216 post-block children are quiet and distinct.",
+    "The authenticated catalog must equal the exact 56-index domain, partition direct and finite entries without overlap, and have candidate-only provenance plus an explicit complete-candidate flag. These flags do not substitute for fresh checks.",
+    "Each initial O7 is the independently recomputed unique hole. Finite nodes require exact actual X/O arrays, no UNKNOWN, every legal next X move, a legal O reply, and every actual forced hole. Nested nodes strictly consume board cells and have checked depth.",
+    "Every terminal occurrence freshly invokes the public actual flat-certificate checker. Neither old selectors nor local-validity receipts are used. Virtual O wins do not shortcut pure replay.",
+    "Two deterministic pure continuations recheck each continued actual certificate and require full-board DRAW at X63/O62.",
+    "The 17 public dependency hashes were fetched and checked at the immutable checkpoint. Imports remain within their declared closure; loaded repository Python files are checked before and after replay.",
+    "Receipt installation occurs only after all terminal checks, finite exhaustion, pin rechecks and normal/nested-exception runtime restoration. Output is exclusive, fsynced and atomically installed.",
+    "The receipt explicitly claims only this exact subset and keeps whole-midpoint/composition obligations separate."
+  ],
+  "no_source_replay": true,
+  "no_peer_edits": true
+}

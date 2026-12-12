@@ -1,0 +1,37 @@
+{
+  "format": "SHARED33-MIDPOINT56-COLD-DRAFT-RELEASE-V1",
+  "complete_source": false,
+  "completed_receipt": null,
+  "scope": "Frozen independent checker and passed static/JavaScript review. No native/Python source replay; the current candidate catalog has 239 UNKNOWN children and must not be submitted as complete.",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/domains.py",
+      "name": "domains.py",
+      "blob": "bfef431082549b6c91dc7ae08e5865c9b4592536",
+      "bytes": 4097,
+      "sha256": "7836068d42dc80f332582d062b4e25205e034091935909a64b35f357c02cde8d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/dependencies.json",
+      "name": "dependencies.json",
+      "blob": "138c00930a03d8ad7e4fb1d798b616d1ed22da13",
+      "bytes": 3033,
+      "sha256": "c959cb3b204630bcc64c6855feb072a0fe34c5c086293ad7632e8a7bb3f62ee0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/verify.py",
+      "name": "verify.py",
+      "blob": "bbe193d3070a3584167b29d1667bce03e9323853",
+      "bytes": 12957,
+      "sha256": "30eac7bb8b1ddceb40b33e0795cab518619846f977c34f0f19f703ffa33c30a6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/reviews/read_only001.json",
+      "blob": "879073fd83816d5cc143307b9e57e542c8ecb4a9",
+      "bytes": 2916,
+      "sha256": "61e226d82ca9c9a78319209468a80124fb05c46a5d0e91fb997484a1aba0449c"
+    }
+  ],
+  "required_gate": "python3 -B -u exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/verify.py --catalog <complete-catalog> --catalog-sha256 <exact-SHA256> --report <new-report>",
+  "full_midpoint_source_gate_still_required": true
+}

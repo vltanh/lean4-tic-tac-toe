@@ -1,0 +1,17 @@
+{
+  "format": "MIDPOINT56-EXTENSION002-ROOT-RECOVERY-V1",
+  "source_run": 48973675838,
+  "source_job": 150630027053,
+  "source_head": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "gzip_and_all11_members_authenticated": true,
+  "independently_regenerated_lines": 109,
+  "independently_regenerated_forced_roots": 56,
+  "direct_roots": 12,
+  "complete_finite_roots": 32,
+  "actual_H8_leaves": 4869,
+  "UNKNOWN_H8": 15,
+  "incomplete_roots": 12,
+  "all_actual_board_child_partitions_and_UNKNOWNs_checked": true,
+  "actual_terminal_certificates_replayed_by_root": false,
+  "complete_source": false
+}

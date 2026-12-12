@@ -1,0 +1,106 @@
+{
+  "format": "CENTER-O0-LATE-DEFENSE-RELEASE-V1",
+  "install_prefix": "exploration/recovered_second_frontier001/winning_attack/center_o0_defense001/",
+  "scope": "Exact pairing-depth evidence, standalone positive O-defense checker and three bounded late-board reverse closures. No opening search, source archive replay, native/Python/Lean execution or empty-board result.",
+  "complete_late_subset": true,
+  "late_parent_count": 3,
+  "explicit_legal_X_children_per_parent": 103,
+  "actual_pairing_leaves": 309,
+  "pair_occurrences": 14832,
+  "full_DAG_nodes": 1052,
+  "explicit_DAG_edges": 1046,
+  "all_22_opening_tasks_preserved": true,
+  "opening_motion_witnesses": 123,
+  "opening_tasks_closed": 0,
+  "opening_tasks_unknown": 22,
+  "central_o0_nonloss": false,
+  "whole_game_claimed": false,
+  "exact_density_cases": 1476,
+  "pairing_format_excluded_through_O_count": 9,
+  "regression_negative_mutations": 21,
+  "independent_mathematical_review": "PASS",
+  "file_count": 16,
+  "total_bytes": 663458,
+  "files": {
+    "README.md": {
+      "git_blob": "3af8858c33f6dfec997b8fd4ad5227c16702a3a4",
+      "bytes": 7166,
+      "sha256": "56d7c1a36f06232aed5afb74ab6973ad744a1dbd609e24fc47881f7499cfeec4"
+    },
+    "checker_v8.js": {
+      "git_blob": "52e3ca07372a473a52d73e376bf69a8e41fb4c69",
+      "bytes": 10377,
+      "sha256": "b012d713482ab0c5a536f60b2b0c1938b2d0e10dd17adadeb8134d5a3f11a8ac"
+    },
+    "pairing_oracle_v8.js": {
+      "git_blob": "451b42d714c957da364ec66ad99de25f775d761c",
+      "bytes": 3276,
+      "sha256": "fcd62b5765cb2fc801d0347125d5f6dd4a042a0df00c326f43a82dbd655c88cf"
+    },
+    "feasibility_v8.js": {
+      "git_blob": "338cc5fbf5e71141f8d2518c6fd13a23fafdd1dc",
+      "bytes": 7761,
+      "sha256": "dd4b38c0b8786626b3fa1e6e1f8c4431012466a7f4440ab22a87bc1542786706"
+    },
+    "regression_v8.js": {
+      "git_blob": "50d851f3d365e496f8f70993915daa6b96c6ac6b",
+      "bytes": 3016,
+      "sha256": "8ab3a9dc45dd86794c32a2672dc3f3e97ac4c6d713642f05c45527c8eea32fa3"
+    },
+    "dag.json": {
+      "git_blob": "c602ad2d73006521925e33416a61e89207f43b06",
+      "bytes": 325896,
+      "sha256": "19b8e02b530dde711101b6d7529b8dc24d053e32165a168134767dfae07ae01d"
+    },
+    "feasibility_report.json": {
+      "git_blob": "dfa19f410d7160b5dabaac5c4d24e2b784787873",
+      "bytes": 7440,
+      "sha256": "aa99491196725c38a5946be5263b5c78034127c6e7a178d6a7db06bdf41c4010"
+    },
+    "regression.json": {
+      "git_blob": "6c5c6cb467f7f38af26b427f1b97a3bc38c1e1e5",
+      "bytes": 1622,
+      "sha256": "6e20813863d40d19f3c27e2dba0191d0a1d34dcd77d9528b00e567ffe9459690"
+    },
+    "stronger_leaves.json": {
+      "git_blob": "62de4c7c93d458a9e178b12bd1f78bfc51147e50",
+      "bytes": 1853,
+      "sha256": "ecad22b76ed21b82c7e844131a9f0fabc17d19b459bd5e76a8e24387effb66a6"
+    },
+    "assessment/assessment_v8.js": {
+      "git_blob": "db161997d0a8380c73fb98f8e6de471c6cf74e1e",
+      "bytes": 6066,
+      "sha256": "077c86a881bebb7d92b4bbc2819d6dbf62c4660fd5c9a6ded86797a1ece624e5"
+    },
+    "assessment/assessment.json": {
+      "git_blob": "9cdca95d164dbee6c573789c77f119da8b1af368",
+      "bytes": 35582,
+      "sha256": "ee83b127f56e137c357bb0491207573a933a303a49a516ade5d6438aae96fb57"
+    },
+    "assessment/geometry.json": {
+      "git_blob": "178d5ce8cd9cc3a10e823c40052fe7571d625c41",
+      "bytes": 115402,
+      "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+    },
+    "assessment/density_cases_v8.js": {
+      "git_blob": "9b4a5cf1267c89e9cbf79ea93853c34fe3e5f981",
+      "bytes": 1678,
+      "sha256": "aea5b0d7661ce183927c17c8b394fe1959fbcc30cf1964a4be1fa093e24baad0"
+    },
+    "assessment/density_cases.json": {
+      "git_blob": "781d4553c7d820fa89e98eada92a3dc50db83ff0",
+      "bytes": 127391,
+      "sha256": "a9ce025937f0e04b0e75cec1e2eee8bb1b2dd6cedaf173f6e66fb4f21fcd583f"
+    },
+    "reviews/math_readonly.json": {
+      "git_blob": "7200a2f2b7a5995458ceac03ceac924ce6576e2b",
+      "bytes": 4247,
+      "sha256": "a6d4a10d7974da20de3ed396b3bd2b883dba41b9d75e8caf9f956d4b2b5ffdc5"
+    },
+    "reviews/independent_checker_v8.js": {
+      "git_blob": "260de895c57d785399f5a610a9fba3e9439ec130",
+      "bytes": 4685,
+      "sha256": "1c3097e7628b5f4ae1ea625eec596efc8b1dc0cac365a07e8024c53fd72f4c2f"
+    }
+  }
+}

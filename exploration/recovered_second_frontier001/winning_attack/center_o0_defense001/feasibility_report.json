@@ -1,0 +1,479 @@
+{
+  "format": "CENTER-O0-REVERSE-CLOSURE-FEASIBILITY-V1",
+  "source_fixture": {
+    "id": "pinned_pairing_selftest_fixture_center_o0_12",
+    "x": [
+      4,
+      12,
+      17,
+      19,
+      21,
+      44,
+      49,
+      62,
+      66,
+      69,
+      73,
+      79
+    ],
+    "o": [
+      0,
+      16,
+      24,
+      33,
+      37,
+      46,
+      54,
+      61,
+      67,
+      83,
+      94,
+      100
+    ],
+    "pairs": [
+      [
+        8,
+        1,
+        51
+      ],
+      [
+        10,
+        7,
+        22
+      ],
+      [
+        11,
+        2,
+        52
+      ],
+      [
+        12,
+        92,
+        122
+      ],
+      [
+        13,
+        3,
+        18
+      ],
+      [
+        14,
+        28,
+        103
+      ],
+      [
+        22,
+        5,
+        8
+      ],
+      [
+        23,
+        30,
+        80
+      ],
+      [
+        25,
+        6,
+        31
+      ],
+      [
+        26,
+        32,
+        57
+      ],
+      [
+        29,
+        9,
+        59
+      ],
+      [
+        30,
+        11,
+        13
+      ],
+      [
+        31,
+        10,
+        60
+      ],
+      [
+        32,
+        36,
+        114
+      ],
+      [
+        35,
+        38,
+        88
+      ],
+      [
+        36,
+        14,
+        86
+      ],
+      [
+        37,
+        39,
+        64
+      ],
+      [
+        39,
+        15,
+        65
+      ],
+      [
+        43,
+        43,
+        93
+      ],
+      [
+        49,
+        20,
+        45
+      ],
+      [
+        53,
+        42,
+        82
+      ],
+      [
+        54,
+        47,
+        72
+      ],
+      [
+        56,
+        23,
+        48
+      ],
+      [
+        61,
+        26,
+        27
+      ],
+      [
+        62,
+        25,
+        35
+      ],
+      [
+        68,
+        29,
+        34
+      ],
+      [
+        71,
+        40,
+        41
+      ],
+      [
+        74,
+        50,
+        55
+      ],
+      [
+        75,
+        68,
+        74
+      ],
+      [
+        78,
+        53,
+        63
+      ],
+      [
+        81,
+        56,
+        58
+      ],
+      [
+        84,
+        70,
+        71
+      ],
+      [
+        85,
+        76,
+        78
+      ],
+      [
+        86,
+        75,
+        90
+      ],
+      [
+        87,
+        87,
+        99
+      ],
+      [
+        88,
+        81,
+        91
+      ],
+      [
+        89,
+        77,
+        97
+      ],
+      [
+        94,
+        85,
+        89
+      ],
+      [
+        96,
+        95,
+        96
+      ],
+      [
+        100,
+        101,
+        106
+      ],
+      [
+        101,
+        102,
+        117
+      ],
+      [
+        102,
+        113,
+        118
+      ],
+      [
+        103,
+        108,
+        112
+      ],
+      [
+        104,
+        104,
+        109
+      ],
+      [
+        105,
+        105,
+        107
+      ],
+      [
+        106,
+        110,
+        111
+      ],
+      [
+        107,
+        115,
+        116
+      ],
+      [
+        108,
+        120,
+        121
+      ]
+    ],
+    "provenance": {
+      "git_blob": "489a2934738a61bd4253f787b7d7695f1cdfd1f9",
+      "sha256": "a682e52b65da183eded41bf48ad10dbcc9f75fdf53e922719a056e67193b0f44",
+      "location": "pairing.py selftest fixture index1; no old validity assumed"
+    }
+  },
+  "erase_one_X_and_O_screen": {
+    "total": 121,
+    "direct_pairing": 0,
+    "unpaired": 121,
+    "already_terminal": 0,
+    "x_immediate": 0
+  },
+  "selected_parents": [
+    {
+      "parent": {
+        "x": [
+          12,
+          17,
+          19,
+          21,
+          44,
+          49,
+          62,
+          66,
+          69,
+          73,
+          79
+        ],
+        "o": [
+          0,
+          24,
+          33,
+          37,
+          46,
+          54,
+          61,
+          67,
+          83,
+          94,
+          100
+        ],
+        "dropx": 4,
+        "dropo": 16,
+        "source": "pinned_pairing_selftest_fixture_center_o0_12",
+        "initial_failure": "density",
+        "density_excess": 1,
+        "live_lines": 52,
+        "free_cells": 103
+      },
+      "budget": {
+        "max_queries": 4000,
+        "max_ms": 10000
+      },
+      "status": "CERTIFIED_O_NONLOSS",
+      "node": "n206",
+      "unknown": [],
+      "stats": {
+        "matching_queries": 103,
+        "matching_edges": 171590,
+        "pairing_leaves": 103,
+        "o_win_leaves": 0,
+        "visited_x_children": 103,
+        "legal_x_children": 103
+      },
+      "elapsed_ms": 316
+    },
+    {
+      "parent": {
+        "x": [
+          12,
+          17,
+          19,
+          21,
+          44,
+          49,
+          62,
+          66,
+          69,
+          73,
+          79
+        ],
+        "o": [
+          0,
+          16,
+          24,
+          33,
+          46,
+          54,
+          61,
+          67,
+          83,
+          94,
+          100
+        ],
+        "dropx": 4,
+        "dropo": 37,
+        "source": "pinned_pairing_selftest_fixture_center_o0_12",
+        "initial_failure": "density",
+        "density_excess": 1,
+        "live_lines": 52,
+        "free_cells": 103
+      },
+      "budget": {
+        "max_queries": 4000,
+        "max_ms": 10000
+      },
+      "status": "CERTIFIED_O_NONLOSS",
+      "node": "n413",
+      "unknown": [],
+      "stats": {
+        "matching_queries": 103,
+        "matching_edges": 171243,
+        "pairing_leaves": 103,
+        "o_win_leaves": 0,
+        "visited_x_children": 103,
+        "legal_x_children": 103
+      },
+      "elapsed_ms": 370
+    },
+    {
+      "parent": {
+        "x": [
+          12,
+          17,
+          19,
+          21,
+          44,
+          49,
+          62,
+          66,
+          69,
+          73,
+          79
+        ],
+        "o": [
+          0,
+          16,
+          24,
+          33,
+          37,
+          54,
+          61,
+          67,
+          83,
+          94,
+          100
+        ],
+        "dropx": 4,
+        "dropo": 46,
+        "source": "pinned_pairing_selftest_fixture_center_o0_12",
+        "initial_failure": "density",
+        "density_excess": 1,
+        "live_lines": 52,
+        "free_cells": 103
+      },
+      "budget": {
+        "max_queries": 4000,
+        "max_ms": 10000
+      },
+      "status": "CERTIFIED_O_NONLOSS",
+      "node": "n620",
+      "unknown": [],
+      "stats": {
+        "matching_queries": 103,
+        "matching_edges": 171189,
+        "pairing_leaves": 103,
+        "o_win_leaves": 0,
+        "visited_x_children": 103,
+        "legal_x_children": 103
+      },
+      "elapsed_ms": 439
+    }
+  ],
+  "complete_late_parents": 3,
+  "checker_report": {
+    "format": "CENTER-O0-POSITIVE-DEFENSE-CHECKED-V1",
+    "positive_nodes": 1052,
+    "node_kinds": {
+      "pairing": 309,
+      "choose_o": 523,
+      "all_x": 6,
+      "transport": 1,
+      "o_win": 212,
+      "draw": 1
+    },
+    "explicit_edges": 1046,
+    "pair_occurrences": 14832,
+    "max_dag_depth": 5,
+    "late_or_fixture_claims": 7,
+    "root_tasks": 22,
+    "root_motion_witnesses": 123,
+    "certified_opening_tasks": 0,
+    "unknown_opening_tasks": 22,
+    "central_o0_nonloss": false,
+    "whole_game_claimed": false,
+    "all_actual_terminals_and_edges_checked": true,
+    "all_X_children_exhausted": true
+  },
+  "draw_coloring_trials": 507,
+  "native_or_python_executed": false,
+  "opening_search_performed": false,
+  "opening_tasks_closed": 0,
+  "scope": "Three selected late-board predecessors only; no opening search or game-value conclusion. Failed/budget-limited parents would remain UNKNOWN."
+}

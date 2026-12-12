@@ -1,0 +1,100 @@
+{
+  "format": "CENTER-O0-DEFENSE-DAG-INDEPENDENT-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Static mathematical boundary review and independent pure-JavaScript replay of the exact supplied late-board DAG and 21 negative mutations. No Python/native/Lean execution, opening search, source-archive replay or opening theorem.",
+  "inputs": {
+    "checker_v8.js": {
+      "git_blob": "52e3ca07372a473a52d73e376bf69a8e41fb4c69",
+      "bytes": 10377,
+      "sha256": "b012d713482ab0c5a536f60b2b0c1938b2d0e10dd17adadeb8134d5a3f11a8ac"
+    },
+    "feasibility_v8.js": {
+      "git_blob": "338cc5fbf5e71141f8d2518c6fd13a23fafdd1dc",
+      "bytes": 7761,
+      "sha256": "dd4b38c0b8786626b3fa1e6e1f8c4431012466a7f4440ab22a87bc1542786706"
+    },
+    "dag.json": {
+      "git_blob": "c602ad2d73006521925e33416a61e89207f43b06",
+      "bytes": 325896,
+      "sha256": "19b8e02b530dde711101b6d7529b8dc24d053e32165a168134767dfae07ae01d"
+    },
+    "report.json": {
+      "git_blob": "dfa19f410d7160b5dabaac5c4d24e2b784787873",
+      "bytes": 7440,
+      "sha256": "aa99491196725c38a5946be5263b5c78034127c6e7a178d6a7db06bdf41c4010"
+    },
+    "regression.js": {
+      "git_blob": "50d851f3d365e496f8f70993915daa6b96c6ac6b",
+      "bytes": 3016,
+      "sha256": "8ab3a9dc45dd86794c32a2672dc3f3e97ac4c6d713642f05c45527c8eea32fa3"
+    },
+    "regression_results.json": {
+      "git_blob": "6c5c6cb467f7f38af26b427f1b97a3bc38c1e1e5",
+      "bytes": 1622,
+      "sha256": "6e20813863d40d19f3c27e2dba0191d0a1d34dcd77d9528b00e567ffe9459690"
+    }
+  },
+  "independent_helper": {
+    "blob": "260de895c57d785399f5a610a9fba3e9439ec130",
+    "bytes": 4685,
+    "sha256": "1c3097e7628b5f4ae1ea625eec596efc8b1dc0cac365a07e8024c53fd72f4c2f"
+  },
+  "independent_result": {
+    "lines": 109,
+    "nodes": 1052,
+    "kinds": {
+      "pairing": 309,
+      "choose_o": 523,
+      "all_x": 6,
+      "transport": 1,
+      "o_win": 212,
+      "draw": 1
+    },
+    "edges": 1046,
+    "pair_occurrences": 14832,
+    "maximum_exact_DAG_height": 5,
+    "claims": 7,
+    "opening_tasks": 22,
+    "opening_witnesses": 123,
+    "certified_opening_tasks": 0,
+    "unknown_opening_tasks": 22
+  },
+  "exact_supplied_checker_report": {
+    "format": "CENTER-O0-POSITIVE-DEFENSE-CHECKED-V1",
+    "positive_nodes": 1052,
+    "node_kinds": {
+      "pairing": 309,
+      "choose_o": 523,
+      "all_x": 6,
+      "transport": 1,
+      "o_win": 212,
+      "draw": 1
+    },
+    "explicit_edges": 1046,
+    "pair_occurrences": 14832,
+    "max_dag_depth": 5,
+    "late_or_fixture_claims": 7,
+    "root_tasks": 22,
+    "root_motion_witnesses": 123,
+    "certified_opening_tasks": 0,
+    "unknown_opening_tasks": 22,
+    "central_o0_nonloss": false,
+    "whole_game_claimed": false,
+    "all_actual_terminals_and_edges_checked": true,
+    "all_X_children_exhausted": true
+  },
+  "negative_mutations_rejected": 21,
+  "findings": [],
+  "reviewed": [
+    "Endpoint-pair geometry independently regenerates exactly 109 distinct winning lines; every supplied symmetry is a bijection preserving those actual lines.",
+    "A pairing leaf assigns a disjoint pair of genuinely free cells on every X-live line. Responding to an entered pair at its mate preserves a blocked cell on every such line; actual O wins may terminate and the final odd free cell cannot complete an X line.",
+    "Every nonterminal X node enumerates every legal free cell. Each O choice is legal and changes exactly its actual O set. No implicit forced-X branch suppression is accepted.",
+    "Actual X wins are rejected before any O-nonloss rule; OWIN requires a real actual O line on the proper turn, and DRAW requires the full X63/O62 board.",
+    "Exact state transport preserves both players' occupied sets and the turn. Cycle checks and complete referenced-node exhaustion make the proof finite.",
+    "The three selected O11 predecessors each exhaust all 103 legal X12 arrivals through independently checked pairings. The remaining claims are explicitly bounded rule fixtures.",
+    "All 22 opening tasks remain UNKNOWN, with 123 exact motion witnesses retained. Density or search failure is not promoted to a loss or game-value claim."
+  ],
+  "opening_tasks_closed": 0,
+  "whole_game_claimed": false,
+  "no_peer_edits": true
+}
