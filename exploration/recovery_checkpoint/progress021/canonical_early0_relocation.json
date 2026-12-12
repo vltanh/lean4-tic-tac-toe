@@ -1,0 +1,60 @@
+{
+  "complete_controller_claimed": false,
+  "files": {
+    "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/__init__.py": {
+      "canonical": {
+        "bytes": 42,
+        "sha256": "fb9887ce330107a6a51c519ec7ef3547ad15d2dcba6c4c297cf42c82deeb5560"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 42,
+        "sha256": "fb9887ce330107a6a51c519ec7ef3547ad15d2dcba6c4c297cf42c82deeb5560"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/__init__.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/domains.py": {
+      "canonical": {
+        "bytes": 4860,
+        "sha256": "b6f5218dddeea0b2731d68eecc90fdd2f895091b188a46911ef24e03dbc35f7d"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 4860,
+        "sha256": "b6f5218dddeea0b2731d68eecc90fdd2f895091b188a46911ef24e03dbc35f7d"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/domains.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/source.py": {
+      "canonical": {
+        "bytes": 11890,
+        "sha256": "0eea9c35edd20a0f2c12929df4a591d43f12767b9a90cf1ac72f965be03eb546"
+      },
+      "changed": true,
+      "original": {
+        "bytes": 11956,
+        "sha256": "38e5a277fefeb5d62bd1e331efbba44002ab5d4679605000b82c583ae09c7ba3"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/source.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/verify.py": {
+      "canonical": {
+        "bytes": 16164,
+        "sha256": "8cefba39fd2eacfcc3c110057e82c7966c3209c859049838d4f40ce9545d60db"
+      },
+      "changed": true,
+      "original": {
+        "bytes": 16171,
+        "sha256": "359103ebd139d1353bc52b1a23e636ff76960d382ac04600ff5e689ab8276bda"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/verify.py"
+    }
+  },
+  "metadata_correction": {
+    "canonical_value": "FiveCube.CounterDefense.two_endpoint_nonloss_of_books",
+    "field": "generic_theorem",
+    "reason": "CounterDefenseGeneral.lean declares namespace FiveCube.CounterDefense. The strategy and mathematical checks are unchanged.",
+    "research_value": "FiveCube.CounterDefenseGeneral.two_endpoint_nonloss_of_books"
+  },
+  "receipts_copied": false
+}

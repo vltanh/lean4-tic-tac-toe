@@ -1,0 +1,246 @@
+{
+  "completed_third_claimed": false,
+  "files": {
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/README.md": {
+      "canonical": {
+        "bytes": 1120,
+        "sha256": "4993a0b811d45a4f5d1e698e2842a73c98caf2c67a5d3cd2e3d0d57d42a79ed1"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 1120,
+        "sha256": "4993a0b811d45a4f5d1e698e2842a73c98caf2c67a5d3cd2e3d0d57d42a79ed1"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/README.md"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/__init__.py": {
+      "canonical": {
+        "bytes": 66,
+        "sha256": "84241cc3112eb00f3bff0dd45101fc7c9cd6d81621243112775c0605e67a5408"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 66,
+        "sha256": "84241cc3112eb00f3bff0dd45101fc7c9cd6d81621243112775c0605e67a5408"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/__init__.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/domains.py": {
+      "canonical": {
+        "bytes": 3766,
+        "sha256": "7c411976d9804cfdf70ef7a1df7fb137caa984ca609c63677d385f26760ebe30"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 3766,
+        "sha256": "7c411976d9804cfdf70ef7a1df7fb137caa984ca609c63677d385f26760ebe30"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/domains.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/geometry.json": {
+      "canonical": {
+        "bytes": 520,
+        "sha256": "ba3637ca9428d8b13acb715874754e98328156d61d9f17eb9fbdb27fbe71c322"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 520,
+        "sha256": "ba3637ca9428d8b13acb715874754e98328156d61d9f17eb9fbdb27fbe71c322"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/geometry.json"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/strategy.py": {
+      "canonical": {
+        "bytes": 7220,
+        "sha256": "820def07116eba016b5d3eb8210427cfafcb27703fbeeaeedfa4d49789a9d0bc"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 7220,
+        "sha256": "820def07116eba016b5d3eb8210427cfafcb27703fbeeaeedfa4d49789a9d0bc"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/strategy.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/verify.py": {
+      "canonical": {
+        "bytes": 9311,
+        "sha256": "28f246ce761cabe3f6db0fb37f94cf90ac5fdbe9f128ddd6d27de58215498f27"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 9311,
+        "sha256": "28f246ce761cabe3f6db0fb37f94cf90ac5fdbe9f128ddd6d27de58215498f27"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/normal_prefix/verify.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/README.md": {
+      "canonical": {
+        "bytes": 891,
+        "sha256": "ea60b4d3bd94e242a3d75c8119562df66e32e725f94e696d48c073ec24f9ce5b"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 891,
+        "sha256": "ea60b4d3bd94e242a3d75c8119562df66e32e725f94e696d48c073ec24f9ce5b"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/README.md"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/__init__.py": {
+      "canonical": {
+        "bytes": 68,
+        "sha256": "f78bec96326997a43c03025ec418a5c4f306669ffef5df3edcee40a2689ecc6e"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 68,
+        "sha256": "f78bec96326997a43c03025ec418a5c4f306669ffef5df3edcee40a2689ecc6e"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/__init__.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/domains.py": {
+      "canonical": {
+        "bytes": 4342,
+        "sha256": "994dca5fdef2acea76bbf1e9aef35e82bd2fe04b7ca076b6c3f7308986019440"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 4342,
+        "sha256": "994dca5fdef2acea76bbf1e9aef35e82bd2fe04b7ca076b6c3f7308986019440"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/domains.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/geometry.json": {
+      "canonical": {
+        "bytes": 481,
+        "sha256": "34dac8495ed630f5e5e2c6fa016b07857f1992c7cb0bbd62f56e656185ca8753"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 481,
+        "sha256": "34dac8495ed630f5e5e2c6fa016b07857f1992c7cb0bbd62f56e656185ca8753"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/geometry.json"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths.md": {
+      "canonical": {
+        "bytes": 1156,
+        "sha256": "ef79bb1b24cb543bb1bbc85d846c9702b301ff88098045a208f95e61a9cec54a"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 1156,
+        "sha256": "ef79bb1b24cb543bb1bbc85d846c9702b301ff88098045a208f95e61a9cec54a"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/old_fourths.md"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths.py": {
+      "canonical": {
+        "bytes": 7729,
+        "sha256": "6f6623e64991d2a4a1846376b8c58a487a5158c59fd77358281dabd9a8afefd9"
+      },
+      "changed": true,
+      "original": {
+        "bytes": 7770,
+        "sha256": "98fd494960e71446cb6d6659be8b7924284762481f99f3408e2f92050e605b5a"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/old_fourths.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths_geometry.json": {
+      "canonical": {
+        "bytes": 387,
+        "sha256": "c815e071f9eb6df252b50a12aa8ec5928b9955e34bc35939683ddf4d30dc009c"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 387,
+        "sha256": "c815e071f9eb6df252b50a12aa8ec5928b9955e34bc35939683ddf4d30dc009c"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/old_fourths_geometry.json"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths_verify.py": {
+      "canonical": {
+        "bytes": 7036,
+        "sha256": "1b7068b12b3c85fc79c8d63f049299195267879316a5bf18711a1177a9296180"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 7036,
+        "sha256": "1b7068b12b3c85fc79c8d63f049299195267879316a5bf18711a1177a9296180"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/old_fourths_verify.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second.md": {
+      "canonical": {
+        "bytes": 1156,
+        "sha256": "39dcd45220c4d5b65d8b747cb8089067798d9ab47109df75d0041f12b8ec3bba"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 1156,
+        "sha256": "39dcd45220c4d5b65d8b747cb8089067798d9ab47109df75d0041f12b8ec3bba"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/second.md"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second.py": {
+      "canonical": {
+        "bytes": 8193,
+        "sha256": "33caf65fbfffd280d5dd13390106b6dbb9462bc45e45164a99f37802f920627f"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 8193,
+        "sha256": "33caf65fbfffd280d5dd13390106b6dbb9462bc45e45164a99f37802f920627f"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/second.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second_geometry.json": {
+      "canonical": {
+        "bytes": 403,
+        "sha256": "095c01446bc1d380ef1a640afaa7344526f997c617ff2b268e27c064db85106e"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 403,
+        "sha256": "095c01446bc1d380ef1a640afaa7344526f997c617ff2b268e27c064db85106e"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/second_geometry.json"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second_verify.py": {
+      "canonical": {
+        "bytes": 7707,
+        "sha256": "2d9c26bb3f6960c8368d04b7d9699c7cdf11f6ff237b04ce2bdb9b59cc4748c7"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 7707,
+        "sha256": "2d9c26bb3f6960c8368d04b7d9699c7cdf11f6ff237b04ce2bdb9b59cc4748c7"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/second_verify.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/strategy.py": {
+      "canonical": {
+        "bytes": 7550,
+        "sha256": "942574a6d8d271f9c7052a4faf849ebe60b09a9312a5191965f712935a9a171d"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 7550,
+        "sha256": "942574a6d8d271f9c7052a4faf849ebe60b09a9312a5191965f712935a9a171d"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/strategy.py"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/verify.py": {
+      "canonical": {
+        "bytes": 4975,
+        "sha256": "16df1c0f32c1864aa89a60d582b1459fe2bb88b03e7b55f92cd91c52f5c9939e"
+      },
+      "changed": false,
+      "original": {
+        "bytes": 4975,
+        "sha256": "16df1c0f32c1864aa89a60d582b1459fe2bb88b03e7b55f92cd91c52f5c9939e"
+      },
+      "original_path": "exploration/recovered_third_1_91_120/opening_lifts/verify.py"
+    }
+  },
+  "receipts_copied": false
+}
