@@ -1,0 +1,110 @@
+{
+  "format": "MAIN60-CONTINUATION005-REVIEWED-DELIVERY-V1",
+  "status": "reviewed; awaiting root installation and launch",
+  "candidate_only": true,
+  "complete_source": false,
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "base_research_commit": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/continuation.py",
+      "git_blob": "40046ef24baea21aab71c185a3b63d066a6b106e",
+      "bytes": 36962,
+      "sha256": "1435e402d36a4a06da3e91ccee7e257543f85bbeed9052f62bfa487360fedb54"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/seed_manifest.json",
+      "git_blob": "fa29604c45f5dc47ae4c30c5ec28fdc385f214a7",
+      "bytes": 6558,
+      "sha256": "dd8db59abee6cc6cce832851a6f3058bdebf797486432909a5dfae33b9b250d3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/README.md",
+      "git_blob": "5b01f9dd2a8e5854cf408f3af9333a591ceeea38",
+      "bytes": 5552,
+      "sha256": "cb9ce5df193f2a1fbc9487190e74b5a813f38d0a98cefea213d118dccb926b5f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/proposal_manifest.json",
+      "git_blob": "86ad0e82be5b57f36aa238ea94f5d58946f23c82",
+      "bytes": 1907,
+      "sha256": "9206aaf1a93d9224dc40f0fec7063229a245e3a7efce91ca0ab4573d2b833367"
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidates005.yml",
+      "git_blob": "dff1d5bd51a5a0957cc227a843b19cb32e8873c9",
+      "bytes": 7008,
+      "sha256": "c6ca583d55345579f33db4cdb2fd932acac5394c9b0923b437294894af529949"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/reviews/authority_reconstruction_readonly.json",
+      "git_blob": "719fda799c254f2ef9b75b3fe488711bbca5bd29",
+      "bytes": 9885,
+      "sha256": "ae1313f4de7d28d6567bdadc42608425573a2e5905b2ac3edbaa5794f6093487"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate005/reviews/cli_launch_readonly.json",
+      "git_blob": "8f62ade3fa09a0a3c6e0195d22fc0d5948b870c2",
+      "bytes": 4088,
+      "sha256": "fc9658cb90f8ff63f5566302644a0ab0c6b6e7c021993122dd11f31b4a6d107f"
+    }
+  ],
+  "file_count": 7,
+  "bytes": 71960,
+  "source_authority": "Unchanged frozen003 baseline and frozen004 union checks; historical snapshot-stream result from059 is pinned through exact060 reports and diagnostic. No existing proof/source bytes are modified.",
+  "stages": [
+    {
+      "kind": "unchanged baseline",
+      "originals": 15137,
+      "expected_coverage": 6672833
+    },
+    {
+      "kind": "unchanged fresh prior union",
+      "originals": 27639,
+      "expected_coverage": 7039343,
+      "expected_retained_originals": 27469
+    },
+    {
+      "kind": "fresh extended original-only union",
+      "originals": 28284,
+      "attempts": 24733,
+      "expected_coverage": "unknown before fresh reconstruction; must be >=7039343"
+    }
+  ],
+  "seed": {
+    "positive": {
+      "bytes": 9053192,
+      "sha256": "bf4539453b4c44b218ce04148d671290bfdcdd6512d56e45683d56605a64cf70",
+      "records": 28284,
+      "distinct_rows": 28284,
+      "duplicates": 0
+    },
+    "attempts": {
+      "bytes": 10384511,
+      "sha256": "3c29c9ab949727fe0d154099853805cfb063b3693762e5932c4a98e4f99a650f",
+      "records": 24733,
+      "distinct_rows": 24733,
+      "duplicates": 0
+    }
+  },
+  "memory_boundary": {
+    "rss_cap_mib": 240,
+    "private_worker": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f",
+    "stream_helper": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+    "historical_full_byte_equivalence": true,
+    "fresh_private_lease_required": true,
+    "native_admission_unchanged": true
+  },
+  "bounds": {
+    "jobs": 2,
+    "minutes_per_job": 120,
+    "rounds_max": 16,
+    "search_seconds": 4200,
+    "reconstruction_seconds_per_pass": 600,
+    "search_seconds_per_pass": 170,
+    "queries_per_pass": 1024
+  },
+  "export": "Exact full journals/snapshots/raw logs in always-uploaded artifact; only final fresh suffixes and bounded compact observations in stdout; stopped writer before export, 64KiB latest-worker diagnostic tail.",
+  "root_controls_refs_and_launch": true,
+  "native_execution_performed_by_preparer": false
+}

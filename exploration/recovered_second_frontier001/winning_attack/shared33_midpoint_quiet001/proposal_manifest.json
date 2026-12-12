@@ -1,0 +1,76 @@
+{
+  "format": "SHARED33-MIDPOINT-QUIET-LAUNCH-V1",
+  "source_checkpoint": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "geometry.py": {
+      "git_blob": "19f2280abcb67163228412a2d176545fdbe547df",
+      "bytes": 3772,
+      "sha256": "01b50e8197eafaab224b7d557e0d516cc5602bac404b3e2101a8002281813484"
+    },
+    "authority.json": {
+      "git_blob": "612bd74fe6ccc4ccbcaa2eb8c4290bfa0c8720d9",
+      "bytes": 4627,
+      "sha256": "b0f252fc618d7e4ea9fd3ef2372bd2d5b20e54f3ceebc4201ec9671e4a69f1fd"
+    },
+    "boundary.py": {
+      "git_blob": "69bdc968482d8fa1326e614d0e7e369e90c495e4",
+      "bytes": 4423,
+      "sha256": "6f8d61ae8075c81308d47c71fb93a06bf41b3e70e1883618366fe9afa3ff261f"
+    },
+    "prepare.py": {
+      "git_blob": "67c652bcdfe936e824a3963fdc30a815f40b4826",
+      "bytes": 4366,
+      "sha256": "0c65c565ed8ac28b758b595e88b259bbae98705dd51443af11bd19ddb29c48b3"
+    },
+    "repair.py": {
+      "git_blob": "f5b6222b2376624664bcd2da2a9734c42ec07f17",
+      "bytes": 23361,
+      "sha256": "14e29108c30bec98b204c7e3d927b344ea39647cf7188ba9f403444787f22f29"
+    },
+    "dependencies.json": {
+      "git_blob": "b304a3c6248326aa6fd3401eedd47c34750faa0e",
+      "bytes": 3030,
+      "sha256": "a296702aaf411c50c57424a1c46f0478ec1d96cba528551c968e11fa5ea88260"
+    },
+    "cold.py": {
+      "git_blob": "ababc3b3d6e9115e2f8228b5a0450dc43f3f7353",
+      "bytes": 14401,
+      "sha256": "175f87c646e853ed9f38d7c6501c0f8877adfa33056073b478bf74bf33eec098"
+    },
+    "preflight.py": {
+      "git_blob": "bfd297c16c13986d39d393fad0575485285e2bc0",
+      "bytes": 7208,
+      "sha256": "21e40e90cb7fdf6bfcb8e975b903140626098fbd458f0b793f4793e89d869fe2"
+    },
+    "driver.py": {
+      "git_blob": "a3a60fcf3a15b11183deacd1cdeca008527537eb",
+      "bytes": 18265,
+      "sha256": "8690fa009d04864bebb7f6313db30de643641d75dbd53bcce6bf155610c606be"
+    },
+    "README.md": {
+      "git_blob": "17572c8ae5790dd96711104703f1cb90bd953bc5",
+      "bytes": 6034,
+      "sha256": "789d400339c22b04831ee6f90fe489cda529cadfb9418b1d1a5f6f0d26cd13c3"
+    },
+    "originals.json": {
+      "git_blob": "989c51beaf968c3512148d3f3863668f7e907fe7",
+      "bytes": 870492,
+      "sha256": "60bad38683de7ecbced9771b7974ecfc4ab38acd70fe13e7b8f23bb12848cf62"
+    },
+    "candidate_code.json": {
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4"
+    }
+  },
+  "scope": "Only freshly reconstructed zero flag0 midpoint H7 roots, at most15; independent exact-subset cold replay if complete. All56 forcing roots remain separately owned.",
+  "native_query_limits": {
+    "passes": 2,
+    "seconds_per_pass": 900,
+    "queries_per_pass": 512,
+    "query_seconds": 0.5
+  },
+  "original_or_saved_coverage_adopted_as_proof": false
+}

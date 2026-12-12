@@ -1,0 +1,138 @@
+{
+  "format": "SHARED33-MIDPOINT-QUIET-CORE-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Seven frozen core files: exact quiet-tail selection, actual H7/H8 candidate admission and independent exact-subset cold checker. Driver, workflow, preflight and export launcher are outside this audit.",
+  "inputs": {
+    "geometry.py": {
+      "blob": "19f2280abcb67163228412a2d176545fdbe547df",
+      "bytes": 3772,
+      "sha256": "01b50e8197eafaab224b7d557e0d516cc5602bac404b3e2101a8002281813484"
+    },
+    "authority.json": {
+      "blob": "612bd74fe6ccc4ccbcaa2eb8c4290bfa0c8720d9",
+      "bytes": 4627,
+      "sha256": "b0f252fc618d7e4ea9fd3ef2372bd2d5b20e54f3ceebc4201ec9671e4a69f1fd"
+    },
+    "boundary.py": {
+      "blob": "69bdc968482d8fa1326e614d0e7e369e90c495e4",
+      "bytes": 4423,
+      "sha256": "6f8d61ae8075c81308d47c71fb93a06bf41b3e70e1883618366fe9afa3ff261f"
+    },
+    "prepare.py": {
+      "blob": "67c652bcdfe936e824a3963fdc30a815f40b4826",
+      "bytes": 4366,
+      "sha256": "0c65c565ed8ac28b758b595e88b259bbae98705dd51443af11bd19ddb29c48b3"
+    },
+    "repair.py": {
+      "blob": "f5b6222b2376624664bcd2da2a9734c42ec07f17",
+      "bytes": 23361,
+      "sha256": "14e29108c30bec98b204c7e3d927b344ea39647cf7188ba9f403444787f22f29"
+    },
+    "dependencies.json": {
+      "blob": "b304a3c6248326aa6fd3401eedd47c34750faa0e",
+      "bytes": 3030,
+      "sha256": "a296702aaf411c50c57424a1c46f0478ec1d96cba528551c968e11fa5ea88260"
+    },
+    "cold.py": {
+      "blob": "ababc3b3d6e9115e2f8228b5a0450dc43f3f7353",
+      "bytes": 14401,
+      "sha256": "175f87c646e853ed9f38d7c6501c0f8877adfa33056073b478bf74bf33eec098"
+    }
+  },
+  "independent_geometry": {
+    "line_count": 109,
+    "counts": [
+      246849,
+      0,
+      56,
+      0,
+      0
+    ],
+    "classification_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351",
+    "required_forcing_indices": [
+      317,
+      847,
+      897,
+      902,
+      7035,
+      8290,
+      9629,
+      9759,
+      9765,
+      12000,
+      12170,
+      12178,
+      33116,
+      34901,
+      35593,
+      45053,
+      45497,
+      45502,
+      51128,
+      63477,
+      68211,
+      68856,
+      81774,
+      82666,
+      85005,
+      98769,
+      102255,
+      102338,
+      102339,
+      116409,
+      116794,
+      116799,
+      120175,
+      120628,
+      120634,
+      126592,
+      127880,
+      127903,
+      134730,
+      136839,
+      136856,
+      144161,
+      145514,
+      145559,
+      158180,
+      159629,
+      159676,
+      182610,
+      185274,
+      185296,
+      210615,
+      211719,
+      211741,
+      216427,
+      217543,
+      217566
+    ],
+    "public_pins": 17,
+    "private_copies": 6,
+    "helper": {
+      "blob": "334fc15048c9197c996494e34487901067b73697",
+      "bytes": 1895,
+      "sha256": "1de43bbd093eb90a32aec39eb3f4bb4a630002d80b71aa0639d5b914f16c4b30"
+    },
+    "method": "Independent V8 endpoint-pair line enumeration and complete degree-three colex/tactical census; no Python/native/certificate replay."
+  },
+  "checks": [
+    "Independent endpoint enumeration gives109 lines and every246905 colex root:246849 quiet,56 single-four,zero wins/forks/double-fours. The56 forcing indices exactly match the separately owned forcing domain.",
+    "Final geometry requires integer cell lists, exact ordered task metadata, unique sorted indices and quiet nonwinning roots. It rejects boolean cell aliases. Tasks are limited to15.",
+    "Authority binds the exact12353-row870492-byte normalized pool and six unchanged private helpers; all17 public dependency pins match the reviewed midpoint cold56 boundary. Preparation reconstructs from originals only and compares all independent/native flags; no saved selector or local-game validity is adopted.",
+    "Repair independently reconstructs the same exact quiet-zero task list. Forward original order may select different witnesses from extension003's reverse order, but both scans form the complete original coverage union; task equality is required within this package.",
+    "Every direct H7 proposal uses a legal actual O7 and passes the public pure-certificate check before fsynced append/install. A bounded miss or rejected candidate stays explicit and cannot establish defense.",
+    "For each potential X8, a deletion shadow removes one nonfixed X7 mark. Its actual certificate is checked before public defensive_response restores that mark. The returned final actual O8 set is checked. The two distinct legal final O extras provide either O7/O8 order; holes are checked for both orders. The root is quiet, so no earlier X win is bypassed.",
+    "Offers are scored offline per root, then export chooses one fixed legal O7 and its exact111 legal child domain. No child-dependent O7 choice is presented as a strategy. Every installed H8 offer is freshly actual-checked, including native residual proposals.",
+    "Positive records bind the input lease, sequence and previous hash. Replayed complete prefixes undergo fresh actual checks before use; torn bytes are preserved separately before prefix restoration. Durable fsync precedes in-memory install. Attempts affect scheduling only.",
+    "Candidate export retains direct/finite partitions and all UNKNOWN children. A timeout during replay exports only freshly installed records, not the unreplayed suffix. Native queries and runtime are bounded; all final pin/runtime checks remain mandatory.",
+    "Cold checker imports geometry and unchanged public primitives only, never discovery. It binds exact tasks and catalog hashes, checks the complete listed-root partition, every actual pure leaf and every legal recursive child with strictly increasing occupied sets, and derives remaining depth.",
+    "Cold receipts explicitly complete only the listed quiet subset. Task selection provenance is not a whole-domain completeness premise. Pure continued fixtures require full-board DRAW; actual terminal/pin checks and normal/nested runtime restoration remain mandatory."
+  ],
+  "limitations": [
+    "No Python/native search or certificate replay was performed.",
+    "No candidate or full-midpoint completion is claimed.",
+    "Launch, signal preflight and export code require a separate review when frozen."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "format": "MAIN60-CONTINUATION005-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "execution_status": "not launched",
+  "source_checkpoint": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "memory_checkpoint": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "memory_results_checkpoint": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+  "files": [
+    {
+      "path": "continuation.py",
+      "git_blob": "40046ef24baea21aab71c185a3b63d066a6b106e",
+      "bytes": 36962,
+      "sha256": "1435e402d36a4a06da3e91ccee7e257543f85bbeed9052f62bfa487360fedb54"
+    },
+    {
+      "path": "seed_manifest.json",
+      "git_blob": "fa29604c45f5dc47ae4c30c5ec28fdc385f214a7",
+      "bytes": 6558,
+      "sha256": "dd8db59abee6cc6cce832851a6f3058bdebf797486432909a5dfae33b9b250d3"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "5b01f9dd2a8e5854cf408f3af9333a591ceeea38",
+      "bytes": 5552,
+      "sha256": "cb9ce5df193f2a1fbc9487190e74b5a813f38d0a98cefea213d118dccb926b5f"
+    }
+  ],
+  "native_core_and_acceptance_unchanged": true,
+  "private_worker_already_passed_memory_regression": true,
+  "old_15137_and_27639_gates_unchanged": true,
+  "new_union_originals": 28284,
+  "new_union_attempts": 24733,
+  "union_coverage_unknown_before_fresh_reconstruction": true,
+  "historical_memory_result_not_relabelled_fresh": true,
+  "no_source_or_game_value_claim": true,
+  "profiles": {
+    "axis1": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "seed": 669000
+    },
+    "axis0": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "seed": 679000
+    }
+  },
+  "bounds": {
+    "rounds": 16,
+    "search_seconds": 4200,
+    "reconstruction_seconds": 600,
+    "query_seconds": 1,
+    "queries_per_pass": 1024,
+    "pass_seconds": 170,
+    "child_seconds": 900,
+    "remaining_reserve_seconds": 990
+  },
+  "new_output_only": true,
+  "proof_packages_unchanged": true
+}

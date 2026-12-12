@@ -1,0 +1,43 @@
+{
+  "format": "MIDPOINT56-COLD-LAUNCH-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Exact launch authority, independent checker CLI/schema agreement, bounded execution and verified export. The unchanged cold verifier mathematics has a separate peer audit.",
+  "inputs": {
+    "driver": {
+      "git_blob": "e4b65c97c487d3070fc104da52fa036be7cf8545",
+      "bytes": 8323,
+      "sha256": "93953b35e099fb080bbc849e57169cfb6408da50fde66f47e0b90155fbc24eec"
+    },
+    "manifest": {
+      "git_blob": "b359a421d9499227da8d4e7948219110a60bdbb6",
+      "bytes": 5943,
+      "sha256": "d1879c314b12a39d65b606b94c9a2b0aa7d80864d678077c1fff80eb7d6e2da1"
+    },
+    "workflow": {
+      "git_blob": "b82109052f02837ebb572c6a01225996eecc03d5",
+      "bytes": 4712,
+      "sha256": "4b41e191023fb5c87770b4e6cc824585cebd279002fa033fe9a6c95abda883c9"
+    },
+    "checker": {
+      "git_blob": "bbe193d3070a3584167b29d1667bce03e9323853",
+      "bytes": 12957,
+      "sha256": "30eac7bb8b1ddceb40b33e0795cab518619846f977c34f0f19f703ffa33c30a6"
+    }
+  },
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "checks": [
+    "Fetched the exact launcher/manifest/workflow and the immutable cold verifier at source checkpoint c4a58a8096ee91b358aeb6e726dc7facd3936b20; all byte lengths and SHA256 values match. The launch manifest binds exactly21 proof inputs, including the candidate catalog and three unchanged checker files.",
+    "Workflow checks the fixed manifest hash and all three launch-file pins before running check.py. authenticate() checks every proof input, exact frame and56-root candidate partition, then requires both geometry and completed receipt outputs absent; historical receipts cannot be adopted.",
+    "Actual checker CLI accepts the exact two planned invocations. Geometry-only runs without a catalog; full replay requires the exact catalog path/SHA and a new report path. The checker emits the precise fields validated by the launcher, after runtime restoration and pin checks.",
+    "Expected partition12 direct H7 plus44 finite H7 roots yields4884 legal H8 bindings and4896 terminal occurrences. The launcher preserves exact integer comparisons, max remaining1, zeroUNKNOWN, all56 forced replies, full finite-child exhaustion and two actual pure DRAW fixtures; no semantic field is relaxed.",
+    "Post-receipt export compares the full21-entry proof-input map exactly, freshly rehashes it, checks the independent geometry report and preserves actual source scope. Both complete_exact_subset and whole_midpoint_complete fields are checked explicitly; no full midpoint or opening result is inferred.",
+    "Geometry360-second and cold1500-second outer process bounds remain finite under a45-minute read-only job. The wrapper itself performs no discovery or subprocess launch. Established pinned Actions, disabled persisted credentials, contents:read and narrow explicit workflow/driver/manifest triggers agree.",
+    "Export contains exact catalog, geometry, fresh receipt and manifest bytes with member, gzip and raw SHA256/lengths. The completion marker is installed only after END flushes. An always-run fallback requires successful authentication and an existing verified receipt; it revalidates receipt/pins before export. Raw artifacts upload unconditionally."
+  ],
+  "limitations": [
+    "Static launch/receipt-boundary review only; no candidate certificate or cold-source execution.",
+    "The exact subset is complete only after the fresh workflow gate succeeds. Whole midpoint/composition remain separate obligations."
+  ]
+}

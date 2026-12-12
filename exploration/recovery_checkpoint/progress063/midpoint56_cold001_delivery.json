@@ -1,0 +1,89 @@
+{
+  "format": "MIDPOINT56-COLD-LAUNCH-REVIEWED-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours003/cold_gate001",
+  "file_count": 6,
+  "complete_source": false,
+  "whole_midpoint_complete": false,
+  "source_checkpoint": "c4a58a8096ee91b358aeb6e726dc7facd3936b20",
+  "files": {
+    "check.py": {
+      "blob": "e4b65c97c487d3070fc104da52fa036be7cf8545",
+      "bytes": 8323,
+      "sha256": "93953b35e099fb080bbc849e57169cfb6408da50fde66f47e0b90155fbc24eec"
+    },
+    "README.md": {
+      "blob": "2b001083be1834b701cc76e74b3fe8b958e58ffe",
+      "bytes": 1749,
+      "sha256": "807e47deacb73e7b6080df92a9f0ba84897b549fbe1fe6bc9abb5e4a96d8c89a"
+    },
+    "catalog.json": {
+      "blob": "6e5c4f97d31372b589dcb0b36f78d3d22fdd4b7b",
+      "bytes": 291689,
+      "sha256": "c3965f59760260b9697240df363b2869f0d7f60625ef59435632c9bec98c9ade"
+    },
+    "proposal_manifest.json": {
+      "blob": "b359a421d9499227da8d4e7948219110a60bdbb6",
+      "bytes": 5943,
+      "sha256": "d1879c314b12a39d65b606b94c9a2b0aa7d80864d678077c1fff80eb7d6e2da1"
+    },
+    "reviews/read_only001.json": {
+      "blob": "3b3f13aa1a25c5d5efaa9431408f7bde3643b0db",
+      "bytes": 3599,
+      "sha256": "212352d6a1f967e1842b1eee86348b4e9b32fc3b7906a8e03972c87afa65b40f"
+    }
+  },
+  "workflow": {
+    "path": ".github/workflows/shared33_midpoint_cold56_001.yml",
+    "blob": "b82109052f02837ebb572c6a01225996eecc03d5",
+    "bytes": 4712,
+    "sha256": "4b41e191023fb5c87770b4e6cc824585cebd279002fa033fe9a6c95abda883c9"
+  },
+  "frozen_checker_prefix": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/",
+  "frozen_checker_files": {
+    "domains.py": {
+      "blob": "bfef431082549b6c91dc7ae08e5865c9b4592536",
+      "bytes": 4097,
+      "sha256": "7836068d42dc80f332582d062b4e25205e034091935909a64b35f357c02cde8d"
+    },
+    "dependencies.json": {
+      "blob": "138c00930a03d8ad7e4fb1d798b616d1ed22da13",
+      "bytes": 3033,
+      "sha256": "c959cb3b204630bcc64c6855feb072a0fe34c5c086293ad7632e8a7bb3f62ee0"
+    },
+    "verify.py": {
+      "blob": "bbe193d3070a3584167b29d1667bce03e9323853",
+      "bytes": 12957,
+      "sha256": "30eac7bb8b1ddceb40b33e0795cab518619846f977c34f0f19f703ffa33c30a6"
+    }
+  },
+  "review": {
+    "status": "PASS",
+    "blob": "3b3f13aa1a25c5d5efaa9431408f7bde3643b0db",
+    "bytes": 3599,
+    "sha256": "212352d6a1f967e1842b1eee86348b4e9b32fc3b7906a8e03972c87afa65b40f"
+  },
+  "source_candidate": {
+    "run": 48975716824,
+    "head": "f5356bc0f038f1e7abeae32debee1e5c04ec34fe",
+    "blob": "6e5c4f97d31372b589dcb0b36f78d3d22fdd4b7b",
+    "bytes": 291689,
+    "sha256": "c3965f59760260b9697240df363b2869f0d7f60625ef59435632c9bec98c9ade"
+  },
+  "scope": "Run the unchanged independent cold checker on the exact completed56-parent candidate subset. No completed receipt or whole-midpoint claim exists until the new gate passes.",
+  "expected": {
+    "direct_H7": 12,
+    "finite_H7": 44,
+    "flat_H8_leaves": 4884,
+    "actual_terminal_occurrences": 4896,
+    "unknown": 0,
+    "proof_input_files": 21,
+    "maximum_remaining": 1
+  },
+  "bounds": {
+    "job_minutes": 45,
+    "geometry_seconds": 360,
+    "cold_seconds": 1500
+  },
+  "no_ancestor_initializers_added": true,
+  "no_completed_code_changed": true
+}

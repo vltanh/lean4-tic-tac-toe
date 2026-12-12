@@ -1,0 +1,33 @@
+{
+  "format": "MIDPOINT003-ROOT-RECONSTRUCTION-AND-PARTITION-REVIEW-V1",
+  "source_run": 48975716824,
+  "source_job": 150636591477,
+  "all16_members_authenticated": true,
+  "independent_flags_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351",
+  "all246905_tokens_checked": true,
+  "all_direct_replies_legal": true,
+  "all7890_tokens_used": true,
+  "direct_candidate_positions": 246851,
+  "exact_forcing_zero_token_roots": 44,
+  "forcing_catalog_direct_roots": 12,
+  "forcing_catalog_finite_roots": 44,
+  "all_finite_actual_board_child_partitions_checked": true,
+  "H8_leaves": 4884,
+  "UNKNOWN_forcing_H8": 0,
+  "quiet_gap_indices": [
+    218,
+    335,
+    3689,
+    11219,
+    24599,
+    47885,
+    62236,
+    81927,
+    154757,
+    199084
+  ],
+  "candidate_assembly_domain_after_forcing": 246895,
+  "unresolved_quiet_roots": 10,
+  "actual_certificate_replay_by_root": false,
+  "complete_source": false
+}

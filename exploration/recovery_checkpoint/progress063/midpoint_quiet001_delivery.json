@@ -1,0 +1,149 @@
+{
+  "format": "SHARED33-MIDPOINT-QUIET-REPAIR-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001",
+  "source_checkpoint": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+  "candidate_only": true,
+  "complete_source": false,
+  "execution_status": "not_launched_here",
+  "native_execution_performed_here": false,
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/geometry.py": {
+      "git_blob": "19f2280abcb67163228412a2d176545fdbe547df",
+      "bytes": 3772,
+      "sha256": "01b50e8197eafaab224b7d557e0d516cc5602bac404b3e2101a8002281813484"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/authority.json": {
+      "git_blob": "612bd74fe6ccc4ccbcaa2eb8c4290bfa0c8720d9",
+      "bytes": 4627,
+      "sha256": "b0f252fc618d7e4ea9fd3ef2372bd2d5b20e54f3ceebc4201ec9671e4a69f1fd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/boundary.py": {
+      "git_blob": "69bdc968482d8fa1326e614d0e7e369e90c495e4",
+      "bytes": 4423,
+      "sha256": "6f8d61ae8075c81308d47c71fb93a06bf41b3e70e1883618366fe9afa3ff261f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/prepare.py": {
+      "git_blob": "67c652bcdfe936e824a3963fdc30a815f40b4826",
+      "bytes": 4366,
+      "sha256": "0c65c565ed8ac28b758b595e88b259bbae98705dd51443af11bd19ddb29c48b3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/repair.py": {
+      "git_blob": "f5b6222b2376624664bcd2da2a9734c42ec07f17",
+      "bytes": 23361,
+      "sha256": "14e29108c30bec98b204c7e3d927b344ea39647cf7188ba9f403444787f22f29"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/dependencies.json": {
+      "git_blob": "b304a3c6248326aa6fd3401eedd47c34750faa0e",
+      "bytes": 3030,
+      "sha256": "a296702aaf411c50c57424a1c46f0478ec1d96cba528551c968e11fa5ea88260"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/cold.py": {
+      "git_blob": "ababc3b3d6e9115e2f8228b5a0450dc43f3f7353",
+      "bytes": 14401,
+      "sha256": "175f87c646e853ed9f38d7c6501c0f8877adfa33056073b478bf74bf33eec098"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/preflight.py": {
+      "git_blob": "bfd297c16c13986d39d393fad0575485285e2bc0",
+      "bytes": 7208,
+      "sha256": "21e40e90cb7fdf6bfcb8e975b903140626098fbd458f0b793f4793e89d869fe2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/driver.py": {
+      "git_blob": "a3a60fcf3a15b11183deacd1cdeca008527537eb",
+      "bytes": 18265,
+      "sha256": "8690fa009d04864bebb7f6313db30de643641d75dbd53bcce6bf155610c606be"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/README.md": {
+      "git_blob": "17572c8ae5790dd96711104703f1cb90bd953bc5",
+      "bytes": 6034,
+      "sha256": "789d400339c22b04831ee6f90fe489cda529cadfb9418b1d1a5f6f0d26cd13c3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/originals.json": {
+      "git_blob": "989c51beaf968c3512148d3f3863668f7e907fe7",
+      "bytes": 870492,
+      "sha256": "60bad38683de7ecbced9771b7974ecfc4ab38acd70fe13e7b8f23bb12848cf62"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/candidate_code.json": {
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/proposal_manifest.json": {
+      "git_blob": "36d7e0aa2a18a3a9f6e235e52c4371644ccd4416",
+      "bytes": 2900,
+      "sha256": "1a61aba440e27926025570840681ce5997b6bb37381b91b324bdf1321ede2138"
+    },
+    ".github/workflows/shared33_midpoint_quiet001.yml": {
+      "git_blob": "d926b3f05d76ac35cd36eacf0317ec6f17c80b2e",
+      "bytes": 5539,
+      "sha256": "b5540bd92fd3c317b2ea97b5f988a68d9b9df88358e73a839ad6a827697c72c2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/reviews/core_readonly001.json": {
+      "git_blob": "3065876808edcfbf8273b0392a95648898396a82",
+      "bytes": 6274,
+      "sha256": "59a864daa4d4be01f1e987b63560cf270bd89bdde3b7bada2922b8ebce326fd0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/reviews/launch_readonly001.json": {
+      "git_blob": "44f7298f72b9a551e73bcad02a3e6027a15cca1f",
+      "bytes": 4540,
+      "sha256": "4b0ef4d5ac7ef9ad197ce34bc5987b9c38ca9a870f436cd16dff3c4d9dd5524f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/reviews/independent_tail003.json": {
+      "git_blob": "5598e4b54989e18be1d6239dbcc5ad9cd2a0f3c2",
+      "bytes": 2031,
+      "sha256": "7f3feaa52ee6ace3e3c7782313a93237ec22dfcc1f2df25c37dc32c17f45c4b2"
+    }
+  },
+  "expected_fresh_quiet_indices": [
+    218,
+    335,
+    3689,
+    11219,
+    24599,
+    47885,
+    62236,
+    81927,
+    154757,
+    199084
+  ],
+  "expected_fresh_candidate_coverage": 246851,
+  "expected_handoff_observation": {
+    "git_blob": "5598e4b54989e18be1d6239dbcc5ad9cd2a0f3c2",
+    "bytes": 2031,
+    "sha256": "7f3feaa52ee6ace3e3c7782313a93237ec22dfcc1f2df25c37dc32c17f45c4b2"
+  },
+  "expected_observation_scope": "Independent003 reverse-order candidate reconstruction only. This package freshly reconstructs from the same exact original pool and does not import its selector, lease or source validity.",
+  "source_contract": {
+    "base_x": [
+      1,
+      33,
+      63,
+      93
+    ],
+    "before_o6": [
+      0,
+      3,
+      24,
+      31,
+      62,
+      124
+    ],
+    "maximum_quiet_roots": 15,
+    "all56forcing_roots_excluded": true,
+    "positive_outputs": [
+      "candidate.json",
+      "direct_rows.json",
+      "positive.jsonl",
+      "offers.json"
+    ],
+    "candidate_catalog_format": "SHARED33-MIDPOINT-QUIET-CANDIDATES-V1",
+    "independent_subset_receipt": "gates/runNNN_verified.json",
+    "whole_midpoint_complete": false
+  },
+  "reviews": {
+    "core": "3065876808edcfbf8273b0392a95648898396a82",
+    "launch": "44f7298f72b9a551e73bcad02a3e6027a15cca1f"
+  },
+  "installation": "Install exact blobs only at the listed new paths; add no ancestor __init__.py; do not alter existing proof/search bytes. Root owns the commit and launch.",
+  "workflow": ".github/workflows/shared33_midpoint_quiet001.yml",
+  "run_command": "python3 -B -u driver.py run --output runs/actions-RUN-ATTEMPT --seconds 900 --passes 2 --queries 512"
+}

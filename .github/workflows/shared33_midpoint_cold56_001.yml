@@ -1,0 +1,105 @@
+name: Shared33 midpoint exact forcing56 cold gate
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared33_midpoint_cold56_001.yml'
+      - 'exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours003/cold_gate001/check.py'
+      - 'exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours003/cold_gate001/proposal_manifest.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shared33-midpoint-cold56-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TASK_DIR: 'exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours003/cold_gate001'
+      COLD_VERIFY: 'exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours001/cold_source001/verify.py'
+      CATALOG_SHA: 'c3965f59760260b9697240df363b2869f0d7f60625ef59435632c9bec98c9ade'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Read exact research checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate exact launcher and all cold proof inputs
+        id: code
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor c4a58a8096ee91b358aeb6e726dc7facd3936b20 HEAD
+          python3 -B - <<'PY'
+          import ast, hashlib, json, os
+          from pathlib import Path
+          here = Path(os.environ["TASK_DIR"]).resolve()
+          raw = (here/"proposal_manifest.json").read_bytes()
+          assert len(raw) == 5943
+          assert hashlib.sha256(raw).hexdigest() == "d1879c314b12a39d65b606b94c9a2b0aa7d80864d678077c1fff80eb7d6e2da1"
+          value = json.loads(raw)
+          assert value["format"] == "SHARED33-MIDPOINT-COLD56-LAUNCH-V1"
+          assert value["source_checkpoint"] == "c4a58a8096ee91b358aeb6e726dc7facd3936b20"
+          assert value["complete_source"] is False and value["whole_midpoint_complete"] is False
+          assert set(value["launch_files"]) == {"check.py","README.md","catalog.json"}
+          for name,pin in value["launch_files"].items():
+              path = here/name
+              assert path.is_file() and not path.is_symlink()
+              data = path.read_bytes()
+              assert (len(data),hashlib.sha256(data).hexdigest()) == (pin["bytes"],pin["sha256"])
+              if path.suffix == ".py":
+                  ast.parse(data,filename=str(path))
+          PY
+          python3 -B -u "$TASK_DIR/check.py" authenticate
+      - name: Independently regenerate the exact 56-parent domain
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 360s python3 -B -u "$COLD_VERIFY" --geometry-only --report "$TASK_DIR/geometry.json"
+      - name: Freshly replay every actual terminal and legal finite child
+        timeout-minutes: 27
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=15s 1500s python3 -B -u "$COLD_VERIFY" --catalog "$TASK_DIR/catalog.json" --catalog-sha256 "$CATALOG_SHA" --report "$TASK_DIR/verified.json"
+      - name: Validate and export the complete exact subset receipt
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=10s 90s python3 -B -u "$TASK_DIR/check.py" export
+      - name: Recover an interrupted verified log export
+        if: always() && steps.code.outcome == 'success'
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -s "$TASK_DIR/verified.json" ] && [ ! -s "$TASK_DIR/exports/log_complete.json" ]; then
+            timeout --signal=TERM --kill-after=10s 90s python3 -B -u "$TASK_DIR/check.py" export
+          fi
+      - name: Preserve exact inputs, reports and diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: shared33-midpoint-cold56-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.TASK_DIR }}/catalog.json
+            ${{ env.TASK_DIR }}/geometry.json
+            ${{ env.TASK_DIR }}/verified.json
+            ${{ env.TASK_DIR }}/proposal_manifest.json
+            ${{ env.TASK_DIR }}/exports/
+          if-no-files-found: warn
+          retention-days: 30

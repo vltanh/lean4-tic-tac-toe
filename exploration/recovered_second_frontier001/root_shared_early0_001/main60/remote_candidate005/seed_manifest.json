@@ -1,0 +1,133 @@
+{
+  "format": "MAIN60-CONTINUATION005-SEED-AUTHORITY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "source_run": 48969066528,
+  "source_head": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "prior_helper": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/driver.py",
+  "prior_continuation": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/continuation.py",
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/continuation.py": {
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c",
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/seed_manifest.json": {
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7",
+      "git_blob": "55d67828124ae2105a189fa1498e56710fd3a3c3"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/README.md": {
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2",
+      "git_blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/proposal_manifest.json": {
+      "bytes": 2358,
+      "sha256": "a5785afd0a8fc4ab3a3221aa45bfa3761ef9bc4cb744206df9a338758270ea52",
+      "git_blob": "8f5dabb18ec27e754372a4f9acbac6e8c9498f7f"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py": {
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917",
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_snapshot_v4.py": {
+      "bytes": 15781,
+      "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448",
+      "git_blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verify.py": {
+      "bytes": 10012,
+      "sha256": "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce",
+      "git_blob": "1317f71a20e47734d20ba78029af85cace871931"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verified.json": {
+      "bytes": 13649,
+      "sha256": "0e206b79f3575c9dc04c5ffeef9688cdfa40cbc62f7de91caee07865aa7844e6",
+      "git_blob": "e85ca5a669c766f33b1b020a5c510970be767687"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/worker_smoke_verified.json": {
+      "bytes": 1286,
+      "sha256": "0bd9ab6d7f3860ff14c50ab0997dacf2c9719bb764e03f11d4e2abdf1e3320f4",
+      "git_blob": "ea048b5fd6fca9750fabf870db98381b03fcf58e"
+    },
+    "exploration/recovery_checkpoint/progress060/main60_snapshot_regression_diagnostics.json": {
+      "bytes": 55119,
+      "sha256": "83ef95b56eef64f37e6bef80b88519fbe523506d4ade2ed91378532afe18c9cd",
+      "git_blob": "e549a201b2e776ad489c4a163b297fea6567e14b"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl": {
+      "bytes": 135068,
+      "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24",
+      "git_blob": "8b4707ab9598470983b8befa53f49b87b8f024cf"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl": {
+      "bytes": 214932,
+      "sha256": "89222d16eefe1df85e8a5bec9a1316722eccb9532a0e7aebb4ae582785b42308",
+      "git_blob": "dfcb86b78b71b202391d71ab213e8f9ba50f3a66"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl": {
+      "bytes": 70969,
+      "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f",
+      "git_blob": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl": {
+      "bytes": 138582,
+      "sha256": "3e35918479aa72f110a35fa07955332f05a068e303014c2bff85199419acd7cf",
+      "git_blob": "f49539884ddba7e92d27ef8bc783654a70ad1192"
+    }
+  },
+  "positive_suffixes": [
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl"
+  ],
+  "attempt_suffixes": [
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl",
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl"
+  ],
+  "base_positive": {
+    "bytes": 8847155,
+    "sha256": "6b852f6f3fd326767d4e4a2f2532f304053ca0c8821fb38a9939c16ac8d284f5",
+    "records": 27639
+  },
+  "base_attempts": {
+    "bytes": 10030997,
+    "sha256": "85c0f1c5352359b80df436159600304c4ae50d3eaa63ddd6c3a427da5d539809",
+    "records": 23890
+  },
+  "positive_union": {
+    "bytes": 9053192,
+    "sha256": "bf4539453b4c44b218ce04148d671290bfdcdd6512d56e45683d56605a64cf70",
+    "records": 28284
+  },
+  "attempt_union": {
+    "bytes": 10384511,
+    "sha256": "3c29c9ab949727fe0d154099853805cfb063b3693762e5932c4a98e4f99a650f",
+    "records": 24733
+  },
+  "frame_sha256": "960fe8dbe1d9d637abd6f27e9c6e95fef6d6dd7af25a18130d3e410852c05e31",
+  "prior_strict_preflight": {
+    "original_records": 15137,
+    "attempt_records": 8854,
+    "candidate_coverage": 6672833
+  },
+  "prior_strict_union": {
+    "original_records": 27639,
+    "attempt_records": 23890,
+    "retained_originals": 27469,
+    "candidate_coverage": 7039343
+  },
+  "union_coverage_unknown_before_fresh_reconstruction": true,
+  "no_prior_selectors_or_worker_lease_copied": true,
+  "attempts_are_scheduling_only": true,
+  "seed_order": "Frozen004 exact concatenation, then recovered004 axis0 suffix, then recovered004 axis1 suffix.",
+  "duplicate_policy": "All28284 allocation rows independently distinct. Preserve all24733 attempt occurrences verbatim; no attempt target/reply dedup or validity inference.",
+  "memory_regression": {
+    "run": 48973675842,
+    "job": 150630027268,
+    "commit": "62ef8428f2cc2fc9548adbcd9aad97c2feb7a4b5",
+    "scope": "Historical exact-byte/240MiB/60s regression, current immutable inputs rechecked; no fresh replay claim."
+  }
+}

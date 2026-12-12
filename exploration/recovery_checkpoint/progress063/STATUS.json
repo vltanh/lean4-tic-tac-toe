@@ -1,0 +1,29 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT063-V1",
+  "parent": "c4a58a8096ee91b358aeb6e726dc7facd3936b20",
+  "public_pr_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_PR_successful_checks": 121,
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "midpoint": {
+    "raw_positions": 246905,
+    "quiet": 246849,
+    "current_fours": 56,
+    "candidate_direct_positions": 246851,
+    "candidate_finite_forcing_roots": 44,
+    "candidate_unresolved_quiet": 10,
+    "forced56_candidate_complete": true,
+    "forced56_cold_replay": "pending",
+    "complete_source": false,
+    "full_geometry_gate": "PASS",
+    "geometry_run": 48975802142,
+    "forcing_candidate_run": 48975716824
+  },
+  "new_workflows": [
+    ".github/workflows/shared_early0_candidates005.yml",
+    ".github/workflows/shared33_midpoint_quiet001.yml",
+    ".github/workflows/shared33_midpoint_cold56_001.yml"
+  ],
+  "proof_boundary": "Candidate coverage, independent geometry, completed bounded subset certificates and an ordinary empty-board theorem remain distinct."
+}

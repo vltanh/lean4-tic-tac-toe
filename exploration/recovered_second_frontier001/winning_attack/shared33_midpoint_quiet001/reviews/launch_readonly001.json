@@ -1,0 +1,55 @@
+{
+  "format": "SHARED33-MIDPOINT-QUIET-LAUNCH-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Authority, CLI agreement, child lifetime, finite limits, cold-subset dispatch and stopped export. Core certificate mathematics and original-pool admission have a separate adversarial review.",
+  "inputs": {
+    "driver": {
+      "git_blob": "a3a60fcf3a15b11183deacd1cdeca008527537eb",
+      "bytes": 18265,
+      "sha256": "8690fa009d04864bebb7f6313db30de643641d75dbd53bcce6bf155610c606be"
+    },
+    "preflight": {
+      "git_blob": "bfd297c16c13986d39d393fad0575485285e2bc0",
+      "bytes": 7208,
+      "sha256": "21e40e90cb7fdf6bfcb8e975b903140626098fbd458f0b793f4793e89d869fe2"
+    },
+    "proposal": {
+      "git_blob": "36d7e0aa2a18a3a9f6e235e52c4371644ccd4416",
+      "bytes": 2900,
+      "sha256": "1a61aba440e27926025570840681ce5997b6bb37381b91b324bdf1321ede2138"
+    },
+    "workflow": {
+      "git_blob": "d926b3f05d76ac35cd36eacf0317ec6f17c80b2e",
+      "bytes": 5539,
+      "sha256": "b5540bd92fd3c317b2ea97b5f988a68d9b9df88358e73a839ad6a827697c72c2"
+    },
+    "readme": {
+      "git_blob": "17572c8ae5790dd96711104703f1cb90bd953bc5",
+      "bytes": 6034,
+      "sha256": "789d400339c22b04831ee6f90fe489cda529cadfb9418b1d1a5f6f0d26cd13c3"
+    },
+    "authority": {
+      "git_blob": "612bd74fe6ccc4ccbcaa2eb8c4290bfa0c8720d9",
+      "bytes": 4627,
+      "sha256": "b0f252fc618d7e4ea9fd3ef2372bd2d5b20e54f3ceebc4201ec9671e4a69f1fd"
+    }
+  },
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "checks": [
+    "Fetched the six launch/authority blobs by exact Git blob and rehashed UTF-8 bytes. The workflow authenticates the exact proposal SHA before executing any helper; its twelve-file whitelist, manifest pins, fixed authority checkpoint and candidate-only flags agree with the driver.",
+    "Preparation authenticates the 12353-row original pool and six private candidate helpers. It independently reconstructs flags and coverage from original rows, emits only zero-token quiet tasks and rejects more than15 targets. The56 current-four roots remain outside this task. Neither old selectors nor a source-validity flag is imported.",
+    "Preparation, mandatory preflight, independent cold geometry, bounded repair passes and optional full cold subset replay use separate fresh Python children. The preflight checks all246905 colex roots, eight malformed cases, torn-journal preservation and one freshly checked exact O-order exchange; it is not a source receipt.",
+    "All actual repair CLI flags exist and satisfy parser bounds. The profiles use axes0,2,1/growth0/options256 then axes1,2,0/growth16/options512, each at most900 seconds and512 native queries, query0.5 seconds,500000 local calls and1000000 nodes. Parent child limits and the4440-second job step remain finite.",
+    "The managed-child helper defers termination until Popen registration, kills the entire inherited process group even if its leader exited, and reaps the leader. Three mandatory cleanup cases exercise registration, waiting and an inherited worker after leader exit. Driver cleanup runs before export.",
+    "The export obtains the repair writer lock before reading exact journals, policies, UNKNOWN lists, torn-byte backups and gate receipts. Metadata records candidate-only scope. Full member/gzip/raw hashes and a post-END completion marker support retry after partial log output. Log tails are bounded; full raw files remain in artifacts.",
+    "Only a complete candidate catalog with the exact task-index list triggers cold.py. A successful result must independently report complete_exact_subset=true, whole_midpoint_complete=false, exact root_count and zeroUNKNOWN. A bounded or interrupted search never becomes a completed source claim.",
+    "Workflow uses the established pinned checkout/setup/upload actions, contents:read, disabled persisted credentials, explicit path triggers and90-minute job cap. The always-export step requires successful code authentication; artifact upload remains unconditional. It writes no refs and adds no ancestor initializer."
+  ],
+  "limits": [
+    "Static read-only review only; no Python/native, certificate or whole-source replay.",
+    "Original-pool/certificate acceptance correctness is complementary to the separate seven-core audit; this launch audit does not assert any target is solved."
+  ],
+  "recommended_install_path": "exploration/recovered_second_frontier001/winning_attack/shared33_midpoint_quiet001/reviews/launch_readonly.json"
+}

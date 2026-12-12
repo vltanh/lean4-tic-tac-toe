@@ -1,0 +1,165 @@
+{
+  "format": "MAIN60-CONTINUATION005-AUTHORITY-RECONSTRUCTION-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Final wrapper40046ef2 and seedmanifestfa29604c; exact seed authority, historical memory-regression authority, fresh original-only reconstruction and candidate/source separation. Workflow/proposal/process launch review remains assigned separately.",
+  "inputs": {
+    "continuation.py": {
+      "blob": "40046ef24baea21aab71c185a3b63d066a6b106e",
+      "bytes": 36962,
+      "sha256": "1435e402d36a4a06da3e91ccee7e257543f85bbeed9052f62bfa487360fedb54"
+    },
+    "seed_manifest.json": {
+      "blob": "fa29604c45f5dc47ae4c30c5ec28fdc385f214a7",
+      "bytes": 6558,
+      "sha256": "dd8db59abee6cc6cce832851a6f3058bdebf797486432909a5dfae33b9b250d3"
+    }
+  },
+  "exact_dependency_inputs": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/continuation.py": {
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c",
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/seed_manifest.json": {
+      "bytes": 4242,
+      "sha256": "9105990e5fd107c3923542ce95f2a570da808ebb3f1cc8040499e8c3541d83b7",
+      "git_blob": "55d67828124ae2105a189fa1498e56710fd3a3c3"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/README.md": {
+      "bytes": 7607,
+      "sha256": "0790eec5a0a3b9b7d83b705bf64f186b1a88fd0b03cb66059aaa43a5756645a2",
+      "git_blob": "b24eb5184b01b8cd9ca1c5a54eac93a5d3a5f94b"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/proposal_manifest.json": {
+      "bytes": 2358,
+      "sha256": "a5785afd0a8fc4ab3a3221aa45bfa3761ef9bc4cb744206df9a338758270ea52",
+      "git_blob": "8f5dabb18ec27e754372a4f9acbac6e8c9498f7f"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py": {
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917",
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_snapshot_v4.py": {
+      "bytes": 15781,
+      "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448",
+      "git_blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verify.py": {
+      "bytes": 10012,
+      "sha256": "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce",
+      "git_blob": "1317f71a20e47734d20ba78029af85cace871931"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verified.json": {
+      "bytes": 13649,
+      "sha256": "0e206b79f3575c9dc04c5ffeef9688cdfa40cbc62f7de91caee07865aa7844e6",
+      "git_blob": "e85ca5a669c766f33b1b020a5c510970be767687"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/worker_smoke_verified.json": {
+      "bytes": 1286,
+      "sha256": "0bd9ab6d7f3860ff14c50ab0997dacf2c9719bb764e03f11d4e2abdf1e3320f4",
+      "git_blob": "ea048b5fd6fca9750fabf870db98381b03fcf58e"
+    },
+    "exploration/recovery_checkpoint/progress060/main60_snapshot_regression_diagnostics.json": {
+      "bytes": 55119,
+      "sha256": "83ef95b56eef64f37e6bef80b88519fbe523506d4ade2ed91378532afe18c9cd",
+      "git_blob": "e549a201b2e776ad489c4a163b297fea6567e14b"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_positive004.jsonl": {
+      "bytes": 135068,
+      "sha256": "3d016cfd851074484d346014c077f64a94f9c04edc430dccc742a56f37782a24",
+      "git_blob": "8b4707ab9598470983b8befa53f49b87b8f024cf"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis0_new_attempts004.jsonl": {
+      "bytes": 214932,
+      "sha256": "89222d16eefe1df85e8a5bec9a1316722eccb9532a0e7aebb4ae582785b42308",
+      "git_blob": "dfcb86b78b71b202391d71ab213e8f9ba50f3a66"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_positive004.jsonl": {
+      "bytes": 70969,
+      "sha256": "84837e5225c2aa7bbbf81bd65547e96bb2c0034b88c1e4665797cb71e8a2700f",
+      "git_blob": "6ff5eaefff2acc0230aabe35116bd2bdb6d47792"
+    },
+    "exploration/recovery_checkpoint/progress058/main60_axis1_new_attempts004.jsonl": {
+      "bytes": 138582,
+      "sha256": "3e35918479aa72f110a35fa07955332f05a068e303014c2bff85199419acd7cf",
+      "git_blob": "f49539884ddba7e92d27ef8bc783654a70ad1192"
+    }
+  },
+  "independent_observations": {
+    "exact_file_pins": 14,
+    "distinct_new_originals": 645,
+    "positive_suffix_counts": [
+      423,
+      222
+    ],
+    "attempt_suffix_counts": [
+      512,
+      331
+    ],
+    "archived_generated_reports_verified": [
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/preflight.json",
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/seed_receipt.json",
+      "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/union_preflight.json"
+    ],
+    "memory_report": {
+      "covered": 7039343,
+      "consumed_originals": 27639,
+      "retained_originals": 27469,
+      "stream_scan_seconds": 4.349296225000003,
+      "stream_scan_limit_seconds": 60,
+      "live_chunk_rss_samples": [
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        },
+        {
+          "current_rss_kib": 106636,
+          "cyclic_objects_collected": 0
+        }
+      ]
+    }
+  },
+  "checks": [
+    "Fetched/authenticated all14 seed manifest files by exact Git SHA, UTF8 byte length and SHA256. The frozen004 authority's positive/attempt prefix metadata match the005 manifest exactly.",
+    "Recovered004 positive suffixes contain423+222=645 independently distinct allocation rows; attempt suffixes contain512+331=843 records. Their exact sizes produce9053192 positive bytes and10384511 attempt bytes. The large prior27639-row prefix is validated by frozen004 runtime hash requirements, not redundantly downloaded during this audit.",
+    "Three phases remain explicit: unchanged00315137-original/6672833 baseline, unchanged00427639-original/7039343 union, then fresh00528284-original/24733-attempt union. No coverage counts are added. Every fresh reconstruction must consume all originals and install its receipt only after exact probe/count/flag checks, current pins and runtime restoration.",
+    "New authority is authenticated before the standard-library-only donor import. Fresh candidate imports reject cached domains/common/marking_v2 names and verify their exact module paths. The final prepare() correction calls the same003 donor instance whose signal handler/managed-child flags were installed; it also requires the004 output absent.",
+    "Historical059 memory regression is explicitly historical. Both exact completed report files equal the full diagnostic archive. All three generated-report pins match archived exact bytes; every other executable/data input is rehashed currently. This does not fabricate a new regression or reuse a source-validity premise.",
+    "The pinned snapshot helper/private worker are byte-identical to the separately reviewed streaming fix. The historical regression records exact28640980-byte equality, all8 live-chunk RSS samples below240MiB and4.349296225-second scan under60 seconds. These are report observations, not measurements rerun in this review.",
+    "Original seed rows are structurally validated against exact decoded actual witnesses, legal replies and current forced holes, then reconstructed without old selectors. Every new worker admission still performs the unchanged fresh public check before durable journal/nonce commit. Seed local-game validity is never claimed.",
+    "The extended union requires exact7160245 flags,11 genuine X-win exclusions and three actual public-admission smoke witnesses for quiet/four/fork classes. Its coverage must lie between the freshly reproduced004 baseline and7160234 required nonwins. Attempts are scheduling history only.",
+    "Separate interpreter phases preserve module ownership and cache boundaries. New output requires no copied inputs.json/latest.json/import cursor; worker builds its own input lease. Run snapshots must bind the unchanged private worker/helper and current frame/inputs.",
+    "Stored data/metadata remain explicitly candidate_only with complete_source=false. Stopped exports preserve exact original/attempt seed prefixes, suffixes and torn-byte diagnostics; latest snapshot is rehashed, and the added bounded worker-log tail reports failures without changing mathematical acceptance."
+  ],
+  "limitations": [
+    "No Python/native/source-certificate execution in this review.",
+    "No new union coverage or main60 completeness is inferred; the extended union must be rebuilt on the runner.",
+    "Final workflow/proposal authentication and process/export launch audit are outside this scoped review."
+  ]
+}

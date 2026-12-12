@@ -1,0 +1,62 @@
+{
+  "format": "MAIN60-CONTINUATION005-CLI-LAUNCH-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Final40046ef2 wrapper and dff1d5bd workflow: CLI, process/signal lifetime, bounds, snapshot-worker dispatch and stopped export. Seed/rebuild authority is independently reviewed by adversarial.",
+  "native_execution_performed": false,
+  "source_replay_performed": false,
+  "complete_source": false,
+  "inputs": [
+    {
+      "key": "m60v5_wrapper",
+      "git_blob": "40046ef24baea21aab71c185a3b63d066a6b106e",
+      "bytes": 36962,
+      "sha256": "1435e402d36a4a06da3e91ccee7e257543f85bbeed9052f62bfa487360fedb54"
+    },
+    {
+      "key": "m60v5_workflow",
+      "git_blob": "dff1d5bd51a5a0957cc227a843b19cb32e8873c9",
+      "bytes": 7008,
+      "sha256": "c6ca583d55345579f33db4cdb2fd932acac5394c9b0923b437294894af529949"
+    },
+    {
+      "key": "m60v5_proposal",
+      "git_blob": "86ad0e82be5b57f36aa238ea94f5d58946f23c82",
+      "bytes": 1907,
+      "sha256": "9206aaf1a93d9224dc40f0fec7063229a245e3a7efce91ca0ab4573d2b833367"
+    },
+    {
+      "key": "m60v5_seed",
+      "git_blob": "fa29604c45f5dc47ae4c30c5ec28fdc385f214a7",
+      "bytes": 6558,
+      "sha256": "dd8db59abee6cc6cce832851a6f3058bdebf797486432909a5dfae33b9b250d3"
+    },
+    {
+      "key": "m60v5_readme",
+      "git_blob": "5b01f9dd2a8e5854cf408f3af9333a591ceeea38",
+      "bytes": 5552,
+      "sha256": "cb9ce5df193f2a1fbc9487190e74b5a813f38d0a98cefea213d118dccb926b5f"
+    },
+    {
+      "key": "m60v4_wrapper",
+      "git_blob": "8f8fc92c135f2db0f7791c7cac0471f831ed65f1",
+      "bytes": 30569,
+      "sha256": "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"
+    }
+  ],
+  "checks": [
+    "All six reviewed blobs read back exactly, including the unchanged004 wrapper used as the delta basis. Final proposal entries match executable/readme/seed bytes and workflow SHA/Git-blob authority.",
+    "Workflow authenticates the wrapper before any execution, uses exact commit checkout, pinned checkout/setup/upload Actions and contents:read. Only explicit005 code/manifest/workflow paths trigger the isolated two-profile job; outputs do not retrigger.",
+    "CLI stages remain separate processes: unchanged003 prepare/15137 baseline, unchanged004 fresh27639 union, then independent fresh28284 original union. The added base-union CLI and actual workflow arguments agree.",
+    "Final prepare uses the same cached003 helper instance that owns the installed signal handler and managed Popen state; both new output and frozen004 output must be absent. This resolves the reviewed cross-instance registration lifetime hazard.",
+    "Search dispatches only the already memory-regressed private streaming worker with exact lease/source/helper pins. The historical successful memory diagnostic is explicitly historical, while new union coverage remains a fresh candidate reconstruction obligation.",
+    "Both profiles retain exactaxes1,0,2 /0,1,2, distinct seeds669000/679000, at most16 rounds and4200 seconds. Each round has600s reconstruction,170s search,1024 queries and900s outer child cap; a990-second remaining-budget check leaves cleanup reserve.",
+    "Managed child/process-group cleanup is unchanged; the same donor instance handles run signals. Group cleanup completes before the writer lock is acquired for final metadata or stopped export.",
+    "Always-export executes only after successful code authentication. It preserves complete raw journals/artifacts, exact new complete-line suffixes, partial final bytes, latest validated snapshot metadata and a separately labelled bounded64KiB last-worker log tail. The compact observation remains≤1MiB.",
+    "120-minute job and explicit stage bounds remain finite. A search/resource/timeout failure remains candidate UNKNOWN; no negative game-value or completed-source claim is introduced."
+  ],
+  "limitations": [
+    "Static CLI/launch review only. No native/search/source execution.",
+    "Exact extended seed/original authority is a complementary peer review; this audit does not replay that data."
+  ]
+}
