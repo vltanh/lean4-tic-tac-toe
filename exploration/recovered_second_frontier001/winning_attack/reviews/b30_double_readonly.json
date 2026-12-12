@@ -1,0 +1,43 @@
+{
+  "findings": [],
+  "format": "B30-DOUBLE-SOURCE-READONLY-REVIEW-V1",
+  "independent_lines": 109,
+  "independent_quiet_roots": 6441,
+  "inputs": {
+    "exploration/recovered_second_frontier001/adversarial/large_sources.py": {
+      "bytes": 8225,
+      "sha256": "7c04d9de2e7bb3380d5ae52a7edb53dc9b4a5e8f953d6dd9d89ad68f6c54cc4c"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/domains.py": {
+      "bytes": 5718,
+      "sha256": "233fce59d5f021f52f98430cbed11234b3d14b6015b3c7e2a244e22a176b0ec5"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/double.py": {
+      "bytes": 3490,
+      "sha256": "09d6664e001a2d3ffc86cc82ade3fcc1403d559cb741fae4a1505712cade1cee"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/verify_double.py": {
+      "bytes": 4724,
+      "sha256": "a0e6f6eba3a9be7bb4dcab687bb0090ac555fe435d994a9b32acd26e49a65eee"
+    },
+    "ordinary-5x5x5/both_inner/domains.py": {
+      "bytes": 3190,
+      "sha256": "a7722e4a05fda20ec6cdd820561f69a84824a700e08b15b25be7ab969dd09a63"
+    },
+    "ordinary-5x5x5/both_inner/strategy.py": {
+      "bytes": 3611,
+      "sha256": "e671b2046f1fa26f9f8a0e0541c971f0df0d535d33807b6daaae955982c69b05"
+    }
+  },
+  "inverse_and_exact_source_inclusion_checked": true,
+  "review_passed": true,
+  "reviewed_boundaries": [
+    "all old selectors remain hints until full actual local and matching acceptance",
+    "actual O7 and transported certificate bind exact post-response board",
+    "pure continuation preserves virtual O wins and only returns DRAW on full board",
+    "default completion and receipt pin fail closed; loaded-code pin census in cold gate",
+    "cold gate exhausts all 6441 roots and tests both full-board continuations"
+  ],
+  "source_completeness_claimed": false,
+  "source_replayed": false
+}

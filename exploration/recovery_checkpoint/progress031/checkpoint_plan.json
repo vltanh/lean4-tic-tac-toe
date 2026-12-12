@@ -1,0 +1,159 @@
+{
+  "base_sha": "04b07952dc8ef51ef01e58d2835fb361854975b4",
+  "base_tree_sha": "9905d0636e8ffca90239890ff38a547ed2b83cff",
+  "branch_name": "research/five-cube-recovery-checkpoint",
+  "changed_file_count": 29,
+  "empty_board_solved": false,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/geometry.json": {
+      "bytes": 3548,
+      "git_blob": "8dc39a92cb1df1422775ca919ab1aa0f9c2e5d51",
+      "sha256": "981b8a8a4790e37617ab49960ecbaca480b758d150e0534fc497e93564a8c3b9"
+    },
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/geometry.py": {
+      "bytes": 4367,
+      "git_blob": "9c9710edc1d1477dc7ac8ad678e74f377252bc7b",
+      "sha256": "e4da3bef9ad594f03ff86b2f77812b5e90756b9c0dcc35b5dfe8f7cb6f25e9cb"
+    },
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/parameterized.json": {
+      "bytes": 404376,
+      "git_blob": "ea52bf05072ac056f0e992854de2ebedc870ca81",
+      "sha256": "5ad1625052c16b9d4b27065f7e39385928ccc64efb0caab0db41ae839114dc16"
+    },
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/parameterized.py": {
+      "bytes": 6814,
+      "git_blob": "564e9270fb86809e414d6e72a2681cb68cc5f480",
+      "sha256": "acec0e3846963be95c55c60e8f1c2f64561a1e01c60c94b424ff9fdf5aa2419d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/next_inventory001/recovery_helper_readonly.json": {
+      "bytes": 2176,
+      "git_blob": "2f72e2440c0ca70391df6e4eadcc9318533d1524",
+      "sha256": "405b04be9c98eaf53520ef6f6dc033d4968bc7f8561e9c1d37755c7db740eaa6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/README.md": {
+      "bytes": 1946,
+      "git_blob": "b092013f2c234fee937598051ab47546fcda4531",
+      "sha256": "fcee6653fb6ef5b2e9f9dfd4dec5320c3f3c4729e849671c0b63f1f09dc539ff"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/__init__.py": {
+      "bytes": 78,
+      "git_blob": "8cef409a8c73f9f08b4ff124bd2313f6bc1e3ee7",
+      "sha256": "de757a34866a4c39d1dc8eebc78d298545fc4a1ba30663de7f92d87538819bf0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/domains.py": {
+      "bytes": 11130,
+      "git_blob": "bc2afb19421c0e14eebc9a8469352656b5c6373d",
+      "sha256": "052ab443b5542f5a4a40f8f0ac03524c1efb603bcdad1a0c9cf23ffea4471e5f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/geometry.json": {
+      "bytes": 11575,
+      "git_blob": "913aeef0262184acabdf62346975a4dcdf271596",
+      "sha256": "c22b5c764769073f785a7d37528cec21fd7200390fb7a2be463d79480e98024e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/source.py": {
+      "bytes": 6472,
+      "git_blob": "c662a3529f2fa4ae299e895a56ec8369bfed9458",
+      "sha256": "86810c682bcc1f2c6199c23542641f17621ad40859ec822fefa7e5b68a6edfd0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/inventory_closure001/verify.py": {
+      "bytes": 5678,
+      "git_blob": "92e8ffe574732ba33f9dc415f47c37c8a8476973",
+      "sha256": "b5035fd22fe5d08543a183dfcb326b313702be05d55737eb54b091f9c396423e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/reviews/early124_runtime_geometry.json": {
+      "bytes": 1158,
+      "git_blob": "630b11c15198a7f1e52dd76bf9401f0fe31a954b",
+      "sha256": "1ea4a41e2ee61ce7d9eab8c4ba428cbe25f39182e91e7990e76a21e326e57411"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/reviews/early124_runtime_geometry.py": {
+      "bytes": 9218,
+      "git_blob": "930589ea724571bad63dadaee5c1716c46cf7387",
+      "sha256": "9529a2f2f993d5c5cd6bdbaee5507894528308203889e00943289468d4c77e74"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/reviews/early124_runtime_readonly.json": {
+      "bytes": 4492,
+      "git_blob": "b2b737bac680280c3cd87315e304af745383405b",
+      "sha256": "d3cf5da058c385d65b317337d77c83a7edc964490e961f214d825f5ee11c2a10"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/reviews/second123_canonical_ci_readonly.json": {
+      "bytes": 1829,
+      "git_blob": "85c94cb2f49b3ec67f0f753d78c4f890cf05befa",
+      "sha256": "dc397227ab6f396c6b365c2f55070627f244e6751c1879f1020505319a97b845"
+    },
+    "exploration/recovery_checkpoint/progress030/checkpoint_plan.json": {
+      "bytes": 37667,
+      "git_blob": "03ea99dd23f8d84c1abef163c77385846ddab89b",
+      "sha256": "4e847d0885adb3cf4320f90cdf90a9aac97286c723ab598ee6d0112e793b963f"
+    },
+    "exploration/recovery_checkpoint/progress030/checkpoint_result.json": {
+      "bytes": 716,
+      "git_blob": "abd3c715f39b1d138de05f54ae9dad38a764e76c",
+      "sha256": "24b7212d5b641ed6f8799999acae57339e6f63d0efdb86246ff9174ecb627ad9"
+    },
+    "exploration/recovery_checkpoint/progress030/checkpoint_uploaded.json": {
+      "bytes": 19369,
+      "git_blob": "5ef8254f24a10f886a97ee5ab9a4856960f7add9",
+      "sha256": "a8b62263dd76eeef6169f0cc50687ac354707b3004ad5681ac470becc3612892"
+    },
+    "exploration/recovery_checkpoint/progress031/prepare_checkpoint.py": {
+      "bytes": 3167,
+      "git_blob": "24ae73815a86f8cbc3edbaa82e8dacb212aaa3ec",
+      "sha256": "5a79f336b900ed75a0476c2c0bdb3b07f86893800c12648059400a7848b931a8"
+    },
+    "exploration/recovery_checkpoint/progress031/render_docs.py": {
+      "bytes": 12344,
+      "git_blob": "483606dfd3ea6243f3b82ec2f65c63495b4c66e7",
+      "sha256": "3cbeade7c7a932b577d39c2cfd90cb7a01eda5514431d46fd3bee469b15eb4a7"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/README.md": {
+      "bytes": 4768,
+      "git_blob": "ab155f8043e3d6262c54d6525b22d0744e02665f",
+      "sha256": "ba55f99322ddd22867a0ee22c1d04cbcd645afe25122378d467f4ec40db66660"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/ci.py": {
+      "bytes": 2493,
+      "git_blob": "11cd1c46850f1c2b21a5577f041b096fcf0a0b8a",
+      "sha256": "848ed4d3cab5f774fc7438d72cb1ce3b63cf5f1b7e483aa17be0217786b9d45e"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gate_manifest.json": {
+      "bytes": 11109,
+      "git_blob": "8fda12deaeb50ee36c4fd38aa1b87bef982288ec",
+      "sha256": "17a8fb5ae72aabf3032e20d3689397da8af1340a624df2f115df547236528f64"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gate_plan.json": {
+      "bytes": 17688,
+      "git_blob": "4d4682474084ca35a74859acb800ef80689d6f98",
+      "sha256": "d8e8d085646880e33272184220432c4caa659f8fa5dc934f02caaa1db0deebe5"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/gates.py": {
+      "bytes": 4979,
+      "git_blob": "2f388cdcfc350444fabe387b4b6db35281913f1d",
+      "sha256": "5140a7b82e846a928d74a27e23d98e2a1d16c30106ef75cd9db454de55aa88da"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/helper_release001.json": {
+      "bytes": 2920,
+      "git_blob": "4fbe1799b437178c8f3a44dd6bf5be198291e9f4",
+      "sha256": "1dacfc81c92be87aaee94a5583ed4a2ef2028aa93bdbc99709f82b15ef0d9d2b"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/make_public_release.py": {
+      "bytes": 5648,
+      "git_blob": "f5a291b974b5a3cd538f0d130b5c90b439246ca1",
+      "sha256": "39c0e3be47b89fcc48b406f91cead2b607f051b5cc6ac03cca98ca9e040966cc"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/preflight001.json": {
+      "bytes": 1862,
+      "git_blob": "6a711394edabf30023cc365093fed028b59ad894",
+      "sha256": "0248e43445ca1a748936acc73e40821a57609d73a4f089fdb422437f256eb18e"
+    },
+    "exploration/recovery_checkpoint/second123_canonical/recover_canonical.py": {
+      "bytes": 33057,
+      "git_blob": "767c2b048a3b8015a70dfe6f9b37f68f674474c5",
+      "sha256": "510cf0944dd3109e4f85edb22b1123e4656bc065eed5c6b8b0f6c33aa0d83b99"
+    }
+  },
+  "inventory_closure_complete": false,
+  "repository_full_name": "vltanh/lean4-tic-tac-toe",
+  "scope": "Reviewed canonical tooling, conditional inventory/frontier geometry and unexecuted publication documentation renderer.",
+  "total_bytes": 632644,
+  "whole_second123_complete": false
+}

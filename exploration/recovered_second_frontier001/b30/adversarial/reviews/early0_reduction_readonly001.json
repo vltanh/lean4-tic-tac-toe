@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "X4_X5_X6_histories": 1601145,
+    "X4_X5_histories": 13923,
+    "X4_entries": 119,
+    "actual_O6_win_histories": 1520760,
+    "both33_120_H6_bindings": 115,
+    "both91_120_H6_bindings": 230,
+    "early33_H6_bindings": 13340,
+    "early91_H6_bindings": 26682,
+    "forced60_H6_bindings": 230,
+    "forced90_H6_bindings": 230,
+    "main120_H6_bindings": 39558
+  },
+  "findings": [
+    "Actual O4/O5 are legal and block every current X four.",
+    "Every immediate O6 counter win occurs after a four-free X5, so X cannot win first.",
+    "All surviving actual H6 sets exactly exhaust the seven declared domains.",
+    "The sole main120 X-win board is excluded by all three forced O5 predecessors.",
+    "All source contracts remain explicitly missing premises; bounded search misses are not losses."
+  ],
+  "format": "B30-EARLY0-REDUCTION-READONLY-AUDIT-V1",
+  "independent_lines": 109,
+  "passed": true,
+  "peer_files_modified": false,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/early0_reduction_check001.py": {
+      "bytes": 5223,
+      "sha256": "295866c416de12ae26dc875d26cd7300aa4d4674b59aedf129be54452bf8c8c0"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/reduction.json": {
+      "bytes": 3226,
+      "sha256": "35ed2ddaaeb8451be7dd6d3316bb32ba7a715afda3cc4018a0a8a8e92553d4ee"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/reduction.py": {
+      "bytes": 7079,
+      "sha256": "7b44f7f3dc3a862b1826fde768e24bfc0fc3180682cd6e2af5679ae391b616b7"
+    }
+  },
+  "required_H6_states": 20469,
+  "source_binding_sha256": "027ff6393cddb8944cb69ed6c6028f8d9b2baf53007da37df8bce25e53db48ad",
+  "source_or_strategy_complete": false
+}

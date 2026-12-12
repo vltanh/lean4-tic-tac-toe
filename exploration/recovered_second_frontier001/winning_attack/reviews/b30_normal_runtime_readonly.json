@@ -1,0 +1,50 @@
+{
+  "complete_opening_claim": false,
+  "controller_replayed": false,
+  "findings": [],
+  "format": "B30-NORMAL-CONTROLLER-RUNTIME-READONLY-V1",
+  "independent_geometry": {
+    "first_block_retimed_orders": 3584,
+    "first_block_roots": 32,
+    "lines": 109,
+    "occupied_block_retimed_orders": 10560,
+    "occupied_block_roots_ordered": 96,
+    "source4_universal_transport": true
+  },
+  "inputs": {
+    "exploration/recovered_second_frontier001/adversarial/large_sources.py": {
+      "bytes": 8225,
+      "sha256": "7c04d9de2e7bb3380d5ae52a7edb53dc9b4a5e8f953d6dd9d89ad68f6c54cc4c"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/controller_proof/controller.py": {
+      "bytes": 9066,
+      "sha256": "87ce54604c8a9a8227a8902ffdd02d532c372864a007d4d3dd95bf68890f529a"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/controller_proof/domains.py": {
+      "bytes": 3326,
+      "sha256": "729ee9a49cf488eb27f4c38d11ed80eebc947bf11d1308f42d2cbed5f72e2dac"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/double.py": {
+      "bytes": 3490,
+      "sha256": "09d6664e001a2d3ffc86cc82ade3fcc1403d559cb741fae4a1505712cade1cee"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/normal/guards/source.py": {
+      "bytes": 5997,
+      "sha256": "380b86b0384f1c46c09e76c27346cf4703dfe24ae01ae3a52e59f0e9fb47efc4"
+    },
+    "ordinary-5x5x5/last4_controller/counter.py": {
+      "bytes": 7835,
+      "sha256": "bffa97480ca16c4eb1798ce14dd93b1e310c0119d69b77b07cbcc1e3e1ab1ed1"
+    }
+  },
+  "review_passed": true,
+  "reviewed_boundaries": [
+    "unique current four processed before counter setup",
+    "first h/91 and occupied h/mate retimings preserve exact actual O sets",
+    "both endpoint paths consume the cold-complete pure double provider",
+    "ghost4 uses checked universal motion and forced required-hole contract",
+    "generic Counter receives only pure remaining-zero policies and actual-only terminal conversion",
+    "constructor and transitive/own receipt pins fail closed"
+  ],
+  "source_replayed": false
+}
