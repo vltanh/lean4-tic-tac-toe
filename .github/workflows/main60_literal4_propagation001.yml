@@ -21,10 +21,10 @@ jobs:
       TASK_PACKAGE: exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001
       TASK_OUTPUT: exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
       TASK_DIAGNOSTICS: main60-literal4-diagnostics
-      TASK_AUTHORITY_SHA256: '1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa'
-      TASK_AUTHORITY_BLOB: '0ed62a7d6ac153475af5bf0474d13c5aef481210'
-      TASK_PROPOSAL_SHA256: '50afa62b0da2d94982350eebcdcbfe42e58e62fda7cc8a98cc8384c0c1e17df0'
-      TASK_PROPOSAL_BLOB: '4e60884765674e75bcc9d4245fac55ef34c91bd8'
+      TASK_AUTHORITY_SHA256: '64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93'
+      TASK_AUTHORITY_BLOB: 'a8df477b83dd0807ad65730ff889e7b877e8fe21'
+      TASK_PROPOSAL_SHA256: '96d3ef9229cf134c3fffbe3841f5afb7e72da350413e1dbf17de0715629bf173'
+      TASK_PROPOSAL_BLOB: '6a87f3a212ee70d58ccc6c55136cb04512159895'
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Checkout the exact reviewed delivery

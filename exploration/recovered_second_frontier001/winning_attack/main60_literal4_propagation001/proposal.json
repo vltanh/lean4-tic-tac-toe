@@ -43,9 +43,9 @@
       "sha256": "776d9420f77ca7b288bf6fdd7545dd3c14735d77f25516b15724827ea7b7cf35"
     },
     "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/replay.py": {
-      "git_blob": "54bdbf5a6851874680b563c738c04a2c1427e71a",
-      "bytes": 18553,
-      "sha256": "3cb9e31225ba4fa7e6fa2670c7736dfdd4988a68d8e1b421da4e11bddb69ad42"
+      "git_blob": "d462ce657f4f08721580388758e865b08c75b0ae",
+      "bytes": 18591,
+      "sha256": "7da8ae527f566de564076475956adf4c272712ae279d46d1b00fdcbcd14b332c"
     },
     "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/README.md": {
       "git_blob": "00d8e9a56894a2fb3a4b8655168a44fa3d231e74",
@@ -53,9 +53,9 @@
       "sha256": "ac9428ca128c1359704edda9e5a3e37e644d1355d3c27de5e82da116235dc8f5"
     },
     "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/authority.json": {
-      "git_blob": "0ed62a7d6ac153475af5bf0474d13c5aef481210",
+      "git_blob": "a8df477b83dd0807ad65730ff889e7b877e8fe21",
       "bytes": 102528,
-      "sha256": "1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa"
+      "sha256": "64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93"
     }
   },
   "static_inputs_including_authority": 197,

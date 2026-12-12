@@ -1,0 +1,57 @@
+{
+  "format": "MAIN60-LITERAL4-COMPONENTS-OUTER-ADDENDUM-V1",
+  "status": "PASS",
+  "prior_review": {
+    "git_blob": "0442f6ac7748a435b8d6ac41dd69edf6b910fd70",
+    "bytes": 4158,
+    "sha256": "380a694f5bf0cbebcd9e271ecc799d69de0ff2ceec41bcf5e5bf98e3e89bfeb3"
+  },
+  "reviewed": {
+    "replay": {
+      "git_blob": "d462ce657f4f08721580388758e865b08c75b0ae",
+      "bytes": 18591,
+      "sha256": "7da8ae527f566de564076475956adf4c272712ae279d46d1b00fdcbcd14b332c"
+    },
+    "authority": {
+      "git_blob": "a8df477b83dd0807ad65730ff889e7b877e8fe21",
+      "bytes": 102528,
+      "sha256": "64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93"
+    },
+    "proposal": {
+      "git_blob": "6a87f3a212ee70d58ccc6c55136cb04512159895",
+      "bytes": 2362,
+      "sha256": "96d3ef9229cf134c3fffbe3841f5afb7e72da350413e1dbf17de0715629bf173"
+    },
+    "workflow": {
+      "git_blob": "9bf97decae32510043fa55678afcc36f21e759fa",
+      "bytes": 8466,
+      "sha256": "3d57b4eb261e6d94787756850130f8ad14f95f0034a1b65bf511b553943a9f4d"
+    },
+    "delta": {
+      "git_blob": "9bffe233107ac2783fb33162d315d2bdb44b8d1f",
+      "bytes": 3852,
+      "sha256": "9d0a45f44e572edf8d0690d0ce4d7a1439f4599ead679f546ac9c361af34ff74"
+    }
+  },
+  "unchanged_driver": {
+    "git_blob": "e88c2f062456645eb638938798973a883429f560",
+    "bytes": 21670,
+    "sha256": "776d9420f77ca7b288bf6fdd7545dd3c14735d77f25516b15724827ea7b7cf35"
+  },
+  "exact_reproduction": {
+    "replay_replacements": 1,
+    "authority_pin_paths": 1,
+    "proposal_pin_paths": 2,
+    "workflow_pin_literals": 4,
+    "root_job_env_liveness_fix": "Exactly one earlier change to a literal relative TASK_DIAGNOSTICS path; no runner context remains in job env."
+  },
+  "findings": [
+    "The snapshot result alone normalizes remaining_by_flag keys to strings. The existing remaining JSON, native selector/classification/retained bytes, actual certificates, gain/count arithmetic and all equality assertions are unchanged.",
+    "The two complete result dictionaries now have the same key types during verification. The subsequent fresh-gate equality still compares every count and every output file; no failed measurement is adopted.",
+    "All196 static input pins remain identical except the new private replay file. Authority and proposal refresh only the listed dependent pins. The driver and the197-input authentication shape remain unchanged.",
+    "Workflow from root's corrected donor changes only four authority/proposal pin literals. Phase CLI,900-second child/600-second replay/240MiB/2850-second orchestration bounds,90-minute job, guarded fallback and unconditional artifacts remain unchanged.",
+    "The earlier job-env runner.temp liveness oversight is corrected by a literal relative diagnostics directory. This addendum explicitly supersedes that part of the first outer review."
+  ],
+  "scope": "Read-only exact delta and outer binding review; no native execution, failed-result adoption, propagation acceptance or source completion claim.",
+  "ref_writes": false
+}

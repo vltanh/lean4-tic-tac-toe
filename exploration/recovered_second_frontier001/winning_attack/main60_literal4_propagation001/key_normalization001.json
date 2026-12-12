@@ -1,0 +1,101 @@
+{
+  "format": "MAIN60-LITERAL4-FLAG-KEY-CORRECTION-V1",
+  "cause": "Live Python result used integer dictionary keys; saved JSON report uses strings. The actual116 verification passed prior full output-file equality and failed only the following remaining_by_flag object comparison.",
+  "source_run": 49040848179,
+  "source_job": 150846625772,
+  "source_head": "8f43fd0a0eeb9781c1748fa5d3252bc8f80ba2f1",
+  "old_run_accepted": false,
+  "replay": {
+    "donor": {
+      "git_blob": "54bdbf5a6851874680b563c738c04a2c1427e71a",
+      "bytes": 18553,
+      "sha256": "3cb9e31225ba4fa7e6fa2670c7736dfdd4988a68d8e1b421da4e11bddb69ad42"
+    },
+    "result": {
+      "git_blob": "d462ce657f4f08721580388758e865b08c75b0ae",
+      "bytes": 18591,
+      "sha256": "7da8ae527f566de564076475956adf4c272712ae279d46d1b00fdcbcd14b332c"
+    },
+    "replacement": {
+      "from": "\"remaining_by_flag\":dict(gaps),\"stream\":buffer,",
+      "to": "\"remaining_by_flag\":{str(flag):count for flag,count in gaps.items()},\"stream\":buffer,"
+    }
+  },
+  "authority": {
+    "donor": {
+      "git_blob": "0ed62a7d6ac153475af5bf0474d13c5aef481210",
+      "bytes": 102528,
+      "sha256": "1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa"
+    },
+    "result": {
+      "git_blob": "a8df477b83dd0807ad65730ff889e7b877e8fe21",
+      "bytes": 102528,
+      "sha256": "64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93"
+    },
+    "changed_path": [
+      "files",
+      "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/replay.py"
+    ]
+  },
+  "proposal": {
+    "donor": {
+      "git_blob": "4e60884765674e75bcc9d4245fac55ef34c91bd8",
+      "bytes": 2362,
+      "sha256": "50afa62b0da2d94982350eebcdcbfe42e58e62fda7cc8a98cc8384c0c1e17df0"
+    },
+    "result": {
+      "git_blob": "6a87f3a212ee70d58ccc6c55136cb04512159895",
+      "bytes": 2362,
+      "sha256": "96d3ef9229cf134c3fffbe3841f5afb7e72da350413e1dbf17de0715629bf173"
+    },
+    "changed_paths": [
+      [
+        "files",
+        "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/replay.py"
+      ],
+      [
+        "files",
+        "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/authority.json"
+      ]
+    ]
+  },
+  "workflow": {
+    "donor": {
+      "git_blob": "38757bcbe7a93716a0845e248fcc75cc7dd5e72c",
+      "bytes": 8466,
+      "sha256": "5a03c7f1b7959f208b63067eeb7330d38e35869c5671b10702ebf392cd6a27df"
+    },
+    "result": {
+      "git_blob": "9bf97decae32510043fa55678afcc36f21e759fa",
+      "bytes": 8466,
+      "sha256": "3d57b4eb261e6d94787756850130f8ad14f95f0034a1b65bf511b553943a9f4d"
+    },
+    "replacements": [
+      {
+        "from": "1c3b75c2b78d796ac712eae5ba6d427432a2190abb7c320c60d9b718d32f8dfa",
+        "to": "64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93"
+      },
+      {
+        "from": "0ed62a7d6ac153475af5bf0474d13c5aef481210",
+        "to": "a8df477b83dd0807ad65730ff889e7b877e8fe21"
+      },
+      {
+        "from": "50afa62b0da2d94982350eebcdcbfe42e58e62fda7cc8a98cc8384c0c1e17df0",
+        "to": "96d3ef9229cf134c3fffbe3841f5afb7e72da350413e1dbf17de0715629bf173"
+      },
+      {
+        "from": "4e60884765674e75bcc9d4245fac55ef34c91bd8",
+        "to": "6a87f3a212ee70d58ccc6c55136cb04512159895"
+      }
+    ]
+  },
+  "unchanged_driver": {
+    "git_blob": "e88c2f062456645eb638938798973a883429f560",
+    "bytes": 21670,
+    "sha256": "776d9420f77ca7b288bf6fdd7545dd3c14735d77f25516b15724827ea7b7cf35"
+  },
+  "unchanged_mathematical_domain": true,
+  "unchanged_actual_admission_and_native_arrays": true,
+  "scope": "Key normalization in the in-memory snapshot result only. Generated remaining JSON bytes are unchanged; no saved measurement is adopted by a future fresh gate.",
+  "native_execution_performed": false
+}

@@ -141,7 +141,7 @@ def snapshot(folder,cover,retained,old_indices,gain,r,stream,api):
         "source_or_opening_completion_claim":False}))
     return {"covered":covered,"new_candidate_positions":gain,
         "retained_originals":len(retained),"remaining_required":len(remaining),
-        "remaining_by_flag":dict(gaps),"stream":buffer,
+        "remaining_by_flag":{str(flag):count for flag,count in gaps.items()},"stream":buffer,
         "files":{name:api.meta(folder/name) for name in
             ("selector.bin","classification.bin","retained.json","remaining.json")}}
 

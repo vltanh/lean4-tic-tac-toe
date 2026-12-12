@@ -1,0 +1,46 @@
+{
+  "format": "MAIN60-LITERAL4-KEY-NORMALIZATION-CORE-ADDENDUM-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "prior_core_audit": {
+    "git_blob": "dab5838b54136f121a1e89090ce088adbe149532",
+    "bytes": 6099,
+    "sha256": "72ae484322bc45a1914bf7f597887a1a307b5e40193d673bcdef5ab6360d3424"
+  },
+  "inputs": {
+    "replay": {
+      "git_blob": "d462ce657f4f08721580388758e865b08c75b0ae",
+      "bytes": 18591,
+      "sha256": "7da8ae527f566de564076475956adf4c272712ae279d46d1b00fdcbcd14b332c"
+    },
+    "authority": {
+      "git_blob": "a8df477b83dd0807ad65730ff889e7b877e8fe21",
+      "bytes": 102528,
+      "sha256": "64f02a904b8d659bfe3da804d8b47b3c1db68b67a3cbc506375ad9e0fd537f93"
+    },
+    "delta": {
+      "git_blob": "9bffe233107ac2783fb33162d315d2bdb44b8d1f",
+      "bytes": 3852,
+      "sha256": "9d0a45f44e572edf8d0690d0ce4d7a1439f4599ead679f546ac9c361af34ff74"
+    }
+  },
+  "mechanically_checked": {
+    "one_exact_replacement": true,
+    "authority_only_changed_replay_pin": true,
+    "old_failed_source_not_accepted": true,
+    "actual_admission_native_arrays_and_driver_unchanged": true
+  },
+  "findings": [
+    "The complete replay module is reproduced by the single declared dict(gaps) to string-key comprehension replacement in the snapshot return object.",
+    "The authority differs only at the replay.py file pin. The driver, admission, certificate checks, native probe/commit, journals, complete arrays and all phase bounds are unchanged.",
+    "The source of gaps is the unchanged selector-stream classification counter with integer flags; explicit string conversion matches JSON decoding and is injective on those flags. The saved remaining.json bytes were already encoded with string JSON keys, so this changes only the in-memory result used in the final equality comparison.",
+    "The failed historical run remains unaccepted. A new run must repeat baseline reconstruction, all four actual checks/native witness checks, and independent fresh-process equality; this correction does not adopt the observed gain or any old receipt."
+  ],
+  "execution": {
+    "pure_V8_mechanical_comparison": true,
+    "Python_or_native": false,
+    "source_or_certificate_replay": false
+  },
+  "scope": "Narrow core/authority addendum only; refreshed workflow/proposal launch pins remain a separate outer binding.",
+  "remaining_blockers": []
+}
