@@ -1,0 +1,9 @@
+{
+  "base_sha": "b3cc05aa04e384885266dacb7aad77c8d9f17256",
+  "head_sha": "1aa503c1cda90ee8a3bc55c2dafe44e87a72d172",
+  "tree_sha": "0830cbf9056b1f5faa5b3699fae4a7585b21cc28",
+  "branch_name": "research/five-cube-recovery-checkpoint",
+  "repository_full_name": "vltanh/lean4-tic-tac-toe",
+  "changed_file_count": 125,
+  "empty_board_solved": false
+}

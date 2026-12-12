@@ -1,0 +1,68 @@
+{
+  "findings": {
+    "M52_includes_xy_exchange_and_is_involution": true,
+    "actual_only_OWIN_and_exact_fullboard_DRAW": true,
+    "all_source_default_receipts_required": true,
+    "full_gate_replays_all_ordered_entries": true,
+    "initial_actual_O3_and_O4_legal": true,
+    "nested_geometry_proof_input_relocation_issue_resolved": true,
+    "no_blocker_found": true,
+    "opaque_inner_payload_and_transport_preserved": true,
+    "phase_full_pin_equality_and_loaded_code_bound": true,
+    "ten_fresh_fixture_processes_require_all_providers_both_transports_and_DRAW": true
+  },
+  "format": "B30-OUTER-READONLY-REVIEW-V1",
+  "geometry": {
+    "all_109_lines_preserved": true,
+    "distinct_nonzero_fourths": {
+      "collision": 1,
+      "normal": 7021,
+      "normal_transported": 118
+    },
+    "early0_fourth_bindings": 119,
+    "fourth_bindings": 14399,
+    "nonzero_third_fourth_bindings": {
+      "collision": 2,
+      "normal": 14042,
+      "normal_transported": 236
+    },
+    "thirds": 121
+  },
+  "not_performed": [
+    "child source replay",
+    "whole opening gate",
+    "new complete second-position claim"
+  ],
+  "passed": true,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/uniform_router_readonly001.json": {
+      "bytes": 2939,
+      "sha256": "f110958295e68c529b68f66cd7b6d0fcc45554af63f96f499dcccc153d52a5eb"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/__init__.py": {
+      "bytes": 80,
+      "sha256": "58cac77261b2bd3246d572e67a1544613f74e52b8f25619c9a106736a3d9fbdc"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/conditional_geometry.json": {
+      "bytes": 1291,
+      "sha256": "5524fb510251abf08c9f646d5c01d5ce8e113006fb080294e8b4fa6c68b1c7eb"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/domains.py": {
+      "bytes": 2798,
+      "sha256": "64066a5b6742a1f19f7e0868a0e6651af3fc1c1fb040d86e848c5b55370746d8"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/geometry_check.cpp": {
+      "bytes": 3373,
+      "sha256": "184b943b2984c7c74d17cecdecb8ff0c3c43fa95cdd20fd0dc2d5e53b546ec9c"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/strategy.py": {
+      "bytes": 9363,
+      "sha256": "362642d4acd978ce4ff4f3f3efdd4a3112fb824f5bbf9b4ab423f8163234dde6"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/verify.py": {
+      "bytes": 9731,
+      "sha256": "583d0012f7e729de3af8eb93557446fc1300eeb12adcc55bf54b20ad97e2729a"
+    }
+  },
+  "scope": "Runtime, complete child contracts, independent exact nonzero-third census, and full verifier boundary; no source replay or complete opening claim."
+}

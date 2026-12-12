@@ -1,0 +1,82 @@
+{
+  "findings": {
+    "actual_only_OWIN_and_exact_fullboard_DRAW": true,
+    "all_13_pure_and_ordinary_union_complete_receipts_required": true,
+    "complete_source_premises_cover_deeper_finite_children": true,
+    "every_finite_first_response_replayed_except_ordinary_nonforced_already_completed_premise": true,
+    "finite_depth_strictly_decreases_on_delegated_response": true,
+    "full_gate_binds_every_actual_H6_and_H7_root": true,
+    "lazy_one_provider_lifetime": true,
+    "literal_setup_and_unique_forced_choices_preserve_actual_sets": true,
+    "loaded_code_pin_validation_and_nested_runtime_restoration": true,
+    "no_blocker_found": true,
+    "ordinary_union_dispatch_is_not_coerced_to_pure": true,
+    "pure_book_dispatch_children_preserved_opaquely": true,
+    "synthetic_finalboard_DRAW_fixture_explicitly_separate_from_real_opening_plays": true
+  },
+  "format": "B30-EARLY0-CONTROLLER-READONLY-REVIEW-V1",
+  "geometry": {
+    "H6_entries": 20469,
+    "H7_source_roots": 773598,
+    "X4": 119,
+    "X4_X5": 13923,
+    "X4_X5_X6": 1601145,
+    "actual_O6_win_histories": 1520760,
+    "current_four_roots": 154,
+    "ordered_H7_arrivals": 2312997,
+    "source_frames": 14
+  },
+  "not_performed": [
+    "source minimax replay",
+    "full controller gate",
+    "new complete third-position claim"
+  ],
+  "passed": true,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/early0_preemptive_readonly001.json": {
+      "bytes": 5420,
+      "sha256": "195a35629b2c3020eb616b851bcd63c21c76a3238c125b70e63230d543a77a87"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/early0_reduction_readonly001.json": {
+      "bytes": 1744,
+      "sha256": "fcfeb5a9d4993092ec43abd5c49ee89f64bf3cafa9c12ebcc0bf89590948370e"
+    },
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/early0_source_proof_readonly001.json": {
+      "bytes": 3872,
+      "sha256": "30014cec0b96d81f5a3da15d3b7d90d2da335b514089750531686854f03bc5ad"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/__init__.py": {
+      "bytes": 77,
+      "sha256": "8f1a64e41ba6e4c64d7dc02f11c6f34f7edc39f796a919df4aeff44aefaedff6"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/domains.py": {
+      "bytes": 6804,
+      "sha256": "f2d2b28ad98018a2cdbb1189df1c14f31346a1b9a5c7178dfd19d95d4c1389ec"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/geometry_check.cpp": {
+      "bytes": 12574,
+      "sha256": "5c5383cc5dea274ad0ffbd9ef09e7b4fbbab7f2f236f6eadb34087347c1c5238"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/geometry_draft001.json": {
+      "bytes": 6047,
+      "sha256": "5bb75bb0bea2e002eaa96b38cc6ceba93e1fe81d0fc76dbd26b0fc8d3a1ca702"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/source.py": {
+      "bytes": 10125,
+      "sha256": "286df81c951b863fadb29e19f4aeff621f4016b580e778483b00e9eeeec98b72"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/controller_proof/verify.py": {
+      "bytes": 23163,
+      "sha256": "5b8a6bfc1998ccdadd3bcdb2586ec65d3be4b6edf8efe521220353c31fe4c3fc"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/ordinary_union/source.py": {
+      "bytes": 8454,
+      "sha256": "3d7775e878338db4c02049b20217c278badb0a9de3bf02a14016cceb9f565d97"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/ordinary_union/verified.json": {
+      "bytes": 13579,
+      "sha256": "ee4ed9dddeb47a0e9096db5ca1946a315add62532240bfe43a078cd784a33763"
+    }
+  },
+  "scope": "Literal actual prefix, exact source interfaces, opaque finite/ordinary payloads, independent finite census and cold composition-gate boundary."
+}
