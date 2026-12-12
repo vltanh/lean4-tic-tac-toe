@@ -1,0 +1,39 @@
+{
+  "format": "QUIET33-OFFLINE-SEED-RECONSTRUCTION-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "seed_inventory": "fe6d6d3c20f9155fae8de7f1a422534ea3a9813b",
+  "checks": {
+    "main": {
+      "examined_originals": 28521,
+      "proposal_rows": 20932,
+      "planar_masks": 4530,
+      "row_origins": {
+        "same_O6": 13844,
+        "changed_O6": 7088
+      },
+      "supports_sha256": "5d70c51386add89bd5acb5f167038c5d3e7a12165909e8cb10f57b51d30da46f",
+      "masks_sha256": "1b3d734ad13bf59ce1b6e01bd3cda395a282535ae63026a30114719ff73f7a07",
+      "candidate_only": true,
+      "actual_certificate_checks": false
+    },
+    "midpoint": {
+      "examined_originals": 28521,
+      "proposal_rows": 9556,
+      "planar_masks": 4994,
+      "row_origins": {
+        "same_O6": 2468,
+        "changed_O6": 7088
+      },
+      "supports_sha256": "062d53d940c5e49b3a7e02c96a7b137fa16abafcf10e3f8fe198971b97c87c46",
+      "masks_sha256": "6381e293577b1c17490742fb3d1de7acd2edef322b5a92aa5541a1283c1e5840",
+      "candidate_only": true,
+      "actual_certificate_checks": false
+    }
+  },
+  "native_execution": false,
+  "python_execution": false,
+  "source_replay": false,
+  "description": "Independent JavaScript reconstruction of proposal cropping, exact O6 selection, row deduplication and mask collection from the seven authenticated durable seed payloads. These counts do not establish actual-board certificate validity or candidate coverage."
+}

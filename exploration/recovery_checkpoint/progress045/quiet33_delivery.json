@@ -1,0 +1,155 @@
+{
+  "format": "QUIET33-CANDIDATE-OFFLINE-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "file_count": 12,
+  "total_bytes": 226611,
+  "immutable_candidate_checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "basis_reachable_checkpoint": "8b4ec7195ce56bd0d7ed759b45047d48baf7b82e",
+  "proposal_git_blob": "740a0757da5d930103c33cf5b2032bfa83c26609",
+  "workflow_git_blob": "ff56bb5fca7d91cb4d2adfb9eb7d622b4cbf06e9",
+  "install_mode": "new-or-identical; root controls repository refs",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/candidate_code.json": {
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4",
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/seed_inventory.json": {
+      "bytes": 2984,
+      "sha256": "b2996d96ded8fb14703d3b5fb51b474644c7df3eeceee89261c7b270fa9e4df9",
+      "git_blob": "fe6d6d3c20f9155fae8de7f1a422534ea3a9813b",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/prepare.py": {
+      "bytes": 10774,
+      "sha256": "b3523baec9deb0f6435c21d0d3cdfb0950006c406d0a7c70d330c9e887bb8c46",
+      "git_blob": "9d01c970b345bb1fbd29e0cefa6b60cf0eaff13d",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/preflight.py": {
+      "bytes": 5907,
+      "sha256": "075fffa19e83ab6ecbefffdf0307ef2d3912fe00875a3238983b79a3e9818448",
+      "git_blob": "4c47024159e4fcbefaf7f94ba35a8652694fb815",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/driver.py": {
+      "bytes": 25302,
+      "sha256": "0cd879a85de4083dc692843d8b0c1ee07eb4af25fa573835cb4f558cab338e16",
+      "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/jobs.json": {
+      "bytes": 1222,
+      "sha256": "63003e9454abb8ddf4e2b81ef236b4fc33063fc845dea6916695a016346cff31",
+      "git_blob": "96fecb40bc86569be6f27efff1673240f077aa5c",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/README.md": {
+      "bytes": 5728,
+      "sha256": "e831bf977ec74de66ba875d0fd1cc03fae8dca48e4fc8e2e65a3926001b6a968",
+      "git_blob": "60f88493bf6862673b635377cb97c10b8f8f3468",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/proposal_manifest.json": {
+      "git_blob": "740a0757da5d930103c33cf5b2032bfa83c26609",
+      "bytes": 2732,
+      "sha256": "8d24e861e9a7e82d701de2be5d6585666cb0cdecaebe3701a0fd5adca99d7dd3",
+      "encoding": "utf-8"
+    },
+    ".github/workflows/quiet33_candidate_recovery.yml": {
+      "git_blob": "ff56bb5fca7d91cb4d2adfb9eb7d622b4cbf06e9",
+      "bytes": 8385,
+      "sha256": "080f39f166ac9d4baae0d9bdd566b3f1d4b0fe41458fa0be0dd3369a3b592096",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/reviews/core_readonly.json": {
+      "git_blob": "a5429aa29c7c129736fd9abf07eee1cd36216a44",
+      "bytes": 5805,
+      "sha256": "5e57e70b6775647cbef3d58689a55c0b8dc68ecdb9d4813b3b3f2bc33de42b1e",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/reviews/launch_readonly.json": {
+      "git_blob": "70ae1a605e22c3bc3a82d4a865db4fb275b49adb",
+      "bytes": 5543,
+      "sha256": "1d33cf4a94174a68f5c5b8272a4bef5dbd0c9e724d45c0535cf4b1456b3ff86d",
+      "encoding": "utf-8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/reviews/offline_seed_reconstruction.json": {
+      "git_blob": "01cdc1e1652f4e7c718fb7907feca3243757bdbc",
+      "bytes": 1522,
+      "sha256": "3371b3969c405c43b1088253a934e4a94c06c1e89eb75ac7f1f5737017b34107",
+      "encoding": "utf-8"
+    }
+  },
+  "install_instructions": [
+    "Fetch each exact Git blob and verify its byte count and SHA256; write only the listed repository-relative paths.",
+    "Keep candidate checkpoint041 and reachable042 proof-code basis available; the workflow uses fetch-depth0 and archives041 into a fresh external work directory.",
+    "Install the final proposal/workflow together. This final delivery supersedes proposal90e74768 and workflow81d6535d; no old driver revision is authorized by this manifest.",
+    "Push/launch only through the parent's reviewed repository workflow. No ref, publication or native execution was performed by this delivery."
+  ],
+  "validation": {
+    "all_delivered_blobs_read_back": true,
+    "static_core_review": "PASS",
+    "static_launch_review": "PASS",
+    "independent_seed_reconstruction": {
+      "main": {
+        "examined_originals": 28521,
+        "proposal_rows": 20932,
+        "planar_masks": 4530,
+        "row_origins": {
+          "same_O6": 13844,
+          "changed_O6": 7088
+        },
+        "supports_sha256": "5d70c51386add89bd5acb5f167038c5d3e7a12165909e8cb10f57b51d30da46f",
+        "masks_sha256": "1b3d734ad13bf59ce1b6e01bd3cda395a282535ae63026a30114719ff73f7a07",
+        "candidate_only": true,
+        "actual_certificate_checks": false
+      },
+      "midpoint": {
+        "examined_originals": 28521,
+        "proposal_rows": 9556,
+        "planar_masks": 4994,
+        "row_origins": {
+          "same_O6": 2468,
+          "changed_O6": 7088
+        },
+        "supports_sha256": "062d53d940c5e49b3a7e02c96a7b137fa16abafcf10e3f8fe198971b97c87c46",
+        "masks_sha256": "6381e293577b1c17490742fb3d1de7acd2edef322b5a92aa5541a1283c1e5840",
+        "candidate_only": true,
+        "actual_certificate_checks": false
+      }
+    },
+    "python_execution": false,
+    "native_execution": false,
+    "source_replay": false
+  },
+  "run": {
+    "jobs": [
+      "main_0",
+      "main_1",
+      "midpoint_0",
+      "midpoint_1"
+    ],
+    "max_rounds_each": 8,
+    "driver_budget_seconds": 5400,
+    "workflow_timeout_minutes": 110,
+    "search_seconds_per_round": 170,
+    "reconstruction_seconds_per_round": 600,
+    "driver_command": "python3 -B -u exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/driver.py --repository RESEARCH_CHECKOUT --proposal-blob 740a0757da5d930103c33cf5b2032bfa83c26609 --work NEW_EXTERNAL_WORK --artifact NEW_EXTERNAL_ARTIFACT --job main_0 --budget-seconds 5400"
+  },
+  "recovery": {
+    "validated_tags": [
+      "QUIET33_RECOVERY_BUNDLE",
+      "QUIET33_RECOVERY_CHUNK"
+    ],
+    "raw_unvalidated_tags": [
+      "QUIET33_RAW_BACKUP",
+      "QUIET33_RAW_BACKUP_CHUNK"
+    ],
+    "complete_journal_prefixes_only": true,
+    "selectors_are_never_restart_or_proof_inputs": true,
+    "lost_local_main_midpoint_coverage_recovered": false
+  }
+}

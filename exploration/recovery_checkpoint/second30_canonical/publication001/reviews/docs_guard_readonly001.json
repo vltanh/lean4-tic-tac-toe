@@ -1,0 +1,137 @@
+{
+  "format": "SECOND30-94-PUBLICATION-SCOPE-CI-READONLY-V1",
+  "result": "PASS_CONDITIONAL_ON_39_FRESH_CANONICAL_GATES",
+  "new_source_replay": false,
+  "git_or_file_mutations": false,
+  "reviewed_inputs": {
+    "package_readme": {
+      "blob": "5365ee7f245f9e5ee4b59b99743f4125cd52cdfe",
+      "bytes": 6381,
+      "sha256": "2974fb2df54c0d959c4f3d5cb3990fc8475247ca08b82913f71e12beeb56de1e"
+    },
+    "overview_deltas": {
+      "blob": "87eac9dc70d1b169b3c2ee066a686ea21d2881e0",
+      "bytes": 10182,
+      "sha256": "703d09bea73bcc311045cd98b51cc4c56e56838db62d3b7dc734a7720bd73f75"
+    },
+    "draft_manifest": {
+      "blob": "47a4d9e09cbc8dcb994bbea63ce154db363e3814",
+      "bytes": 19916,
+      "sha256": "22a10e6d2d1a4c2f0cd4c567cc57ac1d5c970c1b16c5e57d8d20ba09f7d95f2f"
+    },
+    "guard": {
+      "blob": "d0e5e4d9b281dccd8321b53c4755af63bf1b9dee",
+      "bytes": 9473,
+      "sha256": "8013774f1c6b798015ab673a44a25aa3a17c24acb667f045c1fe51aa2220c75f"
+    },
+    "workflow": {
+      "blob": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "bytes": 2233,
+      "sha256": "81af0f3df3ad34087c48e5e7ec089bed36b902df8a5ce990099de7e0bf7bdb54"
+    },
+    "gate_manifest": {
+      "blob": "be5f4f57ff0b9fd78d8eb419f5f60037a0b3476a",
+      "bytes": 21559,
+      "sha256": "c582a86ff00952f5065ff7c5e2dc971e1854c605463f989dc1aadfb96c7c2c27"
+    },
+    "ci": {
+      "blob": "bf5ba024c2901c2c349383aba5071d6f0c9d1c3c",
+      "bytes": 2491,
+      "sha256": "c544a90757a008501522664fa792119023b6be3d294ff4df261d67bc1aacca34"
+    }
+  },
+  "independent_geometry": {
+    "motions": 192,
+    "transported_roots": 6,
+    "added_routes": [
+      {
+        "x3": [
+          1,
+          3,
+          34
+        ],
+        "actual_O3": 4,
+        "source_x3": [
+          1,
+          3,
+          30
+        ],
+        "motion": 14
+      },
+      {
+        "x3": [
+          1,
+          8,
+          29
+        ],
+        "actual_O3": 4,
+        "source_x3": [
+          1,
+          15,
+          30
+        ],
+        "motion": 20
+      },
+      {
+        "x3": [
+          1,
+          9,
+          28
+        ],
+        "actual_O3": 4,
+        "source_x3": [
+          1,
+          15,
+          30
+        ],
+        "motion": 16
+      },
+      {
+        "x3": [
+          1,
+          45,
+          108
+        ],
+        "actual_O3": 120,
+        "source_x3": [
+          1,
+          30,
+          99
+        ],
+        "motion": 168
+      },
+      {
+        "x3": [
+          1,
+          48,
+          105
+        ],
+        "actual_O3": 120,
+        "source_x3": [
+          1,
+          30,
+          99
+        ],
+        "motion": 172
+      }
+    ],
+    "fourth_bindings": 595,
+    "second_positions": 12,
+    "remaining_second_choices": 111,
+    "outer_fourth_bindings": 14399
+  },
+  "checks": [
+    "Exact 192-motion regeneration gives the five listed new thirds and actual O3 replies 4,4,4,120,120. Their 595 fourth interfaces do not add fixed-O3=91 entries; 425 thirds and 52,749 fourths remain unchanged.",
+    "Current 12 second choices and 659 thirds are separated from the historical 9/545 and 10/654 milestones. Whole-second contracts are explicitly separate from the fixed-O2 inventory; no unproved first-position, empty-board or concrete Lean claim is added.",
+    "Root routing counts agree: (7021+118+1)*2 +119 =14399 fourth histories. M52 and M12 preserve the stated occupied sets; opacity and actual-terminal wording match the completed research interfaces.",
+    "Workflow matrix is exactly the 39 unique file-mode gates. Group counts are 4 normal,5 early33,6 early91,6 collision,15 early0 and3 outer/inventory. Pinned actions, read-only permissions and deterministic full-receipt byte comparison remain.",
+    "CI supplies explicit report output to ordinary_union and preserves the early33 controller's default-output special case. Each matrix job relies only on already committed completed dependencies and reruns its own selected gate.",
+    "The publication validator is read-only and binds a required exact release SHA256 from the trusted successful Actions record before parsing and afterward. It requires every one of the 39 fresh complete reports and semantic comparisons, rehashes their current transitive closure, rejects research runtime paths, and checks all 7 proposed files avoid proof inputs and initializer changes.",
+    "The validator accepts only the reviewed prior-public or exact proposed overview bytes. These documents are conditional drafts until the successful release and all gate prerequisites are present."
+  ],
+  "findings": [],
+  "limits": [
+    "This static review neither runs the 39 gates nor authenticates a future caller-supplied release hash. Root must supply the hash from the successful trusted recovery job.",
+    "Existing large public source archives remain explicit premises; no archive replay is inferred from CI wrapper or documentation."
+  ]
+}

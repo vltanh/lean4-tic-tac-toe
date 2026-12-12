@@ -1,0 +1,82 @@
+{
+  "format": "QUIET33-OFFLINE-LAUNCH-READONLY-V1",
+  "result": "PASS",
+  "scope": "Static prepare/preflight/driver/workflow/pin/restart/export review. No Python/native execution, source replay, or source-complete claim.",
+  "inputs": {
+    "proposal": {
+      "git_blob": "740a0757da5d930103c33cf5b2032bfa83c26609",
+      "bytes": 2732,
+      "sha256": "8d24e861e9a7e82d701de2be5d6585666cb0cdecaebe3701a0fd5adca99d7dd3"
+    },
+    "workflow": {
+      "git_blob": "ff56bb5fca7d91cb4d2adfb9eb7d622b4cbf06e9",
+      "bytes": 8385,
+      "sha256": "080f39f166ac9d4baae0d9bdd566b3f1d4b0fe41458fa0be0dd3369a3b592096"
+    },
+    "files": {
+      "candidate_code.json": {
+        "bytes": 150707,
+        "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4",
+        "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de"
+      },
+      "seed_inventory.json": {
+        "bytes": 2984,
+        "sha256": "b2996d96ded8fb14703d3b5fb51b474644c7df3eeceee89261c7b270fa9e4df9",
+        "git_blob": "fe6d6d3c20f9155fae8de7f1a422534ea3a9813b"
+      },
+      "prepare.py": {
+        "bytes": 10774,
+        "sha256": "b3523baec9deb0f6435c21d0d3cdfb0950006c406d0a7c70d330c9e887bb8c46",
+        "git_blob": "9d01c970b345bb1fbd29e0cefa6b60cf0eaff13d"
+      },
+      "preflight.py": {
+        "bytes": 5907,
+        "sha256": "075fffa19e83ab6ecbefffdf0307ef2d3912fe00875a3238983b79a3e9818448",
+        "git_blob": "4c47024159e4fcbefaf7f94ba35a8652694fb815"
+      },
+      "driver.py": {
+        "bytes": 25302,
+        "sha256": "0cd879a85de4083dc692843d8b0c1ee07eb4af25fa573835cb4f558cab338e16",
+        "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8"
+      },
+      "jobs.json": {
+        "bytes": 1222,
+        "sha256": "63003e9454abb8ddf4e2b81ef236b4fc33063fc845dea6916695a016346cff31",
+        "git_blob": "96fecb40bc86569be6f27efff1673240f077aa5c"
+      },
+      "README.md": {
+        "bytes": 5728,
+        "sha256": "e831bf977ec74de66ba875d0fd1cc03fae8dca48e4fc8e2e65a3926001b6a968",
+        "git_blob": "60f88493bf6862673b635377cb97c10b8f8f3468"
+      }
+    },
+    "prior_core_audit": {
+      "git_blob": "a5429aa29c7c129736fd9abf07eee1cd36216a44",
+      "bytes": 5805,
+      "sha256": "5e57e70b6775647cbef3d58689a55c0b8dc68ecdb9d4813b3b3f2bc33de42b1e"
+    }
+  },
+  "checks": [
+    "The final proposal pins all seven exact fetched files; all lengths and SHA256 values match. Its only change from the initial launch proposal is the reviewed termination-hardened driver.",
+    "The workflow authenticates the proposal before executing any Python helper, uses pinned actions/read-only credentials, and extracts immutable checkpoint041 into a separate work directory. The exact reachable042 recovery bundle is independently SHA256/Git-blob checked and restores proof code only, without data or completed receipts.",
+    "Preparation reconstructs every generated file from the counted donor substitutions. Original allocation rows are proposed at actual new O/base sets with explicit mask cropping; no old selector, completed receipt or finite policy supplies new-domain validity.",
+    "Each of four jobs runs the full native/Python classification preflight, exact colex samples, fresh public witness admission and five negative restart tests before search.",
+    "Resumption accepts only the exact input lease, complete positive/attempt journal prefixes and a matching prepared catalog/code hash. The processed-import cursor is tied to the lease and a complete positive prefix. Coverage is always rebuilt from original rows; no saved selector is restored.",
+    "Per-query acceptance remains unchanged. Native positives and new propagated witnesses are publicly checked before the durable journal append and nonce commit; bounded misses remain UNKNOWN.",
+    "The driver bounds total time to 5400 seconds with export reserve, each worker to at most 900 seconds, and search to 170 seconds plus a separate 600-second reconstruction allowance. Four jobs remain independent and may stop with unresolved candidates.",
+    "The identified SIGTERM cleanup gap is resolved. Managed launches defer SIGTERM/SIGINT through Popen handle registration, then unwind through group kill/reap before export. Repeated cleanup signals are deferred. The isolated registration/wait regression restores its signal handlers and subprocess monkeypatch.",
+    "Every stopped round emits the complete restartable original/attempt payload as hashed gzip JSON chunks. Partial journal lines are counted and excluded from validated resume; full artifacts and explicitly unvalidated raw backups preserve interrupted bytes.",
+    "The workflow final backup runs independently after failure, and no backup is reported as a successful search or source proof. Narrow code/proposal triggers prevent later result-only checkpoints from launching duplicate jobs."
+  ],
+  "resolved_findings": [
+    {
+      "issue": "Direct SIGTERM could bypass child cleanup while a new-session worker still wrote journals.",
+      "resolution": "Final driver a3a5242de11b916928df6271f25cc80035398bc8 adds managed registration, caught termination and guaranteed group cleanup before export, with an isolated signal regression."
+    }
+  ],
+  "remaining_findings": [],
+  "limits": [
+    "The mandatory remote syntax/native/actual-admission and termination preflights have not been run by this review.",
+    "These jobs discover candidate originals only. Complete-source gates must independently replay all retained local games, every actual matching and any finite complement."
+  ]
+}

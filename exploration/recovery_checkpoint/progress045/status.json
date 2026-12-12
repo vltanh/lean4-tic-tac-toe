@@ -1,0 +1,73 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT045",
+  "scope": "Research-only preservation and bounded search launch; no public proof expansion",
+  "parent": "258e2944b6c144a9041b21cd7e825f80555af3c4",
+  "public_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "public_ci": {
+    "all_jobs_passed": 82,
+    "new_second_classes_published": 0
+  },
+  "canonical_replay": {
+    "run_id": 48951337010,
+    "job_id": 150559050294,
+    "conclusion": "failure",
+    "passed_gates": 31,
+    "total_gates": 39,
+    "failed_gate": "early33_controller",
+    "reason": {
+      "field": "loaded_repository_python_count",
+      "expected": 31,
+      "actual": 30,
+      "diagnosis": "Documented research module invocation was replayed as a file, omitting the controller package initializer from loaded input metadata."
+    },
+    "remediation": "Use documented module invocation for this gate; preserve all strict numerical comparisons. Replay004 continuation remains pending.",
+    "failed_receipt_accepted": false,
+    "recovered_bundle": {
+      "path": "exploration/recovery_checkpoint/progress045/canonical31_fresh_bundle.json.gz",
+      "bytes": 3824296,
+      "sha256": "05239eb0707dc9fd1f3b9f6279c62763a46bc3b5c35739b70a74c6c387e4bbdb",
+      "git_blob": "8e701b040227b55f2345654143a05df50c8f853c",
+      "raw_bytes": 15106252,
+      "raw_sha256": "6bcbb16dfeb95e1c76e0fbc564c7462b9b7269836dfe098ac83c80ae0e8e3761",
+      "files": 203,
+      "canonical_inputs": 172,
+      "fresh_passed_receipts": 31
+    },
+    "log_recovery": "Leading BOM at chunk boundaries is stripped before GitHub log timestamps; all 312 chunks and every bundled file hash verified."
+  },
+  "quiet33": {
+    "delivery": "f17733f540714707cdace978d5ea334c6d8b6633",
+    "jobs": [
+      "main_0",
+      "main_1",
+      "midpoint_0",
+      "midpoint_1"
+    ],
+    "candidate_only": true,
+    "complete_source": false,
+    "prelaunch_review": "Core and launch reviews passed; remote preflights mandatory.",
+    "lost_local_coverage_recovered": false
+  },
+  "main60": {
+    "run_id": 48954683083,
+    "observed_status": "in_progress",
+    "baseline_candidates": 6286837,
+    "originals": 11724,
+    "required": 7160234,
+    "continuation_rounds": 6,
+    "candidate_only": true
+  },
+  "publication_draft": {
+    "delivery": "88bd2b89ff46acaa6f9c83ecf95afb024abaced9",
+    "research_preservation_only": true,
+    "version": "replay003 draft; replay004 module update required before use",
+    "public_paths_installed": false,
+    "requires_all_39_fresh_canonical_receipts": true,
+    "requires_trusted_complete_release_hash": true
+  },
+  "unsolved_boundary": {
+    "whole_first_move_class_complete": false,
+    "empty_board_solved": false,
+    "new_concrete_lean_instances": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "format": "QUIET33-OFFLINE-CANDIDATE-CORE-READONLY-V1",
+  "result": "PASS",
+  "scope": "Static core/domain/kernel/restart review only; no driver, workflow, native execution, source replay, or completed-source claim.",
+  "reviewed_inputs": {
+    "candidate_code": {
+      "blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4"
+    },
+    "seed_inventory": {
+      "blob": "fe6d6d3c20f9155fae8de7f1a422534ea3a9813b",
+      "bytes": 2984,
+      "sha256": "b2996d96ded8fb14703d3b5fb51b474644c7df3eeceee89261c7b270fa9e4df9"
+    }
+  },
+  "file_pins": {
+    "main/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "main/coverage.cpp": {
+      "bytes": 9528,
+      "sha256": "3c98e351829b12ae823c4c0dd73eab0112249b362282825ee6e5329c39206dc7"
+    },
+    "main/domains.py": {
+      "bytes": 7264,
+      "sha256": "e707644ed6262d85eec8873f0251bf0c206601fbf255982be3d64e81d1a9a6af"
+    },
+    "main/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "main/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "main/marking.py": {
+      "bytes": 7313,
+      "sha256": "22f847e3b23c8e0f938d2b115153db6e0b06faffb7edaead51d1afaa66874d05"
+    },
+    "main/worker.py": {
+      "bytes": 16732,
+      "sha256": "aff5978ecaba06c3156906c742e93e294e51ef9cde30c910b4ef463fb8394d79"
+    },
+    "midpoint/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "midpoint/coverage.cpp": {
+      "bytes": 9484,
+      "sha256": "6a3dc8de785a18ccca1eb19de3a1e30b9d7e67735788daaf919745a4dc3787be"
+    },
+    "midpoint/domains.py": {
+      "bytes": 5651,
+      "sha256": "29a1edb4686e312ab1e6aee0b1532b260f1b8db3fced99cd2ff0ebbd0792f01d"
+    },
+    "midpoint/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "midpoint/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "midpoint/marking.py": {
+      "bytes": 7413,
+      "sha256": "cb7dc7fb9a52bc57300deea7015158f2cc3a485794563b7de78d6d7a4b01c7ad"
+    },
+    "midpoint/worker.py": {
+      "bytes": 16748,
+      "sha256": "1c1ae6a99ac5041b6c6a6cb86c48fc7d2df28347147427a05f453ffee667127e"
+    }
+  },
+  "independent_geometry": {
+    "lines": 109,
+    "main": {
+      "base": [
+        1,
+        33,
+        93
+      ],
+      "before": [
+        0,
+        4,
+        31,
+        62,
+        63,
+        124
+      ],
+      "variables": 116,
+      "degree": 4,
+      "total": 7160245,
+      "counts": [
+        7154975,
+        11,
+        5223,
+        36
+      ],
+      "wins": [
+        3377,
+        99052,
+        132399,
+        2225894,
+        2643431,
+        2757599,
+        2973187,
+        3530996,
+        3992908,
+        5809893,
+        6023867
+      ],
+      "fork_safe_replies_nonempty": true
+    },
+    "midpoint": {
+      "base": [
+        1,
+        33,
+        63,
+        93
+      ],
+      "before": [
+        0,
+        3,
+        24,
+        31,
+        62,
+        124
+      ],
+      "variables": 115,
+      "degree": 3,
+      "total": 246905,
+      "counts": [
+        246849,
+        0,
+        56,
+        0
+      ],
+      "wins": [],
+      "fork_safe_replies_nonempty": true
+    }
+  },
+  "checks": [
+    "All fourteen embedded file lengths and SHA256 values match their exact text.",
+    "Every declared worker, marking and native substitution reconstructs the embedded target exactly from the fetched checkpoint041 donor. Common and both engine files are byte-identical.",
+    "Main geometry text is exactly the hash-bound historical proof-domain text plus declared candidate priority helpers. Midpoint geometry is exactly the durable intercepted4 donor plus the declared base/O6/count changes and priority helpers.",
+    "Independent JavaScript line/carrier enumeration regenerated all 109 lines, the two exact classification censuses, all eleven main winning indices and nonempty tactical reply sets for all thirty-six main quiet forks.",
+    "Midpoint native loops enumerate degree-three colex i+C(j,2)+C(k,3), use a degree-three Hall allowance, and preserve the projected partial pair/window matching and fresh first witness. Degree-four main structure remains unchanged.",
+    "Candidate reconstruction reads original supports only. Saved selectors remain excluded from reconstruction and source acceptance. New rows still require an actual public witness before fsynced journal and nonce commit.",
+    "checked_restart binds the exact input identity, import-pool identity through that lease, and a complete positive-journal prefix before accepting a bounded import cursor. The cursor changes scheduling only and does not certify coverage or local games.",
+    "All actual native positives still undergo full public check at the queried state and at the staged witness. Quiet/four/fork filters are scheduling partitions; forced-hole admission is unchanged.",
+    "Seed tables and their old completed receipts supply proposals only. A separate independent full source gate remains mandatory."
+  ],
+  "findings": [],
+  "limits": [
+    "The stale degree-four comment in midpoint coverage.cpp is descriptive only; its executable degree-three changes were inspected.",
+    "Native/Python full preflight and driver/export/pin closure remain separate pending work.",
+    "A bounded UNKNOWN is not a loss or a source-format obstruction."
+  ]
+}

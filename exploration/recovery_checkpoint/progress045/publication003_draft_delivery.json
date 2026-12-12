@@ -1,0 +1,104 @@
+{
+  "format": "SECOND30-CONDITIONAL-PUBLICATION-DELIVERY-V1",
+  "draft_only": true,
+  "canonical_replay_complete_claimed": false,
+  "public_files_installed": false,
+  "git_refs_changed": false,
+  "native_execution_performed": false,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "authenticated_research_commit": "99c73aaf4c3cfc9dada65033abebb178c1456e94",
+  "requires_all_39_fresh_canonical_receipts": true,
+  "requires_exact_trusted_actions_release_sha256": true,
+  "research_checkpoint_files": {
+    "exploration/recovery_checkpoint/second30_canonical/publication001/draft_manifest.json": {
+      "git_blob": "47a4d9e09cbc8dcb994bbea63ce154db363e3814",
+      "bytes": 19916,
+      "sha256": "22a10e6d2d1a4c2f0cd4c567cc57ac1d5c970c1b16c5e57d8d20ba09f7d95f2f",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/draft_bundle001.json": {
+      "git_blob": "afe528a6d21293a155b8ead847ab596cad954673",
+      "bytes": 232228,
+      "sha256": "f055b603219eb0623bcfbf184cb215e21889e7f69c79006aecd7cdd217892f5e",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/validate_publication.py": {
+      "git_blob": "d0e5e4d9b281dccd8321b53c4755af63bf1b9dee",
+      "bytes": 9473,
+      "sha256": "8013774f1c6b798015ab673a44a25aa3a17c24acb667f045c1fe51aa2220c75f",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/overview_changes.json": {
+      "git_blob": "87eac9dc70d1b169b3c2ee066a686ea21d2881e0",
+      "bytes": 10182,
+      "sha256": "703d09bea73bcc311045cd98b51cc4c56e56838db62d3b7dc734a7720bd73f75",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/README.md": {
+      "git_blob": "8bfb58f9a1236a389638baf9fb0e06fc72b1456e",
+      "bytes": 2016,
+      "sha256": "3286b6108c2f946ff793bbb79886ac49838d84df1fe44b6c9812e4efb1a9dd9d",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/reviews/ci_readonly001.json": {
+      "git_blob": "ba372338c458f2157adec6b745cc2e3148be5d81",
+      "bytes": 2057,
+      "sha256": "df485b44acb28b0aef0d644cbc7429677a4d34e31b787c45f9c73acfd0c4da4a",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/second30_canonical/publication001/reviews/docs_guard_readonly001.json": {
+      "git_blob": "77f2d0f43d17ce0cef63b7276dd004131dc68a6a",
+      "bytes": 4918,
+      "sha256": "80ec0ba1926e7da5a8c8d9763c12dd9a77e3dce57dd3526cef9fd64de400054b",
+      "readback_exact": true
+    }
+  },
+  "public_draft_files": {
+    "ordinary-5x5x5/recovered_second_1_30/README.md": {
+      "git_blob": "5365ee7f245f9e5ee4b59b99743f4125cd52cdfe",
+      "bytes": 6381,
+      "sha256": "2974fb2df54c0d959c4f3d5cb3990fc8475247ca08b82913f71e12beeb56de1e",
+      "readback_exact": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/ci.py": {
+      "git_blob": "bf5ba024c2901c2c349383aba5071d6f0c9d1c3c",
+      "bytes": 2491,
+      "sha256": "c544a90757a008501522664fa792119023b6be3d294ff4df261d67bc1aacca34",
+      "readback_exact": true
+    },
+    "ordinary-5x5x5/recovered_second_1_30/gate_manifest.json": {
+      "git_blob": "be5f4f57ff0b9fd78d8eb419f5f60037a0b3476a",
+      "bytes": 21559,
+      "sha256": "c582a86ff00952f5065ff7c5e2dc971e1854c605463f989dc1aadfb96c7c2c27",
+      "readback_exact": true
+    },
+    ".github/workflows/second30_composition.yml": {
+      "git_blob": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "bytes": 2233,
+      "sha256": "81af0f3df3ad34087c48e5e7ec089bed36b902df8a5ce990099de7e0bf7bdb54",
+      "readback_exact": true
+    },
+    "README.md": {
+      "git_blob": "d16054a147222353735bd9ce68ef63fc1b6e8821",
+      "bytes": 18478,
+      "sha256": "fd0614f795b06aba0d324214ee846cf2bb3aa2e3f9cba53ff94060b06fc62de3",
+      "readback_exact": true
+    },
+    "ordinary-5x5x5/README.md": {
+      "git_blob": "e562181ef5e5e68e35ed44ff6d0ddb887398121e",
+      "bytes": 86860,
+      "sha256": "18aa695e0ad704fd355ca73bcc20dbf7074d62d6a6cc3a808f9e2c2e6feb78cd",
+      "readback_exact": true
+    },
+    "ordinary-5x5x5/CURRENT_FRONTIER.md": {
+      "git_blob": "e208432298bf60493dae8025fe11be49d35c2655",
+      "bytes": 45250,
+      "sha256": "604c19e9abff92f438b6d67a018d4a5b68d7323849c6197a708a3242c500d000",
+      "readback_exact": true
+    }
+  },
+  "source_proof_files_changed": false,
+  "ancestor_initializers_added": false,
+  "review_status": "Both independent reviews passed; publication remains conditional.",
+  "concise_scope": "Two separate ordinary second-position contracts (30/O2=31,94/O2=91);659 fixed-O2 thirds and12 known second-X choices; no whole-first/empty-board/new concrete Lean claim."
+}

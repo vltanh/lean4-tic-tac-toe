@@ -1,0 +1,56 @@
+{
+  "format": "SECOND30-PUBLIC39-CI-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "native_execution": false,
+  "source_replay": false,
+  "publication_authorized_by_this_review": false,
+  "inputs": {
+    "ci": {
+      "git_blob": "bf5ba024c2901c2c349383aba5071d6f0c9d1c3c",
+      "bytes": 2491,
+      "sha256": "c544a90757a008501522664fa792119023b6be3d294ff4df261d67bc1aacca34"
+    },
+    "manifest": {
+      "git_blob": "be5f4f57ff0b9fd78d8eb419f5f60037a0b3476a",
+      "bytes": 21559,
+      "sha256": "c582a86ff00952f5065ff7c5e2dc971e1854c605463f989dc1aadfb96c7c2c27"
+    },
+    "workflow": {
+      "git_blob": "21af0676e73cbd4648b47bda33987836a2dd4bce",
+      "bytes": 2233,
+      "sha256": "81af0f3df3ad34087c48e5e7ec089bed36b902df8a5ce990099de7e0bf7bdb54"
+    },
+    "readme": {
+      "git_blob": "5365ee7f245f9e5ee4b59b99743f4125cd52cdfe",
+      "bytes": 6381,
+      "sha256": "2974fb2df54c0d959c4f3d5cb3990fc8475247ca08b82913f71e12beeb56de1e"
+    }
+  },
+  "canonical_gates_sha256": "991e5d9813308c9c8888ed0b334df25c3e74cb640f389e757b63d0c9dd82072f",
+  "checks": {
+    "exact_gates": 39,
+    "independent_leaf_gates": 30,
+    "dependent_gates": 9,
+    "manifest_matches_replay003": true,
+    "workflow_matrix_exact": true,
+    "all_modes_file": true,
+    "unique_receipts": 39,
+    "dependency_graph_acyclic": true,
+    "only_default_output_gate": "early33_controller",
+    "ordinary_union_args": [
+      "--report",
+      "{receipt}"
+    ],
+    "all_other_receipts_written_to_fresh_temp": true,
+    "expected_bytes_saved_before_replay": true,
+    "subprocess_failure_fails_job": true,
+    "deterministic_full_receipt_byte_comparison": true,
+    "python": "3.11",
+    "workflow_timeout_minutes": 120,
+    "actions_pinned": true,
+    "permissions": "contents: read",
+    "persistent_checkout_credentials": false
+  },
+  "scope": "Read-only static CI/gate metadata review. Installation and completed wording remain conditional on all39 fresh canonical receipts and the parent-controlled release; no source completeness is inferred here.",
+  "findings": []
+}
