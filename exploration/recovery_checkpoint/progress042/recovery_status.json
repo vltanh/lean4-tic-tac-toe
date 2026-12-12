@@ -1,0 +1,45 @@
+{
+  "canonical_second30_recovery": {
+    "canonical_receipts_from_native_outage_not_adopted": true,
+    "expected_sealed_manifest_sha256": "06e481f7016de672f7db5cd385566df863decb6604ea8178c042217549df8e58",
+    "fresh_gates_required": 39,
+    "locally_revalidated_before_outage": 23,
+    "ordinary_union_requires_explicit_report": true,
+    "remote_workflow_requires_all39_fresh_passes": true
+  },
+  "durable_research_head": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "durable_source_checkpoint": {
+    "early33_endpoint_collision_intercepted4": true,
+    "first30_eight_forced_fifth_adapter": true,
+    "five_small_early91_sources": true,
+    "main24_candidate_originals": 17283,
+    "main60_positive_journal_prefix_records": 10295,
+    "root_four_complete_candidate_parents": 11,
+    "root_four_materialized_parents": 64
+  },
+  "empty_board_solved": false,
+  "format": "FIVE-CUBE-OFFLINE-RECOVERY-CHECKPOINT-V1",
+  "later_local_observations_not_source_theorems": {
+    "main24_candidate_covered": 6926462,
+    "main24_new24430_original_recovery_not_uploaded": true,
+    "main60_candidate_covered_at_last_confirmed_pass": 6167271,
+    "quiet33_main_candidate_covered": 7051959,
+    "quiet33_midpoint_candidate_covered": 244492,
+    "root_first64_four_candidates_complete": 55,
+    "root_first64_four_unknown_children": 14
+  },
+  "native_workspace_status": "offline",
+  "new_concrete_Lean_instances": false,
+  "proof_boundary": "Existing completed research source contracts and published Lean generic theorem remain explicit premises. All new concrete checks are external Python/C++ certificates. Candidate counts do not prove outcomes. Actions will not mutate Git refs or publish results.",
+  "public_head": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "published_fixed_O2_thirds": 654,
+  "published_second_choices": 10,
+  "reconstructed_code": {
+    "main60_historical_geometry_and_release_bytes_not_recovered": true,
+    "main60_six_proof_files_and_six_donors_match_historical_bootstrap_manifest": true,
+    "quiet33_verifier_text_reconstructed_without_claiming_original_file_hash_or_receipt": true
+  },
+  "research_fixed_O2_thirds": 659,
+  "research_second_choices": 12,
+  "whole_first_move_class_complete": false
+}

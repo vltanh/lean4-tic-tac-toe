@@ -1,0 +1,66 @@
+{
+  "format": "SHARED91-FOUR-REPAIR-PRIOR-REVIEW-ATTESTATION-V1",
+  "record_type": "New attestation of completed local read-only reviews, not a byte restoration of their unavailable audit files",
+  "reviewer": "adversarial",
+  "workspace_status": "offline",
+  "fresh_native_replay_performed_here": false,
+  "reviews": [
+    {
+      "name": "repair_shadow001.py",
+      "reviewed_code": {
+        "bytes": 9459,
+        "sha256": "b7023cf29da4f485890471a22a4838f468e6e4b76108ee62aa8372aed016299d"
+      },
+      "prior_audit": {
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/reviews/root_four_repairs_readonly001.json",
+        "bytes": 18660,
+        "sha256": "bc114017efb2d650ad7994d8498e0234a77d7bd8fad8f721a749c616b214e706"
+      },
+      "recorded_result": "PASS",
+      "recorded_checks": [
+        "Independent64-parent/7104-child actual geometry;6468 known leaves and636 explicit unknown children.",
+        "Actual forced/legal replies, fresh public admission, fsynced journal and explicit finite nodes.",
+        "No bounded miss treated as impossibility and no main-source completion claim."
+      ]
+    },
+    {
+      "name": "repair_shadow002.py",
+      "reviewed_code": {
+        "bytes": 10010,
+        "sha256": "5d976a1129e20bf0ff506a1c103a85a9391880fd1afab3ae478625eb1031ad5b"
+      },
+      "prior_audit": {
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/reviews/root_four_repairs_v2_readonly001.json",
+        "bytes": 1782,
+        "sha256": "9504daa167c298635febabcdb482c680d1a08b04b0717576bf631fc496093e74"
+      },
+      "recorded_result": "PASS",
+      "recorded_checks": [
+        "Exact seven-change text delta; admit function and native fixed-call AST unchanged.",
+        "Only imported baseline hints skip repeated check_cert; exact-O7 proposal indexing changes scheduling.",
+        "Every actually used hint still receives a fresh actual public check inside unchanged admit."
+      ]
+    },
+    {
+      "name": "repair_shadow003.py",
+      "reviewed_code": {
+        "bytes": 10496,
+        "sha256": "d14979fdc061f73c9aea7d7100be6d27a1d45329331718eed59dd7cc75779cd6"
+      },
+      "prior_audit": {
+        "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/reviews/root_four_repairs_v3_readonly001.json",
+        "bytes": 1910,
+        "sha256": "f6f89f47f3b36c040029de723883978c22754e91739f5bedbed4f0628aca04d0"
+      },
+      "recorded_result": "PASS",
+      "recorded_checks": [
+        "Exact single geometry-hint text delta; admit and native query unchanged.",
+        "All375 planar coordinate mappings and327 line/axis classifications independently agreed with the public geometry.",
+        "For fresh=False only, reserved support and crossing-line geometry is computed without solving local games.",
+        "fresh=True still runs actual check_cert before cache admission and verified local_setup; an existing imported hint cannot bypass fresh validation."
+      ]
+    }
+  ],
+  "trust_boundary": "Imported baseline nodes remain candidate data. Every new retained actual certificate must be publicly checked, and the eventual full main24 source gate must freshly replay the final direct/finite partition.",
+  "recovery_limit": "The local audit payloads and later repair candidate payloads are not restored by this attestation. Their hashes and recorded findings are preserved without inventing missing data."
+}

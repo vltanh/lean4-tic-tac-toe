@@ -1,0 +1,23 @@
+{
+  "all_39_complete_receipts_required_for_complete_export": true,
+  "core_materialize_prepare_gate_functions_unchanged": true,
+  "driver_blob": "20a01e1a488d997efaa3255eccf31eea8034c2a8",
+  "driver_sha256": "2a2f0d9f9ea4e316b1d664901fd5e8d1c9f1de95f1c4e9b67119092d3db95fb2",
+  "format": "SECOND30-ACTIONS-ROOT-STATIC-REVIEW-V1",
+  "fresh_empty_state_required": true,
+  "git_refs_or_publication_not_mutated_by_workflow": true,
+  "helper_blob_pins_match_checkpoint": true,
+  "note": "Whole public-premise bytes in the artifact are redundant with the immutable public base; the text bundle correctly exports only new canonical files.",
+  "output_file_bytes_checked_before_export": true,
+  "partial_exports_explicitly_incomplete": true,
+  "report_invocation_matches_native_replay003": true,
+  "target_outside_source_checkout": true,
+  "two_disjoint_source_queues_and_nine_dependency_gates": true,
+  "v3_reviewed_changes": [
+    "Kill other active queue on error, with registration cancellation check",
+    "Export exact passed receipts from state on partial runs",
+    "Include small helper/state/authority records in text recovery bundle"
+  ],
+  "validation": "Static review only; workflow itself is not yet executed.",
+  "workflow_blob": "456daf4926f56a5bcdd0fd3c8ab7e1947ff2c851"
+}

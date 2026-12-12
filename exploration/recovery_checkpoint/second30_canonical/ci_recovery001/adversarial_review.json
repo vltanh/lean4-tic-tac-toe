@@ -1,0 +1,39 @@
+{
+  "format": "SECOND30-ACTIONS-RECOVERY-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "execution_performed": false,
+  "native_or_source_replay_performed": false,
+  "files": {
+    "driver.py": {
+      "git_blob": "20a01e1a488d997efaa3255eccf31eea8034c2a8",
+      "bytes": 23498,
+      "sha256": "2a2f0d9f9ea4e316b1d664901fd5e8d1c9f1de95f1c4e9b67119092d3db95fb2"
+    },
+    "workflow.yml": {
+      "git_blob": "456daf4926f56a5bcdd0fd3c8ab7e1947ff2c851",
+      "bytes": 2121,
+      "sha256": "79f1bb51e945a56565150cfb54fd2f236c4e8fb0a1df433f212b394010099bd7"
+    }
+  },
+  "authority_checks": [
+    "Explicit immutable research helper 5279888, completed-source 99c73aa and public c7c2b07 commits; exact donor blobs and gate-list patch checked.",
+    "Seal is regenerated through the unchanged helper and must equal 06e481f7016de672f7db5cd385566df863decb6604ea8178c042217549df8e58.",
+    "All thirty independent leaves and nine dependent gates are scheduled; helper dependency/receipt checks remain authoritative.",
+    "Fresh target starts with no passed or failed gates. No historical canonical receipt is adopted.",
+    "Completed export requires all39 passed gates, no failed state, no missing or changed file, and the fresh helper release."
+  ],
+  "cleanup_checks": [
+    "Active subprocess descendants are killed before the executor waits after a queue failure.",
+    "Active registration reads STOP under the same lock; a registration racing with cancellation raises through the existing cleanup path.",
+    "Finished PIDs are skipped, process groups are isolated, and every wait remains bounded.",
+    "Partial exports remain explicitly incomplete; fresh state-recorded receipts are included only after matching recorded hashes."
+  ],
+  "workflow_checks": [
+    "contents:read only; checkout and upload action revisions are pinned.",
+    "Both checkouts disable persisted credentials; no Git ref mutation or publication command.",
+    "Python3.11 is selected; 160-minute driver budget is below the165-minute step and180-minute job ceilings.",
+    "Exact artifact and gzip/base64 textual recovery preserve inputs, receipts, helper authority and partial state."
+  ],
+  "remaining_gate": "Fresh remote syntax, prepare, seal and all39 gate executions are still required."
+}

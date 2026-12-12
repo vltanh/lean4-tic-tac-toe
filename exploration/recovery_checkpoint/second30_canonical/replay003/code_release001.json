@@ -1,0 +1,40 @@
+{
+  "canonical_replay_started": false,
+  "code_compile_passed": true,
+  "copied_input_count": 172,
+  "draft_sha256": "34af6694d629b48ff13787620b86a3815598cda515a0e16139f33ae3eb184dd5",
+  "exact_code_relocations": 14,
+  "format": "SECOND30-CANONICAL-HELPER-CODE-V1",
+  "gate_count": 39,
+  "helper_files": {
+    "ci.py": {
+      "bytes": 2491,
+      "sha256": "c544a90757a008501522664fa792119023b6be3d294ff4df261d67bc1aacca34"
+    },
+    "gates.py": {
+      "bytes": 27473,
+      "sha256": "991e5d9813308c9c8888ed0b334df25c3e74cb640f389e757b63d0c9dd82072f"
+    },
+    "make_public_release.py": {
+      "bytes": 5798,
+      "sha256": "7d3f04a84a8f72275709dae15ea7034f45265a61ad554d72a46f4ca14eceda72"
+    },
+    "recover_canonical.py": {
+      "bytes": 33056,
+      "sha256": "3267bc79c6e0e219f208f0e8a8fd0459b13dc0f57d28ea0d7846194ceea2d235"
+    }
+  },
+  "invocation_only_change": {
+    "after": [
+      "--report",
+      "{receipt}"
+    ],
+    "before": [],
+    "gate": "early0_ordinary_union"
+  },
+  "old_passed_receipts_require_explicit_revalidation_before_resume": true,
+  "proof_code_or_data_changed": false,
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "source_receipts_copied": false,
+  "supersedes": "replay002"
+}
