@@ -1,0 +1,225 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-AUTHORITY-V1",
+  "source_checkpoint": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "candidate_only": true,
+  "complete_source": false,
+  "base_x": [
+    1,
+    33,
+    63,
+    93
+  ],
+  "before_o6": [
+    0,
+    3,
+    24,
+    31,
+    62,
+    124
+  ],
+  "degree": 3,
+  "inputs": {
+    "union.json": {
+      "repository_path": "exploration/recovery_checkpoint/progress056/quiet33_midpoint_union003.json",
+      "git_blob": "b68ea3330076d8aed4992ce2aca2f7e687e99d5b",
+      "bytes": 8387888,
+      "sha256": "cba01c12b5cc67437d7ffeeac41601f39007ef51793fffb9c5ef82802dbaeb74"
+    },
+    "domain.json": {
+      "repository_path": "exploration/recovery_checkpoint/progress055/quiet33_midpoint_four_domain.json",
+      "git_blob": "1082dd3c28e745d97a8a89c88efc9d74667879b8",
+      "bytes": 11245,
+      "sha256": "e1ecdcaad56adc24950819dac9f47dbe462511c83b2181d74ca057932aa7a985"
+    },
+    "candidate_code.json": {
+      "repository_path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/candidate_code.json",
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4"
+    },
+    "seed_candidate.json": {
+      "repository_path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/seed_candidate.json",
+      "git_blob": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1"
+    }
+  },
+  "private_copies": {
+    "common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "coverage.cpp": {
+      "bytes": 9484,
+      "sha256": "6a3dc8de785a18ccca1eb19de3a1e30b9d7e67735788daaf919745a4dc3787be"
+    },
+    "domains.py": {
+      "bytes": 5651,
+      "sha256": "29a1edb4686e312ab1e6aee0b1532b260f1b8db3fced99cd2ff0ebbd0792f01d"
+    },
+    "marking.py": {
+      "bytes": 7413,
+      "sha256": "cb7dc7fb9a52bc57300deea7015158f2cc3a485794563b7de78d6d7a4b01c7ad"
+    },
+    "engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    }
+  },
+  "public_inputs": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/last4_early104_guards/__init__.py": {
+      "bytes": 63,
+      "sha256": "22f373841fe85ada0316e5c144181483f3bae9533d9440425a17b262cd30fcc8"
+    },
+    "ordinary-5x5x5/last4_early104_guards/domains.py": {
+      "bytes": 6318,
+      "sha256": "f879545eea7eb6b492edd4aed4427db7e3e7d1258def8c4f84c673de81a1d59d"
+    },
+    "ordinary-5x5x5/last4_early104_guards/runtime.py": {
+      "bytes": 3892,
+      "sha256": "51f362b5927506ca5c04a4b098f8ff301e5c4023f9c232aaee0a06a91dee3aef"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "positive_original_records": 9600,
+  "original_only_candidate_reconstruction": true,
+  "previous_selector_or_validity_cache_adopted": false,
+  "every_used_actual_shadow_and_final_certificate_fresh": true,
+  "exact_target_indices": [
+    317,
+    847,
+    897,
+    902,
+    7035,
+    8290,
+    9629,
+    9759,
+    9765,
+    12000,
+    12170,
+    12178,
+    33116,
+    34901,
+    35593,
+    45053,
+    45497,
+    45502,
+    51128,
+    63477,
+    68211,
+    68856,
+    81774,
+    82666,
+    85005,
+    98769,
+    102255,
+    102338,
+    102339,
+    116409,
+    116794,
+    116799,
+    120175,
+    120628,
+    120634,
+    126592,
+    127880,
+    127903,
+    134730,
+    136839,
+    136856,
+    144161,
+    145514,
+    145559,
+    158180,
+    159629,
+    159676,
+    182610,
+    185274,
+    185296,
+    210615,
+    211719,
+    211741,
+    216427,
+    217543,
+    217566
+  ],
+  "expected_child_bindings": 6216,
+  "normalized_originals": {
+    "bytes": 676632,
+    "sha256": "d0f176bd77a0dfc3d3b2075c4356c892fb5378412a0501eae394b52a56717c07"
+  },
+  "candidate_reconstruction_order": "reverse_input_original_order",
+  "seed": {
+    "source_run_id": 48969066574,
+    "source_job_id": 150615460864,
+    "source_head": "f42a04b350b452da41f0342fef42ad37f263fcff",
+    "complete_source": false,
+    "complete_candidate": false,
+    "direct_H7_roots": 12,
+    "finite_H7_roots": 44,
+    "complete_finite_H7_roots": 5,
+    "stored_flat_H8_leaves": 4645,
+    "unknown_H8_bindings": 239,
+    "old_lease_or_selector_imported": false,
+    "every_used_seed_certificate_freshly_rechecked": true
+  }
+}

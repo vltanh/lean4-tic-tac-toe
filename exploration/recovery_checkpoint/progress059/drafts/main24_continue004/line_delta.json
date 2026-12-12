@@ -1,0 +1,132 @@
+[
+  {
+    "line": 24,
+    "old": "AUTHORITY_COMMIT = \"1fcb770d301ae0a8a7667ad804fe62702a5a2192\"",
+    "new": "AUTHORITY_COMMIT = \"fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae\""
+  },
+  {
+    "line": 31,
+    "old": "    {\"path\": \"exploration/recovery_checkpoint/progress055/main24_positive_union003.jsonl\",",
+    "new": "    {\"path\": \"exploration/recovery_checkpoint/progress058/main24_positive_union004.jsonl\","
+  },
+  {
+    "line": 32,
+    "old": "     \"bytes\": 4010510, \"sha256\": \"1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3\",",
+    "new": "     \"bytes\": 5109127, \"sha256\": \"8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3\","
+  },
+  {
+    "line": 33,
+    "old": "     \"git_blob\": \"e4268ee0e2a182b0b0e621a1387da748026f33e7\", \"records\": 12570},",
+    "new": "     \"git_blob\": \"c6d69bb351f10d852babd7adb399f0d3b73f6533\", \"records\": 16005},"
+  },
+  {
+    "line": 35,
+    "old": "UNION_PIN = {\"bytes\": 4010510, \"sha256\": \"1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3\"}",
+    "new": "UNION_PIN = {\"bytes\": 5109127, \"sha256\": \"8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3\"}"
+  },
+  {
+    "line": 37,
+    "old": "    \"path\": \"exploration/recovery_checkpoint/progress055/main24_attempts_union003.jsonl\",",
+    "new": "    \"path\": \"exploration/recovery_checkpoint/progress058/main24_attempts_union004.jsonl\","
+  },
+  {
+    "line": 38,
+    "old": "    \"bytes\": 3591252, \"sha256\": \"1a600cbf9eacf8bef7cd17db5491933256e4599c0cce794b44be9b8b38247fb4\",",
+    "new": "    \"bytes\": 7978643, \"sha256\": \"a2163b65a007d3b2eed4fc67a172d75c09d2c61a5134ad4251a81a9ec32fd5ec\","
+  },
+  {
+    "line": 39,
+    "old": "    \"git_blob\": \"caaf0808fd4a54e10b51ecd44202c4bdb4e14e32\", \"records\": 8580}",
+    "new": "    \"git_blob\": \"ef4d6eab18a770558a2ce3dbf32c1ca5d01bbdbe\", \"records\": 19044}"
+  },
+  {
+    "line": 40,
+    "old": "SEED_RECORDS = 12570",
+    "new": "SEED_RECORDS = 16005"
+  },
+  {
+    "line": 41,
+    "old": "ATTEMPT_RECORDS = 8580",
+    "new": "ATTEMPT_RECORDS = 19044"
+  },
+  {
+    "line": 71,
+    "old": "    \"reply90_axis2\": {\"seed\": 90301, \"axes\": [2, 0, 1],",
+    "new": "    \"reply90_axis2\": {\"seed\": 90401, \"axes\": [2, 0, 1],"
+  },
+  {
+    "line": 72,
+    "old": "                     \"preferred\": [90, 41, 43, 83, 81, 100, 119, 120]},",
+    "new": "                     \"preferred\": [90, 41, 43, 83, 81, 92, 94, 119, 120]},"
+  },
+  {
+    "line": 73,
+    "old": "    \"reply100_axis0\": {\"seed\": 100301, \"axes\": [0, 2, 1],",
+    "new": "    \"reply92_axis1\": {\"seed\": 92401, \"axes\": [1, 0, 2],"
+  },
+  {
+    "line": 74,
+    "old": "                      \"preferred\": [100, 43, 41, 81, 83, 90, 119, 120]},",
+    "new": "                     \"preferred\": [92, 94, 90, 41, 43, 81, 83, 119, 120]},"
+  },
+  {
+    "line": 272,
+    "old": "    assert count == len(rows) == 12570",
+    "new": "    assert count == len(rows) == 16005"
+  },
+  {
+    "line": 424,
+    "old": "        \"format\": \"SHARED91-CONTINUATION003-AUTHORITY-V1\", \"candidate_only\": True, \"complete_source\": False,",
+    "new": "        \"format\": \"SHARED91-CONTINUATION004-AUTHORITY-V1\", \"candidate_only\": True, \"complete_source\": False,"
+  },
+  {
+    "line": 437,
+    "old": "        \"source_candidate_run\": 48959622381,",
+    "new": "        \"source_candidate_run\": 48967180181,"
+  },
+  {
+    "line": 438,
+    "old": "        \"source_candidate_head\": \"ca5f4e1035a1e90b63aef933835c6f62bf39add3\",",
+    "new": "        \"source_candidate_head\": \"0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e\","
+  },
+  {
+    "line": 439,
+    "old": "        \"seed_rows_distinct\": 12570, \"baseline_original_rows\": 17283,",
+    "new": "        \"seed_rows_distinct\": 16005, \"baseline_original_rows\": 17283,"
+  },
+  {
+    "line": 487,
+    "old": "    assert value[\"format\"] == \"SHARED91-CONTINUATION003-AUTHORITY-V1\"",
+    "new": "    assert value[\"format\"] == \"SHARED91-CONTINUATION004-AUTHORITY-V1\""
+  },
+  {
+    "line": 546,
+    "old": "        report = {\"format\": \"SHARED91-CONTINUATION003-EXPORT-V1\", \"profile\": profile,",
+    "new": "        report = {\"format\": \"SHARED91-CONTINUATION004-EXPORT-V1\", \"profile\": profile,"
+  },
+  {
+    "line": 574,
+    "old": "            \"all_saved_originals_including_12570_seed_records\", False),",
+    "new": "            \"all_saved_originals_including_16005_seed_records\", False),"
+  },
+  {
+    "line": 576,
+    "old": "            \"all_saved_attempts_including_8580_seed_records\", False),",
+    "new": "            \"all_saved_attempts_including_19044_seed_records\", False),"
+  },
+  {
+    "line": 603,
+    "old": "        \"format\": \"SHARED91-CONTINUATION003-FINAL-OBSERVATION-V1\",",
+    "new": "        \"format\": \"SHARED91-CONTINUATION004-FINAL-OBSERVATION-V1\","
+  },
+  {
+    "line": 615,
+    "old": "        \"format\": \"SHARED91-CONTINUATION003-EXPORT-V1\", \"profile\": profile,",
+    "new": "        \"format\": \"SHARED91-CONTINUATION004-EXPORT-V1\", \"profile\": profile,"
+  },
+  {
+    "line": 673,
+    "old": "            \"format\": \"SHARED91-CONTINUATION003-SEED-V1\", \"profile\": a.profile,",
+    "new": "            \"format\": \"SHARED91-CONTINUATION004-SEED-V1\", \"profile\": a.profile,"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-EXTENSION002-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "file_count": 11,
+  "expanded_bytes": 350796,
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/authority.json",
+      "blob": "ca8c19c7e60739b169f932ac0b9c6eb93daa1885",
+      "bytes": 6839,
+      "sha256": "4a6a159a7977d909ac7d9b938fefe55bc9baf7ca46ab7cbf00c0d81c7d453822"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/geometry.py",
+      "blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/boundary.py",
+      "blob": "ebd4dcfbbd999f63f98eaececbbfa472562ea5fe",
+      "bytes": 4341,
+      "sha256": "e5353a3824a955768b53ee67f7e30c68a781ee311f25e5c6f6ca6b578f56636f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/prepare.py",
+      "blob": "e049b5df75fa96e936cafc4edaafeaea0640212b",
+      "bytes": 4278,
+      "sha256": "b8fbbd0e6484e7c7f8052645177cfa925b7087fd74508e4b79a2191354d4ec3a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/materialize.py",
+      "blob": "d209cecd8dafb55542ff69acb87a275bd4559fff",
+      "bytes": 22274,
+      "sha256": "ed6f6a84e7efbe560845fcb69da10daa3b64a265b664b7e5f7a1ace04a10b623"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/driver.py",
+      "blob": "83492ebb49c643566e58a30cb7a2b71e99e68374",
+      "bytes": 14982,
+      "sha256": "8aaa1a02d28e16d6fdeb274305de466643b30b4139456911995d9bd8cd98fb42"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/README.md",
+      "blob": "1287d8ff179fcf9e023b795695f0f9f30f28bb90",
+      "bytes": 4054,
+      "sha256": "990156d74c3f9baf9806bc667388a5b21b38484760f5aa3e7954dd7b883bf819"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/seed_candidate.json",
+      "blob": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/proposal_manifest.json",
+      "blob": "116bf2493952bb80dcab5a5ac9f0369f402b535e",
+      "bytes": 2043,
+      "sha256": "317d9be08f1d895c0a7b6969eb2f5840e8bd594f93621edae3e92374c85509ea"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/shared33_midpoint_fours002/reviews/read_only001.json",
+      "blob": "50e3a37cd44d15c60c79ddbabb8c3382ce9b580b",
+      "bytes": 4619,
+      "sha256": "e44b4b9e5df2a009ca05b317dcbb123a2a08be9660d860669557a40297a91c97"
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_finite002.yml",
+      "blob": "a567069cf691e4927409f22deeb61e3bd251412a",
+      "bytes": 5042,
+      "sha256": "18945793fa04c82b1643390fa07b918b26e3878a541b8c674e980a39c12f66df"
+    }
+  ],
+  "first_run_result": "Preserved separately at progress058; 17/56 candidate-complete and 239 UNKNOWN H8 bindings.",
+  "exact_new_originals": 9600,
+  "normalized_originals": {
+    "blob": "d9b3ed3f1f934590f3207ee87b45445b07d6675c",
+    "bytes": 676632,
+    "sha256": "d0f176bd77a0dfc3d3b2075c4356c892fb5378412a0501eae394b52a56717c07"
+  },
+  "all_reused_actual_certificates_require_fresh_check": true,
+  "old_input_lease_or_selectors_imported": false,
+  "source_gate_required_after_zero_UNKNOWN": true,
+  "proof_packages_and_refs_changed": false
+}

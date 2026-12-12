@@ -1,0 +1,209 @@
+name: Main60 bounded snapshot memory regression
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - .github/workflows/main60_snapshot_stream_regression001.yml
+      - exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py
+      - exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_snapshot_v4.py
+      - exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verify.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: main60-snapshot-memory-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  snapshot-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      MAIN: exploration/recovered_second_frontier001/root_shared_early0_001/main60
+      CHECK: exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Authenticate exact operational delta
+        id: authority
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import ast, hashlib, os
+          main = Path(os.environ["MAIN"])
+          pins = {
+              "worker_v3.py": (15652, "f2174c2433c4ea5fdb65d455f9a9ed97c27bc3093be555cf696ae2461fd47f0f"),
+              "worker_snapshot_v4.py": (15781, "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448"),
+              "snapshot_stream001.py": (2918, "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"),
+              "snapshot_stream_preflight001/verify.py": (10012, "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce"),
+              "remote_candidate004/continuation.py": (30569, "628e263ade8a9cbf15a32bba2874b894e3520e890cf8c7b5bc4689ac2cf5688c"),
+          }
+          for name, pin in pins.items():
+              path = main/name
+              assert path.is_file() and not path.is_symlink()
+              raw = path.read_bytes()
+              assert (len(raw), hashlib.sha256(raw).hexdigest()) == pin, name
+              ast.parse(raw, filename=str(path))
+          print("Authenticated frozen worker, unchanged 004 authority, and private snapshot delta.")
+          PY
+      - name: Unchanged authenticated preparation
+        timeout-minutes: 5
+        run: python3 -B -u "$MAIN/remote_candidate004/continuation.py" prepare
+      - name: Unchanged strict 15137-row baseline
+        timeout-minutes: 12
+        run: python3 -B -u "$MAIN/remote_candidate004/continuation.py" baseline
+      - name: Unchanged exact 27639-row union
+        timeout-minutes: 12
+        run: |
+          python3 -B -u "$MAIN/remote_candidate004/continuation.py" seed
+          python3 -B -u "$MAIN/remote_candidate004/continuation.py" union
+      - name: Full selector byte/count/RSS/runtime equivalence
+        timeout-minutes: 12
+        run: python3 -B -u "$CHECK/verify.py" --report "$CHECK/verified.json"
+      - name: Fresh original-only private-worker snapshot
+        timeout-minutes: 12
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import importlib.util, json, os, sys
+          main = Path(os.environ["MAIN"]).resolve()
+          check = Path(os.environ["CHECK"]).resolve()
+          spec = importlib.util.spec_from_file_location("snapshot_gate_frozen004", main/"remote_candidate004/continuation.py")
+          old = importlib.util.module_from_spec(spec)
+          sys.modules[spec.name] = old
+          spec.loader.exec_module(old)
+          result = old.read((check/"verified.json").read_bytes())
+          assert result["format"] == "MAIN60-SNAPSHOT-STREAM-EQUIVALENCE-V1"
+          assert result["candidate_only"] is True and result["complete_source"] is False
+          assert result["all_bytes_compared"] is True and result["runtime_restored"] is True
+          assert result["covered"] == 7039343 and result["consumed_originals"] == 27639
+          assert result["stream_scan_seconds"] <= result["stream_scan_limit_seconds"] == 60
+          old.check_pins(result["inputs"])
+          old.checked_union()
+          out = check/"worker_smoke"
+          out.mkdir()
+          for kind in ("positive", "attempts"):
+              raw = old.seed_bytes(kind)
+              with (out/(kind+".jsonl")).open("xb") as stream:
+                  assert stream.write(raw) == len(raw)
+                  stream.flush()
+                  os.fsync(stream.fileno())
+          PY
+          python3 -B -u "$MAIN/worker_snapshot_v4.py" \
+            --output "$CHECK/worker_smoke" --imports "$MAIN/recovered_originals001.json" \
+            --seconds 170 --reconstruct-seconds 600 --queries 0 --seed 649001 \
+            --per-query 1 --growth 8 --options 256 --local-calls 300000 \
+            --kind all --axes 1 0 2 > "$CHECK/worker_smoke.log" 2>&1
+          python3 - <<'PY'
+          from pathlib import Path
+          import importlib.util, json, os, sys
+          main = Path(os.environ["MAIN"]).resolve()
+          check = Path(os.environ["CHECK"]).resolve()
+          spec = importlib.util.spec_from_file_location("snapshot_gate_validate004", main/"remote_candidate004/continuation.py")
+          old = importlib.util.module_from_spec(spec)
+          sys.modules[spec.name] = old
+          spec.loader.exec_module(old)
+          root, out = old.ROOT, check/"worker_smoke"
+          ref = old.read((out/"latest.json").read_bytes())
+          folder = old.safe(ref["snapshot"]).resolve()
+          assert folder.parent == out/"snapshots" and not folder.is_symlink()
+          assert old.meta(folder/"manifest.json") == ref["manifest"]
+          manifest = old.read((folder/"manifest.json").read_bytes())
+          assert manifest["candidate_only"] is True and manifest["complete_source"] is False
+          assert set(manifest["files"]) == {"table.json", "table.coverage", "classification.bin", "report.json"}
+          for name, pin in manifest["files"].items():
+              assert old.meta(folder/name) == pin
+          report = old.read((folder/"report.json").read_bytes())
+          table = old.read((folder/"table.json").read_bytes())
+          lease = old.read((out/"inputs.json").read_bytes())
+          assert table["candidate_only"] is True and table["complete_source"] is False
+          assert table["saved_selectors_used"] is False
+          assert table["inputs"] == lease["inputs"] and table["frame"] == lease["frame"]
+          assert table["import_pool_sha256"] == lease["import_pool_sha256"]
+          old.check_pins(lease["inputs"])
+          for path in (main/"worker_snapshot_v4.py", main/"snapshot_stream001.py"):
+              assert lease["inputs"][old.relative(path)] == old.meta(path)
+          assert report["before"] == 7039343 and 7039343 <= report["covered"] <= 7160234
+          assert table["covered"] == report["covered"]
+          assert report["queries"] == report["positive_queries"] == 0
+          assert report["statistics"]["probes"] >= 27639
+          assert len(table["supports"]) == report["retained_originals"] >= 27469
+          assert report["current_rss_kib"] <= 240*1024
+          result = {
+              "format": "MAIN60-PRIVATE-SNAPSHOT-SMOKE-V1",
+              "candidate_only": True, "complete_source": False,
+              "finder_queries": 0, "original_only_seed": True,
+              "private_worker_and_helper_pinned": True, "latest": ref,
+              "report": report, "lease": old.meta(out/"inputs.json"),
+          }
+          raw = old.encoded(result)
+          with (check/"worker_smoke_verified.json").open("xb") as stream:
+              assert stream.write(raw) == len(raw)
+              stream.flush()
+              os.fsync(stream.fileno())
+          print("MAIN60_SNAPSHOT_SMOKE "+raw.decode().strip())
+          PY
+      - name: Preserve compact diagnostics
+        timeout-minutes: 3
+        if: always() && steps.authority.outcome == 'success'
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64, gzip, hashlib, json, os
+          main, check = Path(os.environ["MAIN"]), Path(os.environ["CHECK"])
+          check.mkdir(exist_ok=True)
+          files = {}
+          names = (
+              check/"verified.json", check/"worker_smoke_verified.json", check/"worker_smoke.log",
+              main/"remote_candidate004/seed_receipt.json",
+              main/"remote_candidate004/union_preflight.json",
+              main/"remote_candidate003/preflight.json",
+          )
+          for path in names:
+              if path.is_file() and not path.is_symlink():
+                  raw = path.read_bytes()
+                  assert len(raw) <= 4 << 20
+                  tail = raw[-65536:] if path.suffix == ".log" else raw
+                  files[str(path)] = {
+                      "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
+                      "content": tail.decode("utf-8", errors="strict"),
+                      "tail_only": len(tail) != len(raw),
+                  }
+          result = {
+              "format": "MAIN60-SNAPSHOT-REGRESSION-DIAGNOSTICS-V1",
+              "candidate_only": True, "complete_source": False,
+              "equivalence_report_present": (check/"verified.json").is_file(),
+              "private_worker_smoke_report_present": (check/"worker_smoke_verified.json").is_file(),
+              "files": files,
+          }
+          raw = (json.dumps(result, sort_keys=True, separators=(",", ":"))+"\n").encode()
+          assert len(raw) <= 512 << 10
+          packed = gzip.compress(raw, mtime=0)
+          (check/"diagnostics.json.gz").write_bytes(packed)
+          manifest = {
+              "raw_bytes": len(raw), "raw_sha256": hashlib.sha256(raw).hexdigest(),
+              "gzip_bytes": len(packed), "gzip_sha256": hashlib.sha256(packed).hexdigest(),
+              "chunks": (len(base64.b64encode(packed))+11999)//12000,
+          }
+          text = base64.b64encode(packed).decode()
+          print("MAIN60_SNAPSHOT_DIAGNOSTICS "+json.dumps(manifest, sort_keys=True))
+          for offset in range(0, len(text), 12000):
+              print("MAIN60_SNAPSHOT_CHUNK "+str(offset//12000)+" "+text[offset:offset+12000])
+          print("MAIN60_SNAPSHOT_END")
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: main60-snapshot-regression-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate004/union_preflight.json
+            exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/preflight.json
+          if-no-files-found: warn
+          retention-days: 14

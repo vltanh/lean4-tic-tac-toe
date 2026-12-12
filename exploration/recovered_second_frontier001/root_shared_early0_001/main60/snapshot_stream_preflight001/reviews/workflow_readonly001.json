@@ -1,0 +1,40 @@
+{
+  "format": "MAIN60-SNAPSHOT-REGRESSION-WORKFLOW-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Workflow/CLI/path/timing/export boundary only. Helper and private-worker semantics are covered by the separate core review. No Python/native execution, new search or source replay.",
+  "inputs": {
+    "mem_workflow": {
+      "git_blob": "533a4d6419e43c584609ecb7f688fed44ac46aff",
+      "bytes": 11114,
+      "sha256": "d2e7dad01e705611e778aa3147898fae82bd59308c158aa1d5030ae259232c48"
+    },
+    "mem_preflight": {
+      "git_blob": "1317f71a20e47734d20ba78029af85cace871931",
+      "bytes": 10012,
+      "sha256": "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce"
+    },
+    "mem_stream": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    "mem_worker": {
+      "git_blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f",
+      "bytes": 15781,
+      "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448"
+    }
+  },
+  "findings": [],
+  "reviewed": [
+    "Exact helper, private worker, preflight and unchanged004 wrapper hashes are authenticated before any execution or import. The path layout matches the preflight's HERE/MAIN/OLD resolution.",
+    "The preparation,15,137-row baseline and27,639-row original-only union remain mandatory sequential prerequisites. The full equivalence gate requires their exact covered/retained counts and hashes before testing the stream.",
+    "The full comparison checks all selector bytes, counts and flags, measures live-buffer RSS under the unchanged240MiB cap, imposes a60-second streaming threshold, and checks runtime restoration.",
+    "The fresh private-worker invocation uses queries0. Its existing if-a.queries guard skips Finder search; only original reconstruction/import and one candidate snapshot occur. Both the new worker and stream helper must appear in the resulting input lease.",
+    "Smoke validation checks exact latest/manifest/files and source pins, original-only fields, no new queries, retained rows and unchanged RSS cap before writing its diagnostic receipt.",
+    "Pinned Actions, contents:read, explicit narrow triggers and a60-minute job bound remain isolated from candidate continuation. Per-stage timeouts bound the experiment; a timeout cannot yield an accepted smoke result.",
+    "Checksum-gated always diagnostics execute only inline trusted standard-library code, preserve exact raw hashes, label any log tail truncation and bound the envelope. Raw artifacts upload unconditionally.",
+    "No source-completeness inference is made from byte equivalence or successful candidate reconstruction."
+  ],
+  "operational_note": "The12-minute smoke step can stop the worker before its separate600+170-second maxima if both are exhausted. This is a conservative outer test bound, with raw diagnostics retained; it is not a proof or acceptance bypass.",
+  "no_peer_edits": true
+}

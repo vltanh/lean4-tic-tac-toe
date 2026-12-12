@@ -1,0 +1,30 @@
+{
+  "artifact": {
+    "bytes": 23515295,
+    "id": 16615205051,
+    "name": "main60-candidate004-axis1-48969066528-1",
+    "sha256": "2ef993f77ff305cd2fa2f852af12299094a0790bbb8e8c1a797453c4e4ed33f9"
+  },
+  "candidate_only": true,
+  "candidate_or_proof_code_executed": false,
+  "complete_source": false,
+  "downloaded_zip_and_selected_log_fully_authenticated": true,
+  "failure_cause_inferred_by_observer": false,
+  "format": "MAIN60-FAILURE004-EXACT-LOG-OBSERVATION-V1",
+  "log": {
+    "bytes": 2389,
+    "content": "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp: In member function ‘int {anonymous}::Finder::fixed({anonymous}::Bits, {anonymous}::Bits, int, int, int, const int*, int, {anonymous}::Mask*)’:\n/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp:282:170: warning: narrowing conversion of ‘(({anonymous}::Finder*)this)->{anonymous}::Finder::rng.std::mersenne_twister_engine<long unsigned int, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>::operator()()’ from ‘std::mersenne_twister_engine<long unsigned int, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>::result_type’ {aka ‘long unsigned int’} to ‘uint32_t’ {aka ‘unsigned int’} [-Wnarrowing]\n  282 |      for(Mask m:masks){Bits physical=0;for(Mask a=m;a;){Mask b=a&-a;a^=b;physical|=bit(inverse[axis][z][std::countr_zero(b)]);}options[z].push_back({m,physical,pc(m),rng()});}\n      |                                                                                                                                                                       ~~~^~\nTraceback (most recent call last):\n  File \"/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py\", line 295, in <module>\n    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB);run(a)\n                                                  ^^^^^^\n  File \"/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py\", line 268, in run\n    if ready:snapshot()\n             ^^^^^^^^^^\n  File \"/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py\", line 210, in snapshot\n    **r.runtime.collect_and_check()}\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/last4_early104_guards/runtime.py\", line 98, in collect_and_check\n    assert rss <= 240*1024, (\"RSS ceiling exceeded\", rss, collected)\n           ^^^^^^^^^^^^^^^\nAssertionError: ('RSS ceiling exceeded', 250836, 533)\n",
+    "encoding": "utf-8",
+    "git_blob": "bf70dc3b7bd4c1341e747d05abcc084e7e0c18b3",
+    "sha256": "059c48d2a96ee804754d77e96fd14b89cc724fcf5d1e5faabd909e3a7d6c2a8e",
+    "zip_member": "remote_candidate004/logs/round_01.log"
+  },
+  "profile": "axis1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "source_attempt": 1,
+  "source_head": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "source_job": 150615460644,
+  "source_or_reference_writes": false,
+  "source_run": 48969066528,
+  "transport_donor": "0fd5e5901e10005c2195506ab88d45f295f2c672"
+}

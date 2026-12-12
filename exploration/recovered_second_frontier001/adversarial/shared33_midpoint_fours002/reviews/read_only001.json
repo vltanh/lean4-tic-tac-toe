@@ -1,0 +1,85 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-EXTENSION002-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Narrow static core and launch delta review; candidate seed shape checked independently in V8. No Python/native/source-certificate replay or completeness claim.",
+  "inputs": {
+    "authority": {
+      "git_blob": "ca8c19c7e60739b169f932ac0b9c6eb93daa1885",
+      "bytes": 6839,
+      "sha256": "4a6a159a7977d909ac7d9b938fefe55bc9baf7ca46ab7cbf00c0d81c7d453822"
+    },
+    "boundary": {
+      "git_blob": "ebd4dcfbbd999f63f98eaececbbfa472562ea5fe",
+      "bytes": 4341,
+      "sha256": "e5353a3824a955768b53ee67f7e30c68a781ee311f25e5c6f6ca6b578f56636f"
+    },
+    "prepare": {
+      "git_blob": "e049b5df75fa96e936cafc4edaafeaea0640212b",
+      "bytes": 4278,
+      "sha256": "b8fbbd0e6484e7c7f8052645177cfa925b7087fd74508e4b79a2191354d4ec3a"
+    },
+    "materialize": {
+      "git_blob": "d209cecd8dafb55542ff69acb87a275bd4559fff",
+      "bytes": 22274,
+      "sha256": "ed6f6a84e7efbe560845fcb69da10daa3b64a265b664b7e5f7a1ace04a10b623"
+    },
+    "driver": {
+      "git_blob": "83492ebb49c643566e58a30cb7a2b71e99e68374",
+      "bytes": 14982,
+      "sha256": "8aaa1a02d28e16d6fdeb274305de466643b30b4139456911995d9bd8cd98fb42"
+    },
+    "proposal": {
+      "git_blob": "116bf2493952bb80dcab5a5ac9f0369f402b535e",
+      "bytes": 2043,
+      "sha256": "317d9be08f1d895c0a7b6969eb2f5840e8bd594f93621edae3e92374c85509ea"
+    },
+    "workflow": {
+      "git_blob": "a567069cf691e4927409f22deeb61e3bd251412a",
+      "bytes": 5042,
+      "sha256": "18945793fa04c82b1643390fa07b918b26e3878a541b8c674e980a39c12f66df"
+    },
+    "readme": {
+      "git_blob": "1287d8ff179fcf9e023b795695f0f9f30f28bb90",
+      "bytes": 4054,
+      "sha256": "990156d74c3f9baf9806bc667388a5b21b38484760f5aa3e7954dd7b883bf819"
+    }
+  },
+  "additional_checked_inputs": {
+    "seed_candidate": {
+      "git_blob": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1"
+    },
+    "private_candidate_archive": {
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de",
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4"
+    },
+    "geometry": {
+      "git_blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    }
+  },
+  "new_seed_shape": {
+    "exact_forced_roots": 56,
+    "direct_H7": 12,
+    "finite_H7": 44,
+    "complete_finite": 5,
+    "flat_H8_records": 4645,
+    "unknown_H8_bindings": 239
+  },
+  "findings": [],
+  "reviewed": [
+    "All eight launch file pins match fetched exact bytes. The17 public dependency pins and six private helper pins are unchanged; the private reconstruct method accepts reversed iterators.",
+    "Authority changes only to the durable9,600-row midpoint union, exact normalized pool pin, and pinned incomplete seed. The8MB union was not re-read successfully in this review (connector transport closed); no new independent normalized-union claim is made.",
+    "The seed's exact56-root domain, unique forced O7 replies, actual X7/O7 arrays and111-child present/UNKNOWN partitions were independently regenerated and checked. All4,645 flat entries have legal O8 and valid certificate shape; source validity remains to be freshly checked.",
+    "The old catalog has no admission authority. Each used seed certificate passes actual_check, then a protected fsynced journal append, then installation under a new exact input lease.",
+    "Resume rechecks each complete journal record on its actual board before installation. Interrupted reconstruction or seed checking cannot promote an unchecked suffix. Old leases, selectors and attempt histories are not imported.",
+    "Reverse original order affects candidate selection only. Existing shadow/response/hole exchange and final actual-certificate checks remain byte-identical.",
+    "The driver delta only updates authority and includes the seed in authentication/export. Managed child cleanup, signal regression, deadlines and stopped writer-lock exports are unchanged.",
+    "The workflow authenticates before execution, uses pinned Actions/contents:read, explicit narrow triggers, at most two900-second passes, a55-minute job bound, checksum-gated fallback and unconditional artifacts. The flushed-END log-completion marker remains intact.",
+    "Incomplete policies and UNKNOWN bindings remain explicit; only an independent cold source gate can issue a source receipt."
+  ],
+  "no_peer_edits": true
+}

@@ -1,0 +1,108 @@
+{
+  "format": "QUIET33-CANDIDATE-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+  "install_prefix": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/",
+  "files": {
+    "candidate_code.json": {
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4",
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de"
+    },
+    "seed_inventory.json": {
+      "bytes": 2984,
+      "sha256": "b2996d96ded8fb14703d3b5fb51b474644c7df3eeceee89261c7b270fa9e4df9",
+      "git_blob": "fe6d6d3c20f9155fae8de7f1a422534ea3a9813b"
+    },
+    "prepare.py": {
+      "bytes": 10774,
+      "sha256": "b3523baec9deb0f6435c21d0d3cdfb0950006c406d0a7c70d330c9e887bb8c46",
+      "git_blob": "9d01c970b345bb1fbd29e0cefa6b60cf0eaff13d"
+    },
+    "preflight.py": {
+      "bytes": 5907,
+      "sha256": "075fffa19e83ab6ecbefffdf0307ef2d3912fe00875a3238983b79a3e9818448",
+      "git_blob": "4c47024159e4fcbefaf7f94ba35a8652694fb815"
+    },
+    "driver.py": {
+      "bytes": 25302,
+      "sha256": "0cd879a85de4083dc692843d8b0c1ee07eb4af25fa573835cb4f558cab338e16",
+      "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8"
+    },
+    "jobs.json": {
+      "bytes": 1028,
+      "sha256": "0cfa4bc73b77de96758e7fc63eff85c8b951cbd56d5cfa31b64b2b8e16a5acfd",
+      "git_blob": "0c8d2f79cb531c7a27f1b786f7fa69fef9f3a3f0"
+    },
+    "README.md": {
+      "bytes": 5728,
+      "sha256": "e831bf977ec74de66ba875d0fd1cc03fae8dca48e4fc8e2e65a3926001b6a968",
+      "git_blob": "60f88493bf6862673b635377cb97c10b8f8f3468"
+    }
+  },
+  "proof_code_basis": {
+    "git_blob": "eecbe4f5da05ecc818a2595af2f0b8888bf459f9",
+    "bytes": 100258,
+    "sha256": "7660d627f4576519837e837c5320899a6b3781d1461d471789b43eb6c25c3f36",
+    "reachable_checkpoint": "8b4ec7195ce56bd0d7ed759b45047d48baf7b82e",
+    "historical_manifest_sha256": "e7a3fcc5606dd4edb31b07028e14ee9a64638e651cb0ec6465e3482a15f9d320"
+  },
+  "prior_local_candidate_coverage_recovered": false,
+  "old_selectors_used": false,
+  "old_finite_policies_adopted": false,
+  "bounded_misses": "UNKNOWN",
+  "source_gate_required_after_discovery": true,
+  "prelaunch_execution": {
+    "python": false,
+    "native": false,
+    "source_replay": false
+  },
+  "reviewed_core": {
+    "git_blob": "a5429aa29c7c129736fd9abf07eee1cd36216a44",
+    "bytes": 5805,
+    "sha256": "5e57e70b6775647cbef3d58689a55c0b8dc68ecdb9d4813b3b3f2bc33de42b1e",
+    "scope": "Independent static domain/kernel/acceptance/restart delta; driver, preflight and export separately reviewed."
+  },
+  "jobs": [
+    "main_0",
+    "main_1"
+  ],
+  "continuation": {
+    "source_run": 48967180116,
+    "source_head": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+    "source_profiles": 2,
+    "frame": "main",
+    "original_journals_merged_with_byte_identical_input_leases": true,
+    "prepared_catalog_and_code_pins_unchanged": true,
+    "main_originals": 23586,
+    "main_attempt_records": 12684,
+    "source_individual_coverage": [
+      6982618,
+      6933868
+    ],
+    "union_candidate_coverage_claimed": false,
+    "source_complete": false,
+    "quiet_profiles": [
+      {
+        "first_reply": 43,
+        "axes": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "first_reply": 90,
+        "axes": [
+          0,
+          2,
+          1
+        ]
+      }
+    ],
+    "growth": 0,
+    "remaining_forcing_positions_require_separate_work": true,
+    "existing_midpoint_run_independent": 48969066516
+  }
+}

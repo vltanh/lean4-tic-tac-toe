@@ -1,0 +1,60 @@
+{
+  "format": "SHARED91-CONTINUATION004-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "parent_wrapper": {
+    "git_blob": "8393746ab2970081683f6b843d15d214dc3da2f2",
+    "bytes": 39171,
+    "sha256": "10c1350701cf8f01de0684b94c2e0f6e3df0582b4c3c6d4eafc87f1104eee3cb"
+  },
+  "authority_commit": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "files": {
+    "continuation.py": {
+      "bytes": 39177,
+      "sha256": "1907a32a2a074999515e6c4ae206757c072769101e73c9b76440d390c078d73f",
+      "git_blob": "a45b791af2d4c07f298f615a1410e701feae5111"
+    },
+    "README.md": {
+      "bytes": 2930,
+      "sha256": "91a54eeed1f43d09205482b71e69c08a154a5b598a4d63d2fc09440cf5af065b",
+      "git_blob": "f4fd2a2544b9bf37f39da48dd6bda90bacec4393"
+    }
+  },
+  "workflow": {
+    "path": ".github/workflows/shared91_main24_continue004.yml",
+    "bytes": 5428,
+    "sha256": "a036232ec98c30dc2d7eb9fb1385ab0b848fc2907a4ae5943879cb9264aad229",
+    "git_blob": "16aa0dc22bc3ee943e18ec98e430f94f9a586130"
+  },
+  "seed": {
+    "positive": {
+      "path": "exploration/recovery_checkpoint/progress058/main24_positive_union004.jsonl",
+      "bytes": 5109127,
+      "sha256": "8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3",
+      "records": 16005,
+      "git_blob": "c6d69bb351f10d852babd7adb399f0d3b73f6533"
+    },
+    "attempts": {
+      "path": "exploration/recovery_checkpoint/progress058/main24_attempts_union004.jsonl",
+      "bytes": 7978643,
+      "sha256": "a2163b65a007d3b2eed4fc67a172d75c09d2c61a5134ad4251a81a9ec32fd5ec",
+      "records": 19044,
+      "git_blob": "ef4d6eab18a770558a2ce3dbf32c1ca5d01bbdbe"
+    }
+  },
+  "changed_line_count": 26,
+  "change_scope": [
+    "Exact seed/provenance/version pins",
+    "Two complementary scheduling profiles"
+  ],
+  "unchanged": [
+    "Candidate001 code and 34-input historical preflight",
+    "Fresh zero-query reconstruction",
+    "Actual-board certificate admission",
+    "Process cleanup, deadlines and journal recovery",
+    "Six rounds and all numerical search budgets"
+  ],
+  "source_gates_replayed": false,
+  "union_coverage_claimed": false,
+  "ordinary_opening_claimed": false
+}

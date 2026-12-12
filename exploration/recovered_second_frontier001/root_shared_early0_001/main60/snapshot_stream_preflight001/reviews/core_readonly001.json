@@ -1,0 +1,51 @@
+{
+  "format": "MAIN60-SNAPSHOT-STREAM-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Read-only code, exact worker delta and regression-boundary review. No Python/native execution, selector reconstruction, source replay or measured RSS/scan-time claim.",
+  "inputs": {
+    "worker_v3.py": {
+      "git_blob": "d8f881263ab3e77218e5686904abc16ca642cc76",
+      "bytes": 15652,
+      "sha256": "f2174c2433c4ea5fdb65d455f9a9ed97c27bc3093be555cf696ae2461fd47f0f"
+    },
+    "marking_v2.py": {
+      "git_blob": "ced5556f165725547446021886b832e2b9efa3a6",
+      "bytes": 7288,
+      "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+    },
+    "snapshot_stream.py": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    "worker_v4.py": {
+      "git_blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f",
+      "bytes": 15781,
+      "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448"
+    },
+    "preflight.py": {
+      "git_blob": "1317f71a20e47734d20ba78029af85cace871931",
+      "bytes": 10012,
+      "sha256": "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce"
+    }
+  },
+  "exact_worker_delta_reconstructed": true,
+  "worker_delta_changes": [
+    "Import and pin the private stream helper.",
+    "Track committed positive gain only after the unchanged native checked commit, inside the same protected section.",
+    "Replace only snapshot's full copied selector allocation/serialization with a read-only scalar scan; derive the expected total from native initial count plus committed gains."
+  ],
+  "findings": [],
+  "reviewed": [
+    "The old native and marking bytes, candidate normalization, fresh actual acceptance, journal-before-commit order and bounded search remain unchanged.",
+    "The writer lease and synchronous search make the selector stable during streaming. Each get(index) token is checked against next_token and excluded flags; covered count must equal the initial native count plus exactly committed gains.",
+    "Little-endian uint32 output preserves colex order. Logical buffers contain at most16,384 tokens; memoryviews are explicitly released before buffers are discarded. Token, full byte-length, gap-count and source-stability checks run before snapshot publication.",
+    "The unchanged240MiB RSS callback runs while live chunks exist, at the first chunk, every1,048,576 tokens and the final chunk; the original report-time cap check remains. No full selector copy is allocated by snapshot.",
+    "Incomplete files receive no final manifest/latest publication. Failure remains a failure; output does not promote any candidate source claim.",
+    "The independent diagnostic requires the exact unchanged27,639-original union/7,039,343 coverage/27,469 retained result before freshly reconstructing it. It compares every byte, hash, covered count and per-flag gap count against frozen Coverage.copy in separate phases.",
+    "The regression rejects invalid tokens, win/delegated tokens, count mismatches, changed next_token and RSS callback failure. It also requires the actual stream to finish within60seconds and normal runtime restoration.",
+    "A fresh zero-query private-worker snapshot and launch/process/export checks remain separate required diagnostics; this review does not claim those runs have passed."
+  ],
+  "native_or_python_executed": false,
+  "complete_source": false
+}

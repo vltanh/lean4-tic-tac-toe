@@ -1,0 +1,153 @@
+{
+  "format": "CHECKPOINT059-CANDIDATE-CONFIG-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Exact configuration/authority/version delta only. No native execution, original-journal replay, union-coverage or source-completeness claim.",
+  "inputs": {
+    "q33_005_jobs": {
+      "git_blob": "0c8d2f79cb531c7a27f1b786f7fa69fef9f3a3f0",
+      "bytes": 1028,
+      "sha256": "0cfa4bc73b77de96758e7fc63eff85c8b951cbd56d5cfa31b64b2b8e16a5acfd"
+    },
+    "q33_005_proposal": {
+      "git_blob": "434a5ae5018f382e3c95f4c032be6fe3a1e2c0df",
+      "bytes": 3583,
+      "sha256": "3426c55f0dc30e7ca5dde864217450fb0a2f274ca511e2fc767a607b2521e889"
+    },
+    "q33_005_workflow": {
+      "git_blob": "80135141d6373b7d9be6ec207e7564f7b4b323bc",
+      "bytes": 8734,
+      "sha256": "d32f6363543fb8deed334b1b308d7fe1edc2a26e0496ed5baa920460091e1a92"
+    },
+    "m24_004_driver": {
+      "git_blob": "a45b791af2d4c07f298f615a1410e701feae5111",
+      "bytes": 39177,
+      "sha256": "1907a32a2a074999515e6c4ae206757c072769101e73c9b76440d390c078d73f"
+    },
+    "m24_004_workflow": {
+      "git_blob": "16aa0dc22bc3ee943e18ec98e430f94f9a586130",
+      "bytes": 5428,
+      "sha256": "a036232ec98c30dc2d7eb9fb1385ab0b848fc2907a4ae5943879cb9264aad229"
+    },
+    "m24_004_readme": {
+      "git_blob": "f4fd2a2544b9bf37f39da48dd6bda90bacec4393",
+      "bytes": 2930,
+      "sha256": "91a54eeed1f43d09205482b71e69c08a154a5b598a4d63d2fc09440cf5af065b"
+    },
+    "m24_004_proposal": {
+      "git_blob": "18a5cb5a0d3454f40bfd0e1c25745cde94fbc12f",
+      "bytes": 2165,
+      "sha256": "cc66422b67e29be4afe55c71e79d07b19b8c3f7cc7c6e305e0ee95d7bad6e97b"
+    },
+    "m24_004_diff": {
+      "git_blob": "52ca55718f04eac3ad9a6b9752e763c5a64306ce",
+      "bytes": 5329,
+      "sha256": "af51436ad8e2401ac0099baf4c282f5dcec5f47bc7ded93c548febe22d0fc5df"
+    }
+  },
+  "quiet33": {
+    "previous_jobs_blob": "9459f190c95c63fa727ae76dcd5f03dc8831ba4d",
+    "previous_proposal_blob": "bbcb66565d7f819157c3820004a6a6de5a18321f",
+    "previous_workflow_blob": "8036cf6610d0d242971f126fc71dbf3ccc7fd1d0",
+    "six_core_file_pins_unchanged": true,
+    "exact_resume": {
+      "bytes": 13999567,
+      "sha256": "31396fbdcb10299e0ec96cb7129befbf55f31b51925b0286bdd96f2fad9a98ea",
+      "declared_originals": 23586,
+      "declared_attempts": 12684
+    },
+    "profiles": [
+      {
+        "name": "main_0",
+        "first_reply": 43,
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "growth": 0
+      },
+      {
+        "name": "main_1",
+        "first_reply": 90,
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "growth": 0
+      }
+    ],
+    "all_eight_rounds_quiet": true,
+    "queries": 1024,
+    "options": 256,
+    "per_query_seconds": 0.75,
+    "workflow_delta": "Only the pinned proposal Git blob changes; reviewed timing, preflight, cleanup, final-only output filter and export fallback are identical.",
+    "forcing_roots_remain_separate": true
+  },
+  "main24": {
+    "donor_wrapper_blob": "8393746ab2970081683f6b843d15d214dc3da2f2",
+    "actual_changed_lines": [
+      24,
+      31,
+      32,
+      33,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      71,
+      72,
+      73,
+      74,
+      272,
+      424,
+      437,
+      438,
+      439,
+      487,
+      546,
+      574,
+      576,
+      603,
+      615,
+      673
+    ],
+    "changed_line_count": 26,
+    "driver_delta": "Exact immutable authority and positive/attempt seed pins, counts, provenance/version labels and two profile schedules only.",
+    "seeds": {
+      "originals": 16005,
+      "attempts": 19044,
+      "authority_commit": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae"
+    },
+    "profiles": [
+      {
+        "name": "reply90_axis2",
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "first_reply": 90
+      },
+      {
+        "name": "reply92_axis1",
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "first_reply": 92
+      }
+    ],
+    "frozen_candidate001_and_preflight_pins_unchanged": true,
+    "fresh_zero_query_reconstruction_unchanged": true,
+    "all_six_round_budgets_and_actual_admission_unchanged": true,
+    "managed_cleanup_and_exports_unchanged": true,
+    "workflow_delta": "Package/group/artifact paths, exact driver checksum and matrix profile label updated consistently; authentication, read-only permissions, pinned Actions, dependency preflight and always-export conditions unchanged."
+  },
+  "findings": [],
+  "resource_scope": "These configuration deltas do not alter selector allocation lifetimes or increase any RSS limit. The separately reported main60 memory issue is not resolved or assessed by this configuration-only audit.",
+  "no_peer_edits": true
+}

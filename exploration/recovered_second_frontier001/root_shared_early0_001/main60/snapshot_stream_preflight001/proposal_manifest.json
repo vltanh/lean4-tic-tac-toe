@@ -1,0 +1,89 @@
+{
+  "format": "MAIN60-BOUNDED-SNAPSHOT-REGRESSION-PROPOSAL-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "execution_status": "not executed; fresh Actions regression required",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "source_checkpoint": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "failure_run": 48969066528,
+  "failure_head": "f42a04b350b452da41f0342fef42ad37f263fcff",
+  "failure_jobs": {
+    "axis0": 150615460340,
+    "axis1": 150615460644
+  },
+  "recovered_exact_logs": [
+    {
+      "profile": "axis0",
+      "blob": "c8158bb0d835bafa45b1136c75e39b7c9a1526d2",
+      "bytes": 3269,
+      "sha256": "0999435d501ea2a3d068bdd0877eb0afb58083b6981e8c9fb8371ee600c063e1"
+    },
+    {
+      "profile": "axis1",
+      "blob": "bf70dc3b7bd4c1341e747d05abcc084e7e0c18b3",
+      "bytes": 2389,
+      "sha256": "059c48d2a96ee804754d77e96fd14b89cc724fcf5d1e5faabd909e3a7d6c2a8e"
+    }
+  ],
+  "unchanged_strict_baseline": {
+    "originals": 15137,
+    "coverage": 6672833
+  },
+  "unchanged_fresh_union": {
+    "originals": 27639,
+    "retained": 27469,
+    "coverage": 7039343,
+    "remaining": {
+      "0": 117461,
+      "1": 11,
+      "2": 3415,
+      "3": 15
+    }
+  },
+  "private_worker_donor": {
+    "git_blob": "d8f881263ab3e77218e5686904abc16ca642cc76",
+    "bytes": 15652,
+    "sha256": "f2174c2433c4ea5fdb65d455f9a9ed97c27bc3093be555cf696ae2461fd47f0f"
+  },
+  "native_marking_engine_runtime_unchanged": true,
+  "changes": [
+    "private snapshot stream and gain bookkeeping only",
+    "64 KiB live chunks through unchanged in-process native get API",
+    "unchanged 240 MiB cap and report-time check",
+    "fresh full-byte/count/gap comparison; stream scan <=60 seconds",
+    "zero-query private worker snapshot with exact new input lease"
+  ],
+  "full_replay_or_source_claim": false,
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py",
+      "blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_snapshot_v4.py",
+      "blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f",
+      "bytes": 15781,
+      "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/verify.py",
+      "blob": "1317f71a20e47734d20ba78029af85cace871931",
+      "bytes": 10012,
+      "sha256": "13024e9b1334d6bd64b8dccf4ff31df65213283ec5d8e3989bfb48e1622ddbce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream_preflight001/README.md",
+      "blob": "9cfa335a2039b0a1ea2d532552f7e76612419f16",
+      "bytes": 5717,
+      "sha256": "e78bfd1f3f4ba0e65b36b3c40a4752f7a42d4a1c2015ee8440678abc6a7d38ac"
+    },
+    {
+      "path": ".github/workflows/main60_snapshot_stream_regression001.yml",
+      "blob": "533a4d6419e43c584609ecb7f688fed44ac46aff",
+      "bytes": 11114,
+      "sha256": "d2e7dad01e705611e778aa3147898fae82bd59308c158aa1d5030ae259232c48"
+    }
+  ]
+}

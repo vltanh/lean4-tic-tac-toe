@@ -1,0 +1,174 @@
+name: Continue shared early33 main candidates
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/quiet33_candidate_recovery.yml'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/candidate_code.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/seed_inventory.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/prepare.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/preflight.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/driver.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/jobs.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/proposal_manifest.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quiet33-main-recovery-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  TASK_QUIET33: exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001
+  TASK_QUIET33_PROPOSAL: 434a5ae5018f382e3c95f4c032be6fe3a1e2c0df
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+  PYTHONHASHSEED: '0'
+  PYTHONOPTIMIZE: ''
+
+jobs:
+  candidates:
+    name: Bounded candidates (${{ matrix.job }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [main_0, main_1]
+    env:
+      TASK_JOB: ${{ matrix.job }}
+      TASK_RUN: ${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Checkout the exact workflow commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          path: research
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate all recovery files before execution
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import hashlib, json, os, shutil, sys
+          from pathlib import Path, PurePosixPath
+          assert sys.version_info[:2] == (3, 11) and __debug__ and shutil.which("g++")
+          root = Path(os.environ["GITHUB_WORKSPACE"]) / "research"
+          task = root / os.environ["TASK_QUIET33"]
+          def pairs(items):
+              result = dict(items)
+              assert len(result) == len(items), "Duplicate JSON keys"
+              return result
+          def git_blob(raw):
+              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+          raw = (task / "proposal_manifest.json").read_bytes()
+          assert git_blob(raw) == os.environ["TASK_QUIET33_PROPOSAL"]
+          proposal = json.loads(raw, object_pairs_hook=pairs)
+          assert proposal["format"] == "QUIET33-CANDIDATE-PROPOSAL-V1"
+          assert proposal["checkpoint"] == "5279888b1570ea6da9961609257b2dcfebdc423f"
+          assert proposal["candidate_only"] is True and proposal["complete_source"] is False
+          for name, pin in proposal["files"].items():
+              rel = PurePosixPath(name)
+              assert not rel.is_absolute() and ".." not in rel.parts and str(rel) == name
+              path = task.joinpath(*rel.parts)
+              assert path.is_file() and not path.is_symlink() and path.resolve().is_relative_to(task.resolve())
+              content = path.read_bytes()
+              assert len(content) == pin["bytes"] and hashlib.sha256(content).hexdigest() == pin["sha256"]
+              assert git_blob(content) == pin["git_blob"]
+              if name.endswith(".py"):
+                  compile(content.decode(), str(path), "exec")
+          print(json.dumps({"proposal": os.environ["TASK_QUIET33_PROPOSAL"],
+                            "files": len(proposal["files"]), "candidate_only": True,
+                            "complete_source": False, "python_files_compile": True}), flush=True)
+          PY
+      - name: Run isolated preflight and bounded restartable search
+        timeout-minutes: 95
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_QUIET33/driver.py" \
+            --repository "$GITHUB_WORKSPACE/research" \
+            --proposal-blob "$TASK_QUIET33_PROPOSAL" \
+            --work "$RUNNER_TEMP/quiet33-$TASK_JOB" \
+            --artifact "$GITHUB_WORKSPACE/quiet33-artifact-$TASK_JOB" \
+            --job "$TASK_JOB" --budget-seconds 5400 \
+            2>&1 | tee "$RUNNER_TEMP/quiet33-$TASK_JOB-driver.log" | python3 -u -c '
+          import json, sys
+          for line in sys.stdin:
+              if line.startswith(("QUIET33_RECOVERY_BUNDLE ", "QUIET33_RECOVERY_CHUNK ")):
+                  value = json.loads(line.split(" ", 1)[1])
+                  if value["label"] != "final":
+                      continue
+              sys.stdout.write(line)
+              sys.stdout.flush()
+          '
+      - name: Preserve raw journals if an interrupted driver could not export
+        if: always()
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import base64, gzip, hashlib, json, os, shutil
+          from pathlib import Path
+          job = os.environ["TASK_JOB"]
+          root = Path(os.environ["RUNNER_TEMP"]) / ("quiet33-" + job)
+          artifact = Path(os.environ["GITHUB_WORKSPACE"]) / ("quiet33-artifact-" + job)
+          artifact.mkdir(parents=True, exist_ok=True)
+          log = Path(os.environ["RUNNER_TEMP"]) / ("quiet33-" + job + "-driver.log")
+          if log.is_file():
+              shutil.copyfile(log, artifact / "driver.log")
+          if (artifact / "final/summary.json").is_file():
+              print("QUIET33_OUTER_BACKUP skipped: stopped-driver export exists", flush=True)
+              raise SystemExit(0)
+          frame = "main" if job.startswith("main_") else "midpoint"
+          output = root / "checkpoint" / os.environ["TASK_QUIET33"] / "discovery" / frame
+          def meta(raw):
+              return {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+          files = {}
+          for name in ("inputs.json", "positive.jsonl", "attempts.jsonl", "restart.json"):
+              path = output / name
+              if path.is_file() and not path.is_symlink():
+                  raw = path.read_bytes()
+                  files[name] = {**meta(raw), "encoding": "base64",
+                                 "content": base64.b64encode(raw).decode()}
+          value = {"format": "QUIET33-RAW-CANDIDATE-BACKUP-V1",
+                   "checkpoint": "5279888b1570ea6da9961609257b2dcfebdc423f",
+                   "job": job, "frame": frame, "candidate_only": True,
+                   "complete_source": False, "records_validated": False,
+                   "reason": "No stopped-driver final summary; raw recovery only",
+                   "files": files}
+          raw = (json.dumps(value, sort_keys=True, separators=(",", ":")) + "\n").encode()
+          compressed = gzip.compress(raw, compresslevel=6, mtime=0)
+          (artifact / "outer_raw_backup.json.gz").write_bytes(compressed)
+          payload = base64.b64encode(compressed).decode()
+          chunks = [payload[i:i+16384] for i in range(0, len(payload), 16384)]
+          pin = meta(compressed)
+          print("QUIET33_RAW_BACKUP " + json.dumps(
+              {"job": job, "candidate_only": True, "complete_source": False,
+               "records_validated": False, "uncompressed": meta(raw),
+               "compressed": pin, "chunks": len(chunks)}, sort_keys=True), flush=True)
+          for i, chunk in enumerate(chunks):
+              print("QUIET33_RAW_BACKUP_CHUNK " + json.dumps(
+                  {"job": job, "index": i, "total": len(chunks),
+                   "compressed_sha256": pin["sha256"], "base64": chunk},
+                  sort_keys=True), flush=True)
+          PY
+      - name: Upload candidate recovery and diagnostic artifacts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: quiet33-candidates-${{ matrix.job }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: quiet33-artifact-${{ matrix.job }}
+          if-no-files-found: warn
+          retention-days: 30
+          compression-level: 0

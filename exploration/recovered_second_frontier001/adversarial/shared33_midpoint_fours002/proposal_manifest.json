@@ -1,0 +1,53 @@
+{
+  "format": "SHARED33-MIDPOINT-FINITE-LAUNCH-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "0c7719faa9c0f5d079e1d9336fa7dc3a09d2ad9e",
+  "files": {
+    "authority.json": {
+      "blob": "ca8c19c7e60739b169f932ac0b9c6eb93daa1885",
+      "bytes": 6839,
+      "sha256": "4a6a159a7977d909ac7d9b938fefe55bc9baf7ca46ab7cbf00c0d81c7d453822"
+    },
+    "geometry.py": {
+      "blob": "ed423920d1801e10f69fc6ba1a1f214ac4fcbf3f",
+      "bytes": 3973,
+      "sha256": "e8a1eac3d40e71a9dd76d5415dbb14ae42df6ed0bf2b27b4ed660a4528e6d1e1"
+    },
+    "boundary.py": {
+      "blob": "ebd4dcfbbd999f63f98eaececbbfa472562ea5fe",
+      "bytes": 4341,
+      "sha256": "e5353a3824a955768b53ee67f7e30c68a781ee311f25e5c6f6ca6b578f56636f"
+    },
+    "prepare.py": {
+      "blob": "e049b5df75fa96e936cafc4edaafeaea0640212b",
+      "bytes": 4278,
+      "sha256": "b8fbbd0e6484e7c7f8052645177cfa925b7087fd74508e4b79a2191354d4ec3a"
+    },
+    "materialize.py": {
+      "blob": "d209cecd8dafb55542ff69acb87a275bd4559fff",
+      "bytes": 22274,
+      "sha256": "ed6f6a84e7efbe560845fcb69da10daa3b64a265b664b7e5f7a1ace04a10b623"
+    },
+    "driver.py": {
+      "blob": "83492ebb49c643566e58a30cb7a2b71e99e68374",
+      "bytes": 14982,
+      "sha256": "8aaa1a02d28e16d6fdeb274305de466643b30b4139456911995d9bd8cd98fb42"
+    },
+    "README.md": {
+      "blob": "1287d8ff179fcf9e023b795695f0f9f30f28bb90",
+      "bytes": 4054,
+      "sha256": "990156d74c3f9baf9806bc667388a5b21b38484760f5aa3e7954dd7b883bf819"
+    },
+    "seed_candidate.json": {
+      "blob": "12e3e6ac3df70b1cfee3406a90d56a76063877bf",
+      "bytes": 278351,
+      "sha256": "36295ddf31fcd8dff93a749db573bd3837186eeb091e38d1922ef492d24a8ff1"
+    }
+  },
+  "scope": "Fresh-lease extension from 9,600 exact originals and the incomplete first candidate catalog; no source completion claim.",
+  "first_run_remaining_unknown": 239,
+  "seed_actual_certificates_rechecked": true,
+  "candidate_reconstruction_order": "reverse_input_original_order",
+  "native_H7_or_H8_queries": 0
+}

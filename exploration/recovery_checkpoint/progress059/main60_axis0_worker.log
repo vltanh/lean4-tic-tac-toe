@@ -1,0 +1,32 @@
+/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp: In member function ‘int {anonymous}::Finder::fixed({anonymous}::Bits, {anonymous}::Bits, int, int, int, const int*, int, {anonymous}::Mask*)’:
+/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/native_finder.cpp:282:170: warning: narrowing conversion of ‘(({anonymous}::Finder*)this)->{anonymous}::Finder::rng.std::mersenne_twister_engine<long unsigned int, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>::operator()()’ from ‘std::mersenne_twister_engine<long unsigned int, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>::result_type’ {aka ‘long unsigned int’} to ‘uint32_t’ {aka ‘unsigned int’} [-Wnarrowing]
+  282 |      for(Mask m:masks){Bits physical=0;for(Mask a=m;a;){Mask b=a&-a;a^=b;physical|=bit(inverse[axis][z][std::countr_zero(b)]);}options[z].push_back({m,physical,pc(m),rng()});}
+      |                                                                                                                                                                       ~~~^~
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py", line 263, in run
+    with r.commit_section():snapshot()
+                            ^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py", line 210, in snapshot
+    **r.runtime.collect_and_check()}
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/last4_early104_guards/runtime.py", line 98, in collect_and_check
+    assert rss <= 240*1024, ("RSS ceiling exceeded", rss, collected)
+           ^^^^^^^^^^^^^^^
+AssertionError: ('RSS ceiling exceeded', 251620, 7)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py", line 295, in <module>
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB);run(a)
+                                                  ^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py", line 268, in run
+    if ready:snapshot()
+             ^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_v3.py", line 210, in snapshot
+    **r.runtime.collect_and_check()}
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/last4_early104_guards/runtime.py", line 98, in collect_and_check
+    assert rss <= 240*1024, ("RSS ceiling exceeded", rss, collected)
+           ^^^^^^^^^^^^^^^
+AssertionError: ('RSS ceiling exceeded', 279592, 25)

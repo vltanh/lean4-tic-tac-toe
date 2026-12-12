@@ -1,0 +1,73 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT059-V1",
+  "parent": "fa8e1b5e0f8b377fcf3c66488dcfad24c9f982ae",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr": {
+    "number": 3,
+    "head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+    "successful_checks": 121,
+    "status": "open"
+  },
+  "midpoint": {
+    "run": 48969066516,
+    "total": 246905,
+    "required": 246905,
+    "profiles": [
+      {
+        "name": "midpoint_0",
+        "coverage": 246422,
+        "remaining": {
+          "quiet": 439,
+          "four": 44
+        }
+      },
+      {
+        "name": "midpoint_1",
+        "coverage": 246846,
+        "remaining": {
+          "quiet": 15,
+          "four": 44
+        }
+      }
+    ],
+    "merged_originals": 12353,
+    "merged_attempts": 18412,
+    "union": {
+      "bytes": 12650842,
+      "sha256": "a47a6bfed01fd56ac62faccfd6e6f5c6dc6efccd8c2595c6da2f8ec6f056bd51",
+      "git_blob": "213d82d313f10a6670fdc857e40af76ac3927939"
+    },
+    "normalized": {
+      "bytes": 870492,
+      "sha256": "60bad38683de7ecbced9771b7974ecfc4ab38acd70fe13e7b8f23bb12848cf62",
+      "git_blob": "989c51beaf968c3512148d3f3863668f7e907fe7"
+    },
+    "merged_coverage_unknown": true,
+    "complete_source": false
+  },
+  "midpoint_forced56": {
+    "previous_candidate_complete_roots": 17,
+    "previous_UNKNOWN_H8": 239,
+    "extension002_originals": 9600,
+    "extension002": "launched by this checkpoint; result pending",
+    "source_gate_required": true
+  },
+  "main60": {
+    "failure_run": 48969066528,
+    "observer_run": 48971039135,
+    "cause": "Unchanged 240MiB RSS guard at worker_v3.snapshot after Coverage.copy",
+    "exact_union_originals": 27639,
+    "exact_union_coverage": 7039343,
+    "partial_originals_preserved_separately": 645,
+    "isolated_memory_gate": "launched by this checkpoint; full byte/count/flag equivalence, live-chunk 240MiB, <=60s streaming and fresh zero-query private-worker snapshot required"
+  },
+  "continuation_drafts": {
+    "main24_originals": 16005,
+    "main33_originals": 23586,
+    "launched": false,
+    "blocked_by": "Known shared snapshot copy memory risk; private worker bindings require successful regression gate first"
+  },
+  "proof_boundary": "These are candidates and bounded diagnostics. No full midpoint source, first-move class or opening theorem is added."
+}
