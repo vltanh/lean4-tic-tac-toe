@@ -74,7 +74,14 @@ jobs:
               return {"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),
                       "git_blob":hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()}
           def match(raw,pin):
+              assert {"bytes","sha256"}<=set(pin)<={"bytes","sha256","git_blob","records"},pin
               actual=meta(raw)
+              if "records" in pin:
+                  assert type(pin["records"]) is int and pin["records"]>=0
+                  lines=raw.split(b"\n")
+                  assert lines[-1]==b"" and len(lines)-1==pin["records"],pin
+                  assert all(isinstance(parse(line),dict) for line in lines[:-1]),pin
+                  actual["records"]=len(lines)-1
               assert all(actual[k]==v for k,v in pin.items()),pin
               return actual
           raw=(task/"authority.json").read_bytes();ap=meta(raw)

@@ -1,0 +1,128 @@
+{
+  "format": "MAIN60-XY-INTERSECTION-FOUR-FORK-EXACT-REUSE-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "inputs": {
+    "intersection_classification": {
+      "git_blob": "510ae04eebc232bd56da27e1f04d1b25b81c1bfb",
+      "bytes": 4165,
+      "sha256": "9a4b29426a091e0615f848f08f5eaa72adb4e371eff0bb44e472ba6c6165fa9e"
+    },
+    "completed_ten_candidate": {
+      "git_blob": "41a9cc249d25184a394c69495ebb43b104c1bf49",
+      "bytes": 67564,
+      "sha256": "d7d88107468e6a7f95e93b20020e8998e4e0c71da3ecf5621c8e47bc336b9a1f"
+    },
+    "completed_ten_cold_receipt": {
+      "git_blob": "8c97fa5741cc4358a3c7286dc1abf457925b22ef",
+      "bytes": 5724,
+      "sha256": "3ef0ef51353e9fad66c2efac70c751cfb9718e0516301a3eeec6dffb4f2470d7"
+    }
+  },
+  "exact_same_board_forks": [
+    {
+      "index": 6914,
+      "reply": 6,
+      "x7": [
+        0,
+        1,
+        11,
+        18,
+        21,
+        24,
+        120
+      ],
+      "after_o7": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_x8_children": 111,
+      "root_remaining": 1
+    },
+    {
+      "index": 6919,
+      "reply": 6,
+      "x7": [
+        0,
+        1,
+        16,
+        18,
+        21,
+        24,
+        120
+      ],
+      "after_o7": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_x8_children": 111,
+      "root_remaining": 1
+    },
+    {
+      "index": 3454257,
+      "reply": 26,
+      "x7": [
+        0,
+        1,
+        51,
+        78,
+        101,
+        104,
+        120
+      ],
+      "after_o7": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_x8_children": 111,
+      "root_remaining": 1
+    },
+    {
+      "index": 3454280,
+      "reply": 26,
+      "x7": [
+        0,
+        1,
+        76,
+        78,
+        101,
+        104,
+        120
+      ],
+      "after_o7": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "legal_x8_children": 111,
+      "root_remaining": 1
+    }
+  ],
+  "transport_required": false,
+  "all_four_in_completed_ten": true,
+  "existing_actual_terminal_occurrences": 444,
+  "old_cold_receipt_complete_exact_subset": true,
+  "new_certificate_replay": false,
+  "no_new_fork_repair_needed_for_the_intersection": true,
+  "whole_main60_gate_still_required": true,
+  "scope": "All four fork roots in the independently classified7087 intersection are literally present in the completed ten-fork subset. This is exact reuse membership/shape checking, not a fresh replay or a new whole-source claim."
+}

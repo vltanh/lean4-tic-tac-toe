@@ -1,0 +1,82 @@
+{
+  "format": "MAIN24-H9-PREIMPORT-RECORDS-FIX-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "components",
+  "scope": "Narrow correction to the generic workflow pin reader; supersedes only that part of the original outer audit. No source or candidate execution.",
+  "original_outer_review": {
+    "git_blob": "f79ba632948025c6f55ff2be5e90b105837399e8",
+    "bytes": 6621,
+    "sha256": "fdac5eae7da7f3e50377de4f9161840479bc4bfafd868cf8bb40baad6d31ea27"
+  },
+  "workflow": {
+    "git_blob": "d85db628c07a9e4c5420f2e95534ada55849b720",
+    "bytes": 11334,
+    "sha256": "ab65dee52188cbd1ee229da6e175fbf03e63d2504deecdf4e28148441e4e0f0e"
+  },
+  "delta": {
+    "git_blob": "04606c303270caabf65d261b04bc2b4bb0761912",
+    "bytes": 3062,
+    "sha256": "48353487da051d4106a7a7b30fa8c0e4da476b9050b0ac2bbd9f45e91792988c"
+  },
+  "unchanged": {
+    "authority": {
+      "git_blob": "14fba2a8cd241757d33dca0db2bd6ce8dc01714f",
+      "bytes": 54965,
+      "sha256": "80f4cbc4220eb676692bff11b0aa89a5c7ed4278f7dc9290df842e09bcdb7fd5"
+    },
+    "proposal": {
+      "git_blob": "cd9d1d39fa244d01297b72422eb30445e9ed571f",
+      "bytes": 7966,
+      "sha256": "0c733da595dabf7f3b4c925ef71d2c81143e3021ca3488d22256ffe1c148d9ef"
+    },
+    "driver": {
+      "git_blob": "749080b129e12f8878cd6e6523068e6daf460909",
+      "bytes": 15794,
+      "sha256": "4910f87f51bfa5793c9a8e063faa8393468efd9bccd666904fb5612720c7f505"
+    },
+    "boundary": {
+      "git_blob": "93f78cad948883e1a3c06f0f83b96eff0b038233",
+      "bytes": 12936,
+      "sha256": "0e45bd54f0e4d1e66190c2b9c487a7b197eed84605c2f127822c7c2010280daa"
+    }
+  },
+  "independently_observed_pin_extras": [
+    {
+      "path": "exploration/recovery_checkpoint/progress058/main24_positive_union004.jsonl",
+      "extra": {
+        "records": 16005
+      }
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress067/main24_reply90_axis2_new_positive004_stream001.jsonl",
+      "extra": {
+        "records": 3051
+      }
+    }
+  ],
+  "checks": [
+    "Mechanically applied the sole declared match() replacement to the exact reviewed75e9bda5 workflow and reproduced the entire d85db628 file byte-for-byte.",
+    "Scanned all105 authority pins: precisely the two immutable original journals contain optional records metadata, with counts16005 and3051. Every pin fits the new exact key allowlist.",
+    "The corrected reader still requires bytes/SHA256 and compares every declared hash field, including Git identity. It additionally derives records only from a complete trailing-LF stream, an exact nonnegative integer count and strict JSON objects.",
+    "The existing duplicate-key and nonfinite JSON rejection is retained through parse(). Empty/blank malformed records, a torn final record, wrong count or unknown pin field cannot pass.",
+    "Independently read runtime boundary.authenticate/inputs/recheck, prepare and cold pin construction: they already select bytes/SHA and check Git identity separately; no analogous records KeyError remains in those paths.",
+    "The proof/candidate files, authority, proposal, child CLI, query/240MiB budgets, cold reserve, process cleanup, stopped export and permissions are unchanged."
+  ],
+  "failure_provenance": {
+    "run": 49020563304,
+    "job": 150780938007,
+    "head": "9d5c826fe8e45a7f7f7035d1b983c7fa408360a9",
+    "reported_stage": "pre-import workflow match()",
+    "native_execution_in_failed_stage": false
+  },
+  "findings_requiring_change": [],
+  "execution": {
+    "Python": false,
+    "native": false,
+    "source_replay": false,
+    "Actions": false,
+    "ref_writes": false
+  },
+  "limitations": "The corrected launch still requires fresh preflight, reconstruction, actual admission and independent cold replay. This review does not promote any candidate or opening claim.",
+  "suggested_path": "exploration/recovered_second_frontier001/winning_attack/main24_h9_complement001/reviews/components_records_fix001.json"
+}
