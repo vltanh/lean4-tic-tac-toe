@@ -1,0 +1,113 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 150782939337,
+      "run_id": 49021184847,
+      "workflow_name": "Repair the main24 H9 complement",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49021184847",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjG10QyQ",
+      "head_sha": "1efed80f2164d11688b293434592886471c6ca34",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150782939337",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49021184847/job/150782939337",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T20:16:08Z",
+      "started_at": "2026-12-12T20:16:10Z",
+      "completed_at": null,
+      "name": "Exact 33-parent H9 complement",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T20:16:11Z",
+          "completed_at": "2026-12-12T20:16:13Z"
+        },
+        {
+          "name": "Checkout the exact package and immutable basis",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T20:16:13Z",
+          "completed_at": "2026-12-12T20:16:34Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T20:16:34Z",
+          "completed_at": "2026-12-12T20:16:34Z"
+        },
+        {
+          "name": "Authenticate all code, prior data and the unchanged bootstrap before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T20:16:34Z",
+          "completed_at": "2026-12-12T20:16:36Z"
+        },
+        {
+          "name": "Fresh preparation, bounded H9 repair and independent recursive cold replay",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-12T20:16:36Z",
+          "completed_at": null
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Preserve every original seed, partial book, journal and diagnostic",
+          "status": "pending",
+          "conclusion": null,
+          "number": 8,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "pending",
+          "conclusion": null,
+          "number": 15,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Checkout the exact package and immutable basis",
+          "status": "pending",
+          "conclusion": null,
+          "number": 16,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150782939337",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005529,
+      "runner_name": "GitHub Actions 1000005529",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

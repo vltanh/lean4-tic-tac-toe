@@ -1,0 +1,78 @@
+{
+  "format": "MAIN60-XY-FRESH-CHECK-CONSUMER-CONTEXT-V1",
+  "context": {
+    "run": 49020563251,
+    "job": 150780937624,
+    "attempt": 1,
+    "head": "9d5c826fe8e45a7f7f7035d1b983c7fa408360a9"
+  },
+  "complete_fresh_candidate_reconstruction": true,
+  "complete_source": false,
+  "authority": {
+    "git_blob": "28af406594c5208d9d64b31b4444c500a385399e",
+    "bytes": 41787,
+    "sha256": "911e96339878f38bbe516c20fe6c3557cd3eeca7515a5f5d8dc36b1b22999603"
+  },
+  "source_authority": {
+    "git_blob": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+    "bytes": 30828,
+    "sha256": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40"
+  },
+  "archive": {
+    "git_blob": "d2ac2e592f70992a181b1bc70c3f35489412aebe",
+    "bytes": 15711,
+    "sha256": "d16d53104300b39f87882e12b073f14b65aea9e834351cc4cb7de6cf21d77087"
+  },
+  "helpers": {
+    "codec": {
+      "git_blob": "6a0340f29a835aa4fbe5558e911e11eb0abfa4fe",
+      "bytes": 5846,
+      "sha256": "b12ed72696303d1eec6834a5e56da20ad0a784450df5b85a3d948980c17928e5"
+    },
+    "primitives": {
+      "git_blob": "22e94471105ca56b80a348738fbc37aae977bfaa",
+      "bytes": 38732,
+      "sha256": "a6b15d52c461d72677c1e1c6b369f422a240ace002e3ef3987133e47258cc349"
+    },
+    "log_helpers": {
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f"
+    }
+  },
+  "consumer": {
+    "git_blob": "0f4a73ed09e55d6f0182b1a44a6a8789490fcced",
+    "bytes": 21401,
+    "sha256": "f29e769ad1c1b5f93f3cc77e5da26e6e69874703bb06889615561fdcd1713a08"
+  },
+  "review": {
+    "git_blob": "cf2449e923aa0ebf431fdcbe7d267a7287de1aa5",
+    "bytes": 5114,
+    "sha256": "3dc3a32b36f39653edd4d3dff2347b6755fcafd326be6e8ea6cb3bef207c766e"
+  },
+  "original_source_failure_preserved": true,
+  "source_or_opening_completion_claim": false,
+  "input_rehash_scope": "Fresh Actions checker/status rehashed all current files. Pure-V8 consumers authenticate exact exported bytes and the complete declared maps without rerunning source/native code.",
+  "artifact_only_arrays": {
+    "check/baseline_selector.bin": {
+      "bytes": 28640980,
+      "sha256": "04f00811105186d9b38703045d513fe1db4a943e75ef78f973a5feeb2681599a"
+    },
+    "check/baseline_retained.json": {
+      "bytes": 2508334,
+      "sha256": "fba0aeb02daded8791a3adf600bdd82a52fc3f0ab9b92a0d3a44bbf13835ce2c"
+    },
+    "check/selector.bin": {
+      "bytes": 28640980,
+      "sha256": "69961df8ede97f1e2e1b8e98869cbc1cfa6d4cbdfc2ae1854b37d7daed1e83c3"
+    },
+    "check/classification.bin": {
+      "bytes": 7160245,
+      "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+    },
+    "check/retained.json": {
+      "bytes": 3132634,
+      "sha256": "71a3034361728d31f6451afd0408af6a79edfa9ed368b554e8f97a6945f2188b"
+    }
+  }
+}

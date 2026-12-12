@@ -1,0 +1,122 @@
+{
+  "format": "MAIN60-XY-FRESH-RESULT-CONSUMER-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "adversarial",
+  "files": {
+    "consumer.js": {
+      "git_blob": "0f4a73ed09e55d6f0182b1a44a6a8789490fcced",
+      "bytes": 21401,
+      "sha256": "f29e769ad1c1b5f93f3cc77e5da26e6e69874703bb06889615561fdcd1713a08"
+    },
+    "synthetic_regression.js": {
+      "git_blob": "b560cc66a205d67b7150d360fc4c2802e0c29bef",
+      "bytes": 6235,
+      "sha256": "0d8a1f660fa16b1380a9f986fbd429a28aeb7a33384a7422521bcd59b3566af4"
+    },
+    "synthetic_regression.json": {
+      "git_blob": "3ca33c4b08eb36a7d20fa2e998558e5c20c139c1",
+      "bytes": 2112,
+      "sha256": "d0cb8f9f29c100a88b22bacd939dfad5ca6bc35393b103370d84a27ada90a80c"
+    }
+  },
+  "scope": "Static parser/current-proof closure/semantic scope review, exact31-case reexecution, independent fetch and validation of the actual successful fresh-only job log.",
+  "references": {
+    "authority": {
+      "git_blob": "28af406594c5208d9d64b31b4444c500a385399e",
+      "bytes": 41787,
+      "sha256": "911e96339878f38bbe516c20fe6c3557cd3eeca7515a5f5d8dc36b1b22999603"
+    },
+    "source_authority": {
+      "git_blob": "bc56b738268957069eddb0aaef2ac1b821a7ed7c",
+      "bytes": 30828,
+      "sha256": "ec4d9ef10978c7ab2322a4e11390043003ee3337ea6ad72fa92a042a9fe92e40"
+    },
+    "archive": {
+      "git_blob": "d2ac2e592f70992a181b1bc70c3f35489412aebe",
+      "bytes": 15711,
+      "sha256": "d16d53104300b39f87882e12b073f14b65aea9e834351cc4cb7de6cf21d77087"
+    }
+  },
+  "actual_job": {
+    "run": 49020563251,
+    "job": 150780937624,
+    "attempt": 1,
+    "head": "9d5c826fe8e45a7f7f7035d1b983c7fa408360a9"
+  },
+  "checks": [
+    "Strict unique-key JSON, bounded canonical base64, full gzip/raw/member hashes and run/head/attempt/output checks preserve exact source identity.",
+    "Numbered envelopes distinguish complete retries from diagnostic-delimited/torn attempts; all complete retries must be byte-identical. Incomplete metadata cannot promote a candidate or source.",
+    "Independently reconstructed92 old static/105 prepared and118 current static/150 before-lease/151 report closures. Recreated copy provenance is canonical and exact.",
+    "Successful validation requires the new receipt/manifest/marker and all exact fresh counters, old failed-run status, source journal lease pins, GC64/live240MiB boundaries and candidate-only scope.",
+    "Artifact-only selector/classification/retained arrays are bound by the fresh gate report. This V8 consumer does not claim to rerun their native construction.",
+    "The remaining list is hash-bound, sorted, unique and domain-bounded. As an additional independent review check, every fresh zero was confirmed in the authenticated old zero set and its intersection list equals the exact old7087 list.",
+    "The original failed source run remains failed; only the new no-search reconstruction is accepted as successful."
+  ],
+  "executed_v8": {
+    "supplied_synthetic_cases": 31,
+    "supplied_result_reproduced_exactly": true,
+    "independently_fetched_original_log": {
+      "bytes": 254622,
+      "sha256": "32fcc43c3c32fff80a23be7dcddc8dce6ca1002d43d47983d5f4886985e573e5"
+    },
+    "complete_envelopes": 1,
+    "incomplete_attempts": [],
+    "raw": {
+      "bytes": 495321,
+      "sha256": "ce7cc72ee6ad739e1f2f8c99b08448a213ce197ddf7f20b984060af544f5ee4d"
+    },
+    "gzip": {
+      "bytes": 157480,
+      "sha256": "1b31b5efeb751638ef9e05bb8be13d73d7cae701d3bfd19413f595556d3e9298"
+    },
+    "member_count": 11,
+    "actual_fresh_receipt": {
+      "bytes": 56496,
+      "sha256": "a6bb586366077fbcf6d670c7aca4b4373e5df7b79ec0000f566f320c682515ce"
+    },
+    "manifest": {
+      "bytes": 939,
+      "sha256": "d40794cb5eb2e57f531781bc48feed7f07a12506d07e9603288dad126757ab11"
+    },
+    "completion": {
+      "bytes": 23384,
+      "sha256": "27f51ac5b8e0a5275482b740a39779dd2cbb0ce926b4e5313ecb25484cbc6be9"
+    },
+    "all_actual_member_hashes_checked": true,
+    "independent_fresh_zero_classification": {
+      "0": 5915,
+      "1": 0,
+      "2": 3165,
+      "3": 5
+    },
+    "remaining_fork_indices": [
+      6914,
+      6919,
+      3454257,
+      3454280,
+      4398027
+    ],
+    "all_five_forks_in_existing_completed_ten": true,
+    "covered": 7151149,
+    "input_originals": 43826,
+    "retained_originals": 43631,
+    "fresh_check_seconds": 339.8542973,
+    "final_rss_kib": 207268
+  },
+  "expected_next_self_XY": {
+    "original_intersection": 7087,
+    "remaining_possible_gain": 1998,
+    "by_flag_gain": {
+      "quiet": 1953,
+      "single_four": 44,
+      "fork": 1
+    },
+    "measured_now_only": "The new fresh-only report reproduced39897 gains from the original failed source journal; next-stage1998 gain is still conditional."
+  },
+  "limitations": [
+    "No Python/native execution or certificate replay by this reviewer.",
+    "No whole-main60 source or opening theorem.",
+    "Actual repository rehash and native/public replay were performed by the reviewed Actions gate; the consumer authenticates its evidence."
+  ],
+  "source_or_opening_completion_claim": false
+}
