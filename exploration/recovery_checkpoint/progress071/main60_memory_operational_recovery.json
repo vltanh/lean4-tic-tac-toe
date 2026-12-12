@@ -1,0 +1,52 @@
+{
+  "format": "MAIN60-MEMORY-OPERATIONAL-ROOT-RECOVERY-V1",
+  "source_head": "5f0eb90b075a31f83bad84d2e69599c103af8ff4",
+  "run": 48988879330,
+  "job": 150678564627,
+  "job_conclusion": "success",
+  "envelope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "gzip": {
+      "bytes": 41032,
+      "sha256": "00c8847dd830c9b78eab3cf1441fe01c7b40b5b45b2d2260d9d81101feb3f564"
+    },
+    "json": {
+      "bytes": 204239,
+      "sha256": "2030a4e2213c48cdf216bb84db7162c7e6c045e080207ba7e29a7335a0a133b7"
+    },
+    "members": 13,
+    "operational_gate_passed": true
+  },
+  "independent_root_checks": {
+    "frozen_inputs": 49,
+    "private_inputs": 62,
+    "measured_release_kib": 6996,
+    "full_flags_bytes": 7160245,
+    "full_selector_bytes": 28640980,
+    "retained_order_equal": true,
+    "stats_equal": true,
+    "smoke_queries": 32,
+    "new_originals": 31,
+    "final_covered": 7062450,
+    "final_retained": 29570,
+    "final_total_originals": 29740,
+    "complete_source": false
+  },
+  "verified": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/verified.json",
+    "blob": "ca0854b57d66448ff3809506af1c825eb9f9aa4b",
+    "bytes": 36335,
+    "sha256": "86b52d146115ece63d4644a52733e4f8acfbdbb7e6a1b99f658c5a4c29103c78"
+  },
+  "positive_suffix": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/runs/actions-48988879330-1/smoke/new_positive.jsonl",
+    "blob": "06196bb9744cad96931309df426c6676dd33d7bb",
+    "bytes": 9898,
+    "sha256": "69e40b93f3ab2bc5e5d1036e263fc9537aac6a02416421fcb50f657febb81592"
+  },
+  "all_13_members_and_raw_gzip_hashes_checked": true,
+  "unchanged_RSS_cap_KiB": 245760,
+  "complete_source": false,
+  "root_limit": "Full selectors and original-prefix rebuilds were checked by fresh bounded Actions phases; the root authenticated their receipts and every exported compact file, not a second full native reconstruction."
+}

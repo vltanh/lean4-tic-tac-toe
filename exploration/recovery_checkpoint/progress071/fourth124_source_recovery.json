@@ -1,0 +1,54 @@
+{
+  "format": "REMAINING-FOURTH124-SOURCE-ROOT-RECOVERY-V1",
+  "source_head": "5f0eb90b075a31f83bad84d2e69599c103af8ff4",
+  "run": 48988879377,
+  "job": 150678564779,
+  "job_conclusion": "success",
+  "envelope": {
+    "bundle": {
+      "gzip": {
+        "bytes": 191834,
+        "sha256": "b4faf85b6e4c92f554b1680ad7e100e18ca204c8ccabfcd4edaa340963ad37ed"
+      },
+      "raw": {
+        "bytes": 1188495,
+        "sha256": "a336fa071cdfe381b0ac7e9d558c357fb2b1619c4ccd9018cc7338359b8d99d4"
+      }
+    },
+    "complete_source": true,
+    "format": "REMAINING-FOURTH124-SOURCE-RECOVERY-V1",
+    "ordinary_fourth_complete": false,
+    "ordinary_third_complete": false,
+    "parts": 8
+  },
+  "independent_root_checks": {
+    "proof_inputs": 23,
+    "default_inputs": 24,
+    "positions": 6441,
+    "supports": 642,
+    "selected_supports": 642,
+    "all_legal_replies": true,
+    "all_three_forced_replies": true,
+    "full_source_native_replay": "Completed independent Actions gate; not re-executed in V8"
+  },
+  "receipt": {
+    "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/complete/early120/verified.json",
+    "blob": "cf4377412c512601529b4dd93ca7c8830d93d80c",
+    "bytes": 5093,
+    "sha256": "390c2e2e17c3f00e2a64638ef862ec293a088570151d501d159fd8cd2247703e"
+  },
+  "source_release": {
+    "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/release001.json",
+    "blob": "679f3a5d0212b2cb584a2d3c3ad437456f3afb09",
+    "bytes": 6036,
+    "sha256": "44ef6ea50921665fbcee5b2ae99c4375e65d14efb597ea735912a3f7126639fe"
+  },
+  "source_runtime_binding": "04a3c3981786a97a389a0a95c976d523992d2c34e6f441e4a8cb63d8e9f00991",
+  "fresh_actual_certificate_checks": 6551,
+  "full_DRAW_plays": 2,
+  "ordinary_fourth_complete": false,
+  "ordinary_third_complete": false,
+  "all_22_members_and_raw_gzip_hashes_checked": true,
+  "action_gate": "The completed independent cold replay checked every actual direct certificate, all6441 runtime replies, threeforced replies, continuations and full plays. The separate fresh default contract binds24current files.",
+  "root_limit": "The root additionally checked all6441 legal entry replies and exact source/default pins in V8; it did not rerun Python local-game verification."
+}
