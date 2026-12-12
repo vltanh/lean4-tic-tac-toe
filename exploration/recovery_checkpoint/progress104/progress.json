@@ -1,0 +1,41 @@
+{
+  "format": "FIVE-CUBE-RESEARCH-PROGRESS104-V1",
+  "previous_head": "f68f581eee6351771a1b42739a5668e7726e33d6",
+  "catalog": {
+    "bytes": 1853272,
+    "sha256": "035eed8b68e01d9f35774dab497f2a58ac33740b87297910c6cbcb5a75b183f9",
+    "git_blob": "11cbaf5c9077fa1b8452e469b6da537b45ed5eb0"
+  },
+  "census": {
+    "bytes": 1177241,
+    "sha256": "eb3a521b01bf6978f8ae95e6bc9b6bdbf6d33573425175f0b46d021d561adab3",
+    "git_blob": "1fdf5c7db37e031a83e34a92cd8f2ad29945d93d"
+  },
+  "support_candidates": {
+    "current": {
+      "total": 6310,
+      "quiet": 5911,
+      "four": 398,
+      "fork": 1
+    },
+    "intersection": {
+      "total": 4324,
+      "quiet": 3958,
+      "four": 366,
+      "fork": 0
+    }
+  },
+  "new_coverage_claim": false,
+  "main24_forcing_family": {
+    "complete": 2867,
+    "partial": 0,
+    "missing_H8": 0
+  },
+  "main60_accepted": {
+    "covered": 7151149,
+    "remaining": 9085
+  },
+  "public_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "whole_game_solved": false,
+  "concrete_Lean_instance": false
+}
