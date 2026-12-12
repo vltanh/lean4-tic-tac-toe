@@ -1,0 +1,109 @@
+{
+  "format": "MIDPOINT117-PUBLICATION-DELIVERY-V1",
+  "proposal_only": true,
+  "publication_ready": false,
+  "complete_third_claimed": false,
+  "empty_board_solved": false,
+  "source_head": "4792208b0355b8487b38dbe05830397c007a681e",
+  "public_base": "6b2b8493901c94070574e6924c5b435d8520f330",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/controller_proof/source.py",
+      "blob": "e9ceb1df8c01a05ea33db3ed6e7504f6f5ca50c6",
+      "bytes": 6248,
+      "sha256": "4000fba883a0c66a62fe9d01fa9523c1ede42cce1a041e9c0efdeae606e645c2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/geometry.py",
+      "blob": "d2f6a8185fb98c0809fb51e4cadffe17109b67f7",
+      "bytes": 3499,
+      "sha256": "e303a661793e1847c0e2bfed75a387d3f1529fa85a784b93d09d150b4717bb21"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/source_proof/source.py",
+      "blob": "89b32eaa5f85cb874caeac639f10c635ba24d4d5",
+      "bytes": 5878,
+      "sha256": "3ef6eaae9920abe3a42ad082e46cca7dc434e980e7a6cbd6944a249498f479c5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/guards/source.py",
+      "blob": "9def45a0e45e12a8afc7fe9bf2451bf825d2ce10",
+      "bytes": 6692,
+      "sha256": "2f6ad5b9da740663165b0e1069802a04a6d772e9d46790db0c370b3f844410cd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/midpoint117/source.py",
+      "blob": "f354653699f129205a8ae3de44ecb05c8e99a3d4",
+      "bytes": 14561,
+      "sha256": "caea81157756ca562b7d97ead915dc33c476dd0de4dea1487c38544869da64f4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/README.md",
+      "blob": "fa6a0a7d5ed407139b4f48b097d267251bad3ea1",
+      "bytes": 1436,
+      "sha256": "98052146c7eb28b27bb0c00232713aa8efd387bd9193dd80d168583508604ded"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/README.md",
+      "blob": "edcc418a93bfdeb5187babab0b15a7fc342c97a6",
+      "bytes": 87895,
+      "sha256": "fd8e6454a2e4f12a7baed0c06c910a94eec02206fe59bd70e1f46171adb9e7dc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "blob": "032b80834fe1ee4d98b71065b94803a357627d9a",
+      "bytes": 46163,
+      "sha256": "f308deaf95625c5964597e58b4d8e259389c7992cab358750bb4ae8446fb72cb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/.github/workflows/shared33_ordinary.yml",
+      "blob": "28edbff36ac988ba6ffea22e19a8dd7a9b73f1ad",
+      "bytes": 1116,
+      "sha256": "f293e480423539534569af36980f54e9284b6d87b1c8e8a48c291e3f38173737"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/ci.py",
+      "blob": "e6aa3b2dfdd50b88ca34525e7aa977e0f21bee65",
+      "bytes": 3677,
+      "sha256": "a5c2dffc258a170624aad7a48f2a614e62586c7d10635ee9fa854f5a99e7f19d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/midpoint117/README.md",
+      "blob": "7baad5f01539c0d633b48878074937577ee34e2a",
+      "bytes": 2571,
+      "sha256": "f891ea36c6ef951ef53456dfd3e6c33623f0e735df645d26d4a0a01d8dcd2cb1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/driver.py",
+      "blob": "9a54f3b040b1da40e1e399c291ca4327e5ea1a3f",
+      "bytes": 14714,
+      "sha256": "81866be46c0d20505e595da82667ff2ce1d6f195fcf50051f88f87dca03bfb67"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/inputs.json",
+      "blob": "49a0c71ed9be04f3e1856f580073384aebfc4464",
+      "bytes": 48960,
+      "sha256": "0c841ce7084074331a6082196f4f5b5fd3d747a90d3da7c61163c28be081a8c4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/public_baseline.json",
+      "blob": "e7791a67d2bc81429193520f6f868baff8f89728",
+      "bytes": 359253,
+      "sha256": "05fc0d1209e36789b5d956aedf6bcb0770e1654ade77b23b6d31581ed29631ed"
+    },
+    {
+      "path": ".github/workflows/midpoint117_publication001.yml",
+      "blob": "54a28af7c76cf2dc4b06878aa56d8da1c02e281d",
+      "bytes": 3209,
+      "sha256": "d3537ca029a2223e7a1c12dbd2f388eca1fb6ac94f6220ca2a18b9fbb3d2d498"
+    }
+  ],
+  "static_public_transfers": 35,
+  "new_proof_static_files": 30,
+  "fresh_geometry_reports": 3,
+  "fresh_receipts": 5,
+  "final_public_export_paths": 44,
+  "existing_public_proof_inputs_unchanged": 1940,
+  "change_scope": "Five import/root path edits and a fresh canonical README; immutable certificate data are unchanged. All geometry and receipts are freshly rebuilt.",
+  "review_pending": true
+}

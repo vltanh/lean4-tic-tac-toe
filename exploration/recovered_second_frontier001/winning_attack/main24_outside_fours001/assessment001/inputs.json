@@ -1,0 +1,517 @@
+{
+  "format": "MAIN24-OUTSIDE-FOUR-ASSESSMENT-INPUTS-V1",
+  "stage": "geometry_and_bounded_plan_only",
+  "candidate_execution_performed": false,
+  "complete_source": false,
+  "source_head": "582ea8666a0eba520686a3aecda086b8b9e355af",
+  "scope": {
+    "base_x": [
+      1,
+      91,
+      93
+    ],
+    "before_o6": [
+      0,
+      24,
+      31,
+      33,
+      62,
+      124
+    ],
+    "raw": 7160245,
+    "required": 7141138,
+    "required_outside_four_envelope": 4770,
+    "expected_candidate_zero_fours": 2867
+  },
+  "native_pool": {
+    "baseline": {
+      "manifest": {
+        "git_blob": "a0b3fed204c3f988cdec607098d9f4fd0fdc4c32",
+        "bytes": 15642,
+        "sha256": "8426a124283112b4b6419b4b80672e14114dc9e1eeeb3181bd8e0723e76f557f"
+      },
+      "archive": {
+        "bytes": 9390098,
+        "path": "exploration/recovery_checkpoint/progress041/four_final_and_shadows001.tar.gz",
+        "sha256": "f45c8d818802a51c7edfb95d78b4889405c5788498189806533fe18d053f6488"
+      },
+      "table_path": "exploration/recovered_second_frontier001/root_shared91_fours001/discovery001/snapshots/pass048/table.json",
+      "table_pin": {
+        "bytes": 1239419,
+        "sha256": "1657da91cf2a942d2cf3e92ba2f75efc517f47d82e34709141f1491599f8deee"
+      },
+      "originals": 17283
+    },
+    "journals": [
+      {
+        "path": "exploration/recovery_checkpoint/progress058/main24_positive_union004.jsonl",
+        "git_blob": "c6d69bb351f10d852babd7adb399f0d3b73f6533",
+        "bytes": 5109127,
+        "sha256": "8a3954b8df721714caba7b8f48737564272b610b466bde0916420129ce4fc4a3",
+        "records": 16005
+      },
+      {
+        "path": "exploration/recovery_checkpoint/progress067/main24_reply90_axis2_new_positive004_stream001.jsonl",
+        "git_blob": "0ffeeda93529a5111e41fb195238c693b44ee685",
+        "bytes": 975571,
+        "sha256": "0a07f2baef846779329d91979e5cfb79d6fb36985c7253b90b175d8b8ae3315b",
+        "records": 3051
+      }
+    ],
+    "expected": {
+      "covered": 7075726,
+      "retained_originals": 36207,
+      "remaining_by_flag": {
+        "0": 62486,
+        "1": 123,
+        "2": 2867,
+        "3": 59,
+        "4": 18984
+      }
+    },
+    "journal_bytes_not_downloaded_or_parsed_here": true,
+    "no_union_with_other_profile": true
+  },
+  "frozen_reconstruction": {
+    "prepare_blob": "dd62256a4838926c0e32d5fa7b23b5d67d87859d",
+    "domain_template_blob": "449c096ba4bd7ac779d8cb2f2c5dd5aeac705185",
+    "source_domains_blob": "3f3067bfcad08686bf5db4612a02cbbce6093b43",
+    "stream_manifest": {
+      "git_blob": "966d9a1dd1fcb3db9ea60ec7619568a4efd014f1",
+      "bytes": 9099,
+      "sha256": "992da2aa1fa6d04e53a6643bb117fe93063742c604e6ae0b6fe08a5430b2c558"
+    },
+    "generated_inputs": {
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/common.py": {
+        "bytes": 3932,
+        "sha256": "aefbe64f1db0453dfb8d9a48867cdd516091e6345543cfe63e248bf3f23155cb"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/copied_inputs.json": {
+        "bytes": 3650,
+        "sha256": "4cfa8324002aa0b8367db20b642879b2e3444957bf70cb1daeaa4adb4ffc7145"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/coverage.cpp": {
+        "bytes": 9660,
+        "sha256": "5a449ffa247c6a19b81fdba4de214a6fbb013ac4b1b4b7fa9fa5f8a71aaa4c77"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/domains.py": {
+        "bytes": 2709,
+        "sha256": "876b41ec898dc70725b62a632f5619f1a28093d84b203a0de57bce0dfe8ff287"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/engine/engine.py": {
+        "bytes": 5752,
+        "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/engine/native_finder.cpp": {
+        "bytes": 15868,
+        "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate001/candidate/marking.py": {
+        "bytes": 7375,
+        "sha256": "5808412fd07b28d07e2df58c8e6e1881f278d36235af3d8d11447cefa213a980"
+      }
+    },
+    "stream_helper": {
+      "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    }
+  },
+  "completed_carrier_premises": {
+    "release": {
+      "git_blob": "74b50ea683bfe97cf7d560640877bbd962e4be2f",
+      "bytes": 15473,
+      "sha256": "b94778a3d71f27374d93657d1d9bc6d6047fff4ea3064b95deb783e213ea0e20"
+    },
+    "receipts": {
+      "force90": {
+        "git_blob": "4c4b50dd148841c0297f0a53cef3f34b1d741c89",
+        "bytes": 7485,
+        "sha256": "23a051e5f035ec6859b18779d13d3f14eb906b22c3e81fe9a00c670819d42f72",
+        "positions": 234136,
+        "direct": 234136,
+        "finite": 0,
+        "max_reply_remaining": 0
+      },
+      "force92": {
+        "git_blob": "aad5c6a62f0bf2e878d94dec531e946005f36a40",
+        "bytes": 7625,
+        "sha256": "9feee47a2de9c31e33dc317c9b584927bec52a8c1c6fca39eb7f1c15c28f538d",
+        "positions": 234136,
+        "direct": 234132,
+        "finite": 4,
+        "max_reply_remaining": 1
+      },
+      "force94": {
+        "git_blob": "2c5f136996c68bd25cfbfb38c52b0d9bf2b30120",
+        "bytes": 7632,
+        "sha256": "498f229a9a9690ee6d816b7cdf7647b1ab936d6aa5b23490beca0389770a2bfe",
+        "positions": 234136,
+        "direct": 234132,
+        "finite": 4,
+        "max_reply_remaining": 1
+      }
+    },
+    "retiming_inventory": {
+      "ordered_bindings": 288,
+      "distinct_source_roots": 168,
+      "pure_bindings": 273,
+      "finite_bindings": 15,
+      "distinct_finite_roots": 8,
+      "finite_roots": [
+        {
+          "name": "force94",
+          "index": 1069,
+          "actual_X8": [
+            1,
+            11,
+            16,
+            21,
+            90,
+            91,
+            92,
+            93
+          ],
+          "virtual_reply": 6
+        },
+        {
+          "name": "force92",
+          "index": 1069,
+          "actual_X8": [
+            1,
+            11,
+            16,
+            21,
+            90,
+            91,
+            93,
+            94
+          ],
+          "virtual_reply": 6
+        },
+        {
+          "name": "force92",
+          "index": 85005,
+          "actual_X8": [
+            1,
+            76,
+            81,
+            86,
+            90,
+            91,
+            93,
+            94
+          ],
+          "virtual_reply": 96
+        },
+        {
+          "name": "force94",
+          "index": 88164,
+          "actual_X8": [
+            1,
+            75,
+            81,
+            87,
+            90,
+            91,
+            92,
+            93
+          ],
+          "virtual_reply": 99
+        },
+        {
+          "name": "force92",
+          "index": 119918,
+          "actual_X8": [
+            1,
+            26,
+            76,
+            90,
+            91,
+            93,
+            94,
+            101
+          ],
+          "virtual_reply": 51
+        },
+        {
+          "name": "force94",
+          "index": 119941,
+          "actual_X8": [
+            1,
+            51,
+            76,
+            90,
+            91,
+            92,
+            93,
+            101
+          ],
+          "virtual_reply": 26
+        },
+        {
+          "name": "force92",
+          "index": 119941,
+          "actual_X8": [
+            1,
+            51,
+            76,
+            90,
+            91,
+            93,
+            94,
+            101
+          ],
+          "virtual_reply": 26
+        },
+        {
+          "name": "force94",
+          "index": 194765,
+          "actual_X8": [
+            1,
+            17,
+            67,
+            90,
+            91,
+            92,
+            93,
+            117
+          ],
+          "virtual_reply": 42
+        }
+      ]
+    },
+    "proof_input_closure": {
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/__init__.py": {
+        "bytes": 84,
+        "sha256": "bad947914a499ff26c69cf46a66d0b231f7b76186e839797d6a96e49113f9615"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force90/late.json": {
+        "bytes": 51,
+        "sha256": "6f7fa25864e5464e62d577786cd95e23b274bbb92cb7537908b72240bf5c7aed"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force90/source.coverage": {
+        "bytes": 936544,
+        "sha256": "c94fad66af5d5881b25c67fe3825fe2b4a9b6b6803d30dadca8eaaa8b9f04f14"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force90/source.json": {
+        "bytes": 366815,
+        "sha256": "f62b5af3bfe47413770f7cedc3bb058bcee1b55da2b42ffe0efe1ba5c2e3415d"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/domains.py": {
+        "bytes": 7505,
+        "sha256": "fbbe86a30fac54684b8659e1f60de6234a4b6a0d5ee38502644abfc1566561ec"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/finalize.py": {
+        "bytes": 3833,
+        "sha256": "914e2b8c6a523694d83b3644a96d4db511a22a7797676d52505a58642eb1e4fb"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/source.py": {
+        "bytes": 12525,
+        "sha256": "0681b7d86e57cab994d54202c675dd83a20358eba0b8ca9059b358688f3f3ff6"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/source_check.cpp": {
+        "bytes": 8536,
+        "sha256": "0e1f6752a2c691fd01cdfb045964b4e5e4752f9d2285338181018e9b31578696"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/verify.py": {
+        "bytes": 13647,
+        "sha256": "8affcd0009fa55f03ff7d32a647098a3de3d70d6267b0dd68aaa22ea2450ae36"
+      },
+      "ordinary-5x5x5/bulk_verify/check.cpp": {
+        "bytes": 16843,
+        "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+      },
+      "ordinary-5x5x5/bulk_verify/verify.py": {
+        "bytes": 8800,
+        "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+      },
+      "ordinary-5x5x5/delayed_counter/response.py": {
+        "bytes": 5686,
+        "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+      },
+      "ordinary-5x5x5/early81_guard/__init__.py": {
+        "bytes": 54,
+        "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+      },
+      "ordinary-5x5x5/early81_guard/proof.py": {
+        "bytes": 5213,
+        "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+      },
+      "ordinary-5x5x5/endpoint0_120/__init__.py": {
+        "bytes": 72,
+        "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+      },
+      "ordinary-5x5x5/endpoint0_120/domains.py": {
+        "bytes": 2375,
+        "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+      },
+      "ordinary-5x5x5/endpoint0_120/proof.py": {
+        "bytes": 2944,
+        "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+      },
+      "ordinary-5x5x5/four_round/verify.py": {
+        "bytes": 5396,
+        "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+      },
+      "ordinary-5x5x5/last4_early104_guards/__init__.py": {
+        "bytes": 63,
+        "sha256": "22f373841fe85ada0316e5c144181483f3bae9533d9440425a17b262cd30fcc8"
+      },
+      "ordinary-5x5x5/last4_early104_guards/domains.py": {
+        "bytes": 6318,
+        "sha256": "f879545eea7eb6b492edd4aed4427db7e3e7d1258def8c4f84c673de81a1d59d"
+      },
+      "ordinary-5x5x5/last4_early104_guards/runtime.py": {
+        "bytes": 3892,
+        "sha256": "51f362b5927506ca5c04a4b098f8ff301e5c4023f9c232aaee0a06a91dee3aef"
+      },
+      "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+        "bytes": 6990,
+        "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+      },
+      "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+        "bytes": 10332,
+        "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+      },
+      "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+        "bytes": 15635,
+        "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+      },
+      "ordinary-5x5x5/three_round/lift_response.py": {
+        "bytes": 5704,
+        "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+      },
+      "ordinary-5x5x5/three_round/verify.py": {
+        "bytes": 10913,
+        "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force92/late.json": {
+        "bytes": 25889,
+        "sha256": "90b4f66b93dc9c669e13667cc55217f36fd63f7059c4381b504070122504acfb"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force92/source.coverage": {
+        "bytes": 936544,
+        "sha256": "c3864d0093ad4092557f635309b0c071552cf7bbd87c2a38c960ffde8b3fe959"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force92/source.json": {
+        "bytes": 382725,
+        "sha256": "f13cab4e30c5f1f0728fca5878e547d3d3a00acd99f61af367bf4ae59e0e8e48"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force94/late.json": {
+        "bytes": 25919,
+        "sha256": "79f7252f1d1cdad8771b536b2e5930434d343d5550a8639c641dca637be83675"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force94/source.coverage": {
+        "bytes": 936544,
+        "sha256": "1dcdfb24006e320eb42e022e646c25b85dd894ba839a69665180d60b13bc9307"
+      },
+      "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/complete/force94/source.json": {
+        "bytes": 552272,
+        "sha256": "c2cf5122e9075af57a5b6182a140b07c214e258d4ef89b4b42117256a46e55a7"
+      }
+    },
+    "no_archive_replay_here": true
+  },
+  "completed_existing64": {
+    "release": {
+      "git_blob": "5f60096e54b1572bcca394f9b065e780adcdfa4f",
+      "bytes": 24884,
+      "sha256": "f9a0a2e9d216a5f838c52fa7d3d3dfa1cd22f7a5ffe69002d22878fbd12aa8f3"
+    },
+    "receipt": {
+      "git_blob": "7785b3ffe301d3cae850724ab1c9b962e90a5639",
+      "bytes": 24237,
+      "sha256": "20ea4981ab94a0fad84f124741035b3018ffb485c85ff405dc3519a53bbe845b"
+    },
+    "catalog_bundle": {
+      "gzip_path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books_cold001/input_bundle.json.gz",
+      "git_blob": "ed1ef79f025ccaa4c84dae2ec623e5a9cd77778d",
+      "bytes": 1073233,
+      "sha256": "f7f16f354858f1b11abfae8e2847690e0227616ad72ca0f557f92a84aa701458",
+      "restored_json_files": 67
+    },
+    "indices": [
+      34,
+      54,
+      64,
+      68,
+      69,
+      494,
+      659,
+      704,
+      713,
+      714,
+      1091,
+      1092,
+      1093,
+      1094,
+      1099,
+      1104,
+      1110,
+      1117,
+      1138,
+      1161,
+      1206,
+      1261,
+      1327,
+      1495,
+      1769,
+      2001,
+      2224,
+      2379,
+      2784,
+      2939,
+      3044,
+      3058,
+      3197,
+      3441,
+      3464,
+      3471,
+      3475,
+      3974,
+      4246,
+      4247,
+      4248,
+      4249,
+      4254,
+      4259,
+      4265,
+      4272,
+      4276,
+      4277,
+      4278,
+      4279,
+      4281,
+      4282,
+      4283,
+      4284,
+      4289,
+      4294,
+      4299,
+      4304,
+      4310,
+      4315,
+      4322,
+      4327,
+      4426,
+      4431
+    ],
+    "source_scope_matches_all_64": true,
+    "new_zero_intersection_not_yet_computed": true
+  },
+  "independent_assessment_files": {
+    "script": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.js",
+      "git_blob": "92fb7443e1e5b4fe0098e2d474c964b3efe6487b",
+      "bytes": 10750,
+      "sha256": "c21bfda4061e4feadaeef35bc6b459310a2d430c6a4566e134b8d53a333bc4dc"
+    },
+    "report": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.json",
+      "git_blob": "fcce25b8f8bf8b487fecd99c0b6a1038e85dbfae",
+      "bytes": 233640,
+      "sha256": "972fbc7ede98832366641b4777f11dd556217c0307ffdccd50213fdfd156c40b"
+    }
+  }
+}

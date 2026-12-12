@@ -1,0 +1,136 @@
+{
+  "format": "REMAINING-FOURTH124-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "scope": "Conditional prefix geometry, exact five-file cold-source delta, and candidate seed/H8 actual-admission boundary. No launch or source replay.",
+  "inputs": {
+    "geometry": {
+      "git_blob": "ee1bd80a7da033d089d8059e3381be936aa81075",
+      "bytes": 8768,
+      "sha256": "55566b4b611f0a0261c40b9d77f97cd6d20f8ba1233441595cf20727031704d3"
+    },
+    "report": {
+      "git_blob": "fa12576eeb1800854edd92c313da4b3662917c63",
+      "bytes": 5390,
+      "sha256": "5a9c421619373b97b7420218d6d4b4ac0cddcdd1db0bc9088252957c54177506"
+    },
+    "delta": {
+      "git_blob": "fa3be6c1d77f026018851cea47c36ed8a33ddab1",
+      "bytes": 5438,
+      "sha256": "712070c1b1ab276400da05369fdec90b54dcb8cccecdf46a2c3e2c7344a40c89"
+    },
+    "source": {
+      "git_blob": "a86b516273aab7f62524173cb4e84a8e3d668682",
+      "bytes": 11883,
+      "sha256": "230eb47a9bdfe5d9ca735aba4fa0f644fb0d1a141fe8234c6c8f2fadb4ae62b1"
+    },
+    "verify": {
+      "git_blob": "70e0d47409cdc8e3f2f128f23ebe8b38c8c5db4d",
+      "bytes": 11130,
+      "sha256": "8993555377d23574838a011732958008e658150248378b9b8c5b87505aac45d7"
+    },
+    "seed": {
+      "git_blob": "f44b2905c823bd427a5737ff11bf44bc464cde84",
+      "bytes": 5912,
+      "sha256": "8ca8437ead19e025e9a66dc1914b03291f58ca96a32cbf54ce20c16d68e8c847"
+    },
+    "materialize": {
+      "git_blob": "1df2a4bc6f3a9f73cdf61600738827c7bc9fd2a7",
+      "bytes": 11929,
+      "sha256": "d2f89f33a7fc53b1ddc52b16366e20c9d27ed32231b4cc263bf67a25061193c6"
+    },
+    "candidate_common": {
+      "git_blob": "d29b8ac3af01aa18a9065e5d105fb62aca4b6a74",
+      "bytes": 4030,
+      "sha256": "17f5df4cb85bf74dbfb70de236c0cc63981b1a5c69842201488a9e4eb792e618"
+    }
+  },
+  "exact_five_file_delta": [
+    "__init__.py",
+    "domains.py",
+    "source.py",
+    "finalize.py",
+    "verify.py"
+  ],
+  "independent_V8_source_census": {
+    "line_count": 109,
+    "variable_count": 114,
+    "counts": {
+      "quiet": 6438,
+      "four": 3,
+      "fork": 0,
+      "win": 0,
+      "double": 0
+    },
+    "forced": [
+      {
+        "index": 6327,
+        "x": [
+          1,
+          33,
+          63,
+          120,
+          121,
+          122,
+          124
+        ],
+        "reply": 123
+      },
+      {
+        "index": 6439,
+        "x": [
+          1,
+          33,
+          63,
+          120,
+          121,
+          123,
+          124
+        ],
+        "reply": 122
+      },
+      {
+        "index": 6440,
+        "x": [
+          1,
+          33,
+          63,
+          120,
+          122,
+          123,
+          124
+        ],
+        "reply": 121
+      }
+    ],
+    "forced_H8_allquiet": 333
+  },
+  "full_prefix_report_recomputed_exactly": true,
+  "prefix_counts": {
+    "fifths": 117,
+    "legacy_fifths": 2,
+    "setup_fifths": 115,
+    "sixths": 13225,
+    "normal_sixths": 13110,
+    "intercept_sixths": 115,
+    "normal_sevenths": 1481430,
+    "intercept_sevenths": 12995,
+    "all_sixth_histories": 13455,
+    "all_seventh_histories": 1520415,
+    "legacy_sixth_histories": 230,
+    "legacy_seventh_histories": 25990
+  },
+  "findings": [
+    "O4=93 blocks the sole fixed-pair carrier. The two old fifth entries remain explicit completed-provider premises; the other115 fifths use O5=4, then O6=120 except interception. All selected sixth boards are quiet.",
+    "The intercepted X6=120 case chooses20, or100 with exact XY normalization. XY fixes the actual base and prior O5 board; canonical source multiplicities are6328 roots twice and113 roots three times.",
+    "The full new source has6441 roots without exclusions, with forced replies123/122/121 at colex6327/6439/6440. All333 next-X8 arrivals after those forced blocks are quiet; this is geometry, not certificate existence.",
+    "Every declared literal donor substitution reproduces the complete private file exactly. The frozen gate retains all actual direct checks, recursive finite exhaustion, exact forced replies, pure continuation through O lines, full-board DRAW and runtime restoration.",
+    "Default source construction requires its own exact completed receipt and transitive code/data pins. Finite child paths remain opaque at runtime and decrease in remaining depth.",
+    "The M24 seed accepts its113 source-image roots only after fresh actual checking. Cropped rows remain proposals; candidate counts are not a source theorem.",
+    "The finite materializer freshly checks every used H7 shadow, exact O7/O8 exchange and final actual H8 certificate before fsynced journal admission. The actual-check helper explicitly supports equal-turn boards through size62, so H8 is legal. Partial books retain UNKNOWN; only111-child complete nodes enter the candidate late table."
+  ],
+  "limits": [
+    "No Python/native or source/certificate replay was performed.",
+    "The remaining fourth, third and broader opening still require the new source gate and later ordinary composition; this report claims none complete.",
+    "Candidate lifecycle/workflow/export and undeclared native candidate deltas are outside this review."
+  ]
+}

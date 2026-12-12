@@ -1,0 +1,135 @@
+{
+  "format": "REMAINING-FOURTH124-SOURCE-DELTA-V1",
+  "candidate_only": true,
+  "source_complete": false,
+  "native_execution": false,
+  "donor_commit": "5ab851d4bd6d016f01719a03a77b0f9401e18456",
+  "donor_directory": "exploration/recovered_second_frontier001/b30/components/collision/source_proof",
+  "files": {
+    "__init__.py": {
+      "donor": {
+        "blob": "175afeccd54894e70952f5b0d3c2cc9e44798f9b",
+        "bytes": 78,
+        "sha256": "c8f8475205db2083ac2c0c78e4fe069d4a347b5689faf867806925084ed17e5b"
+      },
+      "private": {
+        "blob": "175afeccd54894e70952f5b0d3c2cc9e44798f9b",
+        "bytes": 78,
+        "sha256": "c8f8475205db2083ac2c0c78e4fe069d4a347b5689faf867806925084ed17e5b"
+      },
+      "exact_replacements": []
+    },
+    "domains.py": {
+      "donor": {
+        "blob": "e3ec037f4e3ecbb588088b5da6c07dc7a0287f83",
+        "bytes": 4533,
+        "sha256": "fee0112ff9a02eb196cd60176e2a5321a264aa73af74432df533986289c91e3d"
+      },
+      "private": {
+        "blob": "ab6597db9dc01ddbad7bc2a94e9855ec41fed79f",
+        "bytes": 4253,
+        "sha256": "d6f945a54af98cfa1de687dd09daea456e0391185b30bb7028d709d3794b58c9"
+      },
+      "exact_replacements": [
+        {
+          "old": "\"\"\"Exact five source frames for the b30 both93/124 fourth collision.\"\"\"",
+          "new": "\"\"\"Exact H7 source for the remaining {1,33,63,124} fourth branch.\"\"\""
+        },
+        {
+          "old": "BASE=frozenset((1,30,93,124));BEFORE=frozenset((0,31,62))\nO4=BEFORE|{24};R=frozenset((43,81,100))\nSPECS={\n 'ghost43':(BASE|{43},O4|{81,100}),\n 'ghost81':(BASE|{81},O4|{43,100}),\n 'ghost100':(BASE|{100},O4|{43,81}),\n 'both43_81':(BASE|{43,81},O4|{33,100}),\n 'both43_100':(BASE|{43,100},O4|{33,81}),\n}\n",
+          "new": "BASE=frozenset((1,33,63,120,124));BEFORE=frozenset((0,4,20,31,62,93))\nSPECS={'early120':(BASE,BEFORE)}\n"
+        },
+        {
+          "old": "assert (self.degree,self.total)==((2,6441)if name.startswith('ghost')else(1,113))",
+          "new": "assert (self.degree,self.total)==(2,6441)"
+        },
+        {
+          "old": "expected={0:6438,2:3}if f.name.startswith('ghost')else{0:113}",
+          "new": "expected={0:6438,2:3}"
+        }
+      ]
+    },
+    "source.py": {
+      "donor": {
+        "blob": "7cfae9eba19902616440d85bf28e0dc1cbc6a8b4",
+        "bytes": 11890,
+        "sha256": "ca7965ecb8f4b6039d158b9bc85ac0c75fb3809f60934ed7fb6664cb871e3b6e"
+      },
+      "private": {
+        "blob": "a86b516273aab7f62524173cb4e84a8e3d668682",
+        "bytes": 11883,
+        "sha256": "230eb47a9bdfe5d9ca735aba4fa0f644fb0d1a141fe8234c6c8f2fadb4ae62b1"
+      },
+      "exact_replacements": [
+        {
+          "old": "B30-COLLISION-SOURCE-V1",
+          "new": "REMAINING-FOURTH124-SOURCE-V1"
+        },
+        {
+          "old": "B30-COLLISION-FINITE-V1",
+          "new": "REMAINING-FOURTH124-FINITE-V1"
+        },
+        {
+          "old": "B30-COLLISION-VERIFIED-V1",
+          "new": "REMAINING-FOURTH124-VERIFIED-V1"
+        },
+        {
+          "old": "def completed_receipt(name,root=None):",
+          "new": "def completed_receipt(name='early120',root=None):"
+        },
+        {
+          "old": "def proof_inputs(name,root=None):",
+          "new": "def proof_inputs(name='early120',root=None):"
+        },
+        {
+          "old": "({'quiet':6438,'four':3} if name.startswith('ghost') else {'quiet':113,'four':0})",
+          "new": "{'quiet':6438,'four':3}"
+        },
+        {
+          "old": "class Family(_CandidateFamily):\n    def __init__(self,name,root=None):",
+          "new": "class Family(_CandidateFamily):\n    def __init__(self,name='early120',root=None):"
+        }
+      ]
+    },
+    "finalize.py": {
+      "donor": {
+        "blob": "f1fd542dfc460cbbeb70fcba60c47c12220a332f",
+        "bytes": 3711,
+        "sha256": "315860a155280c9ece862173dd5fc29f3cd31fa75f17263bfaf05a2fe3d3b8f4"
+      },
+      "private": {
+        "blob": "0f6941f01751656ceaa215adea4832f380e61607",
+        "bytes": 3717,
+        "sha256": "ca03b0f2e167beaf86fcdd6acacf64eec2f16299f6e65cb9db3527cc38daa23e"
+      },
+      "exact_replacements": [
+        {
+          "old": "B30-COLLISION-NORMALIZED-CANDIDATE-V1",
+          "new": "REMAINING-FOURTH124-NORMALIZED-CANDIDATE-V1"
+        }
+      ]
+    },
+    "verify.py": {
+      "donor": {
+        "blob": "33e06a9e7e9c5a0e4d8ad5c7dcdedde20b628d57",
+        "bytes": 11471,
+        "sha256": "aa3703103943c180b5cc82b7b9852de09f956f1621f54c26999dd7863a6e09b9"
+      },
+      "private": {
+        "blob": "70e0d47409cdc8e3f2f128f23ebe8b38c8c5db4d",
+        "bytes": 11130,
+        "sha256": "8993555377d23574838a011732958008e658150248378b9b8c5b87505aac45d7"
+      },
+      "exact_replacements": [
+        {
+          "old": "    exact = {\n        'ghost43':({1,30,43,93,124},{0,24,31,62,81,100},2,6441),\n        'ghost81':({1,30,81,93,124},{0,24,31,43,62,100},2,6441),\n        'ghost100':({1,30,93,100,124},{0,24,31,43,62,81},2,6441),\n        'both43_81':({1,30,43,81,93,124},{0,24,31,33,62,100},1,113),\n        'both43_100':({1,30,43,93,100,124},{0,24,31,33,62,81},1,113),\n    }\n",
+          "new": "    exact = {'early120':({1,33,63,120,124},{0,4,20,31,62,93},2,6441)}\n"
+        },
+        {
+          "old": "expected = {'quiet':6438,'four':3} if name.startswith('ghost') else {'quiet':113,'four':0}",
+          "new": "expected = {'quiet':6438,'four':3}"
+        }
+      ]
+    }
+  }
+}

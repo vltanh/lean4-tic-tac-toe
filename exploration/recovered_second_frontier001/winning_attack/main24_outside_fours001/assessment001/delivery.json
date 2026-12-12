@@ -1,0 +1,31 @@
+{
+  "format": "MAIN24-OUTSIDE-FOUR-ASSESSMENT-DELIVERY-V1",
+  "stage": "Independent geometry and bounded candidate proposal; no candidate execution",
+  "source_head": "582ea8666a0eba520686a3aecda086b8b9e355af",
+  "file_count": 4,
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.js": {
+      "git_blob": "92fb7443e1e5b4fe0098e2d474c964b3efe6487b",
+      "bytes": 10750,
+      "sha256": "c21bfda4061e4feadaeef35bc6b459310a2d430c6a4566e134b8d53a333bc4dc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.json": {
+      "git_blob": "fcce25b8f8bf8b487fecd99c0b6a1038e85dbfae",
+      "bytes": 233640,
+      "sha256": "972fbc7ede98832366641b4777f11dd556217c0307ffdccd50213fdfd156c40b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/inputs.json": {
+      "git_blob": "d729c4692c44b6ba1362ab04cec6ef2772b704f6",
+      "bytes": 17167,
+      "sha256": "992a990d36acbd4bd0f656b9002bac7a137d459c7d7703f3990f9637b4957fa9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/README.md": {
+      "git_blob": "226dae001189d7268d46d0814ecc78205c32e045",
+      "bytes": 9523,
+      "sha256": "507dd18b4dd24cf208ff46dc9c5bd843325360c2bf04aaea2b4bfd637e357c19"
+    }
+  },
+  "total_bytes": 271080,
+  "complete_source": false,
+  "no_ref_or_proof_edits": true
+}

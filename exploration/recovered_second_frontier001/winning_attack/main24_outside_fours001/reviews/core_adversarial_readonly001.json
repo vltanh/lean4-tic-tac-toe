@@ -1,0 +1,102 @@
+{
+  "format": "MAIN24-OUTSIDE-FOUR-CORE-READONLY-AUDIT-V1",
+  "result": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Independent parent/child geometry, exact original-only zero selection, completed-carrier and deletion-shadow exchanges, fresh actual admission, grouped resume and independent cold subset boundary",
+  "inputs": {
+    "geometry.py": {
+      "blob": "f2d4016e9ca153cf979e576e48ff4fa31e2d6406",
+      "bytes": 6138,
+      "sha256": "564a518f218fb30b3b781e707bd62440eae3d4b401df6660c7ba87aad8a577c5"
+    },
+    "boundary.py": {
+      "blob": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+      "bytes": 8775,
+      "sha256": "33698a9dc8149a6654d91462f32078df028f2aa530ea3818332cc4e7719a2a39"
+    },
+    "prepare.py": {
+      "blob": "6972abefddcd171d6517bfc5be51525daab72333",
+      "bytes": 10209,
+      "sha256": "5e1de2d39bfed34ef7d9b5431857ac30f95d632c512b80280252022b664d2cb4"
+    },
+    "materialize.py": {
+      "blob": "78b37552535f262dc38007dbc01dd81483fa11dd",
+      "bytes": 16268,
+      "sha256": "c236761c06edf75df2d54c0bc56c27096877d4646d5299e73b145bb9f0ed2292"
+    },
+    "verify.py": {
+      "blob": "285e530c457a24c03c028607e382230be8ca7fbd",
+      "bytes": 11565,
+      "sha256": "3fa8a75a4618bc20dca6e2e846d12d5f04b6288132543396424d07b777bce799"
+    },
+    "preflight.py": {
+      "blob": "2e17d8df371c9cfb80528e2e3e01026e4e4636d2",
+      "bytes": 4122,
+      "sha256": "1e6716f3b6238abcad6b9166534d77aeec6fb429bdbcc981b95e25a17988cb55"
+    },
+    "authority.json": {
+      "blob": "6d2eda281ae34238d101a088e3848c7f88d4476f",
+      "bytes": 21612,
+      "sha256": "dbee5538a1dcaaf588ca465ab10e9233694ba03dc9ad013ead69d505e020c032"
+    },
+    "geometry.js": {
+      "blob": "92fb7443e1e5b4fe0098e2d474c964b3efe6487b",
+      "bytes": 10750,
+      "sha256": "c21bfda4061e4feadaeef35bc6b459310a2d430c6a4566e134b8d53a333bc4dc"
+    },
+    "assessment.json": {
+      "blob": "fcce25b8f8bf8b487fecd99c0b6a1038e85dbfae",
+      "bytes": 233640,
+      "sha256": "972fbc7ede98832366641b4777f11dd556217c0307ffdccd50213fdfd156c40b"
+    }
+  },
+  "carrier_code": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/domains.py": {
+      "blob": "3f3067bfcad08686bf5db4612a02cbbce6093b43",
+      "bytes": 7505,
+      "sha256": "fbbe86a30fac54684b8659e1f60de6234a4b6a0d5ee38502644abfc1566561ec"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/source_proof/source.py": {
+      "blob": "5f41519972d1bd9c4e099706e45eabf3482a5ee4",
+      "bytes": 12525,
+      "sha256": "0681b7d86e57cab994d54202c675dd83a20358eba0b8ca9059b358688f3f3ff6"
+    }
+  },
+  "independent_geometry": {
+    "lines": 109,
+    "actual_X_win_roots": 123,
+    "required_single_four_roots": 4770,
+    "delegated_carrier_roots": 18984,
+    "all_required_colex_and_reply_pairs_equal_report": true,
+    "parents": 4770,
+    "H8_bindings": 529470,
+    "distinct_actual_H8": 280830,
+    "quiet": 528894,
+    "single_four": 576,
+    "wins": 0,
+    "double_four": 0,
+    "quiet_fork": 0,
+    "carrier_retimed_bindings": 288,
+    "distinct_carrier_roots": 168,
+    "finite_carrier_ordered_uses": 15,
+    "tested_forced_H8": 576,
+    "empty_forced_safe_set": 0,
+    "four_with_fork_tails": 0
+  },
+  "checks": [
+    "Independently generated lines from endpoint coordinates and regenerated every required four root and its forced O7; all4770 exact colex/reply pairs match the frozen report. These are the full geometric roots, distinct from the2867 candidate zeros that only the future fresh reconstruction selects.",
+    "An independent incremental-line census checked all529470 ordered actual H8 bindings and280830 distinct X8/O7 boards:528894 quiet and576 single fours, no X wins, double fours or quiet forks. All576 forced reply intersections are nonempty. Exactly288 bindings transport into168 distinct carrier roots, with15 ordered uses of the eight explicit finite fixtures.",
+    "The preparer rehashes and normalizes the fixed17283 baseline plus the two16005/3051 journals, then reconstructs from original rows only. Saved selectors and public_checked labels do not establish validity. Exact7075726/36207 coverage and flags are required before selecting sorted zeros, excluding the known64 only for scheduling, then taking one of23 disjoint strided batches of at most128 parents.",
+    "The completed force90/92/94 APIs are called only on their exact BASE/before-O frames. Virtual O8 equals the old parent hole; actual O8 is the carrier hole, yielding identical final X8/O8 sets. Finite source states remain opaque while family.step enumerates every legal next-X child; the resulting depth1 child book is then freshly public-checked at every actual terminal.",
+    "Deletion hints require a freshly checked actual shadow H7 certificate. Restoring its erased X mark invokes the public defensive response. Only the two exact final-O-set exchanges are accepted, and the resulting actual H8 certificate is checked again. Cached shadow checks use the exact(index,token) pair and cannot transfer validity to a different board or allocation.",
+    "Actual grouping keys contain all eight X and seven prior O marks, and every duplicate binding is revalidated on installation. Canonical hash-chain journals bind the exact lease, group, bindings, actual reply and depth. Public checks precede protected append/fsync/install; resumed records are freshly checked and only an incomplete final line can be truncated under the writer lock.",
+    "The independent cold checker imports no candidate native selector or carrier provider. It exhausts every legal X continuation in each listed complete root, rejects actual X wins, enforces forced replies, freshly checks every terminal and bounds root depth by2. Partial roots stay UNKNOWN and are excluded from its positive subset receipt. Two pure full-board continuations and runtime/pin restoration remain mandatory.",
+    "Finite leaves never use an OWIN shortcut. No new Finder/game query appears in this pilot, and no main24 or opening-completeness claim is issued. Exact source dependencies and loaded Python modules are pinned before/after operation."
+  ],
+  "limitations": [
+    "No Python/native execution, original-pool reconstruction, source archive replay or certificate replay was performed during this audit.",
+    "The2867 zero indices and actual pilot performance remain assertions for the mandatory fresh preparation; the geometric census does not prove allocation or finite-policy existence.",
+    "Outer workflow, termination/export wiring and final launch authority have a separate review."
+  ],
+  "no_ref_or_peer_file_edits": true
+}

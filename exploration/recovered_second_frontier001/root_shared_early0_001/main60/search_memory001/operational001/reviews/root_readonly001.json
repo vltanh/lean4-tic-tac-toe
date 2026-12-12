@@ -1,0 +1,31 @@
+{
+  "format": "MAIN60-SEARCH-MEMORY-ROOT-OPERATIONAL-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "root",
+  "gate": {
+    "blob": "f12db5ae8f738a4a777f81fd9bec60a2941ed93a",
+    "bytes": 31941,
+    "sha256": "eeb5c03528b2fe0ab8bd59a296c6c09055a5a5ec9dc05c57f9b515aabd209c29"
+  },
+  "authority": {
+    "blob": "dbe519de07f47b4f0033fe18c7798a8686b6c193",
+    "bytes": 14596,
+    "sha256": "3e197ec1a0c0ec70987dba06af7c2729855649eb71096961a5d5e29149d890b7"
+  },
+  "workflow": {
+    "blob": "b48e792d2a13e66e89857f957e34ad8c270d3b52",
+    "bytes": 8918,
+    "sha256": "e7a554d281be915c37b13132326daf7703e7ae12c752818fa8bf7b7d7fdbd9f9"
+  },
+  "checks": [
+    "Read the complete gate, authority, workflow and the exact two-edit worker delta. Native engine, admission and journal code remain byte-identical.",
+    "Reference and private runs independently reconstruct the exact 065 pool from 29709 originals; the initial target is 7062174 covered positions and 29539 retained rows.",
+    "The private classification object is released only after full native/Python equality. The unchanged 240 MiB RSS bound applies before and after release. The gate requires a measured positive RSS reduction instead of inferring savings from object size.",
+    "Full flags, 28640980 selector bytes, retained order, next token and reconstruction statistics must agree. New worker phases use a fresh lease, no inherited selector/cursor, a zero-query import pass and at most 32 native queries.",
+    "The final journal suffix is freshly checked at actual positions, then independently reconstructed and compared against the worker snapshot. Original-only admission, runtime restoration, immutable input checks and exclusive stopped-writer locks are retained.",
+    "The bounded read-only workflow leaves room for final reconstruction and exports partial diagnostics on failure. A passing gate is only an operational equivalence/memory result."
+  ],
+  "no_operational_execution": true,
+  "memory_benefit_measured": false,
+  "complete_source": false
+}

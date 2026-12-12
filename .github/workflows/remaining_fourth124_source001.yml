@@ -1,0 +1,124 @@
+name: Prepare and verify the remaining fourth124 source
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/remaining_fourth124_source001.yml'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/README.md'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/common.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/coverage.cpp'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/engine.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/native_finder.cpp'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/marking.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/worker.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate_delta.json'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/default_check.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/driver.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.js'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.json'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/materialize.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/proof_delta.json'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/seed.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/__init__.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/domains.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/finalize.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/source.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/verify.py'
+      - 'exploration/recovered_second_frontier001/components/remaining_fourth124_001/launch_manifest.json'
+permissions:
+  contents: read
+concurrency:
+  group: remaining-fourth124-source001-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  TASK_PREFIX: exploration/recovered_second_frontier001/components/remaining_fourth124_001
+  TASK_OUTPUT: exploration/recovered_second_frontier001/components/remaining_fourth124_001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+  TASK_MANIFEST_BLOB: 7da3e4589858550c5bb5b97b63f714cd98c2c0c6
+  TASK_MANIFEST_SHA256: 6115e813f29e715fc7b88972f72b05a146bbec8963f09c3ae4be56295258df32
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+  PYTHONHASHSEED: '0'
+  PYTHONOPTIMIZE: ''
+jobs:
+  compact-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - name: Checkout the exact proposal and immutable public premises
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          path: research
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select Python3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate every declared helper before execution
+        id: code
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u - <<'PY'
+          import hashlib,json,os,sys
+          from pathlib import Path
+          assert sys.version_info[:2]==(3,11) and __debug__
+          root=(Path(os.environ['GITHUB_WORKSPACE'])/'research').resolve()
+          task=root/os.environ['TASK_PREFIX']
+          raw=(task/'launch_manifest.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ['TASK_MANIFEST_SHA256']
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==os.environ['TASK_MANIFEST_BLOB']
+          def unique(items):
+              out=dict(items);assert len(items)==len(out);return out
+          def bad(value):raise ValueError(value)
+          plan=json.loads(raw,object_pairs_hook=unique,parse_constant=bad)
+          assert plan['format']=='REMAINING-FOURTH124-LAUNCH-MANIFEST-V1'
+          assert plan['package']==os.environ['TASK_PREFIX']
+          assert plan['source_base_commit']=='4792208b0355b8487b38dbe05830397c007a681e'
+          assert plan['complete_source'] is False and plan['ordinary_fourth_complete'] is False
+          assert plan['ordinary_third_complete'] is False and len(plan['files'])==20
+          for name,pin in plan['files'].items():
+              path=task/name
+              assert not Path(name).is_absolute() and '..' not in Path(name).parts
+              assert path.is_file() and not path.is_symlink() and path.resolve().is_relative_to(task)
+              data=path.read_bytes()
+              assert len(data)==pin['bytes'] and hashlib.sha256(data).hexdigest()==pin['sha256']
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==pin['blob']
+              if path.suffix=='.py':compile(data.decode('utf-8'),str(path),'exec')
+          assert not (root/os.environ['TASK_OUTPUT']).exists()
+          assert not (task/'source_proof/complete/early120').exists()
+          print('All20 proposal files authenticated; no completed source supplied.',flush=True)
+          PY
+      - name: Run mandatory preflight, bounded discovery and any complete cold replay
+        id: source
+        timeout-minutes: 60
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_PREFIX/driver.py" run \
+            --run "$GITHUB_WORKSPACE/research/$TASK_OUTPUT" \
+            2>&1 | tee "$GITHUB_WORKSPACE/remaining124_driver.log"
+      - name: Export stopped final candidates, partials and any fresh source receipt
+        id: recovery
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B -u "$GITHUB_WORKSPACE/research/$TASK_PREFIX/driver.py" export \
+            --run "$GITHUB_WORKSPACE/research/$TASK_OUTPUT"
+      - name: Preserve all raw diagnostics and frozen package files
+        if: always()
+        timeout-minutes: 5
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: remaining-fourth124-source001-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            research/${{ env.TASK_PREFIX }}/
+            remaining124_driver.log
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

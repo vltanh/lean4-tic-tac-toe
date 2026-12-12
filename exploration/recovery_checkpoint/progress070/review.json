@@ -1,0 +1,566 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT070-REVIEW-V1",
+  "parent": "4792208b0355b8487b38dbe05830397c007a681e",
+  "public_head": "6b2b8493901c94070574e6924c5b435d8520f330",
+  "scope": "Reviewed new canonical replay, compact source discovery, two main60 operational/targeted jobs and a main24 finite-policy pilot",
+  "installed_files": [
+    {
+      "path": "exploration/recovery_checkpoint/progress070/fourth124_target_geometry.js",
+      "blob": "5d90c9b9176969523cbebbcb2ae2a183fd5f7485",
+      "bytes": 2452,
+      "sha256": "eec0ad54bc33af2ecc64e3648f187d6dda145732c0ee83dab50616f5d5ee8ef8"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress070/fourth124_target_geometry.json",
+      "blob": "d3d9d8b6d125896a6b248c7ec1830ae30eaaa83b",
+      "bytes": 1173,
+      "sha256": "8a486cccb063b231c526b01f3f1c46df83ed6206fb7c7ea449fd0656b7f06128"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.js",
+      "blob": "92fb7443e1e5b4fe0098e2d474c964b3efe6487b",
+      "bytes": 10750,
+      "sha256": "c21bfda4061e4feadaeef35bc6b459310a2d430c6a4566e134b8d53a333bc4dc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/geometry_assessment.json",
+      "blob": "fcce25b8f8bf8b487fecd99c0b6a1038e85dbfae",
+      "bytes": 233640,
+      "sha256": "972fbc7ede98832366641b4777f11dd556217c0307ffdccd50213fdfd156c40b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/inputs.json",
+      "blob": "d729c4692c44b6ba1362ab04cec6ef2772b704f6",
+      "bytes": 17167,
+      "sha256": "992a990d36acbd4bd0f656b9002bac7a137d459c7d7703f3990f9637b4957fa9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/README.md",
+      "blob": "226dae001189d7268d46d0814ecc78205c32e045",
+      "bytes": 9523,
+      "sha256": "507dd18b4dd24cf208ff46dc9c5bd843325360c2bf04aaea2b4bfd637e357c19"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/assessment001/delivery.json",
+      "blob": "6208a919f80497daafffd6932d1407dac77cd3b1",
+      "bytes": 1512,
+      "sha256": "1cd9313bc786ae751ff9a02d1683519f6e18617fe14f1423a922d831a8a9f07b"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress070/main24_four_geometry_review.json",
+      "blob": "27d421950aad55355307c5104163605a3bdf393b",
+      "bytes": 1337,
+      "sha256": "9ae84e60fccec076927e6d951afbaffb65e1f4e22a5d5e77bd67c2033020c4b6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/root_launch001.json",
+      "blob": "268271bd0e787315fc99cf5aa138789056e165b1",
+      "bytes": 3132,
+      "sha256": "328b570a6e7cc5b227d002914b05f0c04f04a7f2de090fad3da75bab8b68bb0a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/reviews/root_readonly001.json",
+      "blob": "f44aae9fb25b62ba15e91292b6ca13349f3a1ff1",
+      "bytes": 2026,
+      "sha256": "78a023a89b1e8fe150f9d1f9363911e971d01ddd8985ac2eb7e1093aa8db2197"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/controller_proof/source.py",
+      "blob": "e9ceb1df8c01a05ea33db3ed6e7504f6f5ca50c6",
+      "bytes": 6248,
+      "sha256": "4000fba883a0c66a62fe9d01fa9523c1ede42cce1a041e9c0efdeae606e645c2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/geometry.py",
+      "blob": "d2f6a8185fb98c0809fb51e4cadffe17109b67f7",
+      "bytes": 3499,
+      "sha256": "e303a661793e1847c0e2bfed75a387d3f1529fa85a784b93d09d150b4717bb21"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/literal123/source_proof/source.py",
+      "blob": "89b32eaa5f85cb874caeac639f10c635ba24d4d5",
+      "bytes": 5878,
+      "sha256": "3ef6eaae9920abe3a42ad082e46cca7dc434e980e7a6cbd6944a249498f479c5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/guards/source.py",
+      "blob": "9def45a0e45e12a8afc7fe9bf2451bf825d2ce10",
+      "bytes": 6692,
+      "sha256": "2f6ad5b9da740663165b0e1069802a04a6d772e9d46790db0c370b3f844410cd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/midpoint117/source.py",
+      "blob": "f354653699f129205a8ae3de44ecb05c8e99a3d4",
+      "bytes": 14561,
+      "sha256": "caea81157756ca562b7d97ead915dc33c476dd0de4dea1487c38544869da64f4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/README.md",
+      "blob": "fa6a0a7d5ed407139b4f48b097d267251bad3ea1",
+      "bytes": 1436,
+      "sha256": "98052146c7eb28b27bb0c00232713aa8efd387bd9193dd80d168583508604ded"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/README.md",
+      "blob": "edcc418a93bfdeb5187babab0b15a7fc342c97a6",
+      "bytes": 87895,
+      "sha256": "fd8e6454a2e4f12a7baed0c06c910a94eec02206fe59bd70e1f46171adb9e7dc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/CURRENT_FRONTIER.md",
+      "blob": "032b80834fe1ee4d98b71065b94803a357627d9a",
+      "bytes": 46163,
+      "sha256": "f308deaf95625c5964597e58b4d8e259389c7992cab358750bb4ae8446fb72cb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/.github/workflows/shared33_ordinary.yml",
+      "blob": "28edbff36ac988ba6ffea22e19a8dd7a9b73f1ad",
+      "bytes": 1116,
+      "sha256": "f293e480423539534569af36980f54e9284b6d87b1c8e8a48c291e3f38173737"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/ci.py",
+      "blob": "e6aa3b2dfdd50b88ca34525e7aa977e0f21bee65",
+      "bytes": 3677,
+      "sha256": "a5c2dffc258a170624aad7a48f2a614e62586c7d10635ee9fa854f5a99e7f19d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/staged/ordinary-5x5x5/shared_early33_ordinary/midpoint117/README.md",
+      "blob": "7baad5f01539c0d633b48878074937577ee34e2a",
+      "bytes": 2571,
+      "sha256": "f891ea36c6ef951ef53456dfd3e6c33623f0e735df645d26d4a0a01d8dcd2cb1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/driver.py",
+      "blob": "9a54f3b040b1da40e1e399c291ca4327e5ea1a3f",
+      "bytes": 14714,
+      "sha256": "81866be46c0d20505e595da82667ff2ce1d6f195fcf50051f88f87dca03bfb67"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/inputs.json",
+      "blob": "49a0c71ed9be04f3e1856f580073384aebfc4464",
+      "bytes": 48960,
+      "sha256": "0c841ce7084074331a6082196f4f5b5fd3d747a90d3da7c61163c28be081a8c4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/public_baseline.json",
+      "blob": "e7791a67d2bc81429193520f6f868baff8f89728",
+      "bytes": 359253,
+      "sha256": "05fc0d1209e36789b5d956aedf6bcb0770e1654ade77b23b6d31581ed29631ed"
+    },
+    {
+      "path": ".github/workflows/midpoint117_publication001.yml",
+      "blob": "54a28af7c76cf2dc4b06878aa56d8da1c02e281d",
+      "bytes": 3209,
+      "sha256": "d3537ca029a2223e7a1c12dbd2f388eca1fb6ac94f6220ca2a18b9fbb3d2d498"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/delivery001.json",
+      "blob": "b840d3f46eabb2a8e3a4223b55a795f4b0d98c33",
+      "bytes": 5374,
+      "sha256": "a19f3a073d9ff9b0951f56538b52426db9e3a68ceee0185e43b7dabeeebd0e30"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint117_publication001/reviews/adversarial_readonly001.json",
+      "blob": "68fda4bf89871d5d862e4fe9559dd35e94446805",
+      "bytes": 8778,
+      "sha256": "bbb95fbd30040d85e5cbbece93af571e7fc6d2f1bec4d935c726f876d32f572a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/delivery001.json",
+      "blob": "bb6f9748c7739c5bc1fe86781cc6ae3a1ec18fc9",
+      "bytes": 3192,
+      "sha256": "f0345344b50750f774f56ffb89d9f9f4a826a7230b748494638529678d6edc18"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/delivery001.json",
+      "blob": "15a8f3fd3156e252ec2167c23b74b08ea07fa19e",
+      "bytes": 2953,
+      "sha256": "4c425cef05374662286ab61a6aa5e4c283fa4d47696bd2a5d9055e869e7b8fb8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/delivery.json",
+      "blob": "0327b3b118d83e58fe0c4384e35383547b0896d6",
+      "bytes": 9016,
+      "sha256": "af8afe1f43a85ffd792cda0b249ad1b7fc9c0c4b92d6c7018110de9fe06dc066"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/delivery.json",
+      "blob": "4c5eb11fec230212648e9e8436f97798ee99ce3d",
+      "bytes": 7747,
+      "sha256": "de413d7933f1e4fa2df65277782f86808501e50a33512bb0652e70facd0bad40"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/geometry.py",
+      "blob": "d4555903209dc49c376097e11a58560eaf004d5b",
+      "bytes": 5005,
+      "sha256": "d3f167b3aa00c311bc5fd935eecabea41fc3f1802e34b82b8a193e75d845ee5f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/boundary.py",
+      "blob": "1635548175ba1819d7e43964f02199a2171e6aad",
+      "bytes": 9199,
+      "sha256": "400947e82ac4d044bb0e0d24d155a46f15e0572e005110cac35bc49561965a0d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/repair.py",
+      "blob": "2435ddd197d16a27804f5b20c28b7dea38cdd8f8",
+      "bytes": 19507,
+      "sha256": "92a51c6479ce84a98d6649b93b753c56bc2dde02feeaec0da42807536e0f6f1f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/driver.py",
+      "blob": "1fd712a745cf581a5eab662b54b0e325aa781cbb",
+      "bytes": 5845,
+      "sha256": "995d38875d6d8a07d8b1d93203771d6b22f3002933cee323930531d01ba146f6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/README.md",
+      "blob": "abcff7d5902b664b7e79c62ba386bc36825d70f1",
+      "bytes": 2841,
+      "sha256": "3d0d1a7743b3ddeb0975db2dab64278848b9996f239aae2743f42c045dcd939f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/authority.json",
+      "blob": "7315c61149e59ef9e596e969046ff701d31f8e18",
+      "bytes": 14458,
+      "sha256": "b1ee3f3d9cb47f8098cb14993b46dda43e49adfa79d4529de332295a797abc80"
+    },
+    {
+      "path": ".github/workflows/main60_fork_native002.yml",
+      "blob": "64af7efedd95aeddcc409096834766ef1afc761f",
+      "bytes": 6478,
+      "sha256": "0e72524e5af14c764bd935a0e3dd4734334d59606064420ef574c4f9b20ff784"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/reviews/main60_fork_repair002_readonly.json",
+      "blob": "9fcec1cd8e30fbe36360a014e31c966ce9dda14d",
+      "bytes": 2942,
+      "sha256": "b6aae68ef84c84f5abd450573c5c977bda16f2b9323cc2e12a95608c71e57390"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/reviews/main60_tactical002_launch_readonly001.json",
+      "blob": "21b05c6c358ea0f787d1e1b9891d2e1c26f15455",
+      "bytes": 4902,
+      "sha256": "4f47d9ff21bc0af3fefcb7a457ca818cb98103ebdb5df7f07d0e5d19ecc5272e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/gate.py",
+      "blob": "f12db5ae8f738a4a777f81fd9bec60a2941ed93a",
+      "bytes": 31941,
+      "sha256": "eeb5c03528b2fe0ab8bd59a296c6c09055a5a5ec9dc05c57f9b515aabd209c29"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/README.md",
+      "blob": "b89e7a627af41cd63c1d04ce43178c9956addb53",
+      "bytes": 2579,
+      "sha256": "a0febb7efc529c46e831c9e06115b4a19c4b1b3240efd8e1aedbb4f3284a4799"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/operational001/authority.json",
+      "blob": "dbe519de07f47b4f0033fe18c7798a8686b6c193",
+      "bytes": 14596,
+      "sha256": "3e197ec1a0c0ec70987dba06af7c2729855649eb71096961a5d5e29149d890b7"
+    },
+    {
+      "path": ".github/workflows/main60_search_memory001.yml",
+      "blob": "b48e792d2a13e66e89857f957e34ad8c270d3b52",
+      "bytes": 8918,
+      "sha256": "e7a554d281be915c37b13132326daf7703e7ae12c752818fa8bf7b7d7fdbd9f9"
+    },
+    {
+      "path": ".github/workflows/remaining_fourth124_source001.yml",
+      "blob": "5ce057edc4b86cc1557239285fd250699ccf8a35",
+      "bytes": 7058,
+      "sha256": "e3b3ed3524eac3992355c5797c8dff1d3bf4735af2dec40fbf9fbe83757deaf5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/README.md",
+      "blob": "9e045e5f509789277924aa044c1114328eb56367",
+      "bytes": 6528,
+      "sha256": "2211052f109e348a3cb8b71b09ff3a232e5f660b0c35e2936390f2c9e0e20ef3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/common.py",
+      "blob": "d29b8ac3af01aa18a9065e5d105fb62aca4b6a74",
+      "bytes": 4030,
+      "sha256": "17f5df4cb85bf74dbfb70de236c0cc63981b1a5c69842201488a9e4eb792e618"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/coverage.cpp",
+      "blob": "9d580bc8fc94ad663674b83b79dafa9666f1d01b",
+      "bytes": 7098,
+      "sha256": "b2af03b327bbdcaeaa3f3a74dcff0315eb2c54e8389d1296a6470f431c90392f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/engine.py",
+      "blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/native_finder.cpp",
+      "blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/marking.py",
+      "blob": "a1b37d345a286b3283645c3b3c59a541605c9a24",
+      "bytes": 7592,
+      "sha256": "2f5dc22ebf198baf6c74f11f5574882fa9b898957d354e2a0ffaafdf656bea7e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/worker.py",
+      "blob": "ab556d4d838f5f96a2d3156a466c2ad395980950",
+      "bytes": 14855,
+      "sha256": "74b641591405f87035e96a7761164304a5d3e8c8088039debd9ed5170cd92d5c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate_delta.json",
+      "blob": "e540c2ae6a9a84cbcc42aa63139d7e5adad309d1",
+      "bytes": 3676,
+      "sha256": "552d0c1acdc2ae3fb510e459f74539b46d47364fffe5f9d38be584c9d6fa44ac"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/default_check.py",
+      "blob": "842dd2f7d95f6530540ccb337b5ab44c93f9337e",
+      "bytes": 2365,
+      "sha256": "458678163f7185650114b83743aad575a58fad7558768af4d94fb961ab570aa8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/driver.py",
+      "blob": "9383921f330aca1a74a4c0f84cc96315fd3e919a",
+      "bytes": 21434,
+      "sha256": "3f0e675d06beb4a6046e4ef66815efe0df7196a57ff881ebd94ee313423c91fa"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.js",
+      "blob": "ee1bd80a7da033d089d8059e3381be936aa81075",
+      "bytes": 8768,
+      "sha256": "55566b4b611f0a0261c40b9d77f97cd6d20f8ba1233441595cf20727031704d3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.json",
+      "blob": "fa12576eeb1800854edd92c313da4b3662917c63",
+      "bytes": 5390,
+      "sha256": "5a9c421619373b97b7420218d6d4b4ac0cddcdd1db0bc9088252957c54177506"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/launch_manifest.json",
+      "blob": "7da3e4589858550c5bb5b97b63f714cd98c2c0c6",
+      "bytes": 4969,
+      "sha256": "6115e813f29e715fc7b88972f72b05a146bbec8963f09c3ae4be56295258df32"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/materialize.py",
+      "blob": "1df2a4bc6f3a9f73cdf61600738827c7bc9fd2a7",
+      "bytes": 11929,
+      "sha256": "d2f89f33a7fc53b1ddc52b16366e20c9d27ed32231b4cc263bf67a25061193c6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/proof_delta.json",
+      "blob": "fa3be6c1d77f026018851cea47c36ed8a33ddab1",
+      "bytes": 5438,
+      "sha256": "712070c1b1ab276400da05369fdec90b54dcb8cccecdf46a2c3e2c7344a40c89"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/candidate_readonly001.json",
+      "blob": "5fe6059b81cd49948bd156532cdb202c76314514",
+      "bytes": 5926,
+      "sha256": "ae60a7c1a9a552194b565fdf0f448c589d09a549898c7736790358e59a61828a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/source_readonly001.json",
+      "blob": "f7cb12c90b2572419dd85f7f2407a02bda007682",
+      "bytes": 5121,
+      "sha256": "6b793963737836b73a17fb82d4fb49b8b14eb61e3df46864930fc4a0cb0a5410"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/seed.py",
+      "blob": "f44b2905c823bd427a5737ff11bf44bc464cde84",
+      "bytes": 5912,
+      "sha256": "8ca8437ead19e025e9a66dc1914b03291f58ca96a32cbf54ce20c16d68e8c847"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/__init__.py",
+      "blob": "175afeccd54894e70952f5b0d3c2cc9e44798f9b",
+      "bytes": 78,
+      "sha256": "c8f8475205db2083ac2c0c78e4fe069d4a347b5689faf867806925084ed17e5b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/domains.py",
+      "blob": "ab6597db9dc01ddbad7bc2a94e9855ec41fed79f",
+      "bytes": 4253,
+      "sha256": "d6f945a54af98cfa1de687dd09daea456e0391185b30bb7028d709d3794b58c9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/finalize.py",
+      "blob": "0f6941f01751656ceaa215adea4832f380e61607",
+      "bytes": 3717,
+      "sha256": "ca03b0f2e167beaf86fcdd6acacf64eec2f16299f6e65cb9db3527cc38daa23e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/source.py",
+      "blob": "a86b516273aab7f62524173cb4e84a8e3d668682",
+      "bytes": 11883,
+      "sha256": "230eb47a9bdfe5d9ca735aba4fa0f644fb0d1a141fe8234c6c8f2fadb4ae62b1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/verify.py",
+      "blob": "70e0d47409cdc8e3f2f128f23ebe8b38c8c5db4d",
+      "bytes": 11130,
+      "sha256": "8993555377d23574838a011732958008e658150248378b9b8c5b87505aac45d7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/authority.json",
+      "blob": "d93c42082ce5b9f0ee52710defd458cd59c8cd01",
+      "bytes": 21612,
+      "sha256": "0174988b004f4478c9d31f605e60d4277fa4e10ecc41117014e161c0066e1dbf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/boundary.py",
+      "blob": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+      "bytes": 8775,
+      "sha256": "33698a9dc8149a6654d91462f32078df028f2aa530ea3818332cc4e7719a2a39"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/driver.py",
+      "blob": "74a19032292e0b3fa38c45c335e80ceda7857bc7",
+      "bytes": 6478,
+      "sha256": "5f3ae7c2f30397956172e796e40520b87c9b8f51997685d182024ccad3df43d0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/geometry.py",
+      "blob": "f2d4016e9ca153cf979e576e48ff4fa31e2d6406",
+      "bytes": 6138,
+      "sha256": "564a518f218fb30b3b781e707bd62440eae3d4b401df6660c7ba87aad8a577c5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/inputs/old64_verified.json",
+      "blob": "7785b3ffe301d3cae850724ab1c9b962e90a5639",
+      "bytes": 24237,
+      "sha256": "20ea4981ab94a0fad84f124741035b3018ffb485c85ff405dc3519a53bbe845b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/materialize.py",
+      "blob": "78b37552535f262dc38007dbc01dd81483fa11dd",
+      "bytes": 16268,
+      "sha256": "c236761c06edf75df2d54c0bc56c27096877d4646d5299e73b145bb9f0ed2292"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/preflight.py",
+      "blob": "2e17d8df371c9cfb80528e2e3e01026e4e4636d2",
+      "bytes": 4122,
+      "sha256": "1e6716f3b6238abcad6b9166534d77aeec6fb429bdbcc981b95e25a17988cb55"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/prepare.py",
+      "blob": "0d9e8f5aac89babfadd4ded68423e6fb8fdda30e",
+      "bytes": 10210,
+      "sha256": "f202c1f0bce2e86c3cb33677ce215bdfb45690133b273b643d9c1dbf16c8f4a4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/README.md",
+      "blob": "5b484b935c85ff4e1b19d6f9605d9c8a6a727fc8",
+      "bytes": 6419,
+      "sha256": "5d8c0c4a9c8b4b1c157c5ab4697d6437ab89b02df38cd6480052a99894f28663"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/verify.py",
+      "blob": "285e530c457a24c03c028607e382230be8ca7fbd",
+      "bytes": 11565,
+      "sha256": "3fa8a75a4618bc20dca6e2e846d12d5f04b6288132543396424d07b777bce799"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/proposal.json",
+      "blob": "0ff75b9e8ffd2dbebd7169e00ad5c9572efe247e",
+      "bytes": 5086,
+      "sha256": "fc2be76dfe38eae573e29c1729a3bd055d22f1eba285771b5fc451ac20805f3e"
+    },
+    {
+      "path": ".github/workflows/main24_outside_fours001.yml",
+      "blob": "682e47fce5881f3671afdd04d618016f3a8d0057",
+      "bytes": 9344,
+      "sha256": "7aac257536fb2ad548889ff1e69da690f947aa21acc24c2987ceff0005105be1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/reviews/core_adversarial_readonly001.json",
+      "blob": "86dbdf0bd3fd6b8c151d875acf763e27fbec0cad",
+      "bytes": 6640,
+      "sha256": "a9797a7e3604c7c9079b37d50ce7d511f9421ca2bd2301bf39c4ed531c832829"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/reviews/main24_outside_fours001_launch_readonly.json",
+      "blob": "f979cca259cc5b276c58bf9ec16b00c176b2b221",
+      "bytes": 7686,
+      "sha256": "2dae5e9d59ca30d2889ba3426118a53bfa45ebcaf6b262e351e8820796a94ea5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main24_outside_fours001/reviews/core_final_pin_addendum001.json",
+      "blob": "d4a76fe5efee5465ad615538d38be866a369b2e1",
+      "bytes": 1069,
+      "sha256": "443a1ef16151eaa054b3ad6eda2b812c8d8ab0a07ce387a9f431c7603ca2b537"
+    }
+  ],
+  "all_83_blobs_authenticated_by_git_sha1_sha256_and_bytes": true,
+  "unchanged_public_proofs": true,
+  "public_ci": {
+    "workflows": 10,
+    "jobs": 122,
+    "all_success": true
+  },
+  "launch_packages": [
+    {
+      "name": "canonical ordinary fourth117",
+      "delivery": "b840d3f46eabb2a8e3a4223b55a795f4b0d98c33",
+      "peer_review": "68fda4bf89871d5d862e4fe9559dd35e94446805",
+      "fresh_run_pending": true
+    },
+    {
+      "name": "remaining fourth124 H7 source",
+      "delivery": "0327b3b118d83e58fe0c4384e35383547b0896d6",
+      "root_review": "268271bd0e787315fc99cf5aa138789056e165b1",
+      "source_review": "f7cb12c90b2572419dd85f7f2407a02bda007682",
+      "candidate_review": "5fe6059b81cd49948bd156532cdb202c76314514",
+      "fresh_run_pending": true
+    },
+    {
+      "name": "main60 fork repair002",
+      "delivery": "bb6f9748c7739c5bc1fe86781cc6ae3a1ec18fc9",
+      "core_review": "9fcec1cd8e30fbe36360a014e31c966ce9dda14d",
+      "launch_review": "21b05c6c358ea0f787d1e1b9891d2e1c26f15455",
+      "fresh_run_pending": true
+    },
+    {
+      "name": "main60 memory operational gate",
+      "delivery": "15a8f3fd3156e252ec2167c23b74b08ea07fa19e",
+      "root_review": "f44aae9fb25b62ba15e91292b6ca13349f3a1ff1",
+      "fresh_run_pending": true
+    },
+    {
+      "name": "main24 outside-four batch0",
+      "delivery": "4c5eb11fec230212648e9e8436f97798ee99ce3d",
+      "core_review": "86dbdf0bd3fd6b8c151d875acf763e27fbec0cad",
+      "launch_review": "f979cca259cc5b276c58bf9ec16b00c176b2b221",
+      "final_pin_addendum": "d4a76fe5efee5465ad615538d38be866a369b2e1",
+      "fresh_run_pending": true
+    }
+  ],
+  "direct_root_checks": [
+    "Authenticated every exact installed blob, including final corrected deliveries, and rejected conflicting duplicate paths.",
+    "Independently reproduced fourth124's 6441 root census and all333 forced continuations; all latter positions are quiet.",
+    "Independently reproduced the full main24 four geometry report before this checkpoint.",
+    "Read canonical117 driver, authority, changed modules and launcher; the peer mechanically reproduced the exact five Python relocations. Prior1940 public proof inputs stay fixed and all8 new reports must be generated fresh.",
+    "Read full fourth124 driver/workflow/default and finite-source code, full main60 memory gate/workflow, fork driver/workflow and both fork audits, and main24 driver/workflow plus both mathematical/lifecycle audits.",
+    "Fetched all10 exact-head PR workflow results and all122 paginated job records; each completed successfully."
+  ],
+  "no_new_source_or_opening_completion_claimed": true,
+  "remaining_global_scope": {
+    "ordinary_five_cube": "unresolved",
+    "complete_first_move_class": false,
+    "new_concrete_Lean_instance": false
+  },
+  "actions_permissions": "contents:read; no workflow mutates repository refs",
+  "publication_condition": "Canonical117 may be added to PR3 only after a successful fresh run, exact44-file export, receipt/default checks and all1940 prior proof inputs unchanged."
+}

@@ -1,0 +1,165 @@
+{
+  "format": "REMAINING-FOURTH124-SOURCE-DELIVERY-V1",
+  "source_base_commit": "4792208b0355b8487b38dbe05830397c007a681e",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "package": "exploration/recovered_second_frontier001/components/remaining_fourth124_001",
+  "complete_source": false,
+  "ordinary_fourth_complete": false,
+  "ordinary_third_complete": false,
+  "prepared_only": true,
+  "native_execution_performed": false,
+  "file_count": 25,
+  "total_bytes": 183902,
+  "files": {
+    ".github/workflows/remaining_fourth124_source001.yml": {
+      "git_blob": "5ce057edc4b86cc1557239285fd250699ccf8a35",
+      "bytes": 7058,
+      "sha256": "e3b3ed3524eac3992355c5797c8dff1d3bf4735af2dec40fbf9fbe83757deaf5"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/README.md": {
+      "git_blob": "9e045e5f509789277924aa044c1114328eb56367",
+      "bytes": 6528,
+      "sha256": "2211052f109e348a3cb8b71b09ff3a232e5f660b0c35e2936390f2c9e0e20ef3"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/common.py": {
+      "git_blob": "d29b8ac3af01aa18a9065e5d105fb62aca4b6a74",
+      "bytes": 4030,
+      "sha256": "17f5df4cb85bf74dbfb70de236c0cc63981b1a5c69842201488a9e4eb792e618"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/coverage.cpp": {
+      "git_blob": "9d580bc8fc94ad663674b83b79dafa9666f1d01b",
+      "bytes": 7098,
+      "sha256": "b2af03b327bbdcaeaa3f3a74dcff0315eb2c54e8389d1296a6470f431c90392f"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/engine.py": {
+      "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/engine/native_finder.cpp": {
+      "git_blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/marking.py": {
+      "git_blob": "a1b37d345a286b3283645c3b3c59a541605c9a24",
+      "bytes": 7592,
+      "sha256": "2f5dc22ebf198baf6c74f11f5574882fa9b898957d354e2a0ffaafdf656bea7e"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate/worker.py": {
+      "git_blob": "ab556d4d838f5f96a2d3156a466c2ad395980950",
+      "bytes": 14855,
+      "sha256": "74b641591405f87035e96a7761164304a5d3e8c8088039debd9ed5170cd92d5c"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/candidate_delta.json": {
+      "git_blob": "e540c2ae6a9a84cbcc42aa63139d7e5adad309d1",
+      "bytes": 3676,
+      "sha256": "552d0c1acdc2ae3fb510e459f74539b46d47364fffe5f9d38be584c9d6fa44ac"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/default_check.py": {
+      "git_blob": "842dd2f7d95f6530540ccb337b5ab44c93f9337e",
+      "bytes": 2365,
+      "sha256": "458678163f7185650114b83743aad575a58fad7558768af4d94fb961ab570aa8"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/driver.py": {
+      "git_blob": "9383921f330aca1a74a4c0f84cc96315fd3e919a",
+      "bytes": 21434,
+      "sha256": "3f0e675d06beb4a6046e4ef66815efe0df7196a57ff881ebd94ee313423c91fa"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.js": {
+      "git_blob": "ee1bd80a7da033d089d8059e3381be936aa81075",
+      "bytes": 8768,
+      "sha256": "55566b4b611f0a0261c40b9d77f97cd6d20f8ba1233441595cf20727031704d3"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/geometry.json": {
+      "git_blob": "fa12576eeb1800854edd92c313da4b3662917c63",
+      "bytes": 5390,
+      "sha256": "5a9c421619373b97b7420218d6d4b4ac0cddcdd1db0bc9088252957c54177506"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/launch_manifest.json": {
+      "git_blob": "7da3e4589858550c5bb5b97b63f714cd98c2c0c6",
+      "bytes": 4969,
+      "sha256": "6115e813f29e715fc7b88972f72b05a146bbec8963f09c3ae4be56295258df32"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/materialize.py": {
+      "git_blob": "1df2a4bc6f3a9f73cdf61600738827c7bc9fd2a7",
+      "bytes": 11929,
+      "sha256": "d2f89f33a7fc53b1ddc52b16366e20c9d27ed32231b4cc263bf67a25061193c6"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/proof_delta.json": {
+      "git_blob": "fa3be6c1d77f026018851cea47c36ed8a33ddab1",
+      "bytes": 5438,
+      "sha256": "712070c1b1ab276400da05369fdec90b54dcb8cccecdf46a2c3e2c7344a40c89"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/candidate_readonly001.json": {
+      "git_blob": "5fe6059b81cd49948bd156532cdb202c76314514",
+      "bytes": 5926,
+      "sha256": "ae60a7c1a9a552194b565fdf0f448c589d09a549898c7736790358e59a61828a"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/root_launch001.json": {
+      "git_blob": "268271bd0e787315fc99cf5aa138789056e165b1",
+      "bytes": 3132,
+      "sha256": "328b570a6e7cc5b227d002914b05f0c04f04a7f2de090fad3da75bab8b68bb0a"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/reviews/source_readonly001.json": {
+      "git_blob": "f7cb12c90b2572419dd85f7f2407a02bda007682",
+      "bytes": 5121,
+      "sha256": "6b793963737836b73a17fb82d4fb49b8b14eb61e3df46864930fc4a0cb0a5410"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/seed.py": {
+      "git_blob": "f44b2905c823bd427a5737ff11bf44bc464cde84",
+      "bytes": 5912,
+      "sha256": "8ca8437ead19e025e9a66dc1914b03291f58ca96a32cbf54ce20c16d68e8c847"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/__init__.py": {
+      "git_blob": "175afeccd54894e70952f5b0d3c2cc9e44798f9b",
+      "bytes": 78,
+      "sha256": "c8f8475205db2083ac2c0c78e4fe069d4a347b5689faf867806925084ed17e5b"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/domains.py": {
+      "git_blob": "ab6597db9dc01ddbad7bc2a94e9855ec41fed79f",
+      "bytes": 4253,
+      "sha256": "d6f945a54af98cfa1de687dd09daea456e0391185b30bb7028d709d3794b58c9"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/finalize.py": {
+      "git_blob": "0f6941f01751656ceaa215adea4832f380e61607",
+      "bytes": 3717,
+      "sha256": "ca03b0f2e167beaf86fcdd6acacf64eec2f16299f6e65cb9db3527cc38daa23e"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/source.py": {
+      "git_blob": "a86b516273aab7f62524173cb4e84a8e3d668682",
+      "bytes": 11883,
+      "sha256": "230eb47a9bdfe5d9ca735aba4fa0f644fb0d1a141fe8234c6c8f2fadb4ae62b1"
+    },
+    "exploration/recovered_second_frontier001/components/remaining_fourth124_001/source_proof/verify.py": {
+      "git_blob": "70e0d47409cdc8e3f2f128f23ebe8b38c8c5db4d",
+      "bytes": 11130,
+      "sha256": "8993555377d23574838a011732958008e658150248378b9b8c5b87505aac45d7"
+    }
+  },
+  "manifest": {
+    "blob": "7da3e4589858550c5bb5b97b63f714cd98c2c0c6",
+    "bytes": 4969,
+    "sha256": "6115e813f29e715fc7b88972f72b05a146bbec8963f09c3ae4be56295258df32"
+  },
+  "workflow": {
+    "blob": "5ce057edc4b86cc1557239285fd250699ccf8a35",
+    "bytes": 7058,
+    "sha256": "e3b3ed3524eac3992355c5797c8dff1d3bf4735af2dec40fbf9fbe83757deaf5"
+  },
+  "review_scope": {
+    "source_routing_seed_materializer": "PASS; exact peer receipt included",
+    "native_candidate_delta": "PASS; exact peer receipt included",
+    "outer_lifecycle_authority": "PASS; exact durable root review included"
+  },
+  "expected_runtime": [
+    "authenticate all20 declared package files and immutable069 public bytes/ancestor state",
+    "fresh Python/native6441 preflight and226 old/actual checks for113 exact transported entries",
+    "up to four170-second/512-query candidate passes with fresh public admission",
+    "at most12 finite parents/170seconds/256queries with exact H8 exchanges and actual checking",
+    "only on a complete partition: full independent6441-source replay and fresh default constructor/continuation checks",
+    "final stopped candidate/partial/receipt recovery; no ordinary fourth or third claim"
+  ],
+  "scope_note": "This new source is the remaining mathematical input to the explicit117-fifth fourth124 adapter. Both that ordinary composition and the subsequent119-fourth third {1,33,63} remain conditional; they are not implemented or certified by this delivery.",
+  "writes": "Root alone installs/commits/launches; no existing source or canonical proof bytes are modified."
+}

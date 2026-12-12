@@ -1,0 +1,79 @@
+{
+  "format": "MAIN60-FORK-NATIVE002-DELIVERY-V1",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/geometry.py",
+      "blob": "d4555903209dc49c376097e11a58560eaf004d5b",
+      "bytes": 5005,
+      "sha256": "d3f167b3aa00c311bc5fd935eecabea41fc3f1802e34b82b8a193e75d845ee5f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/boundary.py",
+      "blob": "1635548175ba1819d7e43964f02199a2171e6aad",
+      "bytes": 9199,
+      "sha256": "400947e82ac4d044bb0e0d24d155a46f15e0572e005110cac35bc49561965a0d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/repair.py",
+      "blob": "2435ddd197d16a27804f5b20c28b7dea38cdd8f8",
+      "bytes": 19507,
+      "sha256": "92a51c6479ce84a98d6649b93b753c56bc2dde02feeaec0da42807536e0f6f1f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/driver.py",
+      "blob": "1fd712a745cf581a5eab662b54b0e325aa781cbb",
+      "bytes": 5845,
+      "sha256": "995d38875d6d8a07d8b1d93203771d6b22f3002933cee323930531d01ba146f6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/README.md",
+      "blob": "abcff7d5902b664b7e79c62ba386bc36825d70f1",
+      "bytes": 2841,
+      "sha256": "3d0d1a7743b3ddeb0975db2dab64278848b9996f239aae2743f42c045dcd939f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_tactical_repair002/authority.json",
+      "blob": "7315c61149e59ef9e596e969046ff701d31f8e18",
+      "bytes": 14458,
+      "sha256": "b1ee3f3d9cb47f8098cb14993b46dda43e49adfa79d4529de332295a797abc80"
+    },
+    {
+      "path": ".github/workflows/main60_fork_native002.yml",
+      "blob": "64af7efedd95aeddcc409096834766ef1afc761f",
+      "bytes": 6478,
+      "sha256": "0e72524e5af14c764bd935a0e3dd4734334d59606064420ef574c4f9b20ff784"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/reviews/main60_fork_repair002_readonly.json",
+      "blob": "9fcec1cd8e30fbe36360a014e31c966ce9dda14d",
+      "bytes": 2942,
+      "sha256": "b6aae68ef84c84f5abd450573c5c977bda16f2b9323cc2e12a95608c71e57390"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/reviews/main60_tactical002_launch_readonly001.json",
+      "blob": "21b05c6c358ea0f787d1e1b9891d2e1c26f15455",
+      "bytes": 4902,
+      "sha256": "4f47d9ff21bc0af3fefcb7a457ca818cb98103ebdb5df7f07d0e5d19ecc5272e"
+    }
+  ],
+  "source_checkpoint": "5ab851d4bd6d016f01719a03a77b0f9401e18456",
+  "seed_checkpoint": "265c30242e6dd09daaae26bd44108872a3692a27",
+  "candidate_only": true,
+  "complete_source": false,
+  "native_executed": false,
+  "seed": {
+    "parents": 10,
+    "bindings": 1110,
+    "retained": 685,
+    "unknown": 425,
+    "distinct_unknown": 424
+  },
+  "limits": {
+    "profiles": 3,
+    "seconds_each": 170,
+    "queries_each": 512,
+    "RSS_MiB": 240
+  },
+  "review_status": "Both independent static reviews passed; fresh preflight and candidate work have not run.",
+  "frozen_original_inputs_unchanged": true
+}
