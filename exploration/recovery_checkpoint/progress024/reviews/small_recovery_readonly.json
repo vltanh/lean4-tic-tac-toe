@@ -1,0 +1,254 @@
+{
+  "format": "SECOND123-RECOVERY-SMALL-READONLY-AUDIT-V1",
+  "passed": true,
+  "bundle_blob": "4fc5d892e7a678387119ecdfc62ba99f1ffe01e0",
+  "bundle_file_hashes_checked": 59,
+  "scope": "Four small discovery frames and their common independent source proof; main frame and finite-main-book delta excluded.",
+  "line_count": 109,
+  "independent_geometry": [
+    {
+      "name": "double123",
+      "base": [
+        1,
+        4,
+        93,
+        120,
+        123
+      ],
+      "o": [
+        0,
+        31,
+        33,
+        62,
+        91,
+        124
+      ],
+      "degree": 2,
+      "total": 6441,
+      "variables": 114,
+      "counts": {
+        "quiet": 6441,
+        "four": 0,
+        "win": 0,
+        "fork": 0
+      },
+      "colex_sha256": "f33ad728b7f0edd0a4dd5ce071b4782a304620379a1aa352e2c4f64c916bb3b7"
+    },
+    {
+      "name": "endpoint",
+      "base": [
+        1,
+        4,
+        33,
+        93,
+        120,
+        123
+      ],
+      "o": [
+        0,
+        24,
+        31,
+        62,
+        63,
+        124
+      ],
+      "degree": 1,
+      "total": 113,
+      "variables": 113,
+      "counts": {
+        "quiet": 113,
+        "four": 0,
+        "win": 0,
+        "fork": 0
+      },
+      "colex_sha256": "b321d4728420bbcc4dbd6dc7548c52d83550ab41d7cb32add50e4cc0f8cff005"
+    },
+    {
+      "name": "midpoint",
+      "base": [
+        1,
+        33,
+        63,
+        93,
+        123
+      ],
+      "o": [
+        0,
+        3,
+        24,
+        31,
+        62,
+        124
+      ],
+      "degree": 2,
+      "total": 6441,
+      "variables": 114,
+      "counts": {
+        "quiet": 6441,
+        "four": 0,
+        "win": 0,
+        "fork": 0
+      },
+      "colex_sha256": "12208eb62e973122fcf42443817bd8c7d2ad3a443e13726d648af143933ea947"
+    },
+    {
+      "name": "intercepted4",
+      "base": [
+        1,
+        4,
+        33,
+        93,
+        123
+      ],
+      "o": [
+        0,
+        31,
+        62,
+        63,
+        120,
+        124
+      ],
+      "degree": 2,
+      "total": 6441,
+      "variables": 114,
+      "counts": {
+        "quiet": 6441,
+        "four": 0,
+        "win": 0,
+        "fork": 0
+      },
+      "colex_sha256": "231903b89062b33a31f51dae7a3723b81f115e236bcd58d195b4d417fd8ca34f"
+    }
+  ],
+  "findings": [
+    "Degree-one and degree-two native colex/Hall budgets match independently regenerated exact all-quiet domains.",
+    "Same-O imported originals and optional XY/rho transformed masks are proposals only; occupied cells are cropped and every newly admitted row is publicly checked at its actual staged witness.",
+    "Native nonce and row hash bind public checking to the committed candidate. Fsynced positive append precedes token commit under the alarm mask.",
+    "Resume rebuilds saved original rows under exact input pins; saved selectors are never a propagation premise. The import cursor advances only past a completed proposal.",
+    "The small source, finalizer and full gate differ from the previously completed early90 proof only in explicit frame constants, format labels and CLI choices. Every actual direct/finite certificate remains freshly checked by the full gate.",
+    "Only complete finite child sets are exportable; virtual O wins do not terminate source policies, and DRAW requires a full board."
+  ],
+  "limitations": [
+    "No certificate data or completed source receipt was recovered by this bundle.",
+    "No native candidate search or certificate replay was run for this review.",
+    "Preparation and input collection precede the bounded search context, so the search timer is not a whole-process wall limit."
+  ],
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/copied_inputs.json": {
+      "bytes": 914,
+      "sha256": "f6ec4f18c42e7f9a6b0a98306a2e50f8e721320aecb08f62d1710058f5b327ab"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/coverage.cpp": {
+      "bytes": 6192,
+      "sha256": "8165bd9ac1f6b94688444b102e35a14527d2f600529f3e162cec14f03fbf47d2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/domains.py": {
+      "bytes": 4930,
+      "sha256": "d262f9baed675303aade677a11942ebf1027cefd5e27ed785b6fe9b9e928df26"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/marking.py": {
+      "bytes": 7025,
+      "sha256": "a679ebba84e7b66eaafc80e08c0c864705ff1506f9bf8d0a0697962978378f9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/double123/worker.py": {
+      "bytes": 13902,
+      "sha256": "4d093b77414d9affc01cce76b8d84ac648a1c1e7bbf9f2a9a67b7c72ba509a0a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/copied_inputs.json": {
+      "bytes": 930,
+      "sha256": "57b35a353ce40e5c329f362c4f1d83733f7e39a930063faa87c992afc3414912"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/coverage.cpp": {
+      "bytes": 6145,
+      "sha256": "7792165fd36247344c866fdb465f74b7d8c8bdc59638ba658f2fa5392e50aeba"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/domains.py": {
+      "bytes": 4929,
+      "sha256": "2f9f716c26ff05a4962f5bd4af47501ed80bbe220ec67400fd4607b80bc4d922"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/marking.py": {
+      "bytes": 7025,
+      "sha256": "a679ebba84e7b66eaafc80e08c0c864705ff1506f9bf8d0a0697962978378f9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/endpoint/worker.py": {
+      "bytes": 13909,
+      "sha256": "aeb9d9648bf5b5e3afe03f3198eb0ec19c28836450bb2c22b7534c0b064f7a67"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/copied_inputs.json": {
+      "bytes": 927,
+      "sha256": "da37d17778f0cd1985fa7a17001c4714630ff7fd869f7e7a0690e903b36f540d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/coverage.cpp": {
+      "bytes": 6192,
+      "sha256": "6b2648dbff24da1ffbda4f4604aac54d5bb58bc6770159210385255c7166ed60"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/domains.py": {
+      "bytes": 4933,
+      "sha256": "da011bf4402de95750a0d9c5a81abc5393eb5770e0070115430c69f27822f7e0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/marking.py": {
+      "bytes": 7025,
+      "sha256": "a679ebba84e7b66eaafc80e08c0c864705ff1506f9bf8d0a0697962978378f9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/intercepted4/worker.py": {
+      "bytes": 13963,
+      "sha256": "f98dc1236136a5afa117197dd1cc26890113fc5d70bd63fc66aa97346c7161e7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/common.py": {
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/copied_inputs.json": {
+      "bytes": 920,
+      "sha256": "333f742bdb7ad7ee202fda5e0b13cc3f6d49b54a5eb94663fa6de421a8d6d837"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/coverage.cpp": {
+      "bytes": 6191,
+      "sha256": "16d28cfccf7052981a1f1bd30ef8381a009d2068ad94dd379d9c230034a56f8d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/domains.py": {
+      "bytes": 4929,
+      "sha256": "4cc2392ee30c7811cc60c5aea3f2c69ec2107a9c55433fd9a626bbc16ccbf792"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/marking.py": {
+      "bytes": 7025,
+      "sha256": "a679ebba84e7b66eaafc80e08c0c864705ff1506f9bf8d0a0697962978378f9a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/midpoint/worker.py": {
+      "bytes": 13909,
+      "sha256": "712f5ac05513e2325ea3beb4a430c6d8d44d8bd071ca31dcd654eba7c584e6d0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/proof_small/__init__.py": {
+      "bytes": 51,
+      "sha256": "ebc13b754fdc89a838137f2cef21c0485f65976810d82900165f6d961f8ebf55"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/proof_small/domains.py": {
+      "bytes": 4225,
+      "sha256": "dae382ab6a99709644a74dfe6bb9c252af66415655bf6f0110369939c04d972f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/proof_small/finalize.py": {
+      "bytes": 3758,
+      "sha256": "eec38464a005abdb61badf3b00870991b18a4eb522c2332850ba9e9efa07fc10"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/proof_small/source.py": {
+      "bytes": 11547,
+      "sha256": "cf4f51785f01edfb94e1b6043aaa26c9199118cee5961750e4183278ab899635"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/offline_recovery001/proof_small/verify.py": {
+      "bytes": 10709,
+      "sha256": "2f2ecf96a5f09fdc0db5526b0945f90e12770789dca94fc333546aeee95857b1"
+    }
+  }
+}

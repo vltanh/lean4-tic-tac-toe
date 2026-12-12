@@ -1,0 +1,85 @@
+{
+  "canonical_files_edited": false,
+  "completion_inferred_from_review": false,
+  "exact_match_to_frozen_recovery_plan": true,
+  "file_mode": 5,
+  "findings": [
+    "Every gate entry, positional option list, receipt destination and dependency list matches the frozen recovery plan.",
+    "All 18 alternate report flags exist in their exact verifier CLIs; early_actual and early_controller intentionally use their default receipt.",
+    "Expected receipt bytes are captured before executing the child; default-output gates cannot turn their fresh overwrite into the comparison baseline.",
+    "Alternate outputs are fresh files in a temporary directory beneath the canonical repository root, satisfying source path constraints.",
+    "The third verifier performance output is redirected to the same temporary directory.",
+    "Each gate is a fresh subprocess. Module-mode source gates and file-mode composition gates retain their required import conventions.",
+    "All 20 workflow matrix entries are unique and complete. Matrix jobs use separate checkout workspaces and require every job to succeed.",
+    "The workflow is read-only, uses a pinned checkout action without persisted credentials, and includes ordinary source, Common Lean and workflow path changes.",
+    "Only main pushes and relevant pull requests trigger the workflow; research-checkpoint pushes do not match the push branch filter."
+  ],
+  "format": "THIRD31-CANONICAL-CI-READONLY-AUDIT-V2",
+  "gate_ids": [
+    "early43",
+    "early81",
+    "early90",
+    "early_actual",
+    "early_controller",
+    "forced_early",
+    "forced_owned",
+    "main31",
+    "normal_prefix",
+    "old_fourths",
+    "ordinary100",
+    "owned100",
+    "owned43",
+    "owned81",
+    "owned94",
+    "owned_actual",
+    "owned_controller",
+    "seconds",
+    "special100",
+    "third"
+  ],
+  "gates": 20,
+  "module_mode": 15,
+  "output_flags": {
+    "early43": "--report",
+    "early81": "--report",
+    "early90": "--report",
+    "early_actual": null,
+    "early_controller": null,
+    "forced_early": "--report",
+    "forced_owned": "--report",
+    "main31": "--report",
+    "normal_prefix": "--report",
+    "old_fourths": "--output",
+    "ordinary100": "--report",
+    "owned100": "--report",
+    "owned43": "--report",
+    "owned81": "--report",
+    "owned94": "--report",
+    "owned_actual": "--report",
+    "owned_controller": "--report",
+    "seconds": "--output",
+    "special100": "--report",
+    "third": "--output"
+  },
+  "passed": true,
+  "proof_inputs": {
+    ".github/workflows/third31_composition.yml": {
+      "bytes": 1280,
+      "sha256": "fe1c0289a242e558154e92bfe783b4f112fce7d54d286097e0304fb1e38aaf7a"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/ci.py": {
+      "bytes": 2333,
+      "sha256": "adf5b1a9d421ac64c564d209f880050d0de32a492cb9bcfee12024131708abdf"
+    },
+    "ordinary-5x5x5/recovered_third_1_91_120/gate_manifest.json": {
+      "bytes": 7637,
+      "sha256": "18a1c77b4900aeae0a093807099583441d1f3d3d1e6da54e3ad0852ef1950911"
+    }
+  },
+  "reference_recovery_script": {
+    "bytes": 30017,
+    "sha256": "2b3461a92340b6145df6c4e9d9f331c66620f6bc9c30a30a56f81d8d3e785249"
+  },
+  "scope": "Exact 20 gate definitions, invocation modes, output flags, receipt comparison and workflow wiring",
+  "source_certificate_replay": false
+}

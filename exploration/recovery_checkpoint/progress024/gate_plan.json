@@ -1,0 +1,278 @@
+{
+  "format": "THIRD31-CANONICAL-RECOVERY-DELIVERY-V1",
+  "script": {
+    "path": "exploration/recovery_checkpoint/progress024/recover_canonical.py",
+    "git_blob": "c49b4c174220d3bc9b47b2a5157d383502627937",
+    "bytes": 30017,
+    "sha256": "2b3461a92340b6145df6c4e9d9f331c66620f6bc9c30a30a56f81d8d3e785249"
+  },
+  "public_base": "f7232aa80ceda17f7f09c7cc878d995440cc6618",
+  "research_source": "7ae28e5bcd44ee88c5459d77542f06d1328eec0b",
+  "second_source": "8ff7c63cc5fa630e843e13b1f88114f2d5c1f3ad",
+  "preparation": {
+    "local_syntax_passed": true,
+    "authenticated_third_inputs": 136,
+    "shared_public_inputs_matched": 32,
+    "prepared_files": 97,
+    "prepared_bytes": 6383041,
+    "historical_receipts_installed": false
+  },
+  "gates": [
+    {
+      "id": "main31",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.normal31_main.source_proof.verify",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/normal31_main/source_proof/complete/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "early90",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_early90.source_proof.verify",
+      "args": [
+        "--frame",
+        "early90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_early90/source_proof/complete/early90/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "owned94",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_early90.source_proof.verify",
+      "args": [
+        "--frame",
+        "owned94"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_early90/source_proof/complete/owned94/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "normal_prefix",
+      "kind": "composition",
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/normal_prefix/verified.json",
+      "dependencies": [
+        "main31",
+        "early90",
+        "owned94"
+      ],
+      "complete_field": "complete_normal_fifth_family"
+    },
+    {
+      "id": "owned43",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_owned124.source_proof.verify",
+      "args": [
+        "--marker",
+        "43"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_owned124/source_proof/complete/ghost43/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "owned81",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_owned124.source_proof.verify",
+      "args": [
+        "--marker",
+        "81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_owned124/source_proof/complete/ghost81/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "owned100",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_owned124.source_proof.verify",
+      "args": [
+        "--marker",
+        "100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_owned124/source_proof/complete/ghost100/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "forced_owned",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.root_pivot24_forced.source_proof.verify",
+      "args": [
+        "--branch",
+        "owned124"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/root_pivot24_forced/source_proof/complete/owned124/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_guard"
+    },
+    {
+      "id": "owned_actual",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_owned124.controller_proof.verify_guards",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_owned124/controller_proof/complete/guards_verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "owned_controller",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_owned124.controller_proof.verify",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_owned124/controller_proof/complete/verified.json",
+      "dependencies": [
+        "owned43",
+        "owned81",
+        "owned100",
+        "forced_owned",
+        "owned_actual"
+      ],
+      "complete_field": "complete_fourth"
+    },
+    {
+      "id": "early43",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_early0.source_proof.verify",
+      "args": [
+        "--marker",
+        "43"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/source_proof/complete/ghost43/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "early81",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_early0.source_proof.verify",
+      "args": [
+        "--marker",
+        "81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/source_proof/complete/ghost81/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "forced_early",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.root_pivot24_forced.source_proof.verify",
+      "args": [
+        "--branch",
+        "early0"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/root_pivot24_forced/source_proof/complete/early0/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_guard"
+    },
+    {
+      "id": "early_actual",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_early0.actual_guards.source_proof.verify",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/actual_guards/source_proof/complete001/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "special100",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_early0_special100.verify",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_early0_special100/complete001/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "ordinary100",
+      "kind": "ingredient",
+      "mode": "module",
+      "entry": "recovered_third_1_91_120.peer_pivot24_early0.early100_ordinary.source_proof.verify",
+      "args": [
+        "--frame",
+        "early100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/early100_ordinary/source_proof/complete/early100/verified.json",
+      "dependencies": [],
+      "complete_field": "complete_source"
+    },
+    {
+      "id": "early_controller",
+      "kind": "composition",
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/peer_pivot24_early0/controller_proof/complete001/verified.json",
+      "dependencies": [
+        "early43",
+        "early81",
+        "forced_early",
+        "early_actual",
+        "special100",
+        "ordinary100"
+      ],
+      "complete_field": "complete_fourth"
+    },
+    {
+      "id": "old_fourths",
+      "kind": "composition",
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths_verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/old_fourths_verified.json",
+      "dependencies": [],
+      "complete_field": "complete_fourth_interfaces"
+    },
+    {
+      "id": "third",
+      "kind": "composition",
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/verified.json",
+      "dependencies": [
+        "normal_prefix",
+        "owned_controller",
+        "early_controller"
+      ],
+      "complete_field": "complete_third"
+    },
+    {
+      "id": "seconds",
+      "kind": "composition",
+      "mode": "file",
+      "entry": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second_verify.py",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_third_1_91_120/opening_lifts/second_verified.json",
+      "dependencies": [
+        "third",
+        "old_fourths"
+      ],
+      "complete_field": "complete_second_positions"
+    }
+  ],
+  "gate_status_claim": "Preparation and two small source gates passed; all other gate results must be taken from the live exact receipt/state outputs.",
+  "no_git_ref_or_index_mutations": true
+}

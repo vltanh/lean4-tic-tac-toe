@@ -1,0 +1,47 @@
+{
+  "earlier_opening_claim": false,
+  "files": {
+    "README.md": {
+      "bytes": 2518,
+      "sha256": "a9db21dd1ae7a4c6893740037383a26ab17d50a751a307d8150ddd86d1b2c7b5"
+    },
+    "__init__.py": {
+      "bytes": 74,
+      "sha256": "930f6a0d662fd6fc1e76f4f17fd860f6899a482478f17da7957f496ee57a24a5"
+    },
+    "census.cjs": {
+      "bytes": 4791,
+      "sha256": "2f3525d536c3f65f2a4a1bac22c9c46eda77a2330236110b2f59a2ba817f837e"
+    },
+    "census.json": {
+      "bytes": 11261,
+      "sha256": "18fac89d504b5dcba214fbf57278bd9df33b47147875cdd37bbc3755e8dab0d1"
+    },
+    "domains.py": {
+      "bytes": 5077,
+      "sha256": "f7695f5cd66c9bf781c37563fba88e59b03311d011958d487bf577ec2b3918dc"
+    },
+    "source.py": {
+      "bytes": 8336,
+      "sha256": "8fb5d41b6068b3aa75d406208e96424a8347d836316313e66b2ec404d9a60afc"
+    },
+    "verified.json": {
+      "bytes": 13302,
+      "sha256": "5df15a5472a8fd9f89fe471c6cf89692f7a681bce4806cf104202ae28d3c4244"
+    },
+    "verify.py": {
+      "bytes": 6197,
+      "sha256": "cf34b36c8f51bb9ecc80b311312ecc84d7e8a353a2069a964c1e751a61536c48"
+    }
+  },
+  "format": "EARLY124-INNER-REUSE-RELEASE-V1",
+  "legacy_source_coverage_replayed": false,
+  "receipt_sha256": "5df15a5472a8fd9f89fe471c6cf89692f7a681bce4806cf104202ae28d3c4244",
+  "scope": {
+    "H7_roots": 246905,
+    "forced_child_bindings": 5328,
+    "single_fours": 48,
+    "source_domain_bindings": 246905
+  },
+  "status": "complete ordinary adapter under explicitly named published source theorems"
+}

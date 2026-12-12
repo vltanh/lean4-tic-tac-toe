@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Authenticated historical receipt pins select code/data only; all 17 prerequisite receipts are omitted.",
+    "Relocation is restricted to exact-count namespace/path substitutions, corrected Lean theorem labels, and documentation paths.",
+    "Destination paths reject traversal and symlinks; target package and receipt paths must be absent.",
+    "All 20 gates form an acyclic ordered dependency list, with unique receipt paths and actual independent subprocess execution.",
+    "Resume accepts only a tracked successful receipt with exact recorded bytes and every current transitive proof input.",
+    "Untracked or failed receipts are refused/quarantined; timeout terminates the entire subprocess group.",
+    "All immutable inputs are checked before and after each gate; final manifest completeness requires all 20 passed gates.",
+    "No Git ref/index mutations, external writes, source acceptance changes, or historical-receipt promotion."
+  ],
+  "format": "CANONICAL-RECOVERY-READONLY-REVIEW-V1",
+  "gate_count": 20,
+  "historical_receipts_omitted": 17,
+  "publication_completeness_claim": false,
+  "review_passed": true,
+  "shared_public_pins": 32,
+  "source": "exploration/recovery_checkpoint/progress024/recover_canonical.py",
+  "source_or_certificate_replay": false,
+  "source_pin": {
+    "bytes": 30017,
+    "sha256": "2b3461a92340b6145df6c4e9d9f331c66620f6bc9c30a30a56f81d8d3e785249"
+  }
+}

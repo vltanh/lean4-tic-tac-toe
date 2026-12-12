@@ -1,0 +1,841 @@
+{
+  "format": "EARLY124-INNER-REUSE-INDEPENDENT-GEOMETRY-V1",
+  "base_x": [
+    1,
+    91,
+    123,
+    124
+  ],
+  "before_o": [
+    0,
+    4,
+    31,
+    62,
+    93,
+    120
+  ],
+  "motion": [
+    4,
+    1,
+    2,
+    3,
+    0,
+    19,
+    16,
+    17,
+    18,
+    15,
+    14,
+    11,
+    12,
+    13,
+    10,
+    9,
+    6,
+    7,
+    8,
+    5,
+    24,
+    21,
+    22,
+    23,
+    20,
+    79,
+    76,
+    77,
+    78,
+    75,
+    94,
+    91,
+    92,
+    93,
+    90,
+    89,
+    86,
+    87,
+    88,
+    85,
+    84,
+    81,
+    82,
+    83,
+    80,
+    99,
+    96,
+    97,
+    98,
+    95,
+    54,
+    51,
+    52,
+    53,
+    50,
+    69,
+    66,
+    67,
+    68,
+    65,
+    64,
+    61,
+    62,
+    63,
+    60,
+    59,
+    56,
+    57,
+    58,
+    55,
+    74,
+    71,
+    72,
+    73,
+    70,
+    29,
+    26,
+    27,
+    28,
+    25,
+    44,
+    41,
+    42,
+    43,
+    40,
+    39,
+    36,
+    37,
+    38,
+    35,
+    34,
+    31,
+    32,
+    33,
+    30,
+    49,
+    46,
+    47,
+    48,
+    45,
+    104,
+    101,
+    102,
+    103,
+    100,
+    119,
+    116,
+    117,
+    118,
+    115,
+    114,
+    111,
+    112,
+    113,
+    110,
+    109,
+    106,
+    107,
+    108,
+    105,
+    124,
+    121,
+    122,
+    123,
+    120
+  ],
+  "counts": {
+    "raw": 246905,
+    "quiet": 246857,
+    "four": 48,
+    "win": 0,
+    "double_four": 0,
+    "inner": 240464,
+    "both": 6441,
+    "inner_four": 48,
+    "both_four": 0
+  },
+  "forced": [
+    {
+      "index": 317,
+      "x7": [
+        1,
+        6,
+        11,
+        16,
+        91,
+        123,
+        124
+      ],
+      "hole": 21,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 847,
+      "x7": [
+        1,
+        6,
+        11,
+        21,
+        91,
+        123,
+        124
+      ],
+      "hole": 16,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 897,
+      "x7": [
+        1,
+        6,
+        16,
+        21,
+        91,
+        123,
+        124
+      ],
+      "hole": 11,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 902,
+      "x7": [
+        1,
+        11,
+        16,
+        21,
+        91,
+        123,
+        124
+      ],
+      "hole": 6,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 36669,
+      "x7": [
+        1,
+        16,
+        41,
+        66,
+        91,
+        123,
+        124
+      ],
+      "hole": 116,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 38577,
+      "x7": [
+        1,
+        19,
+        43,
+        67,
+        91,
+        123,
+        124
+      ],
+      "hole": 115,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 48783,
+      "x7": [
+        1,
+        20,
+        46,
+        72,
+        91,
+        123,
+        124
+      ],
+      "hole": 98,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 51082,
+      "x7": [
+        1,
+        23,
+        48,
+        73,
+        91,
+        123,
+        124
+      ],
+      "hole": 98,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 53405,
+      "x7": [
+        1,
+        24,
+        49,
+        74,
+        91,
+        123,
+        124
+      ],
+      "hole": 99,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 58259,
+      "x7": [
+        1,
+        26,
+        51,
+        76,
+        91,
+        123,
+        124
+      ],
+      "hole": 101,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 88241,
+      "x7": [
+        1,
+        76,
+        81,
+        86,
+        91,
+        123,
+        124
+      ],
+      "hole": 96,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 91637,
+      "x7": [
+        1,
+        79,
+        83,
+        87,
+        91,
+        123,
+        124
+      ],
+      "hole": 95,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 112813,
+      "x7": [
+        1,
+        79,
+        83,
+        91,
+        95,
+        123,
+        124
+      ],
+      "hole": 87,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 113131,
+      "x7": [
+        1,
+        79,
+        87,
+        91,
+        95,
+        123,
+        124
+      ],
+      "hole": 83,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 113135,
+      "x7": [
+        1,
+        83,
+        87,
+        91,
+        95,
+        123,
+        124
+      ],
+      "hole": 79,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 116485,
+      "x7": [
+        1,
+        76,
+        81,
+        91,
+        96,
+        123,
+        124
+      ],
+      "hole": 86,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 116875,
+      "x7": [
+        1,
+        76,
+        86,
+        91,
+        96,
+        123,
+        124
+      ],
+      "hole": 81,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 116880,
+      "x7": [
+        1,
+        81,
+        86,
+        91,
+        96,
+        123,
+        124
+      ],
+      "hole": 76,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 122363,
+      "x7": [
+        1,
+        20,
+        46,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 72,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 122451,
+      "x7": [
+        1,
+        23,
+        48,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 73,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 123713,
+      "x7": [
+        1,
+        20,
+        72,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 46,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 123738,
+      "x7": [
+        1,
+        46,
+        72,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 20,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 123783,
+      "x7": [
+        1,
+        23,
+        73,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 48,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 123807,
+      "x7": [
+        1,
+        48,
+        73,
+        91,
+        98,
+        123,
+        124
+      ],
+      "hole": 23,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 126591,
+      "x7": [
+        1,
+        24,
+        49,
+        91,
+        99,
+        123,
+        124
+      ],
+      "hole": 74,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 127947,
+      "x7": [
+        1,
+        24,
+        74,
+        91,
+        99,
+        123,
+        124
+      ],
+      "hole": 49,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 127971,
+      "x7": [
+        1,
+        49,
+        74,
+        91,
+        99,
+        123,
+        124
+      ],
+      "hole": 24,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 135148,
+      "x7": [
+        1,
+        26,
+        51,
+        91,
+        101,
+        123,
+        124
+      ],
+      "hole": 76,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 136552,
+      "x7": [
+        1,
+        26,
+        76,
+        91,
+        101,
+        123,
+        124
+      ],
+      "hole": 51,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 136576,
+      "x7": [
+        1,
+        51,
+        76,
+        91,
+        101,
+        123,
+        124
+      ],
+      "hole": 26,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 192404,
+      "x7": [
+        1,
+        91,
+        100,
+        106,
+        112,
+        123,
+        124
+      ],
+      "hole": 118,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 198066,
+      "x7": [
+        1,
+        91,
+        103,
+        108,
+        113,
+        123,
+        124
+      ],
+      "hole": 118,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 203733,
+      "x7": [
+        1,
+        91,
+        104,
+        109,
+        114,
+        123,
+        124
+      ],
+      "hole": 119,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 204913,
+      "x7": [
+        1,
+        19,
+        43,
+        91,
+        115,
+        123,
+        124
+      ],
+      "hole": 67,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 206063,
+      "x7": [
+        1,
+        19,
+        67,
+        91,
+        115,
+        123,
+        124
+      ],
+      "hole": 43,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 206086,
+      "x7": [
+        1,
+        43,
+        67,
+        91,
+        115,
+        123,
+        124
+      ],
+      "hole": 19,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 210613,
+      "x7": [
+        1,
+        16,
+        41,
+        91,
+        116,
+        123,
+        124
+      ],
+      "hole": 66,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 211777,
+      "x7": [
+        1,
+        16,
+        66,
+        91,
+        116,
+        123,
+        124
+      ],
+      "hole": 41,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 211801,
+      "x7": [
+        1,
+        41,
+        66,
+        91,
+        116,
+        123,
+        124
+      ],
+      "hole": 16,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 226759,
+      "x7": [
+        1,
+        91,
+        100,
+        106,
+        118,
+        123,
+        124
+      ],
+      "hole": 112,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 226961,
+      "x7": [
+        1,
+        91,
+        103,
+        108,
+        118,
+        123,
+        124
+      ],
+      "hole": 113,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 227368,
+      "x7": [
+        1,
+        91,
+        100,
+        112,
+        118,
+        123,
+        124
+      ],
+      "hole": 106,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 227374,
+      "x7": [
+        1,
+        91,
+        106,
+        112,
+        118,
+        123,
+        124
+      ],
+      "hole": 100,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 227476,
+      "x7": [
+        1,
+        91,
+        103,
+        113,
+        118,
+        123,
+        124
+      ],
+      "hole": 108,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 227481,
+      "x7": [
+        1,
+        91,
+        108,
+        113,
+        118,
+        123,
+        124
+      ],
+      "hole": 103,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 233168,
+      "x7": [
+        1,
+        91,
+        104,
+        109,
+        119,
+        123,
+        124
+      ],
+      "hole": 114,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 233688,
+      "x7": [
+        1,
+        91,
+        104,
+        114,
+        119,
+        123,
+        124
+      ],
+      "hole": 109,
+      "source": "inner_seventh"
+    },
+    {
+      "index": 233693,
+      "x7": [
+        1,
+        91,
+        109,
+        114,
+        119,
+        123,
+        124
+      ],
+      "hole": 104,
+      "source": "inner_seventh"
+    }
+  ],
+  "source_domain_bindings": 246905,
+  "forced_child_bindings": 5328,
+  "forced_collision_bindings": 48,
+  "forced_ordinary_retimings": 5280,
+  "line_count": 109,
+  "motion_preserves_all_lines": true,
+  "max_fixed_X_on_live_line": 1,
+  "quiet_forks": 0,
+  "no_quiet_fork_reason": "Each of two live lines meeting at the next mark needs three prior X. Each has at most one fixed X, their prior marks are disjoint, and four added marks are required; only three exist.",
+  "source_coverage_replayed": false,
+  "earlier_opening_claim": false
+}
+
