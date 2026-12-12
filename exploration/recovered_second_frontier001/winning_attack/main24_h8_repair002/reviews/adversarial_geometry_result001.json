@@ -1,0 +1,68 @@
+{
+  "independent_lines": 109,
+  "outside_four_domain": 4770,
+  "pinned_zero_parents": 2867,
+  "old64_intersection": 64,
+  "eligible_parents": 2803,
+  "excluded_completed_pilot_parents": 122,
+  "fanout_parents": 2681,
+  "batch_local_missing_groups": 2859,
+  "globally_distinct_missing_boards": 1624,
+  "missing_bindings": 2913,
+  "global_forced_boards": 60,
+  "global_quiet_boards": 1564,
+  "required_parent_carrier_holes": [
+    {
+      "index": 2529867,
+      "x7": [
+        1,
+        77,
+        82,
+        87,
+        91,
+        93,
+        97
+      ],
+      "reply": 92
+    },
+    {
+      "index": 2767627,
+      "x7": [
+        1,
+        79,
+        84,
+        89,
+        91,
+        93,
+        99
+      ],
+      "reply": 94
+    },
+    {
+      "index": 6029474,
+      "x7": [
+        1,
+        19,
+        44,
+        69,
+        91,
+        93,
+        119
+      ],
+      "reply": 94
+    }
+  ],
+  "retained_finite_children": 14,
+  "finite_in_complete_parents": 5,
+  "finite_in_partial_parents": 9,
+  "all_unknown_actual_tactics_and_bindings_checked": true,
+  "batch21_representative_shape": {
+    "known_bindings": 13299,
+    "finite_H8_children": 3,
+    "known_terminal_occurrences": 13623,
+    "known_finite_callbacks": 327,
+    "finite_in_partial": 3
+  },
+  "all22_seed_payloads_replayed": false,
+  "certificate_replay": false
+}

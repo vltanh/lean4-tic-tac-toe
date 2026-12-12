@@ -1,0 +1,254 @@
+{
+  "format": "MAIN24-H8-FANOUT002-ROOT-LAUNCH-REVIEW-V1",
+  "status": "PASS",
+  "delivery": {
+    "git_blob": "7a8b4e84e06e7204c9be1b0e32ccefc65a186341",
+    "bytes": 8890,
+    "sha256": "8ef7e40562522f0518209999ee4f4348864456a97d99e5ede7bcaa8d0858d8fa"
+  },
+  "files_authentication": {
+    "status": "PASS",
+    "files": 20,
+    "bytes": 921974,
+    "allGitSHA1SHA256Bytes": true,
+    "rows": [
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/geometry.py",
+        "bytes": 6138,
+        "sha": "f2d4016e9ca153cf979e576e48ff4fa31e2d6406"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/boundary.py",
+        "bytes": 15694,
+        "sha": "988efdf3a8e1f9c5e25897cd67d7d06915c9d140"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/schedule.py",
+        "bytes": 1894,
+        "sha": "ab2ab1f79bf0a603d6e5f9256b7aa6fa2e12f4ed"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/repair.py",
+        "bytes": 18341,
+        "sha": "6fbb1e49ea8e91871de6c2d1756fe11adadbb75d"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/preflight.py",
+        "bytes": 4629,
+        "sha": "e3d9e2353a8beddcde37f3a1f9d415ddc55314eb"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/verify.py",
+        "bytes": 20394,
+        "sha": "23a7afd5e555cbfeb6935b1f6050e1648cd4a8d5"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/driver.py",
+        "bytes": 13811,
+        "sha": "aaa9dd2a46e1f042a4424807a7c9a1da3a18459c"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/seed_inventory.js",
+        "bytes": 4569,
+        "sha": "8d8c6fcabd8837d36c1f4349079fc4c8cedfd8af"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/seed_inventory.json",
+        "bytes": 674006,
+        "sha": "b0bc9dfa6dda0298e13c656ac76987d6bcf5dc1e"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/README.md",
+        "bytes": 4344,
+        "sha": "94566fa71b54aede2b9173d5828203fa246966a8"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/engine/engine.py",
+        "bytes": 5752,
+        "sha": "e2b603291b16b2869f425b4d30687e743d2b26ec"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/engine/native_finder.cpp",
+        "bytes": 15868,
+        "sha": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/authority.json",
+        "bytes": 90596,
+        "sha": "b613a2fc07bc4fb536b160f12d8f966bff478d9c"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/proposal.json",
+        "bytes": 6249,
+        "sha": "098b3385a0732515a76420d9d70357649b2e0e0d"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": ".github/workflows/main24_h8_fanout002.yml",
+        "bytes": 9657,
+        "sha": "06adbeb953eecb6c4768cf24bf40412f6c2cf8ad"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/reviews/adversarial_core_readonly001.json",
+        "bytes": 9302,
+        "sha": "009e2bb2b11cdbfdc8ed24ff6ba2e0d85d952965"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/reviews/adversarial_geometry_check001.js",
+        "bytes": 11441,
+        "sha": "e1dc202b38a7f3735d2fc6ae4ff2f17440c8cc4b"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/reviews/adversarial_geometry_result001.json",
+        "bytes": 1347,
+        "sha": "d57b3a4e2c5a7f74d603a7460f767cb4505114a2"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/reviews/components_outer_readonly001.json",
+        "bytes": 6302,
+        "sha": "e7be102e650705ab291b21247af5b5292033981f"
+      },
+      {
+        "prefix": "main24H8Fanout002",
+        "path": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/reviews/final_file_consistency001.json",
+        "bytes": 1640,
+        "sha": "d7237592e58fdf04d2a3fbd44f635c1e220d4598"
+      }
+    ]
+  },
+  "seed_paths": {
+    "matches": 111,
+    "missing": [],
+    "basis_unchanged": 20,
+    "protected_unchanged": 17,
+    "profiles_limits_unchanged": true
+  },
+  "root_read": [
+    "complete final proposal and workflow",
+    "complete final core and outer peer audits",
+    "all changed blocks versus successful pilot in driver, boundary, repair, preflight and verifier",
+    "complete seed inventory generator, independent geometry generator and README"
+  ],
+  "geometry_reexecution": {
+    "source": "e1dc202b38a7f3735d2fc6ae4ff2f17440c8cc4b",
+    "independent_from_search": true,
+    "root_authored": false,
+    "result": {
+      "independent_lines": 109,
+      "outside_four_domain": 4770,
+      "pinned_zero_parents": 2867,
+      "old64_intersection": 64,
+      "eligible_parents": 2803,
+      "excluded_completed_pilot_parents": 122,
+      "fanout_parents": 2681,
+      "batch_local_missing_groups": 2859,
+      "globally_distinct_missing_boards": 1624,
+      "missing_bindings": 2913,
+      "global_forced_boards": 60,
+      "global_quiet_boards": 1564,
+      "required_parent_carrier_holes": [
+        {
+          "index": 2529867,
+          "x7": [
+            1,
+            77,
+            82,
+            87,
+            91,
+            93,
+            97
+          ],
+          "reply": 92
+        },
+        {
+          "index": 2767627,
+          "x7": [
+            1,
+            79,
+            84,
+            89,
+            91,
+            93,
+            99
+          ],
+          "reply": 94
+        },
+        {
+          "index": 6029474,
+          "x7": [
+            1,
+            19,
+            44,
+            69,
+            91,
+            93,
+            119
+          ],
+          "reply": 94
+        }
+      ],
+      "retained_finite_children": 14,
+      "finite_in_complete_parents": 5,
+      "finite_in_partial_parents": 9,
+      "all_unknown_actual_tactics_and_bindings_checked": true,
+      "batch21_representative_shape": {
+        "known_bindings": 13299,
+        "finite_H8_children": 3,
+        "known_terminal_occurrences": 13623,
+        "known_finite_callbacks": 327,
+        "finite_in_partial": 3
+      },
+      "all22_seed_payloads_replayed": false,
+      "certificate_replay": false
+    },
+    "exact_peer_result_match": true
+  },
+  "reviews": {
+    "core": "009e2bb2b11cdbfdc8ed24ff6ba2e0d85d952965",
+    "outer": "e7be102e650705ab291b21247af5b5292033981f"
+  },
+  "correction": "Unique forced hole may be in {90,92,94}; required-root exclusion depends on owning exactly two carrier marks. Exact domain and stride selection remain checked.",
+  "static_inputs_per_job": 38,
+  "fixed_inputs_per_job": 39,
+  "cold_inputs_expected": 49,
+  "limits_unchanged": true,
+  "all_prior_294678_payloads_and14_finite_children_preserved": true,
+  "all22_seed_payloads_replayed_by_root": false,
+  "python_or_native_executed_by_root": false,
+  "scope": {
+    "parents": 2681,
+    "already_complete_parents": 1619,
+    "partial_parents": 1062,
+    "retained_H8_bindings": 294678,
+    "retained_finite_H8_children": 14,
+    "retained_finite_in_complete_parents": 5,
+    "retained_finite_in_partial_parents": 9,
+    "unknown_H8_bindings": 2913,
+    "batch_local_actual_board_groups": 2859,
+    "globally_distinct_actual_boards": 1624,
+    "globally_distinct_quiet_boards": 1564,
+    "globally_distinct_forced_boards": 60,
+    "cross_job_duplicate_queries_possible": true,
+    "all_prior_payloads_preserved": true
+  },
+  "candidate_only": true,
+  "complete_source": false
+}

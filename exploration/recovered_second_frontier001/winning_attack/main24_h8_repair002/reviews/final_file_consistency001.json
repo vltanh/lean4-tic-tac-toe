@@ -1,0 +1,96 @@
+{
+  "format": "MAIN24-H8-FANOUT-FINAL-CONSISTENCY-V1",
+  "basis": "6e5e0eda9cad27a3b1ca6cc3d50f9456f3c7ffa0",
+  "pending_map": {
+    "git_blob": "586ebde8ae089f4ba495eafc2c649a541588b769",
+    "bytes": 4985,
+    "sha256": "9170f89bc06629eb14be469335cb63d3febb63247614f72c623dd88709fcda16"
+  },
+  "files": 15,
+  "bytes": 891942,
+  "batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22
+  ],
+  "checks": {
+    "all_stored_git_sha256_sizes": true,
+    "proposal_closure": true,
+    "workflow_current_pins": true,
+    "no_superseded_final_pins": true
+  },
+  "totals": {
+    "parents": 2681,
+    "complete_parents": 1619,
+    "known_bindings": 294678,
+    "unknown_bindings": 2913,
+    "unknown_boards": 2859,
+    "finite_H8_children": 14
+  },
+  "unknown_board_count_scope": "sum of per-batch distinct actual-board counts",
+  "globally_distinct_unknown_boards": 1624,
+  "required_domain_correction": [
+    {
+      "batch": 8,
+      "index": 2529867,
+      "x7": [
+        1,
+        77,
+        82,
+        87,
+        91,
+        93,
+        97
+      ],
+      "owned_carrier_marks": 0
+    },
+    {
+      "batch": 11,
+      "index": 6029474,
+      "x7": [
+        1,
+        19,
+        44,
+        69,
+        91,
+        93,
+        119
+      ],
+      "owned_carrier_marks": 0
+    },
+    {
+      "batch": 18,
+      "index": 2767627,
+      "x7": [
+        1,
+        79,
+        84,
+        89,
+        91,
+        93,
+        99
+      ],
+      "owned_carrier_marks": 0
+    }
+  ],
+  "native_or_source_execution": false
+}
