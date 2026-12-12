@@ -1,0 +1,13 @@
+{
+  "format": "MAIN24-ARTIFACT-OBSERVER-ROOT-REVIEW-V1",
+  "status": "PASS",
+  "delivery": "3d049b1767d6bc7d294e26a01c380eceed12343e",
+  "read_all_four_installation_files": true,
+  "all_bytes_sha256_checked": true,
+  "workflow_readonly": true,
+  "exact_source_artifact_pins": true,
+  "streamed_download_and_member_hashes": true,
+  "no_source_execution": true,
+  "candidate_coverage_not_recomputed": true,
+  "scope": "Recover latest completed profile reports and remaining flags for the next bounded search. No source-completion claim."
+}

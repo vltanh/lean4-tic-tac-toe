@@ -1,0 +1,69 @@
+{
+  "format": "SHARED91-CANDIDATE-ARTIFACT-OBSERVER-DELIVERY-V1",
+  "installation_files": {
+    "exploration/recovery_checkpoint/main24_artifact_observer001/observer.py": {
+      "git_blob": "0fd5e5901e10005c2195506ab88d45f295f2c672",
+      "bytes": 17454,
+      "sha256": "246395b68596964aab0e8c1ebdf8da11b140b9ceaa1983f95151b9282b58975e",
+      "readback_exact": true
+    },
+    ".github/workflows/main24_artifact_observer.yml": {
+      "git_blob": "ccbe98d377c15ca8a40dbf16d031cf36cb178354",
+      "bytes": 2748,
+      "sha256": "867a68b780eb442e1837fd56e6d49c5fdad6009d767ef9ee21ba3cf475df3c59",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/main24_artifact_observer001/README.md": {
+      "git_blob": "9f91fdc39baae0e66cdf9ee019e965f409b78785",
+      "bytes": 3789,
+      "sha256": "9e1bb79580e41c04ab1679d2e70c6d4e52c49f2e80c6b632fbc8d2c57477a242",
+      "readback_exact": true
+    },
+    "exploration/recovery_checkpoint/main24_artifact_observer001/reviews/boundary_readonly001.json": {
+      "git_blob": "fa95c911cd5785451643966d4b1f5dbe109ae3c6",
+      "bytes": 3297,
+      "sha256": "b9a47a3f9f991e648063bd53ed7cd371f28adafab84f457f1ae3788cdd7cd084",
+      "readback_exact": true
+    }
+  },
+  "source_run": 48959622381,
+  "source_run_attempt": 1,
+  "source_head": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "sources": [
+    {
+      "profile": "reply41_axis1",
+      "job": 150585688460,
+      "artifact": 16611042607,
+      "zip": {
+        "bytes": 472358242,
+        "sha256": "c0be5f90c0dc63dfab6da9570f4e2a25aaab169f2430e6474c9a5845cb6e12de"
+      },
+      "known_new_records": 5124,
+      "known_attempt_records": 5136
+    },
+    {
+      "profile": "reply43_axis2",
+      "job": 150585688493,
+      "artifact": 16611082906,
+      "zip": {
+        "bytes": 468621697,
+        "sha256": "5c16ef178bb8b69575ad424717c515ac1548803e79b866ed12b4a18cda8f422b"
+      },
+      "known_new_records": 3369,
+      "known_attempt_records": 3444
+    }
+  ],
+  "review_status": "Independent driver/workflow/README PASS; exact source run/job/artifact metadata independently observed through read-only GitHub API.",
+  "candidate_only": true,
+  "complete_source": false,
+  "new_strategy_claim": false,
+  "full_zip_download_performed_by_preparation": false,
+  "source_gates_replayed": false,
+  "actual_certificates_checked_by_observer": false,
+  "candidate_coverage_recomputed_by_observer": false,
+  "cross_profile_union_coverage_claimed": false,
+  "all_text_readbacks_exact": true,
+  "git_refs_changed": false,
+  "root_only_installs_and_launches": true,
+  "purpose": "Recover exact latest candidate reports, referenced snapshot metadata, authority/seed/status copies and bounded tail; integrity hashes only, no source execution."
+}

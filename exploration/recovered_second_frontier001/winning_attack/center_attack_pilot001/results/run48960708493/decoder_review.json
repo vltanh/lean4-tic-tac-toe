@@ -1,0 +1,50 @@
+{
+  "format": "CENTER-X-LOG-DECODER-READONLY-REVIEW-V1",
+  "reviewer": "components",
+  "verdict": "PASS",
+  "inputs": {
+    "decoder": {
+      "git_blob": "70ef4ad0cb4a8f73496d39591218b1e31afe74c5",
+      "bytes": 24360,
+      "sha256": "c79bfa2da12a1c41b0094be7e0bbd58c451bda10ecb41ae67132a16a8ad1b0ee"
+    },
+    "regression": {
+      "git_blob": "6447014cffe13ab0957dc1686b9c26d6da0a512c",
+      "bytes": 4690,
+      "sha256": "f7e47bc91a705886975e34613c7bfce4a2fffa7030178ada15b7c27b7b8e061a"
+    },
+    "proposal_manifest": {
+      "commit": "2b33eb3a1386ec8c8d54a12c21a204c8ab652fd0",
+      "git_blob": "4c290615ffb8470466aadcb840a506120218a548",
+      "bytes": 4413,
+      "sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d"
+    }
+  },
+  "scope": "Independent read-only decoder/ordinary-DAG boundary review and synthetic V8 regression only. No real pilot archive, Python/native search or publication replay.",
+  "checks": [
+    "Rebuilt all19 exact expected input pins from the durable pilot manifest and its authority contract; they equal the decoder's fixed whitelist.",
+    "Complete BEGIN/CHUNK/END envelopes bind compressed/raw sizes and SHA256, strict base64, bounded gzip output, exact trailer size/CRC and every member hash. Torn/restarted envelopes remain explicitly incomplete; source members are never imported or executed.",
+    "Incremental candidate fragments retain offset and full-prefix hashes. Final journals are checked against every recorded fragment prefix; partial trailing records remain separately reported.",
+    "Exact109 ordinary winning lines are independently constructed. Every stored DAG node is content-addressed, has the exact allowed schema, disjoint equal-turn boards and a legal X move, and excludes already terminal inputs.",
+    "Win nodes require an actual X line. Fork/force/branch continuations first exclude an immediate O win; fork holes are distinct actual wins, forced-hole children have exact updated boards, and branch nodes exhaust every legal O reply.",
+    "Cycle detection, exact child boards and strictly bounded remaining-X depth preserve finite ordinary semantics. A claimed root must be exactly X={62}, O={the requested representative}. Valid positive subtree pools do not promote an UNKNOWN root to a win.",
+    "Derived DAG counts/depth/status bind the verified/progress metadata. Ordinary first-class/empty-board completion is never claimed by this decoder.",
+    "The output is pure returned data. There are no source imports, tool calls, filesystem writes, Git mutations or network requests."
+  ],
+  "v8_regression": {
+    "pass": true,
+    "complete_envelopes": 1,
+    "checked_ordinary_nodes": 1,
+    "negative_mutation_cases": 5,
+    "truncated_envelope_quarantined": true,
+    "python_or_native_execution": false
+  },
+  "limits": [
+    "The regression uses one synthetic positive node and five malformed-input cases; it does not reverify the actual pilot's stored proof pool.",
+    "Decoded candidate attempt statistics are observations; UNKNOWN does not establish loss or a game value."
+  ],
+  "native_execution_performed": false,
+  "actual_pilot_source_replay": false,
+  "git_refs_changed": false,
+  "publication_claimed": false
+}

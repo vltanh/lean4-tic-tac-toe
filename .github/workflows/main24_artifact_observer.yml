@@ -1,0 +1,71 @@
+name: Observe frozen main24 candidate artifacts
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main24_artifact_observer.yml'
+      - 'exploration/recovery_checkpoint/main24_artifact_observer001/observer.py'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: main24-artifact-observer-48959622381
+  cancel-in-progress: false
+env:
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+  OBSERVER_PATH: exploration/recovery_checkpoint/main24_artifact_observer001/observer.py
+  OBSERVER_SHA256: 246395b68596964aab0e8c1ebdf8da11b140b9ceaa1983f95151b9282b58975e
+jobs:
+  observe:
+    if: github.repository == 'vltanh/lean4-tic-tac-toe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        profile: [reply41_axis1, reply43_axis2]
+    steps:
+      - name: Checkout only the reviewed observer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: exploration/recovery_checkpoint/main24_artifact_observer001
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate observer bytes
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib, os
+          from pathlib import Path
+          p = Path(os.environ["GITHUB_WORKSPACE"]) / os.environ["OBSERVER_PATH"]
+          assert hashlib.sha256(p.read_bytes()).hexdigest() == os.environ["OBSERVER_SHA256"]
+          PY
+      - name: Read selected metadata from the exact completed artifact
+        timeout-minutes: 20
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OBSERVER_PROFILE: ${{ matrix.profile }}
+        run: |
+          python3 -B -u "$GITHUB_WORKSPACE/$OBSERVER_PATH" \
+            --profile "$OBSERVER_PROFILE" \
+            --output "$RUNNER_TEMP/main24-artifact-observation"
+      - name: Preserve exact report and selected metadata bundle
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main24-artifact-observation-${{ matrix.profile }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/main24-artifact-observation/observation.json
+            ${{ runner.temp }}/main24-artifact-observation/export.json
+            ${{ runner.temp }}/main24-artifact-observation/metadata_bundle.json.gz
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

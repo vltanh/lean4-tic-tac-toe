@@ -1,0 +1,139 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1",
+  "checkpoint": 53,
+  "parent": "2b33eb3a1386ec8c8d54a12c21a204c8ab652fd0",
+  "public_pr": 3,
+  "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_checks": {
+    "passed": 110,
+    "total": 121,
+    "failed": 0,
+    "complete": false
+  },
+  "ordinary_empty_board_solved": false,
+  "complete_first_move_class": false,
+  "second_x_continuations": 12,
+  "new_concrete_lean_instances": false,
+  "main24": {
+    "new_distinct_positive_rows": 8493,
+    "combined_new_journal_rows": 12570,
+    "union_coverage_known": false,
+    "observer": [
+      {
+        "profile": "reply41_axis1",
+        "job": 150585688460,
+        "artifact": 16611042607,
+        "zip": {
+          "bytes": 472358242,
+          "sha256": "c0be5f90c0dc63dfab6da9570f4e2a25aaab169f2430e6474c9a5845cb6e12de"
+        },
+        "known_new_records": 5124,
+        "known_attempt_records": 5136
+      },
+      {
+        "profile": "reply43_axis2",
+        "job": 150585688493,
+        "artifact": 16611082906,
+        "zip": {
+          "bytes": 468621697,
+          "sha256": "5c16ef178bb8b69575ad424717c515ac1548803e79b866ed12b4a18cda8f422b"
+        },
+        "known_new_records": 3369,
+        "known_attempt_records": 3444
+      }
+    ]
+  },
+  "quiet33": {
+    "source_run": 48959622353,
+    "finals": {
+      "midpoint_0": {
+        "candidate_only": true,
+        "chunks": 37,
+        "complete_source": false,
+        "compressed": {
+          "bytes": 447906,
+          "sha256": "6a255b6dc3c715fd8f30dd6480d9248125f981e27be0b13871492da341dd7a2e"
+        },
+        "covered_candidates": 229312,
+        "error": null,
+        "import_cursor": 9556,
+        "job": "midpoint_0",
+        "label": "final",
+        "uncompressed": {
+          "bytes": 4747305,
+          "sha256": "d1c3569e40bf5fd74ce926e7dc15abba06eeac6b396f4da1cfb06c36f8ec04bc"
+        },
+        "git_blob": "b7281b6f69d701fba651c9ffc1cd13af5cd36981"
+      },
+      "midpoint_1": {
+        "candidate_only": true,
+        "chunks": 31,
+        "complete_source": false,
+        "compressed": {
+          "bytes": 380296,
+          "sha256": "2386d775c9d4c416222c0d535218579cddc55eeca63e78ac8419624a16e10686"
+        },
+        "covered_candidates": 223728,
+        "error": null,
+        "import_cursor": 9556,
+        "job": "midpoint_1",
+        "label": "final",
+        "uncompressed": {
+          "bytes": 3969016,
+          "sha256": "a0cf8cb39cceaebe0ebfb0b8f4aaea5da6470501d0be4dbff4b4d0538254bbe5"
+        },
+        "git_blob": "54038311acd4104f687d4f22215854a4c161faa9"
+      },
+      "main_1": {
+        "candidate_only": true,
+        "chunks": 57,
+        "complete_source": false,
+        "compressed": {
+          "bytes": 693446,
+          "sha256": "ab1b6e85081acfacc1d6b689ddc07f0d7ae54db7cf6fd0a760863c9e0a77e9b5"
+        },
+        "covered_candidates": 6815576,
+        "error": null,
+        "import_cursor": 20932,
+        "job": "main_1",
+        "label": "final",
+        "uncompressed": {
+          "bytes": 7120449,
+          "sha256": "144b49bbfb579635b58d85c5b469a01cf473f45ff22935164d2198cb6a4eada0"
+        },
+        "git_blob": "2e6a9d441e1bccc8251a37e62a021efaf15c2314"
+      }
+    },
+    "main_0_recovery": "Pinned artifact relay being prepared; oversized log unavailable."
+  },
+  "center_attack_pilot": {
+    "run": 48960708493,
+    "result_blob": "50d091eda69ad7d2772f2cf358bcd25fba9633b0",
+    "recovery_bundle_blob": "4c673fcb4c8dc7415c7477c824dd5c836c1727c7",
+    "conclusions": {
+      "all_five_job_preflights_and_fresh_replays_passed": true,
+      "root_attempts": 588,
+      "x2_representatives": 147,
+      "horizons": [
+        12,
+        18,
+        27,
+        40
+      ],
+      "all_root_results": "UNKNOWN",
+      "root_search_visits": 29400588,
+      "each_root_attempt_visits": 50001,
+      "declared_attempt_visit_budget": 50000,
+      "proof_pool_saturation": false,
+      "retained_exact_board_lemmas": 2,
+      "retained_lemma_scope": "O0 known-counterplay warmup only; no opening root proof",
+      "ordinary_game_value_inferred": false,
+      "larger_blind_search_authorized": false
+    }
+  },
+  "ongoing": {
+    "shadow17": 48962193903,
+    "main60": 48959622395
+  },
+  "scope": "Research checkpoints preserve candidates and UNKNOWN. Only previously completed, replayed sources are public."
+}

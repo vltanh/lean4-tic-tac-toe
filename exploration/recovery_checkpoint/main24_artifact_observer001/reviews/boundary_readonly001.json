@@ -1,0 +1,46 @@
+{
+  "format": "SHARED91-ARTIFACT-OBSERVER-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "scope": "Static source, workflow, metadata-integrity and bounded-export review only.",
+  "inputs": {
+    "observer.py": {
+      "blob": "0fd5e5901e10005c2195506ab88d45f295f2c672",
+      "bytes": 17454,
+      "sha256": "246395b68596964aab0e8c1ebdf8da11b140b9ceaa1983f95151b9282b58975e"
+    },
+    "main24_artifact_observer.yml": {
+      "blob": "ccbe98d377c15ca8a40dbf16d031cf36cb178354",
+      "bytes": 2748,
+      "sha256": "867a68b780eb442e1837fd56e6d49c5fdad6009d767ef9ee21ba3cf475df3c59"
+    },
+    "README.md": {
+      "blob": "9f91fdc39baae0e66cdf9ee019e965f409b78785",
+      "bytes": 3789,
+      "sha256": "9e1bb79580e41c04ab1679d2e70c6d4e52c49f2e80c6b632fbc8d2c57477a242"
+    }
+  },
+  "comparison_basis": {
+    "blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+    "bytes": 29316,
+    "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+  },
+  "checks": [
+    "The workflow authenticates observer.py before executing it. Both pinned Actions, read-only contents/actions permissions, Python 3.11, two isolated profiles and narrow code/workflow triggers agree with the reviewed CLI.",
+    "The observer requires the exact successful source run 48959622381, attempt 1, head ca5f4e1035a1e90b63aef933835c6f62bf39add3, completed profile job and exact artifact identity. Full ZIP size and SHA256 are checked before any metadata is accepted.",
+    "Downloads and snapshot/journal integrity hashing are streamed. API reads are bounded; tokens are unredirected and stripped on HTTPS redirects. Failure output includes only the exception class.",
+    "ZIP names are canonical relative paths, duplicates and encrypted entries are rejected, and nothing is extracted or executed. The latest snapshot is restricted to the exact profile's candidate/snapshots/pass* directory.",
+    "The referenced manifest and all four snapshot members are authenticated. Only the small metadata is retained; saved tables, selectors, flags and positive/attempt journals are integrity-hashed without proof interpretation or source replay.",
+    "Authority, seed, wrapper identity, frame pin, 34-input shape, 4077-record seed and historical-preflight labels agree with the frozen continuation wrapper. Exact metadata copies and already reported original/attempt record counts are checked.",
+    "The summary explicitly distinguishes saved candidate coverage from recomputed coverage, does not combine the two profiles, and asserts no actual certificate checks, completed source or strategy claim.",
+    "The selected metadata bundle is capped at 4 MiB raw and 512 KiB gzip, carries exact member/raw/compressed pins and indexed chunks, and requires the final DONE record for a complete observation. Large source ZIPs are excluded from uploaded artifacts.",
+    "The 20-minute observation step fits inside the 30-minute job. Unconditional artifact upload preserves available compact diagnostics without executing unauthenticated helper code."
+  ],
+  "source_run": 48959622381,
+  "no_native_execution": true,
+  "no_artifact_download_or_replay": true,
+  "no_candidate_coverage_recomputed": true,
+  "no_source_completion_claim": true,
+  "no_git_refs_changed": true,
+  "findings": []
+}
