@@ -1,0 +1,78 @@
+{
+  "parser": {
+    "basis": "Exact observed batch0 log; all variations are parser tests only",
+    "positive_cases": [
+      "observed",
+      "identical duplicate",
+      "torn then complete",
+      "diagnostic-delimited retry",
+      "complete then torn"
+    ],
+    "torn_export_not_promoted": true,
+    "negative_mutations_rejected": [
+      "format",
+      "gzip bound",
+      "raw hash",
+      "member count",
+      "chunk count",
+      "footer",
+      "chunk index",
+      "chunk content",
+      "duplicate header key",
+      "orphan",
+      "malformed protocol",
+      "conflicting retries"
+    ]
+  },
+  "common": {
+    "valid": {
+      "a": [
+        1,
+        true,
+        null,
+        {
+          "b": "c\\d"
+        }
+      ],
+      "z": -150
+    },
+    "mutations_rejected": 7
+  },
+  "decoder_recheck": {
+    "batches": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "accepted_bytes_unchanged": true,
+    "only_incomplete_diagnostic_boundary_changed": true
+  },
+  "historical_cold_fixtures": [
+    {
+      "batch": 0,
+      "cold": true,
+      "callbacks": 7881,
+      "terminals": 7881,
+      "digest": "08cd9a946e6ecbc0e22b2faa81d987ab05fca1c6b6e50d021edfce32447f4717",
+      "remaining": 1
+    },
+    {
+      "batch": 4,
+      "cold": true,
+      "callbacks": 8323,
+      "terminals": 8322,
+      "digest": "bd0ef6436661e31b76cebf751b5c3eb89acf23aff86d7afc2d04bd9e449fa4df",
+      "remaining": 2
+    },
+    {
+      "batch": 21,
+      "cold": true,
+      "callbacks": 7992,
+      "terminals": 7992,
+      "digest": "7c17d0de2e6f6485ba3839402c41f116748d521fac1b1fab7571ca4ca61aa85b",
+      "remaining": 1
+    }
+  ],
+  "historical_fixture_scope": "Synthetic metadata around unchanged historical candidates; no new Actions receipt or source/certificate replay."
+}

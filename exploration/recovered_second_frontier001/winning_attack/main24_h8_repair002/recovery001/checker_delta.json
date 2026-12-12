@@ -1,0 +1,391 @@
+{
+  "format": "MAIN24-H8-FANOUT-RECOVERY-CHECKER-DELTA-V1",
+  "donor": {
+    "git_blob": "6afb59f71322dfb11dcb177e8d6d09f1413c3ef2",
+    "bytes": 15325,
+    "sha256": "c43388af57336dbe9c46c240917d9f659fae65c63c1999e836e6c40d2b0db660"
+  },
+  "target": {
+    "git_blob": "17a8451dc2eb4558aec9b3a2c2100438b67ccb8c",
+    "bytes": 25605,
+    "sha256": "283900a52abeac39d236929efb601b4c8fcf8324de486f02340b27c19aeee4ea"
+  },
+  "line_index_base": 0,
+  "apply_order": "descending old_start",
+  "exact_original_lines_required": true,
+  "replacements": [
+    {
+      "old_start": 0,
+      "old_lines": [
+        "function checkBatch19Recovery(bundle,options,codec,helpers){"
+      ],
+      "new_lines": [
+        "function checkMain24FanoutRecovery(bundle,options,codec,helpers,u){",
+        " const PREFIX=\"exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002\";",
+        " const AUTH={bytes:90596,sha256:\"d019e3ee11206c155ac1386e8b0e260ba517b53b3666218976b58a7756002264\"};",
+        " const RUN=49006650322,HEAD=\"5b03ac0a40b94fb4e6076db4bced7c2a2094015d\",JOBS={\"0\":150735718439,\"1\":150735718721,\"2\":150735718694,\"3\":150735718774,\"4\":150735718744,\"5\":150735718664,\"6\":150735718639,\"7\":150735718630,\"8\":150735718607,\"9\":150735718633,\"10\":150735718610,\"11\":150735718638,\"12\":150735718628,\"13\":150735718683,\"14\":150735719828,\"15\":150735719885,\"16\":150735719934,\"17\":150735719921,\"18\":150735719933,\"20\":150735719969,\"21\":150735720001,\"22\":150735719932};",
+        " const batch=options.batch;",
+        " u.ok(options.run===RUN&&options.head===HEAD&&options.attempt===1,\"Requested run/head\");",
+        " u.ok(Number.isInteger(batch)&&Object.hasOwn(JOBS,batch),\"Batch\");",
+        " const job=options.job;",
+        " u.ok(job&&job.id===JOBS[batch]&&job.run_id===RUN&&job.head_sha===HEAD&&job.run_attempt===options.attempt&&job.name===\"Batch \"+batch&&job.status===\"completed\",\"Completed job identity\");",
+        " u.checked(u.bytes(options.authorityText),AUTH);",
+        " const authority=u.parse(options.authorityText),row=authority.seeds[String(batch)];",
+        " u.ok(authority.format===\"MAIN24-H8-FANOUT-AUTHORITY-V1\"&&authority.prefix===PREFIX&&authority.source_head===\"6e5e0eda9cad27a3b1ca6cc3d50f9456f3c7ffa0\",\"Authority\");",
+        " u.ok(u.same(authority.batches,Array.from({length:23},(_,i)=>i).filter(i=>i!==19))&&row.source_batch===batch,\"Batch authority\");",
+        " const expected=row.expected,spec={...authority,...row,files:{...authority.files,...row.files}},source={};",
+        " u.ok(Object.keys(authority.files).length===32&&Object.keys(row.files).length===6&&Object.keys(spec.files).length===38,\"Selected input closure\");",
+        " u.ok(u.same(Object.keys(options.seedFiles).sort(),[\"authority\",\"candidate\",\"receipt\",\"recovery\",\"targets\",\"zeros\"]),\"Six prior files\");",
+        " for(const role of Object.keys(options.seedFiles)){",
+        "  const path=row.seed_files[role];u.ok(Object.hasOwn(row.files,path),\"Prior file role\");",
+        "  u.checked(u.bytes(options.seedFiles[role]),spec.files[path],16*1024*1024);source[role]=u.parse(options.seedFiles[role]);",
+        " }",
+        " u.checked(u.bytes(options.inventoryText),spec.files[spec.assessment],16*1024*1024);",
+        " const inventory=u.parse(options.inventoryText),assessment=inventory.batches[String(batch)];",
+        " u.ok(inventory.format===\"MAIN24-H8-FANOUT-SEED-INVENTORY-V1\"&&u.same(assessment.expected,expected),\"Exact seed inventory\");",
+        " options={...options,prefix:PREFIX,authorityPin:AUTH,spec,assessment,seedText:options.seedFiles.candidate};",
+        " u.ok(bundle.authenticated_bundle===true&&bundle.header.format===\"MAIN24-H8-FANOUT-LOG-ENVELOPE-V1\",\"Authenticated envelope\");",
+        ""
+      ]
+    },
+    {
+      "old_start": 6,
+      "old_lines": [
+        " const read=n=>{ok(files[n],\"Missing \"+n);return JSON.parse(plain(files[n]));};",
+        " ok(value.format===\"MAIN24-BATCH19-H8-EXPORT-V1\"&&value.source_run===String(options.run)&&value.source_attempt===String(options.attempt)&&value.source_head===options.head,\"Run identity\");",
+        " const output=options.prefix+\"/runs/actions-\"+options.run+\"-\"+options.attempt;",
+        " ok(value.output===output&&value.seed_batch===19&&value.candidate_only&&value.complete_source===false&&value.whole_main24_complete===false,\"Export scope\");"
+      ],
+      "new_lines": [
+        " const read=n=>{ok(files[n],\"Missing \"+n);return u.parse(plain(files[n]));};",
+        " ok(value.format===\"MAIN24-H8-FANOUT-EXPORT-V1\"&&value.source_run===String(options.run)&&value.source_attempt===String(options.attempt)&&value.source_head===options.head,\"Run identity\");",
+        " const output=options.prefix+\"/runs/actions-\"+options.run+\"-\"+options.attempt+\"-batch\"+batch;",
+        " ok(value.output===output&&value.seed_batch===batch&&value.candidate_only===true&&value.complete_source===false&&value.whole_main24_complete===false,\"Export scope\");"
+      ]
+    },
+    {
+      "old_start": 12,
+      "old_lines": [
+        " ok(eq(value.inputs,fixed)&&eq(value.authority,pin(options.authorityPin)),\"Authority closure\");"
+      ],
+      "new_lines": [
+        " ok(value.all_partial_policies_and_full_journals_included===true&&eq(value.inputs,fixed)&&eq(value.authority,pin(options.authorityPin)),\"Authority closure\");"
+      ]
+    },
+    {
+      "old_start": 17,
+      "old_lines": [
+        " if(!files[\"candidate.json\"]){ok(!files[\"verified.json\"]&&!value.cold_checked_indices.length,\"Receipt without candidate\");return{authenticated_partial_export:true,candidate:false,cold:false,whole_main24_complete:false};}"
+      ],
+      "new_lines": [
+        " if(!files[\"candidate.json\"]){ok(!files[\"verified.json\"]&&!value.cold_checked_indices.length&&value.candidate_subset_complete===false,\"Receipt without candidate\");ok(!options.requireCold,\"Cold receipt absent\");if(files[\"seed.json\"])ok(plain(files[\"seed.json\"])===options.seedText,\"Original seed bytes\");return{format:\"MAIN24-H8-FANOUT-RECOVERY-CHECK-V1\",run:options.run,attempt:options.attempt,head:options.head,batch,job_id:job.id,output,authenticated_partial_export:true,coherent_candidate:false,cold:false,source_log:bundle.original_log,whole_main24_complete:false,unvalidated_outputs_preserved:true};}"
+      ]
+    },
+    {
+      "old_start": 19,
+      "old_lines": [
+        " const seed=JSON.parse(options.seedText),candidate=read(\"candidate.json\"),report=read(\"report.json\");"
+      ],
+      "new_lines": [
+        " const seed=u.parse(options.seedText),candidate=read(\"candidate.json\"),report=read(\"report.json\");"
+      ]
+    },
+    {
+      "old_start": 33,
+      "old_lines": [
+        " let retained=0,nested=0,known=0,missing=0;"
+      ],
+      "new_lines": [
+        " let retained=0,nested=0,known=0,missing=0,oldTerminals=0,oldCallbacks=0,maxChild=0;const oldDepths={};"
+      ]
+    },
+    {
+      "old_start": 37,
+      "old_lines": [
+        " ok(eq(Object.keys(seed.entries).sort(),Object.keys(candidate.entries).sort())&&seed.target_indices.length===122,\"122 parents\");",
+        " function shape(c,x,o,budget){"
+      ],
+      "new_lines": [
+        " ok(eq(Object.keys(seed.entries).sort(),Object.keys(candidate.entries).sort())&&seed.target_indices.length===expected.parents,\"Exact parent count\");",
+        " function shape(c,x,o,budget=Math.floor((125-x.length-o.length)/2)){"
+      ]
+    },
+    {
+      "old_start": 40,
+      "old_lines": [
+        "  if(flat(c))return 0;"
+      ],
+      "new_lines": [
+        "  if(flat(c)){oldTerminals++;return 0;}"
+      ]
+    },
+    {
+      "old_start": 43,
+      "old_lines": [
+        "  let depth=1;for(const p of moves){const z=c.book[p];ok(Array.isArray(z)&&z.length===2,\"Child\");const[q,next]=z,xx=sort([...x,p]);reply(xx,o,q);depth=Math.max(depth,1+shape(next,xx,sort([...o,q]),budget-1));}return depth;"
+      ],
+      "new_lines": [
+        "  let depth=1;for(const p of moves){const z=c.book[p];ok(Array.isArray(z)&&z.length===2,\"Child\");const[q,next]=z,xx=sort([...x,p]);reply(xx,o,q);oldCallbacks++;depth=Math.max(depth,1+shape(next,xx,sort([...o,q]),budget-1));}ok(depth<=budget,\"Vacancy depth bound\");return depth;",
+        " }",
+        "",
+        " const zeroTasks=source.zeros.targets;",
+        " ok(source.zeros.format===\"MAIN24-FOUR-CANDIDATE-ZEROS-V1\"&&zeroTasks.length===2867,\"Prior zero set\");",
+        " ok(eq(zeroTasks.map(t=>t.index),sort(zeroTasks.map(t=>t.index)))&&new Set(zeroTasks.map(t=>t.index)).size===2867,\"Sorted zero set\");",
+        " for(const t of zeroTasks){",
+        "  const xx=cells(t.x7,7),extra=xx.filter(p=>!base.includes(p)).map(p=>vars.indexOf(p));ok(eq(t.before_o6,before),\"Zero O6 frame\");",
+        "  ok(base.every(p=>xx.includes(p))&&extra.length===4&&extra.every(p=>p>=0),\"Zero frame\");",
+        "  ok(extra.reduce((s,v,k)=>s+comb(v,k+1),0)===t.index&&eq(holes(xx,before),[t.reply]),\"Zero colex/unique hole\");",
+        "  ok(xx.filter(p=>[90,92,94].includes(p)).length!==2,\"Required zero was delegated\");reply(xx,before,t.reply);"
+      ]
+    },
+    {
+      "old_start": 45,
+      "old_lines": [],
+      "new_lines": [
+        " const old64=source.authority.completed64_indices;",
+        " ok(source.authority.format===\"MAIN24-OUTSIDE-FOUR-AUTHORITY-V1\"&&old64.length===64&&eq(old64,sort(new Set(old64)))&&old64.every(i=>zeroTasks.some(t=>t.index===i)),\"Exact old64 zero intersection\");",
+        " const eligible=zeroTasks.filter(t=>!old64.includes(t.index));ok(eligible.length===2803,\"Eligible domain\");",
+        " const selected=eligible.filter((_,i)=>i%23===batch);",
+        " ok(source.targets.batch===batch&&source.targets.batch_count===23&&eq(source.targets.targets,selected)&&selected.length===expected.parents,\"Original batch stride\");",
+        " ok(eq(seed.target_indices,selected.map(t=>t.index))&&eq(Object.keys(seed.entries).sort(),seed.target_indices.map(String).sort()),\"Selected seed indices\");",
+        " ok(seed.candidate_only===true&&seed.complete_source===false&&seed.complete_candidate===false,\"Seed scope\");",
+        ""
+      ]
+    },
+    {
+      "old_start": 49,
+      "old_lines": [],
+      "new_lines": [
+        "  ok(x.filter(p=>[90,92,94].includes(p)).length!==2,\"Required parent was delegated\");"
+      ]
+    },
+    {
+      "old_start": 56,
+      "old_lines": [
+        "  known+=Object.keys(b.node.book).length;missing+=b.node.unknown.length;"
+      ],
+      "new_lines": [
+        "  known+=Object.keys(b.node.book).length;missing+=b.node.unknown.length;let oldDepth=1;"
+      ]
+    },
+    {
+      "old_start": 59,
+      "old_lines": [
+        "   const xx=sort([...x,+p]);reply(xx,o,z[0]);shape(z[1],xx,sort([...o,z[0]]),1);"
+      ],
+      "new_lines": [
+        "   const xx=sort([...x,+p]);reply(xx,o,z[0]);const d=shape(z[1],xx,sort([...o,z[0]]));maxChild=Math.max(maxChild,d);oldDepth=Math.max(oldDepth,1+d);"
+      ]
+    },
+    {
+      "old_start": 61,
+      "old_lines": [],
+      "new_lines": [
+        "  oldDepths[i]=oldDepth;"
+      ]
+    },
+    {
+      "old_start": 71,
+      "old_lines": [
+        " ok(retained===13449&&nested===1&&oldComplete.length===78&&groups.size===93,\"Fixed retained/target counts\");",
+        " ok(known+missing===13542&&known===13449+added.size&&missing===93-added.size&&candidate.complete_candidate===(missing===0),\"Repair partition\");"
+      ],
+      "new_lines": [
+        " ok(retained===expected.known_bindings&&nested===expected.finite_H8_children&&oldComplete.length===expected.complete_parents&&groups.size===expected.unknown_boards,\"Derived original counts\");",
+        " ok(oldTerminals===expected.known_terminal_occurrences&&oldCallbacks===expected.known_finite_callbacks&&maxChild===expected.max_known_child_remaining,\"Retained descendant counts\");",
+        " ok(eq(oldDepths,assessment.known_remaining_by_root)&&eq(oldComplete,assessment.complete)&&eq(seed.target_indices.filter(i=>!oldComplete.includes(i)),assessment.partial),\"Exact old root depths/partitions\");",
+        " const resolvedBindings=[...added.keys()].reduce((n,k)=>n+groups.get(k).bindings.length,0);",
+        " ok(known+missing===expected.parents*111&&known===expected.known_bindings+resolvedBindings&&missing===expected.unknown_bindings-resolvedBindings&&candidate.complete_candidate===(missing===0),\"Repair binding partition\");",
+        " ok(value.candidate_subset_complete===candidate.complete_candidate,\"Export completion flag\");"
+      ]
+    },
+    {
+      "old_start": 78,
+      "old_lines": [],
+      "new_lines": [
+        "  ok(g.tactics.forced_replies.length<=1&&!g.tactics.quiet_fork_moves.length,\"Unknown-board obstruction\");",
+        "  for(const[i,xp]of g.bindings){const n=candidate.entries[i].node;",
+        "   if(added.has(g.key))ok(eq(n.book[xp],added.get(g.key))&&!n.unknown.includes(xp),\"Atomic duplicate bindings\");",
+        "   else ok(!Object.hasOwn(n.book,String(xp))&&n.unknown.includes(xp),\"Unresolved duplicate bindings\");",
+        "  }"
+      ]
+    },
+    {
+      "old_start": 79,
+      "old_lines": [
+        " ok(eq([...groups.values()].sort((a,b)=>a.bindings[0][0]-b.bindings[0][0]||a.bindings[0][1]-b.bindings[0][1]),options.assessment.targets),\"Exact93 targets\");",
+        " const lease=read(\"inputs.json\"),leaseHash=codec.sha256Bytes(codec.utf8Bytes(enc(lease)));",
+        " ok(lease.format===\"MAIN24-BATCH19-H8-LEASE-V1\"&&eq(lease.inputs,fixed)&&eq(lease.profiles,options.spec.profiles)&&eq(lease.limits,options.spec.limits),\"Lease\");",
+        " ok(lease.no_H9_expansion&&lease.original_bindings===13449&&lease.original_missing_boards===93&&lease.original_missing_bindings===93,\"Lease scope\");"
+      ],
+      "new_lines": [
+        " ok(eq([...groups.values()].sort((a,b)=>a.bindings[0][0]-b.bindings[0][0]||a.bindings[0][1]-b.bindings[0][1]),options.assessment.targets),\"Exact actual-board groups\");",
+        " ok([...groups.values()].reduce((n,g)=>n+g.bindings.length,0)===expected.unknown_bindings,\"Missing binding census\");",
+        " ok([...groups.values()].filter(g=>!g.tactics.forced_replies.length).length===expected.quiet_unknown&&[...groups.values()].filter(g=>g.tactics.forced_replies.length).length===expected.forced_unknown,\"Tactical census\");",
+        " const lease=read(\"inputs.json\"),leaseHash=files[\"inputs.json\"].sha256;",
+        " ok(lease.format===\"MAIN24-H8-FANOUT-LEASE-V1\"&&eq(lease.inputs,fixed)&&eq(lease.profiles,options.spec.profiles)&&eq(lease.limits,options.spec.limits),\"Lease\");",
+        " ok(lease.no_H9_expansion===true&&lease.source_batch===batch&&lease.original_bindings===expected.known_bindings&&lease.original_missing_boards===expected.unknown_boards&&lease.original_missing_bindings===expected.unknown_bindings&&lease.original_finite_H8_children===expected.finite_H8_children&&lease.original_max_child_remaining===expected.max_known_child_remaining,\"Lease scope\");"
+      ]
+    },
+    {
+      "old_start": 84,
+      "old_lines": [
+        " const target=read(\"targets.json\");ok(target.format===\"MAIN24-BATCH19-H8-TARGETS-V1\"&&target.source_batch===19&&eq(target.targets,[...groups.values()]),\"Target file\");"
+      ],
+      "new_lines": [
+        " const target=read(\"targets.json\");ok(target.format===\"MAIN24-H8-FANOUT-TARGETS-V1\"&&target.source_batch===batch&&eq(target.targets,[...groups.values()]),\"Target file\");"
+      ]
+    },
+    {
+      "old_start": 87,
+      "old_lines": [
+        "  for(const line of text.split(\"\\n\").filter(Boolean)){",
+        "   const z=JSON.parse(line);ok(enc(z)===line+\"\\n\",\"Journal encoding\");",
+        "   ok(z.format===\"MAIN24-BATCH19-H8-\"+name.toUpperCase()+\"-V1\"&&z.candidate_only&&z.sequence===result.length&&z.previous_sha256===previous&&z.lease_sha256===leaseHash,\"Journal chain\");"
+      ],
+      "new_lines": [
+        "  for(const line of text?text.slice(0,-1).split(\"\\n\"):[]){",
+        "   const z=u.parse(line);ok(codec.utf8Bytes(line+\"\\n\").length<=65536,\"Journal line size\");",
+        "   ok(z.format===\"MAIN24-H8-FANOUT-\"+name.toUpperCase()+\"-V1\"&&z.candidate_only&&z.sequence===result.length&&z.previous_sha256===previous&&z.lease_sha256===leaseHash,\"Journal chain\");"
+      ]
+    },
+    {
+      "old_start": 120,
+      "old_lines": [
+        " ok(report.format===\"MAIN24-BATCH19-H8-REPORT-V1\"&&eq(report.inputs,fixed)&&report.lease_sha256===leaseHash,\"Report binding\");",
+        " ok(report.prior_payloads_unchanged&&report.original_known_bindings===13449&&report.retained_finite_H8_children===1&&report.no_H9_expansion,\"Report retained payloads\");",
+        " ok(eq(report.complete_indices,complete)&&report.new_complete_parents===complete.length-78&&report.known_H8_bindings===known&&report.unknown_H8_bindings===missing&&report.unknown_actual_boards===missing,\"Report counts\");"
+      ],
+      "new_lines": [
+        " ok(report.format===\"MAIN24-H8-FANOUT-REPORT-V1\"&&eq(report.inputs,fixed)&&report.lease_sha256===leaseHash&&report.source_batch===batch&&report.candidate_only===true&&report.complete_source===false,\"Report binding\");",
+        " ok(report.prior_payloads_unchanged===true&&report.original_known_bindings===expected.known_bindings&&report.retained_finite_H8_children===expected.finite_H8_children&&report.max_original_child_remaining===expected.max_known_child_remaining&&report.no_H9_expansion===true,\"Report retained payloads\");",
+        " ok(eq(report.complete_indices,complete)&&report.new_complete_parents===complete.length-expected.complete_parents&&report.known_H8_bindings===known&&report.unknown_H8_bindings===missing&&report.unknown_actual_boards===expected.unknown_boards-added.size,\"Report counts\");"
+      ]
+    },
+    {
+      "old_start": 124,
+      "old_lines": [],
+      "new_lines": [
+        " ok(eq(report.queries_by_profile,Object.fromEntries(per.map((n,i)=>[String(i),n]).filter(([,n])=>n))),\"Per-profile starts\");",
+        " ok(report.max_new_child_remaining===0&&report.independent_cold_subset_required===true&&report.whole_main24_complete===false,\"Repair proof scope\");"
+      ]
+    },
+    {
+      "old_start": 125,
+      "old_lines": [
+        " const remaining=read(\"missing.json\");ok(remaining.format===\"MAIN24-BATCH19-H8-MISSING-V1\"&&remaining.bindings===missing,\"Missing scope\");"
+      ],
+      "new_lines": [
+        " const remaining=read(\"missing.json\");ok(remaining.format===\"MAIN24-H8-FANOUT-MISSING-V1\"&&remaining.candidate_only===true&&remaining.complete_source===false&&remaining.bindings===missing,\"Missing scope\");"
+      ]
+    },
+    {
+      "old_start": 127,
+      "old_lines": [
+        " const pre=read(\"preflight.json\");ok(pre.format===\"MAIN24-BATCH19-H8-PREFLIGHT-V1\"&&eq(pre.inputs,fixed)&&pre.runtime_restored&&pre.native_queries===0,\"Preflight\");",
+        " const result={format:\"MAIN24-BATCH19-H8-RECOVERY-CHECK-V1\",run:options.run,attempt:options.attempt,head:options.head,",
+        "  roots:122,retained_payloads:retained,retained_finite_children:1,initial_missing:93,new_actual_H8_boards:added.size,",
+        "  complete_roots:complete.length,new_complete_roots:complete.length-78,partial_roots:partial.length,unknown_H8_bindings:missing,"
+      ],
+      "new_lines": [
+        " const pre=read(\"preflight.json\");ok(pre.format===\"MAIN24-H8-FANOUT-PREFLIGHT-V1\"&&eq(pre.inputs,fixed)&&pre.runtime_restored===true&&pre.native_queries===0&&pre.source_batch===batch&&eq(pre.expected,expected),\"Preflight\");",
+        " const result={format:\"MAIN24-H8-FANOUT-RECOVERY-CHECK-V1\",run:options.run,attempt:options.attempt,head:options.head,batch,job_id:job.id,output,",
+        "  roots:expected.parents,retained_payloads:retained,retained_finite_children:nested,retained_terminal_occurrences:oldTerminals,retained_finite_callbacks:oldCallbacks,initial_missing_bindings:expected.unknown_bindings,initial_missing_actual_boards:expected.unknown_boards,new_actual_H8_boards:added.size,resolved_H8_bindings:resolvedBindings,",
+        "  complete_roots:complete.length,new_complete_roots:complete.length-expected.complete_parents,partial_roots:partial.length,unknown_H8_bindings:missing,"
+      ]
+    },
+    {
+      "old_start": 132,
+      "old_lines": [
+        "  full_journal_candidate_bijection:true,old_payloads_unchanged:true,native_or_local_game_replay:false,whole_main24_complete:false};"
+      ],
+      "new_lines": [
+        "  full_journal_candidate_bijection:true,old_payloads_unchanged:true,coherent_candidate:true,unknown_actual_H8_boards:expected.unknown_boards-added.size,complete_indices:complete,partial_indices:partial,source_log:bundle.original_log,gzip:bundle.header.gzip,raw_json:bundle.header.json,static_proof_inputs:Object.keys(fixed).length,job_conclusion:job.conclusion,native_or_local_game_replay:false,whole_main24_complete:false};"
+      ]
+    },
+    {
+      "old_start": 134,
+      "old_lines": [
+        " const r=read(\"verified.json\");ok(r.format===\"MAIN24-BATCH19-H8-COLD-SUBSET-V1\"&&r.complete_exact_subset,\"Cold format\");"
+      ],
+      "new_lines": [
+        " const r=read(\"verified.json\");ok(r.format===\"MAIN24-H8-FANOUT-COLD-SUBSET-V1\"&&r.complete_exact_subset===true&&r.source_batch===batch&&r.selected_parent_count===expected.parents,\"Cold format\");",
+        " ok(report.seed_fully_rechecked===true&&report.runtime_restored===true,\"Cold requires complete seed check/restoration\");",
+        " ok(r.resolved_H8_bindings===resolvedBindings&&r.unknown_actual_H8_boards===expected.unknown_boards-added.size&&r.root_child_bindings===111*complete.length&&r.forced_initial_replies_checked===complete.length,\"Cold binding counts\");",
+        " ok(eq(r.base_x,base)&&eq(r.before_o6,before),\"Cold actual frame\");"
+      ]
+    },
+    {
+      "old_start": 136,
+      "old_lines": [
+        " ok(r.root_count===complete.length&&r.new_completed_roots===complete.length-78&&r.new_actual_H8_boards===added.size&&r.unknown_H8_bindings===missing,\"Cold counts\");",
+        " ok(r.original_known_bindings_retained===13449&&r.original_finite_H8_children_retained===1&&r.no_new_H9_expansion,\"Cold retention\");"
+      ],
+      "new_lines": [
+        " ok(r.root_count===complete.length&&r.new_completed_roots===complete.length-expected.complete_parents&&r.new_actual_H8_boards===added.size&&r.unknown_H8_bindings===missing,\"Cold counts\");",
+        " ok(r.original_known_bindings_retained===expected.known_bindings&&r.original_finite_H8_children_retained===expected.finite_H8_children&&r.original_max_child_remaining===expected.max_known_child_remaining&&r.no_new_H9_expansion===true,\"Cold retention\");"
+      ]
+    },
+    {
+      "old_start": 139,
+      "old_lines": [
+        " function walk(node,x,o,budget){"
+      ],
+      "new_lines": [
+        " function walk(node,x,o,budget=Math.floor((125-x.length-o.length)/2)){"
+      ]
+    },
+    {
+      "old_start": 146,
+      "old_lines": [
+        " const depths={};for(const i of complete){const n=candidate.entries[i].node;depths[i]=walk(n,n.x,n.o,2);}"
+      ],
+      "new_lines": [
+        " const depths={};for(const i of complete){const n=candidate.entries[i].node;depths[i]=walk(n,n.x,n.o);}"
+      ]
+    },
+    {
+      "old_start": 151,
+      "old_lines": [
+        " ok(eq(proof,r.proof_inputs),\"Exact cold proof closure\");",
+        " ok(r.loaded_repository_python_inputs_bound&&r.loaded_repository_python.every(n=>n.endsWith(\".py\")&&Object.hasOwn(proof,n)),\"Loaded Python closure\");",
+        " ok(r.fresh_every_actual_terminal&&r.all_legal_X_children_checked&&r.no_virtual_OWIN_shortcut&&r.runtime_restored_after_normal_and_nested_exception&&r.journal_candidate_bijection_checked,\"Cold contract\");"
+      ],
+      "new_lines": [
+        " ok(Object.keys(proof).length===49&&eq(proof,r.proof_inputs),\"Exact 49-input cold closure\");",
+        " ok(r.loaded_repository_python_inputs_bound===true&&Array.isArray(r.loaded_repository_python)&&eq(r.loaded_repository_python,[...new Set(r.loaded_repository_python)].sort())&&r.loaded_repository_python.every(n=>n.endsWith(\".py\")&&Object.hasOwn(proof,n))&&r.loaded_repository_python.includes(options.prefix+\"/verify.py\")&&r.loaded_repository_python.includes(options.prefix+\"/geometry.py\"),\"Loaded Python closure\");",
+        " ok(r.fresh_every_actual_terminal===true&&r.all_legal_X_children_checked===true&&r.no_virtual_OWIN_shortcut===true&&r.runtime_restored_after_normal_and_nested_exception===true&&r.journal_candidate_bijection_checked===true,\"Cold contract\");"
+      ]
+    },
+    {
+      "old_start": 155,
+      "old_lines": [
+        " ok(r.pure_continuation_fixtures.length===2&&r.pure_continuation_fixtures.every(f=>f.result===\"DRAW\"&&f.steps===56)&&r.pure_continuation_fixtures.some(f=>f.index===3020966&&f.first===90),\"Pure finite/full-board fixtures\");"
+      ],
+      "new_lines": [
+        " ",
+        " const deepest=complete.reduce((best,i)=>depths[i]>depths[best]||(depths[i]===depths[best]&&i>best)?i:best,complete[0]);",
+        " const deepnode=candidate.entries[deepest].node;",
+        " const firstFinite=Object.keys(deepnode.book).map(Number).sort((a,b)=>a-b).find(xp=>!flat(deepnode.book[xp][1]))??null;",
+        " const fixtureSpecs=[{index:complete[0],reverse:false,first:null},{index:deepest,reverse:true,first:firstFinite}];",
+        " ok(r.pure_continuation_fixtures.length===2,\"Two pure fixtures\");",
+        " for(let f=0;f<2;f++){",
+        "  const actual=r.pure_continuation_fixtures[f],wanted=fixtureSpecs[f];",
+        "  for(const k of Object.keys(wanted))ok(eq(actual[k],wanted[k]),\"Exact fixture selector\");",
+        "  let node=candidate.entries[wanted.index].node,x=node.x,o=node.o,step=0,nonflat=0;",
+        "  while(!flat(node)){",
+        "   const choices=legal(x,o);if(wanted.reverse)choices.reverse();",
+        "   const xp=step===0&&wanted.first!==null?wanted.first:choices[0];",
+        "   ok(choices.includes(xp),\"Fixture legal prefix\");const[q,next]=node.book[xp],xx=sort([...x,xp]);reply(xx,o,q);",
+        "   x=xx;o=sort([...o,q]);node=next;step++;if(!flat(node))nonflat++;",
+        "   ok(step<=55,\"Fixture finite bound\");",
+        "  }",
+        "  ok(actual.result===\"DRAW\"&&actual.steps===56&&actual.continued_checks===55-nonflat,\"Fixture full-board report\");",
+        "  ok(Number.isInteger(actual.continued_after_actual_O_wins)&&actual.continued_after_actual_O_wins>=0&&actual.continued_after_actual_O_wins<=55,\"Actual O-win continuation count\");",
+        " }",
+        ""
+      ]
+    }
+  ],
+  "mechanically_reproduces_target": true
+}

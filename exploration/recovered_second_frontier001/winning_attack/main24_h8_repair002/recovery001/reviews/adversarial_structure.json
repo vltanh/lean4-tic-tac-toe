@@ -1,0 +1,49 @@
+{
+  "format": "MAIN24-H8-FANOUT-RECOVERY-STRUCTURAL-READONLY-V1",
+  "pass": true,
+  "scope": "Read-only structural recovery checker review. No native/local-game replay, no artifact parser or repository-ref changes, and no new source or whole-main24 claim.",
+  "inputs": {
+    "check": {
+      "blob": "17a8451dc2eb4558aec9b3a2c2100438b67ccb8c",
+      "bytes": 25605,
+      "sha256": "283900a52abeac39d236929efb601b4c8fcf8324de486f02340b27c19aeee4ea"
+    },
+    "common": {
+      "blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "delta": {
+      "blob": "66ccbbc0fb02e87ec3bf2c12d0b2ee41e567a170",
+      "bytes": 26652,
+      "sha256": "b11609d5cc459d38cc79febc8b0c365b59719f2c73188ed3c64e3987ee3404ee"
+    }
+  },
+  "donor": {
+    "git_blob": "6afb59f71322dfb11dcb177e8d6d09f1413c3ef2",
+    "bytes": 15325,
+    "sha256": "c43388af57336dbe9c46c240917d9f659fae65c63c1999e836e6c40d2b0db660"
+  },
+  "mechanical": {
+    "replacements": 30,
+    "exact": true,
+    "parser_mutations_rejected": 6,
+    "scope": "static structural recovery only; no native or certificate replay"
+  },
+  "findings": [
+    "Authority is exact by bytes/SHA; run/head/attempt and selected completed job identity are fixed. Batch selection is exactly0..22 except19, with32 common plus6 selected source inputs and authority.",
+    "All2,867 original zero tasks are independently checked for colex rank, exact frame, unique forced hole and nondelegated carrier ownership. The64 prior indices are removed, then the original modulo23 stride reconstructs the exact batch.",
+    "Every old child payload is preserved byte-structurally. Recursive shape checks exhaust each retained finite node; derived terminal/callback/depth counts and complete/partial root partitions must match the pinned independent inventory.",
+    "Missing tasks group by full actual X8/O7 sets. A new flat child must resolve every equal-board binding atomically; unresolved duplicates remain absent everywhere. Resolved binding counts are weighted by multiplicity rather than confused with group counts.",
+    "Raw journal hashes use exact bytes. Sequences, preceding hashes, input lease and actual board fields are checked. Persistent START records enforce128/profile,384 total and8/board/profile; quiet reply retries are prohibited. New child and positive-journal groups form an exact bijection.",
+    "Only the complete-parent subset is traversed for a cold receipt. The checker recomputes every actual child, recursive depth, terminal signature and callback/forced counts, then reconstructs all49 proof-input pins and verifies loaded Python closure.",
+    "Both continuation fixture selectors are independently reconstructed, including deepest retained finite child selection. The reported pure full-board DRAW checks remain evidence from the authenticated cold receipt, not new minimax replay by this consumer.",
+    "Missing candidate or cold receipt remains explicitly partial; requireCold rejects it. A successful authenticated complete-subset receipt never changes whole_main24_complete=false.",
+    "The shared JSON parser rejects duplicate keys, trailing data, nonfinite numbers and excessive nesting/size. Six independent parser mutations were rejected during this review."
+  ],
+  "limitations": [
+    "The exact native certificates are not revalidated by this structural consumer; the frozen independent Python cold gate and its authenticated receipt remain the certificate boundary.",
+    "The envelope parser/storage protocol and exact live result recovery are outside this audit. Supplied real-batch and synthetic regression results were not independently rerun here."
+  ],
+  "blockers": []
+}

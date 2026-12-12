@@ -1,0 +1,538 @@
+{
+  "format": "MAIN24-FANOUT002-LOSSLESS-DELIVERY-V1",
+  "run": {
+    "id": 49006650322,
+    "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+    "attempt": 1
+  },
+  "batches": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/attempts.jsonl": {
+      "git_blob": "68a3b6e69d6ab3f6e98fa42d4150ebe2f6fe2563",
+      "bytes": 72850,
+      "sha256": "be5289391d0d5e21d506b456f516daa0c9c0abe8213f4be705f4a3c5319b98c5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/candidate.json": {
+      "git_blob": "ca2eb79d073b73fe453a57d24590cf866174fe38",
+      "bytes": 807380,
+      "sha256": "583da3fe4f878fd6a703dcde19303a567d8ffc737ff4ae94183aec98f01ed4fb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/cold.log": {
+      "git_blob": "e09dbc834046345fd8c056689e720d31853ffbb7",
+      "bytes": 269,
+      "sha256": "bccd06af85d60f1591b8cddddaf12716759965417c334d48d0a561422b2e6124"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/driver_report.json": {
+      "git_blob": "5096015d2232c3097dc52aa314de51a7d08d81f9",
+      "bytes": 3730,
+      "sha256": "72f673e5dc094623f65d43cacb7f4348c0ec0a462ec3416f334d678613091ed8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/inputs.json": {
+      "git_blob": "523b643d9d907bedc9a7e95a6ce79b871f2f338f",
+      "bytes": 7607,
+      "sha256": "459420afacee95d716c4ae513b7045e27832dc8be69b4d1ed1a1d10c0d535b3a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/missing.json": {
+      "git_blob": "efcf60689dc9de3f6844f9940f3c0debe8033bfb",
+      "bytes": 538,
+      "sha256": "248e09a38c5ad737218ed3bfc3ceb9a29769feb4811099b38a7c72eac9bbc427"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/positive.jsonl": {
+      "git_blob": "0bcc3eda676ad74a04b7ac357953ae50486ca855",
+      "bytes": 67409,
+      "sha256": "421f68011e62a966aeb415bcec44176acae13f9acb0f688d0ec6af17b7f57288"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/preflight.json": {
+      "git_blob": "a280fb82278a251436454ad389f957683fc1b044",
+      "bytes": 8517,
+      "sha256": "6f80e26a5362b2e7f60ed6a867a96b04f06672f3413751fe0b79366803c49917"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/preflight.log": {
+      "git_blob": "44a183cdbc97b9f71c5acafe11effea44c9e4456",
+      "bytes": 1504,
+      "sha256": "9638242ece7d2af3a7cff5241997f3a831294991c87540e2b7c060205c8be536"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/repair0.log": {
+      "git_blob": "eeff3993766f8b5622e013602bbbd2f5ab639054",
+      "bytes": 2489,
+      "sha256": "eec673d158707288c9590a99611eabba045502de3ae4dd4f055ab2153ff9682f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/repair1.log": {
+      "git_blob": "6b21febd83fa48c517c6d5cf8f0d6c27d03bb1f4",
+      "bytes": 627,
+      "sha256": "e9153ffbe8ab41bee3cbaf17b37a5be0b50af6661cdc9bc915f6765f5745691c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/repair2.log": {
+      "git_blob": "5e26214adcca9c160680d061eb3fd6c7228e87d0",
+      "bytes": 628,
+      "sha256": "065610eaf34e2d7cb97769ca08723857980532a5371e01fb11faa85ed8abdcdb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/report.json": {
+      "git_blob": "b80c284ef79119b49d8c740d4f8704b0a85af4ba",
+      "bytes": 9093,
+      "sha256": "efcdc1b269f2bf66daf310e4c4108b9234fa6207c966f45e6f1a67aa0fc58c67"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/results.jsonl": {
+      "git_blob": "fe398b959f351a3f4c00c83463e463eefe6f31f7",
+      "bytes": 60137,
+      "sha256": "170ac34a3af8244548e9735360d2438f59fa5741dcb36dd9af61fdc89f2af127"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/seed.json": {
+      "git_blob": "80f6a05f7d987531b6c8a6e6ffca8779ad54cd05",
+      "bytes": 801058,
+      "sha256": "f5ee0a45da94a59dbeae41097e500b055e1b9f935536422ee252b7322e81ba5e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/targets.json": {
+      "git_blob": "869f1294cd2730e711119c4dcd53334510932a6b",
+      "bytes": 24301,
+      "sha256": "b1bd751ff305192c16de72c65eb0e205c2640582f9ce2f95769dfb83edac1341"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/verification_performance.json": {
+      "git_blob": "dc1f09ee5757d02daebb5a413de5d9390dbf7d9c",
+      "bytes": 102,
+      "sha256": "e8a22f1d7a03ec752090e26a7c0cb2af2022d623dab8130c8a2a9f5b22675de0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/verified.json": {
+      "git_blob": "5923b9a6c0175a351c685cb2f73522762441bfd9",
+      "bytes": 14010,
+      "sha256": "c051d79dfdd197bf3a1735029995f611e5f9bdfa3adacc5d9b00cabbe392d7b5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/exports/bundle.json.gz": {
+      "git_blob": "1005495f38971b36ee7f23494cdebf2f6251c7a1",
+      "bytes": 437488,
+      "sha256": "7b6d2dc8a97595c5f84e1b290c7e05f43c1b65c377a13fd4f68cb8dbcf76bbc2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/exports/original_job.log": {
+      "git_blob": "2c385676076e3c31da818e6a2f2141381bccbc26",
+      "bytes": 632458,
+      "sha256": "a02fec5a2854e191af898dbb783ff890d185e63037549b71d51cca4d952e6812"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch0/exports/recovery.json": {
+      "git_blob": "22019c7a770c1262a4cb211c5091e38d1c88b98c",
+      "bytes": 14672,
+      "sha256": "d22f1c954e0796008cc0a984b398f40272a15cb5a6341d59a8145e029c807fd3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/attempts.jsonl": {
+      "git_blob": "d7676988ec44db011631f6018a7c292291802c6a",
+      "bytes": 70970,
+      "sha256": "cf11c5d2d3e6b87f4f489c05f964c2fe445e95fb62a4cf426bdc957a15eac226"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/candidate.json": {
+      "git_blob": "576a2807c54d1f03f8c34337aa64157721928513",
+      "bytes": 807040,
+      "sha256": "fe7096e25241a2514d9399d2e8d5ad837a2d77a06dfd8ee50101e4f967b2445c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/cold.log": {
+      "git_blob": "78a38166deb6991b73ded86e98858c7a9c0ca8e1",
+      "bytes": 269,
+      "sha256": "3248c2bc583966e70e2a4806259e50a14a43eaf41d04e74ed6ada903cd1c60ba"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/driver_report.json": {
+      "git_blob": "bf735926dc10132b665dda02389211a4d5e8f22c",
+      "bytes": 3733,
+      "sha256": "62cf13db17078cc43eb1660ab7aa080a386647d8085cbde9e64e7a98af357931"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/inputs.json": {
+      "git_blob": "74cc8dcae8a200b05946e5c1577be246d283a5b8",
+      "bytes": 7635,
+      "sha256": "3ae01e8a9dd0090922d54b96d0e58c747563da33dfea7cb876c23c2d2927d415"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/missing.json": {
+      "git_blob": "365e7fb4189b012d127a9c206a3e7025f8d94b11",
+      "bytes": 536,
+      "sha256": "d7973b07c6c86d675789f922fdc3287f0e81ac45efe139975e3cca1ec118c7dc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/positive.jsonl": {
+      "git_blob": "1ba562b50806e77777b4646989cb85612627dd74",
+      "bytes": 75736,
+      "sha256": "ffef00c8f1b1dc008ac7e5c7696f7fda110ea55f5612304a8d038e61aa63cc50"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/preflight.json": {
+      "git_blob": "b08f28e21beb825b003a85ca0b59c532b6d2abda",
+      "bytes": 8545,
+      "sha256": "ba5a8d940606705c823f5197fb8cbb6965d1e321d5713b6c6d4f32530fd1be1b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/preflight.log": {
+      "git_blob": "7fdf6a59ae38a0449b9b63fb3033420a0725b67e",
+      "bytes": 1504,
+      "sha256": "0825033ed857e4a4b3a99afa8b4bf3c9306d4c9abf3b9e202f0ce3ca0c751369"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/repair0.log": {
+      "git_blob": "60e1a5fe787f3e3e89c7fece8d55bc285134babf",
+      "bytes": 2484,
+      "sha256": "738b5f66a539879d687f98741168d3ff7c1fe0fe01661f3582816566706c9be7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/repair1.log": {
+      "git_blob": "d18fd5b57ac3803a673bb4df37556ac99c04df08",
+      "bytes": 627,
+      "sha256": "5d3e86ee13aeb331fe16b16e6c91e7507cfb00980388e2ddadf4e9c5e97268eb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/repair2.log": {
+      "git_blob": "6ac42b28c98e7a05043401d07ac543428ae7be62",
+      "bytes": 628,
+      "sha256": "aaf9edc3fe7546d7fb02eca08288a8e6a32eeaea66dd31f42d118b97574743e1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/report.json": {
+      "git_blob": "df2ec8e1dec9f90b65db864b496a513f69fd15fa",
+      "bytes": 9114,
+      "sha256": "571a46ec69532c23af21d482e360e99144eab3f8eec6870f4441d64f0ee979dd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/results.jsonl": {
+      "git_blob": "a9fd3cc2bce42da03ffba5f4e77c74b8dcf540b2",
+      "bytes": 58586,
+      "sha256": "fc322360246b428a8e34f6badf41974a5d4106e93990fd91cf11634668016d39"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/seed.json": {
+      "git_blob": "c4f293718bbf5f766b982d64a3ec8a2d151ba4a6",
+      "bytes": 799942,
+      "sha256": "cfc60ed48772ffed52cfc5eec83e0a1f5d23cf0dd1414ec1a561211e31aa158f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/targets.json": {
+      "git_blob": "8831e40f51185cf8bc56841c07ad233f818b99d2",
+      "bytes": 27043,
+      "sha256": "90b8ecb89abcf543970619184ce672201b5b014208403b78122ce3fef6ffc365"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/verification_performance.json": {
+      "git_blob": "15ba7286d628ecf910f14897d7764289ecc0a2d6",
+      "bytes": 102,
+      "sha256": "61745b0187c1b74a3fe1c24356a1256e210f52f8926d1768e9d72dceee0c6403"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/verified.json": {
+      "git_blob": "122a3e22f8ed993a85395330e3f2f02664e953e5",
+      "bytes": 14081,
+      "sha256": "589e3359e6a1f2a5d984623e37cbacfcac5c65cd81f781ebf7c5f1d1110a9b6b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/exports/bundle.json.gz": {
+      "git_blob": "c4046f3dd523e63abc9e2f24769e55fb25d30eaa",
+      "bytes": 440099,
+      "sha256": "cbae72c98dc80614ff9bb256cf286f358d94c63d34f3455e288d719c3ab868e1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/exports/original_job.log": {
+      "git_blob": "9df4ce9fb5fd7f29e178b4bdd6cd73eb152ebf59",
+      "bytes": 635989,
+      "sha256": "7dde171994ce6bea2af2547b1377a63ca90e45d00899be3300d0aa0162ab89e6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch1/exports/recovery.json": {
+      "git_blob": "cf2af7d1a796fc11a94c06dfa2c45521632edb4f",
+      "bytes": 14472,
+      "sha256": "682c9bf176dfd588b31a3b13b8cb8a7024823f47ccb9fcd86274bd379c0a12a0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/attempts.jsonl": {
+      "git_blob": "199a04272489a168d56d9a315bb98f52e5c253ee",
+      "bytes": 107665,
+      "sha256": "83e410e2b9545f05cf146ac707f651e9de300871092955a8d9fb58d445964310"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/candidate.json": {
+      "git_blob": "1c3d8d1a042d186102f1f1e003b3e62188a6629a",
+      "bytes": 807344,
+      "sha256": "da243e982d7e9bcd3de6d2594b8408ffdb6a933fd5642acdc8c7e93235cbfb22"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/cold.log": {
+      "git_blob": "a4c28ddd28bd8a9f5f4b4ae5d88ca794c12d7451",
+      "bytes": 269,
+      "sha256": "a4b088048ae36f78869afed68f153779c51852931496cf96678edcc619a9abd1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/driver_report.json": {
+      "git_blob": "f111e042007058e466191ccd45337fcf7d59a62c",
+      "bytes": 3728,
+      "sha256": "1779a24a28db8239cf2c3d83c2239a7e877bef0a6abb924a4908ab7075b94384"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/inputs.json": {
+      "git_blob": "bfd6acd15c788a1bcef347607f3ab8e924f1cc1c",
+      "bytes": 7635,
+      "sha256": "16c3557428dfa76b530b541e85c8c20af009ae1d43e93ae7017f0338fabd2da5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/missing.json": {
+      "git_blob": "878443ff747fc86ac839bf7df4d3184ebea4f853",
+      "bytes": 968,
+      "sha256": "37d657c46f13685ebd1414595fd30f7b791e09fc935cf15524c4a8e2c9f928b2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/positive.jsonl": {
+      "git_blob": "a339340a94fbae957da556d4f55cdced0c43a6a7",
+      "bytes": 94188,
+      "sha256": "61339a51f141c51eb5902653348f3d481f21223bc7a8f92ae60ab916cc8ea600"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/preflight.json": {
+      "git_blob": "ae97754dc2b5918b59ee97eb5d41c878aea9b62d",
+      "bytes": 8545,
+      "sha256": "968cbd789f72a24ef48bd76b1cfdc398d6d14e40c74d80cd5eee647245bc2e98"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/preflight.log": {
+      "git_blob": "a1cb30639827119aa964b01b16c20e1026ca25e4",
+      "bytes": 1504,
+      "sha256": "2fd17d83dcbd8e388ce48c492503089e11c617becdaf3cf80f4480e975460cbc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/repair0.log": {
+      "git_blob": "b36057d8e80850b52c376748aaebaa0719b91dbf",
+      "bytes": 3139,
+      "sha256": "1182e468322ab92414d41d0cfc37ce416074854ef0418e70af9411ec906a9a1c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/repair1.log": {
+      "git_blob": "1e01a3d1f695ed45b49643ea9646dd244cf3ed0b",
+      "bytes": 1265,
+      "sha256": "41b76b323f9366fdf455e8fb1afbbc034d7a7ca1e410021f3df4ffcdc47cb725"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/repair2.log": {
+      "git_blob": "fafd8a1d20037630f21c279a5702821d3091ab24",
+      "bytes": 634,
+      "sha256": "81683cac085a90ce9af4ba30b9f137dc3c7e51f788ecb5798aa9202405cd93c5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/report.json": {
+      "git_blob": "c8b0c800d57e2e896b156b8c0293bce63bf6614c",
+      "bytes": 9105,
+      "sha256": "a401be078aad0b25be0b287127effe636a4b1a4444450b9822604007ad776f84"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/results.jsonl": {
+      "git_blob": "7de054230b07fd5b1b678bbb53857b769d497ed2",
+      "bytes": 88836,
+      "sha256": "032ca11d45c6a0d78bd9759f60e35a11ec163f2e0e46e84d3864e8a509cde088"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/seed.json": {
+      "git_blob": "fc8fe4a0042ed1fbe220c97843e04c9d9e8fd4ef",
+      "bytes": 798582,
+      "sha256": "bac29a7edf9aee5e58e9b7e6e193b0a9e63c527e9a016f5f55f53f946fdc49f3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/targets.json": {
+      "git_blob": "68fc27d4cb843144ecc0ef14dbbbf93a478adada",
+      "bytes": 33908,
+      "sha256": "5596d31552ecff97690b143dee67e8a63865c9429c277c0ee35e7ae605265682"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/verification_performance.json": {
+      "git_blob": "acef129303d4aedf629bcb5b67cf13b618ec7a8a",
+      "bytes": 102,
+      "sha256": "2550274bffc487ac76900a0ba45f913ffec616a88dabfe1001464db04bc28398"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/verified.json": {
+      "git_blob": "4dcb2fe0dc2f920ba57dedc7a3410ba23fdbcee0",
+      "bytes": 14017,
+      "sha256": "dc0152b29b846ad0d9b663c0ab190242e7219506461676821d61f0120a1878df"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/exports/bundle.json.gz": {
+      "git_blob": "a8467fd89b1315f6c2acec04c46f13e61ddb36fb",
+      "bytes": 447066,
+      "sha256": "0b36a6d556c3d98ff20f8464e4cc385ef40b3028f97b9f06139dab9a30c6498b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/exports/original_job.log": {
+      "git_blob": "54413be65b0553135992d3465a45008fa26b5031",
+      "bytes": 645391,
+      "sha256": "b6a9cc015d72f1e236f574635541ac38a08f8718cf11b01fab0c4908824d17b1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch2/exports/recovery.json": {
+      "git_blob": "a471669caea30898cd7a6b60db11ff1ccd6d55a2",
+      "bytes": 15513,
+      "sha256": "10a3e9191df9ade0bb5b93d27e4fd347b27a0b2bab3b037b3028f548258c5669"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/attempts.jsonl": {
+      "git_blob": "dc83bb5dcff1b2043a82fafa2a6e0e9250faf670",
+      "bytes": 76694,
+      "sha256": "812940e1ed27b7317229c5b6e1065b30b966c3c1eb7cec384fca487cf2196873"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/candidate.json": {
+      "git_blob": "4cde86987203867a297334d69c9cdc94cd8d562d",
+      "bytes": 806603,
+      "sha256": "9bfb92e41525f8ea319aa1672fa16633fba540db998ee214d225ddc958cff333"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/cold.log": {
+      "git_blob": "acb65b65dd44f4a51283df8a0b79440b2304555b",
+      "bytes": 269,
+      "sha256": "28990a2ec43c252ab7099725e4af928e57751fd487574992c0a37fd0c4a8cd02"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/driver_report.json": {
+      "git_blob": "55286424e68f94746617a44da93e83a2a15a4d27",
+      "bytes": 3718,
+      "sha256": "f03b9cf22b6098773c0fe5f5b8d9377da9a829f12cd03fadb9e88a486289ec01"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/inputs.json": {
+      "git_blob": "6d0a9d33b1814ddfb682e8f09c0f525224c6eb98",
+      "bytes": 7635,
+      "sha256": "cea75b8a9d7b2726775294c75d356eaebfb201b6b0c30912af57181fd271f0b4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/missing.json": {
+      "git_blob": "eedcc8b5ac6b47694b040c13aba3f52555387126",
+      "bytes": 1414,
+      "sha256": "846b34bee907ca007aac30d7ddc41a5302e891ecc52b309c3711124950a5503c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/positive.jsonl": {
+      "git_blob": "9f44048fa790038c2045df6daee8dbb409bdc38a",
+      "bytes": 66926,
+      "sha256": "6bceadd5e37d1400f75df286769d6c54791161c2b7754c97449e6c01a849b0f2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/preflight.json": {
+      "git_blob": "839c28ae63884116baed325bd43c9c6cd485b493",
+      "bytes": 8547,
+      "sha256": "69cdc3ceec7c4a9e7abc22b9db66fb3424589a6496aca97fcf81151a0187d46c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/preflight.log": {
+      "git_blob": "6c89607915aa10f3ced8fe50bf61f46045fc36b7",
+      "bytes": 1504,
+      "sha256": "4a13b3881151d03020e9e03f135752de7b171ed2e4798bba362fd1ede464f005"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/repair0.log": {
+      "git_blob": "8c7c22ff38cc14c78a82d0d9ce864cb67a10f2b7",
+      "bytes": 2485,
+      "sha256": "33aa07797bd612ca9b4f0af652a3a1e8327cae44cfa867929f3ca56ed8ec2c33"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/repair1.log": {
+      "git_blob": "f8c17f3f22880889102a816a75b8b3eda1779d3c",
+      "bytes": 627,
+      "sha256": "77b66656b5167e384cb254b5a6d76fc28c37371f76033e9e5cae154410636608"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/repair2.log": {
+      "git_blob": "cab4059110e816cff6c92bd92b51edb71edd99f6",
+      "bytes": 633,
+      "sha256": "9d2093862a73899a036d4b78b644fb7450932657515bbdf1e288fdd47804dbdf"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/report.json": {
+      "git_blob": "8cecf56ea9e1836b1f35a822a713d9f80c974d62",
+      "bytes": 9095,
+      "sha256": "eb7f839c2ba5dafb307ca3902115425bc6536a95d5d791a8bc7c02f1e72c2c23"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/results.jsonl": {
+      "git_blob": "2408f58122a140d8f8af7729606c327089ad32f4",
+      "bytes": 63149,
+      "sha256": "a7a1b18531c120738cd12964c68de3ebf9ef4c209c774c3754606c3f860cbd8e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/seed.json": {
+      "git_blob": "f4d60720744713d10b5f1ae44451bad76de79784",
+      "bytes": 800396,
+      "sha256": "84d9854bda3394c4bcde48aef2411d49f5dbb14e7051ea4cb68dbf367fc89aef"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/targets.json": {
+      "git_blob": "177f258e25373106be2b71eb756fc5fb378bc925",
+      "bytes": 24990,
+      "sha256": "50b0e63f42b8923c39653c16f644c8edcd0f2531e95909a07b8cadf7ccebe349"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/verification_performance.json": {
+      "git_blob": "2f193700b2f09e48002af94f4ae101eaaa628c16",
+      "bytes": 102,
+      "sha256": "8bcc9b0e257a862d58027f7dbe45aa2dd871b92ad2a56f2653e31c1daab22910"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/verified.json": {
+      "git_blob": "3f1c35bdb9fd001f80f1eaee529325a9908f55a3",
+      "bytes": 14016,
+      "sha256": "9e965ac488cd21f3395cb1c14d099c88b3105288afc451a4aa0177454e1751c4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/exports/bundle.json.gz": {
+      "git_blob": "0dda87bf6c6293b70950475d17d3aa09db143c0e",
+      "bytes": 432777,
+      "sha256": "5633dc33e3f1f1b6b23cd1c92f4d84481dde1664ae248af4d4bf1859cd86570a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/exports/original_job.log": {
+      "git_blob": "c6ba0057d2bc529df1bbf5ac0e7c1bddee4b54b6",
+      "bytes": 626240,
+      "sha256": "4a6c2d02e5a4ff8a97621b8c442c750223ebf79ccaff6e538eb532d30c084ed0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch3/exports/recovery.json": {
+      "git_blob": "ba0e616a7a6f268e84d60bbf4d8ab6bb8addcd2d",
+      "bytes": 16603,
+      "sha256": "a266d5a62b6cdbc264ebbd1beb3b859cfefb553d6b0c135d839f08c4711bff80"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/common.js": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/decode.js": {
+      "git_blob": "40881597cde318c3f2367dd0993c3517b06e11d2",
+      "bytes": 4560,
+      "sha256": "83307145023ca7a15adc7c44cde8fa9ea8acfc143662f8dac990910e1874f777"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/check.js": {
+      "git_blob": "17a8451dc2eb4558aec9b3a2c2100438b67ccb8c",
+      "bytes": 25605,
+      "sha256": "283900a52abeac39d236929efb601b4c8fcf8324de486f02340b27c19aeee4ea"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/parser_regression.js": {
+      "git_blob": "3345026b79424f5f91c955d229f3700585ecad8c",
+      "bytes": 2434,
+      "sha256": "9295becfcd01d7fd41bb0091b1bc63ed2a94afacab851ad14a6fe4f1c07f5390"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/README.md": {
+      "git_blob": "a14db59505ad5a00d3308f6343e5d4d712b2209e",
+      "bytes": 2720,
+      "sha256": "5a15f38b1b507cc94abbe9e803ffe0f6b0992df5338b9c15698f8dc6522bd397"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/checker_delta.json": {
+      "git_blob": "66ccbbc0fb02e87ec3bf2c12d0b2ee41e567a170",
+      "bytes": 26652,
+      "sha256": "b11609d5cc459d38cc79febc8b0c365b59719f2c73188ed3c64e3987ee3404ee"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/reviews/adversarial_structure.json": {
+      "git_blob": "27b02d5ad8a321ba0aa6e1f753cd86cb4f1e97df",
+      "bytes": 3763,
+      "sha256": "830ff3854cb11f975576a60fcc0f9e13b8386d90ae88c6a80cb7110e49c89d43"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/parser_regression_result.json": {
+      "git_blob": "442ca7d79703dde04192744b9da4872091900b3d",
+      "bytes": 1780,
+      "sha256": "b07ce14f9fb967fb783ee2664c4af2e2887bc8989517d9bfdda57cd4bb572810"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/codec.js": {
+      "git_blob": "02932c28d79adc3a9518f059b03ab49b71aba8bc",
+      "bytes": 5411,
+      "sha256": "b760267b4d2be090c584170a0d6cd04cd4c5f387a96f60fb3fd4ea7f7e919f71"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/git_hash.js": {
+      "git_blob": "484509f2cbd3bb13605dc0fec5b9e7fbb9852d54",
+      "bytes": 2438,
+      "sha256": "206c7bdd0fb162fc4853f1093efc1cbdf2826a4d90f8e77c372012eb6dc65a7b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/helpers.js": {
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/recovery001/group00_03_summary.json": {
+      "git_blob": "6b50cd8d051e1a83421b3a6dfcaba98322a131ca",
+      "bytes": 9644,
+      "sha256": "72991a6ca05454c8b7f30b0104cf3ca0d699362daa5826267fae820b8554675c"
+    }
+  },
+  "summary": {
+    "git_blob": "6b50cd8d051e1a83421b3a6dfcaba98322a131ca",
+    "bytes": 9644,
+    "sha256": "72991a6ca05454c8b7f30b0104cf3ca0d699362daa5826267fae820b8554675c"
+  },
+  "counts": {
+    "parents": 488,
+    "completed": 476,
+    "newly_completed": 179,
+    "partial": 12,
+    "initial_missing_bindings": 523,
+    "resolved_bindings": 508,
+    "remaining_bindings": 15,
+    "remaining_batch_local_boards": 14,
+    "remaining_global_boards": 14,
+    "cold_callbacks": 52836,
+    "cold_terminals": 52836
+  },
+  "file_count": 100,
+  "total_bytes": 12090876,
+  "install_exact_paths": true,
+  "refs_changed": false
+}

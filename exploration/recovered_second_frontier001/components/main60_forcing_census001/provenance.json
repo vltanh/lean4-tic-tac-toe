@@ -1,0 +1,56 @@
+{
+  "format": "MAIN60-FORCING-CENSUS-PROVENANCE-V1",
+  "geometry_only": true,
+  "execution": "Pure V8 finite enumeration; no Python/native/source execution.",
+  "source_frame": {
+    "base": [
+      0,
+      1,
+      120
+    ],
+    "before_o6": [
+      4,
+      31,
+      33,
+      60,
+      62,
+      91
+    ],
+    "variables": 116,
+    "degree": 4,
+    "raw": 7160245
+  },
+  "independent_line_method": "Enumerate every start and direction in {-1,0,1}^3; deduplicate five in-bounds points.",
+  "existing45_geometry_reference": {
+    "git_blob": "1870acd3376979e870cd9a8a13608cc9d084c2a9",
+    "bytes": 5653,
+    "sha256": "c8eebf9b2fc5356536f7a17380333a1fe2f6671d59b531412c7f65a81fb824b8"
+  },
+  "legacy45_role": "Only the exact old colex index list is transcribed; completion is not inferred by this census.",
+  "historical_candidate_zero_count": 3299,
+  "historical_zero_count_used_for_enumeration": false,
+  "native_queries": 0,
+  "candidate_records_written": 0,
+  "files": {
+    "geometry.js": {
+      "git_blob": "a0d5fb0517c0362ad1cd4be02dcd25e71bba57e2",
+      "bytes": 13620,
+      "sha256": "dce3f355c2e83260430949b4479fe024c254bdf4b9d894650c70a04267faf4db"
+    },
+    "h8_census.json": {
+      "git_blob": "47bef093ba0baf5f2c509b0a6c1a97d8413b494a",
+      "bytes": 63960,
+      "sha256": "a3b604657a230ace42fc4d9a920238d319bd21680d7372397d1a989d8e33fc06"
+    },
+    "h9_census.json": {
+      "git_blob": "965306da9d882ecce027baacecbce12c11184e80",
+      "bytes": 40294,
+      "sha256": "b9fa68c5e186379bdf7be09c813f62521d226064a7c82856cc11359cf50077f8"
+    },
+    "README.md": {
+      "git_blob": "f56199edbaea90dc9f6587160eb17664a89eebe4",
+      "bytes": 5256,
+      "sha256": "245f133209274d269ab42ac8b6c050407c16383d1be1aeba3aab95e89e1b1827"
+    }
+  }
+}

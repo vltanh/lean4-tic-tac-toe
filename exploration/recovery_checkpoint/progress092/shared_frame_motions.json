@@ -1,0 +1,152 @@
+{
+  "format": "THREE-SHARED-SOURCE-FRAME-MOTIONS-V1",
+  "line_count": 109,
+  "motions": 192,
+  "frames": {
+    "main60": {
+      "x": [
+        0,
+        1,
+        120
+      ],
+      "o": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ]
+    },
+    "main24": {
+      "x": [
+        1,
+        91,
+        93
+      ],
+      "o": [
+        0,
+        24,
+        31,
+        33,
+        62,
+        124
+      ]
+    },
+    "main33": {
+      "x": [
+        1,
+        33,
+        93
+      ],
+      "o": [
+        0,
+        4,
+        31,
+        62,
+        63,
+        124
+      ]
+    }
+  },
+  "transitions": {
+    "main60->main60": [
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "flips": 0,
+        "pointwise_x": true,
+        "pointwise_o": true
+      },
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "flips": 0,
+        "pointwise_x": true,
+        "pointwise_o": true
+      }
+    ],
+    "main60->main24": [],
+    "main60->main33": [],
+    "main24->main60": [],
+    "main24->main24": [
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "flips": 0,
+        "pointwise_x": true,
+        "pointwise_o": true
+      }
+    ],
+    "main24->main33": [],
+    "main33->main60": [],
+    "main33->main24": [],
+    "main33->main33": [
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "flips": 0,
+        "pointwise_x": true,
+        "pointwise_o": true
+      },
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "flips": 0,
+        "pointwise_x": true,
+        "pointwise_o": true
+      }
+    ]
+  },
+  "scope": "Exact colored frame equivalence only; no certificate or source completeness claim."
+}

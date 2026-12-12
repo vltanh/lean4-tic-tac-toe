@@ -1,0 +1,2399 @@
+{
+  "format": "MAIN60-FORCED-H8-MANDATORY-H9-CENSUS-V1",
+  "geometry_only": true,
+  "distinct_forced_H8_boards": 108,
+  "post_O8_physical_states": 54,
+  "H8_block_orders_per_post_O8_state": 2,
+  "original_H7_histories_per_post_O8_state": 4,
+  "unique_post_O8_X9_bindings": 5886,
+  "ordered_distinct_H8_to_X9_bindings": 11772,
+  "original_H7_history_to_X9_bindings": 23544,
+  "distinct_actual_H9_boards": 5886,
+  "H9_by_kind": {
+    "quiet": 5886
+  },
+  "H9_duplicate_class_histogram": {
+    "1": 5886
+  },
+  "actual_O9_win_boards": 0,
+  "exceptions": [],
+  "post_O8_states": [
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        12,
+        16,
+        18,
+        120
+      ],
+      "o8": [
+        4,
+        21,
+        24,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 21,
+          "second_reply": 24,
+          "parent_indices": [
+            830,
+            1682
+          ],
+          "representative_parent": 830,
+          "arrival": 18
+        },
+        {
+          "first_reply": 24,
+          "second_reply": 21,
+          "parent_indices": [
+            1480,
+            1690
+          ],
+          "representative_parent": 1480,
+          "arrival": 16
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        12,
+        16,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        18,
+        21,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 21,
+          "second_reply": 18,
+          "parent_indices": [
+            830,
+            6302
+          ],
+          "representative_parent": 830,
+          "arrival": 24
+        },
+        {
+          "first_reply": 18,
+          "second_reply": 21,
+          "parent_indices": [
+            6100,
+            6310
+          ],
+          "representative_parent": 6100,
+          "arrival": 16
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        12,
+        18,
+        21,
+        120
+      ],
+      "o8": [
+        4,
+        16,
+        24,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 24,
+          "second_reply": 16,
+          "parent_indices": [
+            1480,
+            3554
+          ],
+          "representative_parent": 1480,
+          "arrival": 21
+        },
+        {
+          "first_reply": 16,
+          "second_reply": 24,
+          "parent_indices": [
+            3175,
+            3546
+          ],
+          "representative_parent": 3175,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        16,
+        18,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        12,
+        21,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 21,
+          "second_reply": 12,
+          "parent_indices": [
+            1682,
+            6302
+          ],
+          "representative_parent": 1682,
+          "arrival": 24
+        },
+        {
+          "first_reply": 12,
+          "second_reply": 21,
+          "parent_indices": [
+            6471,
+            6521
+          ],
+          "representative_parent": 6471,
+          "arrival": 16
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        12,
+        16,
+        18,
+        21,
+        120
+      ],
+      "o8": [
+        4,
+        11,
+        24,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 24,
+          "second_reply": 11,
+          "parent_indices": [
+            1690,
+            3554
+          ],
+          "representative_parent": 1690,
+          "arrival": 21
+        },
+        {
+          "first_reply": 11,
+          "second_reply": 24,
+          "parent_indices": [
+            3385,
+            3596
+          ],
+          "representative_parent": 3385,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        12,
+        21,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        16,
+        18,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 16,
+          "second_reply": 18,
+          "parent_indices": [
+            3175,
+            6832
+          ],
+          "representative_parent": 3175,
+          "arrival": 24
+        },
+        {
+          "first_reply": 18,
+          "second_reply": 16,
+          "parent_indices": [
+            6100,
+            6840
+          ],
+          "representative_parent": 6100,
+          "arrival": 21
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        12,
+        16,
+        21,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        11,
+        18,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 11,
+          "second_reply": 18,
+          "parent_indices": [
+            3385,
+            6882
+          ],
+          "representative_parent": 3385,
+          "arrival": 24
+        },
+        {
+          "first_reply": 18,
+          "second_reply": 11,
+          "parent_indices": [
+            6310,
+            6840
+          ],
+          "representative_parent": 6310,
+          "arrival": 21
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        11,
+        18,
+        21,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        12,
+        16,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 16,
+          "second_reply": 12,
+          "parent_indices": [
+            3546,
+            6832
+          ],
+          "representative_parent": 3546,
+          "arrival": 24
+        },
+        {
+          "first_reply": 12,
+          "second_reply": 16,
+          "parent_indices": [
+            6471,
+            6909
+          ],
+          "representative_parent": 6471,
+          "arrival": 21
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        16,
+        18,
+        21,
+        24,
+        120
+      ],
+      "o8": [
+        4,
+        11,
+        12,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 11,
+          "second_reply": 12,
+          "parent_indices": [
+            3596,
+            6882
+          ],
+          "representative_parent": 3596,
+          "arrival": 24
+        },
+        {
+          "first_reply": 12,
+          "second_reply": 11,
+          "parent_indices": [
+            6521,
+            6909
+          ],
+          "representative_parent": 6521,
+          "arrival": 21
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        10,
+        20,
+        45,
+        70,
+        120
+      ],
+      "o8": [
+        4,
+        15,
+        31,
+        33,
+        60,
+        62,
+        91,
+        95
+      ],
+      "origins": [
+        {
+          "first_reply": 15,
+          "second_reply": 95,
+          "parent_indices": [
+            92093,
+            596368
+          ],
+          "representative_parent": 92093,
+          "arrival": 70
+        },
+        {
+          "first_reply": 95,
+          "second_reply": 15,
+          "parent_indices": [
+            605683,
+            605688
+          ],
+          "representative_parent": 605683,
+          "arrival": 10
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        10,
+        20,
+        45,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        15,
+        31,
+        33,
+        60,
+        62,
+        70,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 15,
+          "second_reply": 70,
+          "parent_indices": [
+            92093,
+            2226598
+          ],
+          "representative_parent": 92093,
+          "arrival": 95
+        },
+        {
+          "first_reply": 70,
+          "second_reply": 15,
+          "parent_indices": [
+            2235913,
+            2235918
+          ],
+          "representative_parent": 2235913,
+          "arrival": 10
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        20,
+        45,
+        70,
+        120
+      ],
+      "o8": [
+        4,
+        10,
+        31,
+        33,
+        60,
+        62,
+        91,
+        95
+      ],
+      "origins": [
+        {
+          "first_reply": 10,
+          "second_reply": 95,
+          "parent_indices": [
+            92138,
+            596413
+          ],
+          "representative_parent": 92138,
+          "arrival": 70
+        },
+        {
+          "first_reply": 95,
+          "second_reply": 10,
+          "parent_indices": [
+            605683,
+            605693
+          ],
+          "representative_parent": 605683,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        20,
+        45,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        10,
+        31,
+        33,
+        60,
+        62,
+        70,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 10,
+          "second_reply": 70,
+          "parent_indices": [
+            92138,
+            2226643
+          ],
+          "representative_parent": 92138,
+          "arrival": 95
+        },
+        {
+          "first_reply": 70,
+          "second_reply": 10,
+          "parent_indices": [
+            2235913,
+            2235923
+          ],
+          "representative_parent": 2235913,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        10,
+        15,
+        20,
+        45,
+        70,
+        120
+      ],
+      "o8": [
+        4,
+        5,
+        31,
+        33,
+        60,
+        62,
+        91,
+        95
+      ],
+      "origins": [
+        {
+          "first_reply": 5,
+          "second_reply": 95,
+          "parent_indices": [
+            92143,
+            596418
+          ],
+          "representative_parent": 92143,
+          "arrival": 70
+        },
+        {
+          "first_reply": 95,
+          "second_reply": 5,
+          "parent_indices": [
+            605688,
+            605693
+          ],
+          "representative_parent": 605688,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        10,
+        15,
+        20,
+        45,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        5,
+        31,
+        33,
+        60,
+        62,
+        70,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 5,
+          "second_reply": 70,
+          "parent_indices": [
+            92143,
+            2226648
+          ],
+          "representative_parent": 92143,
+          "arrival": 95
+        },
+        {
+          "first_reply": 70,
+          "second_reply": 5,
+          "parent_indices": [
+            2235918,
+            2235923
+          ],
+          "representative_parent": 2235918,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        12,
+        24,
+        48,
+        72,
+        120
+      ],
+      "o8": [
+        4,
+        18,
+        31,
+        33,
+        60,
+        62,
+        91,
+        96
+      ],
+      "origins": [
+        {
+          "first_reply": 18,
+          "second_reply": 96,
+          "parent_indices": [
+            124779,
+            678409
+          ],
+          "representative_parent": 124779,
+          "arrival": 72
+        },
+        {
+          "first_reply": 96,
+          "second_reply": 18,
+          "parent_indices": [
+            689594,
+            689600
+          ],
+          "representative_parent": 689594,
+          "arrival": 12
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        12,
+        24,
+        48,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        18,
+        31,
+        33,
+        60,
+        62,
+        72,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 18,
+          "second_reply": 72,
+          "parent_indices": [
+            124779,
+            2333259
+          ],
+          "representative_parent": 124779,
+          "arrival": 96
+        },
+        {
+          "first_reply": 72,
+          "second_reply": 18,
+          "parent_indices": [
+            2344444,
+            2344450
+          ],
+          "representative_parent": 2344444,
+          "arrival": 12
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        18,
+        24,
+        48,
+        72,
+        120
+      ],
+      "o8": [
+        4,
+        12,
+        31,
+        33,
+        60,
+        62,
+        91,
+        96
+      ],
+      "origins": [
+        {
+          "first_reply": 12,
+          "second_reply": 96,
+          "parent_indices": [
+            124848,
+            678478
+          ],
+          "representative_parent": 124848,
+          "arrival": 72
+        },
+        {
+          "first_reply": 96,
+          "second_reply": 12,
+          "parent_indices": [
+            689594,
+            689606
+          ],
+          "representative_parent": 689594,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        18,
+        24,
+        48,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        12,
+        31,
+        33,
+        60,
+        62,
+        72,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 12,
+          "second_reply": 72,
+          "parent_indices": [
+            124848,
+            2333328
+          ],
+          "representative_parent": 124848,
+          "arrival": 96
+        },
+        {
+          "first_reply": 72,
+          "second_reply": 12,
+          "parent_indices": [
+            2344444,
+            2344456
+          ],
+          "representative_parent": 2344444,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        12,
+        18,
+        24,
+        48,
+        72,
+        120
+      ],
+      "o8": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        91,
+        96
+      ],
+      "origins": [
+        {
+          "first_reply": 6,
+          "second_reply": 96,
+          "parent_indices": [
+            124854,
+            678484
+          ],
+          "representative_parent": 124854,
+          "arrival": 72
+        },
+        {
+          "first_reply": 96,
+          "second_reply": 6,
+          "parent_indices": [
+            689600,
+            689606
+          ],
+          "representative_parent": 689600,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        12,
+        18,
+        24,
+        48,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        6,
+        31,
+        33,
+        60,
+        62,
+        72,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 6,
+          "second_reply": 72,
+          "parent_indices": [
+            124854,
+            2333334
+          ],
+          "representative_parent": 124854,
+          "arrival": 96
+        },
+        {
+          "first_reply": 72,
+          "second_reply": 6,
+          "parent_indices": [
+            2344450,
+            2344456
+          ],
+          "representative_parent": 2344450,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        10,
+        20,
+        70,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        15,
+        31,
+        33,
+        45,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 15,
+          "second_reply": 45,
+          "parent_indices": [
+            596368,
+            2226598
+          ],
+          "representative_parent": 596368,
+          "arrival": 95
+        },
+        {
+          "first_reply": 45,
+          "second_reply": 15,
+          "parent_indices": [
+            2265744,
+            2265749
+          ],
+          "representative_parent": 2265744,
+          "arrival": 10
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        5,
+        15,
+        20,
+        70,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        10,
+        31,
+        33,
+        45,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 10,
+          "second_reply": 45,
+          "parent_indices": [
+            596413,
+            2226643
+          ],
+          "representative_parent": 596413,
+          "arrival": 95
+        },
+        {
+          "first_reply": 45,
+          "second_reply": 10,
+          "parent_indices": [
+            2265744,
+            2265754
+          ],
+          "representative_parent": 2265744,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        10,
+        15,
+        20,
+        70,
+        95,
+        120
+      ],
+      "o8": [
+        4,
+        5,
+        31,
+        33,
+        45,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 5,
+          "second_reply": 45,
+          "parent_indices": [
+            596418,
+            2226648
+          ],
+          "representative_parent": 596418,
+          "arrival": 95
+        },
+        {
+          "first_reply": 45,
+          "second_reply": 5,
+          "parent_indices": [
+            2265749,
+            2265754
+          ],
+          "representative_parent": 2265749,
+          "arrival": 15
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        12,
+        24,
+        72,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        18,
+        31,
+        33,
+        48,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 18,
+          "second_reply": 48,
+          "parent_indices": [
+            678409,
+            2333259
+          ],
+          "representative_parent": 678409,
+          "arrival": 96
+        },
+        {
+          "first_reply": 48,
+          "second_reply": 18,
+          "parent_indices": [
+            2375783,
+            2375789
+          ],
+          "representative_parent": 2375783,
+          "arrival": 12
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        6,
+        18,
+        24,
+        72,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        12,
+        31,
+        33,
+        48,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 12,
+          "second_reply": 48,
+          "parent_indices": [
+            678478,
+            2333328
+          ],
+          "representative_parent": 678478,
+          "arrival": 96
+        },
+        {
+          "first_reply": 48,
+          "second_reply": 12,
+          "parent_indices": [
+            2375783,
+            2375795
+          ],
+          "representative_parent": 2375783,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        12,
+        18,
+        24,
+        72,
+        96,
+        120
+      ],
+      "o8": [
+        4,
+        6,
+        31,
+        33,
+        48,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 6,
+          "second_reply": 48,
+          "parent_indices": [
+            678484,
+            2333334
+          ],
+          "representative_parent": 678484,
+          "arrival": 96
+        },
+        {
+          "first_reply": 48,
+          "second_reply": 6,
+          "parent_indices": [
+            2375789,
+            2375795
+          ],
+          "representative_parent": 2375789,
+          "arrival": 18
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        52,
+        76,
+        78,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91,
+        101,
+        104
+      ],
+      "origins": [
+        {
+          "first_reply": 101,
+          "second_reply": 104,
+          "parent_indices": [
+            881774,
+            1025087
+          ],
+          "representative_parent": 881774,
+          "arrival": 78
+        },
+        {
+          "first_reply": 104,
+          "second_reply": 101,
+          "parent_indices": [
+            988908,
+            1025133
+          ],
+          "representative_parent": 988908,
+          "arrival": 76
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        52,
+        76,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        78,
+        91,
+        101
+      ],
+      "origins": [
+        {
+          "first_reply": 101,
+          "second_reply": 78,
+          "parent_indices": [
+            881774,
+            3375412
+          ],
+          "representative_parent": 881774,
+          "arrival": 104
+        },
+        {
+          "first_reply": 78,
+          "second_reply": 101,
+          "parent_indices": [
+            3339233,
+            3375458
+          ],
+          "representative_parent": 3339233,
+          "arrival": 76
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        52,
+        78,
+        101,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        76,
+        91,
+        104
+      ],
+      "origins": [
+        {
+          "first_reply": 104,
+          "second_reply": 76,
+          "parent_indices": [
+            988908,
+            2977994
+          ],
+          "representative_parent": 988908,
+          "arrival": 101
+        },
+        {
+          "first_reply": 76,
+          "second_reply": 104,
+          "parent_indices": [
+            2937008,
+            2977948
+          ],
+          "representative_parent": 2937008,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        76,
+        78,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        52,
+        60,
+        62,
+        91,
+        101
+      ],
+      "origins": [
+        {
+          "first_reply": 101,
+          "second_reply": 52,
+          "parent_indices": [
+            1025087,
+            3375412
+          ],
+          "representative_parent": 1025087,
+          "arrival": 104
+        },
+        {
+          "first_reply": 52,
+          "second_reply": 101,
+          "parent_indices": [
+            3380173,
+            3381484
+          ],
+          "representative_parent": 3380173,
+          "arrival": 76
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        52,
+        76,
+        78,
+        101,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        51,
+        60,
+        62,
+        91,
+        104
+      ],
+      "origins": [
+        {
+          "first_reply": 104,
+          "second_reply": 51,
+          "parent_indices": [
+            1025133,
+            2977994
+          ],
+          "representative_parent": 1025133,
+          "arrival": 101
+        },
+        {
+          "first_reply": 51,
+          "second_reply": 104,
+          "parent_indices": [
+            2973233,
+            2979259
+          ],
+          "representative_parent": 2973233,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        52,
+        101,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        76,
+        78,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 76,
+          "second_reply": 78,
+          "parent_indices": [
+            2937008,
+            3452784
+          ],
+          "representative_parent": 2937008,
+          "arrival": 104
+        },
+        {
+          "first_reply": 78,
+          "second_reply": 76,
+          "parent_indices": [
+            3339233,
+            3452830
+          ],
+          "representative_parent": 3339233,
+          "arrival": 101
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        52,
+        76,
+        101,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        51,
+        60,
+        62,
+        78,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 51,
+          "second_reply": 78,
+          "parent_indices": [
+            2973233,
+            3454095
+          ],
+          "representative_parent": 2973233,
+          "arrival": 104
+        },
+        {
+          "first_reply": 78,
+          "second_reply": 51,
+          "parent_indices": [
+            3375458,
+            3452830
+          ],
+          "representative_parent": 3375458,
+          "arrival": 101
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        51,
+        78,
+        101,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        52,
+        60,
+        62,
+        76,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 76,
+          "second_reply": 52,
+          "parent_indices": [
+            2977948,
+            3452784
+          ],
+          "representative_parent": 2977948,
+          "arrival": 104
+        },
+        {
+          "first_reply": 52,
+          "second_reply": 76,
+          "parent_indices": [
+            3380173,
+            3454234
+          ],
+          "representative_parent": 3380173,
+          "arrival": 101
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        76,
+        78,
+        101,
+        104,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        51,
+        52,
+        60,
+        62,
+        91
+      ],
+      "origins": [
+        {
+          "first_reply": 51,
+          "second_reply": 52,
+          "parent_indices": [
+            2979259,
+            3454095
+          ],
+          "representative_parent": 2979259,
+          "arrival": 104
+        },
+        {
+          "first_reply": 52,
+          "second_reply": 51,
+          "parent_indices": [
+            3381484,
+            3454234
+          ],
+          "representative_parent": 3381484,
+          "arrival": 101
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        50,
+        100,
+        105,
+        110,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        75,
+        91,
+        115
+      ],
+      "origins": [
+        {
+          "first_reply": 75,
+          "second_reply": 115,
+          "parent_indices": [
+            3591432,
+            4376167
+          ],
+          "representative_parent": 3591432,
+          "arrival": 110
+        },
+        {
+          "first_reply": 115,
+          "second_reply": 75,
+          "parent_indices": [
+            4401223,
+            4401246
+          ],
+          "representative_parent": 4401223,
+          "arrival": 50
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        50,
+        100,
+        105,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        75,
+        91,
+        110
+      ],
+      "origins": [
+        {
+          "first_reply": 75,
+          "second_reply": 110,
+          "parent_indices": [
+            3591432,
+            5287202
+          ],
+          "representative_parent": 3591432,
+          "arrival": 115
+        },
+        {
+          "first_reply": 110,
+          "second_reply": 75,
+          "parent_indices": [
+            5312258,
+            5312281
+          ],
+          "representative_parent": 5312258,
+          "arrival": 50
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        75,
+        100,
+        105,
+        110,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        50,
+        60,
+        62,
+        91,
+        115
+      ],
+      "origins": [
+        {
+          "first_reply": 50,
+          "second_reply": 115,
+          "parent_indices": [
+            3592720,
+            4377455
+          ],
+          "representative_parent": 3592720,
+          "arrival": 110
+        },
+        {
+          "first_reply": 115,
+          "second_reply": 50,
+          "parent_indices": [
+            4401223,
+            4401269
+          ],
+          "representative_parent": 4401223,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        75,
+        100,
+        105,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        50,
+        60,
+        62,
+        91,
+        110
+      ],
+      "origins": [
+        {
+          "first_reply": 50,
+          "second_reply": 110,
+          "parent_indices": [
+            3592720,
+            5288490
+          ],
+          "representative_parent": 3592720,
+          "arrival": 115
+        },
+        {
+          "first_reply": 110,
+          "second_reply": 50,
+          "parent_indices": [
+            5312258,
+            5312304
+          ],
+          "representative_parent": 5312258,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        50,
+        75,
+        100,
+        105,
+        110,
+        120
+      ],
+      "o8": [
+        4,
+        25,
+        31,
+        33,
+        60,
+        62,
+        91,
+        115
+      ],
+      "origins": [
+        {
+          "first_reply": 25,
+          "second_reply": 115,
+          "parent_indices": [
+            3592743,
+            4377478
+          ],
+          "representative_parent": 3592743,
+          "arrival": 110
+        },
+        {
+          "first_reply": 115,
+          "second_reply": 25,
+          "parent_indices": [
+            4401246,
+            4401269
+          ],
+          "representative_parent": 4401246,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        50,
+        75,
+        100,
+        105,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        25,
+        31,
+        33,
+        60,
+        62,
+        91,
+        110
+      ],
+      "origins": [
+        {
+          "first_reply": 25,
+          "second_reply": 110,
+          "parent_indices": [
+            3592743,
+            5288513
+          ],
+          "representative_parent": 3592743,
+          "arrival": 115
+        },
+        {
+          "first_reply": 110,
+          "second_reply": 25,
+          "parent_indices": [
+            5312281,
+            5312304
+          ],
+          "representative_parent": 5312281,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        52,
+        104,
+        108,
+        112,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        78,
+        91,
+        116
+      ],
+      "origins": [
+        {
+          "first_reply": 78,
+          "second_reply": 116,
+          "parent_indices": [
+            4065209,
+            4742110
+          ],
+          "representative_parent": 4065209,
+          "arrival": 112
+        },
+        {
+          "first_reply": 116,
+          "second_reply": 78,
+          "parent_indices": [
+            4764409,
+            4764433
+          ],
+          "representative_parent": 4764409,
+          "arrival": 52
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        52,
+        104,
+        108,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        78,
+        91,
+        112
+      ],
+      "origins": [
+        {
+          "first_reply": 78,
+          "second_reply": 112,
+          "parent_indices": [
+            4065209,
+            5503079
+          ],
+          "representative_parent": 4065209,
+          "arrival": 116
+        },
+        {
+          "first_reply": 112,
+          "second_reply": 78,
+          "parent_indices": [
+            5525378,
+            5525402
+          ],
+          "representative_parent": 5525378,
+          "arrival": 52
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        78,
+        104,
+        108,
+        112,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        52,
+        60,
+        62,
+        91,
+        116
+      ],
+      "origins": [
+        {
+          "first_reply": 52,
+          "second_reply": 116,
+          "parent_indices": [
+            4066613,
+            4743514
+          ],
+          "representative_parent": 4066613,
+          "arrival": 112
+        },
+        {
+          "first_reply": 116,
+          "second_reply": 52,
+          "parent_indices": [
+            4764409,
+            4764457
+          ],
+          "representative_parent": 4764409,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        78,
+        104,
+        108,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        52,
+        60,
+        62,
+        91,
+        112
+      ],
+      "origins": [
+        {
+          "first_reply": 52,
+          "second_reply": 112,
+          "parent_indices": [
+            4066613,
+            5504483
+          ],
+          "representative_parent": 4066613,
+          "arrival": 116
+        },
+        {
+          "first_reply": 112,
+          "second_reply": 52,
+          "parent_indices": [
+            5525378,
+            5525426
+          ],
+          "representative_parent": 5525378,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        52,
+        78,
+        104,
+        108,
+        112,
+        120
+      ],
+      "o8": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91,
+        116
+      ],
+      "origins": [
+        {
+          "first_reply": 26,
+          "second_reply": 116,
+          "parent_indices": [
+            4066637,
+            4743538
+          ],
+          "representative_parent": 4066637,
+          "arrival": 112
+        },
+        {
+          "first_reply": 116,
+          "second_reply": 26,
+          "parent_indices": [
+            4764433,
+            4764457
+          ],
+          "representative_parent": 4764433,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        52,
+        78,
+        104,
+        108,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91,
+        112
+      ],
+      "origins": [
+        {
+          "first_reply": 26,
+          "second_reply": 112,
+          "parent_indices": [
+            4066637,
+            5504507
+          ],
+          "representative_parent": 4066637,
+          "arrival": 116
+        },
+        {
+          "first_reply": 112,
+          "second_reply": 26,
+          "parent_indices": [
+            5525402,
+            5525426
+          ],
+          "representative_parent": 5525402,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        50,
+        100,
+        110,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        75,
+        91,
+        105
+      ],
+      "origins": [
+        {
+          "first_reply": 75,
+          "second_reply": 105,
+          "parent_indices": [
+            4376167,
+            5287202
+          ],
+          "representative_parent": 4376167,
+          "arrival": 115
+        },
+        {
+          "first_reply": 105,
+          "second_reply": 75,
+          "parent_indices": [
+            5336518,
+            5336541
+          ],
+          "representative_parent": 5336518,
+          "arrival": 50
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        25,
+        75,
+        100,
+        110,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        50,
+        60,
+        62,
+        91,
+        105
+      ],
+      "origins": [
+        {
+          "first_reply": 50,
+          "second_reply": 105,
+          "parent_indices": [
+            4377455,
+            5288490
+          ],
+          "representative_parent": 4377455,
+          "arrival": 115
+        },
+        {
+          "first_reply": 105,
+          "second_reply": 50,
+          "parent_indices": [
+            5336518,
+            5336564
+          ],
+          "representative_parent": 5336518,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        50,
+        75,
+        100,
+        110,
+        115,
+        120
+      ],
+      "o8": [
+        4,
+        25,
+        31,
+        33,
+        60,
+        62,
+        91,
+        105
+      ],
+      "origins": [
+        {
+          "first_reply": 25,
+          "second_reply": 105,
+          "parent_indices": [
+            4377478,
+            5288513
+          ],
+          "representative_parent": 4377478,
+          "arrival": 115
+        },
+        {
+          "first_reply": 105,
+          "second_reply": 25,
+          "parent_indices": [
+            5336541,
+            5336564
+          ],
+          "representative_parent": 5336541,
+          "arrival": 75
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        52,
+        104,
+        112,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        78,
+        91,
+        108
+      ],
+      "origins": [
+        {
+          "first_reply": 78,
+          "second_reply": 108,
+          "parent_indices": [
+            4742110,
+            5503079
+          ],
+          "representative_parent": 4742110,
+          "arrival": 116
+        },
+        {
+          "first_reply": 108,
+          "second_reply": 78,
+          "parent_indices": [
+            5545782,
+            5545806
+          ],
+          "representative_parent": 5545782,
+          "arrival": 52
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        26,
+        78,
+        104,
+        112,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        31,
+        33,
+        52,
+        60,
+        62,
+        91,
+        108
+      ],
+      "origins": [
+        {
+          "first_reply": 52,
+          "second_reply": 108,
+          "parent_indices": [
+            4743514,
+            5504483
+          ],
+          "representative_parent": 4743514,
+          "arrival": 116
+        },
+        {
+          "first_reply": 108,
+          "second_reply": 52,
+          "parent_indices": [
+            5545782,
+            5545830
+          ],
+          "representative_parent": 5545782,
+          "arrival": 78
+        }
+      ]
+    },
+    {
+      "x8": [
+        0,
+        1,
+        52,
+        78,
+        104,
+        112,
+        116,
+        120
+      ],
+      "o8": [
+        4,
+        26,
+        31,
+        33,
+        60,
+        62,
+        91,
+        108
+      ],
+      "origins": [
+        {
+          "first_reply": 26,
+          "second_reply": 108,
+          "parent_indices": [
+            4743538,
+            5504507
+          ],
+          "representative_parent": 4743538,
+          "arrival": 116
+        },
+        {
+          "first_reply": 108,
+          "second_reply": 26,
+          "parent_indices": [
+            5545806,
+            5545830
+          ],
+          "representative_parent": 5545806,
+          "arrival": 78
+        }
+      ]
+    }
+  ],
+  "certificate_replay": false
+}
