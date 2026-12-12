@@ -1,0 +1,285 @@
+{
+  "source_run": 48959622395,
+  "source_head": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "candidate_only": true,
+  "complete_source": false,
+  "report": {
+    "before": 6864369,
+    "budget_stopped": true,
+    "candidate_only": true,
+    "complete_source": false,
+    "covered": 6874568,
+    "current_rss_kib": 207160,
+    "cyclic_objects_collected": 182,
+    "import_cursor": 6050,
+    "import_rows": 6050,
+    "imports_done": true,
+    "new_originals": 276,
+    "parameters": {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "growth": 8,
+      "local_calls": 300000,
+      "options": 256,
+      "per_query": 1,
+      "reconstruction_budget_seconds": 600,
+      "search_budget_seconds": 170,
+      "seed": 618015
+    },
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/snapshots/pass016",
+    "phase": "snapshot",
+    "positive_queries": 276,
+    "queries": 346,
+    "rejected_actual_candidates": 0,
+    "remaining_by_flag": {
+      "0": 281984,
+      "1": 11,
+      "2": 3659,
+      "3": 23
+    },
+    "retained_originals": 19231,
+    "seconds": 175.50292965500012,
+    "statistics": {
+      "Hall_rows": 19231,
+      "committed_originals": 19231,
+      "fallback_matchings": 0,
+      "fresh_native_witnesses": 19231,
+      "fresh_public_witnesses": 276,
+      "probes": 19231
+    }
+  },
+  "rounds": [
+    {
+      "phase": "candidate_round",
+      "round": 1,
+      "elapsed": 178.007156888,
+      "covered": 6690992,
+      "retained_originals": 15414,
+      "queries": 362,
+      "remaining_by_flag": {
+        "0": 465044,
+        "1": 11,
+        "2": 4162,
+        "3": 36
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 2,
+      "elapsed": 353.591090485,
+      "covered": 6708693,
+      "retained_originals": 15667,
+      "queries": 325,
+      "remaining_by_flag": {
+        "0": 447396,
+        "1": 11,
+        "2": 4109,
+        "3": 36
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 3,
+      "elapsed": 529.412173457,
+      "covered": 6724737,
+      "retained_originals": 15934,
+      "queries": 346,
+      "remaining_by_flag": {
+        "0": 431383,
+        "1": 11,
+        "2": 4078,
+        "3": 36
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 4,
+      "elapsed": 704.638201148,
+      "covered": 6738723,
+      "retained_originals": 16178,
+      "queries": 334,
+      "remaining_by_flag": {
+        "0": 417447,
+        "1": 11,
+        "2": 4030,
+        "3": 34
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 5,
+      "elapsed": 880.273203999,
+      "covered": 6753522,
+      "retained_originals": 16415,
+      "queries": 327,
+      "remaining_by_flag": {
+        "0": 402689,
+        "1": 11,
+        "2": 3989,
+        "3": 34
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 6,
+      "elapsed": 1055.618330541,
+      "covered": 6765269,
+      "retained_originals": 16638,
+      "queries": 323,
+      "remaining_by_flag": {
+        "0": 391000,
+        "1": 11,
+        "2": 3932,
+        "3": 33
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 7,
+      "elapsed": 1231.046308204,
+      "covered": 6777322,
+      "retained_originals": 16884,
+      "queries": 337,
+      "remaining_by_flag": {
+        "0": 378974,
+        "1": 11,
+        "2": 3907,
+        "3": 31
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 8,
+      "elapsed": 1406.846682151,
+      "covered": 6788742,
+      "retained_originals": 17140,
+      "queries": 350,
+      "remaining_by_flag": {
+        "0": 367581,
+        "1": 11,
+        "2": 3880,
+        "3": 31
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 9,
+      "elapsed": 1582.80224667,
+      "covered": 6799809,
+      "retained_originals": 17384,
+      "queries": 322,
+      "remaining_by_flag": {
+        "0": 356557,
+        "1": 11,
+        "2": 3838,
+        "3": 30
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 10,
+      "elapsed": 1758.135045161,
+      "covered": 6811269,
+      "retained_originals": 17614,
+      "queries": 332,
+      "remaining_by_flag": {
+        "0": 345113,
+        "1": 11,
+        "2": 3823,
+        "3": 29
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 11,
+      "elapsed": 1933.728981951,
+      "covered": 6821233,
+      "retained_originals": 17839,
+      "queries": 321,
+      "remaining_by_flag": {
+        "0": 335181,
+        "1": 11,
+        "2": 3792,
+        "3": 28
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 12,
+      "elapsed": 2109.2814235700002,
+      "covered": 6832284,
+      "retained_originals": 18104,
+      "queries": 339,
+      "remaining_by_flag": {
+        "0": 324180,
+        "1": 11,
+        "2": 3746,
+        "3": 24
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 13,
+      "elapsed": 2284.753139473,
+      "covered": 6844433,
+      "retained_originals": 18406,
+      "queries": 367,
+      "remaining_by_flag": {
+        "0": 312066,
+        "1": 11,
+        "2": 3711,
+        "3": 24
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 14,
+      "elapsed": 2460.53095916,
+      "covered": 6855073,
+      "retained_originals": 18688,
+      "queries": 352,
+      "remaining_by_flag": {
+        "0": 301439,
+        "1": 11,
+        "2": 3698,
+        "3": 24
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 15,
+      "elapsed": 2636.518049843,
+      "covered": 6864369,
+      "retained_originals": 18955,
+      "queries": 333,
+      "remaining_by_flag": {
+        "0": 292164,
+        "1": 11,
+        "2": 3677,
+        "3": 24
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 16,
+      "elapsed": 2812.602673294,
+      "covered": 6874568,
+      "retained_originals": 19231,
+      "queries": 346,
+      "remaining_by_flag": {
+        "0": 281984,
+        "1": 11,
+        "2": 3659,
+        "3": 23
+      }
+    }
+  ],
+  "exact_baseline_prefixes_checked": true,
+  "every_witness_rank_recomputed": true,
+  "new_originals": 4094,
+  "new_attempts": 5416,
+  "actual_certificate_replay_performed_by_recovery": false
+}

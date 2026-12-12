@@ -1,0 +1,87 @@
+{
+  "format": "CENTER-X-PAIRING-AB-AUTHORITY-OPERATIONAL-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "components",
+  "inputs": {
+    "experiment001": {
+      "git_blob": "231704ef96565c51cb9664799058526198055da4",
+      "bytes": 19918,
+      "sha256": "c7481314e76ee244173989230bbbea5ddc2b3b4e2e730ee57f69d3c967f60802"
+    },
+    "proposal001": {
+      "git_blob": "0d66c2542ea45a6435df0492a648478c48b5977c",
+      "bytes": 4477,
+      "sha256": "746665d7dd54b4c0b449233b4db30c381df099cc19f81d90b05b0a45a74fb65d"
+    },
+    "workflow001": {
+      "git_blob": "b18bfc2b818c6493396c0429cc891225a33e7e69",
+      "bytes": 5513,
+      "sha256": "662db3eeb1bac0f82d496991328af9592c3175510708bd76e95eff6758e693e9"
+    },
+    "cases001": {
+      "git_blob": "01e83e1edbaddbea4dd7530239fe51c5cf868789",
+      "bytes": 838,
+      "sha256": "53b9800810ebd415756ef4f3512db381cd6a09b89eaaf082f587dc14d5e91f06"
+    },
+    "readme001": {
+      "git_blob": "e15d3807cfda6ab6bd2732af5ae3e029a1f73ee3",
+      "bytes": 6275,
+      "sha256": "bdd85b2b889c363afc5f605010e184e248e41193e9728f3e2006d2c78b205182"
+    },
+    "oracle001": {
+      "git_blob": "489a2934738a61bd4253f787b7d7695f1cdfd1f9",
+      "bytes": 5959,
+      "sha256": "a682e52b65da183eded41bf48ad10dbcc9f75fdf53e922719a056e67193b0f44"
+    }
+  },
+  "scope": "Proposal authority, exact CLI and fixed case scope, stopping/restoration, independent replay and bounded lossless export. Pairing mathematics/pruning reviewed separately by adversarial.",
+  "checks": {
+    "all_four_proposal_file_pins_independently_rehashed": true,
+    "all_19_original_pilot_pins_equal_prior_reviewed_authority": true,
+    "frozen_search_actual_bytes_match_pin": true,
+    "frozen_ordinary_win_checker_pin_unchanged": true,
+    "workflow_proposal_SHA_matches_exact_new_proposal": true,
+    "case_O_representatives": [
+      0,
+      1,
+      2,
+      7,
+      12
+    ],
+    "five_legal_selected_X2_moves": true,
+    "three_modes": [
+      "off",
+      "observe",
+      "prune"
+    ],
+    "independent_empty_Attack_and_pairing_caches_per_mode": true,
+    "per_mode_visit_limit": 5000,
+    "per_mode_seconds": 30,
+    "total_planned_nominal_visits": 75000,
+    "original_same_job_preflight_and_pairing_selftest_required": true,
+    "ordinary_positive_nodes_use_unchanged_DAG_schema_and_fresh_checker": true,
+    "each_unique_pairing_certificate_checked_before_fsync_and_pruning_cache": true,
+    "misses_budget_limits_and_failed_pairings_remain_UNKNOWN": true,
+    "SIGTERM_and_SIGINT_cooperative_stop_reaches_original_tick_budget": true,
+    "single_inprocess_writer_no_orphaned_search_subprocess": true,
+    "resource_limits_and_signal_handlers_restored_in_finally": true,
+    "writer_and_verify_export_flock_prevent_live_journal_reads": true,
+    "three_complete_modes_required_by_separate_fresh_verify_action": true,
+    "every_saved_positive_DAG_and_pairing_certificate_rechecked": true,
+    "outputs_fresh_and_outside_source_checkout": true,
+    "loaded_repository_modules_and_every_input_pin_rehashed": true,
+    "export_groups_separate_summary_and_modes_with_full_raw_gzip_member_hashes": true,
+    "raw_partial_outputs_exported_without_completion_inference": true,
+    "per_group_raw_cap_MiB": 16,
+    "per_group_gzip_cap_MiB": 1,
+    "authenticated_always_export_and_unconditional_artifact_upload": true,
+    "pinned_actions_and_read_only_permissions": true,
+    "workflow_timeouts_and_finite_kill_after_preserve_bounded_job": true,
+    "no_git_refs_source_proofs_or_publication_changes": true
+  },
+  "qualifications": [
+    "This review did not execute Python, search, native code or any proof replay.",
+    "The README's prior V8 performance measurements were not remeasured here.",
+    "A completed A/B run reports scoped ordinary wins or UNKNOWN; it cannot infer root loss, whole opening or first-class closure."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "RECOVERY056-ROOT-LAUNCH-REVIEW-V1",
+  "main24": {
+    "all_six_file_pins_rechecked": true,
+    "driver_delta_and_workflow_read": true,
+    "zero_query_union_reconstruction_required": true,
+    "unchanged_admission_and_cleanup": true,
+    "peer_reviews": 2,
+    "complete_source": false
+  },
+  "quiet33_main": {
+    "six_core_file_pins_unchanged": true,
+    "root_verified_all_seed_frames_and_colex_witnesses": true,
+    "workflow_exact_four_configuration_changes": true,
+    "unchanged_final_only_log_filter": true,
+    "peer_config_review": "8f041dd512a7b486623533089a66537232e2fe67",
+    "complete_source": false
+  },
+  "central_pairing": {
+    "all_15_file_pins_rechecked": true,
+    "root_read_pairing_experiment_workflow_and_cases": true,
+    "independent_matching_witness_check_before_durable_pruning": true,
+    "actual_equal_turn_no_terminal_scope": true,
+    "fresh_original_win_checker_unchanged": true,
+    "planned_cases": 5,
+    "modes": 3,
+    "visit_budget_each": 5000,
+    "seconds_each": 30,
+    "mathematical_and_operational_peer_reviews": "PASS",
+    "opening_value_claimed": false
+  },
+  "scope": "Reviewed bounded research launches. Existing frozen proof bytes stay unchanged."
+}

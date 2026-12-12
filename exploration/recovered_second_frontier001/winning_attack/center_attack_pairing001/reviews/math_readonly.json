@@ -1,0 +1,131 @@
+{
+  "format": "CENTER-X-PAIRING-MATH-HOOK-READONLY-V1",
+  "result": "PASS",
+  "reviewer": "adversarial",
+  "files": [
+    {
+      "path": "pairing.py",
+      "git_blob": "489a2934738a61bd4253f787b7d7695f1cdfd1f9",
+      "bytes": 5959,
+      "sha256": "a682e52b65da183eded41bf48ad10dbcc9f75fdf53e922719a056e67193b0f44"
+    },
+    {
+      "path": "experiment.py",
+      "git_blob": "231704ef96565c51cb9664799058526198055da4",
+      "bytes": 19918,
+      "sha256": "c7481314e76ee244173989230bbbea5ddc2b3b4e2e730ee57f69d3c967f60802"
+    },
+    {
+      "path": "proposal_manifest.json",
+      "git_blob": "0d66c2542ea45a6435df0492a648478c48b5977c",
+      "bytes": 4477,
+      "sha256": "746665d7dd54b4c0b449233b4db30c381df099cc19f81d90b05b0a45a74fb65d"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "e15d3807cfda6ab6bd2732af5ae3e029a1f73ee3",
+      "bytes": 6275,
+      "sha256": "bdd85b2b889c363afc5f605010e184e248e41193e9728f3e2006d2c78b205182"
+    }
+  ],
+  "scope": "Read-only pairing certificate mathematics, actual-board oracle hook, positive persistence and post-run independent checks. Launch/authority/export review is separately assigned to components.",
+  "mathematical_argument": [
+    "Each actual X-live line receives a pair of two currently free cells contained in that line. Global disjointness is checked across all pairs.",
+    "After X first takes one member of an untouched pair, O can occupy its unused mate; the pair is disjoint from every other pair. Lines already hit by O stay blocked. On other turns O may choose a free move; taking a pair cell early only blocks that pair's line.",
+    "Thus X cannot fill any initially live line; an ordinary O win also ends safely. This is a sufficient residual O-nonloss certificate, not a necessary condition and not an opening theorem."
+  ],
+  "checks": {
+    "generator_uses_all109_actual_lines": true,
+    "exact_equal_turn_nonterminal_disjoint_boards": true,
+    "two_slot_matching_is_proposal_only": true,
+    "independent_set_validator_checks_full_live_domain_free_cells_unique_line_ids_and_global_disjointness": true,
+    "validator_never_calls_generator": true,
+    "cached_positive_key_is_full_actual_X_O_pair": true,
+    "every_new_positive_is_checked_then_fsynced_before_cache_or_prune": true,
+    "all_limits_and_failed_matching_remain_UNKNOWN": true,
+    "prune_returns_None_only_and_never_inserts_X_win_nodes": true,
+    "frozen_Attack_positive_admission_and_checker_unchanged": true,
+    "independent_post_run_win_DAG_and_pairing_journal_checks": true,
+    "observe_mode_never_prunes": true,
+    "bounded_observe_transparency_assertion_is_conditional_on_equal_visit_limits": true,
+    "certificate_journal_2MiB_and_cache4096_limits": true,
+    "all_modes_use_fresh_empty_caches": true
+  },
+  "independent_JS": {
+    "independent_JS_only": true,
+    "lines": 109,
+    "successful_pairing_fixtures": [
+      {
+        "X": 10,
+        "free": 105,
+        "pairs": 52,
+        "all_live_lines_covered": true,
+        "global_disjointness": true
+      },
+      {
+        "X": 12,
+        "free": 101,
+        "pairs": 48,
+        "all_live_lines_covered": true,
+        "global_disjointness": true
+      },
+      {
+        "X": 12,
+        "free": 101,
+        "pairs": 49,
+        "all_live_lines_covered": true,
+        "global_disjointness": true
+      }
+    ],
+    "negative_mutations_rejected": 5,
+    "initial_orbit_density": [
+      {
+        "o": 0,
+        "status": "density",
+        "live": 102,
+        "free": 123
+      },
+      {
+        "o": 1,
+        "status": "density",
+        "live": 105,
+        "free": 123
+      },
+      {
+        "o": 2,
+        "status": "density",
+        "live": 105,
+        "free": 123
+      },
+      {
+        "o": 7,
+        "status": "density",
+        "live": 106,
+        "free": 123
+      },
+      {
+        "o": 12,
+        "status": "density",
+        "live": 104,
+        "free": 123
+      }
+    ],
+    "no_Python_or_search_execution": true
+  },
+  "frozen_basis": {
+    "search": {
+      "bytes": 11164,
+      "sha256": "3062b6de8678d1365f102d5f9335db28af74d48ec3531cbea7a75d6e2bb603c7"
+    },
+    "verify": {
+      "bytes": 9183,
+      "sha256": "65378bbfc16518141e3265cb2047cd519a34d86361df5bcb70a52eea1763f386"
+    }
+  },
+  "limitations": [
+    "No Python, native, search, Actions or certificate-archive replay was performed in this review.",
+    "The mandatory same-job preflight, fresh post-run replay and exact input checks still need to run.",
+    "The oracle's failed density, short-line or matching test supplies no game-value conclusion. No first-move or empty-board outcome is asserted."
+  ],
+  "blockers": []
+}

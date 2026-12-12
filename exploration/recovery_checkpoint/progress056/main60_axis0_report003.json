@@ -1,0 +1,285 @@
+{
+  "source_run": 48959622395,
+  "source_head": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "candidate_only": true,
+  "complete_source": false,
+  "report": {
+    "before": 6945203,
+    "budget_stopped": true,
+    "candidate_only": true,
+    "complete_source": false,
+    "covered": 6955371,
+    "current_rss_kib": 225604,
+    "cyclic_objects_collected": 292,
+    "import_cursor": 6050,
+    "import_rows": 6050,
+    "imports_done": true,
+    "new_originals": 553,
+    "parameters": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "growth": 8,
+      "local_calls": 300000,
+      "options": 256,
+      "per_query": 1,
+      "reconstruction_budget_seconds": 600,
+      "search_budget_seconds": 170,
+      "seed": 608015
+    },
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/remote_candidate003/output/snapshots/pass032",
+    "phase": "snapshot",
+    "positive_queries": 553,
+    "queries": 619,
+    "rejected_actual_candidates": 0,
+    "remaining_by_flag": {
+      "0": 201313,
+      "1": 11,
+      "2": 3534,
+      "3": 16
+    },
+    "retained_originals": 23546,
+    "seconds": 176.27813282600027,
+    "statistics": {
+      "Hall_rows": 23546,
+      "committed_originals": 23546,
+      "fallback_matchings": 0,
+      "fresh_native_witnesses": 23546,
+      "fresh_public_witnesses": 553,
+      "probes": 23546
+    }
+  },
+  "rounds": [
+    {
+      "phase": "candidate_round",
+      "round": 1,
+      "elapsed": 179.37331606499998,
+      "covered": 6708858,
+      "retained_originals": 15712,
+      "queries": 636,
+      "remaining_by_flag": {
+        "0": 447168,
+        "1": 11,
+        "2": 4174,
+        "3": 34
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 2,
+      "elapsed": 355.499918315,
+      "covered": 6741228,
+      "retained_originals": 16299,
+      "queries": 647,
+      "remaining_by_flag": {
+        "0": 414869,
+        "1": 11,
+        "2": 4106,
+        "3": 31
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 3,
+      "elapsed": 531.713763688,
+      "covered": 6766322,
+      "retained_originals": 16804,
+      "queries": 576,
+      "remaining_by_flag": {
+        "0": 389826,
+        "1": 11,
+        "2": 4055,
+        "3": 31
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 4,
+      "elapsed": 707.9233546180001,
+      "covered": 6786197,
+      "retained_originals": 17300,
+      "queries": 583,
+      "remaining_by_flag": {
+        "0": 370006,
+        "1": 11,
+        "2": 4000,
+        "3": 31
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 5,
+      "elapsed": 884.1563204250001,
+      "covered": 6805921,
+      "retained_originals": 17770,
+      "queries": 558,
+      "remaining_by_flag": {
+        "0": 350364,
+        "1": 11,
+        "2": 3919,
+        "3": 30
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 6,
+      "elapsed": 1060.3596797149999,
+      "covered": 6824720,
+      "retained_originals": 18273,
+      "queries": 588,
+      "remaining_by_flag": {
+        "0": 331596,
+        "1": 11,
+        "2": 3889,
+        "3": 29
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 7,
+      "elapsed": 1236.617316512,
+      "covered": 6839995,
+      "retained_originals": 18732,
+      "queries": 552,
+      "remaining_by_flag": {
+        "0": 316368,
+        "1": 11,
+        "2": 3843,
+        "3": 28
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 8,
+      "elapsed": 1412.968404007,
+      "covered": 6856043,
+      "retained_originals": 19250,
+      "queries": 596,
+      "remaining_by_flag": {
+        "0": 300373,
+        "1": 11,
+        "2": 3791,
+        "3": 27
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 9,
+      "elapsed": 1589.546544517,
+      "covered": 6870217,
+      "retained_originals": 19730,
+      "queries": 573,
+      "remaining_by_flag": {
+        "0": 286237,
+        "1": 11,
+        "2": 3753,
+        "3": 27
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 10,
+      "elapsed": 1766.063248132,
+      "covered": 6882718,
+      "retained_originals": 20195,
+      "queries": 560,
+      "remaining_by_flag": {
+        "0": 273770,
+        "1": 11,
+        "2": 3720,
+        "3": 26
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 11,
+      "elapsed": 1942.641565002,
+      "covered": 6895470,
+      "retained_originals": 20699,
+      "queries": 579,
+      "remaining_by_flag": {
+        "0": 261073,
+        "1": 11,
+        "2": 3669,
+        "3": 22
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 12,
+      "elapsed": 2119.2814732240004,
+      "covered": 6908328,
+      "retained_originals": 21264,
+      "queries": 631,
+      "remaining_by_flag": {
+        "0": 248259,
+        "1": 11,
+        "2": 3628,
+        "3": 19
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 13,
+      "elapsed": 2296.0657164080003,
+      "covered": 6920750,
+      "retained_originals": 21834,
+      "queries": 630,
+      "remaining_by_flag": {
+        "0": 235880,
+        "1": 11,
+        "2": 3585,
+        "3": 19
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 14,
+      "elapsed": 2473.008815183,
+      "covered": 6933727,
+      "retained_originals": 22460,
+      "queries": 692,
+      "remaining_by_flag": {
+        "0": 222921,
+        "1": 11,
+        "2": 3568,
+        "3": 18
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 15,
+      "elapsed": 2649.9110930290003,
+      "covered": 6945203,
+      "retained_originals": 22993,
+      "queries": 600,
+      "remaining_by_flag": {
+        "0": 211468,
+        "1": 11,
+        "2": 3545,
+        "3": 18
+      }
+    },
+    {
+      "phase": "candidate_round",
+      "round": 16,
+      "elapsed": 2827.072090086,
+      "covered": 6955371,
+      "retained_originals": 23546,
+      "queries": 619,
+      "remaining_by_flag": {
+        "0": 201313,
+        "1": 11,
+        "2": 3534,
+        "3": 16
+      }
+    }
+  ],
+  "exact_baseline_prefixes_checked": true,
+  "every_witness_rank_recomputed": true,
+  "new_originals": 8409,
+  "new_attempts": 9620,
+  "actual_certificate_replay_performed_by_recovery": false
+}

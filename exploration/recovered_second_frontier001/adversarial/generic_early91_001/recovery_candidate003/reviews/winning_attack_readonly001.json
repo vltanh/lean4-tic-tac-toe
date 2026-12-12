@@ -1,0 +1,46 @@
+{
+  "format": "SHARED91-CONTINUATION003-CLI-WORKFLOW-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "wrapper": {
+      "blob": "8393746ab2970081683f6b843d15d214dc3da2f2",
+      "bytes": 39171,
+      "sha256": "10c1350701cf8f01de0684b94c2e0f6e3df0582b4c3c6d4eafc87f1104eee3cb"
+    },
+    "workflow": {
+      "blob": "6811bb018e67975fc557e416c6070925182a7285",
+      "bytes": 5429,
+      "sha256": "64f6327828c8286dcdd1ed0414c86a732d19f820a073cbe2d3751ededfda25cd"
+    },
+    "proposal": {
+      "blob": "2cbc92052b72aad7ef2f7c45577d921d5d502fe0",
+      "bytes": 2353,
+      "sha256": "4f0dfa7e2feb1d136c842bc4aeb525df975c7064c8b88a518c795d5e7da123b3"
+    },
+    "readme": {
+      "blob": "8c06873dcead1ab5b9bbca320d7c34f852d9882e",
+      "bytes": 5746,
+      "sha256": "4913369839f3c85eb52fa372b5b28685d033ac7b84ed35eb63d97f0b14944c37"
+    }
+  },
+  "basis_wrapper": {
+    "blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+    "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+  },
+  "scope": "CLI, same-commit launch lease, process cleanup, wall limits and incremental export. Adversarial separately reviews seed and reconstruction semantics.",
+  "checks": [
+    "The workflow hashes and compiles the exact wrapper before each action. The authentication job's same-commit authority is hash-bound, passed through needs, and compared with fresh preparation/current pins in each isolated profile job.",
+    "Both profile command lines match the frozen candidate001 supervisor's declared arguments. Each begins with zero queries and quiet-only reconstruction, then schedules six quiet rounds with the stated reply/axis order,170 search seconds,600 reconstruction seconds,1024 queries,0.75 seconds per query,128 options,growth0 and500000 local calls.",
+    "The exact Termination, request_stop, stop, managed_process and termination_preflight function texts match the previously reviewed wrapper. They defer registration/cleanup signals, kill the complete child group even after leader exit, reap it and finish before any export.",
+    "The wrapper's6100-second budget begins before preparation, caps the initial reconstruction at900 seconds and then the complete six-round supervisor. The108-minute step and120-minute job preserve operational margin; a bounded failure remains candidate-only and enters the protected final export.",
+    "The exporter verifies both exact seeded prefixes, preserves full raw journals and partial tails in artifacts, and emits only new complete-line suffixes plus compact first/latest snapshot metadata. Missing or invalid snapshot observations do not become source claims.",
+    "The repeated always-export path checks unchanged raw/compressed hashes and avoids reprinting an already completed payload. The workflow executes it only after code authentication; artifact upload remains unconditional.",
+    "Pinned Actions, contents:read, credential-free same-SHA checkout and exact wrapper/workflow path triggers preserve the requested read-only/ref-free boundary. No old source receipt is adopted and no profile coverage counts are added."
+  ],
+  "no_native_execution": true,
+  "no_source_replay": true,
+  "no_seed_certificate_replay": true,
+  "no_ref_changes": true,
+  "findings": []
+}

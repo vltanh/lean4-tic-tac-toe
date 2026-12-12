@@ -1,0 +1,11 @@
+{
+  "file_count": 3,
+  "gzip": {
+    "bytes": 12382,
+    "sha256": "da54d179fbb0a5bd8e024347f7993d3360310931210f13a8cbeba086b04c69d7"
+  },
+  "json": {
+    "bytes": 64004,
+    "sha256": "556eec1346be315f7bf0bc6c566c3e5a0bfe507e024780a3bc928ea53e9addb7"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "format": "SHARED91-CONTINUATION003-SEED-RECONSTRUCTION-READONLY-V1",
+  "result": "PASS",
+  "reviewer": "adversarial",
+  "files": [
+    {
+      "path": "continuation.py",
+      "git_blob": "8393746ab2970081683f6b843d15d214dc3da2f2",
+      "bytes": 39171,
+      "sha256": "10c1350701cf8f01de0684b94c2e0f6e3df0582b4c3c6d4eafc87f1104eee3cb"
+    },
+    {
+      "path": "proposal_manifest.json",
+      "git_blob": "2cbc92052b72aad7ef2f7c45577d921d5d502fe0",
+      "bytes": 2353,
+      "sha256": "4f0dfa7e2feb1d136c842bc4aeb525df975c7064c8b88a518c795d5e7da123b3"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "8c06873dcead1ab5b9bbca320d7c34f852d9882e",
+      "bytes": 5746,
+      "sha256": "4913369839f3c85eb52fa372b5b28685d033ac7b84ed35eb63d97f0b14944c37"
+    },
+    {
+      "path": "prior_wrapper",
+      "git_blob": "3a9abe6d8536fe29875b58e1da582fd185008543",
+      "bytes": 29316,
+      "sha256": "bea777bf224875bd4f20a00e0ad7e8dbfa1132d5c9e0b90109088220c1f04d5e"
+    }
+  ],
+  "input_seed_pins": {
+    "positive": {
+      "git_blob": "e4268ee0e2a182b0b0e621a1387da748026f33e7",
+      "bytes": 4010510,
+      "sha256": "1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3"
+    },
+    "attempts": {
+      "git_blob": "caaf0808fd4a54e10b51ecd44202c4bdb4e14e32",
+      "bytes": 3591252,
+      "sha256": "1a600cbf9eacf8bef7cd17db5491933256e4599c0cce794b44be9b8b38247fb4"
+    }
+  },
+  "independent_seed_checks": {
+    "independent_JS_only": true,
+    "positive_records": 12570,
+    "distinct_rows": 12570,
+    "attempt_records": 8580,
+    "all_X7_colex_witnesses_and_legal_replies_checked": true,
+    "all_input_sha256_checked": true,
+    "certificate_or_candidate_union_replay": false,
+    "frame_sha256": "e278f73476f432d708c948d1b33772a37ff96e585672c65baaadc56df8b9fb2c",
+    "all_record_frame_hashes_match": true
+  },
+  "boundary_checks": {
+    "exact_055_authority_and_prior34_inputs_rechecked": true,
+    "unchanged_candidate001_preparation_and_worker": true,
+    "seeded_bytes_are_only_original_positive_and_attempt_journals": true,
+    "no_prior_selector_cursor_or_input_lease_seeded": true,
+    "attempts_change_scheduling_only": true,
+    "fresh_zero_query_phase_precedes_search": true,
+    "fresh_snapshot_absence_rejects_interrupted_reconstruction": true,
+    "zero_query_report_requires_imports_done_and_no_new_queries_or_originals": true,
+    "baseline_and_all_seed_originals_are_reconstructed_before_worker_ready_flag": true,
+    "reconstructed_retained_rows_are_subset_of_exact_baseline_plus_seed": true,
+    "positive_and_attempt_prefixes_are_exact_before_and_after_reconstruction": true,
+    "each_snapshot_manifest_and_four_member_hashes_bound": true,
+    "coverage_not_summed_across_profiles": true,
+    "new_acceptance_public_check_then_fsync_then_nonce_commit_unchanged": true,
+    "old_local_validity_not_adopted_as_source_proof": true,
+    "managed_process_and_signal_cleanup_bytes_unchanged": true,
+    "full_journals_preserved_in_artifacts_and_exact_suffixes_in_stdout": true,
+    "current_input_pins_checked_after_each_phase": true
+  },
+  "source_reads": {
+    "frozen_preparer": {
+      "bytes": 11436,
+      "sha256": "300419cdc0f8e101e4f4be1ff763432caccdf178b8c2238fdf54a5c0ef983324"
+    },
+    "worker_donor": {
+      "git_blob": "d8f881263ab3e77218e5686904abc16ca642cc76",
+      "bytes": 15652,
+      "sha256": "f2174c2433c4ea5fdb65d455f9a9ed97c27bc3093be555cf696ae2461fd47f0f"
+    }
+  },
+  "scope": [
+    "Read-only seed, original-only reconstruction, observation and incremental-export delta review.",
+    "Workflow/CLI review is assigned separately to winning_attack.",
+    "No native or certificate replay; the fresh union coverage is not known until the zero-query job succeeds.",
+    "The four/fork proof obligations and full main24 cold source gate remain separate."
+  ],
+  "blockers": []
+}

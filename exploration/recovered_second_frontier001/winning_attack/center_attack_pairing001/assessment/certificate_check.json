@@ -1,0 +1,19 @@
+{
+  "format": "CENTER-X-PAIRING-V8-ARCHIVE-CHECK-V1",
+  "checked_certificates": 2289,
+  "distinct_boards": 2289,
+  "checked_pairs": 72291,
+  "by_x_count": {
+    "19": 50,
+    "20": 7,
+    "21": 45,
+    "22": 61,
+    "23": 135,
+    "24": 355,
+    "25": 1636
+  },
+  "all_ordinary_actual_boards": true,
+  "all_pairs_free_disjoint_and_covering": true,
+  "opening_value_claimed": false,
+  "python_or_lean_execution": false
+}

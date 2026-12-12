@@ -31,9 +31,9 @@
       "git_blob": "a3a5242de11b916928df6271f25cc80035398bc8"
     },
     "jobs.json": {
-      "bytes": 1030,
-      "sha256": "b177a862fddc3d7068f911bc3bffc39239c00d23c1a4cf3ed06e623f564ec3ec",
-      "git_blob": "2b121e22c4341ab19207f5c795378990715f2c7c"
+      "bytes": 1002,
+      "sha256": "faf135c1bb24f0332e1656ee23535a2c2a99b5457057cd43538bd2a844f6cee2",
+      "git_blob": "9459f190c95c63fa727ae76dcd5f03dc8831ba4d"
     },
     "README.md": {
       "bytes": 5728,
@@ -65,21 +65,28 @@
     "scope": "Independent static domain/kernel/acceptance/restart delta; driver, preflight and export separately reviewed."
   },
   "jobs": [
-    "midpoint_0",
-    "midpoint_1"
+    "main_0",
+    "main_1"
   ],
   "continuation": {
     "source_run": 48959622353,
     "source_profiles": 2,
-    "frame": "midpoint",
+    "frame": "main",
     "original_journals_merged_with_byte_identical_input_leases": true,
     "prepared_catalog_and_code_pins_unchanged": true,
-    "midpoint_originals": 7117,
-    "midpoint_attempt_records": 7205,
+    "main_originals": 18780,
+    "main_attempt_records": 6174,
+    "source_individual_coverage": [
+      6813015,
+      6815576
+    ],
     "union_candidate_coverage_claimed": false,
     "source_complete": false,
-    "remaining_four_cases": 44,
-    "four_cases_deferred_to_separate_finite_policy_repair": true,
-    "quiet_only_complementary_profiles": true
+    "quiet_profile_first_reply": 43,
+    "quiet_profile_first_axis": 1,
+    "mixed_profile_first_reply": 83,
+    "mixed_profile_growth": 16,
+    "observed_main1_remaining_four": 3963,
+    "existing_midpoint_run_independent": 48964126042
   }
 }

@@ -1,0 +1,69 @@
+{
+  "format": "CENTER-X-PAIRING-V8-ASSESSMENT-RELEASE-V1",
+  "path": "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment",
+  "files": {
+    "oracle_v8.js": {
+      "name": "oracle_v8.js",
+      "blob": "451b42d714c957da364ec66ad99de25f775d761c",
+      "bytes": 3276,
+      "sha256": "fcd62b5765cb2fc801d0347125d5f6dd4a042a0df00c326f43a82dbd655c88cf"
+    },
+    "diagnostic_v8.js": {
+      "name": "diagnostic_v8.js",
+      "blob": "e85fdff44fd1d8d75f17d3b15a417d502bd2a99e",
+      "bytes": 6974,
+      "sha256": "2774ee25e52d51759ea1ea973be16039381dc8aa85a02ed7d9f49d5a57e45484"
+    },
+    "diagnostic_report.json": {
+      "name": "diagnostic_report.json",
+      "blob": "170c58af4b67897acea4f17be3caf73a2beb6f49",
+      "bytes": 251941,
+      "sha256": "9bde708d53c8cbad014d1d3fcb5b1c5cb1b233a24364ec1b8a78a8ba6bc1d7b7"
+    },
+    "sampled_certificates.json": {
+      "name": "sampled_certificates.json",
+      "blob": "8abb52d993427e8bec251b330af7baecb0c60069",
+      "bytes": 2527239,
+      "sha256": "d5e74cf126a8647f0802c4a53356d3a77bb402a9190c7bb1654b126097bed9e7"
+    },
+    "certificate_check_v8.js": {
+      "name": "certificate_check_v8.js",
+      "blob": "8ea8f924b3f5a0263289d41b59cfb641b3c3ce88",
+      "bytes": 2377,
+      "sha256": "8328804a784bcb3c097a4597969db1030f68585e13819e86913d4f1117b282e0"
+    },
+    "certificate_check.json": {
+      "name": "certificate_check.json",
+      "blob": "a3833e18c4714fccc4c2e260f41ba67396c516f5",
+      "bytes": 420,
+      "sha256": "c0c4930131a730123e86cf4e9cf39558fe90553c80a93852eb83ac819f30b6db"
+    }
+  },
+  "source_geometry": {
+    "git_blob": "178d5ce8cd9cc3a10e823c40052fe7571d625c41",
+    "bytes": 115402,
+    "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+  },
+  "initial_pilot": {
+    "run": 48960708493,
+    "result_blob": "50d091eda69ad7d2772f2cf358bcd25fba9633b0",
+    "recovery_blob": "4c673fcb4c8dc7415c7477c824dd5c836c1727c7",
+    "root_attempts": 588,
+    "status": "All UNKNOWN at the visit budget; no proof-pool saturation."
+  },
+  "diagnostic": {
+    "language": "Pure V8; no Python/native/Lean execution",
+    "attempts": 15,
+    "visit_limit_each": 5000,
+    "all_root_statuses": "UNKNOWN",
+    "baseline_ticks": 25005,
+    "baseline_ticks_in_verified_defended_subtrees": 21676,
+    "certified_pruning_cutoffs": 1304,
+    "horizon_returns_without_pruning": 10835,
+    "horizon_returns_with_pruning": 8391,
+    "distinct_actual_pairing_certificates": 2289,
+    "checked_line_pairs": 72291,
+    "unrepeated_timing_not_a_speedup_claim": true
+  },
+  "scope": "Every saved pairing witness was independently checked on its exact ordinary equal-turn board. No opening loss, first-class defense or empty-board value is claimed."
+}

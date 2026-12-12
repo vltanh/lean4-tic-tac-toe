@@ -1,0 +1,126 @@
+name: Small central-X pairing A/B pilot
+
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/center_x_pairing_ab.yml'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/experiment.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/pairing.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/cases.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/README.md'
+      - 'exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/proposal_manifest.json'
+permissions:
+  contents: read
+concurrency:
+  group: center-x-pairing-ab-001
+  cancel-in-progress: false
+env:
+  TASK_DIR: exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001
+  PILOT_DIR: exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001
+  PROPOSAL_SHA256: 746665d7dd54b4c0b449233b4db30c381df099cc19f81d90b05b0a45a74fb65d
+  PILOT_SHA256: 174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d
+  PYTHONNOUSERSITE: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+
+jobs:
+  compare:
+    if: github.repository == 'vltanh/lean4-tic-tac-toe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        o: [0, 1, 2, 7, 12]
+    env:
+      FIRST_O: ${{ matrix.o }}
+    steps:
+      - name: Read exact checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate new experiment and frozen basis
+        id: authenticate
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          import ast, hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          here = root / os.environ["TASK_DIR"]
+          raw = (here / "proposal_manifest.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["PROPOSAL_SHA256"]
+          p = json.loads(raw)
+          assert p["format"] == "CENTER-X-PAIRING-AB-PROPOSAL-V1"
+          assert set(p["files"]) == {"experiment.py","pairing.py","cases.json","README.md"}
+          files = {str((here / name).relative_to(root)): pin for name,pin in p["files"].items()}
+          files.update(p["pilot_inputs"])
+          files.update(p["pairing_basis"])
+          for name,pin in files.items():
+              path = root / name
+              assert path.resolve().is_relative_to(root) and path.is_file() and not path.is_symlink()
+              data = path.read_bytes()
+              assert len(data) == pin["bytes"] and hashlib.sha256(data).hexdigest() == pin["sha256"]
+              if path.suffix == ".py":
+                  ast.parse(data, filename=name)
+          PY
+          python3 -B "$TASK_DIR/experiment.py" authenticate --manifest-sha256 "$PROPOSAL_SHA256"
+      - name: Mandatory fresh original win-checker preflight
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 180s \
+            python3 -B -u "$PILOT_DIR/preflight.py" \
+              --manifest-sha256 "$PILOT_SHA256" \
+              --report "$RUNNER_TEMP/center-pairing-baseline-preflight.json"
+      - name: Three fresh-cache 5000-visit modes
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 300s \
+            python3 -B -u "$TASK_DIR/experiment.py" run \
+              --manifest-sha256 "$PROPOSAL_SHA256" --o "$FIRST_O" \
+              --preflight "$RUNNER_TEMP/center-pairing-baseline-preflight.json" \
+              --output "$RUNNER_TEMP/center-pairing-$FIRST_O"
+      - name: Fresh replay of every positive and pairing certificate
+        timeout-minutes: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 180s \
+            python3 -B -u "$TASK_DIR/experiment.py" verify \
+              --manifest-sha256 "$PROPOSAL_SHA256" --o "$FIRST_O" \
+              --output "$RUNNER_TEMP/center-pairing-$FIRST_O"
+      - name: Lossless stopped-output export
+        if: always() && steps.authenticate.outcome == 'success'
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --signal=TERM --kill-after=20s 90s \
+            python3 -B -u "$TASK_DIR/experiment.py" export \
+              --manifest-sha256 "$PROPOSAL_SHA256" --o "$FIRST_O" \
+              --output "$RUNNER_TEMP/center-pairing-$FIRST_O"
+      - name: Preserve exact completed or partial outputs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: center-pairing-${{ matrix.o }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/center-pairing-${{ matrix.o }}/
+            ${{ runner.temp }}/center-pairing-baseline-preflight.json
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

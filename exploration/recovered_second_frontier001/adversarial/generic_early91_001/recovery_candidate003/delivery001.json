@@ -1,0 +1,73 @@
+{
+  "format": "SHARED91-CONTINUATION003-EXACT-DELIVERY-V1",
+  "ready_for_root_commit": true,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/continuation.py": {
+      "git_blob": "8393746ab2970081683f6b843d15d214dc3da2f2",
+      "bytes": 39171,
+      "sha256": "10c1350701cf8f01de0684b94c2e0f6e3df0582b4c3c6d4eafc87f1104eee3cb",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/README.md": {
+      "git_blob": "8c06873dcead1ab5b9bbca320d7c34f852d9882e",
+      "bytes": 5746,
+      "sha256": "4913369839f3c85eb52fa372b5b28685d033ac7b84ed35eb63d97f0b14944c37",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/proposal_manifest.json": {
+      "git_blob": "2cbc92052b72aad7ef2f7c45577d921d5d502fe0",
+      "bytes": 2353,
+      "sha256": "4f0dfa7e2feb1d136c842bc4aeb525df975c7064c8b88a518c795d5e7da123b3",
+      "readback_exact": true
+    },
+    ".github/workflows/shared91_main24_continue003.yml": {
+      "git_blob": "6811bb018e67975fc557e416c6070925182a7285",
+      "bytes": 5429,
+      "sha256": "64f6327828c8286dcdd1ed0414c86a732d19f820a073cbe2d3751ededfda25cd",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/reviews/winning_attack_readonly001.json": {
+      "git_blob": "5caa66ea59c02f28780d3e6c637042fa26cb001f",
+      "bytes": 3286,
+      "sha256": "5a3e6a34caabe8f4286e131d5ec7627035a6d85ccb78cc4f944ff635a185f48a",
+      "readback_exact": true
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/reviews/adversarial_readonly001.json": {
+      "git_blob": "f1deb0f017e9f638e47b038288805715d98115e1",
+      "bytes": 3851,
+      "sha256": "7b417f49b8c0232cb8bf26feb06c6c1b45b750df8bfcd3cc6349c92b68aa6212",
+      "readback_exact": true
+    }
+  },
+  "seed_authority_commit": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+  "seed_positive": {
+    "path": "exploration/recovery_checkpoint/progress055/main24_positive_union003.jsonl",
+    "records": 12570,
+    "git_blob": "e4268ee0e2a182b0b0e621a1387da748026f33e7",
+    "bytes": 4010510,
+    "sha256": "1d8c0dfd261fd6c6bdc223a29c10618cf6ecf25d3abbcb0880416153f75901a3"
+  },
+  "seed_attempts": {
+    "path": "exploration/recovery_checkpoint/progress055/main24_attempts_union003.jsonl",
+    "records": 8580,
+    "git_blob": "caaf0808fd4a54e10b51ecd44202c4bdb4e14e32",
+    "bytes": 3591252,
+    "sha256": "1a600cbf9eacf8bef7cd17db5491933256e4599c0cce794b44be9b8b38247fb4"
+  },
+  "review_results": [
+    "PASS: seed, actual/colex binding and zero-query reconstruction",
+    "PASS: CLI, workflow, inherited process cleanup and exports"
+  ],
+  "all_text_blobs_readback_exact": true,
+  "frozen_candidate001_and_candidate002_unchanged": true,
+  "candidate_only": true,
+  "complete_source": false,
+  "native_or_source_execution_performed": false,
+  "git_refs_written": false,
+  "install_notes": [
+    "Install only these six new files; preserve ancestor initializer absence.",
+    "The two exact workflow/driver trigger paths launch authenticated zero-query reconstruction and six bounded quiet rounds per profile.",
+    "Full seeded journals stay in artifacts; only new suffixes and compact final observations are emitted.",
+    "Suggested delivery path: exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_candidate003/delivery001.json"
+  ]
+}

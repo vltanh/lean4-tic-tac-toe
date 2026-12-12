@@ -1,0 +1,116 @@
+{
+  "format": "CENTER-X-PAIRING-AB-REVIEWED-DELIVERY-V1",
+  "status": "Ready for bounded Actions preflight; Python has not been run during offline preparation.",
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/pairing.py": {
+      "git_blob": "489a2934738a61bd4253f787b7d7695f1cdfd1f9",
+      "bytes": 5959,
+      "sha256": "a682e52b65da183eded41bf48ad10dbcc9f75fdf53e922719a056e67193b0f44"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/experiment.py": {
+      "git_blob": "231704ef96565c51cb9664799058526198055da4",
+      "bytes": 19918,
+      "sha256": "c7481314e76ee244173989230bbbea5ddc2b3b4e2e730ee57f69d3c967f60802"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/cases.json": {
+      "git_blob": "01e83e1edbaddbea4dd7530239fe51c5cf868789",
+      "bytes": 838,
+      "sha256": "53b9800810ebd415756ef4f3512db381cd6a09b89eaaf082f587dc14d5e91f06"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/README.md": {
+      "git_blob": "e15d3807cfda6ab6bd2732af5ae3e029a1f73ee3",
+      "bytes": 6275,
+      "sha256": "bdd85b2b889c363afc5f605010e184e248e41193e9728f3e2006d2c78b205182"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/proposal_manifest.json": {
+      "git_blob": "0d66c2542ea45a6435df0492a648478c48b5977c",
+      "bytes": 4477,
+      "sha256": "746665d7dd54b4c0b449233b4db30c381df099cc19f81d90b05b0a45a74fb65d"
+    },
+    ".github/workflows/center_x_pairing_ab.yml": {
+      "git_blob": "b18bfc2b818c6493396c0429cc891225a33e7e69",
+      "bytes": 5513,
+      "sha256": "662db3eeb1bac0f82d496991328af9592c3175510708bd76e95eff6758e693e9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/reviews/math_readonly.json": {
+      "git_blob": "49dbac9cb9a641bc9e5efcccfb2da3388899ec81",
+      "bytes": 4662,
+      "sha256": "37e639862e2d9b1e793ee8105eb162ec61e707c0b9836181c7edcfb378d16d5f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/reviews/launch_readonly.json": {
+      "git_blob": "e7c8260c7aafa5ea5b384e470c67249d6e13fae4",
+      "bytes": 3864,
+      "sha256": "534ec5164b839444b7e3a7b95f8fb39424351baa34e2dc14e433e07ec61f1cbe"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/oracle_v8.js": {
+      "git_blob": "451b42d714c957da364ec66ad99de25f775d761c",
+      "bytes": 3276,
+      "sha256": "fcd62b5765cb2fc801d0347125d5f6dd4a042a0df00c326f43a82dbd655c88cf"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/diagnostic_v8.js": {
+      "git_blob": "e85fdff44fd1d8d75f17d3b15a417d502bd2a99e",
+      "bytes": 6974,
+      "sha256": "2774ee25e52d51759ea1ea973be16039381dc8aa85a02ed7d9f49d5a57e45484"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/diagnostic_report.json": {
+      "git_blob": "170c58af4b67897acea4f17be3caf73a2beb6f49",
+      "bytes": 251941,
+      "sha256": "9bde708d53c8cbad014d1d3fcb5b1c5cb1b233a24364ec1b8a78a8ba6bc1d7b7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/sampled_certificates.json": {
+      "git_blob": "8abb52d993427e8bec251b330af7baecb0c60069",
+      "bytes": 2527239,
+      "sha256": "d5e74cf126a8647f0802c4a53356d3a77bb402a9190c7bb1654b126097bed9e7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/certificate_check_v8.js": {
+      "git_blob": "8ea8f924b3f5a0263289d41b59cfb641b3c3ce88",
+      "bytes": 2377,
+      "sha256": "8328804a784bcb3c097a4597969db1030f68585e13819e86913d4f1117b282e0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/certificate_check.json": {
+      "git_blob": "a3833e18c4714fccc4c2e260f41ba67396c516f5",
+      "bytes": 420,
+      "sha256": "c0c4930131a730123e86cf4e9cf39558fe90553c80a93852eb83ac819f30b6db"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pairing001/assessment/release.json": {
+      "git_blob": "bb151c930ae96cc69eadf49a7d1365fbc388cf1b",
+      "bytes": 2772,
+      "sha256": "e449716b1d55df4cfae46c8c9f1fca8c9bb05c23a66e40effd9b19f854cad7ee"
+    }
+  },
+  "file_count": 15,
+  "total_bytes": 2846505,
+  "install_scope": "New center_attack_pairing001 sibling and its dedicated workflow only. Preserve all existing pilot/proof bytes and ancestor initializer presence/absence.",
+  "planned_budget": {
+    "jobs": 5,
+    "modes_per_job": 3,
+    "visits_per_mode": 5000,
+    "seconds_per_mode": 30,
+    "total_planned_visits": 75000,
+    "per_job_timeout_minutes": 20
+  },
+  "static_math_review": "PASS",
+  "static_authority_launch_review": "PASS",
+  "original_win_checker_unchanged": true,
+  "no_native_or_python_execution_during_preparation": true,
+  "no_refs_mutated": true,
+  "no_opening_value_claim": true,
+  "v8_assessment": {
+    "sampled_certificates": 2289,
+    "independently_checked_pairs": 72291,
+    "all_sampled_root_results": "UNKNOWN"
+  },
+  "prior_completed_pilot_outputs": {
+    "aggregate": {
+      "git_blob": "50d091eda69ad7d2772f2cf358bcd25fba9633b0",
+      "bytes": 18588,
+      "sha256": "6f0ccb1dfe3d8ce808ff55fe8de7fc42e59ba679d63ba2cc35320a266f13f1b6"
+    },
+    "recovery": {
+      "git_blob": "4c673fcb4c8dc7415c7477c824dd5c836c1727c7",
+      "bytes": 477354,
+      "sha256": "1d2dcf09e0675199bf942f881bf2d9b015e5689f4b5640028cf3b0d2504558aa"
+    }
+  },
+  "next_defense_assessment": "Pairing leaves can close a separately checked all-legal-X/existential-O nonloss DAG. One initial O0 reply requires22 canonical X2 responses; no such complete DAG is claimed or searched here."
+}

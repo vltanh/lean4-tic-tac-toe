@@ -1,0 +1,41 @@
+{
+  "format": "QUIET33-MAIN004-CONFIG-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "inputs": {
+    "jobs": {
+      "blob": "9459f190c95c63fa727ae76dcd5f03dc8831ba4d",
+      "bytes": 1002,
+      "sha256": "faf135c1bb24f0332e1656ee23535a2c2a99b5457057cd43538bd2a844f6cee2"
+    },
+    "proposal": {
+      "blob": "bbcb66565d7f819157c3820004a6a6de5a18321f",
+      "bytes": 3373,
+      "sha256": "f78dc2cc291fc54794234e7bbee46784912840896da0aa104b12685b9de325d0"
+    },
+    "workflow": {
+      "blob": "8036cf6610d0d242971f126fc71dbf3ccc7fd1d0",
+      "bytes": 8734,
+      "sha256": "df4aea4653f8110897eec90c38450606aa593ef58502606336a9831154a85b29"
+    }
+  },
+  "compared_prior": {
+    "commit": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+    "workflow": ".github/workflows/quiet33_candidate_recovery.yml",
+    "proposal_blob": "493483a3923f410ad550985eb40cdefe792764f7"
+  },
+  "checks": [
+    "All six non-job file pins are identical to fetched prior003. The exact workflow diff is only title, concurrency group, authenticated proposal blob and midpoint-to-main matrix.",
+    "Both jobs bind the same main-frame resumable seed at progress055/quiet33_main_union002.json with9354070 bytes andSHA256 f46467d6a3cfd38eeee10623ca06475288577d4bedcb34d25e5ac736670b7483. This review does not reread or re-admit that journal.",
+    "The eight-round quiet43/axis1/growth0 and alternating-four/quiet83/axis2/growth16 jobs satisfy the frozen driver's job schema. Reply/axis lists, query/options/local budgets and resume hash are concrete and bounded.",
+    "The unchanged driver authenticates resume frame, prepared inputs and lease, reconstructs originals without saved selectors, and preserves fresh actual admission. Four-root search remains inside that unchanged forced-reply boundary.",
+    "The distinct main concurrency group does not queue behind the existing midpoint group. The reviewed final-only stdout filter, raw fallback, pinned Actions and read-only permissions are unchanged.",
+    "Prior individual coverage counts remain observations; union_candidate_coverage_claimed and source_complete remain false. Bounded misses stay UNKNOWN."
+  ],
+  "scope": "Configuration and workflow delta only; parent separately authenticated the merged seed.",
+  "no_native_execution": true,
+  "no_seed_journal_replay": true,
+  "no_source_completion_claim": true,
+  "no_ref_changes": true,
+  "findings": []
+}

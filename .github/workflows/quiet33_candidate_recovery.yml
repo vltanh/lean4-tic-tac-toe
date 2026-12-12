@@ -1,4 +1,4 @@
-name: Continue shared early33 midpoint quiet candidates
+name: Continue shared early33 main candidates
 
 on:
   push:
@@ -17,12 +17,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: quiet33-candidate-recovery-${{ github.ref }}
+  group: quiet33-main-recovery-${{ github.ref }}
   cancel-in-progress: false
 
 env:
   TASK_QUIET33: exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001
-  TASK_QUIET33_PROPOSAL: 493483a3923f410ad550985eb40cdefe792764f7
+  TASK_QUIET33_PROPOSAL: bbcb66565d7f819157c3820004a6a6de5a18321f
   PYTHONNOUSERSITE: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   PYTHONUNBUFFERED: '1'
@@ -37,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: [midpoint_0, midpoint_1]
+        job: [main_0, main_1]
     env:
       TASK_JOB: ${{ matrix.job }}
       TASK_RUN: ${{ github.run_id }}-${{ github.run_attempt }}

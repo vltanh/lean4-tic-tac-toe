@@ -1,0 +1,116 @@
+{
+  "format": "CENTER-X-PAIRING-AB-PROPOSAL-V1",
+  "files": {
+    "experiment.py": {
+      "bytes": 19918,
+      "sha256": "c7481314e76ee244173989230bbbea5ddc2b3b4e2e730ee57f69d3c967f60802"
+    },
+    "pairing.py": {
+      "bytes": 5959,
+      "sha256": "a682e52b65da183eded41bf48ad10dbcc9f75fdf53e922719a056e67193b0f44"
+    },
+    "cases.json": {
+      "bytes": 838,
+      "sha256": "53b9800810ebd415756ef4f3512db381cd6a09b89eaaf082f587dc14d5e91f06"
+    },
+    "README.md": {
+      "bytes": 6275,
+      "sha256": "bdd85b2b889c363afc5f605010e184e248e41193e9728f3e2006d2c78b205182"
+    }
+  },
+  "pilot_inputs": {
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/proposal_manifest.json": {
+      "bytes": 4413,
+      "sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/authority.py": {
+      "bytes": 1846,
+      "sha256": "e7f12fcb4f94a7bb43239ce9cf93484830bfdfac848cca7be08d2447d2080fa7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/search.py": {
+      "bytes": 11164,
+      "sha256": "3062b6de8678d1365f102d5f9335db28af74d48ec3531cbea7a75d6e2bb603c7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/verify.py": {
+      "bytes": 9183,
+      "sha256": "65378bbfc16518141e3265cb2047cd519a34d86361df5bcb70a52eea1763f386"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/preflight.py": {
+      "bytes": 6096,
+      "sha256": "886683d2bb2994c7786d5ccae5a276600d9462c8c83ccb443d270c5ad794c5f8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/driver.py": {
+      "bytes": 12614,
+      "sha256": "a960aef9e171fbea629164201940cf841ea65224cd6904b60572ae8ac4a0f85e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/center_attack_pilot001/geometry.json": {
+      "bytes": 115402,
+      "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+    },
+    "ordinary-5x5x5/FiveCube/Board.lean": {
+      "bytes": 5812,
+      "sha256": "480929caf2492ffe73628a6e407646e7291c40e7202d4b73a24ce16202a9e9f3"
+    },
+    "ordinary-5x5x5/FiveCube/Openings.lean": {
+      "bytes": 5731,
+      "sha256": "786a829f2c74b8f342c80591862eec2b17f6a1f21382820d3f9e264ed5c3468e"
+    },
+    "ordinary-5x5x5/FiveCube/Census.lean": {
+      "bytes": 2394,
+      "sha256": "c09ad645317b86ea136a18a662202324fefc9fe66acb19e3e52b08117f1a3a04"
+    },
+    "ordinary-5x5x5/FiveCube/Greedy.lean": {
+      "bytes": 8547,
+      "sha256": "c42bc98c1959249e8cd13f296adbef8816ec93971bc0f5cbb6c963ec41eab25a"
+    },
+    "TicTacToe/Common/Ordinary.lean": {
+      "bytes": 3038,
+      "sha256": "8827d036623b19dcebdf696faff98bae0f1dc63c71db5c89d34121139e355836"
+    },
+    "TicTacToe/Common/OrdinaryMoves.lean": {
+      "bytes": 7880,
+      "sha256": "0b525bb797d25d52fdf865dc35b6a25da56cf7fad1a5316847700b0946ba6160"
+    },
+    "TicTacToe/Common/OrdinaryAcross.lean": {
+      "bytes": 8100,
+      "sha256": "638cbab9c2dfa1c7861d6266f1bacdc99c52f1f92a604c37c3e9f2f384dc64d0"
+    },
+    "TicTacToe/Common/OrdinaryNode.lean": {
+      "bytes": 9143,
+      "sha256": "c4d52ffba6cf1d59b7503f1ea096cc2bd47a21d9b3066259ec2cb185683b65a8"
+    },
+    "ordinary-5x5x5/ELEVEN.md": {
+      "bytes": 12032,
+      "sha256": "37519fe444752dda640b23f228893883514df3881f95915dc1780d38ad26df7b"
+    },
+    "ordinary-5x5x5/CORE-STRUCTURE.md": {
+      "bytes": 3761,
+      "sha256": "403ca05de299c29f8c6849441c6745914be0d90c94d8df99146b82d1aff165b7"
+    },
+    "ordinary-5x5x5/CORE-THREAT.md": {
+      "bytes": 5332,
+      "sha256": "32cadc2afa4a15adc89fd4e1468af4df87c5b98f55eaca1448210e29c881f561"
+    },
+    "ordinary-5x5x5/POTENTIAL.md": {
+      "bytes": 2883,
+      "sha256": "80d8bfa3e1e8b48f402bba8d1886d13940c3474a46fcb39479083cdc1a5f17b6"
+    }
+  },
+  "pairing_basis": {
+    "ordinary-5x5x5/FiveCube/Pairing.lean": {
+      "bytes": 12627,
+      "sha256": "f7b3e068230413073b3979f26f0cba36bef7b5bb9fc0eff534d427d97238f19b"
+    }
+  },
+  "pilot_proposal_sha256": "174023d6e222f83fd30772b774ab46a74fba39d1c2c96754c5857d118531ff6d",
+  "visit_limit": 5000,
+  "seconds_per_attempt": 30,
+  "modes": [
+    "off",
+    "observe",
+    "prune"
+  ],
+  "no_root_loss_or_whole_opening_claim": true,
+  "fresh_same_job_original_preflight_required": true,
+  "fresh_post_run_replay_required": true
+}

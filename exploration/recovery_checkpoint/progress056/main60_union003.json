@@ -1,0 +1,131 @@
+{
+  "format": "MAIN60-ORIGINAL-JOURNAL-UNION-V1",
+  "source_run": 48959622395,
+  "source_head": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "candidate_only": true,
+  "complete_source": false,
+  "positive": {
+    "records": 27639,
+    "bytes": 8847155,
+    "sha256": "6b852f6f3fd326767d4e4a2f2532f304053ca0c8821fb38a9939c16ac8d284f5"
+  },
+  "attempts": {
+    "records": 23890,
+    "bytes": 10030997,
+    "sha256": "85c0f1c5352359b80df436159600304c4ae50d3eaa63ddd6c3a427da5d539809"
+  },
+  "unchanged_baseline_originals": 15137,
+  "unchanged_baseline_attempts": 8854,
+  "first_axis_new_originals": 8409,
+  "second_axis_new_originals": 4094,
+  "second_axis_distinct_additional_originals": 4093,
+  "allocation_duplicates": [
+    {
+      "row": [
+        [
+          4,
+          21,
+          31,
+          33,
+          60,
+          62,
+          91
+        ],
+        0,
+        [
+          1488288,
+          18535476,
+          11340632,
+          29373941,
+          23451591
+        ]
+      ],
+      "first_record": {
+        "candidate_gain": 54,
+        "candidate_only": true,
+        "frame_sha256": "960fe8dbe1d9d637abd6f27e9c6e95fef6d6dd7af25a18130d3e410852c05e31",
+        "origin": {
+          "index": 3322277,
+          "kind": "native"
+        },
+        "public_checked": true,
+        "row": [
+          [
+            4,
+            21,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            1488288,
+            18535476,
+            11340632,
+            29373941,
+            23451591
+          ]
+        ],
+        "witness": 24068,
+        "witness_x": [
+          0,
+          1,
+          6,
+          11,
+          16,
+          34,
+          120
+        ]
+      },
+      "second_record": {
+        "candidate_gain": 79,
+        "candidate_only": true,
+        "frame_sha256": "960fe8dbe1d9d637abd6f27e9c6e95fef6d6dd7af25a18130d3e410852c05e31",
+        "origin": {
+          "index": 3322277,
+          "kind": "native"
+        },
+        "public_checked": true,
+        "row": [
+          [
+            4,
+            21,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          0,
+          [
+            1488288,
+            18535476,
+            11340632,
+            29373941,
+            23451591
+          ]
+        ],
+        "witness": 163502,
+        "witness_x": [
+          0,
+          1,
+          6,
+          11,
+          16,
+          51,
+          120
+        ]
+      }
+    }
+  ],
+  "duplicate_policy": "Preserve the first verbatim original record for each identical allocation row; both source journals remain separately archived.",
+  "union_coverage_unknown": true,
+  "source_profile_coverage": [
+    6955371,
+    6874568
+  ],
+  "remaining_counts_not_added": true,
+  "no_new_actual_certificate_replay_by_merge": true
+}

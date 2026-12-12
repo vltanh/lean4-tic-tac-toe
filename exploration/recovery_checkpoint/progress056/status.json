@@ -1,0 +1,63 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT-V1",
+  "checkpoint": 56,
+  "parent": "1fcb770d301ae0a8a7667ad804fe62702a5a2192",
+  "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_pr": 3,
+  "public_ci": {
+    "passed": 120,
+    "total": 121,
+    "failed": 0,
+    "complete": false
+  },
+  "ordinary_empty_board_solved": false,
+  "complete_first_move_class": false,
+  "new_concrete_lean_instances": false,
+  "closed_finite_subset": {
+    "run": 48965029551,
+    "job": 150602738229,
+    "parents": 64,
+    "root_child_bindings": 7104,
+    "distinct_actual_terminal_certificates": 6828,
+    "max_reply_remaining": 1,
+    "fresh_terminal_checks": 7104,
+    "unknown": 0,
+    "proof_inputs": 92,
+    "whole_main24_complete": false,
+    "receipt": "7785b3ffe301d3cae850724ab1c9b962e90a5639"
+  },
+  "main60": {
+    "source_run": 48959622395,
+    "individual_candidate_coverage": [
+      6955371,
+      6874568
+    ],
+    "distinct_original_union": 27639,
+    "attempt_records": 23890,
+    "union_coverage_unknown": true,
+    "one_exact_allocation_duplicate_removed": true,
+    "next_continuation_preparation": true
+  },
+  "quiet33_midpoint": {
+    "source_run": 48964126042,
+    "individual_candidate_coverage": [
+      242572,
+      240826
+    ],
+    "required": 246905,
+    "best_remaining": {
+      "quiet": 4289,
+      "four": 44
+    },
+    "union_original_rows": 9600,
+    "union_attempts": 11137,
+    "union_coverage_unknown": true,
+    "finite56_materializer_under_preparation": true
+  },
+  "launches": {
+    "main24": "Two fresh-union zero-query rebuilds followed by six bounded quiet rounds",
+    "quiet33_main": "Two profiles from18780 original rows, unchanged native admission",
+    "central_pairing": "Five cases x three matched-budget modes, no root loss inference"
+  },
+  "research_only": true
+}

@@ -1,0 +1,401 @@
+{
+  "source_run": 48964126042,
+  "source_head": "957e03f2943e6d43c7d52168e3468b24536360ae",
+  "job": "midpoint_1",
+  "candidate_only": true,
+  "complete_source": false,
+  "reports": [
+    {
+      "round": "round_1",
+      "report": {
+        "before": 234756,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 236059,
+        "current_rss_kib": 90132,
+        "cyclic_objects_collected": 500,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 78,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216301
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass001",
+        "phase": "snapshot",
+        "positive_queries": 78,
+        "queries": 173,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 10802,
+          "2": 44
+        },
+        "retained_originals": 7059,
+        "seconds": 172.04630107,
+        "statistics": {
+          "Hall_rows": 7195,
+          "committed_originals": 7059,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7059,
+          "fresh_public_witnesses": 78,
+          "probes": 7195
+        }
+      }
+    },
+    {
+      "round": "round_2",
+      "report": {
+        "before": 236059,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 237081,
+        "current_rss_kib": 90440,
+        "cyclic_objects_collected": 104,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 72,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216302
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass002",
+        "phase": "snapshot",
+        "positive_queries": 72,
+        "queries": 175,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 9780,
+          "2": 44
+        },
+        "retained_originals": 7131,
+        "seconds": 172.22854323299998,
+        "statistics": {
+          "Hall_rows": 7267,
+          "committed_originals": 7131,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7131,
+          "fresh_public_witnesses": 72,
+          "probes": 7267
+        }
+      }
+    },
+    {
+      "round": "round_3",
+      "report": {
+        "before": 237081,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 237957,
+        "current_rss_kib": 98532,
+        "cyclic_objects_collected": 284,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 76,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216303
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass003",
+        "phase": "snapshot",
+        "positive_queries": 76,
+        "queries": 170,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 8904,
+          "2": 44
+        },
+        "retained_originals": 7207,
+        "seconds": 172.680134693,
+        "statistics": {
+          "Hall_rows": 7343,
+          "committed_originals": 7207,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7207,
+          "fresh_public_witnesses": 76,
+          "probes": 7343
+        }
+      }
+    },
+    {
+      "round": "round_4",
+      "report": {
+        "before": 237957,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 238815,
+        "current_rss_kib": 98652,
+        "cyclic_objects_collected": 54,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 78,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216304
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass004",
+        "phase": "snapshot",
+        "positive_queries": 78,
+        "queries": 177,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 8046,
+          "2": 44
+        },
+        "retained_originals": 7285,
+        "seconds": 172.64487619500005,
+        "statistics": {
+          "Hall_rows": 7421,
+          "committed_originals": 7285,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7285,
+          "fresh_public_witnesses": 78,
+          "probes": 7421
+        }
+      }
+    },
+    {
+      "round": "round_5",
+      "report": {
+        "before": 238815,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 239420,
+        "current_rss_kib": 91668,
+        "cyclic_objects_collected": 192,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 86,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216305
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass005",
+        "phase": "snapshot",
+        "positive_queries": 86,
+        "queries": 174,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 7441,
+          "2": 44
+        },
+        "retained_originals": 7371,
+        "seconds": 172.29570559799993,
+        "statistics": {
+          "Hall_rows": 7507,
+          "committed_originals": 7371,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7371,
+          "fresh_public_witnesses": 86,
+          "probes": 7507
+        }
+      }
+    },
+    {
+      "round": "round_6",
+      "report": {
+        "before": 239420,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 239893,
+        "current_rss_kib": 91668,
+        "cyclic_objects_collected": 176,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 78,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216306
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass006",
+        "phase": "snapshot",
+        "positive_queries": 78,
+        "queries": 167,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 6968,
+          "2": 44
+        },
+        "retained_originals": 7449,
+        "seconds": 172.010351366,
+        "statistics": {
+          "Hall_rows": 7585,
+          "committed_originals": 7449,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7449,
+          "fresh_public_witnesses": 78,
+          "probes": 7585
+        }
+      }
+    },
+    {
+      "round": "round_7",
+      "report": {
+        "before": 239893,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 240421,
+        "current_rss_kib": 99400,
+        "cyclic_objects_collected": 54,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 90,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216307
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass007",
+        "phase": "snapshot",
+        "positive_queries": 90,
+        "queries": 177,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 6440,
+          "2": 44
+        },
+        "retained_originals": 7539,
+        "seconds": 172.35135253499993,
+        "statistics": {
+          "Hall_rows": 7675,
+          "committed_originals": 7539,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7539,
+          "fresh_public_witnesses": 90,
+          "probes": 7675
+        }
+      }
+    },
+    {
+      "round": "round_8",
+      "report": {
+        "before": 240421,
+        "budget_stopped": true,
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 240826,
+        "current_rss_kib": 100724,
+        "cyclic_objects_collected": 93,
+        "import_cursor": 9556,
+        "import_rows": 9556,
+        "imports_done": true,
+        "new_originals": 70,
+        "parameters": {
+          "axes": [
+            2,
+            0,
+            1
+          ],
+          "growth": 16,
+          "local_calls": 500000,
+          "options": 512,
+          "per_query": 1,
+          "reconstruction_budget_seconds": 600,
+          "search_budget_seconds": 170,
+          "seed": 216308
+        },
+        "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_candidate001/discovery/midpoint/snapshots/pass008",
+        "phase": "snapshot",
+        "positive_queries": 70,
+        "queries": 172,
+        "rejected_actual_candidates": 0,
+        "remaining_by_flag": {
+          "0": 6035,
+          "2": 44
+        },
+        "retained_originals": 7609,
+        "seconds": 172.17461931999992,
+        "statistics": {
+          "Hall_rows": 7745,
+          "committed_originals": 7609,
+          "fallback_matchings": 0,
+          "fresh_native_witnesses": 7609,
+          "fresh_public_witnesses": 70,
+          "probes": 7745
+        }
+      }
+    }
+  ]
+}

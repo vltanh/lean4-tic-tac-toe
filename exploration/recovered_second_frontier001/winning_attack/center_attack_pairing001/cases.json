@@ -1,0 +1,43 @@
+{
+  "format": "CENTER-X-PAIRING-AB-CASES-V1",
+  "source_run": 48960708493,
+  "source_head": "2265dab5442773b295dc15af3986d6ac6ee8c7fd",
+  "selection": "First X2 task at horizon27 in each original first-O job; all modes start with empty search caches.",
+  "cases": [
+    {
+      "o": 0,
+      "absolute_x_horizon": 27,
+      "beam": 24,
+      "seed": 64058,
+      "x2": 39
+    },
+    {
+      "o": 1,
+      "absolute_x_horizon": 27,
+      "beam": 24,
+      "seed": 64062,
+      "x2": 43
+    },
+    {
+      "o": 2,
+      "absolute_x_horizon": 27,
+      "beam": 24,
+      "seed": 64139,
+      "x2": 120
+    },
+    {
+      "o": 7,
+      "absolute_x_horizon": 27,
+      "beam": 24,
+      "seed": 64019,
+      "x2": 0
+    },
+    {
+      "o": 12,
+      "absolute_x_horizon": 27,
+      "beam": 24,
+      "seed": 64119,
+      "x2": 100
+    }
+  ]
+}
