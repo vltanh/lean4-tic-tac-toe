@@ -1,0 +1,96 @@
+{
+  "format": "MAIN60-FOUR45-ROOT-RECOVERY-V1",
+  "source_head": "31425ab12a7e7406567e1dd41b190adda24f8d02",
+  "run": 48992652040,
+  "job": 150690523977,
+  "conclusion": "success",
+  "header": {
+    "chunks": 10,
+    "complete_exact_subset": true,
+    "format": "MAIN60-FOUR45-EXPORT-HEADER-V1",
+    "gzip_bytes": 116180,
+    "gzip_sha256": "2525d70678fc66e97ce8d4df7f74f31075affb940913c3aa8902f2c76d5f5279",
+    "raw_bytes": 845615,
+    "raw_sha256": "95d34ef3bc07a0c34a2ac3f67fa54767fbc69b6a0e765ab0cf2c4f687cbdecb4",
+    "whole_main60_complete": false
+  },
+  "checks": {
+    "roots": 45,
+    "unchanged_donor_policies": 45,
+    "cold_terminals": 4995,
+    "cold_signature": "19ba44d8afc6833c5cf13ed84f083a5809acf17742e6a9716b5d730f60f0c5a8",
+    "cold_proof_inputs": 21,
+    "forced_initial_replies": 45,
+    "forced_child_replies": 0,
+    "newly_closed_four_gaps": 31,
+    "already_direct_roots": 14,
+    "remaining_four_gaps": 3300,
+    "fresh_candidate_coverage": 7062174,
+    "retained_originals": 29539,
+    "complete_draw_continuations": 2,
+    "identical_export_envelopes": 2,
+    "whole_source_complete": false
+  },
+  "all_member_raw_and_gzip_hashes_checked": true,
+  "all_45_donor_policies_unchanged": true,
+  "independent_actual_reply_and_terminal_digest_checks": true,
+  "exact_input_closure_checked": true,
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/all_zero_fours.json",
+      "blob": "babc8279f2acc6e3084ce1e70276119e11e8f5b5",
+      "bytes": 292294,
+      "sha256": "df8f27a1e326398cfe81a5e3f36011765a8e7af0978de59eed7a7fc2bedb2900"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/geometry.json",
+      "blob": "30d9321f91b553f133a626c46d668101f50ad1e3",
+      "bytes": 5004,
+      "sha256": "54dbf2627ad5296ec7722b670faee06381ce5a132db17685a51c77f705be242f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/intersection.json",
+      "blob": "66cd3779e17300f208f0b5973b4f72335149ab33",
+      "bytes": 5141,
+      "sha256": "dace3e4cd590632529017a6e8868f3441297105f8212ced17a0c2f2199b3eb26"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/projection.json",
+      "blob": "2ab139351780679bac742c0d1ec72d38fc3e2824",
+      "bytes": 8713,
+      "sha256": "c03c113809fbac2505974e78f861dab80764691801b129bec4027bbe2e05bfc0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/reconstruction.json",
+      "blob": "ab5b72f8fb68ccd3aa2dee329e922fda03ecf868",
+      "bytes": 11242,
+      "sha256": "876e309a24c0811cc220a545136ababcd4228396ffc31e4cad631e6581b31b3e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/source.json",
+      "blob": "afa290ecfd4664628b6ffd5cd218fe1876a5b5e6",
+      "bytes": 303862,
+      "sha256": "0ceed5d90217222f03a9d839cfec20ab12bd6cd5782cc552f68cc426860ed2a0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/verification_performance.json",
+      "blob": "d884244730efb846c44a94bf48309301147a3197",
+      "bytes": 96,
+      "sha256": "01de44ac4113c1c3d02d885b9fd9e0ff24617b4105d6eaaf7e982d5a475a0fe0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fours_reuse001/runs/actions-48992652040-1/verified.json",
+      "blob": "0a4a626a69f653a0280932ae36aa184cfb9a432d",
+      "bytes": 6082,
+      "sha256": "d479ee0451ddaeab4a2940abe2acf0a2342f772227e2163cc1fe51f1bb608ba0"
+    }
+  ],
+  "archive": {
+    "path": "exploration/recovery_checkpoint/progress076/main60_four45_reuse001.json.gz",
+    "blob": "9e8a29aeb74ef05ab008cb75b3b739fefe2eb83b",
+    "bytes": 116180,
+    "sha256": "2525d70678fc66e97ce8d4df7f74f31075affb940913c3aa8902f2c76d5f5279"
+  },
+  "limitation": "Certificate validity comes from the successful independent cold checker in Actions; original-only selector reconstruction is diagnostic and not a whole-source proof.",
+  "whole_source_complete": false
+}
