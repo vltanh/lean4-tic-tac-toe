@@ -1,0 +1,77 @@
+{
+  "format": "MAIN60-FORCING-PILOT-MATH-ADMISSION-READONLY-V1",
+  "status": "PASS",
+  "scope": "Independent geometry, forced H8/H9 finite obligation and fresh actual admission review. No authority, final pool, launcher or cold-source replay claim.",
+  "reviewed_files": {
+    "geometry.py": {
+      "git_blob": "187d8981b3833cb31caf199bae2e74915332d443",
+      "bytes": 4450,
+      "sha256": "2009fac4776b0e0a638cdf920d9d39585502dd2ef82fc006d78cd1a50ebec468"
+    },
+    "materialize.py": {
+      "git_blob": "d4226c6f6c083b41377e2527fd3315505f169beb",
+      "bytes": 20763,
+      "sha256": "9596aca874011d1abd8543e22d9d34f6edf2cdc5554de3b8b96026a2d9acbcaf"
+    },
+    "boundary.py": {
+      "git_blob": "42270af64082140184f05bc9295e2c7ea4f19e41",
+      "bytes": 19525,
+      "sha256": "a35ac2997adadf67c720e36d16688b8b8377c723790b8a3ffd87bbf0c5e1f309"
+    }
+  },
+  "shared_helper": {
+    "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+    "bytes": 4229,
+    "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+  },
+  "donor_actual_child": {
+    "git_blob": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+    "function": "actual_child",
+    "byte_identical": true
+  },
+  "independent_geometry": {
+    "generator": {
+      "git_blob": "187d8981b3833cb31caf199bae2e74915332d443",
+      "bytes": 4450,
+      "sha256": "2009fac4776b0e0a638cdf920d9d39585502dd2ef82fc006d78cd1a50ebec468"
+    },
+    "result": {
+      "git_blob": "ccde49b30f8c5c5aa570f00b279456f9dd45e6e6",
+      "bytes": 408,
+      "sha256": "fe29dd9e593071e57888274c59372c71b3980287322ba51756d8c5133c277f8f"
+    },
+    "counts": {
+      "independent_lines": 109,
+      "H8_bindings": 579753,
+      "quiet_H8_bindings": 579537,
+      "forced_H8_bindings": 216,
+      "parent_fours": 5223,
+      "excluded_wins": 11,
+      "fixed30_fours": 52,
+      "distinct_tactical_H8": 108,
+      "tactical_bindings": 216,
+      "tactical_parents": 108,
+      "post_O8_states": 54,
+      "distinct_H9": 5886,
+      "H9_bindings": 23544,
+      "all_H9_quiet": true,
+      "source_or_certificate_replay": false
+    }
+  },
+  "findings": [
+    "Independent endpoint enumeration matched 109 lines, 5,223 exact unique-hole H7 parents and 11 excluded X wins. Exhaustive 579,753 H8 bindings have 579,537 quiet and 216 single-four cases, with no X wins, double fours or quiet forks.",
+    "The 216 forcing bindings group to 108 actual H8 boards and 54 exact post-O8 states. All 5,886 distinct H9 children (23,544 parent-history bindings) are quiet and no two different poststates generate the same actual H9 key.",
+    "Selection is an exact subset of freshly reconstructed zero flags, excludes all 45 completed parents, prioritizes all at-most-108 tactical parents and caps the subset at 128. The new candidate records all 111 H8 obligations, including partially filled 109-child H9 books.",
+    "The shared helper freshly checks each used H7/H8 shadow and every intermediate pure response, rejects virtual replies colliding with actual X, and requires exact final O sets. Materialize freshly checks the final actual flat certificate again before admission.",
+    "Admission appends a canonical lease-bound hash-chain record and fsyncs it inside the signal-protected region before installing all physical bindings. Resume reconstructs from empty and freshly checks every journal endpoint and exact board/binding set.",
+    "Shared post-O8 dictionaries are installed across their exact origins. Direct H8 replacement is refused once any H9 child is known, so a resumed or new flat shortcut cannot erase a partial descendant.",
+    "Root readiness recursively exhausts all legal X arrivals and legal forced O replies; only complete descendants count. No virtual O-win shortcut occurs. Missing children remain explicit UNKNOWN; the independent cold gate and full main source gate are still required.",
+    "All used candidate selectors remain proposals, runtime state is restored, loaded code and input pins are rechecked, stopped output retains partial trees and torn journal tails. No Finder is instantiated."
+  ],
+  "limitations": {
+    "python_or_native_execution": false,
+    "certificate_replay": false,
+    "final_pool_or_launcher_audit": false,
+    "source_completion": false
+  }
+}

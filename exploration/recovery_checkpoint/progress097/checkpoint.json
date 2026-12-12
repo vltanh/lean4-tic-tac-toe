@@ -1,0 +1,50 @@
+{
+  "format": "FIVE-CUBE-PROGRESS097-V1",
+  "basis": "37f5201f66404bd2b53d49f5c6fd50a45bec10e1",
+  "public_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b",
+  "public_CI": "All 127 jobs / 13 workflows passed at this exact public head; unchanged record096.",
+  "main24_family": {
+    "complete": 2834,
+    "partial": 33,
+    "missing_H8": 51
+  },
+  "main60_XY": {
+    "source_run_failed": true,
+    "all18_members_losslessly_recovered": true,
+    "all17_relay_jobs_success": true,
+    "root_transport_check": "main60_xy_root_archive_check.json",
+    "semantic_consumer_pass": true,
+    "new_original_records": 8689,
+    "start_records": 10637,
+    "resolved_donors": 10636,
+    "unresolved_donors": 3669,
+    "initial_zeros": 48982,
+    "exact_XY_intersection": 7087,
+    "candidate_gain_sum_only": 39897,
+    "implied_covered_if_fresh_replay_passes": 7151149,
+    "implied_zeros_if_fresh_replay_passes": 9085,
+    "measured_gain": null,
+    "failure_cause": "600-second setup/replay timer during full cyclic GC in final replay.",
+    "new_fresh_final_reconstruction": false
+  },
+  "main60_forcing_draft": {
+    "files_in_updated_delivery": 21,
+    "existing_plan_reused_unchanged": true,
+    "authority_bound": false,
+    "executable_workflow_installed": false,
+    "corrected_core_audit": "4a1837a8f30bc3cc375bcbe77f9449e55a244e77",
+    "old_audit_preserved_as_superseded": true
+  },
+  "GC_retry_proposal": {
+    "exact_one_replacement_verified": true,
+    "full_collection_every": 64,
+    "live_RSS_checked_every_accepted_row": true,
+    "unchanged_RSS_KiB": 245760,
+    "unchanged_setup_seconds": 600,
+    "unchanged_child_seconds": 900,
+    "wrapper_and_authority_pending": true
+  },
+  "whole_game_solved": false,
+  "complete_first_move_classes": 0,
+  "new_lean_instance": false
+}

@@ -1,0 +1,17 @@
+{
+  "independent_lines": 109,
+  "H8_bindings": 579753,
+  "quiet_H8_bindings": 579537,
+  "forced_H8_bindings": 216,
+  "parent_fours": 5223,
+  "excluded_wins": 11,
+  "fixed30_fours": 52,
+  "distinct_tactical_H8": 108,
+  "tactical_bindings": 216,
+  "tactical_parents": 108,
+  "post_O8_states": 54,
+  "distinct_H9": 5886,
+  "H9_bindings": 23544,
+  "all_H9_quiet": true,
+  "source_or_certificate_replay": false
+}

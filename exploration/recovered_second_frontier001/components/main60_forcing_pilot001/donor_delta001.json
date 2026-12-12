@@ -1,0 +1,109 @@
+{
+  "format": "MAIN60-FORCING-PILOT-DONOR-BOUNDARY-DELTA-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "scope": "Read-only byte comparison and explicit new-frame structural adaptation; no native/source execution.",
+  "donors": {
+    "materialize": "78b37552535f262dc38007dbc01dd81483fa11dd",
+    "boundary": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+    "geometry": "f2d4016e9ca153cf979e576e48ff4fa31e2d6406",
+    "cold": "285e530c457a24c03c028607e382230be8ca7fbd",
+    "main60_geometry": "1870acd3376979e870cd9a8a13608cc9d084c2a9"
+  },
+  "targets": {
+    "geometry.py": {
+      "git_blob": "a3d6121cede1596c92b4a2c2240f38fad269a10a",
+      "bytes": 10843,
+      "sha256": "3ec539f89ec2511eddcdf756e161787d5ca0bdcd8d2d4e5f66a880ec2edb8140"
+    },
+    "shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    },
+    "boundary.py": {
+      "git_blob": "42270af64082140184f05bc9295e2c7ea4f19e41",
+      "bytes": 19525,
+      "sha256": "a35ac2997adadf67c720e36d16688b8b8377c723790b8a3ffd87bbf0c5e1f309"
+    },
+    "prepare.py": {
+      "git_blob": "f8d6837242f19f7b0cb1c1554973cba9d318564e",
+      "bytes": 10545,
+      "sha256": "44843553d4c89c30cbeb3491479160ac478f79f1014e544f6e5dadeb3e0c11fe"
+    },
+    "preflight.py": {
+      "git_blob": "6b197bd78288888cd4b72e55edb88a8f3a01aeff",
+      "bytes": 8882,
+      "sha256": "338280121edf7ed31d9a45e90c144d16c6279d5371f2d117ed419979478dbd43"
+    },
+    "materialize.py": {
+      "git_blob": "d4226c6f6c083b41377e2527fd3315505f169beb",
+      "bytes": 20763,
+      "sha256": "9596aca874011d1abd8543e22d9d34f6edf2cdc5554de3b8b96026a2d9acbcaf"
+    },
+    "cold.py": {
+      "git_blob": "f5f8851f892025aa40e5bb8136b1c54033bc8440",
+      "bytes": 14077,
+      "sha256": "969041357f049dbba328065f9da0ece41e5ac31f9cc9900c17fe15bb9edbf204"
+    },
+    "driver.py": {
+      "bytes": 11829,
+      "sha256": "a6dbf82855ac6fd818bba6a1bfe5f6f54a60a5890f3091cdbb55b86f67bcce3d",
+      "git_blob": "49690ffb71641d8839cea5dca9702a673369daca"
+    }
+  },
+  "unchanged_actual_child": {
+    "donor": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+    "current": {
+      "git_blob": "42270af64082140184f05bc9295e2c7ea4f19e41",
+      "bytes": 19525,
+      "sha256": "a35ac2997adadf67c720e36d16688b8b8377c723790b8a3ffd87bbf0c5e1f309"
+    },
+    "byte_identical": true,
+    "function": {
+      "bytes": 1254,
+      "sha256": "1ddf7016027bf2c249670fd3e83351ea836c1f7ff02e3ab2f2a2de130bdc79d3"
+    }
+  },
+  "cold_replay": {
+    "donor_function": {
+      "bytes": 1163,
+      "sha256": "32113143133c8bc5d0299dc0ba92ae769c14d4efbc979f8bed41543bc60a7a01"
+    },
+    "new_function": {
+      "bytes": 1249,
+      "sha256": "ed9f6ddf7d771c9080c036f54d842423e2636f8f76e3bdd2bb03f2e6976a12f8"
+    },
+    "only_inserted_line": "if stats[\"actual_terminal_occurrences\"]%64==0:runtime.collect_and_check()",
+    "meaning": "Retains all actual-terminal validation and recursive exhaustion; additionally checks the same live240MiB cap every64 terminals."
+  },
+  "cold_fullplay": {
+    "byte_identical": true,
+    "function": {
+      "bytes": 1203,
+      "sha256": "3c8326ad31d6d63817654c476ec56cdf8c42fb250700e9ba2c1d3509e610a79c"
+    }
+  },
+  "native_runtime": {
+    "private_byte_copies": [
+      "domains.py",
+      "common.py",
+      "marking_v2.py",
+      "coverage.cpp",
+      "snapshot_stream001.py"
+    ],
+    "native_or_actual_certificate_code_changed": false,
+    "Finder_copied_or_imported": false
+  },
+  "structural_changes": [
+    "Frame BASE{0,1,120}/beforeO6{4,31,33,60,62,91}; exact5223 single fours. No main24 carrier predicates or exclusions remain.",
+    "At most128 fresh flag2 zeros, excluding exact45 completed parents. Every available tactical parent first; remaining choices evenly spaced deterministically.",
+    "Every111 actual H8 binding retained; exact physical-board dedup preserves all predecessors.",
+    "108 global forced H8 boards produce54 exact shared post-O8 states; every109 H9 child is represented. All5886 global H9 boards are quiet.",
+    "New and resumed proposals require fresh actual flat validation. Pure helper returns proposals only; journal fsync precedes installation.",
+    "Finite descendants are never erased by a later flat replacement. Recursive readiness, not top-level unknown emptiness, selects the cold subset.",
+    "Completed45 bytes and receipt stay unchanged; their H8 leaves can be proposed as fresh-checked donor states only.",
+    "Pool authority requires an immutable successful fresh reconstruction and exact selector/flags/retained-row equality; failed XY output is not accepted."
+  ],
+  "current_pending": "Final XY pool and outer launch binding remain unbound after failed job49012155102."
+}

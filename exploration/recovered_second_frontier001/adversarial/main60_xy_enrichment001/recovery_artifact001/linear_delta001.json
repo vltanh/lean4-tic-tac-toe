@@ -1,0 +1,30 @@
+{
+  "format": "EXACT-ONE-REPLACEMENT-V1",
+  "old": {
+    "blob": "f2ea53d20f243666c2d657722e41dca5ad615349",
+    "bytes": 44411,
+    "sha256": "cd5f0c19812f617ab815e155213118fc4dc2ebc4afa12509c27038be9fa48278"
+  },
+  "new": {
+    "blob": "7b38fb4afc004de94ea379a86785c5e0bf2ec361",
+    "bytes": 44610,
+    "sha256": "d583d324e3d3d89c5fe55b0ad51f4e1506219872709c0d689dcdf53003dd0d31"
+  },
+  "replacements": [
+    {
+      "from": " must(/^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(s),\"base64 shape\");",
+      "to": " const shapePad=s.endsWith(\"==\")?2:s.endsWith(\"=\")?1:0;let shapeOK=true;\n for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);if(i<s.length-shapePad){if(!((c>=65&&c<=90)||(c>=97&&c<=122)||(c>=48&&c<=57)||c===43||c===47))shapeOK=false;}else if(c!==61)shapeOK=false;}\n must(shapeOK,\"base64 shape\");"
+    }
+  ],
+  "regression": {
+    "format": "MAIN60-XY-CONSUMER-LINEAR-BASE64-REGRESSION-V1",
+    "finite_strings_compared": 22625,
+    "old_new_acceptance_equal": true,
+    "large_actual_gzip": {
+      "bytes": 4689483,
+      "sha256": "a33a884e59f59a6988b3585c25c9009282c887251818404b3e5779daa48b822d"
+    },
+    "reason": "The unchanged recursive base64-shape regex exceeded the V8 call stack on the actual 6,252,644-character artifact envelope. The linear scan preserves alphabet, trailing-padding, multiple-of-four and canonical re-encoding checks.",
+    "source_or_native_execution": false
+  }
+}
