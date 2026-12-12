@@ -1,0 +1,69 @@
+{
+  "format": "MAIN60-XY-RECOVERY-MATH-DIGEST-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "consumer": {
+    "git_blob": "f2ea53d20f243666c2d657722e41dca5ad615349",
+    "bytes": 44411,
+    "sha256": "cd5f0c19812f617ab815e155213118fc4dc2ebc4afa12509c27038be9fa48278"
+  },
+  "initial_read": {
+    "git_blob": "f7f93919ac3d21350c449587e9cc974a8994dc56",
+    "bytes": 44088,
+    "sha256": "81e6936c1075fa03d3f1dd4e920320b6864086caec12bbd34e4d846858be5db6"
+  },
+  "prefix_pin_revision": {
+    "git_blob": "eba83018e79152a70cba4c8a1559d7ad25983154",
+    "bytes": 44241,
+    "sha256": "08bc5fabf9319d13ded82ca4327786350bcc6ee0e99db1883708ba5e0f207549"
+  },
+  "retention_delta": {
+    "git_blob": "69c93cca6e6bbf5bd2df7d63f2380b1f426dff3f",
+    "bytes": 2776,
+    "sha256": "230055ddb929a08212734a352163d3ffad9cdee4126b1d1d9e256bc2fdddb908"
+  },
+  "independent_test_code": {
+    "git_blob": "e6d67f6df7ee6e80ac355cf1686d4a924aac14ee",
+    "bytes": 2805,
+    "sha256": "5a6db2fbc091b865f2c538a0d4b1c4c368106ff733e868bfbaa86dbf746ad4ca"
+  },
+  "independent_test_result": {
+    "independent_endpoint_lines": 109,
+    "line_motion_checks": 109,
+    "colex_involution_samples": 4096,
+    "coordinate_mask_slots": 375,
+    "protected_progress_positive": true,
+    "retention_negative_mutations": [
+      "delete preparation.json",
+      "delete seed.json",
+      "delete geometry.json",
+      "delete census.json",
+      "delete work/inputs.json",
+      "delete work/positive.jsonl",
+      "delete work/events.jsonl",
+      "journal prefix",
+      "immutable pin"
+    ],
+    "actual_output_or_certificate_replay": false
+  },
+  "scope": "Read-only structural, arithmetic, exact-motion, journal and repeated-envelope boundary. Actual XY output is not replayed in this audit.",
+  "checks": [
+    "Read all44,088 original consumer bytes, then mechanically reproduced the sole153-byte phase-journal prefix-pin strengthening and all three final retention substitutions. Final44,411-byte consumer and every revision were authenticated by immutable Git SHA, SHA256 and byte count.",
+    "Exact source run49012155102/job150753762903/head516834451056c011452d2bcf6402ddc59f122d4f and final authoritybc56b738 are required. Current92 and prepared105 closures derive from91 authority files, its own hash, preparation and12 exact private-copy/provenance pins. Prior00875/88 closure is independently reconstructed from authenticated raw metadata.",
+    "Geometry checks bind exact frame, colex indices and XY action. Independent endpoint enumeration matched109 lines; all109 XY images,4096 colex involutions and375 coordinate-mask slots passed. The row transform swaps axes0/1 and transposes only axis2 masks, as required.",
+    "Every reported zero is independently decoded/classified and its mirrored index checked. Exact sorted U, U-intersection-XY(U), mirror-zero membership, ranked donor counts and possible gain are recomputed from the full census. Required versus excluded-win counts remain explicit.",
+    "Positive rows require exact actual X/O/reply geometry, forced-hole/fork blocking and disjoint reserved supports. Each inverse XY allocation must occur in the exact authenticated35137-row baseline. This is structural admission evidence, not a replacement for local-game replay.",
+    "Both journals enforce canonical complete lines, separate hash chains, lease identity and START/DONE/positive binding. Positive allocations/witnesses are unique, gains are bounded and proposal limits persist by phase. A committed positive without a final DONE remains recoverable; torn suffix bytes remain separately reported.",
+    "Final reports bind exact current journals and every earlier phase pin to an exact final-journal prefix. Original/retained/probe/gain counts agree with journal evidence; final required zeros are a sorted subset of U containing the fixed intersection. Donor exhaustion requires exact intersection equality.",
+    "Each complete repeated envelope independently verifies strict JSON, base64, deterministic gzip/raw/member hashes, run identity and candidate-only metadata. Later protected members must remain present and identical; both journals must retain earlier complete-line prefixes. The found partial-envelope disappearance gap is corrected.",
+    "Full selectors/retained tables remain artifact metadata; the summary explicitly states coverage_recomputed_by_consumer:false and certificate_replay_by_consumer:false. There is no source/opening completion inference from measured candidate coverage or a bounded miss."
+  ],
+  "limitations": {
+    "actual_output_decoded_here": false,
+    "baseline_journals_replayed_here": false,
+    "native_or_Python_execution": false,
+    "certificate_or_source_replay": false,
+    "proof_receipt_created": false
+  },
+  "remaining_findings": []
+}

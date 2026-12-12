@@ -1,0 +1,44 @@
+{
+  "format": "MAIN33-XY-READONLY-ASSESSMENT-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "geometry_only": true,
+  "no_proposed_launch": true,
+  "immutable_inputs": {
+    "kernel": {
+      "bytes": 150707,
+      "sha256": "a921731567e176e3c36f008488e124f98055c2b2b03036ec5e2ef81933c6fab4",
+      "git_blob": "467db0c1bc8d7a56f0b8ded2e3e937d574c0f6de"
+    },
+    "authority": {
+      "bytes": 11317,
+      "sha256": "594f04cd7b32730e3809633400a5a0ddfe642ac1759beef080072a0ebd066fbb",
+      "git_blob": "6351812f75ec64e53728dc88cdad783dd8c87baa"
+    },
+    "reconstruction": {
+      "bytes": 12145,
+      "sha256": "bbfbc43cda6cda801e3f489b65cf07588a1869540b63f3ffd080bf9523cad257",
+      "git_blob": "67ce13cc70d6d510da77a705a878b64d23d405d2"
+    },
+    "prepared": {
+      "bytes": 8459,
+      "sha256": "3f91aa23fb24e1c14171147b541774c3fef14e4b3b6ea5cdc51273de22533403",
+      "git_blob": "a1737090621beb59b63c1e2fd712b38933f8d43a"
+    }
+  },
+  "exact_pool_records": 26020,
+  "required_zero_count": 133027,
+  "measured_new_gain": null,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/main33_xy_assessment001/geometry_assessment.js": {
+      "blob": "5c0f908540626dee6d64b748c5014cb38190d065",
+      "bytes": 8320,
+      "sha256": "dcc1edc7acfab5029360d3e30a53e1dbf15c496fd29bd6a49127de0319203151"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main33_xy_assessment001/assessment.json": {
+      "blob": "54ed4af3cf2c1d58d3246af68bd8a2211fa4d5d7",
+      "bytes": 4129,
+      "sha256": "09db2e31038fd0d1465f8c3655b53094f20078fbf5f91c03bd5385e97518537a"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": "MAIN60-XY-RECOVERY-CODE-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "actual_output_recovered": false,
+  "full_run_conclusion": "failure",
+  "direct_log_download": "connector Transport closed; not retried",
+  "artifact": {
+    "id": 16634810103,
+    "bytes": 52742635,
+    "sha256": "03d488092acf507050e865f328b766187ee7023a553341a5200f324943afa9e8"
+  },
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/consumer.js": {
+      "blob": "f2ea53d20f243666c2d657722e41dca5ad615349",
+      "bytes": 44411,
+      "sha256": "cd5f0c19812f617ab815e155213118fc4dc2ebc4afa12509c27038be9fa48278"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/regression.js": {
+      "blob": "4ce62ac643e21d566357fd81827ff841327caab0",
+      "bytes": 9864,
+      "sha256": "17ae908f505b0ad13a27b4467ddbe84aa334782c320c4b488cd9d63f9147edef"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/regression.json": {
+      "blob": "bb12dfa2978d57d6c88882d0fb39d0f382407b46",
+      "bytes": 5936,
+      "sha256": "86843ab5c06013407ecf3ef32ec5114d2611bb0401d4cd19d1bba84eccae9362"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/partial_delta001.json": {
+      "blob": "69c93cca6e6bbf5bd2df7d63f2380b1f426dff3f",
+      "bytes": 2776,
+      "sha256": "230055ddb929a08212734a352163d3ffad9cdee4126b1d1d9e256bc2fdddb908"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/README.md": {
+      "blob": "657aeb4a8038c936d41a009782c2174e429fb8e7",
+      "bytes": 4169,
+      "sha256": "af4982a58752c39daa1f650cbfa272e58a33d01f8baedabf08ab0f7e490dfbbe"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/reviews/winning_attack_readonly001.json": {
+      "blob": "641918707c5ff77da40bb21def14f8aed608c984",
+      "bytes": 4808,
+      "sha256": "e0ae8893a68cd9a95ed4d08631b61d4e08c960f2ccf7eb7ea381555e42fb9107"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/reviews/winning_attack_test001.js": {
+      "blob": "e6d67f6df7ee6e80ac355cf1686d4a924aac14ee",
+      "bytes": 2805,
+      "sha256": "5a6db2fbc091b865f2c538a0d4b1c4c368106ff733e868bfbaa86dbf746ad4ca"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/recovery001/observed_job_failure.json": {
+      "blob": "b4fb6cb5975828357fcd12c5445ac0754411c6c7",
+      "bytes": 3223,
+      "sha256": "32b673af172e9948650c37025d23112e5420f09c165be7cd20fcf32007518d7b"
+    }
+  }
+}
