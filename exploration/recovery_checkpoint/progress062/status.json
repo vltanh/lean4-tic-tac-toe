@@ -1,0 +1,15 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT062-V1",
+  "parent": "f5356bc0f038f1e7abeae32debee1e5c04ec34fe",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_PR_successful_checks": 121,
+  "midpoint_forced003_run": 48975716824,
+  "midpoint_forced003_result": "pending",
+  "new_workflow": ".github/workflows/midpoint_full_source_geometry001.yml",
+  "geometry_only": true,
+  "complete_source": false,
+  "proof_boundary": "A passing geometry check does not discharge any actual certificate or opening obligation."
+}

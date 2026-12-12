@@ -1,0 +1,127 @@
+{
+  "format": "MIDPOINT-FULL-SOURCE-GEOMETRY-READONLY-AUDIT-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "complete_source": false,
+  "source_replay_performed": false,
+  "native_execution_performed": false,
+  "scope": "Exact frame/code delta and geometry-only launch. No normalized complete data exists or is adopted.",
+  "delivery": {
+    "blob": "0a54cf32c3a2442a540368f864e06019f1406751",
+    "bytes": 3122,
+    "sha256": "782e0dd8f4fe443569ecaed270a9d7757899ad2da3ee8685972f894e79eb287a"
+  },
+  "inputs": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/__init__.py",
+      "blob": "b56cc09deebf33fa1d9a99efcab3a7957aba8ff3",
+      "bytes": 64,
+      "sha256": "fa2cdbfc43f933c304e92ce5784677130e927fc42b9a52dcecfd28a0780f40a9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/domains.py",
+      "blob": "bf65fe346232ced6f393f66e90c7b466eda02a83",
+      "bytes": 4592,
+      "sha256": "4daa04d3575f001274c22ee0c5882a985702222831d0df2e60c8033f7122bd08"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source.py",
+      "blob": "6dc9e1e8419180094a3698b4f26117c0e06b0ab5",
+      "bytes": 11695,
+      "sha256": "7c91e1873125f500b3a0fdd91ed7b1143970997445b54437b13e94d55d77ed58"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/source_check.cpp",
+      "blob": "c7aef566a1888b19054de7b4b044eb40df357412",
+      "bytes": 6922,
+      "sha256": "5197d20eb039e87e44dcbfd8a4a20eef347d91d414470d9b73ec64d80abce703"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/verify.py",
+      "blob": "2d0ba3c79fcbbbdae1b7d47bc6ca92b76d8d5cfa",
+      "bytes": 12721,
+      "sha256": "b3d0bfb163d710229d9aa3c4c9f1ec12404be51dc481a2ac6e4a128bb82b9b1e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/source_proof/finalize.py",
+      "blob": "a5dfd582eabb3c520e07b66dfa8a9ee362958c7c",
+      "bytes": 3319,
+      "sha256": "aeae2014e9e90ead3694634b633eee78b1204e3dc8a0cb9a32e54bc2bb6701ad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/README.md",
+      "blob": "3248b83d9f31f91343e517896111b2391c985f77",
+      "bytes": 2232,
+      "sha256": "60807a030bd21862b181afa1a8c7b963433a11feeb582a0c33ac5659108eed5b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/line_delta.json",
+      "blob": "a187d646dca93999c95dffb8d4f4706387867899",
+      "bytes": 5000,
+      "sha256": "13a899b1faf722f375915585ad77fc8a7e06a0f1cd9e1acf6be953f58cf42237"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/proposal_manifest.json",
+      "blob": "a5873ef2cd9bb0e2c86df438b712afe0160d1e6c",
+      "bytes": 5030,
+      "sha256": "5e9a1684a5be1cd3b1b9a6b06eb4c6952fe01309c1deb3bb124cbe60aed4fbc7"
+    },
+    {
+      "path": ".github/workflows/midpoint_full_source_geometry001.yml",
+      "blob": "a3cfe40936d79cc3dec4fc4093f3f7b316c915d7",
+      "bytes": 5804,
+      "sha256": "9f2414490c252d108217002338f79b3ba0d8299d5e7a1d7b80467e4411807c50"
+    }
+  ],
+  "donor_comparison": {
+    "checkpoint": "69ba1c7a093b04d4330a4fb608c7c2378a45e6ea",
+    "prefix": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/intercepted4/source_proof",
+    "counts": {
+      "domains.py": 4,
+      "source.py": 5,
+      "source_check.cpp": 6,
+      "verify.py": 4,
+      "finalize.py": 1
+    },
+    "exact_twenty_lines": true,
+    "initializer": {
+      "before": "\"\"\"Independent recovered early33 main source proof.\"\"\"\n",
+      "after": "\"\"\"Completed-source interface for the exact midpoint family.\"\"\"\n"
+    },
+    "public_pins": 17
+  },
+  "independent_geometry": {
+    "line_count": 109,
+    "raw_H7": 246905,
+    "quiet": 246849,
+    "single_four": 56,
+    "X_wins": 0,
+    "quiet_forks": 0,
+    "double_fours": 0,
+    "classification_sha256": "d11fb5df9d6767a4e2fb3bf659075db8aa78fec15325b5b1853030953d561351",
+    "helper": {
+      "blob": "334fc15048c9197c996494e34487901067b73697",
+      "bytes": 1895,
+      "sha256": "1de43bbd093eb90a32aec39eb3f4bb4a630002d80b71aa0639d5b914f16c4b30"
+    }
+  },
+  "checks": [
+    "Fetched all ten delivery blobs and checked exact Git SHA/length/SHA256. Fetched all six donor files at immutable060 and reproduced exactly the declared20 changed lines, plus the initializer docstring-only change.",
+    "Changed constants agree across Python/native exact BASE={1,33,63,93}, O6={0,3,24,31,62,124};115 variables and degree3 colex produce246905 roots. Independent V8 endpoint enumeration confirms all109 lines and the exact full classification hash.",
+    "The17 declared public dependencies match the independently reviewed cold56 dependency map exactly. No historical completed source receipt or discovery code is imported as a proof premise.",
+    "Unchanged complete-source boundary requires all raw positions in a disjoint direct-token/finite-book partition, exact forced replies and no UNKNOWN leaves. Every retained original gets a fresh actual local-game check; native code performs a fresh matching for every actual direct position and independently compares geometry. Every finite actual leaf and all legal child interfaces are replayed.",
+    "Runtime pure/book policies bind exact occupied states, preserve opaque finite nodes with decreasing remaining depth, and continue pure response through any virtual O win to full-board DRAW. Default Family requires a current exact completed receipt; geometry reports cannot satisfy it.",
+    "Geometry-only path compiles/runs the independent C++ census and compares all flag bytes with Python under the unchanged runtime/restoration contract. It cannot write verified.json through the geometry-only CLI.",
+    "Workflow authenticates exact new code/README/delta/public pins before execution, requires no complete directory, runs only --geometry-only, then rehashes all23 proof inputs and checks exact counts/hash. Its exported receipt explicitly has complete_source=false and source_certificate_replay=false.",
+    "Pinned checkout/setup/artifact actions, contents:read, narrow proof-code triggers, bounded12-minute geometry step and20-minute job, and unconditional diagnostic artifact remain scoped to this isolated new package."
+  ],
+  "integration": {
+    "candidate_reconstruction_table_compatible_with_normalizer": true,
+    "note": "Extension003 saves the same frame/support shape plus LE32 coverage. Those selectors remain candidate inputs; later normalization must incorporate all direct repairs and exact finite complement, then run this full cold source gate."
+  },
+  "limitations": [
+    "No Python/native or source-certificate execution in this review.",
+    "All246905 actual source obligations remain subject to the future completed-data cold gate.",
+    "No opening or whole-midpoint completion claim follows from geometry-only success."
+  ]
+}
