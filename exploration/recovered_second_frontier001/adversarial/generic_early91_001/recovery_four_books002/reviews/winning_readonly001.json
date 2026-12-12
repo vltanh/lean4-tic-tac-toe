@@ -1,0 +1,77 @@
+{
+  "format": "SHARED91-SHADOW17-CONTINUATION-READONLY-AUDIT-V1",
+  "reviewer": "winning_attack",
+  "verdict": "PASS",
+  "scope": "Static restoration/profile/CLI/timeout/export delta review plus independent exact JSON/hash checks. No native/Python source replay or completed-source claim.",
+  "inputs": {
+    "restore": {
+      "git_blob": "8b0d25e8e4d3cf022e24c443686e171d05db59d7",
+      "bytes": 7532,
+      "sha256": "172336d758e75f279e01c806d53ae86f38d946936800facc85e50c5efe957696"
+    },
+    "profile": {
+      "git_blob": "f7c25c19096bc657d6e73ef9dadf278723983844",
+      "bytes": 4259,
+      "sha256": "b66527984c95d1e752fd6e88c5fc53f58d9e8fb2c10c1cfd4cf4a3ab5cd274bc"
+    },
+    "config": {
+      "git_blob": "2bfe76c26a1f198b9aea8644c3d1b72815f0b26a",
+      "bytes": 4899,
+      "sha256": "d8e932f3c20f4f3afcc72a748a8a8bed80d53ed2bfb8298f7ee02b4c75595871"
+    },
+    "readme": {
+      "git_blob": "9b06b7904b1c2e6bc0a322847729054bb3ac4fc6",
+      "bytes": 5038,
+      "sha256": "fe12a5f58190cfaaeddc43c6e1b65a0988c66a3854ac00a3bddef1a7c9373804"
+    },
+    "proposal": {
+      "git_blob": "0229ec6cc24c4a1164737b07e7fe9b0715a0d5a7",
+      "bytes": 3916,
+      "sha256": "1f679849b764f4dd6303d313ced8bee82cd0abac164b0657948f7dc9fdbab677"
+    },
+    "workflow": {
+      "git_blob": "a3868f77c2a6ced1a972d28fa18c34d4ab1b8a81",
+      "bytes": 11269,
+      "sha256": "e98b649e052c74433497075ea1c0ae71696a1212990deb7926f7bea61d162fc4"
+    }
+  },
+  "unchanged_core": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/driver.py": {
+      "bytes": 35196,
+      "sha256": "e0c6954148266075b6b52515001f4820098ac1d736bf02c17b23c50455ffd4e0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/baseline.json": {
+      "bytes": 6957,
+      "sha256": "8747f2323d9350428058d8ab35d47f6f15761cca8caccbf03a70c2e23606048c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/README.md": {
+      "bytes": 4407,
+      "sha256": "2f63bf3b41bf8e16e36898d1c04ecf4e05681ef7be07c9392d17df2a061c269c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    }
+  },
+  "checks": [
+    "Proposal file pins, config input map, unchanged-core map and expected-baseline map match exactly. The workflow authenticates all new executable bytes before execution and repeats unchanged-core hashes before export.",
+    "The restore code authenticates the compressed/raw archive, all546 members, five frozen core files,64 root pins,catalog and missing-list equality before installing any byte. Paths stay under the checkout, reject symlink traversal and require existing files to be byte-identical.",
+    "The independent final report,17-board missing list and historical attempted-reply map were fetched and SHA/length checked by this reviewer. All17 actual keys, X/O sets, bindings and UNKNOWN states match; each board's first six new legal proposed replies avoids its two recorded historical replies.",
+    "The restored old output and its journals remain historical. A distinct fresh output receives the new preflight and lease; the old journal lease or lost preflight is never relabelled or adopted. The inherited driver binds the new source report/preflight and freshly checks every resumed/new actual positive.",
+    "Previously complete parent payloads and nested finite children remain unchanged; the unchanged structural/exhaustive111-child boundary and fresh actual admission precede protected journal append/install. Baseline rows remain candidate hints, not a cold proof premise.",
+    "All six profile commands conform to the unchanged driver's limits and keep the same64 selected parents. The preferred-list rotation is driven by the new attempt journal. UNKNOWN is not a losing certificate, and zero gaps only stops discovery without issuing a source receipt.",
+    "The profile launcher execs GNU timeout without retaining a supervisor child. A profile gets850 seconds plus20 seconds forced termination inside a15-minute step. Final300-second preparation,600-second preflight,240-second restore and300-second export bounds leave margin within120 minutes even with all six profile caps.",
+    "Later profiles stop on operational failure. Locked full-tree export runs only after successful new-code authentication and restoration, rechecks the immutable core and preserves complete/partial policies, fresh preflight, prior-attempt provenance and raw journals. Artifact upload is unconditional.",
+    "The workflow has contents:read only, pinned Actions, disabled persisted checkout credentials and exact code/config/manifest triggers. No result path retriggers discovery and no ref/publication writes occur."
+  ],
+  "resolved_or_pending_findings": [],
+  "limitations": [
+    "The1,305,139-byte gzip archive was not decompressed by this reviewer; the authenticated restoration assertions and its independently fetched final report/missing metadata were inspected.",
+    "Mandatory preparation/preflight and independent final cold finite-source replay remain execution requirements.",
+    "No baseline local-game theorem or completed whole-main source is inferred from this continuation."
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "format": "FIRST1-REMAINING40-ORBIT-AND-SHARED-NORMAL-SCOPE-V1",
+  "geometry_only": true,
+  "new_second_or_first_opening_claimed": false,
+  "inputs": {
+    "motions": {
+      "git_blob": "178d5ce8cd9cc3a10e823c40052fe7571d625c41",
+      "bytes": 115402,
+      "sha256": "b6ca19dfd18d9437ac9a5d3b9c29ab0fa6303ba80058f41fde95b03cc2a8f24b"
+    },
+    "normal_domains": {
+      "git_blob": "2fcd5b1eaf75ed2da83ecb1ba3ccaad1a6a8bf9f",
+      "bytes": 3318,
+      "sha256": "327b5fe7695f93a4d5ad05cd8b7d01b0430ca348fd3d3fccef15b43d99c6f7a3"
+    },
+    "normal_controller": {
+      "git_blob": "55ba1dee4f1ac89fe5d6bfd962881fc188589ea3",
+      "bytes": 12364,
+      "sha256": "8d0a43075a55aff59175b3023d31348b8297d60e5f602e858d8b93feda7f06a8"
+    }
+  },
+  "exact_census": {
+    "stabilizer_indices": [
+      0,
+      1,
+      77,
+      100
+    ],
+    "stabilizer_size": 4,
+    "second_raw": 123,
+    "second_orbits": 46,
+    "known_choices": [
+      0,
+      4,
+      30,
+      37,
+      57,
+      67,
+      87,
+      94,
+      120,
+      121,
+      123,
+      124
+    ],
+    "covered_orbits": [
+      {
+        "representative": 0,
+        "members": [
+          0,
+          4
+        ],
+        "known": true
+      },
+      {
+        "representative": 30,
+        "members": [
+          30,
+          94
+        ],
+        "known": true
+      },
+      {
+        "representative": 37,
+        "members": [
+          37,
+          57,
+          67,
+          87
+        ],
+        "known": true
+      },
+      {
+        "representative": 120,
+        "members": [
+          120,
+          124
+        ],
+        "known": true
+      },
+      {
+        "representative": 121,
+        "members": [
+          121
+        ],
+        "known": true
+      },
+      {
+        "representative": 123,
+        "members": [
+          123
+        ],
+        "known": true
+      }
+    ],
+    "missing_representatives": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      20,
+      21,
+      22,
+      23,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      60,
+      61,
+      63,
+      70,
+      71,
+      72,
+      73,
+      122
+    ],
+    "missing_orbits": [
+      {
+        "representative": 2,
+        "members": [
+          2
+        ],
+        "known": false
+      },
+      {
+        "representative": 3,
+        "members": [
+          3
+        ],
+        "known": false
+      },
+      {
+        "representative": 5,
+        "members": [
+          5,
+          19,
+          25,
+          79
+        ],
+        "known": false
+      },
+      {
+        "representative": 6,
+        "members": [
+          6,
+          16,
+          26,
+          76
+        ],
+        "known": false
+      },
+      {
+        "representative": 7,
+        "members": [
+          7,
+          17,
+          27,
+          77
+        ],
+        "known": false
+      },
+      {
+        "representative": 8,
+        "members": [
+          8,
+          18,
+          28,
+          78
+        ],
+        "known": false
+      },
+      {
+        "representative": 9,
+        "members": [
+          9,
+          15,
+          29,
+          75
+        ],
+        "known": false
+      },
+      {
+        "representative": 10,
+        "members": [
+          10,
+          14,
+          50,
+          54
+        ],
+        "known": false
+      },
+      {
+        "representative": 11,
+        "members": [
+          11,
+          51
+        ],
+        "known": false
+      },
+      {
+        "representative": 12,
+        "members": [
+          12,
+          52
+        ],
+        "known": false
+      },
+      {
+        "representative": 13,
+        "members": [
+          13,
+          53
+        ],
+        "known": false
+      },
+      {
+        "representative": 20,
+        "members": [
+          20,
+          24,
+          100,
+          104
+        ],
+        "known": false
+      },
+      {
+        "representative": 21,
+        "members": [
+          21,
+          101
+        ],
+        "known": false
+      },
+      {
+        "representative": 22,
+        "members": [
+          22,
+          102
+        ],
+        "known": false
+      },
+      {
+        "representative": 23,
+        "members": [
+          23,
+          103
+        ],
+        "known": false
+      },
+      {
+        "representative": 31,
+        "members": [
+          31,
+          91
+        ],
+        "known": false
+      },
+      {
+        "representative": 32,
+        "members": [
+          32,
+          92
+        ],
+        "known": false
+      },
+      {
+        "representative": 33,
+        "members": [
+          33,
+          93
+        ],
+        "known": false
+      },
+      {
+        "representative": 34,
+        "members": [
+          34,
+          90
+        ],
+        "known": false
+      },
+      {
+        "representative": 35,
+        "members": [
+          35,
+          55,
+          69,
+          89
+        ],
+        "known": false
+      },
+      {
+        "representative": 36,
+        "members": [
+          36,
+          56,
+          66,
+          86
+        ],
+        "known": false
+      },
+      {
+        "representative": 38,
+        "members": [
+          38,
+          58,
+          68,
+          88
+        ],
+        "known": false
+      },
+      {
+        "representative": 39,
+        "members": [
+          39,
+          59,
+          65,
+          85
+        ],
+        "known": false
+      },
+      {
+        "representative": 40,
+        "members": [
+          40,
+          44,
+          80,
+          84
+        ],
+        "known": false
+      },
+      {
+        "representative": 41,
+        "members": [
+          41,
+          81
+        ],
+        "known": false
+      },
+      {
+        "representative": 42,
+        "members": [
+          42,
+          82
+        ],
+        "known": false
+      },
+      {
+        "representative": 43,
+        "members": [
+          43,
+          83
+        ],
+        "known": false
+      },
+      {
+        "representative": 45,
+        "members": [
+          45,
+          99,
+          105,
+          119
+        ],
+        "known": false
+      },
+      {
+        "representative": 46,
+        "members": [
+          46,
+          96,
+          106,
+          116
+        ],
+        "known": false
+      },
+      {
+        "representative": 47,
+        "members": [
+          47,
+          97,
+          107,
+          117
+        ],
+        "known": false
+      },
+      {
+        "representative": 48,
+        "members": [
+          48,
+          98,
+          108,
+          118
+        ],
+        "known": false
+      },
+      {
+        "representative": 49,
+        "members": [
+          49,
+          95,
+          109,
+          115
+        ],
+        "known": false
+      },
+      {
+        "representative": 60,
+        "members": [
+          60,
+          64
+        ],
+        "known": false
+      },
+      {
+        "representative": 61,
+        "members": [
+          61
+        ],
+        "known": false
+      },
+      {
+        "representative": 63,
+        "members": [
+          63
+        ],
+        "known": false
+      },
+      {
+        "representative": 70,
+        "members": [
+          70,
+          74,
+          110,
+          114
+        ],
+        "known": false
+      },
+      {
+        "representative": 71,
+        "members": [
+          71,
+          111
+        ],
+        "known": false
+      },
+      {
+        "representative": 72,
+        "members": [
+          72,
+          112
+        ],
+        "known": false
+      },
+      {
+        "representative": 73,
+        "members": [
+          73,
+          113
+        ],
+        "known": false
+      },
+      {
+        "representative": 122,
+        "members": [
+          122
+        ],
+        "known": false
+      }
+    ],
+    "missing_raw": 111
+  },
+  "independent_method": "Filter the192 independently checked full line automorphisms by fixing cells1 and62. Partition all123 legal second-X cells by these four motions; mark a class covered only when it intersects the explicit12 latest completed choices.",
+  "source_scope": {
+    "base_x6": [
+      1,
+      93
+    ],
+    "before_o5": [
+      0,
+      31,
+      33,
+      62,
+      124
+    ],
+    "entry_excludes_x_owning91": true,
+    "equal_o6_domain": [
+      0,
+      31,
+      33,
+      62,
+      91,
+      124
+    ],
+    "entry_requires_no_existing_x_win": true,
+    "initial_at_most_one_x_finisher": true,
+    "second_marker_fixed": false,
+    "completed_second_opening_declared": false,
+    "completed_first_opening_declared": false
+  },
+  "finding": "The numerical40 is exactly the missing orbit set for the stated12 choices. The current shared-normal contract is a later conditional board interface; no exact40-class opening-prefix manifest has been frozen. Identifying the counts does not close the required O2/O3 choices, interceptions or earlier forced moves.",
+  "explicit_prefix_caution": "The missing orbit {31,91} includes representative31, so uniform O2=31 is illegal there. A different representative/reply or an explicitly checked transport is needed before that class can enter the shared prefix. Other early-prefix obligations also remain separate.",
+  "known_scope": "The12 choices include the newly completed canonical30/94 run, whose public installation remains behind the final release guard.",
+  "no_native_or_source_replay": true
+}

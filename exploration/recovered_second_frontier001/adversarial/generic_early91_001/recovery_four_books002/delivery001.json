@@ -1,0 +1,66 @@
+{
+  "format": "SHARED91-SHADOW17-LAUNCH-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_checkpoint": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/restore.py",
+      "git_blob": "8b0d25e8e4d3cf022e24c443686e171d05db59d7",
+      "bytes": 7532,
+      "sha256": "172336d758e75f279e01c806d53ae86f38d946936800facc85e50c5efe957696"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/config.json",
+      "git_blob": "2bfe76c26a1f198b9aea8644c3d1b72815f0b26a",
+      "bytes": 4899,
+      "sha256": "d8e932f3c20f4f3afcc72a748a8a8bed80d53ed2bfb8298f7ee02b4c75595871"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/README.md",
+      "git_blob": "9b06b7904b1c2e6bc0a322847729054bb3ac4fc6",
+      "bytes": 5038,
+      "sha256": "fe12a5f58190cfaaeddc43c6e1b65a0988c66a3854ac00a3bddef1a7c9373804"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/profile.py",
+      "git_blob": "f7c25c19096bc657d6e73ef9dadf278723983844",
+      "bytes": 4259,
+      "sha256": "b66527984c95d1e752fd6e88c5fc53f58d9e8fb2c10c1cfd4cf4a3ab5cd274bc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/proposal_manifest.json",
+      "git_blob": "0229ec6cc24c4a1164737b07e7fe9b0715a0d5a7",
+      "bytes": 3916,
+      "sha256": "1f679849b764f4dd6303d313ced8bee82cd0abac164b0657948f7dc9fdbab677"
+    },
+    {
+      "path": ".github/workflows/shared91_four_books_continuation.yml",
+      "git_blob": "a3868f77c2a6ced1a972d28fa18c34d4ab1b8a81",
+      "bytes": 11269,
+      "sha256": "e98b649e052c74433497075ea1c0ae71696a1212990deb7926f7bea61d162fc4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/reviews/winning_readonly001.json",
+      "git_blob": "766aa4155a0b5a68b2539fb097ceb42a56c0d6a1",
+      "bytes": 5663,
+      "sha256": "b36cbee7820f01e7be47f3c0082d237370f258ba51c50c15d4a034ad39a40075"
+    }
+  ],
+  "executable_install_files": 6,
+  "readonly_review_files": 1,
+  "total_bytes": 42576,
+  "old_repair_driver_changed": false,
+  "old_engine_or_source_checker_changed": false,
+  "old_journal_lease_adopted": false,
+  "fresh_preflight_required": true,
+  "scope": {
+    "parents": 64,
+    "complete_candidate_baseline": 54,
+    "distinct_unknown_actual_H8": 17,
+    "maximum_profiles": 6,
+    "job_limit_minutes": 120
+  },
+  "no_native_execution_performed": true,
+  "no_git_ref_or_index_mutation": true
+}

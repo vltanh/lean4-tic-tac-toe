@@ -1,0 +1,212 @@
+name: Focused shared91 seventeen-board continuation
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/shared91_four_books_continuation.yml'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/restore.py'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/profile.py'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/config.json'
+      - 'exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002/proposal_manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shared91-shadow17-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  SHADOW_PACKAGE: exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books002
+  SHADOW_OLD: exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001
+  SHADOW_MANIFEST_SHA256: 1f679849b764f4dd6303d313ced8bee82cd0abac164b0657948f7dc9fdbab677
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONNOUSERSITE: '1'
+  PYTHONHASHSEED: '0'
+jobs:
+  focused:
+    if: github.repository == 'vltanh/lean4-tic-tac-toe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout the exact continuation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate new code and every immutable recovery input
+        id: code
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"]).resolve()
+          package = root / os.environ["SHADOW_PACKAGE"]
+          raw = (package / "proposal_manifest.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["SHADOW_MANIFEST_SHA256"]
+          manifest = json.loads(raw)
+          assert manifest["format"] == "SHARED91-SHADOW17-LAUNCH-PROPOSAL-V1"
+          assert manifest["checkpoint"] == "ca5f4e1035a1e90b63aef933835c6f62bf39add3"
+          assert manifest["candidate_only"] is True and manifest["complete_source"] is False
+          assert set(manifest["files"]) == {"restore.py", "profile.py", "config.json", "README.md"}
+          def check(path, pin):
+              assert not path.is_symlink() and path.resolve().is_relative_to(root)
+              value = path.read_bytes()
+              assert len(value) == pin["bytes"]
+              assert hashlib.sha256(value).hexdigest() == pin["sha256"]
+              if "git_blob" in pin:
+                  assert hashlib.sha1(b"blob " + str(len(value)).encode() + b"\0" + value).hexdigest() == pin["git_blob"]
+              return value
+          for name, pin in manifest["files"].items():
+              value = check(package / name, pin)
+              if name.endswith(".py"):
+                  compile(value.decode(), str(package / name), "exec")
+          for name, pin in manifest["recovery_inputs"].items():
+              check(root / name, pin)
+          config = json.loads((package / "config.json").read_bytes())
+          assert config["input_pins"] == manifest["recovery_inputs"]
+          assert config["old_code_pins"] == manifest["unchanged_core"]
+          assert config["expected"] == manifest["expected_baseline"]
+          for name, pin in manifest["unchanged_core"].items():
+              path = root / name
+              if path.exists():
+                  check(path, pin)
+          old = root / config["old_package"]
+          assert str(old.relative_to(root)) == os.environ["SHADOW_OLD"]
+          run_name = "shadow17-" + os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]
+          output = old / "runs" / run_name / "candidate"
+          assert not output.exists()
+          restore_report = package / "runs" / run_name / "restore.json"
+          with Path(os.environ["GITHUB_ENV"]).open("a") as stream:
+              stream.write("SHADOW_OUTPUT=" + str(output) + "\n")
+              stream.write("SHADOW_RESTORE_REPORT=" + str(restore_report) + "\n")
+              stream.write("SHADOW_SOURCE_REPORT=" + str(root / config["source_report"]) + "\n")
+              stream.write("SHADOW_EXPORT=" + str(old / "exports" / run_name) + "\n")
+          PY
+      - name: Restore the exact stopped 64-root candidate payload
+        id: restore
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=20s 240s \
+            python3 -B -u "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/restore.py" \
+              --report "$SHADOW_RESTORE_REPORT"
+          mkdir -p "$SHADOW_OUTPUT/recovery_inputs"
+          cp "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/restore.py" "$SHADOW_OUTPUT/recovery_inputs/restore.py"
+          cp "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" "$SHADOW_OUTPUT/recovery_inputs/profile.py"
+          cp "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/config.json" "$SHADOW_OUTPUT/recovery_inputs/config.json"
+          cp "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/proposal_manifest.json" "$SHADOW_OUTPUT/recovery_inputs/proposal_manifest.json"
+          cp "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/README.md" "$SHADOW_OUTPUT/recovery_inputs/README.md"
+          cp "$SHADOW_RESTORE_REPORT" "$SHADOW_OUTPUT/recovery_inputs/restore.json"
+          cp "$GITHUB_WORKSPACE/exploration/recovery_checkpoint/progress048/shadow_remaining17_tried.json" "$SHADOW_OUTPUT/recovery_inputs/prior_attempts.json"
+      - name: Prepare the unchanged repair engine and original-only hint baseline
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=20s 300s \
+            python3 -B -u "$GITHUB_WORKSPACE/$SHADOW_OLD/driver.py" prepare
+      - name: Fresh exact-domain and public-admission preflight
+        id: preflight
+        timeout-minutes: 11
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=20s 600s \
+            python3 -B -u "$GITHUB_WORKSPACE/$SHADOW_OLD/driver.py" preflight \
+              --source-report "$SHADOW_SOURCE_REPORT" --limit 64 \
+              --report "$SHADOW_OUTPUT/preflight.json"
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B - <<'PY'
+          import json, os
+          from pathlib import Path
+          pre = json.loads((Path(os.environ["SHADOW_OUTPUT"]) / "preflight.json").read_bytes())
+          assert pre["candidate_only"] is True and pre["complete_source"] is False
+          assert pre["parents"] == 64 and pre["baseline_complete_parents"] == 54
+          assert pre["unknown_bindings"] == pre["distinct_unknown_actual_boards"] == 17
+          assert pre["known_bindings"] == 64 * 111 - 17
+          assert pre["fresh_actual_smoke_checks"] and pre["runtime_restored"] is True
+          assert pre["native_compilation_passed"] is True
+          assert pre["loaded_repository_python_inputs_bound"] is True
+          assert pre["all_baseline_local_games_replayed"] is False
+          PY
+      - name: Focused stopped profile 1
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 0 --output "$SHADOW_OUTPUT"
+      - name: Focused stopped profile 2
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 1 --output "$SHADOW_OUTPUT"
+      - name: Focused stopped profile 3
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 2 --output "$SHADOW_OUTPUT"
+      - name: Focused stopped profile 4
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 3 --output "$SHADOW_OUTPUT"
+      - name: Focused stopped profile 5
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 4 --output "$SHADOW_OUTPUT"
+      - name: Focused stopped profile 6
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B -u \
+            "$GITHUB_WORKSPACE/$SHADOW_PACKAGE/profile.py" \
+              --manifest-sha256 "$SHADOW_MANIFEST_SHA256" \
+              --profile 5 --output "$SHADOW_OUTPUT"
+      - name: Locked full candidate and journal export after stopped work
+        if: ${{ always() && steps.code.outcome == 'success' && steps.restore.outcome == 'success' }}
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          env -u PYTHONOPTIMIZE -u PYTHONPATH python3 -B - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["GITHUB_WORKSPACE"])
+          package = root / os.environ["SHADOW_PACKAGE"]
+          raw = (package / "proposal_manifest.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == os.environ["SHADOW_MANIFEST_SHA256"]
+          manifest = json.loads(raw)
+          for name, pin in manifest["unchanged_core"].items():
+              value = (root / name).read_bytes()
+              assert len(value) == pin["bytes"] and hashlib.sha256(value).hexdigest() == pin["sha256"]
+          PY
+          env -u PYTHONOPTIMIZE -u PYTHONPATH timeout --signal=TERM --kill-after=20s 300s \
+            python3 -B -u "$GITHUB_WORKSPACE/$SHADOW_OLD/driver.py" export \
+              --output "$SHADOW_OUTPUT" --destination "$SHADOW_EXPORT"
+      - name: Preserve all complete and partial policies and raw journals
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: shared91-shadow17-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SHADOW_OLD }}/runs/shadow17-${{ github.run_id }}-${{ github.run_attempt }}/
+            ${{ env.SHADOW_OLD }}/exports/shadow17-${{ github.run_id }}-${{ github.run_attempt }}/
+            ${{ env.SHADOW_PACKAGE }}/runs/shadow17-${{ github.run_id }}-${{ github.run_attempt }}/
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 30

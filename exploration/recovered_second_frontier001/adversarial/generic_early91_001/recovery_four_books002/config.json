@@ -1,0 +1,165 @@
+{
+  "format": "SHARED91-SHADOW17-CONTINUATION-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "checkpoint": "ca5f4e1035a1e90b63aef933835c6f62bf39add3",
+  "old_package": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001",
+  "old_output": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/runs/actions-48957228465-1",
+  "source_report": "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/runs/actions-48957228465-1/snapshots/pass008/report.json",
+  "raw_bundle": {
+    "bytes": 8172800,
+    "sha256": "b3041ee7f4bf07260502e832449d3e79fee4c3f13d13f6ad07cdae95559bdc4a"
+  },
+  "input_pins": {
+    "exploration/recovery_checkpoint/progress047/shadow_repair001_bundle.json.gz": {
+      "bytes": 1305139,
+      "sha256": "1c727bc1af336b0d20586be41b9ac820cb63e3448c99678d5644e8aae2cd8067",
+      "git_blob": "eb613b6ec957ace22da5d3b72948d1ee82ad20d7"
+    },
+    "exploration/recovery_checkpoint/progress047/shadow_repair001_latest_report.json": {
+      "bytes": 26416,
+      "sha256": "b9b534775dae52b1deb30d7a3897c149f0cb3dad92a027c6ae1a8e050347b6cd",
+      "git_blob": "4deb4b77464d0719d428385be5ea00b7ce8d0199"
+    },
+    "exploration/recovery_checkpoint/progress047/shadow_repair001_missing.json": {
+      "bytes": 3166,
+      "sha256": "38591b66d4e322fa4e018e2a49352578ee6409b3cad604d323ee2249df8fa082",
+      "git_blob": "01b3302294ec9f3c38c487fcef1dc239dc49aa59"
+    },
+    "exploration/recovery_checkpoint/progress048/shadow_remaining17_tried.json": {
+      "bytes": 27087,
+      "sha256": "e4aed8891c335c3448aa299465db8ffae163c69c8626648ec290e8de2b5e9d8c",
+      "git_blob": "406e144ea21b00296fe1910af12eef51852e7664"
+    }
+  },
+  "old_code_pins": {
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/driver.py": {
+      "bytes": 35196,
+      "sha256": "e0c6954148266075b6b52515001f4820098ac1d736bf02c17b23c50455ffd4e0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/baseline.json": {
+      "bytes": 6957,
+      "sha256": "8747f2323d9350428058d8ab35d47f6f15761cca8caccbf03a70c2e23606048c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/README.md": {
+      "bytes": 4407,
+      "sha256": "2f63bf3b41bf8e16e36898d1c04ecf4e05681ef7be07c9392d17df2a061c269c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/engine/engine.py": {
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "exploration/recovered_second_frontier001/adversarial/generic_early91_001/recovery_four_books001/engine/native_finder.cpp": {
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    }
+  },
+  "expected": {
+    "files": 546,
+    "parents": 64,
+    "complete_candidate_parents": 54,
+    "unknown_bindings": 17,
+    "distinct_unknown_actual_boards": 17
+  },
+  "preferred": [
+    43,
+    20,
+    90,
+    92,
+    94,
+    104,
+    120,
+    40,
+    100,
+    4,
+    75,
+    76,
+    115,
+    83,
+    81,
+    41
+  ],
+  "profiles": [
+    {
+      "name": "reply43_axis2",
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "growth": 32,
+      "options": 512,
+      "seconds": 4,
+      "seed": 21640
+    },
+    {
+      "name": "reply20_axis0",
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "growth": 64,
+      "options": 512,
+      "seconds": 4,
+      "seed": 21641
+    },
+    {
+      "name": "reply90_axis1",
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "growth": 128,
+      "options": 512,
+      "seconds": 5,
+      "seed": 21642
+    },
+    {
+      "name": "reply92_axis2",
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "growth": 64,
+      "options": 1024,
+      "seconds": 5,
+      "seed": 21643
+    },
+    {
+      "name": "reply94_axis0",
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "growth": 128,
+      "options": 512,
+      "seconds": 5,
+      "seed": 21644
+    },
+    {
+      "name": "reply104_axis1",
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "growth": 128,
+      "options": 1024,
+      "seconds": 5,
+      "seed": 21645
+    }
+  ],
+  "per_round": {
+    "search_seconds": 170,
+    "reconstruct_seconds": 600,
+    "max_queries": 64,
+    "local_calls": 750000,
+    "nodes": 400000
+  },
+  "scope": "The same 64 candidate roots, with a fresh input lease and preflight. Old attempts are authenticated history only; no old journal is adopted under the new lease. Imported policies remain candidates until an independent cold gate.",
+  "prior_attempts": "exploration/recovery_checkpoint/progress048/shadow_remaining17_tried.json"
+}

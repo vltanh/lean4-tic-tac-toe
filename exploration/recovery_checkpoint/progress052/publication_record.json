@@ -1,0 +1,73 @@
+{
+  "format": "SECOND30-ROOT-PUBLICATION-RECORD-V1",
+  "public_base": "c7c2b073bb0961c805b8a913c720519af96573ab",
+  "public_head": "c3ddd47641b3da58d1703ff1358a6ed6b1cf49a5",
+  "public_tree": "e7900e5ce53fcd17fb056e58530d3637372d83e2",
+  "pr_number": 3,
+  "pr_state": "open",
+  "pr_merged": false,
+  "canonical_run": 48957228457,
+  "canonical_relay_run": 48960708358,
+  "final_guard_run": 48961542946,
+  "final_guard_job": 150591672017,
+  "guard_pin": {
+    "bytes": 53946,
+    "git_blob": "181eae7fe5b65ddc1a5d9deaabcccdc834023b4f",
+    "sha256": "972e6217e9d7931bd9b8d220fcc96fa1ef0a9b8488da3f55eb87d2ac17dc6fcd"
+  },
+  "published_files": 219,
+  "all_runtime_proof_inputs": 1930,
+  "new_ci_run": 48961804041,
+  "lean_ci_run": 48961804003,
+  "new_ci_status": "pending_at_checkpoint",
+  "release": {
+    "bytes": 497619,
+    "git_blob": "2fffeb310b658863f133c4296b3b198933ec7962",
+    "sha256": "d7610d687d45ce0946c6c8b92beb39ad06d2d9d837e1327be2791172e8d2ac10"
+  },
+  "scope": {
+    "O2": [
+      31,
+      62
+    ],
+    "X2": [
+      1,
+      30
+    ],
+    "additional_second_O2": [
+      62,
+      91
+    ],
+    "additional_second_X2": [
+      1,
+      94
+    ],
+    "complete_first_position_claimed": false,
+    "complete_second_position": true,
+    "empty_board_claimed": false,
+    "fixed_O2_thirds": 659,
+    "fourth_interface_bindings": 14399,
+    "known_second_choices": [
+      0,
+      4,
+      30,
+      37,
+      57,
+      67,
+      87,
+      94,
+      120,
+      121,
+      123,
+      124
+    ],
+    "third_entry_bindings": 121,
+    "uniform_early_handoff_round_claimed": false
+  },
+  "proof_boundary": {
+    "external_Python_CPP_checks": true,
+    "new_concrete_Lean_instances": false,
+    "old_large_source_archives_replayed_here": false,
+    "old_public_source_contracts_are_explicit_premises": true
+  }
+}
