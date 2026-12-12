@@ -1,0 +1,37 @@
+{
+  "code": {
+    "bytes": 4692,
+    "sha256": "8bb9937e0908fc2a74312840c6d7b3a22933dcdd28481804c059068dbd4f91b7"
+  },
+  "comparisons": {
+    "companion": {
+      "reason": "Exact joint color-refinement multiplicities differ",
+      "refinement_rejections": 0,
+      "search_nodes": 0,
+      "status": "PROVED_NOT_ISOMORPHIC"
+    },
+    "universal": {
+      "reason": "Exact joint color-refinement multiplicities differ",
+      "refinement_rejections": 0,
+      "search_nodes": 0,
+      "status": "PROVED_NOT_ISOMORPHIC"
+    }
+  },
+  "empty_board_claimed": false,
+  "format": "COMMON-LEFT-RESIDUAL-ISOMORPHISM-EXPERIMENT-V1",
+  "new_source_claim": false,
+  "target_base": [
+    1,
+    4,
+    93
+  ],
+  "target_before": [
+    0,
+    31,
+    33,
+    62,
+    91,
+    120,
+    124
+  ]
+}

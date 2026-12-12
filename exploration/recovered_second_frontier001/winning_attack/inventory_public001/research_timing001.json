@@ -1,0 +1,10 @@
+{
+  "approximate_total_gate_seconds_upper_bound": 3534.918852329254,
+  "exit_observed_epoch": 1797049566.4949265,
+  "gate_returncode": 0,
+  "gate_work_seconds_reported": 1815.7158112149991,
+  "measurement_note": "Includes final completed_receipt/default Family/pin_check/close; observation lag after process exit makes this an upper estimate, not a deterministic proof field.",
+  "observed_post_install_seconds": 1719.2030410766602,
+  "receipt_install_epoch": 1797047847.2918854,
+  "recommended_ci_timeout_minutes": 120
+}

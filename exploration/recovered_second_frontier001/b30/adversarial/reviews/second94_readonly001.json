@@ -1,0 +1,74 @@
+{
+  "complete_second_claimed": false,
+  "findings": {
+    "actual_only_OWIN_and_fullboard_DRAW": true,
+    "all_actual_occupied_sets_and_replies_transported": true,
+    "all_providers_both_parent_transports_and_DRAW_required": true,
+    "completed_parent_required_even_by_gate_constructor": true,
+    "every_third_and_fourth_entry_bound": true,
+    "no_blocker_found": true,
+    "no_fixed_O2_third_inventory_claim": true,
+    "ordinary_parent_node_preserved_exactly": true,
+    "own_receipt_and_all_transitive_parent_pins_required": true,
+    "paired_fixtures_reuse_exact_parent_opponent_seed_and_prefix": true,
+    "runtime_restoration_and_loaded_module_binding": true
+  },
+  "format": "B30-SECOND94-READONLY-REVIEW-V1",
+  "independent_geometry": {
+    "exact_X2_30_to94_and_O2_31_to91": true,
+    "first_X1_and_O1_fixed": true,
+    "fourths": 14399,
+    "lines": 109,
+    "routes": {
+      "M52": 236,
+      "collision": 2,
+      "early0": 119,
+      "normal": 14042
+    },
+    "thirds": 121
+  },
+  "passed": true,
+  "proof_inputs": {
+    "exploration/recovered_second_frontier001/b30/adversarial/reviews/b30_outer_readonly001.json": {
+      "bytes": 2714,
+      "sha256": "8c3f30567e2d3e8bc87a7a84808883271786e76a6e6244bfb1d84cf66c811fa3"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/__init__.py": {
+      "bytes": 80,
+      "sha256": "58cac77261b2bd3246d572e67a1544613f74e52b8f25619c9a106736a3d9fbdc"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/domains.py": {
+      "bytes": 2798,
+      "sha256": "64066a5b6742a1f19f7e0868a0e6651af3fc1c1fb040d86e848c5b55370746d8"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/geometry_check.cpp": {
+      "bytes": 3373,
+      "sha256": "184b943b2984c7c74d17cecdecb8ff0c3c43fa95cdd20fd0dc2d5e53b546ec9c"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/strategy.py": {
+      "bytes": 9363,
+      "sha256": "362642d4acd978ce4ff4f3f3efdd4a3112fb824f5bbf9b4ab423f8163234dde6"
+    },
+    "exploration/recovered_second_frontier001/b30/root_opening30/verify.py": {
+      "bytes": 9731,
+      "sha256": "583d0012f7e729de3af8eb93557446fc1300eeb12adcc55bf54b20ad97e2729a"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/__init__.py": {
+      "bytes": 79,
+      "sha256": "3757be5aaeea23bf4ac9f20cd7421521f57ebe34bc2e3433929c1efe5fe8142e"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/domains.py": {
+      "bytes": 2930,
+      "sha256": "5b8d0446530cbe70d88523d4be5c84cef373151fe64a439958e441805ef65603"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/source.py": {
+      "bytes": 7132,
+      "sha256": "bc274bb99f45a35d81f4d72c477334253f95ce4494cacae6953e999e8ad56dfc"
+    },
+    "exploration/recovered_second_frontier001/b30/root_second94/verify.py": {
+      "bytes": 13230,
+      "sha256": "0b4fb4a5b5c7d5feebc5a620246cac081d3ad3654fed920f85a50bb331084523"
+    }
+  },
+  "source_or_parent_gate_replayed": false
+}

@@ -1,36 +1,43 @@
-# Exact second123 inventory increment
+# Completed second123 inventory increment
 
-This package independently reconstructs the prior 545 fixed-`O2={33,62}`
-third positions and the 192 checked line automorphisms. Conditional on the
-completed ordinary second source `X2={1,123}, O2={31,62}`, its transports add
-109 thirds: 105 containing `{1,123}` and four further roots:
-`{1,9,115}`, `{1,19,105}`, `{1,29,95}`, and `{1,45,79}`.
+The completed ordinary second source `X2={1,123}, O2={31,62}` adds 109
+third positions to the fixed-`O2={33,62}` inventory. The checked total is
+**654 thirds**, up from 545. Of the new entries, 105 contain `{1,123}`;
+the other four are `{1,9,115}`, `{1,19,105}`, `{1,29,95}`, and `{1,45,79}`.
 
-The prospective total is 654 thirds. Exhausting all 121 third children for
-each candidate second position permits a different transported third policy
-for every child. This mixed inventory closes nine second choices; adjoining
-the separate already-completed second121 premise gives ten known choices:
-`0,4,37,57,67,87,120,121,123,124`. This does not complete a first position or
-the empty board, or exclude defenses outside this inventory. The report lists
-the exact tested O2 orbit and the remaining gaps for other X2 choices.
+The full gate independently rebuilds all 109 winning lines and 192 board
+motions, verifies every transported actual starting board, and checks all
+12,971 next-X4 interfaces. It also binds all 121 actual third callbacks of
+the completed second123 strategy. The adapter preserves its entire ordinary
+state and transports every actual move and terminal condition exactly.
 
-`domains.py` and `verify.py --geometry-only` make only conditional finite-set
-claims. The full gate and default `source.Family` require the completed
-second123 receipt and every prior proof input. The full gate checks all 109
-actual transported starts, 12,971 next-X4 interfaces, and the 121 actual
-second123 third callbacks. Underlying source archives are not replayed.
+The union permits a different proved third policy for each next X move.
+Exhausting every legal second X choice and every O2 value in the tested orbit
+of 33 closes nine second choices from this third inventory. The separately
+completed second121 theorem gives **ten known second choices** in total:
+`0,4,37,57,67,87,120,121,123,124`, after `X1=1, O1=62`.
 
-The adapter keeps the entire canonical ordinary state opaque. Each move is
-transported by a checked line automorphism, actual X/O sets must agree, only
-actual O wins stop play, and DRAW requires a full board. No uniform handoff
-round or new concrete Lean source theorem is claimed.
+The count is scoped to these checked source contracts and board transports.
+The report records the tested O2 orbit and the residual gaps for other second
+choices. It makes no impossibility claim about those gaps, no complete first
+position claim, and no empty-board claim.
+
+`verified.json` is the completed inventory and actual-adapter receipt.
+`geometry.json` retains the conditional finite-set statement used before the
+parent source completed. Default `source.Family` requires the completed
+receipt and every transitive source input. Underlying certificate archives
+are completed premises and are not replayed by this inventory gate. Only
+actual O wins terminate play; DRAW requires a full board. No uniform pure
+handoff round or new concrete Lean source theorem is asserted.
 
 Run from the repository root:
 
 ```sh
-python3 -m exploration.recovered_second_frontier001.winning_attack.inventory_closure001.verify --geometry-only
-python3 -m exploration.recovered_second_frontier001.winning_attack.inventory_closure001.verify
+python3 -B -m exploration.recovered_second_frontier001.winning_attack.inventory_closure001.verify --geometry-only
+python3 -B -m exploration.recovered_second_frontier001.winning_attack.inventory_closure001.verify
 ```
 
-All research/public source inputs are read-only. Outputs belong to this
-package; an existing different receipt is never replaced.
+The full command installs its deterministic receipt or compares it byte for
+byte with the existing receipt. Research and public source inputs remain
+read-only. `release.json` gives the exact package whitelist and transitive
+completed premises.
