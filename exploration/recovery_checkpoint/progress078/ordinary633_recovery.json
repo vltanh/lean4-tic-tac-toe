@@ -1,0 +1,102 @@
+{
+  "format": "ORDINARY633-COMPLETE-ROOT-RECOVERY-V1",
+  "source_head": "27b2c55011e3d48eb068f68ffb324b15ceb2776c",
+  "run": 48993644807,
+  "job": 150693669008,
+  "conclusion": "success",
+  "header": {
+    "chunks": 8,
+    "format": "ORDINARY633-COMPOSITION-ENVELOPE-V1",
+    "gzip_bytes": 352306,
+    "gzip_sha256": "2a712ecd9e62c13b4666510bc0dae7ac00321dfec2d5887f15721bcdb9098b2a",
+    "ordinary_fourth_complete": true,
+    "ordinary_third_complete": true,
+    "raw_bytes": 1112901,
+    "raw_sha256": "ca33010f14e13902575abaa6994ab6b1fd6735dc64fbb141369511640b7f486f"
+  },
+  "checks": {
+    "complete_ordinary_fourth": true,
+    "complete_ordinary_third": true,
+    "fourth_proof_inputs": 936,
+    "fourth_default_inputs": 937,
+    "third_proof_inputs": 988,
+    "third_default_inputs": 989,
+    "initial_pins": 976,
+    "independent_third_census": {
+      "roots": 119,
+      "fifths": 13923,
+      "wins": 13572,
+      "midpoint": 234,
+      "remaining": 117,
+      "midpoint_multiplicity": 2
+    },
+    "fourth_runtime_binding": "9c9f288c7c1769e73fb523410c5385b9a3ef52fc6d074e7090e5e0125e24206e",
+    "third_runtime_binding": "25c06ce084717731f23ee805ea41661b40d80c93e2bbcbe1e46fe37b8cb4be55",
+    "fullplays": {
+      "fourth": 11,
+      "third": 9
+    },
+    "new_concrete_lean_theorem": false,
+    "whole_game_solved": false
+  },
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/controller_proof/metrics.json",
+      "blob": "7a781e61a40b3ced4af4913a777b5e8338e4e076",
+      "bytes": 190,
+      "sha256": "8dfe440b0b941d5740c6fdd400afaca6686ab767b73b5dc7afb5ef2ab497e03f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/remaining_fourth124_001/controller_proof/verified.json",
+      "blob": "1734c99a36edaf3eee45d8412976a905492fcd2d",
+      "bytes": 145877,
+      "sha256": "82220e759b0bab410e29f4d66eb93610d1fd69e0007b9335c5de59a7ff139909"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/launch001/runs/actions-48993644807-1/authority.json",
+      "blob": "f6d3a1ef38cb1b187662e40b9044b9009a391d6a",
+      "bytes": 160451,
+      "sha256": "a19f22918b276f2ba626f13638ca0d50b01f17639e7221e966420fd42c2a7941"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/launch001/runs/actions-48993644807-1/fourth_default.json",
+      "blob": "6844f57a64fb4814645b8e326dcc585b84bfcfc2",
+      "bytes": 277569,
+      "sha256": "48115e66b876ea90b943ae0049e9a3a57877276c150c01dd70a4ee15ba78c29d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/launch001/runs/actions-48993644807-1/status.json",
+      "blob": "76dc8e90663730564825f48eedcd6110d5f7a9e4",
+      "bytes": 758,
+      "sha256": "d446f3b40ba460c3855796dafb6af80254a086ea80be5846a375582862af10af"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/launch001/runs/actions-48993644807-1/third_default.json",
+      "blob": "90fce7d97c9c0795ae3e609027b1666d69e25045",
+      "bytes": 299583,
+      "sha256": "bb956f9b3602d79c6ea43f0d997a2dd5028ab35e6ed5fb6ea8aa271d174ae542"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/metrics.json",
+      "blob": "9075cd6c78c708c9952927ef19730293698ad049",
+      "bytes": 189,
+      "sha256": "b14faeb73a097138b8fdb9798b6bbcd4cca998de64243b780f8f9e804486fa66"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/third_1_33_63_001/verified.json",
+      "blob": "d2e3483a4e685fed39d504d6d6034de20535dedc",
+      "bytes": 154691,
+      "sha256": "8650eb75ff88cc6a1029b3685c78cd8f61e9a47253895fd7484060dad72e9fca"
+    }
+  ],
+  "archive": {
+    "path": "exploration/recovery_checkpoint/progress078/ordinary633_complete001.json.gz",
+    "blob": "4e80ce829c772b3dfbc77a0c7b397de3e0ebcfe9",
+    "bytes": 352306,
+    "sha256": "2a712ecd9e62c13b4666510bc0dae7ac00321dfec2d5887f15721bcdb9098b2a"
+  },
+  "all_raw_gzip_member_and_git_hashes_checked": true,
+  "all_full_and_default_proof_input_closures_checked": true,
+  "independent_third_census": true,
+  "whole_game_complete": false
+}
