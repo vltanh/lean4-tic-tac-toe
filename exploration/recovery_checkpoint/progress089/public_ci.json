@@ -1,0 +1,1258 @@
+{
+  "format": "PR3-PUBLIC-THIRD633-CI-FINAL-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "pr": 3,
+  "head": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+  "event": "pull_request",
+  "observed_utc": "2026-12-12 18:02:56 UTC",
+  "workflow_runs": 12,
+  "job_count": 126,
+  "successful_jobs": 126,
+  "failed_jobs": 0,
+  "pending_jobs": 0,
+  "all_pages_complete": true,
+  "runs": [
+    {
+      "run_id": 48999743289,
+      "workflow": "Five last4 literal sources",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": 150713357814,
+          "name": "Replay five last4 literal sources",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:23Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743289/job/150713357814"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743241,
+      "workflow": "Four last4 fiber sources",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 4,
+      "jobs": [
+        {
+          "id": 150713357078,
+          "name": "Replay last4 early93_81",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:46Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743241/job/150713357078"
+        },
+        {
+          "id": 150713357391,
+          "name": "Replay last4 early93_43",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:26Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743241/job/150713357391"
+        },
+        {
+          "id": 150713357433,
+          "name": "Replay last4 both_primary_63",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:31Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743241/job/150713357433"
+        },
+        {
+          "id": 150713357438,
+          "name": "Replay last4 both_primary_123",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:48:30Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743241/job/150713357438"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743284,
+      "workflow": "Second30 and second94 ordinary composition",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 39,
+      "jobs": [
+        {
+          "id": 150713358077,
+          "name": "Full replay (early0_ordinary_union)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:10Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358077"
+        },
+        {
+          "id": 150713358323,
+          "name": "Full replay (early0_force60_owned91)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:20Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358323"
+        },
+        {
+          "id": 150713358331,
+          "name": "Full replay (early0_both33_120_preempt60)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:49:33Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358331"
+        },
+        {
+          "id": 150713358345,
+          "name": "Full replay (collision_both43_100)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:33Z",
+          "completed_at": "2026-12-12T16:52:53Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358345"
+        },
+        {
+          "id": 150713358350,
+          "name": "Full replay (early0_force90_owned91)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:09Z",
+          "completed_at": "2026-12-12T16:49:35Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358350"
+        },
+        {
+          "id": 150713358351,
+          "name": "Full replay (early0_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:58:07Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358351"
+        },
+        {
+          "id": 150713358354,
+          "name": "Full replay (collision_ghost100)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:51:59Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358354"
+        },
+        {
+          "id": 150713358365,
+          "name": "Full replay (early0_force90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:50:03Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358365"
+        },
+        {
+          "id": 150713358369,
+          "name": "Full replay (early33_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:49:12Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358369"
+        },
+        {
+          "id": 150713358377,
+          "name": "Full replay (early91_main24)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:12Z",
+          "completed_at": "2026-12-12T16:55:21Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358377"
+        },
+        {
+          "id": 150713358378,
+          "name": "Full replay (early0_both91_120_force90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:58Z",
+          "completed_at": "2026-12-12T16:54:19Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358378"
+        },
+        {
+          "id": 150713358379,
+          "name": "Full replay (early91_force92)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:26Z",
+          "completed_at": "2026-12-12T16:54:51Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358379"
+        },
+        {
+          "id": 150713358383,
+          "name": "Full replay (early0_early33_93)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:57Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358383"
+        },
+        {
+          "id": 150713358388,
+          "name": "Full replay (early0_early33_owned93)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:49:54Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358388"
+        },
+        {
+          "id": 150713358392,
+          "name": "Full replay (early0_early91_owned93_24)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:59Z",
+          "completed_at": "2026-12-12T16:50:24Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358392"
+        },
+        {
+          "id": 150713358396,
+          "name": "Full replay (early0_both33_120_force90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:47Z",
+          "completed_at": "2026-12-12T16:53:22Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358396"
+        },
+        {
+          "id": 150713358398,
+          "name": "Full replay (early91_force94)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:40Z",
+          "completed_at": "2026-12-12T16:53:11Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358398"
+        },
+        {
+          "id": 150713358401,
+          "name": "Full replay (collision_both43_81)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:01Z",
+          "completed_at": "2026-12-12T16:52:38Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358401"
+        },
+        {
+          "id": 150713358408,
+          "name": "Full replay (early33_midpoint)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:49:09Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358408"
+        },
+        {
+          "id": 150713358421,
+          "name": "Full replay (normal_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:33Z",
+          "completed_at": "2026-12-12T16:50:40Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358421"
+        },
+        {
+          "id": 150713358436,
+          "name": "Full replay (early91_corner)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:45Z",
+          "completed_at": "2026-12-12T16:52:13Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358436"
+        },
+        {
+          "id": 150713358437,
+          "name": "Full replay (normal_guards)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:17Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358437"
+        },
+        {
+          "id": 150713358438,
+          "name": "Full replay (early0_both91_120_preempt60)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:38Z",
+          "completed_at": "2026-12-12T16:55:19Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358438"
+        },
+        {
+          "id": 150713358439,
+          "name": "Full replay (collision_ghost81)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:50:44Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358439"
+        },
+        {
+          "id": 150713358447,
+          "name": "Full replay (inventory659)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:24Z",
+          "completed_at": "2026-12-12T16:53:17Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358447"
+        },
+        {
+          "id": 150713358457,
+          "name": "Full replay (collision_ghost43)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:00Z",
+          "completed_at": "2026-12-12T16:55:51Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358457"
+        },
+        {
+          "id": 150713358478,
+          "name": "Full replay (early0_early33_owned93_24)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:21Z",
+          "completed_at": "2026-12-12T16:55:50Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358478"
+        },
+        {
+          "id": 150713358479,
+          "name": "Full replay (early0_early91_owned93)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:24Z",
+          "completed_at": "2026-12-12T16:55:41Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358479"
+        },
+        {
+          "id": 150713358486,
+          "name": "Full replay (early33_main)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:29Z",
+          "completed_at": "2026-12-12T16:57:43Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358486"
+        },
+        {
+          "id": 150713358493,
+          "name": "Full replay (early33_endpoint)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:14Z",
+          "completed_at": "2026-12-12T16:52:36Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358493"
+        },
+        {
+          "id": 150713358506,
+          "name": "Full replay (normal_double)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:00Z",
+          "completed_at": "2026-12-12T16:54:24Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358506"
+        },
+        {
+          "id": 150713358514,
+          "name": "Full replay (second94)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:23Z",
+          "completed_at": "2026-12-12T16:56:43Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358514"
+        },
+        {
+          "id": 150713358556,
+          "name": "Full replay (early33_intercepted4)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:16Z",
+          "completed_at": "2026-12-12T16:55:49Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358556"
+        },
+        {
+          "id": 150713358584,
+          "name": "Full replay (early91_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:12Z",
+          "completed_at": "2026-12-12T16:55:03Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358584"
+        },
+        {
+          "id": 150713358604,
+          "name": "Full replay (collision_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:20Z",
+          "completed_at": "2026-12-12T16:58:38Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358604"
+        },
+        {
+          "id": 150713358618,
+          "name": "Full replay (early0_main60)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:21Z",
+          "completed_at": "2026-12-12T16:59:41Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358618"
+        },
+        {
+          "id": 150713358625,
+          "name": "Full replay (normal_prefix)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:55Z",
+          "completed_at": "2026-12-12T16:56:58Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358625"
+        },
+        {
+          "id": 150713358674,
+          "name": "Full replay (early91_force90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:53Z",
+          "completed_at": "2026-12-12T16:55:19Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358674"
+        },
+        {
+          "id": 150713358677,
+          "name": "Full replay (second30)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:18Z",
+          "completed_at": "2026-12-12T16:58:14Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743284/job/150713358677"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743247,
+      "workflow": "Third31 and second120/124 composition",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 20,
+      "jobs": [
+        {
+          "id": 150713358143,
+          "name": "Full replay (owned81)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:39Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358143"
+        },
+        {
+          "id": 150713358356,
+          "name": "Full replay (early90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:41Z",
+          "completed_at": "2026-12-12T16:48:57Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358356"
+        },
+        {
+          "id": 150713358386,
+          "name": "Full replay (old_fourths)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:26Z",
+          "completed_at": "2026-12-12T17:01:11Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358386"
+        },
+        {
+          "id": 150713358394,
+          "name": "Full replay (main31)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:27Z",
+          "completed_at": "2026-12-12T16:51:38Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358394"
+        },
+        {
+          "id": 150713358406,
+          "name": "Full replay (early_actual)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:26Z",
+          "completed_at": "2026-12-12T16:50:43Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358406"
+        },
+        {
+          "id": 150713358412,
+          "name": "Full replay (owned_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:00Z",
+          "completed_at": "2026-12-12T16:51:59Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358412"
+        },
+        {
+          "id": 150713358426,
+          "name": "Full replay (forced_owned)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:11Z",
+          "completed_at": "2026-12-12T16:52:47Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358426"
+        },
+        {
+          "id": 150713358441,
+          "name": "Full replay (early43)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:42Z",
+          "completed_at": "2026-12-12T16:52:17Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358441"
+        },
+        {
+          "id": 150713358461,
+          "name": "Full replay (ordinary100)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:40Z",
+          "completed_at": "2026-12-12T16:54:53Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358461"
+        },
+        {
+          "id": 150713358496,
+          "name": "Full replay (early81)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:14Z",
+          "completed_at": "2026-12-12T16:53:19Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358496"
+        },
+        {
+          "id": 150713358498,
+          "name": "Full replay (owned100)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:49Z",
+          "completed_at": "2026-12-12T16:54:21Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358498"
+        },
+        {
+          "id": 150713358519,
+          "name": "Full replay (special100)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:39Z",
+          "completed_at": "2026-12-12T16:51:06Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358519"
+        },
+        {
+          "id": 150713358538,
+          "name": "Full replay (owned43)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:46Z",
+          "completed_at": "2026-12-12T16:52:28Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358538"
+        },
+        {
+          "id": 150713358541,
+          "name": "Full replay (forced_early)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:44Z",
+          "completed_at": "2026-12-12T16:57:53Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358541"
+        },
+        {
+          "id": 150713358545,
+          "name": "Full replay (owned_actual)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:28Z",
+          "completed_at": "2026-12-12T16:50:58Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358545"
+        },
+        {
+          "id": 150713358554,
+          "name": "Full replay (seconds)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:53Z",
+          "completed_at": "2026-12-12T17:05:09Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358554"
+        },
+        {
+          "id": 150713358587,
+          "name": "Full replay (owned94)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:54Z",
+          "completed_at": "2026-12-12T16:53:02Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358587"
+        },
+        {
+          "id": 150713358593,
+          "name": "Full replay (third)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:22Z",
+          "completed_at": "2026-12-12T16:54:06Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358593"
+        },
+        {
+          "id": 150713358598,
+          "name": "Full replay (early_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:57Z",
+          "completed_at": "2026-12-12T16:54:14Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358598"
+        },
+        {
+          "id": 150713358599,
+          "name": "Full replay (normal_prefix)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:03Z",
+          "completed_at": "2026-12-12T16:55:56Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743247/job/150713358599"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743252,
+      "workflow": "Last4 primary sources",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": 150713357882,
+          "name": "Replay last4 primary83",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:56:27Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743252/job/150713357882"
+        },
+        {
+          "id": 150713358228,
+          "name": "Replay last4 primary41",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:55:52Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743252/job/150713358228"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743346,
+      "workflow": "Complete ordinary third 1 33 63",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 3,
+      "jobs": [
+        {
+          "id": 150713357985,
+          "name": "Fresh third633 gate - early120",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:48:37Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743346/job/150713357985"
+        },
+        {
+          "id": 150713358357,
+          "name": "Fresh third633 gate - fourth124",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:35Z",
+          "completed_at": "2026-12-12T16:57:44Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743346/job/150713358357"
+        },
+        {
+          "id": 150713358390,
+          "name": "Fresh third633 gate - third633",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:52Z",
+          "completed_at": "2026-12-12T16:50:37Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743346/job/150713358390"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743372,
+      "workflow": "Complete ordinary midpoint fourth",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": 150713357954,
+          "name": "ordinary",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:51:59Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743372/job/150713357954"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743309,
+      "workflow": "Complete shared early33 midpoint source",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": 150713357660,
+          "name": "Replay all 246905 midpoint positions",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:52:20Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743309/job/150713357660"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743259,
+      "workflow": "Owned124 sources and opening composition",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 7,
+      "jobs": [
+        {
+          "id": 150713357455,
+          "name": "Replay owned124 early104",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:53:57Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357455"
+        },
+        {
+          "id": 150713357679,
+          "name": "Replay owned124 primary83",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:48:51Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357679"
+        },
+        {
+          "id": 150713357689,
+          "name": "Replay owned124 fifth family and opening lifts",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T17:09:25Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357689"
+        },
+        {
+          "id": 150713357713,
+          "name": "Replay owned124 selected104 books",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:49:11Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357713"
+        },
+        {
+          "id": 150713357753,
+          "name": "Replay owned124 primary41",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:58Z",
+          "completed_at": "2026-12-12T16:49:07Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357753"
+        },
+        {
+          "id": 150713357766,
+          "name": "Replay owned124 ordinary providers",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:52:34Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357766"
+        },
+        {
+          "id": 150713357792,
+          "name": "Replay owned124 prior entries",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T16:50:09Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743259/job/150713357792"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743436,
+      "workflow": "Last4 early104 sources and opening composition",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 7,
+      "jobs": [
+        {
+          "id": 150713358425,
+          "name": "Replay early104 guard123",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T17:11:54Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358425"
+        },
+        {
+          "id": 150713358695,
+          "name": "Replay early104 dispatcher63",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:25Z",
+          "completed_at": "2026-12-12T16:50:34Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358695"
+        },
+        {
+          "id": 150713358701,
+          "name": "Replay early104 main63",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:14Z",
+          "completed_at": "2026-12-12T16:58:38Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358701"
+        },
+        {
+          "id": 150713358703,
+          "name": "Replay early104 dispatcher123",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:00Z",
+          "completed_at": "2026-12-12T16:51:08Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358703"
+        },
+        {
+          "id": 150713358728,
+          "name": "Replay early104 guard63",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:23Z",
+          "completed_at": "2026-12-12T16:53:58Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358728"
+        },
+        {
+          "id": 150713358732,
+          "name": "Replay early104 main123",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:55Z",
+          "completed_at": "2026-12-12T17:00:13Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358732"
+        },
+        {
+          "id": 150713358789,
+          "name": "Replay last4 and both second-position adapters",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:55Z",
+          "completed_at": "2026-12-12T16:52:45Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743436/job/150713358789"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743246,
+      "workflow": "Lean Action CI",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 8,
+      "jobs": [
+        {
+          "id": 150713358119,
+          "name": "Verify broad controller and 120-third route",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:47:57Z",
+          "completed_at": "2026-12-12T17:09:42Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358119"
+        },
+        {
+          "id": 150713358374,
+          "name": "Verify broad ghost83 source",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:39Z",
+          "completed_at": "2026-12-12T17:14:23Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358374"
+        },
+        {
+          "id": 150713358402,
+          "name": "Verify marker114 sources and openings",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:28Z",
+          "completed_at": "2026-12-12T16:55:21Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358402"
+        },
+        {
+          "id": 150713358468,
+          "name": "Verify broad owns31 source",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:59Z",
+          "completed_at": "2026-12-12T16:51:44Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358468"
+        },
+        {
+          "id": 150713358518,
+          "name": "build",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:30Z",
+          "completed_at": "2026-12-12T17:09:50Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358518"
+        },
+        {
+          "id": 150713358520,
+          "name": "Verify broad ghost41 source",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:09Z",
+          "completed_at": "2026-12-12T17:10:06Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358520"
+        },
+        {
+          "id": 150713358615,
+          "name": "Verify broad small7877 source",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:10Z",
+          "completed_at": "2026-12-12T16:54:28Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358615"
+        },
+        {
+          "id": 150713358690,
+          "name": "Verify broad take31 source",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:46Z",
+          "completed_at": "2026-12-12T17:01:36Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743246/job/150713358690"
+        }
+      ]
+    },
+    {
+      "run_id": 48999743379,
+      "workflow": "Second123 ordinary composition",
+      "status": "completed",
+      "conclusion": "success",
+      "job_count": 33,
+      "jobs": [
+        {
+          "id": 150713358564,
+          "name": "Inventory and transported thirds",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:19Z",
+          "completed_at": "2026-12-12T17:24:19Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358564"
+        },
+        {
+          "id": 150713358929,
+          "name": "Full replay (early124_early91_axis_main)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:47Z",
+          "completed_at": "2026-12-12T16:49:29Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358929"
+        },
+        {
+          "id": 150713358930,
+          "name": "Full replay (early124_early4_9193_axis)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:32Z",
+          "completed_at": "2026-12-12T16:48:51Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358930"
+        },
+        {
+          "id": 150713358945,
+          "name": "Full replay (early124_early4_64)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:35Z",
+          "completed_at": "2026-12-12T16:50:54Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358945"
+        },
+        {
+          "id": 150713358959,
+          "name": "Full replay (double123)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:50:05Z",
+          "completed_at": "2026-12-12T16:50:24Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358959"
+        },
+        {
+          "id": 150713358960,
+          "name": "Full replay (early124_first_h3_collision)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:52Z",
+          "completed_at": "2026-12-12T16:49:07Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358960"
+        },
+        {
+          "id": 150713358965,
+          "name": "Full replay (early33_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:13Z",
+          "completed_at": "2026-12-12T16:50:27Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358965"
+        },
+        {
+          "id": 150713358966,
+          "name": "Full replay (early91_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:48:21Z",
+          "completed_at": "2026-12-12T16:49:57Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358966"
+        },
+        {
+          "id": 150713358970,
+          "name": "Full replay (early124_early4_main)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:10Z",
+          "completed_at": "2026-12-12T16:52:12Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358970"
+        },
+        {
+          "id": 150713358972,
+          "name": "Full replay (early33_main)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:49:36Z",
+          "completed_at": "2026-12-12T16:51:45Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358972"
+        },
+        {
+          "id": 150713358976,
+          "name": "Full replay (early124_early4_64_93_h8)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:19Z",
+          "completed_at": "2026-12-12T16:53:36Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358976"
+        },
+        {
+          "id": 150713358979,
+          "name": "Full replay (early124_early4_9193_axis92)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:51:07Z",
+          "completed_at": "2026-12-12T16:51:21Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358979"
+        },
+        {
+          "id": 150713358989,
+          "name": "Full replay (early124_late93)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:50Z",
+          "completed_at": "2026-12-12T16:56:10Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358989"
+        },
+        {
+          "id": 150713358991,
+          "name": "Full replay (early124_early4_91)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:53:38Z",
+          "completed_at": "2026-12-12T16:53:58Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713358991"
+        },
+        {
+          "id": 150713359008,
+          "name": "Full replay (early124_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:22Z",
+          "completed_at": "2026-12-12T16:57:33Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359008"
+        },
+        {
+          "id": 150713359024,
+          "name": "Full replay (early124_early91_axis6392)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:19Z",
+          "completed_at": "2026-12-12T16:52:37Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359024"
+        },
+        {
+          "id": 150713359029,
+          "name": "Full replay (early124_early91_axis9290)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:38Z",
+          "completed_at": "2026-12-12T16:52:55Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359029"
+        },
+        {
+          "id": 150713359035,
+          "name": "Full replay (early91_corner)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:00Z",
+          "completed_at": "2026-12-12T16:52:23Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359035"
+        },
+        {
+          "id": 150713359040,
+          "name": "Full replay (early124_early91_axis92)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:07Z",
+          "completed_at": "2026-12-12T16:54:20Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359040"
+        },
+        {
+          "id": 150713359073,
+          "name": "Full replay (early124_inner)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:21Z",
+          "completed_at": "2026-12-12T16:55:35Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359073"
+        },
+        {
+          "id": 150713359083,
+          "name": "Full replay (early91_force90)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:35Z",
+          "completed_at": "2026-12-12T16:52:52Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359083"
+        },
+        {
+          "id": 150713359105,
+          "name": "Full replay (early124_early91_axis63)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:51Z",
+          "completed_at": "2026-12-12T16:56:07Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359105"
+        },
+        {
+          "id": 150713359130,
+          "name": "Full replay (second123)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:52:00Z",
+          "completed_at": "2026-12-12T18:01:11Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359130"
+        },
+        {
+          "id": 150713359134,
+          "name": "Full replay (early91_main24)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:47Z",
+          "completed_at": "2026-12-12T16:59:13Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359134"
+        },
+        {
+          "id": 150713359135,
+          "name": "Full replay (early124_guards)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:36Z",
+          "completed_at": "2026-12-12T16:55:46Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359135"
+        },
+        {
+          "id": 150713359144,
+          "name": "Full replay (early91_force94)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:23Z",
+          "completed_at": "2026-12-12T16:55:37Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359144"
+        },
+        {
+          "id": 150713359177,
+          "name": "Full replay (prior_three)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:05Z",
+          "completed_at": "2026-12-12T17:06:32Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359177"
+        },
+        {
+          "id": 150713359180,
+          "name": "Full replay (intercepted4)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:54:30Z",
+          "completed_at": "2026-12-12T16:55:17Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359180"
+        },
+        {
+          "id": 150713359187,
+          "name": "Full replay (normal_controller)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:43Z",
+          "completed_at": "2026-12-12T16:57:40Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359187"
+        },
+        {
+          "id": 150713359190,
+          "name": "Full replay (endpoint)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:22Z",
+          "completed_at": "2026-12-12T16:55:34Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359190"
+        },
+        {
+          "id": 150713359195,
+          "name": "Full replay (normal_guards)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:39Z",
+          "completed_at": "2026-12-12T16:55:52Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359195"
+        },
+        {
+          "id": 150713359254,
+          "name": "Full replay (early91_force92)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:47Z",
+          "completed_at": "2026-12-12T16:56:02Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359254"
+        },
+        {
+          "id": 150713359271,
+          "name": "Full replay (midpoint)",
+          "head_sha": "d4b3701fead94592b6e1c078436183c86ec65dd9",
+          "conclusion": "success",
+          "started_at": "2026-12-12T16:55:36Z",
+          "completed_at": "2026-12-12T16:56:32Z",
+          "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/48999743379/job/150713359271"
+        }
+      ]
+    }
+  ]
+}

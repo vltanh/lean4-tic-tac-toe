@@ -1,0 +1,17 @@
+{
+  "format": "MAIN60-CONTINUATION008-CONSUMER-DELTA-ROOT-CHECK-V1",
+  "status": "PASS",
+  "parent": {
+    "blob": "862e50c9d2ff225a7692a847075ef507618f5e19",
+    "bytes": 26671,
+    "sha256": "bb611a55705a78e11a178c2c5b488b7323641258be5fd9ca77883042aa38648b"
+  },
+  "consumer": {
+    "blob": "ea035d3b1d20027f8290faf037a9423cb74f518c",
+    "bytes": 26668,
+    "sha256": "93abf7ee4fc0bf5e6d9bccce36e1b8dde4c3b2c77f1d815d2de4c7ea9b6857b4"
+  },
+  "replacements": 17,
+  "whole_consumer_exactly_reproduced": true,
+  "actual_result_checked_separately_by_root": true
+}

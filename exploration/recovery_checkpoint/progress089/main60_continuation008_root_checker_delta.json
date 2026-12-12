@@ -1,0 +1,147 @@
+{
+  "format": "MAIN60-CONTINUATION008-ROOT-CHECKER-DELTA-V1",
+  "from": "main60Continuation007RootCheckSource",
+  "edits": [
+    {
+      "old": "checkMain60Continuation007Root",
+      "new": "checkMain60Continuation008Root",
+      "count": 1
+    },
+    {
+      "old": "MAIN60-CONTINUATION007",
+      "new": "MAIN60-CONTINUATION008",
+      "count": 2
+    },
+    {
+      "old": "main60_continuation007",
+      "new": "main60_continuation008",
+      "count": 1
+    },
+    {
+      "old": "49001137500",
+      "new": "49006422744",
+      "count": 3
+    },
+    {
+      "old": "0d5d95b12994a611066bd6b4111ff99a24cd10e6",
+      "new": "0b4c9eece4527ab67aedbe751df92c9901e9ae55",
+      "count": 1
+    },
+    {
+      "old": "length===64",
+      "new": "length===75",
+      "count": 1
+    },
+    {
+      "old": "fixed64",
+      "new": "fixed75",
+      "count": 1
+    },
+    {
+      "old": "length===77",
+      "new": "length===88",
+      "count": 1
+    },
+    {
+      "old": "prepared77",
+      "new": "prepared88",
+      "count": 1
+    },
+    {
+      "old": "32282",
+      "new": "33723",
+      "count": 5
+    },
+    {
+      "old": "29435",
+      "new": "30971",
+      "count": 1
+    },
+    {
+      "old": "10330196",
+      "new": "10790607",
+      "count": 1
+    },
+    {
+      "old": "44ac592bf198faf17c0d73dcf320515bb5800a027156a104708d43252d9f9335",
+      "new": "9d70f7d92f995d50232536f43f8396f6733d18e7259369ab733b79b842affb38",
+      "count": 1
+    },
+    {
+      "old": "4656101",
+      "new": "4899332",
+      "count": 1
+    },
+    {
+      "old": "84e1882f2b2e12075f62cc1b81b8d5f2222676bdf701b439001f6b7dd33bec85",
+      "new": "e9dee4993d22e9d14608cdca0afd063cf43ca63094c0ef845aecb646872bb767",
+      "count": 1
+    },
+    {
+      "old": "7090261",
+      "new": "7102469",
+      "count": 3
+    },
+    {
+      "old": "32087",
+      "new": "33528",
+      "count": 3
+    },
+    {
+      "old": "66665",
+      "new": "54457",
+      "count": 1
+    },
+    {
+      "old": "48997856076",
+      "new": "49001137500",
+      "count": 1
+    },
+    {
+      "old": "16b5c9a82541c7310fcc44d7f90e6461433bb8dc",
+      "new": "0d5d95b12994a611066bd6b4111ff99a24cd10e6",
+      "count": 1
+    },
+    {
+      "old": "source_originals===31921",
+      "new": "source_originals===32282",
+      "count": 1
+    },
+    {
+      "old": "new_actual_originals===361",
+      "new": "new_actual_originals===1441",
+      "count": 1
+    },
+    {
+      "old": "new_attempt_occurrences===384",
+      "new": "new_attempt_occurrences===1536",
+      "count": 1
+    },
+    {
+      "old": "211316",
+      "new": "215572",
+      "count": 1
+    },
+    {
+      "old": "prior006",
+      "new": "prior007",
+      "count": 3
+    },
+    {
+      "old": "prior_006",
+      "new": "prior_007",
+      "count": 1
+    },
+    {
+      "old": "fixed_inputs:64",
+      "new": "fixed_inputs:75",
+      "count": 1
+    },
+    {
+      "old": "prepared_inputs:77",
+      "new": "prepared_inputs:88",
+      "count": 1
+    }
+  ],
+  "whole_bytes": 12434
+}
