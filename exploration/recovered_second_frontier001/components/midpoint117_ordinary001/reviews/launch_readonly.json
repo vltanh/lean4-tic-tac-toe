@@ -1,0 +1,110 @@
+{
+  "format": "MIDPOINT117-LAUNCH-READONLY-REVIEW-V1",
+  "verdict": "PASS",
+  "scope": "Exact launch authority, CLI, completed-premise closure, default-contract check, timeout and bounded export. The separate mathematical runtime review remains a named premise.",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "native_execution": false,
+  "source_archive_replay": false,
+  "peer_files_modified": false,
+  "files": {
+    "launch_manifest": {
+      "blob": "2f31bee4ae33518a3cfcfe886105ec2089db40e1",
+      "bytes": 3750,
+      "sha256": "9123b7ee3724a9238d75a883f7588d1fcea0210eca332f457f4caec05e7d8960"
+    },
+    "workflow": {
+      "blob": "3db130022ac291c38fc4bf6faaf5ea1f051f698d",
+      "bytes": 15947,
+      "sha256": "44d419811c8d96555925be49ae78372a08700da587cf49dc20d52943dea3e4fb"
+    },
+    "source": {
+      "blob": "0b6a30a0984e55235c1e9dbd2b7fe31aa0ddfc0e",
+      "bytes": 14673,
+      "sha256": "2100657bcb0237d183dfc496ab1b3881d92bd3e618df7fbdd84ff5d578275213"
+    },
+    "verifier": {
+      "blob": "63167a6db6bb000054111b6508fceb1036adc4e3",
+      "bytes": 16139,
+      "sha256": "61e4d02c99867a46612e3e19c788ce1c6838e3305c25a7b5ac712e042d537816"
+    }
+  },
+  "authenticated_proof_files": {
+    "__init__.py": {
+      "git_blob": "6e9d7e397668b250e63e54d904aa21126ffe1a05",
+      "bytes": 78,
+      "sha256": "9822290bc91053edec748309e71a5ff741ec99c06c82a87e33b64def3fd62c43"
+    },
+    "domains.py": {
+      "git_blob": "b03c75f56555f230809511b44cc686abcd25cc03",
+      "bytes": 8002,
+      "sha256": "43fc619a8f6771584cf3448bd344a17b0de7fa02d03ee28d4c6d84f9ffc88ad6"
+    },
+    "source.py": {
+      "git_blob": "0b6a30a0984e55235c1e9dbd2b7fe31aa0ddfc0e",
+      "bytes": 14673,
+      "sha256": "2100657bcb0237d183dfc496ab1b3881d92bd3e618df7fbdd84ff5d578275213"
+    },
+    "verify.py": {
+      "git_blob": "63167a6db6bb000054111b6508fceb1036adc4e3",
+      "bytes": 16139,
+      "sha256": "61e4d02c99867a46612e3e19c788ce1c6838e3305c25a7b5ac712e042d537816"
+    },
+    "README.md": {
+      "git_blob": "4c3de9ccde52ed833e8b3082c1640721e57ea807",
+      "bytes": 6334,
+      "sha256": "6a0afffdff72ab70d1c19063c072e909f525216cc7f20a38c18fb1db8b934e36"
+    },
+    "geometry_reference.js": {
+      "git_blob": "a109af53eff6bd00a123a574646d66add8c9c2af",
+      "bytes": 5999,
+      "sha256": "b2b8bb17a5d47d049e2dc03cd2cf0399b6907ea22d90ae9ce3a182efdf363779"
+    },
+    "geometry_reference.json": {
+      "git_blob": "302d1f8dc70f8338a416456680d45ab1681cf886",
+      "bytes": 2400,
+      "sha256": "c78ae46c58806e787469e1b5c7416e0af94e7d02e3e4733aebe7ff70c84c99ea"
+    }
+  },
+  "premises": {
+    "midpoint": {
+      "path": "exploration/recovered_second_frontier001/root_midpoint_source001/assembly001/runs/actions-48978259527-1/complete/verified.json",
+      "git_blob": "86fcdec1f5c5dce369a496e721578be8b9804d3b",
+      "bytes": 6053,
+      "sha256": "441cb3750c039792b152e19d432abab32eba426ecd66874ba95335e8fd7faab0",
+      "format": "SHARED-EARLY33-MIDPOINT-VERIFIED-V1"
+    },
+    "collision": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint_collision/source_proof/complete/collision/verified.json",
+      "git_blob": "cf8a83791309b49696576d7fd28692e61b5e4700",
+      "bytes": 5203,
+      "sha256": "3ce8d7d9eb800b29bda8d356f3d4dc11fda295b4a548983468b1f4148dabe6cd",
+      "format": "SHARED-EARLY33-MIDPOINT-COLLISION-VERIFIED-V1"
+    },
+    "literal123": {
+      "path": "exploration/recovered_second_frontier001/root_earlier_fours001/literal123/controller_proof/verified.json",
+      "git_blob": "db1c515e20c5591c9ca271813c8fcbd5052085ba",
+      "bytes": 6686,
+      "sha256": "9e82b22cee5e352b77ba9c7a41f9eabed23a767eb52788c9195e7ea9e3b00125",
+      "format": "LITERAL-FORCED123-ORDINARY-FIFTH-COMPLETE-V1"
+    }
+  },
+  "independent_checks": [
+    "Fetched and SHA256/byte-checked all seven declared adapter files and all three exact completed receipts.",
+    "Independently merged the three receipt proof-input maps and own files: 55 distinct completed-premise files plus seven own files equals exactly62, with no conflicting pins.",
+    "The authority step authenticates the exact manifest blob/SHA, fixed066 authority commit, safe nonsymlink paths, all62 current bytes, absent own receipt, all encountered package initializers, and complete-source/ordinary-fifth receipt flags.",
+    "The exact file-mode CLI matches verify.py: explicit research provider and actions-48978259527-1/complete root. Full receipt remains written only after exhaustive adapter interfaces, finite continuations, ordinary fixtures, actual terminal boundary, runtime restoration and loaded-module pin checks.",
+    "Fresh default constructor reads the new receipt, verifies current child/own pins, checks the two physical forced-fifth branches, and requires exactly63 inputs after adding its own receipt.",
+    "The final export may mark complete only after both full/default steps succeed, exact scope counts and receipt maps agree, and all current proof inputs rehash. Failures remain incomplete; no third, second or empty-board claim is inferred.",
+    "The deterministic gzip envelope preserves exact bounded receipts plus65,536-byte log tail with raw/compressed hashes and indexed chunks. Upload-artifact is unconditional; export code runs only after successful authentication.",
+    "Final workflow is byte-identical to the first reviewed workflow except job timeout60→75. Its bounded authority/full/default/export steps total63 minutes; the75-minute job reserves setup and artifact time. Source/gate budgets are unchanged.",
+    "Actions are pinned by commit; contents:read, checkout github.sha without persisted credentials, explicit code-only triggers and cancel-in-progress:false preserve launch isolation."
+  ],
+  "limits": [
+    "This static review did not run Python, native gates, certificate replay or full game fixtures. Actual completed-ordinary status requires the fresh successful workflow outputs."
+  ],
+  "old_workflow": {
+    "blob": "f4e2f08c8091e319379fd3a61cb210401e80d8e8",
+    "bytes": 15947,
+    "sha256": "c8651459a6a306e7df4d35dda210516e1bd7db6f4051cd5a52557ff1725e6843"
+  }
+}

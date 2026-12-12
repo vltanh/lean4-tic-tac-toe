@@ -1,0 +1,155 @@
+{
+  "format": "MIDPOINT117-ORDINARY-READONLY-REVIEW-V1",
+  "result": "PASS",
+  "reviewer": "winning_attack",
+  "reviewed": {
+    "init": {
+      "git_blob": "6e9d7e397668b250e63e54d904aa21126ffe1a05",
+      "bytes": 78,
+      "sha256": "9822290bc91053edec748309e71a5ff741ec99c06c82a87e33b64def3fd62c43"
+    },
+    "domains": {
+      "git_blob": "b03c75f56555f230809511b44cc686abcd25cc03",
+      "bytes": 8002,
+      "sha256": "43fc619a8f6771584cf3448bd344a17b0de7fa02d03ee28d4c6d84f9ffc88ad6"
+    },
+    "source": {
+      "git_blob": "0b6a30a0984e55235c1e9dbd2b7fe31aa0ddfc0e",
+      "bytes": 14673,
+      "sha256": "2100657bcb0237d183dfc496ab1b3881d92bd3e618df7fbdd84ff5d578275213"
+    },
+    "verify": {
+      "git_blob": "63167a6db6bb000054111b6508fceb1036adc4e3",
+      "bytes": 16139,
+      "sha256": "61e4d02c99867a46612e3e19c788ce1c6838e3305c25a7b5ac712e042d537816"
+    },
+    "readme": {
+      "git_blob": "4c3de9ccde52ed833e8b3082c1640721e57ea807",
+      "bytes": 6334,
+      "sha256": "6a0afffdff72ab70d1c19063c072e909f525216cc7f20a38c18fb1db8b934e36"
+    },
+    "independent_geometry": {
+      "git_blob": "a109af53eff6bd00a123a574646d66add8c9c2af",
+      "bytes": 5999,
+      "sha256": "b2b8bb17a5d47d049e2dc03cd2cf0399b6907ea22d90ae9ce3a182efdf363779"
+    },
+    "independent_report": {
+      "git_blob": "302d1f8dc70f8338a416456680d45ab1681cf886",
+      "bytes": 2400,
+      "sha256": "c78ae46c58806e787469e1b5c7416e0af94e7d02e3e4733aebe7ff70c84c99ea"
+    }
+  },
+  "scope": {
+    "X4": [
+      1,
+      33,
+      63,
+      93
+    ],
+    "before_O3": [
+      0,
+      31,
+      62
+    ],
+    "actual_O4": 124,
+    "fifth_roots": 117,
+    "complete_third": false,
+    "source_replay": false,
+    "Python_or_native_execution": false
+  },
+  "independent_V8_checks": {
+    "prefix": {
+      "lines": 109,
+      "fifth_roots": 117,
+      "nonliteral_sixth_histories": 13340,
+      "pending": 6670,
+      "multiplicity": 2,
+      "initial_fours": [
+        {
+          "x5": [
+            1,
+            3,
+            33,
+            63,
+            93
+          ],
+          "hole": 123
+        },
+        {
+          "x5": [
+            1,
+            33,
+            63,
+            93,
+            123
+          ],
+          "hole": 3
+        }
+      ],
+      "route_counts": {
+        "midpoint_identity": 13110,
+        "midpoint_xy": 228,
+        "collision_identity": 2
+      },
+      "distinct_routes": {
+        "midpoint_identity": 6555,
+        "midpoint_xy": 114,
+        "collision_identity": 1
+      }
+    },
+    "H7_bindings": {
+      "calls": 753710,
+      "reached": {
+        "midpoint": 246905,
+        "collision": 113
+      }
+    },
+    "partial_earlier_inventory": {
+      "handled_fourths": 118,
+      "fifth_histories": 13806,
+      "actual_O5_wins": 13572,
+      "adopted_fifths": 234,
+      "distinct_fifth_targets": 117,
+      "unresolved": [
+        [
+          1,
+          33,
+          63,
+          124
+        ]
+      ]
+    }
+  },
+  "checks": {
+    "timing": "All 117 fifth arrivals are covered. The physical X5 four at extra3 forces123 and enters the completed literal ordinary policy; the physical four at extra123 receives3. All other fifths play3. The 13,340 nonliteral sixth histories are quiet and route by first free24/104, with exact both-owned collision at O6=4.",
+    "transport": "XY fixes BASE and O5, interchanges24/104, preserves all109 lines and is self-inverse. Actual and canonical X/O sets are checked at every adoption. The canonical pure/book payload remains unchanged; only the visible move/board is transported.",
+    "completeness": "The 6,670 nonliteral pending states each have exactly two identical complete-state histories. All753,710 next-X interfaces reach all246,905 midpoint and113 collision roots. The literal branch has its completed ordinary premise and checks115 sixth/12,995 seventh callbacks.",
+    "finite_and_terminal": "Opaque finite nodes retain exact canonical sets and decreasing remaining. Actual O wins terminate immediately; virtual source O wins alone are insufficient. Draw requires all125 cells,63 X/62 O and neither actual win. Child legality and actual forced holes are checked whenever O does not win.",
+    "receipts": "Default Family requires its own complete receipt and all three completed child contracts. Explicit research midpoint roots are separately configured/pinned with no fallback from a missing canonical source. Own code/docs/reference files, ancestor initializers, full child closures and the composition receipt enter the pin checks.",
+    "cold_gate": "Independent endpoint geometry is compared with the frozen reference. The gate binds every ordered interface via exact-state dedup, recursively checks actual finite wrappers, runs ordinary fixtures and an independently valid full-board DRAW boundary, rejects malformed/missing inputs, checks loaded repository input closure and nested runtime restoration before installing a receipt.",
+    "source_scope": "No source archive replay is inferred from composition. The optional earlier third census remains partial:118/119 fourths are explained and X4={1,33,63,124} is explicitly unresolved. No complete third/second/first class/empty-board or new concrete Lean instance claim."
+  },
+  "provider_API_checked": {
+    "midpoint": {
+      "blob": "6dc9e1e8419180094a3698b4f26117c0e06b0ab5",
+      "reply_step_root_signature": true,
+      "max_reply_remaining": true
+    },
+    "collision": {
+      "repository_path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/midpoint_collision/source_proof/source.py",
+      "ref": "265c30242e6dd09daaae26bd44108872a3692a27",
+      "default_collision_name_and_reply_step": true
+    },
+    "literal": {
+      "repository_path": "exploration/recovered_second_frontier001/root_earlier_fours001/literal123/controller_proof/source.py",
+      "ref": "265c30242e6dd09daaae26bd44108872a3692a27",
+      "actual_start_step_and_opaque_child": true
+    }
+  },
+  "blocking_findings": [],
+  "limitations": [
+    "Static runtime/gate review plus independent finite geometry, not a completed adapter receipt.",
+    "Fresh full ordinary composition gate remains required against the selected completed midpoint source."
+  ],
+  "peer_or_proof_edits": false
+}
