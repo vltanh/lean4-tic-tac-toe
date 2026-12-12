@@ -1,0 +1,403 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-EXACT-COPY-DELTA-V1",
+  "files": {
+    "geometry.py": {
+      "donor": {
+        "git_blob": "a3d6121cede1596c92b4a2c2240f38fad269a10a",
+        "bytes": 10843,
+        "sha256": "3ec539f89ec2511eddcdf756e161787d5ca0bdcd8d2d4e5f66a880ec2edb8140"
+      },
+      "result": {
+        "git_blob": "366d7ce84168060f4c184e779587bbdb6355b923",
+        "bytes": 11842,
+        "sha256": "12c8053fb952176d03b19da7920bee74a036f4c6927449448b2f8cb67b8fff8f"
+      },
+      "changes": [
+        {
+          "old": "Independent main60 forcing pilot domain",
+          "new": "Independent main60 forcing fanout domain",
+          "count": 1
+        },
+        {
+          "old": "def select(zeros,known45,maximum=128):\n    assert type(maximum) is int and maximum==128\n    assert zeros==sorted(zeros,key=lambda t:t[\"index\"])\n    assert len({t[\"index\"] for t in zeros})==len(zeros)\n    assert all(four_map().get(t[\"index\"])==t for t in zeros)\n    assert len(known45)==45 and set(known45)<=set(four_map())\n    eligible=[t for t in zeros if t[\"index\"] not in known45]\n    tactical=[t for t in eligible if t[\"index\"] in tactical_indices()]\n    others=[t for t in eligible if t[\"index\"] not in tactical_indices()]\n    first=tactical[:maximum]\n    take=min(maximum-len(first),len(others))\n    spread=[others[(k*len(others))//take] for k in range(take)] if take else []\n    priority=first+spread\n    assert len(priority)<=maximum and len({t[\"index\"] for t in priority})==len(priority)\n    assert len(first)==len(tactical)\n    return sorted(priority,key=lambda t:t[\"index\"]),[t[\"index\"] for t in priority]\n",
+          "new": "def select(zeros,known45,known128,batch,maximum=128):\n    \"\"\"A disjoint literal slice of the accepted 002 complement, not a validity premise.\"\"\"\n    assert type(maximum) is int and maximum==128\n    assert type(batch) is int and 0<=batch<24\n    assert zeros==sorted(zeros,key=lambda t:t[\"index\"])\n    zero_set={t[\"index\"] for t in zeros}\n    assert len(zero_set)==len(zeros)==3121\n    assert all(four_map().get(t[\"index\"])==t for t in zeros)\n    assert len(known45)==45 and len(known128)==128 and not set(known45)&set(known128)\n    assert set(known45)|set(known128)<=set(four_map())\n    assert len(zero_set&set(known45))==31 and len(zero_set&set(known128))==127\n    eligible=[t for t in zeros if t[\"index\"] not in set(known45)|set(known128)]\n    assert len(eligible)==2963 and not {t[\"index\"] for t in eligible}&tactical_indices()\n    selected=eligible[128*batch:128*(batch+1)]\n    assert len(selected)==(128 if batch<23 else 19)\n    return selected,[t[\"index\"] for t in selected]\n\ndef selected_plan(zeros,known45,known128,batch,plan):\n    assert plan[\"geometry_only\"] is True and plan[\"complete_source\"] is False\n    assert plan[\"source_pool_head\"]==\"12a41752e3cb5d1d96acf943a3686fe8bae5d62b\"\n    assert plan[\"base_x\"]==sorted(BASE) and plan[\"before_o6\"]==sorted(BEFORE)\n    assert plan[\"remaining_four_parents\"]==2963 and plan[\"H8_bindings\"]==328893\n    assert plan[\"all_remaining_H8_quiet\"] is True and plan[\"remaining_tactical_parents\"]==0\n    eligible=[t for t in zeros if t[\"index\"] not in set(known45)|set(known128)]\n    assert plan[\"targets\"]==eligible and len(plan[\"batches\"])==24\n    for k,row in enumerate(plan[\"batches\"]):\n        expected=[t[\"index\"] for t in eligible[128*k:128*(k+1)]]\n        assert row=={\"batch\":k,\"count\":len(expected),\"indices\":expected}\n    selected,priority=select(zeros,known45,known128,batch)\n    assert plan[\"batches\"][batch][\"indices\"]==priority\n    return selected,priority\n",
+          "count": 1
+        }
+      ]
+    },
+    "boundary.py": {
+      "donor": {
+        "git_blob": "f6c36501ae3a6780a5cc49736ff51e6bd0cb19c1",
+        "bytes": 27483,
+        "sha256": "8805ae451e9d79c019ad991f7a2e5ade03d0c83f37db506418f748dfbfff0888"
+      },
+      "result": {
+        "git_blob": "8d3ed3e3cf60829d50531da45c4ea4faaebac1ba",
+        "bytes": 38241,
+        "sha256": "1954811067b751bd59808c86f405940f5420b5fd86b0ae27b5a215a6e059f799"
+      },
+      "changes": [
+        {
+          "old": "main60 seed pilot.",
+          "new": "main60 seed fanout.",
+          "count": 1
+        },
+        {
+          "old": "PLANNING_CHECKPOINT=\"77aadb5a87c8ee10d725f9db716b7e0f164cae4a\"",
+          "new": "PLANNING_CHECKPOINT=\"12a41752e3cb5d1d96acf943a3686fe8bae5d62b\"",
+          "count": 1
+        },
+        {
+          "old": "def authenticate(expected):",
+          "new": "def authenticate(expected,batch):\n    assert type(batch) is int and 0<=batch<24",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FORCING-SEED-PILOT-AUTHORITY-V1",
+          "new": "MAIN60-FORCING-SEED-FANOUT-AUTHORITY-V1",
+          "count": 1
+        },
+        {
+          "old": "    return spec\n\n",
+          "new": "    spec[\"_batch\"]=batch\n    return spec\n\n",
+          "count": 1
+        },
+        {
+          "old": "        path=safe(name);assert meta(path)==part(pin),name",
+          "new": "        assert set(pin) in ({\"bytes\",\"sha256\"},{\"bytes\",\"sha256\",\"git_blob\"})\n        path=safe(name);assert meta(path)==part(pin),name",
+          "count": 1
+        },
+        {
+          "old": "def validate_pool(spec):",
+          "new": "def validate_prior_pool(spec):",
+          "count": 1
+        },
+        {
+          "old": "def legacy45(spec):",
+          "new": "\ndef output_for(spec,out):\n    assert out.resolve()==out and out.is_relative_to(HERE/\"runs\")\n    relative=out.relative_to(HERE/\"runs\")\n    assert len(relative.parts)==2 and relative.parts[0].startswith(\"actions-\")\n    run_parts=relative.parts[0].split(\"-\")\n    assert len(run_parts)==3 and all(v.isdigit() and int(v)>0 for v in run_parts[1:])\n    assert relative.parts[1]==\"batch-\"+str(spec[\"_batch\"]).zfill(2)\n\ndef pilot128(spec):\n    \"\"\"An exact excluded set; this gate issues no new claim for it.\"\"\"\n    p=spec[\"pilot128\"]\n    receipt=load(safe(p[\"receipt\"]));targets=load(safe(p[\"targets\"]))\n    assert receipt[\"format\"]==\"MAIN60-FORCING-PILOT-COLD-SUBSET-V1\"\n    assert receipt[\"complete_exact_subset\"] is True and receipt[\"root_count\"]==128\n    assert receipt[\"selected_parent_count\"]==128 and receipt[\"unknown_indices\"]==[]\n    assert receipt[\"root_child_bindings\"]==14208 and receipt[\"max_reply_remaining\"]==2\n    assert receipt[\"whole_main60_complete\"] is False and receipt[\"new_opening_claimed\"] is False\n    assert receipt[\"terminal_signature_sha256\"]==\"37a78ed87b88cec0bd829628cdbf25e60cb6b8bc1a866ff5a59b212fa3428836\"\n    assert targets[\"format\"]==\"MAIN60-FORCING-PILOT-TARGETS-V1\"\n    tasks=targets[\"targets\"];indices=[t[\"index\"] for t in tasks]\n    assert indices==receipt[\"complete_indices\"]==sorted(set(indices))\n    assert all(g.four_map().get(t[\"index\"])==t for t in tasks)\n    assert receipt[\"proof_inputs\"][p[\"targets\"]]==meta(safe(p[\"targets\"]))\n    return frozenset(indices)\n\ndef selection(spec,zeros,known45):\n    plan=load(safe(spec[\"selection\"][\"plan\"]))\n    return g.selected_plan(zeros,known45,pilot128(spec),spec[\"_batch\"],plan)\n\ndef validate_pool(spec):\n    \"\"\"Bound accepted 002 originals; saved arrays remain comparison metadata.\"\"\"\n    prior_spec={**spec,\"pool\":spec[\"prior_pool\"],\n                \"positive_pieces\":spec[\"positive_pieces\"][:-1]}\n    prior=validate_prior_pool(prior_spec)\n    p=spec[\"pool\"];assert p[\"source_checkpoint\"]==PLANNING_CHECKPOINT\n    xy=module(safe(p[\"driver\"]),\"main60_fanout_xy002_authority\")\n    old=xy.authenticate(p[\"authority_sha256\"])\n    assert xy.ROOT==ROOT and old[\"prefix\"]==str(safe(p[\"authority\"]).parent.relative_to(ROOT))\n    fixed=xy.inputs(old);assert len(fixed)==130\n    assert all(inputs(spec).get(n)==pin for n,pin in fixed.items())\n    run=ROOT/p[\"run_prefix\"]\n    assert run.resolve()==run and run.is_relative_to(xy.HERE/\"runs\")\n    prepared=xy.prepared(old,run);assert len(prepared)==175\n    assert all(inputs(spec).get(n)==pin for n,pin in prepared.items())\n    prep=load(safe(p[\"preparation\"]))\n    assert prep[\"prior_xy\"][\"covered\"]==prior[\"covered\"]==7151149\n    assert prep[\"prior_xy\"][\"input_originals\"]==prior[\"original_records\"]==43826\n    assert prep[\"prior_xy\"][\"retained_originals\"]==prior[\"retained_originals\"]==43631\n    assert prep[\"prior_xy\"][\"fresh_inputs\"]==prior[\"fresh_check_inputs\"]==151\n    assert prep[\"prior_xy\"][\"fresh_receipt\"]==prior[\"fresh_check_receipt\"]\n    assert prep[\"prior_xy\"][\"historical_check_or_search_reexecuted\"] is False\n    seed=load(safe(p[\"seed\"]))\n    assert seed[\"format\"]==\"MAIN60-XY002-SEED-V1\" and seed[\"inputs\"]==prepared\n    assert seed[\"original_records\"]==43826 and seed[\"duplicate_originals\"]==0\n    assert seed[\"positive_seed\"]=={\"bytes\":17002825,\n        \"sha256\":\"a5b21e8ca02d6193cdc98fae5974fd376e015c0958bcbc0d401518397286f4d4\"}\n    assert seed[\"checkpoints\"]==old[\"positive_checkpoints\"]\n    assert seed[\"saved_selector_or_worker_lease_seeded\"] is False and seed[\"attempts_seeded\"] is False\n    assert seed[\"successful_fresh_receipt\"]==prior[\"fresh_check_receipt\"]\n    assert seed[\"ordered_authenticated_piece_concatenation\"] is True\n    assert [row[\"path\"] for row in seed[\"pieces\"]]==old[\"positive_pieces\"]\n    assert sum(row[\"records\"] for row in seed[\"pieces\"])==43826\n    assert all(row[\"pin\"]==meta(safe(row[\"path\"])) for row in seed[\"pieces\"])\n    census=load(safe(p[\"census\"]))\n    assert census[\"format\"]==\"MAIN60-XY002-FRESH-CENSUS-V1\"\n    assert census[\"candidate_only\"] is True and census[\"complete_source\"] is False\n    assert census[\"baseline_originals\"]==43826 and census[\"baseline_covered\"]==7151149\n    assert census[\"baseline_retained\"]==43631 and len(census[\"zeros\"])==9085\n    assert census[\"remaining_by_flag\"]=={\"0\":5915,\"2\":3165,\"3\":5}\n    assert census[\"possible_exact_gain\"]==census[\"useful_donor_count\"]==1998\n    lease=load(safe(p[\"lease\"]))\n    assert lease[\"format\"]==\"MAIN60-XY002-LEASE-V1\" and lease[\"inputs\"]==prepared\n    assert lease[\"seed\"]==meta(safe(p[\"seed\"])) and lease[\"positive_seed\"]==seed[\"positive_seed\"]\n    assert lease[\"census\"]==meta(safe(p[\"census\"])) and lease[\"geometry\"]==meta(safe(p[\"geometry\"]))\n    assert lease[\"limits\"]==old[\"limits\"] and lease[\"original_only_reconstruction\"] is True\n    assert lease[\"saved_selectors_used\"] is False and lease[\"native_queries\"]==0\n    result=load(safe(p[\"run_result\"]))\n    assert result[\"format\"]==\"MAIN60-XY002-RUN-RESULT-V1\"\n    assert result[\"candidate_only\"] is True and result[\"complete_source\"] is False\n    assert result[\"fresh_final_reconstruction_passed\"] is True and result[\"error\"] is None\n    assert result[\"passes_finished\"]==2 and result[\"passes_requested\"]==3\n    assert result[\"native_queries\"]==0 and result[\"limits\"]==old[\"limits\"]\n    report=load(safe(p[\"report\"]));manifest=load(safe(p[\"manifest\"]))\n    assert report[\"format\"]==\"MAIN60-XY002-FRESH-RECONSTRUCTION-V1\"\n    assert report[\"candidate_only\"] is True and report[\"complete_source\"] is False\n    assert report[\"inputs\"]==prepared and report[\"runtime_restored\"] is True\n    assert report[\"seed\"]==meta(safe(p[\"seed\"])) and report[\"lease\"]==meta(safe(p[\"lease\"]))\n    assert report[\"census\"]==meta(safe(p[\"census\"]))\n    assert report[\"all_new_originals_freshly_rechecked\"] is True\n    assert report[\"saved_selectors_used\"] is False and report[\"native_queries\"]==0\n    assert report[\"source_or_opening_completion_claim\"] is False\n    assert report[\"rss_ceiling_kib\"]==245760\n    assert report[\"baseline\"][\"input_originals\"]==43826 and report[\"baseline\"][\"retained_originals\"]==43631\n    assert report[\"baseline\"][\"covered\"]==7151149\n    assert report[\"baseline\"][\"selector\"]==old[\"expected_selector\"]\n    assert report[\"baseline\"][\"classification\"]==old[\"expected_classification\"]\n    assert report[\"baseline\"][\"retained_rows\"]==old[\"expected_retained\"]\n    for key in (\"before_clear\",\"after_clear\",\"final_rss\"):\n        memory=report[key]\n        assert set(memory)=={\"current_rss_kib\",\"cyclic_objects_collected\"}\n        assert type(memory[\"current_rss_kib\"]) is int and 0<=memory[\"current_rss_kib\"]<=245760\n        assert type(memory[\"cyclic_objects_collected\"]) is int and memory[\"cyclic_objects_collected\"]>=0\n    loaded=report[\"loaded_repository_files\"]\n    assert loaded==sorted(set(loaded)) and all(name in prepared for name in loaded)\n    assert report[\"journals\"]=={name:meta(safe(p[\"journals\"][name]))\n                              for name in (\"positive.jsonl\",\"events.jsonl\")}\n    assert report[\"new_originals\"]==1859 and report[\"input_originals\"]==45685\n    assert report[\"retained_originals\"]==45490 and report[\"covered\"]==7153147\n    assert report[\"new_candidate_positions\"]==report[\"possible_exact_gain\"]==1998\n    assert report[\"donor_proposals_started\"]==1999 and report[\"resolved_donors\"]==1998\n    assert report[\"selected_donors_exhausted\"] is True and report[\"symmetry_target_reached\"] is True\n    assert set(report[\"files\"])=={\"selector.bin\",\"classification.bin\",\"retained.json\",\"remaining.json\"}\n    assert manifest=={\"candidate_only\":True,\"complete_source\":False,\n        \"files\":{**report[\"files\"],\"report.json\":meta(safe(p[\"report\"]))}}\n    latest=load(safe(p[\"latest\"]))\n    assert latest=={\"snapshot\":p[\"run_prefix\"]+\"/check001\",\"manifest\":meta(safe(p[\"manifest\"]))}\n    remaining=load(safe(p[\"remaining\"]))\n    assert report[\"files\"][\"remaining.json\"]==meta(safe(p[\"remaining\"]))\n    assert remaining[\"candidate_only\"] is True and remaining[\"complete_source\"] is False\n    ranks=remaining[\"indices\"]\n    assert ranks==sorted(set(ranks)) and all(type(i) is int and 0<=i<g.TOTAL for i in ranks)\n    assert ranks==remaining[\"intersection\"]==census[\"intersection\"]\n    assert remaining[\"selected_donors_not_resolved\"]==[]\n    assert len(ranks)==report[\"remaining_required\"]==7087\n    assert report[\"covered\"]==g.TOTAL-11-len(ranks)\n    expected=p[\"expected\"]\n    assert expected=={\n        \"original_records\":report[\"input_originals\"],\"retained_originals\":report[\"retained_originals\"],\n        \"covered\":report[\"covered\"],\"remaining_by_flag\":report[\"remaining_by_flag\"],\n        \"selector\":report[\"files\"][\"selector.bin\"],\"classification\":report[\"files\"][\"classification.bin\"],\n        \"retained_rows\":report[\"files\"][\"retained.json\"],\"required_zeros\":len(ranks)}\n    assert expected[\"classification\"]==old[\"expected_classification\"]\n    assert spec[\"positive_pieces\"]==old[\"positive_pieces\"]+[p[\"journals\"][\"positive.jsonl\"]]\n    lease_hash=meta(safe(p[\"lease\"]))[\"sha256\"];previous=\"0\"*64;count=0\n    with safe(p[\"journals\"][\"positive.jsonl\"]).open(\"rb\") as stream:\n        for line in stream:\n            assert line.endswith(b\"\\n\") and len(line)<=65536\n            row=read(line);assert encoded(row)==line\n            assert row[\"format\"]==\"MAIN60-XY002-POSITIVE-V1\"\n            assert row[\"candidate_only\"] is True and row[\"public_checked\"] is True\n            assert row[\"lease_sha256\"]==lease_hash and row[\"frame_sha256\"]==FRAME\n            assert type(row[\"sequence\"]) is int and row[\"sequence\"]==count\n            assert row[\"previous_sha256\"]==previous\n            previous=hashlib.sha256(line).hexdigest();count+=1\n    assert count==1859\n    known45=legacy45(spec)[2];known128=pilot128(spec)\n    zeros=[g.four_map()[i] for i in ranks if i in g.four_map()]\n    selected,priority=selection(spec,zeros,known45)\n    assert not set(priority)&(known45|known128)\n    return {\"source_run\":p[\"run_prefix\"],\"old_inputs\":len(prepared),\n            \"original_records\":expected[\"original_records\"],\"covered\":expected[\"covered\"],\n            \"retained_originals\":expected[\"retained_originals\"],\"expected\":expected,\n            \"old_selector_or_lease_reused\":False,\"fresh_check_receipt\":meta(safe(p[\"report\"])),\n            \"batch\":spec[\"_batch\"],\"selected_indices\":priority,\n            \"excluded_pilot_receipt\":meta(safe(spec[\"pilot128\"][\"receipt\"])),\n            \"excluded_pilot_validity_not_replayed_or_expanded\":True}\n\n\ndef legacy45(spec):",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FORCING-PILOT-PRIVATE-COPIES-V1",
+          "new": "MAIN60-FORCING-FANOUT-PRIVATE-COPIES-V1",
+          "count": 1
+        },
+        {
+          "old": "\"old_runtime_or_lease_reused\":False,\"native_game_queries\":0}",
+          "new": "\"old_runtime_or_lease_reused\":False,\"native_game_queries\":0,\"batch\":spec[\"_batch\"]}",
+          "count": 1
+        },
+        {
+          "old": "def bootstrap(spec,out):\n    assert not out.exists()",
+          "new": "def bootstrap(spec,out):\n    output_for(spec,out)\n    assert not out.exists()",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FORCING-PILOT-BOOTSTRAP-V1",
+          "new": "MAIN60-FORCING-FANOUT-BOOTSTRAP-V1",
+          "count": 2
+        },
+        {
+          "old": "\"copies\":copies,\"pool\":old,\"native_game_queries\":0}))",
+          "new": "\"copies\":copies,\"pool\":old,\"native_game_queries\":0,\"batch\":spec[\"_batch\"]}))",
+          "count": 1
+        },
+        {
+          "old": "def prepared_pins(spec,out):\n    report=load(out/\"bootstrap.json\")",
+          "new": "def prepared_pins(spec,out):\n    output_for(spec,out)\n    report=load(out/\"bootstrap.json\")",
+          "count": 1
+        },
+        {
+          "old": "    assert report[\"inputs\"]==inputs(spec)\n    _,copies=copy_metadata(spec,out);assert report[\"copies\"]==copies",
+          "new": "    assert report[\"inputs\"]==inputs(spec) and report[\"batch\"]==spec[\"_batch\"]\n    _,copies=copy_metadata(spec,out);assert report[\"copies\"]==copies",
+          "count": 1
+        }
+      ]
+    },
+    "prepare.py": {
+      "donor": {
+        "git_blob": "f8d6837242f19f7b0cb1c1554973cba9d318564e",
+        "bytes": 10545,
+        "sha256": "44843553d4c89c30cbeb3491479160ac478f79f1014e544f6e5dadeb3e0c11fe"
+      },
+      "result": {
+        "git_blob": "b9aca771022b4b6e682b50147f6f30d2a053f21b",
+        "bytes": 11129,
+        "sha256": "bfb34b0b07b70fc94daa8603afe9a1dae4e7ac659f4145d02366e26779863e98"
+      },
+      "changes": [
+        {
+          "old": "MAIN60-FORCING-PILOT",
+          "new": "MAIN60-FORCING-FANOUT",
+          "count": 6
+        },
+        {
+          "old": "    p.add_argument(\"--authority-sha256\",required=True)",
+          "new": "    p.add_argument(\"--authority-sha256\",required=True)\n    p.add_argument(\"--batch\",type=int,required=True)",
+          "count": 1
+        },
+        {
+          "old": "b.authenticate(a.authority_sha256)",
+          "new": "b.authenticate(a.authority_sha256,a.batch)",
+          "count": 1
+        },
+        {
+          "old": "    assert out==a.output.absolute() and out.is_relative_to(b.HERE/\"runs\") and out!=b.HERE/\"runs\"",
+          "new": "    assert out==a.output.absolute()\n    b.output_for(spec,out)",
+          "count": 1
+        },
+        {
+          "old": "            selected,priority=g.select(zeros,known)",
+          "new": "            selected,priority=b.selection(spec,zeros,known)",
+          "count": 1
+        },
+        {
+          "old": "            structure=g.structure(selected)",
+          "new": "            structure=g.structure(selected)\n            assert structure[\"posts\"]=={} and structure[\"h9\"]=={}\n            assert structure[\"summary\"][\"forced_H8_bindings\"]==0",
+          "count": 1
+        },
+        {
+          "old": "\"selection\":\"unresolved tactical first, then floor-spaced sorted others\",",
+          "new": "\"selection\":\"sorted literal complement, contiguous disjoint 128-parent slice\",\n                         \"batch\":spec[\"_batch\"],\"all_batch_count\":24,\n                         \"known128_zero_intersection\":sorted(b.pilot128(spec)&{t[\"index\"] for t in zeros}),",
+          "count": 1
+        },
+        {
+          "old": "\"eligible_parent_count\":len(zeros)-len(target_data[\"known45_zero_intersection\"]),",
+          "new": "\"known128_zero_intersection\":target_data[\"known128_zero_intersection\"],\n                       \"batch\":spec[\"_batch\"],\n                       \"eligible_parent_count\":len(zeros)-len(target_data[\"known45_zero_intersection\"])-len(target_data[\"known128_zero_intersection\"]),",
+          "count": 1
+        },
+        {
+          "old": "\"selected_parents\":len(selected),\"selected_geometry\":structure[\"summary\"],",
+          "new": "\"selected_parents\":len(selected),\"selected_geometry\":structure[\"summary\"],\"batch\":spec[\"_batch\"],",
+          "count": 1
+        },
+        {
+          "old": "sorted(g.tactical_indices()&{t[\"index\"] for t in zeros}-known)",
+          "new": "sorted(g.tactical_indices()&{t[\"index\"] for t in zeros}-known-b.pilot128(spec))",
+          "count": 1
+        }
+      ]
+    },
+    "preflight.py": {
+      "donor": {
+        "git_blob": "6b197bd78288888cd4b72e55edb88a8f3a01aeff",
+        "bytes": 8882,
+        "sha256": "338280121edf7ed31d9a45e90c144d16c6279d5371f2d117ed419979478dbd43"
+      },
+      "result": {
+        "git_blob": "ddfa09c38a5614c2a38b19c5e990ae946a6e0248",
+        "bytes": 8926,
+        "sha256": "37d3aaa1971ab297edf903e2dadfbd589091e19dcdcf858010970757b4c2ff5a"
+      },
+      "changes": [
+        {
+          "old": "MAIN60-FORCING-PILOT",
+          "new": "MAIN60-FORCING-FANOUT",
+          "count": 1
+        },
+        {
+          "old": "    p.add_argument(\"--authority-sha256\",required=True)",
+          "new": "    p.add_argument(\"--authority-sha256\",required=True)\n    p.add_argument(\"--batch\",type=int,required=True)",
+          "count": 1
+        },
+        {
+          "old": "b.authenticate(a.authority_sha256)",
+          "new": "b.authenticate(a.authority_sha256,a.batch)",
+          "count": 1
+        },
+        {
+          "old": "    assert out.is_relative_to(b.HERE/\"runs\") and out!=b.HERE/\"runs\"",
+          "new": "    b.output_for(spec,out)",
+          "count": 1
+        },
+        {
+          "old": "\"candidate_only\":True,\"complete_source\":False,\"inputs\":pins,",
+          "new": "\"candidate_only\":True,\"complete_source\":False,\"inputs\":pins,\"batch\":spec[\"_batch\"],",
+          "count": 1
+        }
+      ]
+    },
+    "materialize.py": {
+      "donor": {
+        "git_blob": "d4226c6f6c083b41377e2527fd3315505f169beb",
+        "bytes": 20763,
+        "sha256": "9596aca874011d1abd8543e22d9d34f6edf2cdc5554de3b8b96026a2d9acbcaf"
+      },
+      "result": {
+        "git_blob": "4c893fb3560d0fb1a532f5aa1e002a32ae3181f1",
+        "bytes": 21150,
+        "sha256": "cf9e6eec705e1054fa3c266e24dd25b655c01c650d91a41e3b49adc66e5a0332"
+      },
+      "changes": [
+        {
+          "old": "MAIN60-FORCING-PILOT",
+          "new": "MAIN60-FORCING-FANOUT",
+          "count": 10
+        },
+        {
+          "old": "    p.add_argument(\"--authority-sha256\",required=True)",
+          "new": "    p.add_argument(\"--authority-sha256\",required=True)\n    p.add_argument(\"--batch\",type=int,required=True)",
+          "count": 1
+        },
+        {
+          "old": "b.authenticate(a.authority_sha256)",
+          "new": "b.authenticate(a.authority_sha256,a.batch)",
+          "count": 1
+        },
+        {
+          "old": "    assert out.is_relative_to(b.HERE/\"runs\") and out!=b.HERE/\"runs\"",
+          "new": "    b.output_for(spec,out)",
+          "count": 1
+        },
+        {
+          "old": "    selected,priority=g.select(zeros[\"targets\"],known)",
+          "new": "    selected,priority=b.selection(spec,zeros[\"targets\"],known)\n    assert targets[\"batch\"]==zeros[\"batch\"]==spec[\"_batch\"]\n    assert targets[\"known128_zero_intersection\"]==zeros[\"known128_zero_intersection\"]==sorted(b.pilot128(spec)&{t[\"index\"] for t in zeros[\"targets\"]})",
+          "count": 1
+        },
+        {
+          "old": "    assert structure==g.structure(selected) and targets[\"geometry\"]==structure[\"summary\"]",
+          "new": "    assert structure==g.structure(selected) and targets[\"geometry\"]==structure[\"summary\"]\n    assert structure[\"posts\"]=={} and structure[\"h9\"]=={}\n    assert structure[\"summary\"][\"forced_H8_bindings\"]==0",
+          "count": 1
+        },
+        {
+          "old": "\"complete_source\":False,\"inputs\":pins,\"target_indices\":[t[\"index\"] for t in tasks],",
+          "new": "\"complete_source\":False,\"inputs\":pins,\"target_indices\":[t[\"index\"] for t in tasks],\"batch\":spec[\"_batch\"],",
+          "count": 1
+        }
+      ]
+    },
+    "cold.py": {
+      "donor": {
+        "git_blob": "f5f8851f892025aa40e5bb8136b1c54033bc8440",
+        "bytes": 14077,
+        "sha256": "969041357f049dbba328065f9da0ece41e5ac31f9cc9900c17fe15bb9edbf204"
+      },
+      "result": {
+        "git_blob": "03e1170f72e7afa4bf38c66a25228f5806f18798",
+        "bytes": 16099,
+        "sha256": "74d163564d0f82180630505028c313b39c6e83d12884249bb5097bbf5b052d52"
+      },
+      "changes": [
+        {
+          "old": "main60 pilot roots.",
+          "new": "main60 fanout roots.",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FORCING-PILOT",
+          "new": "MAIN60-FORCING-FANOUT",
+          "count": 5
+        },
+        {
+          "old": "MAIN60-FORCING-SEED-PILOT-AUTHORITY-V1",
+          "new": "MAIN60-FORCING-SEED-FANOUT-AUTHORITY-V1",
+          "count": 1
+        },
+        {
+          "old": "    selected_list,priority=g.select(zeros[\"targets\"],known)\n",
+          "new": "    pilot_path=ROOT/spec[\"pilot128\"][\"receipt\"]\n    pilot=read(pilot_path);pilot_targets=read(ROOT/spec[\"pilot128\"][\"targets\"])\n    plan=read(ROOT/spec[\"selection\"][\"plan\"])\n    current=read(ROOT/spec[\"pool\"][\"remaining\"])\n    for name in (spec[\"pilot128\"][\"receipt\"],spec[\"pilot128\"][\"targets\"],\n                 spec[\"selection\"][\"plan\"],spec[\"pool\"][\"remaining\"]):\n        assert meta(ROOT/name)=={k:spec[\"files\"][name][k] for k in (\"bytes\",\"sha256\")}\n        pins[name]=meta(ROOT/name)\n    assert pilot[\"format\"]==\"MAIN60-FORCING-PILOT-COLD-SUBSET-V1\"\n    assert pilot[\"complete_exact_subset\"] is True and pilot[\"root_count\"]==128\n    assert pilot[\"unknown_indices\"]==[] and pilot[\"max_reply_remaining\"]==2\n    assert pilot[\"whole_main60_complete\"] is False and pilot[\"new_opening_claimed\"] is False\n    assert pilot_targets[\"format\"]==\"MAIN60-FORCING-PILOT-TARGETS-V1\"\n    known128=set(pilot[\"complete_indices\"])\n    assert len(known128)==128 and pilot[\"complete_indices\"]==[t[\"index\"] for t in pilot_targets[\"targets\"]]\n    assert all(g.four_map().get(t[\"index\"])==t for t in pilot_targets[\"targets\"])\n    assert pilot[\"proof_inputs\"][spec[\"pilot128\"][\"targets\"]]==meta(ROOT/spec[\"pilot128\"][\"targets\"])\n    assert current[\"candidate_only\"] is True and current[\"complete_source\"] is False\n    assert zeros[\"targets\"]==[g.four_map()[i] for i in current[\"indices\"] if i in g.four_map()]\n    selected_list,priority=g.selected_plan(zeros[\"targets\"],known,known128,spec[\"_batch\"],plan)\n    assert targets[\"batch\"]==zeros[\"batch\"]==spec[\"_batch\"]\n    assert targets[\"known128_zero_intersection\"]==zeros[\"known128_zero_intersection\"]==sorted(known128&{t[\"index\"] for t in zeros[\"targets\"]})\n",
+          "count": 1
+        },
+        {
+          "old": "    assert targets[\"geometry\"]==g.structure(selected_list)[\"summary\"]",
+          "new": "    structure=g.structure(selected_list)\n    assert targets[\"geometry\"]==structure[\"summary\"]\n    assert structure[\"posts\"]=={} and structure[\"h9\"]=={} and structure[\"summary\"][\"forced_H8_bindings\"]==0",
+          "count": 1
+        },
+        {
+          "old": "\"selected_parent_count\":len(selected),\"complete_indices\":complete,\"unknown_indices\":unknown,",
+          "new": "\"selected_parent_count\":len(selected),\"complete_indices\":complete,\"unknown_indices\":unknown,\"batch\":spec[\"_batch\"],",
+          "count": 1
+        },
+        {
+          "old": "    p.add_argument(\"--authority-sha256\",required=True)",
+          "new": "    p.add_argument(\"--authority-sha256\",required=True)\n    p.add_argument(\"--batch\",type=int,required=True)",
+          "count": 1
+        },
+        {
+          "old": "    spec=read(authority)\n",
+          "new": "    spec=read(authority)\n    assert type(a.batch) is int and 0<=a.batch<24\n    assert out.name==\"batch-\"+str(a.batch).zfill(2) and len(out.relative_to(HERE/\"runs\").parts)==2\n    spec[\"_batch\"]=a.batch\n",
+          "count": 1
+        },
+        {
+          "old": "Cold main60 pilot subset deadline",
+          "new": "Cold main60 fanout subset deadline",
+          "count": 1
+        }
+      ]
+    },
+    "driver.py": {
+      "donor": {
+        "git_blob": "49690ffb71641d8839cea5dca9702a673369daca",
+        "bytes": 11829,
+        "sha256": "a6dbf82855ac6fd818bba6a1bfe5f6f54a60a5890f3091cdbb55b86f67bcce3d"
+      },
+      "result": {
+        "git_blob": "82953a514ff5062d224ac54b834519da19101d85",
+        "bytes": 11945,
+        "sha256": "9bfb8019833c6b06f815be12d98636ed7de73e6bd0cd10b34203fca2751b7cc7"
+      },
+      "changes": [
+        {
+          "old": "for the pilot.",
+          "new": "for the forcing fanout.",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FORCING-PILOT",
+          "new": "MAIN60-FORCING-FANOUT",
+          "count": 6
+        },
+        {
+          "old": "MAIN60_FORCING_BUNDLE",
+          "new": "MAIN60_FORCING_FANOUT_BUNDLE",
+          "count": 3
+        },
+        {
+          "old": "    p.add_argument(\"--authority-sha256\",required=True)",
+          "new": "    p.add_argument(\"--authority-sha256\",required=True)\n    p.add_argument(\"--batch\",type=int,required=True)",
+          "count": 1
+        },
+        {
+          "old": "b.authenticate(a.authority_sha256)",
+          "new": "b.authenticate(a.authority_sha256,a.batch)",
+          "count": 1
+        },
+        {
+          "old": "    assert out==a.output.absolute() and out.is_relative_to(b.HERE/\"runs\") and out!=b.HERE/\"runs\"",
+          "new": "    assert out==a.output.absolute()\n    b.output_for(spec,out)",
+          "count": 1
+        },
+        {
+          "old": "\"inputs\":pins,\"files\":files,\"preparation_valid\":preparation_valid,",
+          "new": "\"inputs\":pins,\"files\":files,\"preparation_valid\":preparation_valid,\"batch\":spec[\"_batch\"],",
+          "count": 1
+        },
+        {
+          "old": "\"members\":len(files),\"candidate_only\":True,\"complete_source\":False,",
+          "new": "\"members\":len(files),\"candidate_only\":True,\"complete_source\":False,\"batch\":spec[\"_batch\"],",
+          "count": 1
+        },
+        {
+          "old": "Pinned main60 forcing pilot authenticated; no whole-source claim.",
+          "new": "Pinned main60 forcing fanout batch authenticated; no whole-source claim.",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "unchanged": {
+    "shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    }
+  },
+  "new_files": {
+    "restore.py": {
+      "git_blob": "f749079cbcf9e9fa1a0798a6f0e0c9199ad0832e",
+      "bytes": 4895,
+      "sha256": "85c74867cd6fb4eb061ca6cabfeda6c535ed5c6d8bde6f15089c41ecf2eadfe9"
+    }
+  },
+  "scope": "Private copies only. Actual terminal admission, protected journal commit, finite-child retention and independent recursive terminal replay are preserved. Pool authority and deterministic batch domain are new."
+}

@@ -1,0 +1,101 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-ROOT-OUTER-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "root",
+  "files": {
+    "authority": {
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef",
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969"
+    },
+    "workflow": {
+      "bytes": 16661,
+      "sha256": "7eaf4a31461c714fa80fd805482cfad3f305d09f2094ae66d18dd3b9e0d82e09",
+      "git_blob": "b1d9d0e71a1f87517e186d77c8104c5e503f286f"
+    },
+    "proposal": {
+      "bytes": 5159,
+      "sha256": "bcd4d1a38e48101ba31ea9adbff8ebc3e3974bad8b6060a3b40be77dafd0d39c",
+      "git_blob": "5c50f89cfa6145df3ac4c0d13959678d4be90d57"
+    },
+    "restore": {
+      "bytes": 4895,
+      "sha256": "85c74867cd6fb4eb061ca6cabfeda6c535ed5c6d8bde6f15089c41ecf2eadfe9",
+      "git_blob": "f749079cbcf9e9fa1a0798a6f0e0c9199ad0832e"
+    },
+    "driver": {
+      "bytes": 11945,
+      "sha256": "9bfb8019833c6b06f815be12d98636ed7de73e6bd0cd10b34203fca2751b7cc7",
+      "git_blob": "82953a514ff5062d224ac54b834519da19101d85"
+    }
+  },
+  "basis_checks": {
+    "pool105_files": 160,
+    "pilot107_files": 2,
+    "exact_trees_unchanged": true,
+    "sha_only_pins_resolved": 23,
+    "public17_previously_direct_hashed": true,
+    "accepted002_member_pins_reused": 3,
+    "legacy3_fresh_direct_hashed": true
+  },
+  "domain_check": {
+    "parents": 2963,
+    "batches": 24,
+    "first23_count": 128,
+    "last_count": 19,
+    "H8_bindings": 328893,
+    "exact_match_to_root107_independent_finite_screen": true
+  },
+  "exact_code_delta": {
+    "files": 7,
+    "edits": 57,
+    "all_occurrences_and_results_reproduced": true,
+    "unchanged_shadow_exchange": true,
+    "new_restore_fully_read": true
+  },
+  "exact_workflow_delta": {
+    "edits": 40,
+    "exact_result": true
+  },
+  "peer_core": {
+    "git_blob": "2455a868fcb95a756c2ddd2304434bfa6ab0e278",
+    "bytes": 9321,
+    "sha256": "7e98cb94cd62302024c23079bf5de2f72b92b4ec072abd881e32844b71a9f9b1"
+  },
+  "checks": [
+    "Authenticated all 17 draft files and read the full workflow, restore helper, driver, new pool/batch boundary and cold-domain additions. Exact edits reproduce seven accepted-pilot-derived files and the whole launch workflow.",
+    "The new plan's entire 2,963-index list equals root's independently classified checkpoint107 remainder after exact legacy/pilot exclusions. All 24 slices are exhaustive and disjoint. Peer independently enumerated every one of the 328,893 H8 children as quiet.",
+    "All 160 historical pool files match checkpoint105 and both pilot files match checkpoint107 by immutable-tree identity. The 23 SHA-only historical pins were resolved from 17 independently fetched public files, three accepted002 member identities and three freshly fetched legacy files.",
+    "Pre-import authentication binds every proposal file, all 174 initially present authority files and both source commit ancestors. Both allowed pin shapes always require length/SHA; Git identity is mandatory when supplied.",
+    "Only 31 old001 and 13 exact002 declared paths may be restored. Existing bytes must already match; every resulting file is rehashed. Original saved selectors and retained tables are never restored or adopted.",
+    "Every batch uses explicit numeric identity and a distinct output, restoration path, lease, artifact and completed subset. Target selection is repeated in preparation, materialization and independent cold replay.",
+    "All 45,685 original records are reconstructed from empty and the full selector/classification/retained hashes must match the accepted pool. Newly reconstructed selectors propose shadows only.",
+    "Actual certificate admission, protected fsync journal commits and finite-child retention are preserved. The separate cold process rechecks complete policies on actual boards; partial and missing states cannot receive completion.",
+    "The fixed/prepared/reconstruction closures are 219/228/229, with the peer-reviewed 238 materializer and 87 cold closures. Additional restored inputs are byte-defined premises, never reused worker leases.",
+    "Twenty-four jobs use fail-fast false and max-parallel four, pinned Actions, read-only contents and no persisted credentials. Each phase has process-group TERM/KILL bounds and the unchanged 240 MiB runtime ceiling.",
+    "Guarded export retains every partial candidate, journal, torn tail and diagnostic; a completion marker is written only after a full envelope END. A stopped writer is locked before export. Fallback retry and unconditional artifacts remain.",
+    "Pilot receipts define exclusions only; no pilot payload is altered or reclassified as a new terminal. No single successful job establishes the whole family or main60 source."
+  ],
+  "limits": {
+    "maximum_parents": 128,
+    "batches": 24,
+    "max_parallel": 4,
+    "rss_kib": 245760,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 600,
+    "reconstruction_seconds": 900,
+    "materialization_seconds": 900,
+    "cold_seconds": 1800,
+    "export_seconds": 300,
+    "native_queries": 0
+  },
+  "execution": {
+    "pure_v8_hash_delta_domain_checks": true,
+    "git_immutable_tree_identity": true,
+    "python_native_or_certificate_replay": false,
+    "root_repeated_full_H8_enumeration": false,
+    "whole_source_claim": false,
+    "refs_changed": false
+  },
+  "findings": []
+}

@@ -1,0 +1,127 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-LAUNCH-V1",
+  "bound": true,
+  "candidate_only": true,
+  "complete_source": false,
+  "prefix": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001",
+  "pool_checkpoint": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+  "pilot_checkpoint": "9c64252097905784ce9aa7223aa690de8e4ea421",
+  "maximum_parents": 128,
+  "batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "max_parallel": 4,
+  "total_selected_parents": 2963,
+  "expected_H8_bindings": 328893,
+  "expected_forced_H8": 0,
+  "native_game_queries": 0,
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/README.md": {
+      "git_blob": "c7b438d25855947b4cbeaef8b96791808365babe",
+      "bytes": 5497,
+      "sha256": "10a6d0264f0bfde98ff9f9c409f2cb7227947bad16969cb80aa2ca78c46e5407"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/authority.json": {
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969",
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/boundary.py": {
+      "git_blob": "8d3ed3e3cf60829d50531da45c4ea4faaebac1ba",
+      "bytes": 38241,
+      "sha256": "1954811067b751bd59808c86f405940f5420b5fd86b0ae27b5a215a6e059f799"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/code_delta001.json": {
+      "git_blob": "d208cd830e87ed0c8eb43a4b93160d532680bbb5",
+      "bytes": 32302,
+      "sha256": "2145882527c9cb34bbae9fcc6dc6567b3599aa21a7ad43038eea0a9c0f67ed04"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/cold.py": {
+      "git_blob": "03e1170f72e7afa4bf38c66a25228f5806f18798",
+      "bytes": 16099,
+      "sha256": "74d163564d0f82180630505028c313b39c6e83d12884249bb5097bbf5b052d52"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/driver.py": {
+      "git_blob": "82953a514ff5062d224ac54b834519da19101d85",
+      "bytes": 11945,
+      "sha256": "9bfb8019833c6b06f815be12d98636ed7de73e6bd0cd10b34203fca2751b7cc7"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry.py": {
+      "git_blob": "366d7ce84168060f4c184e779587bbdb6355b923",
+      "bytes": 11842,
+      "sha256": "12c8053fb952176d03b19da7920bee74a036f4c6927449448b2f8cb67b8fff8f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry_screen001.js": {
+      "git_blob": "ee573c5aac6e8571bae88f2888876af5709b2d64",
+      "bytes": 8214,
+      "sha256": "a02807322fa60536e0d5eccf834344763e2f50fea3941cb63994d1752351e97a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry_screen001.json": {
+      "git_blob": "a4c7d0b76ecc12b20ce3341a3c3b8f09dbc9e9dd",
+      "bytes": 826805,
+      "sha256": "7f3665b5954e6da7c3d0727eb9c1583c0d0dacea60f5d4f21190633193f554b8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/materialize.py": {
+      "git_blob": "4c893fb3560d0fb1a532f5aa1e002a32ae3181f1",
+      "bytes": 21150,
+      "sha256": "cf9e6eec705e1054fa3c266e24dd25b655c01c650d91a41e3b49adc66e5a0332"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/preflight.py": {
+      "git_blob": "ddfa09c38a5614c2a38b19c5e990ae946a6e0248",
+      "bytes": 8926,
+      "sha256": "37d3aaa1971ab297edf903e2dadfbd589091e19dcdcf858010970757b4c2ff5a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/prepare.py": {
+      "git_blob": "b9aca771022b4b6e682b50147f6f30d2a053f21b",
+      "bytes": 11129,
+      "sha256": "bfb34b0b07b70fc94daa8603afe9a1dae4e7ac659f4145d02366e26779863e98"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/restore.py": {
+      "git_blob": "f749079cbcf9e9fa1a0798a6f0e0c9199ad0832e",
+      "bytes": 4895,
+      "sha256": "85c74867cd6fb4eb061ca6cabfeda6c535ed5c6d8bde6f15089c41ecf2eadfe9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/shadow_exchange.py": {
+      "git_blob": "0c00f43b7fd8d74091ba1638315079dfd0f913f0",
+      "bytes": 4229,
+      "sha256": "d440841bdca72176cd0fdc76ed05f37eca671d92d6a46e0ccf79f20d19868155"
+    }
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 600,
+    "reconstruction_seconds": 900,
+    "materialization_seconds": 900,
+    "cold_seconds": 1800,
+    "export_seconds": 300,
+    "maximum_parents": 128,
+    "native_queries": 0
+  },
+  "existing_policies_unchanged": true,
+  "whole_main60_claim": false,
+  "scope": "Fresh original-only reconstruction and actual deletion-shadow materialization of one disjoint batch. Independent cold completed-subset replay; partials remain UNKNOWN."
+}

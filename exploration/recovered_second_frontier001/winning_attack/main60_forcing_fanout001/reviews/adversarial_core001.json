@@ -1,0 +1,207 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-CORE-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "adversarial",
+  "scope": "Exact domain, original-only reconstruction, donor/admission and recursive cold-subset boundary. Final workflow lifecycle/export remains a separate review.",
+  "native_execution": false,
+  "certificate_replay": false,
+  "new_source_completion_claim": false,
+  "immutable_targets": {
+    "core_map": {
+      "git_blob": "5bbb5f800707dad740f557af7050ec011308c0c8",
+      "bytes": 3925,
+      "sha256": "4e3fc1813a2562d19dece7e8cb70c929ce970b724032d399ff104db86febcfce"
+    },
+    "authority": {
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969",
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef"
+    },
+    "mechanical_delta": {
+      "git_blob": "d208cd830e87ed0c8eb43a4b93160d532680bbb5",
+      "bytes": 32302,
+      "sha256": "2145882527c9cb34bbae9fcc6dc6567b3599aa21a7ad43038eea0a9c0f67ed04"
+    }
+  },
+  "exact_file_delta": [
+    {
+      "file": "geometry.py",
+      "donor": {
+        "git_blob": "a3d6121cede1596c92b4a2c2240f38fad269a10a",
+        "bytes": 10843,
+        "sha256": "3ec539f89ec2511eddcdf756e161787d5ca0bdcd8d2d4e5f66a880ec2edb8140"
+      },
+      "result": {
+        "git_blob": "366d7ce84168060f4c184e779587bbdb6355b923",
+        "bytes": 11842,
+        "sha256": "12c8053fb952176d03b19da7920bee74a036f4c6927449448b2f8cb67b8fff8f"
+      },
+      "declared_edits": 2,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "boundary.py",
+      "donor": {
+        "git_blob": "f6c36501ae3a6780a5cc49736ff51e6bd0cb19c1",
+        "bytes": 27483,
+        "sha256": "8805ae451e9d79c019ad991f7a2e5ade03d0c83f37db506418f748dfbfff0888"
+      },
+      "result": {
+        "git_blob": "8d3ed3e3cf60829d50531da45c4ea4faaebac1ba",
+        "bytes": 38241,
+        "sha256": "1954811067b751bd59808c86f405940f5420b5fd86b0ae27b5a215a6e059f799"
+      },
+      "declared_edits": 15,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "prepare.py",
+      "donor": {
+        "git_blob": "f8d6837242f19f7b0cb1c1554973cba9d318564e",
+        "bytes": 10545,
+        "sha256": "44843553d4c89c30cbeb3491479160ac478f79f1014e544f6e5dadeb3e0c11fe"
+      },
+      "result": {
+        "git_blob": "b9aca771022b4b6e682b50147f6f30d2a053f21b",
+        "bytes": 11129,
+        "sha256": "bfb34b0b07b70fc94daa8603afe9a1dae4e7ac659f4145d02366e26779863e98"
+      },
+      "declared_edits": 10,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "preflight.py",
+      "donor": {
+        "git_blob": "6b197bd78288888cd4b72e55edb88a8f3a01aeff",
+        "bytes": 8882,
+        "sha256": "338280121edf7ed31d9a45e90c144d16c6279d5371f2d117ed419979478dbd43"
+      },
+      "result": {
+        "git_blob": "ddfa09c38a5614c2a38b19c5e990ae946a6e0248",
+        "bytes": 8926,
+        "sha256": "37d3aaa1971ab297edf903e2dadfbd589091e19dcdcf858010970757b4c2ff5a"
+      },
+      "declared_edits": 5,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "materialize.py",
+      "donor": {
+        "git_blob": "d4226c6f6c083b41377e2527fd3315505f169beb",
+        "bytes": 20763,
+        "sha256": "9596aca874011d1abd8543e22d9d34f6edf2cdc5554de3b8b96026a2d9acbcaf"
+      },
+      "result": {
+        "git_blob": "4c893fb3560d0fb1a532f5aa1e002a32ae3181f1",
+        "bytes": 21150,
+        "sha256": "cf9e6eec705e1054fa3c266e24dd25b655c01c650d91a41e3b49adc66e5a0332"
+      },
+      "declared_edits": 7,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "cold.py",
+      "donor": {
+        "git_blob": "f5f8851f892025aa40e5bb8136b1c54033bc8440",
+        "bytes": 14077,
+        "sha256": "969041357f049dbba328065f9da0ece41e5ac31f9cc9900c17fe15bb9edbf204"
+      },
+      "result": {
+        "git_blob": "03e1170f72e7afa4bf38c66a25228f5806f18798",
+        "bytes": 16099,
+        "sha256": "74d163564d0f82180630505028c313b39c6e83d12884249bb5097bbf5b052d52"
+      },
+      "declared_edits": 9,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    },
+    {
+      "file": "driver.py",
+      "donor": {
+        "git_blob": "49690ffb71641d8839cea5dca9702a673369daca",
+        "bytes": 11829,
+        "sha256": "a6dbf82855ac6fd818bba6a1bfe5f6f54a60a5890f3091cdbb55b86f67bcce3d"
+      },
+      "result": {
+        "git_blob": "82953a514ff5062d224ac54b834519da19101d85",
+        "bytes": 11945,
+        "sha256": "9bfb8019833c6b06f815be12d98636ed7de73e6bd0cd10b34203fca2751b7cc7"
+      },
+      "declared_edits": 9,
+      "all_occurrence_counts_and_final_bytes_reproduced": true
+    }
+  ],
+  "independent_geometry": {
+    "script": {
+      "git_blob": "bdd2759a8e8b2e92294b40b996e43e64edbc0874",
+      "bytes": 6641,
+      "sha256": "06fd798ec9945ed63439f755cce2975759d5dec1ba81488707de1bc01225b148"
+    },
+    "result": {
+      "git_blob": "70c3d9c73586c3f4c11e33f15dbb5eea6592dec8",
+      "bytes": 1657,
+      "sha256": "737d868fc41b22786ca31b68fbe416069f857a1142a4a2a0a4a7ecbc9f643aa0"
+    },
+    "checked": "Endpoint/direction-generated 109 lines and pairwise intersection bound; independently generated every single-four colex board, all exact current/excluded roots, all24 slices and every328893 actual H8 binding.",
+    "counts": {
+      "global_single_fours": 5223,
+      "global_wins": 11,
+      "global_tactical_parents": 108,
+      "current_required_zeros": 7087,
+      "current_four_zeros": 3121,
+      "legacy45_intersection": 31,
+      "pilot128_intersection": 127,
+      "selected": 2963,
+      "batches": 24,
+      "full_batches": 23,
+      "last_batch": 19,
+      "actual_H8_bindings": 328893,
+      "actual_H8_wins": 0,
+      "actual_H8_fours": 0,
+      "actual_H8_forks": 0
+    }
+  },
+  "input_boundaries": {
+    "accepted_pool_checkpoint": "12a41752e3cb5d1d96acf943a3686fe8bae5d62b",
+    "pilot_checkpoint": "9c64252097905784ce9aa7223aa690de8e4ea421",
+    "all_prior_pilot_file_pins_unchanged": true,
+    "old_static_inputs": 130,
+    "old_prepared_inputs": 175,
+    "current_static_inputs_including_authority": 219,
+    "current_prepared_inputs": 228,
+    "exact_175_map_independently_rebuilt_from_preparation": true,
+    "current_original_records": 45685,
+    "current_retained_originals": 45490,
+    "current_candidate_covered": 7153147,
+    "all_selectors_flags_retained_rows_freshly_rebuilt_and_full_hash_compared": true,
+    "saved_arrays_are_comparison_only": true,
+    "pilot_receipt_is_exact_exclusion_domain_only": true,
+    "historical_failed_XY_status_preserved": true
+  },
+  "findings": [
+    "All57 declared edits reproduce the complete seven donor-derived files; frozen shadow_exchange and public/native admission implementations are unchanged.",
+    "The current3121 single-four zero set is independently bound to accepted002 remaining indices. Exactly31 legacy and127 pilot intersections are removed; the remaining2963 parents form disjoint exhaustive contiguous128-parent slices, with19 in the last batch.",
+    "The selected parents have no post-block open-three. Every one of their111 legal next-X states was independently checked: none is winning, a single/double four, or a quiet fork. No new H9 child is required by this partition.",
+    "Bootstrap first validates both old successful151-input and current175-input history, then uses a fresh batch-specific output. Every prior pilot pin and all130/175 current history pins remain identical.",
+    "Reconstruction consumes exact original-row journals only, requires all45685 probe occurrences,45490 retained rows,7153147 candidate coverage and exact complete selector/classification/retained hashes. Old selectors never become inputs.",
+    "Shadow selectors are hints. Every used donor is checked on its shadow board; every returned allocation is separately checked on the actual equal-mark board before protected journal fsync and grouped installation. Exact full X/O keys and aliases are preserved.",
+    "Resumed journal entries are freshly checked before installation. A torn tail is preserved explicitly; missing children remain UNKNOWN. Batch output path, target indices, lease and prepared pins prevent cross-batch adoption.",
+    "The independent cold checker imports only geometry and pinned public checker/runtime. It reconstructs the literal selected domain, exhausts all111 children (and every109 child if a nested policy is retained), checks every actual terminal, enforces depth, full-board pure DRAW and runtime restoration.",
+    "A cold receipt covers only complete literal roots and retains the exact unknown list. It does not expand the excluded legacy/pilot receipts or imply all main60 roots or an opening are complete."
+  ],
+  "limits_unchanged": {
+    "rss_kib": 245760,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 600,
+    "reconstruction_seconds": 900,
+    "materialization_seconds": 900,
+    "cold_seconds": 1800,
+    "export_seconds": 300,
+    "maximum_parents": 128,
+    "native_queries": 0
+  },
+  "limitations": [
+    "No Python/native search or source replay was executed in this review.",
+    "No union or whole-main60 completion is inferred.",
+    "Final restoration workflow, process cleanup and transport are reviewed separately."
+  ]
+}

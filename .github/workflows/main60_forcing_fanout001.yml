@@ -1,0 +1,279 @@
+name: Bounded main60 forcing fanout
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main60_forcing_fanout001.yml'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/shadow_exchange.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/boundary.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/prepare.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/preflight.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/materialize.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/cold.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/driver.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/restore.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/authority.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/proposal.json'
+permissions:
+  contents: read
+concurrency:
+  group: main60-forcing-fanout001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  forcing:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - batch: 0
+            label: '00'
+          - batch: 1
+            label: '01'
+          - batch: 2
+            label: '02'
+          - batch: 3
+            label: '03'
+          - batch: 4
+            label: '04'
+          - batch: 5
+            label: '05'
+          - batch: 6
+            label: '06'
+          - batch: 7
+            label: '07'
+          - batch: 8
+            label: '08'
+          - batch: 9
+            label: '09'
+          - batch: 10
+            label: '10'
+          - batch: 11
+            label: '11'
+          - batch: 12
+            label: '12'
+          - batch: 13
+            label: '13'
+          - batch: 14
+            label: '14'
+          - batch: 15
+            label: '15'
+          - batch: 16
+            label: '16'
+          - batch: 17
+            label: '17'
+          - batch: 18
+            label: '18'
+          - batch: 19
+            label: '19'
+          - batch: 20
+            label: '20'
+          - batch: 21
+            label: '21'
+          - batch: 22
+            label: '22'
+          - batch: 23
+            label: '23'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TASK_BATCH: ${{ matrix.batch }}
+      TASK_PACKAGE: exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001
+      TASK_OUTPUT: exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}/batch-${{ matrix.label }}
+      TASK_RESTORE_OUTPUT: exploration/recovered_second_frontier001/components/main60_xy_fresh_check001/runs/fanout-forcing-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.label }}
+      TASK_RESTORE_LOG: exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/restoration/actions-${{ github.run_id }}-${{ github.run_attempt }}/batch-${{ matrix.label }}/bootstrap.log
+      TASK_AUTHORITY_SHA256: '2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef'
+      TASK_AUTHORITY_BLOB: '00eedfeec08961b545c54ffab6c14a2214757969'
+      TASK_PROPOSAL_SHA256: 'bcd4d1a38e48101ba31ea9adbff8ebc3e3974bad8b6060a3b40be77dafd0d39c'
+      TASK_PROPOSAL_BLOB: '5c50f89cfa6145df3ac4c0d13959678d4be90d57'
+      TASK_POOL_CHECKPOINT: '12a41752e3cb5d1d96acf943a3686fe8bae5d62b'
+      TASK_PILOT_CHECKPOINT: '9c64252097905784ce9aa7223aa690de8e4ea421'
+    steps:
+      - name: Checkout the exact reviewed fanout delivery
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Authenticate code and all existing immutable pool inputs
+        id: code
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import ast, hashlib, json, os, re, subprocess
+          from pathlib import Path
+          root=Path.cwd().resolve();package=root/os.environ["TASK_PACKAGE"]
+          for key,width in (("TASK_AUTHORITY_SHA256",64),("TASK_AUTHORITY_BLOB",40),
+                            ("TASK_PROPOSAL_SHA256",64),("TASK_PROPOSAL_BLOB",40),
+                            ("TASK_POOL_CHECKPOINT",40),("TASK_PILOT_CHECKPOINT",40)):
+              assert re.fullmatch("[0-9a-f]{"+str(width)+"}",os.environ[key]),"Unbound pilot template"
+          def checked(path,pin):
+              assert set(pin) in ({"bytes","sha256"},{"bytes","sha256","git_blob"})
+              assert path.resolve()==path and path.is_file() and not path.is_symlink()
+              h=hashlib.sha256();size=0
+              with path.open("rb") as stream:
+                  for raw in iter(lambda:stream.read(1<<20),b""):
+                      h.update(raw);size+=len(raw)
+              assert size==pin["bytes"] and h.hexdigest()==pin["sha256"],str(path)
+              if "git_blob" in pin:
+                  raw=path.read_bytes()
+                  assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==pin["git_blob"]
+          def authenticated(name,sha,blob):
+              path=package/name;raw=path.read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==sha
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==blob
+              return json.loads(raw)
+          proposal=authenticated("proposal.json",os.environ["TASK_PROPOSAL_SHA256"],os.environ["TASK_PROPOSAL_BLOB"])
+          assert proposal["format"]=="MAIN60-FORCING-FANOUT-LAUNCH-V1" and proposal["bound"] is True
+          assert proposal["candidate_only"] is True and proposal["complete_source"] is False
+          assert proposal["maximum_parents"]==128 and proposal["native_game_queries"]==0
+          assert proposal["batches"]==list(range(24)) and proposal["max_parallel"]==4
+          assert 0<=int(os.environ["TASK_BATCH"])<24
+          for name,pin in proposal["files"].items():
+              assert not Path(name).is_absolute() and ".." not in Path(name).parts
+              checked(root/name,pin)
+              if name.endswith(".py"):ast.parse((root/name).read_bytes(),filename=name)
+          spec=authenticated("authority.json",os.environ["TASK_AUTHORITY_SHA256"],os.environ["TASK_AUTHORITY_BLOB"])
+          assert spec["format"]=="MAIN60-FORCING-SEED-FANOUT-AUTHORITY-V1" and spec["bound"] is True
+          assert spec["candidate_only"] is True and spec["complete_source"] is False
+          assert spec["planning_checkpoint"]=="12a41752e3cb5d1d96acf943a3686fe8bae5d62b"
+          assert spec["pool"]["source_checkpoint"]==proposal["pool_checkpoint"]==os.environ["TASK_POOL_CHECKPOINT"]
+          assert spec["pool"]["fresh_final_reconstruction_required"] is True
+          assert spec["limits"]=={"rss_kib":245760,"bootstrap_seconds":300,"preflight_seconds":600,
+              "reconstruction_seconds":900,"materialization_seconds":900,"cold_seconds":1800,
+              "export_seconds":300,"maximum_parents":128,"native_queries":0}
+          assert spec["pilot128"]["source_checkpoint"]==os.environ["TASK_PILOT_CHECKPOINT"]
+          for ref in (spec["planning_checkpoint"],spec["pool"]["source_checkpoint"],spec["pilot128"]["source_checkpoint"]):
+              subprocess.run(["git","merge-base","--is-ancestor",ref,os.environ["GITHUB_SHA"]],check=True)
+          fresh=spec["prior_pool"]["fresh_check"]
+          assert fresh["kind"]=="MAIN60-XY-RECOVERY-FRESH-CHECK-V1"
+          assert fresh["authority_sha256"]=="911e96339878f38bbe516c20fe6c3557cd3eeca7515a5f5d8dc36b1b22999603"
+          assert fresh["run_id"]==49020563251 and fresh["job_id"]==150780937624 and fresh["attempt"]==1
+          assert fresh["head"]=="9d5c826fe8e45a7f7f7035d1b983c7fa408360a9"
+          checked(root/fresh["authority"],spec["files"][fresh["authority"]])
+          assert spec["files"][fresh["authority"]]["sha256"]==fresh["authority_sha256"]
+          checked(root/fresh["bootstrap"],spec["files"][fresh["bootstrap"]])
+          prior_boot=json.loads((root/fresh["bootstrap"]).read_bytes())
+          assert prior_boot["format"]=="MAIN60-XY-FRESH-CHECK-BOOTSTRAP-V1"
+          assert prior_boot["candidate_only"] is True and prior_boot["complete_source"] is False
+          assert prior_boot["failed_output_and_lease_preserved"] is True
+          restored={**prior_boot["source_records"],**prior_boot["restored_generated"]}
+          assert len(prior_boot["source_records"])==18 and len(prior_boot["restored_generated"])==13
+          assert len(restored)==31 and restored==spec["prior_pool"]["restored_inputs"]
+          old_run=spec["prior_pool"]["run_prefix"]
+          assert old_run=="exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1"
+          assert all(name.startswith(old_run+"/") for name in restored)
+          checked(root/spec["pool"]["preparation"],spec["files"][spec["pool"]["preparation"]])
+          source_preparation=json.loads((root/spec["pool"]["preparation"]).read_bytes())
+          latest_copies={**source_preparation["copies"],**source_preparation["history_bootstrap"]}
+          assert len(latest_copies)==13 and latest_copies==spec["pool"]["restored_latest"]
+          assert not set(restored)&set(latest_copies)
+          assert all(n.startswith(spec["pool"]["run_prefix"]+"/") for n in latest_copies)
+          restored={**restored,**latest_copies}
+          assert len(restored)==44 and len(spec["files"])==218 and set(restored)<=set(spec["files"])
+          for name,pin in spec["files"].items():
+              assert not Path(name).is_absolute() and ".." not in Path(name).parts
+              if name in restored:
+                  assert {k:pin[k] for k in ("bytes","sha256")}==restored[name]
+                  if (root/name).exists():checked(root/name,pin)
+                  continue
+              checked(root/name,pin)
+              if name not in proposal["files"]:
+                  basis=(spec["pilot128"]["source_checkpoint"] if name in (spec["pilot128"]["receipt"],spec["pilot128"]["targets"]) else spec["pool"]["source_checkpoint"])
+                  historical=subprocess.check_output(["git","show",basis+":"+name])
+                  assert len(historical)==pin["bytes"] and hashlib.sha256(historical).hexdigest()==pin["sha256"],name
+          for name in spec["absent_initializers"]:assert not (root/name).exists()
+          PY
+      - name: Restore exact archived originals without replay or search
+        id: restore
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          mkdir -p "$(dirname "$TASK_RESTORE_LOG")"
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u exploration/recovered_second_frontier001/components/main60_xy_fresh_check001/check.py bootstrap --authority-sha256 911e96339878f38bbe516c20fe6c3557cd3eeca7515a5f5d8dc36b1b22999603 --output "$TASK_RESTORE_OUTPUT" 2>&1 | tee "$TASK_RESTORE_LOG"
+          timeout --signal=TERM --kill-after=15s 60s python3 -B -u "$TASK_PACKAGE/restore.py" --authority-sha256 "$TASK_AUTHORITY_SHA256"
+          python3 -B - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path.cwd().resolve();package=root/os.environ["TASK_PACKAGE"]
+          authority=(package/"authority.json").read_bytes()
+          assert hashlib.sha256(authority).hexdigest()==os.environ["TASK_AUTHORITY_SHA256"]
+          spec=json.loads(authority);fresh=spec["prior_pool"]["fresh_check"]
+          reference=root/fresh["bootstrap"];restored=root/os.environ["TASK_RESTORE_OUTPUT"]/"bootstrap.json"
+          assert restored.is_file() and not restored.is_symlink()
+          assert restored.read_bytes()==reference.read_bytes(),"Restored bootstrap differs from accepted fresh-only evidence"
+          for name,pin in spec["files"].items():
+              path=root/name
+              assert path.resolve()==path and path.is_file() and not path.is_symlink()
+              h=hashlib.sha256();size=0
+              with path.open("rb") as stream:
+                  for raw in iter(lambda:stream.read(1<<20),b""):
+                      h.update(raw);size+=len(raw)
+              assert size==pin["bytes"] and h.hexdigest()==pin["sha256"],name
+          PY
+          python3 -B -u "$TASK_PACKAGE/driver.py" authenticate --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT"
+      - name: Authenticate accepted XY002 and create a fresh batch runtime
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$TASK_PACKAGE/prepare.py" bootstrap --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT"
+          mkdir -p "$TASK_OUTPUT/logs"
+      - name: Fresh full geometry and actual exchange preflight
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 630s python3 -B -u "$TASK_PACKAGE/preflight.py" --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT" 2>&1 | tee "$TASK_OUTPUT/logs/preflight.log"
+      - name: Reconstruct every original and derive exact unresolved fours
+        timeout-minutes: 17
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 930s python3 -B -u "$TASK_PACKAGE/prepare.py" reconstruct --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT" 2>&1 | tee "$TASK_OUTPUT/logs/reconstruction.log"
+      - name: Materialize checked shadows without Finder queries
+        id: materialize
+        timeout-minutes: 17
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 960s python3 -B -u "$TASK_PACKAGE/materialize.py" --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT" --seconds 900 2>&1 | tee "$TASK_OUTPUT/logs/materialize.log"
+      - name: Identify recursively complete exact parents
+        id: subset
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 60s python3 -B -u "$TASK_PACKAGE/driver.py" status --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT"
+      - name: Independent cold replay of all complete finite parents
+        if: ${{ success() && steps.subset.outputs.count != '0' }}
+        timeout-minutes: 32
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 1830s python3 -B -u "$TASK_PACKAGE/cold.py" --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT" --seconds 1800 2>&1 | tee "$TASK_OUTPUT/logs/cold.log"
+      - name: Export every new stopped partial and complete policy
+        if: ${{ always() && steps.restore.outcome == 'success' }}
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$TASK_PACKAGE/driver.py" export --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT"
+      - name: Retry an interrupted final recovery envelope
+        if: ${{ always() && steps.restore.outcome == 'success' }}
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          if [ ! -f "$TASK_OUTPUT/exports/log_complete.json" ]; then
+            timeout --signal=TERM --kill-after=15s 300s python3 -B -u "$TASK_PACKAGE/driver.py" export --authority-sha256 "$TASK_AUTHORITY_SHA256" --batch "$TASK_BATCH" --output "$TASK_OUTPUT"
+          fi
+      - name: Preserve full raw candidates logs and fresh preparation arrays
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-forcing-fanout001-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.label }}
+          path: |
+            exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/
+            ${{ env.TASK_RESTORE_OUTPUT }}/
+          retention-days: 30
+          compression-level: 6
+          if-no-files-found: warn

@@ -1,0 +1,55 @@
+{
+  "format": "CHECKPOINT109-MAIN60-FORCING-LAUNCH-V1",
+  "parent": "d43bbca115e90ae48fa7419bdf34301c8c9e06ad",
+  "delivery": {
+    "bytes": 8494,
+    "sha256": "b0207538e9933eaa308dc1b3be0c23bcb0be434d6e1889da5fa5842404356344",
+    "git_blob": "0c4a7d8844fb9be8acbfd1523958d570ee60bd39"
+  },
+  "core_review": {
+    "bytes": 9321,
+    "sha256": "7e98cb94cd62302024c23079bf5de2f72b92b4ec072abd881e32844b71a9f9b1",
+    "git_blob": "2455a868fcb95a756c2ddd2304434bfa6ab0e278"
+  },
+  "root_outer": {
+    "bytes": 5362,
+    "sha256": "eb571b2fb778a5bd453474765e44c28bb40d6513b78b1601e3395a37a7c32c9c",
+    "git_blob": "edf02f00868638150e807b2945c6da54802be40b"
+  },
+  "immutable_bases": {
+    "pool105_files": 160,
+    "pilot107_files": 2,
+    "exact_trees_unchanged": true,
+    "sha_only_pins_resolved": 23,
+    "public17_previously_direct_hashed": true,
+    "accepted002_member_pins_reused": 3,
+    "legacy3_fresh_direct_hashed": true
+  },
+  "literal_plan": {
+    "parents": 2963,
+    "batches": 24,
+    "first23_count": 128,
+    "last_count": 19,
+    "H8_bindings": 328893,
+    "exact_match_to_root107_independent_finite_screen": true
+  },
+  "all22_files_exact": true,
+  "code_edits": 57,
+  "workflow_edits": 40,
+  "additional_peer_outer_review_pending": true,
+  "scope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "native_queries": 0,
+    "whole_main60_claim": false
+  },
+  "input_closures": {
+    "fixed": 219,
+    "prepared": 228,
+    "reconstruction": 229,
+    "materializer": 238,
+    "cold": 87
+  },
+  "batches": 24,
+  "max_parallel": 4
+}
