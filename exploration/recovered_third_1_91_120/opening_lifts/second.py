@@ -2,7 +2,9 @@
 if not __debug__:
     raise RuntimeError('Assertions required')
 from copy import deepcopy
+from functools import lru_cache
 import gc
+import json
 from pathlib import Path
 from . import domains as d, strategy as third, old_fourths as old
 
@@ -54,6 +56,17 @@ def geometry():
             'canonical_new_third':sorted(d.P),'line_maps_checked':2,
             'binding_sha256':digest.hexdigest()}
 
+@lru_cache(maxsize=1)
+def _validated_source_inputs():
+    """Validate source contracts once; callers rehash every pinned file."""
+    parts=[]
+    for module,name in ((third,'verified.json'),(old,'old_fourths_verified.json')):
+        path=HERE/name;pin=d.meta(path)
+        receipt=module.completed_receipt()
+        assert d.meta(path)==pin
+        parts.extend((receipt['proof_inputs'],{str(path.relative_to(ROOT)):pin}))
+    return d.encoded(third.merge(*parts))
+
 def input_pins():
     paths={HERE/name for name in CODE}|{HERE/'second_geometry.json'}
     for path in tuple(paths):
@@ -61,7 +74,7 @@ def input_pins():
             if parent==ROOT:break
             init=parent/'__init__.py'
             if init.is_file():paths.add(init)
-    return third.merge(third.proof_inputs(),old.proof_inputs(),
+    return third.merge(json.loads(_validated_source_inputs()),
                        {str(p.relative_to(ROOT)):d.meta(p) for p in paths})
 
 def completed_receipt():

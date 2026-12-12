@@ -18,3 +18,11 @@ outcome remain separate obligations. No uniform early-handoff bound is claimed.
 Six fresh subprocess fixtures compare entire actual plays in both coordinate
 orientations while preserving each opaque canonical source state. All phases
 use the same current proof inputs; prior phase reports cannot be reused.
+
+Source contracts are fully validated once per process, including their completed
+receipts. The cached representation is immutable encoded bytes. Each caller gets
+a fresh decoded pin map, and the ordinary merge rehashes every current pinned file
+on every check. Source receipt files are checked both before and after contract
+validation. A failed validation is never cached. Default source constructors
+remain unchanged. Each fresh paired fixture has a 600-second timeout and retains
+the 384 MiB RSS limit.

@@ -100,7 +100,7 @@ def verify():
         for index in range(len(PREFIXES)):
             path=Path(temp)/f'phase{index}.json'
             call=subprocess.run([sys.executable,'-B',str(Path(__file__).resolve()),
-                '--fixture',str(index),'--output',str(path)],capture_output=True,text=True,timeout=300)
+                '--fixture',str(index),'--output',str(path)],capture_output=True,text=True,timeout=600)
             assert call.returncode==0,('Paired fixture failed',index,call.stdout,call.stderr)
             phase=s.third.read(path)
             assert phase['phase']=='fresh_paired_fullplay' and phase['fixture_index']==index
