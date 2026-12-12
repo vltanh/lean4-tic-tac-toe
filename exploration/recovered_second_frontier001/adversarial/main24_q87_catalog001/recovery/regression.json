@@ -1,0 +1,35 @@
+{
+  "format": "MAIN24-Q87-CONSUMER-REGRESSION-V1",
+  "tests": [
+    {
+      "name": "actual authenticated source log",
+      "accepted": true
+    },
+    {
+      "name": "two byte-identical envelopes",
+      "accepted": true
+    },
+    {
+      "name": "bad chunk ordinal",
+      "accepted": false
+    },
+    {
+      "name": "missing envelope end",
+      "accepted": false
+    },
+    {
+      "name": "changed envelope digest",
+      "accepted": false
+    },
+    {
+      "name": "changed authority bytes",
+      "accepted": false
+    },
+    {
+      "name": "complete flag cannot be weakened",
+      "accepted": false
+    }
+  ],
+  "passed": 7,
+  "native_or_certificate_execution": false
+}

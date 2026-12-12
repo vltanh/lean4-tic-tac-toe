@@ -1,0 +1,5638 @@
+{
+  "format": "MAIN60-FOUR-QUIET-LITERAL-GEOMETRY-V1",
+  "geometry_only": true,
+  "complete_source": false,
+  "base": [
+    0,
+    1,
+    120
+  ],
+  "before_o6": [
+    4,
+    31,
+    33,
+    60,
+    62,
+    91
+  ],
+  "lines": 109,
+  "parents": 4,
+  "legal_O7_choices_per_parent": 112,
+  "H8_children_per_O7": 111,
+  "all_actual_H8_bindings_checked": 49728,
+  "tasks": [
+    {
+      "index": 2369,
+      "x7": [
+        0,
+        1,
+        6,
+        17,
+        18,
+        19,
+        120
+      ],
+      "xy_index": 1088383,
+      "initial_open_threes": [
+        [
+          12,
+          24
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "best_replies": [
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 11,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 21,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 12,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 11,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 21,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                11,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 24,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 11,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 21,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                11,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 11,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 21,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                11,
+                15,
+                16
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 11,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "xp": 12,
+              "holes": [
+                24
+              ],
+              "fork": false,
+              "safe_replies": [
+                24
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 21,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                11,
+                15,
+                16
+              ]
+            },
+            {
+              "xp": 24,
+              "holes": [
+                12
+              ],
+              "fork": false,
+              "safe_replies": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "q24": {
+        "reply": 24,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 11,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              15,
+              16,
+              21
+            ]
+          },
+          {
+            "xp": 15,
+            "holes": [
+              16
+            ],
+            "fork": false,
+            "safe_replies": [
+              16
+            ]
+          },
+          {
+            "xp": 16,
+            "holes": [
+              15
+            ],
+            "fork": false,
+            "safe_replies": [
+              15
+            ]
+          },
+          {
+            "xp": 21,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              11,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "q104": {
+        "reply": 104,
+        "H8_xwins": 0,
+        "H8_single_fours": 4,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 11,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              15,
+              16,
+              21
+            ]
+          },
+          {
+            "xp": 12,
+            "holes": [
+              24
+            ],
+            "fork": false,
+            "safe_replies": [
+              24
+            ]
+          },
+          {
+            "xp": 15,
+            "holes": [
+              16
+            ],
+            "fork": false,
+            "safe_replies": [
+              16
+            ]
+          },
+          {
+            "xp": 16,
+            "holes": [
+              15
+            ],
+            "fork": false,
+            "safe_replies": [
+              15
+            ]
+          },
+          {
+            "xp": 21,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              11,
+              15,
+              16
+            ]
+          },
+          {
+            "xp": 24,
+            "holes": [
+              12
+            ],
+            "fork": false,
+            "safe_replies": [
+              12
+            ]
+          }
+        ]
+      },
+      "all_replies_summary": [
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 7,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 8,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 9,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 10,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 11,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 12,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 13,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 14,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 20,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 21,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 22,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 23,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 24,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 25,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 26,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 27,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 28,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 29,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 30,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 32,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 34,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 35,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 36,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 37,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 38,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 39,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 40,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 41,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 42,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 43,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 44,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 45,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 46,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 47,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 48,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 49,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 50,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 51,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 52,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 53,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 54,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 55,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 56,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 57,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 58,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 59,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 61,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 63,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 64,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 65,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 66,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 67,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 68,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 69,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 70,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 71,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 72,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 73,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 74,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 77,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 78,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 79,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 80,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 81,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 82,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 83,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 84,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 85,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 86,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 87,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 88,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 89,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 90,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 92,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 93,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 94,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 95,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 96,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 97,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 98,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 99,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 100,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 101,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 102,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 103,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 104,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 105,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 106,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 107,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 108,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 109,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 110,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 111,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 112,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 113,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 114,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 115,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 116,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 117,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 118,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 119,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 121,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 122,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 123,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 124,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        }
+      ]
+    },
+    {
+      "index": 2373,
+      "x7": [
+        0,
+        1,
+        10,
+        17,
+        18,
+        19,
+        120
+      ],
+      "xy_index": 1088405,
+      "initial_open_threes": [
+        [
+          15,
+          16
+        ]
+      ],
+      "best_replies": [
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": []
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": []
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 20,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 5,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                20
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 20,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                5,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 5,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                20
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 20,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                5,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 6,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 5,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                20
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 20,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                5,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 7,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 5,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                15,
+                16,
+                20
+              ]
+            },
+            {
+              "xp": 15,
+              "holes": [
+                16
+              ],
+              "fork": false,
+              "safe_replies": [
+                16
+              ]
+            },
+            {
+              "xp": 16,
+              "holes": [
+                15
+              ],
+              "fork": false,
+              "safe_replies": [
+                15
+              ]
+            },
+            {
+              "xp": 20,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                5,
+                15,
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "q24": {
+        "reply": 24,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 5,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              15,
+              16,
+              20
+            ]
+          },
+          {
+            "xp": 15,
+            "holes": [
+              16
+            ],
+            "fork": false,
+            "safe_replies": [
+              16
+            ]
+          },
+          {
+            "xp": 16,
+            "holes": [
+              15
+            ],
+            "fork": false,
+            "safe_replies": [
+              15
+            ]
+          },
+          {
+            "xp": 20,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              5,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "q104": {
+        "reply": 104,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 5,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              15,
+              16,
+              20
+            ]
+          },
+          {
+            "xp": 15,
+            "holes": [
+              16
+            ],
+            "fork": false,
+            "safe_replies": [
+              16
+            ]
+          },
+          {
+            "xp": 16,
+            "holes": [
+              15
+            ],
+            "fork": false,
+            "safe_replies": [
+              15
+            ]
+          },
+          {
+            "xp": 20,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              5,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "all_replies_summary": [
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 6,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 7,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 8,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 9,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 11,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 12,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 13,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 14,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 20,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 21,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 22,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 23,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 24,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 25,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 26,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 27,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 28,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 29,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 30,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 32,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 34,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 35,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 36,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 37,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 38,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 39,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 40,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 41,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 42,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 43,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 44,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 45,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 46,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 47,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 48,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 49,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 50,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 51,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 52,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 53,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 54,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 55,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 56,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 57,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 58,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 59,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 61,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 63,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 64,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 65,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 66,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 67,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 68,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 69,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 70,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 71,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 72,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 73,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 74,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 77,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 78,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 79,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 80,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 81,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 82,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 83,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 84,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 85,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 86,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 87,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 88,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 89,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 90,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 92,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 93,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 94,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 95,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 96,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 97,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 98,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 99,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 100,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 101,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 102,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 103,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 104,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 105,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 106,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 107,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 108,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 109,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 110,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 111,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 112,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 113,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 114,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 115,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 116,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 117,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 118,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 119,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 121,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 122,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 123,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 124,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        }
+      ]
+    },
+    {
+      "index": 1088383,
+      "x7": [
+        0,
+        1,
+        26,
+        77,
+        78,
+        79,
+        120
+      ],
+      "xy_index": 2369,
+      "initial_open_threes": [
+        [
+          52,
+          104
+        ],
+        [
+          75,
+          76
+        ]
+      ],
+      "best_replies": [
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 51,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 101,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 52,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 51,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                101
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 101,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                51,
+                75,
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 104,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 51,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                101
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 101,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                51,
+                75,
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 51,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                101
+              ]
+            },
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 101,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                51,
+                75,
+                76
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 51,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                101
+              ]
+            },
+            {
+              "xp": 52,
+              "holes": [
+                104
+              ],
+              "fork": false,
+              "safe_replies": [
+                104
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 101,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                51,
+                75,
+                76
+              ]
+            },
+            {
+              "xp": 104,
+              "holes": [
+                52
+              ],
+              "fork": false,
+              "safe_replies": [
+                52
+              ]
+            }
+          ]
+        }
+      ],
+      "q24": {
+        "reply": 24,
+        "H8_xwins": 0,
+        "H8_single_fours": 4,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 51,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              75,
+              76,
+              101
+            ]
+          },
+          {
+            "xp": 52,
+            "holes": [
+              104
+            ],
+            "fork": false,
+            "safe_replies": [
+              104
+            ]
+          },
+          {
+            "xp": 75,
+            "holes": [
+              76
+            ],
+            "fork": false,
+            "safe_replies": [
+              76
+            ]
+          },
+          {
+            "xp": 76,
+            "holes": [
+              75
+            ],
+            "fork": false,
+            "safe_replies": [
+              75
+            ]
+          },
+          {
+            "xp": 101,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              51,
+              75,
+              76
+            ]
+          },
+          {
+            "xp": 104,
+            "holes": [
+              52
+            ],
+            "fork": false,
+            "safe_replies": [
+              52
+            ]
+          }
+        ]
+      },
+      "q104": {
+        "reply": 104,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 51,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              75,
+              76,
+              101
+            ]
+          },
+          {
+            "xp": 75,
+            "holes": [
+              76
+            ],
+            "fork": false,
+            "safe_replies": [
+              76
+            ]
+          },
+          {
+            "xp": 76,
+            "holes": [
+              75
+            ],
+            "fork": false,
+            "safe_replies": [
+              75
+            ]
+          },
+          {
+            "xp": 101,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              51,
+              75,
+              76
+            ]
+          }
+        ]
+      },
+      "all_replies_summary": [
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 6,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 7,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 8,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 9,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 10,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 11,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 12,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 13,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 14,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 17,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 18,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 19,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 20,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 21,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 22,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 23,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 24,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 25,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 27,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 28,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 29,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 30,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 32,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 34,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 35,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 36,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 37,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 38,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 39,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 40,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 41,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 42,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 43,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 44,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 45,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 46,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 47,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 48,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 49,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 50,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 51,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 52,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 53,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 54,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 55,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 56,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 57,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 58,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 59,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 61,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 63,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 64,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 65,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 66,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 67,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 68,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 69,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 70,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 71,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 72,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 73,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 74,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 80,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 81,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 82,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 83,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 84,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 85,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 86,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 87,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 88,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 89,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 90,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 92,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 93,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 94,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 95,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 96,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 97,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 98,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 99,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 100,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 101,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 102,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 103,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 104,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 105,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 106,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 107,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 108,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 109,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 110,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 111,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 112,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 113,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 114,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 115,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 116,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 117,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 118,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 119,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 121,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 122,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 123,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 124,
+          "H8_xwins": 0,
+          "H8_single_fours": 4,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        }
+      ]
+    },
+    {
+      "index": 1088405,
+      "x7": [
+        0,
+        1,
+        50,
+        77,
+        78,
+        79,
+        120
+      ],
+      "xy_index": 2373,
+      "initial_open_threes": [
+        [
+          75,
+          76
+        ]
+      ],
+      "best_replies": [
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": []
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": []
+        },
+        {
+          "reply": 25,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 100,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 25,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                100
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 100,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                25,
+                75,
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 25,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                100
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 100,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                25,
+                75,
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 25,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                100
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 100,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                25,
+                75,
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "reply": 6,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0,
+          "tactical_children": [
+            {
+              "xp": 25,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                75,
+                76,
+                100
+              ]
+            },
+            {
+              "xp": 75,
+              "holes": [
+                76
+              ],
+              "fork": false,
+              "safe_replies": [
+                76
+              ]
+            },
+            {
+              "xp": 76,
+              "holes": [
+                75
+              ],
+              "fork": false,
+              "safe_replies": [
+                75
+              ]
+            },
+            {
+              "xp": 100,
+              "holes": [],
+              "fork": true,
+              "safe_replies": [
+                25,
+                75,
+                76
+              ]
+            }
+          ]
+        }
+      ],
+      "q24": {
+        "reply": 24,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 25,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              75,
+              76,
+              100
+            ]
+          },
+          {
+            "xp": 75,
+            "holes": [
+              76
+            ],
+            "fork": false,
+            "safe_replies": [
+              76
+            ]
+          },
+          {
+            "xp": 76,
+            "holes": [
+              75
+            ],
+            "fork": false,
+            "safe_replies": [
+              75
+            ]
+          },
+          {
+            "xp": 100,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              25,
+              75,
+              76
+            ]
+          }
+        ]
+      },
+      "q104": {
+        "reply": 104,
+        "H8_xwins": 0,
+        "H8_single_fours": 2,
+        "H8_double_fours": 0,
+        "H8_forks": 2,
+        "H8_no_tactical_reply": 0,
+        "tactical_children": [
+          {
+            "xp": 25,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              75,
+              76,
+              100
+            ]
+          },
+          {
+            "xp": 75,
+            "holes": [
+              76
+            ],
+            "fork": false,
+            "safe_replies": [
+              76
+            ]
+          },
+          {
+            "xp": 76,
+            "holes": [
+              75
+            ],
+            "fork": false,
+            "safe_replies": [
+              75
+            ]
+          },
+          {
+            "xp": 100,
+            "holes": [],
+            "fork": true,
+            "safe_replies": [
+              25,
+              75,
+              76
+            ]
+          }
+        ]
+      },
+      "all_replies_summary": [
+        {
+          "reply": 2,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 3,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 5,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 6,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 7,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 8,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 9,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 10,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 11,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 12,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 13,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 14,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 15,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 16,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 17,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 18,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 19,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 20,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 21,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 22,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 23,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 24,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 25,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 26,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 27,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 28,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 29,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 30,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 32,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 34,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 35,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 36,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 37,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 38,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 39,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 40,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 41,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 42,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 43,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 44,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 45,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 46,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 47,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 48,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 49,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 51,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 52,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 53,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 54,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 55,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 56,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 57,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 58,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 59,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 61,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 63,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 64,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 65,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 66,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 67,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 68,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 69,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 70,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 71,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 72,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 73,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 74,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 75,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 76,
+          "H8_xwins": 0,
+          "H8_single_fours": 0,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 80,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 81,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 82,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 83,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 84,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 85,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 86,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 87,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 88,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 89,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 90,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 92,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 93,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 94,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 95,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 96,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 97,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 98,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 99,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 100,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 0,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 101,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 102,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 103,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 104,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 105,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 106,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 107,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 108,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 109,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 110,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 111,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 112,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 113,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 114,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 115,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 116,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 117,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 118,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 119,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 121,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 122,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 123,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        },
+        {
+          "reply": 124,
+          "H8_xwins": 0,
+          "H8_single_fours": 2,
+          "H8_double_fours": 0,
+          "H8_forks": 2,
+          "H8_no_tactical_reply": 0
+        }
+      ]
+    }
+  ],
+  "finite_fallback": [
+    {
+      "index": 2369,
+      "reply": 15,
+      "quiet_H8": 109,
+      "forced_H8": [
+        {
+          "xp": 12,
+          "reply": 24,
+          "x8": [
+            0,
+            1,
+            6,
+            12,
+            17,
+            18,
+            19,
+            120
+          ],
+          "before_o7": [
+            4,
+            15,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          "all109_H9_quiet": true
+        },
+        {
+          "xp": 24,
+          "reply": 12,
+          "x8": [
+            0,
+            1,
+            6,
+            17,
+            18,
+            19,
+            24,
+            120
+          ],
+          "before_o7": [
+            4,
+            15,
+            31,
+            33,
+            60,
+            62,
+            91
+          ],
+          "all109_H9_quiet": true
+        }
+      ],
+      "H8_bindings": 111,
+      "H9_bindings": 218
+    },
+    {
+      "index": 2373,
+      "reply": 15,
+      "quiet_H8": 111,
+      "forced_H8": [],
+      "H8_bindings": 111,
+      "H9_bindings": 0
+    },
+    {
+      "index": 1088383,
+      "reply": 75,
+      "quiet_H8": 109,
+      "forced_H8": [
+        {
+          "xp": 52,
+          "reply": 104,
+          "x8": [
+            0,
+            1,
+            26,
+            52,
+            77,
+            78,
+            79,
+            120
+          ],
+          "before_o7": [
+            4,
+            31,
+            33,
+            60,
+            62,
+            75,
+            91
+          ],
+          "all109_H9_quiet": true
+        },
+        {
+          "xp": 104,
+          "reply": 52,
+          "x8": [
+            0,
+            1,
+            26,
+            77,
+            78,
+            79,
+            104,
+            120
+          ],
+          "before_o7": [
+            4,
+            31,
+            33,
+            60,
+            62,
+            75,
+            91
+          ],
+          "all109_H9_quiet": true
+        }
+      ],
+      "H8_bindings": 111,
+      "H9_bindings": 218
+    },
+    {
+      "index": 1088405,
+      "reply": 75,
+      "quiet_H8": 111,
+      "forced_H8": [],
+      "H8_bindings": 111,
+      "H9_bindings": 0
+    }
+  ],
+  "native_or_certificate_replay": false
+}

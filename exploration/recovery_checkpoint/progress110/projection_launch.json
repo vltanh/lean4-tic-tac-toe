@@ -1,0 +1,43 @@
+{
+  "format": "MAIN60-PILOT-PROJECTION-LAUNCH-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "basis": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+  "review": {
+    "bytes": 6953,
+    "sha256": "865db3687fe9d7a1397822d3370a5ed90ac483d336d9bffb54c73d239a363a7d",
+    "git_blob": "e1210fb0a158eeecbb10b1a915a8e65ecb4c209f"
+  },
+  "delivery": {
+    "bytes": 2260,
+    "sha256": "01ae831dd4ed73310fd96396f12959cce26e163cde1c3c1fa8da22d13f40ced6",
+    "git_blob": "9946813838d17270ce3fd331e85869a518e738c6"
+  },
+  "existing_basis_tree_check": {
+    "commit": "65c3b3f51ff6d101e1ced6532d15b6993b129ddb",
+    "tree": "4b90c9b26df4fe9ce272132853207ae77d551145",
+    "exact_existing_files": 4
+  },
+  "scope": {
+    "rows": 169,
+    "literal_bindings": 193,
+    "quiet_targets_at_accepted_XY002": 65,
+    "already_covered_by_cross_experiment": [
+      58367
+    ],
+    "still_outside_cross_direct_pool": 64
+  },
+  "limits": {
+    "address_space_mib": 240,
+    "trial_seconds": 10,
+    "scan_check_seconds": 300,
+    "cold_check_seconds": 300,
+    "shell_seconds_per_check_phase": 360,
+    "job_minutes": 35,
+    "Finder_queries": 0,
+    "native_queries": 0
+  },
+  "boundary": "Every actual H7 target must pass the unchanged public checker, then a separate cold process. No projected source validity or global coverage is assumed.",
+  "actual_execution_performed_at_launch": false,
+  "public_head_unchanged": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b"
+}

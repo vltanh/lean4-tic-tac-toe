@@ -1,0 +1,137 @@
+{
+  "format": "MAIN24-Q87-RECOVERY-DELIVERY-V1",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "source_run": 49032714185,
+  "source_job": 150820259832,
+  "source_head": "d43bbca115e90ae48fa7419bdf34301c8c9e06ad",
+  "candidate_only": true,
+  "complete_source": false,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/source.log": {
+      "git_blob": "b28028782d2adfd49e85770512e27f94e9a70d34",
+      "bytes": 50200,
+      "sha256": "370ac36b671fe4321ec6f959dccf43bac8c69084595a9d29e4e06051aea4942b"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/bundle.json": {
+      "git_blob": "52780857b9b9b18b7063e7d2257f91c14df18dd3",
+      "bytes": 74409,
+      "sha256": "f10719d100f15bb67201e51216465d82856f2c3c56048fdf3331c531eeaf7b10"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/bundle_envelope.json": {
+      "git_blob": "268f3635adb4fa86f6ff24c429bda3fc228ab4a7",
+      "bytes": 16576,
+      "sha256": "db1a9aa80d8bb15027d366db6b7734f4b7e843c43fb9d9a0cc3f1251127abf80"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/check.js": {
+      "git_blob": "56a42d5f09a6fd78b6034ef4bd980d90340c3eea",
+      "bytes": 8298,
+      "sha256": "c579c71f6797b87ecf384090b688fb1780180f8301f4e1704fb10790935d7513"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/checked.json": {
+      "git_blob": "c9d486bda7d346b5f0e215a2738e9f2e63b9b96d",
+      "bytes": 1796,
+      "sha256": "3a6d8a47313a9c4e592c2a8302768360f8ea5501d67f3764e1fea2091f69d2cf"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/regression.js": {
+      "git_blob": "67abd7bf758059874344ab41ebccb7473588e651",
+      "bytes": 1311,
+      "sha256": "98222759bc47ef09cf31d31d4273b7c185a0a7c78b9537d8a90e5caa4b7a6699"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/regression.json": {
+      "git_blob": "1bb757740600b21b89e758e323304d74f0eb0f0a",
+      "bytes": 685,
+      "sha256": "e2abd833743da311cd3b74882982f3a85c215eaca1c411241ce85471b77ed9b7"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/support_screen.js": {
+      "git_blob": "7a4125052ce3cc4384cc91de3f7aebabee31096d",
+      "bytes": 2623,
+      "sha256": "5f61bb3c3e1ba2f058131b7c8f0b067f7b8ff2632272848f59039db5651df7f0"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/support_screen.json": {
+      "git_blob": "94e182ca7e94036b7fe77ff907b8757166a426db",
+      "bytes": 1218,
+      "sha256": "94584dfa877da3a678b894783e23b94882cbbfd4fb1cf81d886ac3d7b3ba93ce"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/observed_actions.json": {
+      "git_blob": "23de1a3785975fe6125b8e55a24088a87b50c7cc",
+      "bytes": 2478,
+      "sha256": "0feafdc6e8b608e5a3fcd8e33b2f11d1c8078bce0c964e4dcf3074e5a0caa59c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/runs/actions-49032714185-1/catalog.json": {
+      "git_blob": "82a844a2810fe882c03e48dc6b5442875e8140eb",
+      "bytes": 50291,
+      "sha256": "bf39bff104cbb3aba1006e3f75965868c69541b16cdc30a0992f001c25e353dd"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/runs/actions-49032714185-1/report.json": {
+      "git_blob": "66b12cc256c2093d2f9a4cc1b1295abace99c4e2",
+      "bytes": 3379,
+      "sha256": "c4d20fa40629484f5519e5052fc7130aa1a52f739e8a432e2e295977c827b30a"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/runs/actions-49032714185-1/run_result.json": {
+      "git_blob": "14dc1d4d7499c3f39fb85bb1a719645683ed106f",
+      "bytes": 173,
+      "sha256": "e4e4046d2bc9ba810514d5ddda8832fe04d2f64c3aa527c7fd1d16be2d42fa19"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/codec.js": {
+      "git_blob": "02932c28d79adc3a9518f059b03ab49b71aba8bc",
+      "bytes": 5411,
+      "sha256": "b760267b4d2be090c584170a0d6cd04cd4c5f387a96f60fb3fd4ea7f7e919f71"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main24_q87_catalog001/recovery/gitcodec.js": {
+      "git_blob": "484509f2cbd3bb13605dc0fec5b9e7fbb9852d54",
+      "bytes": 2438,
+      "sha256": "206c7bdd0fb162fc4853f1093efc1cbdf2826a4d90f8e77c372012eb6dc65a7b"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_four_quiet001/geometry_screen001.js": {
+      "git_blob": "a141abb9d373f5bb986dd7fbd6263cf8f98f9cc5",
+      "bytes": 4243,
+      "sha256": "054a1dbe5f0eb5f0a7089383b27ef5990f69428493d28e0b8ba205e62c071ca6"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_four_quiet001/geometry_screen001.json": {
+      "git_blob": "b15ff98b67f3293fdf543a027481957303873876",
+      "bytes": 129406,
+      "sha256": "24ac2910d1457eeed436371a5bd6005840b3dcb6a0c18c9c4a1296588ca1bfcb"
+    }
+  },
+  "result": {
+    "complete_catalog": true,
+    "input_records": 36339,
+    "distinct_originals": 36339,
+    "q87_rows": 357,
+    "all_from_baseline": true,
+    "ordered_rows_sha256": "c5469d7a4d96887002e4747c2a24c95510bdbe0ec33651e1e6f7b0dd0efb26c9",
+    "member_count": 3,
+    "complete_envelopes": 1,
+    "gzip": {
+      "bytes": 12096,
+      "sha256": "d6d7ac99f6562b0eb654644dc3b36f9588e8cab0162c64ed24aa67ee5e85075c"
+    },
+    "raw": {
+      "bytes": 74409,
+      "sha256": "f10719d100f15bb67201e51216465d82856f2c3c56048fdf3331c531eeaf7b10"
+    },
+    "actual_public_checks": 0,
+    "native_queries": 0
+  },
+  "support_screen": {
+    "literal_roots": 4,
+    "motions": 2,
+    "row_target_trials": 2856,
+    "support_avoiding_trials": 0,
+    "new_coverage_claim": false
+  },
+  "recovery": {
+    "all_listed_text_blobs_created_and_read_back_exactly": true,
+    "gzip_saved_losslessly_as_base64_envelope": true,
+    "consumer": "eval(check.js)(log,authorityText,eval(codec.js),eval(gitcodec.js))",
+    "regression_cases_passed": 7,
+    "source_observed_success": true,
+    "source_or_native_replay": false
+  },
+  "notes": [
+    "The357 q87 rows are immutable allocation proposals, not newly admitted certificates.",
+    "Both one-O-exchange maps fail support-avoidance on all four literal main60 boards.",
+    "The independent four-board geometry shows15/75 finite fallback has440 quiet plus4 forced H8 bindings; all436 deeper H9 bindings are quiet.",
+    "The read-only extractor peer audit may arrive as an additive review; root outer audit is already preserved by delivery001."
+  ]
+}

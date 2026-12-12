@@ -1,0 +1,74 @@
+{
+  "format": "MAIN24-Q87-TO-FOUR-QUIET-SUPPORT-CENSUS-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "geometry_only": true,
+  "source_rows": 357,
+  "motions": [
+    {
+      "motion": 0,
+      "p": [
+        1,
+        4,
+        2,
+        0,
+        3
+      ],
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "flips": 3,
+      "actual_reply": 24,
+      "source_rows": 357,
+      "row_target_trials": 1428,
+      "support_avoiding_trials": 0
+    },
+    {
+      "motion": 1,
+      "p": [
+        1,
+        4,
+        2,
+        0,
+        3
+      ],
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "flips": 3,
+      "actual_reply": 104,
+      "source_rows": 357,
+      "row_target_trials": 1428,
+      "support_avoiding_trials": 0
+    }
+  ],
+  "actual_targets": 4,
+  "total_trials": 2856,
+  "support_avoiding_trials": 0,
+  "target_hits": [
+    {
+      "index": 2369,
+      "trials": 0
+    },
+    {
+      "index": 2373,
+      "trials": 0
+    },
+    {
+      "index": 1088383,
+      "trials": 0
+    },
+    {
+      "index": 1088405,
+      "trials": 0
+    }
+  ],
+  "proposals": [],
+  "actual_public_certificate_checks": 0,
+  "native_queries": 0,
+  "new_coverage_claim": false
+}

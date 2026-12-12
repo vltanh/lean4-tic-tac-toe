@@ -1,0 +1,117 @@
+{
+  "format": "MAIN33-TO-MAIN60-RECOVERY-REPORT-V1",
+  "verdict": "PASS",
+  "source": {
+    "run": 49030925396,
+    "attempt": 1,
+    "job": 150814454231,
+    "head": "8bb8611d737c700c3b1903548b25931dcf643272",
+    "workflow": ".github/workflows/main33_to_main60_actual001.yml",
+    "conclusion": "success"
+  },
+  "consumer": {
+    "git_blob": "7dd37066cb1f1067653bd32e8a8d820f0742a38f",
+    "bytes": 71220,
+    "sha256": "0d1ba9880329c94abc31fb9506e5cf48b59cd667245cff85ea17e777cdb911d5"
+  },
+  "regression": {
+    "git_blob": "e77e3fe784d7def3c36bd44de4e7c09fe50c9167",
+    "bytes": 7265,
+    "sha256": "cdbe2655fdadf6bdc7e6c995362911364da1e3109c87ecdcdc3d7722a19d7b52"
+  },
+  "transport": {
+    "original_log": {
+      "bytes": 677199,
+      "sha256": "f689647e13a684b387df8a5509886c01987ea095ea684701f7cab11cfdce83c2"
+    },
+    "complete_envelopes": 1,
+    "incomplete_envelopes": [],
+    "transport_bom_lines": [
+      1
+    ],
+    "expanded_member_bytes": 1535566
+  },
+  "summary": {
+    "source_run": 49030925396,
+    "source_job": 150814454231,
+    "source_attempt": 1,
+    "source_head": "8bb8611d737c700c3b1903548b25931dcf643272",
+    "members": 25,
+    "immutable_inputs": 173,
+    "prepared_inputs": 224,
+    "accepted_history_inputs": 175,
+    "baseline_originals": 45685,
+    "baseline_retained": 45490,
+    "baseline_covered": 7153147,
+    "initial_required_zeros": 7087,
+    "source_catalog_rows": 26020,
+    "ranked_donor_proposals": 46297,
+    "new_originals": 4,
+    "donor_proposals": 384,
+    "actual_target_trials": 1528,
+    "new_actual_four_targets": 0,
+    "new_actual_fork_targets": 0,
+    "new_native_four_witnesses": 0,
+    "new_native_fork_witnesses": 0,
+    "unresolved_started_proposals": [],
+    "latest_fresh_candidate": {
+      "covered": 7153168,
+      "retained_originals": 45494,
+      "new_originals": 4,
+      "remaining_by_flag": {
+        "0": 3941,
+        "1": 11,
+        "2": 3121,
+        "3": 4
+      },
+      "new_candidate_positions": 21,
+      "actual_target_and_native_witness_both_checked": true,
+      "snapshot": "exploration/recovered_second_frontier001/components/main33_to_main60_001/runs/actions-49030925396-1/check001",
+      "manifest": {
+        "bytes": 608,
+        "sha256": "52dcee7a42fc7d87456099498679259fc3c9f669770a5823f59abf414821137c"
+      }
+    },
+    "measured_gain": 21,
+    "final_input_originals": 45689,
+    "final_remaining": 7066,
+    "final_seconds": 18.107726927999977,
+    "final_rss_kib": 129360,
+    "passes_finished": 3,
+    "run_error": null,
+    "journals": {
+      "positive": {
+        "complete_records": 4,
+        "complete_bytes": 3041,
+        "torn_final_bytes": 0,
+        "last_record_sha256": "7abb08d229a135064685f10ba0b9321edcea45c159f56702720dd87b3ec0ed02",
+        "full_pin": {
+          "bytes": 3041,
+          "sha256": "7a34b45d0fe60cc1215c076d5da68846027b09ea85fa14c19781a7e282ab980b"
+        }
+      },
+      "events": {
+        "complete_records": 2296,
+        "complete_bytes": 910882,
+        "torn_final_bytes": 0,
+        "last_record_sha256": "324115e9d3f7e53ad323d78432e8a134a9f4128a288297175718b75e54381dc3",
+        "full_pin": {
+          "bytes": 910882,
+          "sha256": "4c4f67a01fc605000f324b6870e6ca8ccf658584456e46bcdfb6e0dba41cac91"
+        }
+      }
+    },
+    "native_queries": 0,
+    "raw_partial_evidence_preserved": true,
+    "coverage_recomputed_by_consumer": false,
+    "certificate_replay_by_consumer": false,
+    "historical_original_seed_bytes_replayed_by_consumer": false,
+    "source_completion": false,
+    "opening_completion": false
+  },
+  "full_original_log_preserved": true,
+  "all_25_members_preserved": true,
+  "metadata_observed_via_github": true,
+  "scope": "Lossless candidate experiment recovery. Fresh native/public replay evidence is authenticated from the successful source job; the V8 consumer does not execute the native checker or establish a completed game source.",
+  "root_acceptance_separate": true
+}

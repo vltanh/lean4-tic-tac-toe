@@ -1,0 +1,78 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-OUTER-ADDITIVE-REVIEW-V1",
+  "verdict": "PASS",
+  "reviewer": "components",
+  "scope": "Read-only authority, restore, CLI, lifecycle and lossless export review. Root's immutable-tree verification and adversarial's mathematical/core review are complementary; neither was re-executed here.",
+  "targets": {
+    "driver": {
+      "git_blob": "82953a514ff5062d224ac54b834519da19101d85",
+      "bytes": 11945,
+      "sha256": "9bfb8019833c6b06f815be12d98636ed7de73e6bd0cd10b34203fca2751b7cc7"
+    },
+    "restore": {
+      "git_blob": "f749079cbcf9e9fa1a0798a6f0e0c9199ad0832e",
+      "bytes": 4895,
+      "sha256": "85c74867cd6fb4eb061ca6cabfeda6c535ed5c6d8bde6f15089c41ecf2eadfe9"
+    },
+    "workflow": {
+      "git_blob": "b1d9d0e71a1f87517e186d77c8104c5e503f286f",
+      "bytes": 16661,
+      "sha256": "7eaf4a31461c714fa80fd805482cfad3f305d09f2094ae66d18dd3b9e0d82e09"
+    },
+    "authority": {
+      "git_blob": "00eedfeec08961b545c54ffab6c14a2214757969",
+      "bytes": 81519,
+      "sha256": "2a948c54d81df2aa03eaaaeb596f481b4476a932ff8c6a72ff719d0d95d771ef"
+    },
+    "proposal": {
+      "git_blob": "5c50f89cfa6145df3ac4c0d13959678d4be90d57",
+      "bytes": 5159,
+      "sha256": "bcd4d1a38e48101ba31ea9adbff8ebc3e3974bad8b6060a3b40be77dafd0d39c"
+    },
+    "README": {
+      "git_blob": "c7b438d25855947b4cbeaef8b96791808365babe",
+      "bytes": 5497,
+      "sha256": "10a6d0264f0bfde98ff9f9c409f2cb7227947bad16969cb80aa2ca78c46e5407"
+    },
+    "workflow_delta": {
+      "git_blob": "7933cf762faa5386c67daec05919b1f116445263",
+      "bytes": 10883,
+      "sha256": "3a7092cdf661c15050f7d687cc42ef121e6df282052797660eff97304e7f0386"
+    }
+  },
+  "checks": [
+    "Read the full driver, restore helper, workflow and README; authenticated fetched target bytes against the final proposal.",
+    "Mechanically applied all40 declared workflow edits to the exact reviewed pilot donor c54091f9465d23214af4d8cc694e3074e3173082 and reproduced final b1d9d0e71a1f87517e186d77c8104c5e503f286f byte-for-byte.",
+    "Verified the exact24 numeric batches/zero-padded labels, fail-fast false/max-parallel4, distinct output and restoration paths, and the explicit --batch CLI at each phase.",
+    "All218 authority pin shapes are accepted by the strict workflow and restore helper: mandatory byte/SHA checks, Git identity when present. Existing-basis selection explicitly distinguishes the105 pool from the107 pilot receipt/target exclusions.",
+    "Restoration authenticates the old31 and additional13 disjoint records. The latter are deterministically rebuilt from11 immutable runtime sources, provenance and historical bootstrap; existing bytes must match. No prior selector/retained arrays are restored.",
+    "Current CLI definitions match bootstrap/reconstruct/preflight/materialize/cold/status/export invocation. Each phase uses a fresh process under GNU process-group timeout; no added native session supervisor appears in the outer delta.",
+    "120-minute job covers bounded authentication, restoration, bootstrap, preflight, reconstruction, materialization, status, cold and two exports with reserve. Resource ceiling remains245760KiB; no Finder query is enabled.",
+    "Cold execution is conditional on a coherent current-journal complete subset. Driver freshly rehashes its proof_inputs, exact111-child counts, continuation fixtures and current candidate/journal pins; partial state cannot become a completed family.",
+    "Export acquires the stopped writer lock, preserves all partial policies, positive/torn journals and old45 payloads, and rechecks inputs. Complete subset flags require a valid current cold receipt.",
+    "Log size/file caps, exact gzip/raw/member pins, byte-identical immutable export retries and the marker written only after flushed END preserve the reviewed recovery boundary.",
+    "Fallback is reachable only after successful authentication/restoration; artifact upload is unconditional. Explicit trigger list excludes run outputs and reviews. Read-only permissions and pinned Actions are unchanged."
+  ],
+  "mechanical": {
+    "workflow_edits": 40,
+    "matrix_jobs": 24,
+    "authority_files": 218,
+    "pin_shapes": {
+      "bytes,git_blob,sha256": 151,
+      "bytes,sha256": 67
+    },
+    "restored_old": 31,
+    "restored_new": 13
+  },
+  "scope_limits": {
+    "native_execution": false,
+    "python_execution": false,
+    "certificate_replay": false,
+    "full_original_catalog_reconstruction": false,
+    "independent_immutable_tree_comparison": false,
+    "source_completion_claim": false,
+    "opening_claim": false
+  },
+  "findings": [],
+  "root_outer_review": "edf02f00868638150e807b2945c6da54802be40b"
+}
