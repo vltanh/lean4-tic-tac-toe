@@ -1,0 +1,417 @@
+{
+  "format": "QUIET33-MAIN-STREAM-ROOT-RECOVERY-V1",
+  "source": {
+    "head": "19c7f3bc2efabaa0499da105045d919ea07607aa",
+    "run": 48981885927,
+    "jobs": {
+      "main_0": 150656441646,
+      "main_1": 150656441715
+    },
+    "conclusion": "success"
+  },
+  "summaries": [
+    {
+      "job": "main_0",
+      "new_originals": 2434,
+      "new_attempts": 2888,
+      "covered": 7027207,
+      "retained_originals": 26008,
+      "remaining_by_flag": {
+        "0": 129685,
+        "1": 11,
+        "2": 3342
+      },
+      "frame_sha256": "cb7e2837136c4213543ac2afeae091401f7b0bf9c361538e5cd697e3a51634b9",
+      "input_count": 27,
+      "full_selector_bytes": 28640980,
+      "seed_selector_sha256": "0ca7228abcbef8d43e5600163b3b522893b2eae7941bfc903c6b930e671082f3",
+      "stream_scan_seconds": 4.384552613000011,
+      "max_stream_rss_kib": 128748,
+      "all_export_members_authenticated": true,
+      "all_exported_suffix_boards_colex_checked": true,
+      "all_original_local_games_replayed": false,
+      "candidate_only": true,
+      "complete_source": false
+    },
+    {
+      "job": "main_1",
+      "new_originals": 0,
+      "new_attempts": 7659,
+      "covered": 7002690,
+      "retained_originals": 23574,
+      "remaining_by_flag": {
+        "0": 154202,
+        "1": 11,
+        "2": 3342
+      },
+      "frame_sha256": "cb7e2837136c4213543ac2afeae091401f7b0bf9c361538e5cd697e3a51634b9",
+      "input_count": 27,
+      "full_selector_bytes": 28640980,
+      "seed_selector_sha256": "0ca7228abcbef8d43e5600163b3b522893b2eae7941bfc903c6b930e671082f3",
+      "stream_scan_seconds": 4.065651341000006,
+      "max_stream_rss_kib": 126632,
+      "all_export_members_authenticated": true,
+      "all_exported_suffix_boards_colex_checked": true,
+      "all_original_local_games_replayed": false,
+      "candidate_only": true,
+      "complete_source": false
+    }
+  ],
+  "profiles": {
+    "main_0": {
+      "envelope": {
+        "candidate_only": true,
+        "chunks": 21,
+        "complete_source": false,
+        "gzip": {
+          "bytes": 250215,
+          "sha256": "7d98c5aefe96d960d2838408673923bf2dc9a917ece563de135bf3c927a981a5"
+        },
+        "job": "main_0",
+        "raw": {
+          "bytes": 2248294,
+          "sha256": "c017be9fa8e8a9a2b0ea51880dd1c3c8ae991356c34dc462f6f839934ec5f03a"
+        }
+      },
+      "journals": {
+        "attempts.jsonl": {
+          "all_raw": {
+            "bytes": 6514380,
+            "sha256": "46cf11de05cd7fddaf9ddf48b5637b4aea1076652106c4605ae530dfd0e85c69"
+          },
+          "complete": {
+            "bytes": 6514380,
+            "sha256": "46cf11de05cd7fddaf9ddf48b5637b4aea1076652106c4605ae530dfd0e85c69"
+          },
+          "complete_records": 15572,
+          "new_suffix": {
+            "bytes": 1209164,
+            "sha256": "8bb773e66cb0e3a69e4daa1c49585034808dee1c0e0ba11ec2fd0e1abcba7868"
+          },
+          "partial_tail_bytes": 0,
+          "seed": {
+            "bytes": 5305216,
+            "sha256": "d2a30d28e3913c17bf8fdcf33b62d372ad50e00d77959c1a1419a789488669fd"
+          }
+        },
+        "positive.jsonl": {
+          "all_raw": {
+            "bytes": 8352229,
+            "sha256": "a6b9c5800ddddfcf060ac132c52e768732add543726a6b247ebe808ffa4abb7d"
+          },
+          "complete": {
+            "bytes": 8352229,
+            "sha256": "a6b9c5800ddddfcf060ac132c52e768732add543726a6b247ebe808ffa4abb7d"
+          },
+          "complete_records": 26020,
+          "new_suffix": {
+            "bytes": 775883,
+            "sha256": "a407c5d64eb779b6cf81f9a89270905fefbfe542e5618063f3b7d57fa12e4b8b"
+          },
+          "partial_tail_bytes": 0,
+          "seed": {
+            "bytes": 7576346,
+            "sha256": "fa58fc3e2b86d7cced38da38e8f2b6936a3ef36c2ef3143e4792d04f226b89bb"
+          }
+        }
+      },
+      "observation": {
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 7027207,
+        "latest": {
+          "manifest": {
+            "bytes": 496,
+            "sha256": "d6bd16b5a91efd69d400a5eb95063db21d032d9e1aa98f8918acffb610328b24"
+          },
+          "snapshot": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/discovery/main/snapshots/pass009"
+        },
+        "manifest": {
+          "candidate_only": true,
+          "complete_source": false,
+          "files": {
+            "classification.bin": {
+              "bytes": 7160245,
+              "sha256": "a0ff4d74b225df3c8d2b6a538a066f0fcaa39edddd6a8260eee002c51ed08da1"
+            },
+            "report.json": {
+              "bytes": 748,
+              "sha256": "48cae393c77e9b7cad93f3522654826b2f5b125689497a947b8a6b3dcad1d1e8"
+            },
+            "table.coverage": {
+              "bytes": 28640980,
+              "sha256": "28817b50c154cf1f9e7ce6d2d5d9c285ca786674819f30a8f8642ba7a834f0d7"
+            },
+            "table.json": {
+              "bytes": 1855467,
+              "sha256": "505a2bbe0abb03da302e950931301c659c94d16b428691fe3962648e532593be"
+            }
+          }
+        },
+        "report": {
+          "before": 7024542,
+          "budget_stopped": true,
+          "candidate_only": true,
+          "complete_source": false,
+          "covered": 7027207,
+          "current_rss_kib": 221700,
+          "cyclic_objects_collected": 0,
+          "import_cursor": 20932,
+          "import_rows": 20932,
+          "imports_done": true,
+          "new_originals": 310,
+          "parameters": {
+            "axes": [
+              1,
+              0,
+              2
+            ],
+            "growth": 0,
+            "local_calls": 500000,
+            "options": 256,
+            "per_query": 0.75,
+            "reconstruction_budget_seconds": 600,
+            "search_budget_seconds": 170,
+            "seed": 303308
+          },
+          "positive_queries": 310,
+          "queries": 378,
+          "rejected_actual_candidates": 0,
+          "remaining_by_flag": {
+            "0": 129685,
+            "1": 11,
+            "2": 3342
+          },
+          "retained_originals": 26008,
+          "seconds": 180.80124544199998,
+          "statistics": {
+            "Hall_rows": 26020,
+            "committed_originals": 26008,
+            "fallback_matchings": 0,
+            "fresh_native_witnesses": 26008,
+            "fresh_public_witnesses": 310,
+            "probes": 26020
+          }
+        },
+        "snapshot_available": true
+      },
+      "files": {
+        "attempts.new.jsonl": {
+          "bytes": 1209164,
+          "sha256": "8bb773e66cb0e3a69e4daa1c49585034808dee1c0e0ba11ec2fd0e1abcba7868",
+          "git_blob": "fc9ae863852c91ec81dcf51bcc8e5805779c4542"
+        },
+        "inputs.json": {
+          "bytes": 5415,
+          "sha256": "16af4693abb00d9cfe5c8a91e645cb94ea2ce7f1f29d7fca66f2f03c0cb6faaf",
+          "git_blob": "cec3b96efff2bad7225bc2e020b101063b6467ed"
+        },
+        "positive.new.jsonl": {
+          "bytes": 775883,
+          "sha256": "a407c5d64eb779b6cf81f9a89270905fefbfe542e5618063f3b7d57fa12e4b8b",
+          "git_blob": "03ba2c39165d859a85e41d066f54090fe25dc07b"
+        },
+        "prepared_stream.json": {
+          "bytes": 11754,
+          "sha256": "14e6cd02f80e6f7e966f34ff23326b5c3ec8fe7a005c4f5a40b2d6cec070195b",
+          "git_blob": "aef48add954d47f3d384b5aa37c3a8a2023738b6"
+        },
+        "stream_preflight.json": {
+          "bytes": 16680,
+          "sha256": "4f377b29aea3c655019bd9c3908b1fb5868839559e40f36d00e28bf8cd55e8e1",
+          "git_blob": "83ccecd7a359dc66a1bef1a6c6d86c0d665be855"
+        },
+        "zero_query_checked.json": {
+          "bytes": 400,
+          "sha256": "27b39ff972d8c904c923a0490fb05c705dc8b2ef643529c201b8c2382963689c",
+          "git_blob": "4c25cf5b5c4c3b4ab52abbbe78b3f5a9e4b0e041"
+        }
+      }
+    },
+    "main_1": {
+      "envelope": {
+        "candidate_only": true,
+        "chunks": 28,
+        "complete_source": false,
+        "gzip": {
+          "bytes": 342120,
+          "sha256": "fcaad480b11ce9277e877a091093b20a22ac88e28808cc9803a5784f807d690d"
+        },
+        "job": "main_1",
+        "raw": {
+          "bytes": 3604324,
+          "sha256": "53eb3734dc5eb19c32771c772d9e0d33261a4a784813ff1d9481bb3795d0ac81"
+        }
+      },
+      "journals": {
+        "attempts.jsonl": {
+          "all_raw": {
+            "bytes": 8493352,
+            "sha256": "088b8cfd066a1999da37f89e69981cfa64d3118aa8ee675c9adbae274e1b05f3"
+          },
+          "complete": {
+            "bytes": 8493352,
+            "sha256": "088b8cfd066a1999da37f89e69981cfa64d3118aa8ee675c9adbae274e1b05f3"
+          },
+          "complete_records": 20343,
+          "new_suffix": {
+            "bytes": 3188136,
+            "sha256": "a8bd8b5f70d6e47fef5520a6a7b1dc91db6eb77dc639b3076ec633040740cdc5"
+          },
+          "partial_tail_bytes": 0,
+          "seed": {
+            "bytes": 5305216,
+            "sha256": "d2a30d28e3913c17bf8fdcf33b62d372ad50e00d77959c1a1419a789488669fd"
+          }
+        },
+        "positive.jsonl": {
+          "all_raw": {
+            "bytes": 7576346,
+            "sha256": "fa58fc3e2b86d7cced38da38e8f2b6936a3ef36c2ef3143e4792d04f226b89bb"
+          },
+          "complete": {
+            "bytes": 7576346,
+            "sha256": "fa58fc3e2b86d7cced38da38e8f2b6936a3ef36c2ef3143e4792d04f226b89bb"
+          },
+          "complete_records": 23586,
+          "new_suffix": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "partial_tail_bytes": 0,
+          "seed": {
+            "bytes": 7576346,
+            "sha256": "fa58fc3e2b86d7cced38da38e8f2b6936a3ef36c2ef3143e4792d04f226b89bb"
+          }
+        }
+      },
+      "observation": {
+        "candidate_only": true,
+        "complete_source": false,
+        "covered": 7002690,
+        "latest": {
+          "manifest": {
+            "bytes": 496,
+            "sha256": "ea103144bef79918a2c8d019333e0afa278d772bd111b8f89711f0bce5e06df9"
+          },
+          "snapshot": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/discovery/main/snapshots/pass023"
+        },
+        "manifest": {
+          "candidate_only": true,
+          "complete_source": false,
+          "files": {
+            "classification.bin": {
+              "bytes": 7160245,
+              "sha256": "a0ff4d74b225df3c8d2b6a538a066f0fcaa39edddd6a8260eee002c51ed08da1"
+            },
+            "report.json": {
+              "bytes": 744,
+              "sha256": "c8c759b5a104d4282b4492407aab375a08204920147c40fa2856f4368aad9a22"
+            },
+            "table.coverage": {
+              "bytes": 28640980,
+              "sha256": "0ca7228abcbef8d43e5600163b3b522893b2eae7941bfc903c6b930e671082f3"
+            },
+            "table.json": {
+              "bytes": 1681821,
+              "sha256": "0431aa28cd57c6ba751caba4270ab8a021e4506420b270a6808d7c3e0441ff4d"
+            }
+          }
+        },
+        "report": {
+          "before": 7002690,
+          "budget_stopped": false,
+          "candidate_only": true,
+          "complete_source": false,
+          "covered": 7002690,
+          "current_rss_kib": 226404,
+          "cyclic_objects_collected": 0,
+          "import_cursor": 20932,
+          "import_rows": 20932,
+          "imports_done": true,
+          "new_originals": 0,
+          "parameters": {
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "growth": 0,
+            "local_calls": 500000,
+            "options": 256,
+            "per_query": 0.75,
+            "reconstruction_budget_seconds": 600,
+            "search_budget_seconds": 170,
+            "seed": 313308
+          },
+          "positive_queries": 0,
+          "queries": 1024,
+          "rejected_actual_candidates": 0,
+          "remaining_by_flag": {
+            "0": 154202,
+            "1": 11,
+            "2": 3342
+          },
+          "retained_originals": 23574,
+          "seconds": 103.34197159600001,
+          "statistics": {
+            "Hall_rows": 23586,
+            "committed_originals": 23574,
+            "fallback_matchings": 0,
+            "fresh_native_witnesses": 23574,
+            "fresh_public_witnesses": 0,
+            "probes": 23586
+          }
+        },
+        "snapshot_available": true
+      },
+      "files": {
+        "attempts.new.jsonl": {
+          "bytes": 3188136,
+          "sha256": "a8bd8b5f70d6e47fef5520a6a7b1dc91db6eb77dc639b3076ec633040740cdc5",
+          "git_blob": "63f027f58d8deac5e7d27ad22e77dd3859c9edf8"
+        },
+        "inputs.json": {
+          "bytes": 5415,
+          "sha256": "16af4693abb00d9cfe5c8a91e645cb94ea2ce7f1f29d7fca66f2f03c0cb6faaf",
+          "git_blob": "cec3b96efff2bad7225bc2e020b101063b6467ed"
+        },
+        "positive.new.jsonl": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        "prepared_stream.json": {
+          "bytes": 11754,
+          "sha256": "83f0b4ef060f729708f287a98c1776ed640e86f4dd8f95f802b5cf0e3df28495",
+          "git_blob": "f24321757b2f2ef44885cb11b020f9e8d78952ef"
+        },
+        "stream_preflight.json": {
+          "bytes": 16681,
+          "sha256": "3e07327c5176c546010e0a8cd011934442dda1ac1e276c0c3116c55a5c9757ca",
+          "git_blob": "9bdb349b9b9a772e2c63dcec9556a1e5c1dbe678"
+        },
+        "zero_query_checked.json": {
+          "bytes": 400,
+          "sha256": "3088899d43b50b348643432e01c884335696ea028ebd663866e5e176fa97fc7e",
+          "git_blob": "fd2ec1fb5e3dfff82bd479501a8ab7932fb61ca0"
+        }
+      }
+    }
+  },
+  "root_checks": [
+    "Authenticated single structured envelopes and all compressed/raw/member/log-tail SHA256 values.",
+    "Validated every exported original and attempt against the exact frame SHA256 and independently recomputed combinatorial index.",
+    "Compared all private code pins to the frozen authority and exact27-file worker lease.",
+    "Compared full independent28,640,980-byte selector receipt, retained/count/RSS assertions and fresh zero-query output.",
+    "Checked final report and manifest hashes from original serialized raw JSON without changing Python float spelling."
+  ],
+  "full_seed_journals_reconstructed_in_fresh_actions": true,
+  "full_seed_journals_reconstructed_again_in_root": false,
+  "all_original_local_games_replayed": false,
+  "saved_selectors_adopted": false,
+  "seed_lease_adopted": false,
+  "candidate_only": true,
+  "complete_source": false,
+  "UNKNOWN_is_not_loss": true
+}

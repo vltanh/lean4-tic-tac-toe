@@ -1,0 +1,223 @@
+{
+  "format": "MIDPOINT117-ROOT-RECOVERY-V1",
+  "source": {
+    "head": "5ab851d4bd6d016f01719a03a77b0f9401e18456",
+    "run": 48983659662,
+    "job": 150662070340,
+    "conclusion": "success"
+  },
+  "envelope": {
+    "chunks": 1,
+    "complete_ordinary_fourth": true,
+    "complete_third_claimed": false,
+    "gzip": {
+      "bytes": 8588,
+      "sha256": "d6d0b533c6d34da05f1df786142a9b605c57e158499917295c48146eb5bf028d"
+    },
+    "raw": {
+      "bytes": 39686,
+      "sha256": "35d040af741870fa888a35b038ebc275a2e5e9301d5578e9b45ee862ddad8393"
+    }
+  },
+  "files": {
+    "authority_checked.json": {
+      "bytes": 12419,
+      "sha256": "dc9ff2d2462e97efe545fa1b503cfcf51f48fae11ed12c1763e312ccaa72b6ad",
+      "git_blob": "055b2a379a2977b3704f396877d72ad378b5224d"
+    },
+    "default_checked.json": {
+      "bytes": 560,
+      "sha256": "a31e6d1e54156750622ea519a0044d055d4302eeda2cd652165a92a065410566",
+      "git_blob": "4d30e26c8d4a14bec4fc3681e09d825122fa3b9f"
+    },
+    "metrics.json": {
+      "bytes": 149,
+      "sha256": "7ec190807db71be1de57ee9b082346d4d38bd025cc8b401b1fd9c650dca5f56a",
+      "git_blob": "a518ffb27aa8226f45d8708373d27174a20b77b7"
+    },
+    "verified.json": {
+      "bytes": 18932,
+      "sha256": "71be2c8119ed157afa25606d1eb83f9066da3a447a5cd2f81189700b7bd75d0c",
+      "git_blob": "83bb5a61def42ffd4a4efec0271346e2d0c29c9f"
+    }
+  },
+  "complete_ordinary_fourth": true,
+  "frame": {
+    "X4": [
+      1,
+      33,
+      63,
+      93
+    ],
+    "before_O3": [
+      0,
+      31,
+      62
+    ],
+    "O4": 124
+  },
+  "fifth_roots": 117,
+  "sixth_histories": 13455,
+  "seventh_histories": 1520415,
+  "actual_nonliteral_callbacks": 753710,
+  "literal_seventh_callbacks": 12995,
+  "finite_continuations": {
+    "finite_actual_callbacks": 5106,
+    "finite_nodes_checked": 46
+  },
+  "seven_fullplays": [
+    {
+      "continued_pure_certificates": 56,
+      "final_O": 62,
+      "final_X": 63,
+      "moves": 59,
+      "order": 0,
+      "prefix": [
+        2,
+        5
+      ],
+      "route": "midpoint_identity",
+      "terminal": "DRAW",
+      "trace_sha256": "200d5a4c148d0219bfb8e3a9d1e8dd9e25cb6dbb3c3d4cf0dc4fc4ef509e0f6f"
+    },
+    {
+      "continued_pure_certificates": 40,
+      "final_O": 47,
+      "final_X": 47,
+      "moves": 43,
+      "order": 1,
+      "prefix": [
+        24,
+        2
+      ],
+      "route": "midpoint_xy",
+      "terminal": "OWIN",
+      "trace_sha256": "60b1952ff5056273ed35386b7c43a3c97f0ec3c04da1bf859feb0006d42acd7a"
+    },
+    {
+      "continued_pure_certificates": 56,
+      "final_O": 62,
+      "final_X": 63,
+      "moves": 59,
+      "order": 0,
+      "prefix": [
+        24,
+        104
+      ],
+      "route": "collision_identity",
+      "terminal": "DRAW",
+      "trace_sha256": "04d950fbf28db3d2139b83dd6518dbe95c7d70e3f9d1d9a590a7e247e307f35d"
+    },
+    {
+      "continued_pure_certificates": 56,
+      "final_O": 62,
+      "final_X": 63,
+      "moves": 59,
+      "order": 0,
+      "prefix": [
+        3,
+        4
+      ],
+      "route": "literal_intercept4",
+      "terminal": "DRAW",
+      "trace_sha256": "6ca0e068f8fc9b8ea95abc03ffe87f17a2bb63b9038cdda0f4429c02aac51469"
+    },
+    {
+      "continued_pure_certificates": 49,
+      "final_O": 56,
+      "final_X": 56,
+      "moves": 52,
+      "order": 1,
+      "prefix": [
+        123,
+        2
+      ],
+      "route": "initial_forced_3",
+      "terminal": "OWIN",
+      "trace_sha256": "30987d821ac760ce0fa770fb69f04e40e73f882e42921f73c4c445bdd2397291"
+    },
+    {
+      "continued_pure_certificates": 32,
+      "final_O": 39,
+      "final_X": 39,
+      "moves": 35,
+      "order": 2,
+      "prefix": [
+        3,
+        122
+      ],
+      "route": "literal_ordinary",
+      "terminal": "OWIN",
+      "trace_sha256": "8398d76c31a9de2a169ba96c833ed2461148a6ae5650111709d8df30db9cf1dc"
+    },
+    {
+      "continued_pure_certificates": 55,
+      "final_O": 62,
+      "final_X": 63,
+      "moves": 56,
+      "order": 0,
+      "prefix": [],
+      "route": "finite_source",
+      "terminal": "DRAW",
+      "trace_sha256": "0c6ee3d548e6fecb5a94d95e2c9139525b080a889d964e6ee30e2196e3f62ce3"
+    }
+  ],
+  "negative_cases_rejected": 7,
+  "own_proof_inputs": 62,
+  "default_pins_including_own_receipt": 63,
+  "runtime_binding_sha256": "076af60928a87e914ebcc4a4bb6afc77bddc22d2f55330362b0130baa8fb3e4f",
+  "metrics": {
+    "peak_rss_kib": 55628,
+    "receipt": {
+      "bytes": 18932,
+      "sha256": "71be2c8119ed157afa25606d1eb83f9066da3a447a5cd2f81189700b7bd75d0c"
+    },
+    "seconds": 267.879993366
+  },
+  "root_checks": [
+    "Strict single structured envelope, ordered chunks, compressed and raw lengths and SHA256, every member and bounded log tail authenticated.",
+    "Exact62 proof inputs independently compared with the root-merged prelaunch authority.",
+    "Fresh default contract binds63 files and enforces actual forced replies3→123 and123→3.",
+    "Counts,7 actual fullplays,46 finite nodes/5106 callbacks, runtime restoration and explicit completion limits checked."
+  ],
+  "partial_third_inventory": {
+    "actual_O5_wins": 13572,
+    "adopted_fifth_bindings": 234,
+    "before_o2": [
+      31,
+      62
+    ],
+    "distinct_fifth_targets": 117,
+    "each_fifth_target_multiplicity": 2,
+    "fourth_inputs": 119,
+    "handled_fifth_histories": 13806,
+    "handled_fourths": 118,
+    "proposed_o3": 0,
+    "unresolved_fourth": [
+      {
+        "before_o3": [
+          0,
+          31,
+          62
+        ],
+        "no_actual_O4_selected": true,
+        "x4": [
+          1,
+          33,
+          63,
+          124
+        ]
+      }
+    ],
+    "x3": [
+      1,
+      33,
+      63
+    ]
+  },
+  "complete_third_claimed": false,
+  "complete_second_claimed": false,
+  "first_class_claimed": false,
+  "empty_board_claimed": false,
+  "concrete_Lean_instance_claimed": false
+}

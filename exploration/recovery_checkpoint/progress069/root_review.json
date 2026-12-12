@@ -1,0 +1,172 @@
+{
+  "format": "FIVE-CUBE-ROOT-CHECKPOINT069-REVIEW-V1",
+  "parent": "5ab851d4bd6d016f01719a03a77b0f9401e18456",
+  "scope": "Persist the freshly completed ordinary fourth, authenticated main33 candidate suffixes, and separately reviewed private memory proposal.",
+  "complete_source_or_controller_claims": [
+    "Only the exact midpoint117 ordinary fourth identified in its fresh receipt is newly completed here."
+  ],
+  "preserved": [
+    "All previously frozen source/proof inputs remain unchanged.",
+    "No saved selector or previous lease is adopted into either main33 stream search.",
+    "The private memory change remains unexecuted; neither RSS benefit nor search completion is claimed.",
+    "No ordinary third, second orbit, first-move class, empty board, or new concrete Lean instance is claimed."
+  ],
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/components/midpoint117_ordinary001/runs/actions-48983659662-1/authority_checked.json",
+      "blob": "055b2a379a2977b3704f396877d72ad378b5224d",
+      "bytes": 12419,
+      "sha256": "dc9ff2d2462e97efe545fa1b503cfcf51f48fae11ed12c1763e312ccaa72b6ad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/midpoint117_ordinary001/runs/actions-48983659662-1/default_checked.json",
+      "blob": "4d30e26c8d4a14bec4fc3681e09d825122fa3b9f",
+      "bytes": 560,
+      "sha256": "a31e6d1e54156750622ea519a0044d055d4302eeda2cd652165a92a065410566"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/midpoint117_ordinary001/runs/actions-48983659662-1/metrics.json",
+      "blob": "a518ffb27aa8226f45d8708373d27174a20b77b7",
+      "bytes": 149,
+      "sha256": "7ec190807db71be1de57ee9b082346d4d38bd025cc8b401b1fd9c650dca5f56a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/components/midpoint117_ordinary001/verified.json",
+      "blob": "83bb5a61def42ffd4a4efec0271346e2d0c29c9f",
+      "bytes": 18932,
+      "sha256": "71be2c8119ed157afa25606d1eb83f9066da3a447a5cd2f81189700b7bd75d0c"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress069/midpoint117_ordinary001_bundle.json.gz",
+      "blob": "86679e16b60937b80763678962af9e7c1906c288",
+      "bytes": 8588,
+      "sha256": "d6d0b533c6d34da05f1df786142a9b605c57e158499917295c48146eb5bf028d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/attempts.new.jsonl",
+      "blob": "fc9ae863852c91ec81dcf51bcc8e5805779c4542",
+      "bytes": 1209164,
+      "sha256": "8bb773e66cb0e3a69e4daa1c49585034808dee1c0e0ba11ec2fd0e1abcba7868"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/inputs.json",
+      "blob": "cec3b96efff2bad7225bc2e020b101063b6467ed",
+      "bytes": 5415,
+      "sha256": "16af4693abb00d9cfe5c8a91e645cb94ea2ce7f1f29d7fca66f2f03c0cb6faaf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/positive.new.jsonl",
+      "blob": "03ba2c39165d859a85e41d066f54090fe25dc07b",
+      "bytes": 775883,
+      "sha256": "a407c5d64eb779b6cf81f9a89270905fefbfe542e5618063f3b7d57fa12e4b8b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/prepared_stream.json",
+      "blob": "aef48add954d47f3d384b5aa37c3a8a2023738b6",
+      "bytes": 11754,
+      "sha256": "14e6cd02f80e6f7e966f34ff23326b5c3ec8fe7a005c4f5a40b2d6cec070195b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/stream_preflight.json",
+      "blob": "83ccecd7a359dc66a1bef1a6c6d86c0d665be855",
+      "bytes": 16680,
+      "sha256": "4f377b29aea3c655019bd9c3908b1fb5868839559e40f36d00e28bf8cd55e8e1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_0/zero_query_checked.json",
+      "blob": "4c25cf5b5c4c3b4ab52abbbe78b3f5a9e4b0e041",
+      "bytes": 400,
+      "sha256": "27b39ff972d8c904c923a0490fb05c705dc8b2ef643529c201b8c2382963689c"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress069/quiet33_main_0_stream001_bundle.json.gz",
+      "blob": "905779365c1df2719144ac647dde8f307367388e",
+      "bytes": 250215,
+      "sha256": "7d98c5aefe96d960d2838408673923bf2dc9a917ece563de135bf3c927a981a5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/attempts.new.jsonl",
+      "blob": "63f027f58d8deac5e7d27ad22e77dd3859c9edf8",
+      "bytes": 3188136,
+      "sha256": "a8bd8b5f70d6e47fef5520a6a7b1dc91db6eb77dc639b3076ec633040740cdc5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/inputs.json",
+      "blob": "cec3b96efff2bad7225bc2e020b101063b6467ed",
+      "bytes": 5415,
+      "sha256": "16af4693abb00d9cfe5c8a91e645cb94ea2ce7f1f29d7fca66f2f03c0cb6faaf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/positive.new.jsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/prepared_stream.json",
+      "blob": "f24321757b2f2ef44885cb11b020f9e8d78952ef",
+      "bytes": 11754,
+      "sha256": "83f0b4ef060f729708f287a98c1776ed640e86f4dd8f95f802b5cf0e3df28495"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/stream_preflight.json",
+      "blob": "9bdb349b9b9a772e2c63dcec9556a1e5c1dbe678",
+      "bytes": 16681,
+      "sha256": "3e07327c5176c546010e0a8cd011934442dda1ac1e276c0c3116c55a5c9757ca"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/shared_early33_001/recovery_main_stream001/runs/actions-48981885927-1/main_1/zero_query_checked.json",
+      "blob": "fd2ec1fb5e3dfff82bd479501a8ab7932fb61ca0",
+      "bytes": 400,
+      "sha256": "3088899d43b50b348643432e01c884335696ea028ebd663866e5e176fa97fc7e"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress069/quiet33_main_1_stream001_bundle.json.gz",
+      "blob": "a1cc731bcb548b1287d1da3297507e5b6c933716",
+      "bytes": 342120,
+      "sha256": "fcaad480b11ce9277e877a091093b20a22ac88e28808cc9803a5784f807d690d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py",
+      "blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+      "bytes": 16218,
+      "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/delta.json",
+      "blob": "e55bfdff003468d6684205cf1a9d9c6576e89e75",
+      "bytes": 5093,
+      "sha256": "1f97f40f959d504134cec44625682ce89f6a92014c76eb7ad1684cb68b95adcb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/gate_design.json",
+      "blob": "7bd038ccc1c250b1203d3ad73f851c2ad5392ad1",
+      "bytes": 4071,
+      "sha256": "d75880a5ef4a7327551e06ea294cbee387258fb1bfba1951b0b9922a9be3034a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/README.md",
+      "blob": "5c9bc909a317aae64174e7aa0596cdf542951788",
+      "bytes": 1507,
+      "sha256": "c79f43922c6a850a83644c844920eaff4889783344f2f4e04d688f2eacae49a1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/search_memory001/reviews/read_only001.json",
+      "blob": "3d8dd90b09ae1a0c619b79af2eee455ea2a7a0a7",
+      "bytes": 3828,
+      "sha256": "0d660d11c85b20f50cfc8a87159a87eeb2c11826178faf6630e45b9fc1f919d3"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress069/midpoint117_ordinary001_recovery.json",
+      "blob": "a522475986c280d9c4e97665227fa826e151d6c7",
+      "bytes": 5830,
+      "sha256": "623780436680207071c1fb70e2dbaa3b423c4d1d3eb26aacd4afe054c965dce8"
+    },
+    {
+      "path": "exploration/recovery_checkpoint/progress069/quiet33_main_stream001_recovery.json",
+      "blob": "9045a83a4e4e8b657fa5649772427f3620fa34b6",
+      "bytes": 14674,
+      "sha256": "b68bc647b7bf31a0f5808235fea3c227aa16abccca87fe527c48dedfc95afabc"
+    }
+  ]
+}

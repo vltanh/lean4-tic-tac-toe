@@ -1,0 +1,99 @@
+{
+  "format": "MAIN60-SEARCH-MEMORY-PRIVATE-DELTA-V1",
+  "proposal_only": true,
+  "candidate_only": true,
+  "complete_source": false,
+  "native_execution": false,
+  "search_launched": false,
+  "donor": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_snapshot_v4.py",
+    "blob": "b2dd1a8e59741d2f98ad5dc26cbf84f4efbf4f7f",
+    "bytes": 15781,
+    "sha256": "2a51a47dcf6ad725f6dd7c87f1a49ac22c98091dbcc7b8befde6868671c14448"
+  },
+  "private_worker": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py",
+    "blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+    "bytes": 16218,
+    "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+  },
+  "exact_changes": [
+    {
+      "kind": "insert_before",
+      "anchor": "def run(a):\n",
+      "text": "def release_duplicate_classification(cover):\n    \"\"\"Release only the Python flags copy after Coverage checked native equality.\"\"\"\n    assert d.flags.cache_info().currsize == 1\n    assert type(cover.flags) is bytes and len(cover.flags) == d.TOTAL\n    assert cover.flags is not d.flags() and cover.flags == d.flags()\n    d.flags.cache_clear()\n    assert d.flags.cache_info().currsize == 0\n\n\n"
+    },
+    {
+      "kind": "replace_once",
+      "old": "    with Coverage() as cover:\n        supports=[];",
+      "new": "    with Coverage() as cover:\n        release_duplicate_classification(cover)\n        supports=[];"
+    }
+  ],
+  "independent_dependency_pins": {
+    "domains": {
+      "blob": "8112bb8706ebdda9640e07da34e9d16daae2e4c1",
+      "bytes": 6627,
+      "sha256": "52b3fee064a2c811c1349c46ee4a2b031e5093947b4f46b40b2fe59d1019f807"
+    },
+    "marking_v2": {
+      "blob": "ced5556f165725547446021886b832e2b9efa3a6",
+      "bytes": 7288,
+      "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+    },
+    "common": {
+      "blob": "f895f274f6d0ebef2cf32edd165964b001b857eb",
+      "bytes": 3915,
+      "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+    },
+    "coverage_cpp": {
+      "blob": "cdec713f1a0cde42f627598a0b44cdbf85d110f3",
+      "bytes": 9510,
+      "sha256": "ac2668362df37fffee3fe90bb9d47322ac5561313c39490ca17d6a0851ff1f93"
+    },
+    "engine": {
+      "blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+      "bytes": 5752,
+      "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+    },
+    "native_finder": {
+      "blob": "150117b67dcebab1cd1dc2b5d771aaf73cb1e9a0",
+      "bytes": 15868,
+      "sha256": "06dd238b3bcd17b3454ad1df74b89653ce5c1c7761ecf4dd0855dfc5fb4801b2"
+    },
+    "snapshot_stream001": {
+      "blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+      "bytes": 2918,
+      "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+    }
+  },
+  "finding": {
+    "classification_bytes": 7160245,
+    "origin": "domains.flags is cached by lru_cache(maxsize=1). Coverage() obtains this expected object, constructs a distinct bytes(native) classification, and checks full equality. Both objects stay live after the constructor because the independent one remains cached.",
+    "release_point": "Immediately inside the successful Coverage context, before reconstruction or search.",
+    "preconditions": [
+      "The independent flags cache has exactly one entry.",
+      "cover.flags is bytes of exactly d.TOTAL length.",
+      "cover.flags is distinct from and byte-equal to the cached flags."
+    ],
+    "effect": "Clear only the domain classification cache; the live native cover.flags remains unchanged.",
+    "not_measured": "Actual RSS decrease and additional sustainable search duration are not established by this static audit."
+  },
+  "preserved": [
+    "All frozen files remain unchanged.",
+    "All native code, public certificate checks, probe/nonce commit, fsynced journals, selectors, snapshot streaming, query agenda, RNG seed, bounds and 240MiB RSS assertions remain byte-identical.",
+    "Path(__file__) already binds the private worker to a new input lease; no old lease is reused.",
+    "No source/proof cache is cleared.",
+    "The fixed065 fork pool is unchanged."
+  ],
+  "secondary_findings_not_changed": [
+    "run() retains the no-longer-used unique dictionary after constructing imports; it contains serialized row keys. Clearing it later would need a separate measured delta.",
+    "The sorted allmasks list remains live after Finder synchronously copies it to native storage. Releasing it later is a separate optional lifetime delta.",
+    "The native candidate pending vector may retain reconstruction capacity; changing it requires a native change and is outside this proposal.",
+    "Native finder and public bounded local-game caches are intentional live working sets. Resetting them may change scheduling, so this minimal proposal does not alter them."
+  ],
+  "validation": {
+    "reverse_two_edits_recovers_exact_donor": true,
+    "changed_native_or_acceptance_bytes": false,
+    "actual_memory_gate_pending": true
+  }
+}

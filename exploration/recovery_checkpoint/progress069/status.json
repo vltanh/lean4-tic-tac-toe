@@ -1,0 +1,103 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT069-V1",
+  "parent": "5ab851d4bd6d016f01719a03a77b0f9401e18456",
+  "ordinary_empty_board_solved": false,
+  "full_first_move_class_closed": false,
+  "new_concrete_lean_instance": false,
+  "public_pr": {
+    "number": 3,
+    "head": "6b2b8493901c94070574e6924c5b435d8520f330",
+    "state": "open",
+    "midpoint_complete_source": true,
+    "broader_CI": "running; no failure observed",
+    "ordinary_inventory_unchanged": true
+  },
+  "midpoint117": {
+    "complete_ordinary_fourth": true,
+    "receipt": {
+      "blob": "83bb5a61def42ffd4a4efec0271346e2d0c29c9f",
+      "bytes": 18932,
+      "sha256": "71be2c8119ed157afa25606d1eb83f9066da3a447a5cd2f81189700b7bd75d0c"
+    },
+    "run": 48983659662,
+    "job": 150662070340,
+    "fifth_choices": 117,
+    "sixth_histories": 13455,
+    "seventh_histories": 1520415,
+    "partial_earlier_fourths": 118,
+    "earlier_total_fourths": 119,
+    "remaining_X4": [
+      1,
+      33,
+      63,
+      124
+    ],
+    "complete_third": false
+  },
+  "main33_stream": {
+    "run": 48981885927,
+    "profiles": [
+      {
+        "job": "main_0",
+        "new_originals": 2434,
+        "new_attempts": 2888,
+        "covered": 7027207,
+        "retained_originals": 26008,
+        "remaining_by_flag": {
+          "0": 129685,
+          "1": 11,
+          "2": 3342
+        },
+        "frame_sha256": "cb7e2837136c4213543ac2afeae091401f7b0bf9c361538e5cd697e3a51634b9",
+        "input_count": 27,
+        "full_selector_bytes": 28640980,
+        "seed_selector_sha256": "0ca7228abcbef8d43e5600163b3b522893b2eae7941bfc903c6b930e671082f3",
+        "stream_scan_seconds": 4.384552613000011,
+        "max_stream_rss_kib": 128748,
+        "all_export_members_authenticated": true,
+        "all_exported_suffix_boards_colex_checked": true,
+        "all_original_local_games_replayed": false,
+        "candidate_only": true,
+        "complete_source": false
+      },
+      {
+        "job": "main_1",
+        "new_originals": 0,
+        "new_attempts": 7659,
+        "covered": 7002690,
+        "retained_originals": 23574,
+        "remaining_by_flag": {
+          "0": 154202,
+          "1": 11,
+          "2": 3342
+        },
+        "frame_sha256": "cb7e2837136c4213543ac2afeae091401f7b0bf9c361538e5cd697e3a51634b9",
+        "input_count": 27,
+        "full_selector_bytes": 28640980,
+        "seed_selector_sha256": "0ca7228abcbef8d43e5600163b3b522893b2eae7941bfc903c6b930e671082f3",
+        "stream_scan_seconds": 4.065651341000006,
+        "max_stream_rss_kib": 126632,
+        "all_export_members_authenticated": true,
+        "all_exported_suffix_boards_colex_checked": true,
+        "all_original_local_games_replayed": false,
+        "candidate_only": true,
+        "complete_source": false
+      }
+    ]
+  },
+  "main60_forks": {
+    "actual_leaves": 685,
+    "unknown_bindings": 425,
+    "complete_roots": 0,
+    "total_roots": 10,
+    "targeted_native_repair_in_preparation": true
+  },
+  "main60_memory": {
+    "new_private_worker": true,
+    "exact_two_edit_delta_checked": true,
+    "peer_static_review_passed": true,
+    "operational_gate_pending": true,
+    "rss_limit_kib": 245760
+  },
+  "new_workflows": []
+}
