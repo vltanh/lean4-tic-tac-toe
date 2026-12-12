@@ -33,6 +33,15 @@ branch. Three fresh canonical source/composition gates and their default
 contracts preserve all prior proof inputs. This different O2 frame leaves
 the fixed-O2 third inventory and complete second-X counts unchanged.
 
+The [ordinary transport for X3={1,63,124}](recovered_third_1_63_124/README.md)
+now plays O3=93 against O2=`{31,62}`. It reaches exactly the same occupied
+board as a completed owned124 source by a line-preserving symmetry and an
+exchange of two O moves, then preserves the source continuation unchanged.
+The fresh gate checks all 119 fourth interfaces, four complete ordinary
+OWIN fixtures and seven invalid entries. Its separate default check binds
+1,430 inputs. The completed source archives are explicit premises; this
+third leaves the fixed-O2 inventory and complete second-X counts unchanged.
+
 ## Logical reductions in the verifier
 
 The completed [second30 and second94 contracts](recovered_second_1_30/README.md)
