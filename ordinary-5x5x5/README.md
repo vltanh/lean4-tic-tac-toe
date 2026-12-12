@@ -11,6 +11,13 @@ and has no external source-policy premise. Earlier opening counts are unchanged.
 The [current proof frontier](CURRENT_FRONTIER.md) separates completed
 continuations, conditional reductions, and the remaining opening obligations.
 
+The [complete shared early33 midpoint source](shared_early33_midpoint/README.md)
+now defends every one of the 246,905 H7 positions containing `{1,33,63,93}`
+against O6=`{0,3,24,31,62,124}`. It combines 246,859 permanent O7 defenses
+with 46 finite policies covering all 5,106 legal X8 branches. Independent
+replay checks every actual direct matching and finite terminal. This is an
+external Python/C++ source proof; earlier opening counts remain unchanged.
+
 ## Logical reductions in the verifier
 
 The completed [second30 and second94 contracts](recovered_second_1_30/README.md)
