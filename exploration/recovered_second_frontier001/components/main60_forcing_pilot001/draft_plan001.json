@@ -1,0 +1,144 @@
+{
+  "format": "MAIN60-FORCING-SEED-PILOT-DRAFT-PLAN-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "ready_to_launch": false,
+  "prefix": "exploration/recovered_second_frontier001/components/main60_forcing_pilot001",
+  "planning_checkpoint": "77aadb5a87c8ee10d725f9db716b7e0f164cae4a",
+  "fixed_frame": {
+    "base_x": [
+      0,
+      1,
+      120
+    ],
+    "before_o6": [
+      4,
+      31,
+      33,
+      60,
+      62,
+      91
+    ],
+    "raw_H7": 7160245,
+    "counts_by_flag": [
+      7154957,
+      11,
+      5223,
+      54
+    ],
+    "excluded_flags": [
+      1
+    ]
+  },
+  "pending_binding": {
+    "source": "adversarial/main60_xy_enrichment001 successful immutable recovered run",
+    "run_id": null,
+    "head": null,
+    "authority": null,
+    "positive_journal": null,
+    "events_journal": null,
+    "preparation": null,
+    "seed": null,
+    "census": null,
+    "lease": null,
+    "latest": null,
+    "final_report": null,
+    "final_manifest": null,
+    "remaining": null,
+    "final_original_rows": null,
+    "final_retained_rows": null,
+    "final_covered": null,
+    "final_selector_sha256": null,
+    "require_fresh_final_reconstruction": true,
+    "prohibition": "No launcher or bound authority may be produced by substituting guessed pool pins or coverage counts."
+  },
+  "fixed_references": {
+    "census_delivery": "86abffc7dadbf2732a0b83a41505afe49bc22247",
+    "geometry_js": "a0d5fb0517c0362ad1cd4be02dcd25e71bba57e2",
+    "h8_census": "47bef093ba0baf5f2c509b0a6c1a97d8413b494a",
+    "h9_census": "965306da9d882ecce027baacecbce12c11184e80",
+    "completed45_source": {
+      "git_blob": "afa290ecfd4664628b6ffd5cd218fe1876a5b5e6",
+      "bytes": 303862,
+      "sha256": "0ceed5d90217222f03a9d839cfec20ab12bd6cd5782cc552f68cc426860ed2a0"
+    },
+    "completed45_receipt": {
+      "git_blob": "0a4a626a69f653a0280932ae36aa184cfb9a432d",
+      "bytes": 6082,
+      "sha256": "d479ee0451ddaeab4a2940abe2acf0a2342f772227e2163cc1fe51f1bb608ba0"
+    },
+    "materializer_donor": "78b37552535f262dc38007dbc01dd81483fa11dd",
+    "boundary_donor": "32970f7064e37b676d2dd5e0e913182aa23d4f2b",
+    "cold_donor": "285e530c457a24c03c028607e382230be8ca7fbd",
+    "main60_cold45_donor": "9cede6d641fa84ea59ab50f43d1c8b1e8c7ac12b",
+    "native_domains": "8112bb8706ebdda9640e07da34e9d16daae2e4c1",
+    "native_common": "f895f274f6d0ebef2cf32edd165964b001b857eb",
+    "native_marking": "ced5556f165725547446021886b832e2b9efa3a6",
+    "native_coverage": "cdec713f1a0cde42f627598a0b44cdbf85d110f3",
+    "stream_helper": "d25676aa64717e0e01f2c75199c28c161f7b2931"
+  },
+  "preparation": {
+    "original_only": true,
+    "saved_selector_seed": false,
+    "old_worker_lease_seed": false,
+    "compare": "Exact XY final original count, retained-row order/hash, full fresh selector hash, all native/Python flags, covered count and complete required zero list.",
+    "zeros": "Fresh flag2 roots intersect independently generated 5,223 four parents; no carrier exclusion.",
+    "legacy45": "Preserve complete source.json bytes and receipt/21-pin closure. Exclude these 45 already-completed indices from new repair scheduling; fresh-check any of their leaf certificates used as hints.",
+    "selection": "At most 128 eligible zeros: ascending unresolved members of the 108 tactical-parent set first, then evenly spaced deterministic members of the remaining sorted eligible set. Record priority and sorted target order separately.",
+    "empty_selection": "Report the exact empty eligible subset without creating a new positive cold receipt."
+  },
+  "materialization": {
+    "finder_queries": 0,
+    "H8": "All 111 children of every selected parent are retained. Group only identical actual X8/before-O7 boards. Try every applicable one-deletion H7 shadow, fresh-check its certificate, call the unchanged pure response and require exact final O-set equality before fresh actual H8 admission.",
+    "forced_H8": "Use its unique mandatory O8. Try the same flat admission first. If unresolved, retain the full exact 109-child H9 finite obligation at that actual post-O8 state.",
+    "H9": "Try two-deletion H7 shadows and both legal reinsertion orders. Reject virtual replies occupying any pending actual X mark. Require the final three O additions to contain the actual O7/O8 pair; use the sole new cell as actual O9 and freshly check the actual H9 certificate.",
+    "legacy_H8_hints": "Completed45 H8 leaves may be tried as one-deletion H9 shadows only after fresh actual donor and target checks and exact final O-set equality. Old book payloads remain unchanged.",
+    "finite_payloads": "Unknowns remain explicit at every depth; previously checked leaves are never erased. Complete-root status is recursive, not merely an empty top-level unknown list.",
+    "journals": "Fsync each checked terminal with exact actual board, source witness, binding list, lease and hash-chain metadata before installing it. Preserve torn bytes before truncation. Resume freshly checks every retained actual terminal."
+  },
+  "cold_boundary": {
+    "independent": true,
+    "imports_discovery": false,
+    "maximum_root_remaining": 2,
+    "scope": "Only recursively complete selected roots. Exhaust all 111 root children and every required 109-child H9 node, fresh-check every terminal, derive depth and replay meaningful pure full-board continuations.",
+    "no_OWIN_shortcut": true,
+    "full_source_completion": false,
+    "zero_completed_roots": "Retain complete candidate/unknown diagnostics; no positive subset receipt.",
+    "baseline": "The existing45 receipt is kept separate; no new receipt broadens or relabels it."
+  },
+  "proposed_limits": {
+    "rss_kib": 245760,
+    "bootstrap_seconds": 300,
+    "preflight_seconds": 600,
+    "reconstruction_seconds": 900,
+    "materialization_seconds": 900,
+    "cold_seconds": 1800,
+    "export_seconds": 300,
+    "maximum_parents": 128,
+    "native_queries": 0,
+    "job_minutes": 100
+  },
+  "proposed_files": [
+    "geometry.py",
+    "boundary.py",
+    "prepare.py",
+    "preflight.py",
+    "materialize.py",
+    "cold.py",
+    "dependencies.json",
+    "driver.py",
+    "authority.template.json",
+    "code_delta.json",
+    "README.md",
+    "workflow.yml"
+  ],
+  "review_split": {
+    "winning_attack": "Actual shadow admission, exact O-order exchanges and partial/complete H9 boundary",
+    "adversarial": "Independent cold subset, authority/lease and completed45 preservation",
+    "root": "Final pool binding, workflow review and launch"
+  },
+  "completion_claims": [
+    "No whole main60 source, ordinary controller, opening, empty-board or Lean completion."
+  ],
+  "refs_modified": false
+}

@@ -1,0 +1,1222 @@
+{
+  "format": "MAIN24-FANOUT002-LOSSLESS-DELIVERY-V1",
+  "run": {
+    "id": 49006650322,
+    "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+    "attempt": 1
+  },
+  "batches": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "files": {
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/attempts.jsonl": {
+      "git_blob": "b99187b322878972f2b40a76b057d4b5f3f1cab9",
+      "bytes": 116247,
+      "sha256": "5e140a9041db9eddbc773a402d133b0d71ee04ba8c275bb7ca3900e82f1e2e85"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/candidate.json": {
+      "git_blob": "125324d46745d68c1b8fd5ca69126512369741ef",
+      "bytes": 807810,
+      "sha256": "155aeba9688d84f346d4f9ca1276d83c0586a249492ff66c598b429e2aba84a8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/cold.log": {
+      "git_blob": "34cacc0b73524f8fc4445b0afb5ba20da807f95d",
+      "bytes": 269,
+      "sha256": "e35eeb91d6ed9d8e08ab0974c581ff546872dca6ec3bf2812ebda8f650bc59db"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/driver_report.json": {
+      "git_blob": "99e9717ef2af449f325dce163138c342754407fb",
+      "bytes": 3729,
+      "sha256": "afe39eb02cfbee301c13b6111789b96db43b3a6744f08b1a167eb1e4cde37d19"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/inputs.json": {
+      "git_blob": "cb16ef016580b1a98e71392a0e09da72fc588a55",
+      "bytes": 7691,
+      "sha256": "edc74dedae0ceafa9b56966077654c9d4dfdfd771403e4e1d46374c83c8cd997"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/missing.json": {
+      "git_blob": "563c246981de15ae51e642216849b6ee6a23e276",
+      "bytes": 1392,
+      "sha256": "0005a854e61d0e67e2e1d3b11308394dd3f421eb5fe3aba90e1f3dd32bb4d240"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/positive.jsonl": {
+      "git_blob": "12e915215d1fb5a4595002847e2f234300cbb4c2",
+      "bytes": 96719,
+      "sha256": "de9b6090a0939ad4ab47ae79a584f56adf3e67ac03e081d1336e0694cadee7f6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/preflight.json": {
+      "git_blob": "eff773e85d4c03b0c9da8dc941b720e69b43cedf",
+      "bytes": 8603,
+      "sha256": "db8d7ab8b38c90f42566eaae4286968652633b7946f835d7a87b8cb49ef475d4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/preflight.log": {
+      "git_blob": "b49c30258173d86f665b8c5ceb7248ebeec37bd8",
+      "bytes": 1504,
+      "sha256": "6fc72bf123a347239a8172fd0d1fcb29fa72b89b45e5fec8d17d4f930fcc47da"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/repair0.log": {
+      "git_blob": "4fa5ac6d95e311cbc4a60d5a7324ddad5c586743",
+      "bytes": 3113,
+      "sha256": "bd2ce0cced2f57798d68c191846bb7d5a98e9b28655d8cdb6b2e377ab1129c3c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/repair1.log": {
+      "git_blob": "601bec345ab75e14d2c9590a2bb4cc269ef89ddf",
+      "bytes": 1263,
+      "sha256": "04bd2507d6ee97f24ca87d290cf721c70c9de55ebd5845664bbbefb7f147cb50"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/repair2.log": {
+      "git_blob": "905e59652479138b6a645753029e4fd6087e4068",
+      "bytes": 634,
+      "sha256": "12aaf8e878e646a975b3f552c1036a1c7840d9da2d7a98ff4e7aac28a5826a2d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/report.json": {
+      "git_blob": "09608fd1ec018016eeff106fa054fa2b2c3d0fb8",
+      "bytes": 9172,
+      "sha256": "d23fbdc79ed54373a3abc8e3e57663684d278970889929bfd4fd0a0ed67237fd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/results.jsonl": {
+      "git_blob": "71c8dc100dc5755ba3ae09e855371bf9fff920d2",
+      "bytes": 96018,
+      "sha256": "69422dda3d6740d5465175d57125a79903b1d62743374ceb3934b9b4b997d8d1"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/seed.json": {
+      "git_blob": "55c78b5e05928f48d72f89dc136776d88cd63f67",
+      "bytes": 798792,
+      "sha256": "f51c00ace58b9e209d98580869ae504de8a585e15f90661ca0774221b5a0cef2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/targets.json": {
+      "git_blob": "113117e17504cdb344f067cad1a766ef9e965b91",
+      "bytes": 35369,
+      "sha256": "3b3fcd17e658b1fc7384e87b670722bacdba231eb1b1a31d1c58b74e4d80a10e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/verification_performance.json": {
+      "git_blob": "6b00c5da30fa0bfb018f9931562c5707cc5f5a55",
+      "bytes": 102,
+      "sha256": "a267ba6558142d415bbaa16c71a02b74529fc1dcecdb8f67d721c465836d62cc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/verified.json": {
+      "git_blob": "bdadc445596c3daf7a0905337efe471d89750f77",
+      "bytes": 14033,
+      "sha256": "411e39006d96d2038ab33cfb2e3f405c1008fa0a93138016ffee41bb30afeb84"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/exports/bundle.json.gz": {
+      "git_blob": "ebadce4dd4f6ecba060c5de611adea38392c59e7",
+      "bytes": 457028,
+      "sha256": "d23389a2e7c9d1f58fcde85140c37f2bc4ac7529c2ec22e20120057216a33581"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/exports/original_job.log": {
+      "git_blob": "f29fc4de28006c6921875f73c61006e4ec003a06",
+      "bytes": 658846,
+      "sha256": "315b43e3788a62354b826b0c5bcfdeb756583722ecf0329ba4204877cc8d67d0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8/exports/recovery.json": {
+      "git_blob": "3dbd9824f2231ea4ef5b415825df73cc5d351ca2",
+      "bytes": 16731,
+      "sha256": "31c88ec1b5e0d01d1f198a4df08f879af65ab539ac3a3fe3b6c011d8106c2849"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/attempts.jsonl": {
+      "git_blob": "85c97b6e61c60850f25fc428c5bf91f54e6f99f7",
+      "bytes": 79738,
+      "sha256": "8cfc6b2891f5e0fa562a398159e65d3e212e933dba197baa2b4084d17fc19ad4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/candidate.json": {
+      "git_blob": "3e4209bd8829d8d500557738777ab7c5b5dbbce5",
+      "bytes": 807111,
+      "sha256": "0ff6ef59c88b9b965258a03de954ccb48af556b533d58df05f8793cdb02628ee"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/cold.log": {
+      "git_blob": "a826ce954dd7d03f815c2610a735228eead932ad",
+      "bytes": 269,
+      "sha256": "7075f77e8fdbc656e9f308d729752922006e3ae4c839c45e2037509f0dbb0bde"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/driver_report.json": {
+      "git_blob": "9775d0395268b82474ebca0a53bef7b55650996a",
+      "bytes": 3723,
+      "sha256": "035cf37e6ae33b8a78add440d32b60af1bce870a5012e9987399e6fe852a88ce"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/inputs.json": {
+      "git_blob": "4561a0b73b289241e80ca8e3a139f709e796f5d8",
+      "bytes": 7691,
+      "sha256": "507601147eb015e1d77a46cb7ee459d1b36812ee6f858b3fb92a182a021176af"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/missing.json": {
+      "git_blob": "08ec00a4b24c24145c9b2d9ea483c39cd15e378c",
+      "bytes": 962,
+      "sha256": "2696677ca9b9828189fe0089da1523415fbeded0c04a94a0920e4373ea13a061"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/positive.jsonl": {
+      "git_blob": "68a7207fa7d7b2b4373bf061a7cf42fd0bebe73e",
+      "bytes": 82742,
+      "sha256": "7c2641078376472b558c20b48b2c3c34a6a06d7598e85663538aefab4a8f3761"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/preflight.json": {
+      "git_blob": "bc13137f3d6839f88d68b265fdfad4bfd93da286",
+      "bytes": 8601,
+      "sha256": "543338946c434c652d74294da79fb96c2c7494567422cf550bade7e9817443dd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/preflight.log": {
+      "git_blob": "8f5f2ecc08f35ea5609b6c6226fa510d1db3f009",
+      "bytes": 1504,
+      "sha256": "e437ce1675715380b97f5ad774f3b9bc5b52e5ac692c40b10bee9260d77f8fe8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/repair0.log": {
+      "git_blob": "84c90ec442736578e48255ece9a1bfc1a4c3b164",
+      "bytes": 2491,
+      "sha256": "6bd59dddcd15eba555b2e37c7c0a78165301b951e7ddaf89fa99b0504e7e7b61"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/repair1.log": {
+      "git_blob": "bfb4a2165925b984fbe5098a4922072a249c47d1",
+      "bytes": 622,
+      "sha256": "98565f4259d6656f6242b48f5ff16fe48e5f40d8d3a87e6109abca1b1b4d4248"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/repair2.log": {
+      "git_blob": "56bf928d4e2f01e1fd4bfd79e959ca05e3800b8d",
+      "bytes": 633,
+      "sha256": "e2c95bab130acab93cea512201fac112cc0458ac7572bf59f9f74a32bdd0456b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/report.json": {
+      "git_blob": "2f45399ac637c93ad87fd5ea9ae0ee2ca98d9b51",
+      "bytes": 9178,
+      "sha256": "e0e91e4a195868b8c3fc232c1cb87bcf8ee817b385dc686893b790fad56980e3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/results.jsonl": {
+      "git_blob": "092741e2bdd91f583da9bd63509aabe7345f927a",
+      "bytes": 65761,
+      "sha256": "4c2b54544cbd6a706ad6ad7ebd6b0e61bb198965e3549dde461e13883d7ef3af"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/seed.json": {
+      "git_blob": "048c0b454b429d96a4fb34db2d1ab8be57376090",
+      "bytes": 799391,
+      "sha256": "16304081233bec1272b5915ec92a5a53874778f08c2a054bfbb955afaeaf9826"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/targets.json": {
+      "git_blob": "1a69662b34c88200f423197f9cf51a9bcd0b4539",
+      "bytes": 29954,
+      "sha256": "87289f9ef0e90d63e71361837605fd3cc0b8eff679857b37a4ac08e9ff7bc2da"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/verification_performance.json": {
+      "git_blob": "26b123ce85c8729901b8a0d3d30acd695d16b2d4",
+      "bytes": 97,
+      "sha256": "ac36b10402b2ab8d49556e12fafd991669c9f716a78e3b46cb6e585fcbaf4d71"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/verified.json": {
+      "git_blob": "f37794723d77c2560c34bdc324ff8c52404ca8c2",
+      "bytes": 14054,
+      "sha256": "90566a7dab0757632ed78ef2e31bc0088088839d96803bfe329393c6fdb31af3"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/exports/bundle.json.gz": {
+      "git_blob": "1e4b3d0e856639032ecb7fa50dc3976d6a6f5dd6",
+      "bytes": 442111,
+      "sha256": "b56b3e39aceaf29b81cd14ca3c4aad711cf4d6d0111990901da1985144e9c715"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/exports/original_job.log": {
+      "git_blob": "9bd8153b30a979790179bfedadb4a0ef43a39123",
+      "bytes": 638673,
+      "sha256": "076d331b2e16f6302dc9aab572e89093ed1c96a587079af33f8b711f3cd8d18a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9/exports/recovery.json": {
+      "git_blob": "a230830ec3f2c8ae3cbedcfaf5ab00762b11073a",
+      "bytes": 15691,
+      "sha256": "a47d6d4f406fff5ff549427976efadbb595ced2852301c3e46448ed06e2263c5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/attempts.jsonl": {
+      "git_blob": "8ac9148c86f48ac9bb89513e55826e2972178f78",
+      "bytes": 76610,
+      "sha256": "f7beb27535c6449ee48838f25b0ed6f2cf5da932473c5296f5773e664036fbee"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/candidate.json": {
+      "git_blob": "9beb048e510dceef690aa740268efb73a39f58d0",
+      "bytes": 807502,
+      "sha256": "152bc6602aced5f3f9c25c1697bdfa5462eddff6a2402b14cbca9b29510e7d0d"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/cold.log": {
+      "git_blob": "b898e73899a80929ad5b3ddb779a2bc56c1ca135",
+      "bytes": 269,
+      "sha256": "fd8a70d55d7fabdbb206ca5e2a2bed7c56931e990ab35aee7d6f9c674f08187c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/driver_report.json": {
+      "git_blob": "2d6aee71899354d12acd2a3e0d07865d43136d84",
+      "bytes": 3730,
+      "sha256": "dea0330b779f7e096adecc13e0af77583a83cc20c983f7e33cfd5e2b12321b58"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/inputs.json": {
+      "git_blob": "7289fa1f5c551ca96825ddf0f74f9d8c182bd9ee",
+      "bytes": 7697,
+      "sha256": "179b6c21d1d26ca00a86ac961b9b66a4dfbca5c9606853e1a2610f95a8f4947f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/missing.json": {
+      "git_blob": "0b9b98c94bc75759ef1f985f8898457d40d23f67",
+      "bytes": 534,
+      "sha256": "6b4db8dcccedf5f466048cc7ba111bd4c4d624ea0d2f1ac90a036a22beaf0d73"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/positive.jsonl": {
+      "git_blob": "41a5c1a2b24de9b92b8c05010cff86cc50186e1e",
+      "bytes": 75805,
+      "sha256": "1f4fc53a8f3795fddfb552048f2891bc44cf0eec85ada6e508fe8cf694b28a17"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/preflight.json": {
+      "git_blob": "51e60c887338365dd7eaaf640c83a99c7fe6d4e1",
+      "bytes": 8607,
+      "sha256": "0b7e1434b6bf6944a5934012d298f629507caf30e975f61bccfb6efa83671546"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/preflight.log": {
+      "git_blob": "7fdf6a59ae38a0449b9b63fb3033420a0725b67e",
+      "bytes": 1504,
+      "sha256": "0825033ed857e4a4b3a99afa8b4bf3c9306d4c9abf3b9e202f0ce3ca0c751369"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/repair0.log": {
+      "git_blob": "c8313008d5ff6ce629033d75f156452fa72cb56f",
+      "bytes": 2498,
+      "sha256": "8052394dca75604d5f925692ec12a32ab93d747fdfb7ef9df122fc83e0b12058"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/repair1.log": {
+      "git_blob": "97c9c04d901e4a3cb3585cb4aa958ad0f9f0df73",
+      "bytes": 622,
+      "sha256": "bf587b9cd0495ed74841a41ce5f6bb84b41c83c5280bb14214e0ef13af881faf"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/repair2.log": {
+      "git_blob": "3b0c8e127a83b21da7747a455532faaf59563c50",
+      "bytes": 633,
+      "sha256": "3f1b32a02b392db7484a62be21dc441c85c35327ae6601472ce0975fb94d4b1f"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/report.json": {
+      "git_blob": "d30ccaa86fe8330af19bd5f5c2f50904859b86fb",
+      "bytes": 9192,
+      "sha256": "d71de233ca94620ef8c674193b4d88d5fed66caac6ec6864ebf8740fdf3c7a60"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/results.jsonl": {
+      "git_blob": "786b82c7c353e479a30bc3486bb7667c661fc52a",
+      "bytes": 63202,
+      "sha256": "fd77b0e6a69ef30886d28b246bed2b4209524d8057c7f5e11428fc5ca9ce3afc"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/seed.json": {
+      "git_blob": "6576b40649e21d19ba1fbea225ccd499960030d8",
+      "bytes": 800426,
+      "sha256": "e9879fe438de34f20ca8f6cb4d81e109c8a6467972af38a04b052731935c8a8b"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/targets.json": {
+      "git_blob": "4c773e7b42d93cf1cafd710887d5583e94695b51",
+      "bytes": 27163,
+      "sha256": "bd1f75094b60faa1981f235bbc2c2801aa1c704a4b479cffe3414ad58125d9d4"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/verification_performance.json": {
+      "git_blob": "f96b7d23747d31765cc0a7616ca01647c61fb9b6",
+      "bytes": 102,
+      "sha256": "45f17cff7671b5e5992d61c49696ad9e8c4888eece2640f68c1107719fa4eeee"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/verified.json": {
+      "git_blob": "c7fdeea8e18ce2fec5122caae2ef1972479cf604",
+      "bytes": 14155,
+      "sha256": "2a50f3c503c41ca931936b56536449ae79390698c507f96176170be73ef7016e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/exports/bundle.json.gz": {
+      "git_blob": "2bc4f10897635b3c84748ff078d2aa20ebeedc7d",
+      "bytes": 439680,
+      "sha256": "2392cd096d2b56e5edfc1bb6cff67054b9d2e1b4f764df7c33abbabac1529bda"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/exports/original_job.log": {
+      "git_blob": "9b8d89597e9dd5f7e3b7e3928d9e216aabe3acec",
+      "bytes": 635508,
+      "sha256": "5d3cb5cab9573734a20d3da9b1b184015949c9296f89dab1d86cf704ee1c02fd"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10/exports/recovery.json": {
+      "git_blob": "dde9b27b228ac91e709c33d18155176153c51e9c",
+      "bytes": 14662,
+      "sha256": "561af8e2c0ac71986182fc4290f689f478c408e2c2b2975fb28f6e3f11e50ef9"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/attempts.jsonl": {
+      "git_blob": "a0a3690d42a09ddbc3660753b91459cb93315ab0",
+      "bytes": 71632,
+      "sha256": "9b2877d0e494fcd14cc2d50ebca7b161d6a1769724bdb3c673a5e2f15e14644e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/candidate.json": {
+      "git_blob": "eb6829b4b8095f03a08c5b53cc91b8e0a4b2299a",
+      "bytes": 813841,
+      "sha256": "a36a672b00928744d8b23166da8716b698ff84052f99b3963b262fc8af3ec471"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/cold.log": {
+      "git_blob": "14aff9ea31e9d96cb1d8f04721ca9756bf4ecad3",
+      "bytes": 269,
+      "sha256": "f50150eef21bdb6cd98d236d23bd74ce9b885ed706cf5628ebc3dafb606fa021"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/driver_report.json": {
+      "git_blob": "1e8b68d525afdd01fa9972c99a3e35b48795080e",
+      "bytes": 2331,
+      "sha256": "2616aaca3d4135da85f588c1b9769e0e73e2e079b1662381b08611abf748946a"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/inputs.json": {
+      "git_blob": "8f3367bd2302d4fdb40cbc8868168d4dfb766637",
+      "bytes": 7697,
+      "sha256": "9c04e2021764909d0b4cd2edc59c282b6be4b54c7fae095c84aa9a92b18592d6"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/missing.json": {
+      "git_blob": "374e92171d87ff228331a0c694d89123cc547d52",
+      "bytes": 111,
+      "sha256": "1c91b2ee7e8ae2cfacbb222b7f0d24b67ce63a9dc6ec119c081c982e04f5f741"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/positive.jsonl": {
+      "git_blob": "56ce4940e9369da5e7fa12f97a60d825e4c3f49d",
+      "bytes": 71411,
+      "sha256": "3d167e80b0acaf4b635e0f66d4c947431e6ec8d92434bb49845e3a13d29e472e"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/preflight.json": {
+      "git_blob": "cc773cbd464997f1f505bf2b54db0532b8b71161",
+      "bytes": 8611,
+      "sha256": "286d04b93842285abf2c9f68e3a077d74f4a9605c2613d57c31bfb6e242ccbc2"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/preflight.log": {
+      "git_blob": "dde58eb2bda372e187ec3536e21ef4c46a14f763",
+      "bytes": 1506,
+      "sha256": "a35cd30de35259798c11504daf22f670aa52d24eed3f94a2438ae087529453f5"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/repair0.log": {
+      "git_blob": "a01d3425b824f1d53f29cc4175b1c93701c2f2f9",
+      "bytes": 2491,
+      "sha256": "38075950c1fa1de347fe416f02e339dc2985f39151e433e4ac624f7a13c71d14"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/report.json": {
+      "git_blob": "cb2f65adf63fd4b5d8bcc27c0361e1a2d85eccc5",
+      "bytes": 9189,
+      "sha256": "b5611d6c6bc3a9444164d041e559144733f0fc936cde9efa251029f2031d4859"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/results.jsonl": {
+      "git_blob": "a6dd62e9b8980968bcb241f156be898436d6da6d",
+      "bytes": 59133,
+      "sha256": "ffd8c2303dfd5fdd1468cc53978d355826a80c6f4928a37a49d6fa27f98ae72c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/seed.json": {
+      "git_blob": "523d5eb46884568206a49407b2e704d9f2907990",
+      "bytes": 807123,
+      "sha256": "a774487421e0fbf4410d277056b1eb0df6a8fb4cb648be6ea1fbf7b5d320270c"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/targets.json": {
+      "git_blob": "6b4e9a96cbd965b32253a7834a4ecb05fc3fd3f0",
+      "bytes": 25215,
+      "sha256": "c0f79b9d945c0757affbb8d5e025c5c742af600502780f2c522a19127334f3d0"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/termination_preflight.json": {
+      "git_blob": "6929e27e6b4757178f878ab90ef654127aca7bc7",
+      "bytes": 95,
+      "sha256": "bedb214646eac45ddfd8d11cbf2df895e8ee24f7e7237b731464dcf76add3ff8"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/verification_performance.json": {
+      "git_blob": "e43ddd9c890df87ccd831535380c91dfc3493129",
+      "bytes": 102,
+      "sha256": "751494da021ceb63a6bc70af04ba33b839f90f11dbf3f2187f1c9b79690633cb"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/verified.json": {
+      "git_blob": "7104d7f7aa2a1f7cd7b0e04dd3aa4641e8047eec",
+      "bytes": 14181,
+      "sha256": "e34f202e2cee97b6e7b2ae75460fedd7e8ba339e34628a6c445b3914cb150a04"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/exports/bundle.json.gz": {
+      "git_blob": "ccd4d20646042e46d2903dffe618a17dbfc29f95",
+      "bytes": 435076,
+      "sha256": "345d1815fcb6323e96f71b6940c8a5f8169d6f2fd53298ca7cef41460c15ac00"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/exports/original_job.log": {
+      "git_blob": "a0e08e7b73d0355a6f2da16c779f60fcb8e5e1c3",
+      "bytes": 629204,
+      "sha256": "e1cedac8cbc1ba6139c09076f9325a9f9545a18bb59cd82257cdd007b9b2ce49"
+    },
+    "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11/exports/recovery.json": {
+      "git_blob": "59ba8444d6d052aa0276234dac650df1a286b391",
+      "bytes": 12982,
+      "sha256": "333d52c4b0852253b2f35d5acac6a6b2bfc1167ba81a92347d76431e8db0a338"
+    }
+  },
+  "counts": {
+    "parents": 488,
+    "completed": 482,
+    "newly_completed": 196,
+    "partial": 6,
+    "resolved_bindings": 546,
+    "remaining_bindings": 12,
+    "cold_callbacks": 53611,
+    "cold_terminals": 53610,
+    "retained_finite_children": 1
+  },
+  "checks": [
+    {
+      "format": "MAIN24-H8-FANOUT-RECOVERY-CHECK-V1",
+      "run": 49006650322,
+      "attempt": 1,
+      "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "batch": 8,
+      "job_id": 150735718607,
+      "output": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch8",
+      "roots": 122,
+      "retained_payloads": 13375,
+      "retained_finite_children": 0,
+      "retained_terminal_occurrences": 13375,
+      "retained_finite_callbacks": 0,
+      "initial_missing_bindings": 167,
+      "initial_missing_actual_boards": 165,
+      "new_actual_H8_boards": 159,
+      "resolved_H8_bindings": 161,
+      "complete_roots": 119,
+      "new_complete_roots": 54,
+      "partial_roots": 3,
+      "unknown_H8_bindings": 6,
+      "native_starts": 188,
+      "starts_by_profile": [
+        128,
+        54,
+        6
+      ],
+      "all_actual_partitions_checked": true,
+      "full_journal_candidate_bijection": true,
+      "old_payloads_unchanged": true,
+      "coherent_candidate": true,
+      "unknown_actual_H8_boards": 6,
+      "complete_indices": [
+        5310,
+        13714,
+        31869,
+        98397,
+        148952,
+        230704,
+        341459,
+        495167,
+        510379,
+        529569,
+        544598,
+        566414,
+        566963,
+        592709,
+        672009,
+        803113,
+        865570,
+        932343,
+        932839,
+        953943,
+        1065500,
+        1216514,
+        1426424,
+        1609774,
+        1651538,
+        1651561,
+        1651584,
+        1733624,
+        1739544,
+        1739585,
+        1824771,
+        1824794,
+        1824817,
+        1825057,
+        1929499,
+        2063324,
+        2264434,
+        2313856,
+        2314295,
+        2401835,
+        2401858,
+        2401881,
+        2405035,
+        2416842,
+        2416865,
+        2416888,
+        2430019,
+        2529867,
+        2630905,
+        2630928,
+        2630951,
+        2640195,
+        2646353,
+        2646685,
+        2646708,
+        2646731,
+        2646987,
+        2673734,
+        2760379,
+        2793548,
+        2915028,
+        2966553,
+        2974750,
+        2975510,
+        2975534,
+        2975602,
+        2976209,
+        2979351,
+        3039653,
+        3169979,
+        3304023,
+        3454164,
+        3585713,
+        3786859,
+        3896580,
+        4117789,
+        4288114,
+        4505006,
+        4730330,
+        4968759,
+        5161014,
+        5197307,
+        5202189,
+        5251038,
+        5288058,
+        5366329,
+        5366600,
+        5380564,
+        5393654,
+        5393966,
+        5394254,
+        5395729,
+        5413295,
+        5436977,
+        5468407,
+        5494923,
+        5541843,
+        5675832,
+        5781750,
+        5782165,
+        5803164,
+        5811714,
+        5811738,
+        5812246,
+        5820874,
+        5842639,
+        5870398,
+        5903670,
+        5946814,
+        5990074,
+        6025630,
+        6026801,
+        6082752,
+        6121232,
+        6211889,
+        6416782,
+        6570967,
+        6793354,
+        7033074
+      ],
+      "partial_indices": [
+        59309,
+        494870,
+        3004740
+      ],
+      "source_log": {
+        "bytes": 658846,
+        "sha256": "315b43e3788a62354b826b0c5bcfdeb756583722ecf0329ba4204877cc8d67d0"
+      },
+      "gzip": {
+        "bytes": 457028,
+        "sha256": "d23389a2e7c9d1f58fcde85140c37f2bc4ac7529c2ec22e20120057216a33581"
+      },
+      "raw_json": {
+        "bytes": 2680924,
+        "sha256": "e211ae3780ecd14e84d8fb9158f6bba52eb1ce952e5c0cfc4c380533babdaeb7"
+      },
+      "static_proof_inputs": 39,
+      "job_conclusion": "success",
+      "native_or_local_game_replay": false,
+      "whole_main24_complete": false,
+      "cold": true,
+      "cold_callbacks": 13209,
+      "cold_terminal_occurrences": 13209,
+      "cold_terminal_signature_sha256": "536848e9ef1f549f9245ed6b5d7996a0802cb9ea72f4d056312031a39d68b4c5",
+      "cold_proof_inputs": 49,
+      "remaining": 1
+    },
+    {
+      "format": "MAIN24-H8-FANOUT-RECOVERY-CHECK-V1",
+      "run": 49006650322,
+      "attempt": 1,
+      "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "batch": 9,
+      "job_id": 150735718633,
+      "output": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch9",
+      "roots": 122,
+      "retained_payloads": 13400,
+      "retained_finite_children": 0,
+      "retained_terminal_occurrences": 13400,
+      "retained_finite_callbacks": 0,
+      "initial_missing_bindings": 142,
+      "initial_missing_actual_boards": 139,
+      "new_actual_H8_boards": 135,
+      "resolved_H8_bindings": 138,
+      "complete_roots": 120,
+      "new_complete_roots": 53,
+      "partial_roots": 2,
+      "unknown_H8_bindings": 4,
+      "native_starts": 129,
+      "starts_by_profile": [
+        121,
+        4,
+        4
+      ],
+      "all_actual_partitions_checked": true,
+      "full_journal_candidate_bijection": true,
+      "old_payloads_unchanged": true,
+      "coherent_candidate": true,
+      "unknown_actual_H8_boards": 4,
+      "complete_indices": [
+        5345,
+        13719,
+        32529,
+        101674,
+        148993,
+        231309,
+        342119,
+        494871,
+        495195,
+        511705,
+        530431,
+        545924,
+        566415,
+        567703,
+        592784,
+        673915,
+        805019,
+        899365,
+        932344,
+        932878,
+        955434,
+        1067329,
+        1216519,
+        1426829,
+        1616444,
+        1651539,
+        1651562,
+        1651585,
+        1733634,
+        1739547,
+        1739588,
+        1824772,
+        1824795,
+        1824818,
+        1825132,
+        1929500,
+        2080583,
+        2268357,
+        2313858,
+        2317453,
+        2401836,
+        2401859,
+        2401882,
+        2407885,
+        2416843,
+        2416866,
+        2416889,
+        2430404,
+        2533184,
+        2630906,
+        2630929,
+        2630952,
+        2640348,
+        2646354,
+        2646686,
+        2646709,
+        2646732,
+        2647067,
+        2673739,
+        2760396,
+        2794065,
+        2915033,
+        2974728,
+        2974774,
+        2975511,
+        2975535,
+        2975626,
+        2976232,
+        2981813,
+        3007493,
+        3039676,
+        3170379,
+        3304423,
+        3454187,
+        3585718,
+        3799240,
+        3896603,
+        4121464,
+        4305373,
+        4506280,
+        4730353,
+        4999119,
+        5161674,
+        5197308,
+        5204142,
+        5252168,
+        5291096,
+        5366627,
+        5381839,
+        5393764,
+        5393967,
+        5394275,
+        5396891,
+        5414479,
+        5438818,
+        5469475,
+        5494945,
+        5542983,
+        5676222,
+        5781751,
+        5782198,
+        5804760,
+        5811715,
+        5811739,
+        5812268,
+        5821809,
+        5844204,
+        5872674,
+        5904880,
+        5950755,
+        5996227,
+        6025631,
+        6027544,
+        6086155,
+        6138311,
+        6245684,
+        6420022,
+        6643540,
+        6793754,
+        7033818
+      ],
+      "partial_indices": [
+        59969,
+        5366330
+      ],
+      "source_log": {
+        "bytes": 638673,
+        "sha256": "076d331b2e16f6302dc9aab572e89093ed1c96a587079af33f8b711f3cd8d18a"
+      },
+      "gzip": {
+        "bytes": 442111,
+        "sha256": "b56b3e39aceaf29b81cd14ca3c4aad711cf4d6d0111990901da1985144e9c715"
+      },
+      "raw_json": {
+        "bytes": 2563688,
+        "sha256": "ac2c2d17d79f3e25d9bcc68d7664ea60a6809db93e9860221bffdc42c64ec7a7"
+      },
+      "static_proof_inputs": 39,
+      "job_conclusion": "success",
+      "native_or_local_game_replay": false,
+      "whole_main24_complete": false,
+      "cold": true,
+      "cold_callbacks": 13320,
+      "cold_terminal_occurrences": 13320,
+      "cold_terminal_signature_sha256": "8d5c2eee26df49b3137aac076d59daec13952d34acad8e320645ffff029186ef",
+      "cold_proof_inputs": 49,
+      "remaining": 1
+    },
+    {
+      "format": "MAIN24-H8-FANOUT-RECOVERY-CHECK-V1",
+      "run": 49006650322,
+      "attempt": 1,
+      "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "batch": 10,
+      "job_id": 150735718610,
+      "output": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch10",
+      "roots": 122,
+      "retained_payloads": 13413,
+      "retained_finite_children": 0,
+      "retained_terminal_occurrences": 13413,
+      "retained_finite_callbacks": 0,
+      "initial_missing_bindings": 129,
+      "initial_missing_actual_boards": 126,
+      "new_actual_H8_boards": 124,
+      "resolved_H8_bindings": 127,
+      "complete_roots": 121,
+      "new_complete_roots": 45,
+      "partial_roots": 1,
+      "unknown_H8_bindings": 2,
+      "native_starts": 124,
+      "starts_by_profile": [
+        120,
+        2,
+        2
+      ],
+      "all_actual_partitions_checked": true,
+      "full_journal_candidate_bijection": true,
+      "old_payloads_unchanged": true,
+      "coherent_candidate": true,
+      "unknown_actual_H8_boards": 2,
+      "complete_indices": [
+        5350,
+        14949,
+        32534,
+        102334,
+        148994,
+        231364,
+        342124,
+        494872,
+        495224,
+        513083,
+        530432,
+        550218,
+        566416,
+        568444,
+        594478,
+        677444,
+        805726,
+        901134,
+        932345,
+        932918,
+        955773,
+        1084588,
+        1243819,
+        1427434,
+        1618290,
+        1651540,
+        1651563,
+        1651586,
+        1733636,
+        1739549,
+        1739589,
+        1824773,
+        1824796,
+        1824819,
+        1828134,
+        1929905,
+        2109790,
+        2281693,
+        2313880,
+        2321089,
+        2401837,
+        2401860,
+        2401883,
+        2410811,
+        2416844,
+        2416867,
+        2416890,
+        2430409,
+        2543317,
+        2630907,
+        2630930,
+        2630953,
+        2643354,
+        2646356,
+        2646687,
+        2646710,
+        2646733,
+        2650069,
+        2707534,
+        2760401,
+        2794153,
+        2920139,
+        2974729,
+        2974798,
+        2975512,
+        2975536,
+        2975649,
+        2976268,
+        2981836,
+        3007516,
+        3040213,
+        3180325,
+        3315749,
+        3460374,
+        3597044,
+        3801009,
+        3921629,
+        4138723,
+        4329097,
+        4512833,
+        4780634,
+        5002554,
+        5161679,
+        5197309,
+        5206158,
+        5254359,
+        5292814,
+        5366331,
+        5366655,
+        5383165,
+        5393890,
+        5393968,
+        5394297,
+        5397559,
+        5414893,
+        5439980,
+        5470637,
+        5498154,
+        5543005,
+        5683729,
+        5781752,
+        5782232,
+        5806413,
+        5811716,
+        5811740,
+        5812296,
+        5822997,
+        5845414,
+        5873884,
+        5905389,
+        5951943,
+        5996228,
+        6025634,
+        6028691,
+        6089641,
+        6142967,
+        6249359,
+        6420428,
+        6644702,
+        6805080,
+        7034218
+      ],
+      "partial_indices": [
+        59974
+      ],
+      "source_log": {
+        "bytes": 635508,
+        "sha256": "5d3cb5cab9573734a20d3da9b1b184015949c9296f89dab1d86cf704ee1c02fd"
+      },
+      "gzip": {
+        "bytes": 439680,
+        "sha256": "2392cd096d2b56e5edfc1bb6cff67054b9d2e1b4f764df7c33abbabac1529bda"
+      },
+      "raw_json": {
+        "bytes": 2544676,
+        "sha256": "a1fb5dd8b1a07404a1bf5eb749a99ef406ab730bc506394e71625fd9f9d6f27a"
+      },
+      "static_proof_inputs": 39,
+      "job_conclusion": "success",
+      "native_or_local_game_replay": false,
+      "whole_main24_complete": false,
+      "cold": true,
+      "cold_callbacks": 13431,
+      "cold_terminal_occurrences": 13431,
+      "cold_terminal_signature_sha256": "b082fa7ef4592f3011d7c9e51444890ae347b723253bc0b50011fa99c655e3ac",
+      "cold_proof_inputs": 49,
+      "remaining": 1
+    },
+    {
+      "format": "MAIN24-H8-FANOUT-RECOVERY-CHECK-V1",
+      "run": 49006650322,
+      "attempt": 1,
+      "head": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "batch": 11,
+      "job_id": 150735718638,
+      "output": "exploration/recovered_second_frontier001/winning_attack/main24_h8_repair002/runs/actions-49006650322-1-batch11",
+      "roots": 122,
+      "retained_payloads": 13422,
+      "retained_finite_children": 1,
+      "retained_terminal_occurrences": 13530,
+      "retained_finite_callbacks": 109,
+      "initial_missing_bindings": 120,
+      "initial_missing_actual_boards": 117,
+      "new_actual_H8_boards": 117,
+      "resolved_H8_bindings": 120,
+      "complete_roots": 122,
+      "new_complete_roots": 44,
+      "partial_roots": 0,
+      "unknown_H8_bindings": 0,
+      "native_starts": 116,
+      "starts_by_profile": [
+        116,
+        0,
+        0
+      ],
+      "all_actual_partitions_checked": true,
+      "full_journal_candidate_bijection": true,
+      "old_payloads_unchanged": true,
+      "coherent_candidate": true,
+      "unknown_actual_H8_boards": 0,
+      "complete_indices": [
+        5909,
+        15354,
+        36364,
+        66449,
+        102339,
+        149399,
+        231369,
+        367694,
+        494873,
+        495254,
+        514514,
+        530433,
+        550295,
+        566433,
+        569224,
+        594554,
+        678049,
+        805944,
+        901211,
+        932346,
+        932959,
+        957664,
+        1088834,
+        1250314,
+        1427489,
+        1620119,
+        1651541,
+        1651564,
+        1651587,
+        1733651,
+        1739551,
+        1739590,
+        1824774,
+        1824797,
+        1824820,
+        1831137,
+        1930510,
+        2112949,
+        2301686,
+        2313881,
+        2321093,
+        2401838,
+        2401861,
+        2401884,
+        2413814,
+        2416845,
+        2416868,
+        2416891,
+        2433505,
+        2543707,
+        2630908,
+        2630931,
+        2630954,
+        2643508,
+        2646358,
+        2646688,
+        2646711,
+        2646734,
+        2650469,
+        2711209,
+        2760795,
+        2794559,
+        2920799,
+        2974730,
+        2974823,
+        2975513,
+        2975537,
+        2975674,
+        2976291,
+        2984369,
+        3010733,
+        3040608,
+        3181705,
+        3315772,
+        3464745,
+        3597067,
+        3801086,
+        3922234,
+        4159414,
+        4330147,
+        4533856,
+        4781294,
+        5006229,
+        5169186,
+        5197313,
+        5211446,
+        5256502,
+        5292837,
+        5366332,
+        5366684,
+        5384543,
+        5393945,
+        5393969,
+        5394341,
+        5397634,
+        5415641,
+        5441899,
+        5471676,
+        5499316,
+        5546245,
+        5684124,
+        5781753,
+        5782267,
+        5808049,
+        5811717,
+        5811741,
+        5812318,
+        5823019,
+        5847054,
+        5876244,
+        5905412,
+        5951965,
+        5996229,
+        6025635,
+        6029474,
+        6091988,
+        6146497,
+        6253282,
+        6420432,
+        6647742,
+        6805103,
+        7045544
+      ],
+      "partial_indices": [],
+      "source_log": {
+        "bytes": 629204,
+        "sha256": "e1cedac8cbc1ba6139c09076f9325a9f9545a18bb59cd82257cdd007b9b2ce49"
+      },
+      "gzip": {
+        "bytes": 435076,
+        "sha256": "345d1815fcb6323e96f71b6940c8a5f8169d6f2fd53298ca7cef41460c15ac00"
+      },
+      "raw_json": {
+        "bytes": 2537183,
+        "sha256": "846d3af63dd2a788bdeb3b3048ded837ffc6644f94bf7a686da8a0f60c1b1532"
+      },
+      "static_proof_inputs": 39,
+      "job_conclusion": "success",
+      "native_or_local_game_replay": false,
+      "whole_main24_complete": false,
+      "cold": true,
+      "cold_callbacks": 13651,
+      "cold_terminal_occurrences": 13650,
+      "cold_terminal_signature_sha256": "0d42346bd9bd66e6894db5f7c8ce998ee1a87682186c4a3da43e4e1148755bcc",
+      "cold_proof_inputs": 49,
+      "remaining": 2
+    }
+  ],
+  "consumers": {
+    "common.js": {
+      "git_blob": "7df5e7cdc984a7576d6bff545f7f09fc6f3391a7",
+      "bytes": 3392,
+      "sha256": "8bcbdd8df56665e3a9333a6bd1237b6b93e2c5433d708e6dac36b41e494a9a58"
+    },
+    "decode.js": {
+      "git_blob": "40881597cde318c3f2367dd0993c3517b06e11d2",
+      "bytes": 4560,
+      "sha256": "83307145023ca7a15adc7c44cde8fa9ea8acfc143662f8dac990910e1874f777"
+    },
+    "check.js": {
+      "git_blob": "17a8451dc2eb4558aec9b3a2c2100438b67ccb8c",
+      "bytes": 25605,
+      "sha256": "283900a52abeac39d236929efb601b4c8fcf8324de486f02340b27c19aeee4ea"
+    },
+    "parser_regression.js": {
+      "git_blob": "3345026b79424f5f91c955d229f3700585ecad8c",
+      "bytes": 2434,
+      "sha256": "9295becfcd01d7fd41bb0091b1bc63ed2a94afacab851ad14a6fe4f1c07f5390"
+    }
+  },
+  "parser_review": {
+    "git_blob": "8ff401fbc83b71405f3f7b60f03bfe35c6234f38",
+    "bytes": 3949,
+    "sha256": "2f9a55735c6d032d6878e76b0800502573b5e35a09ebb3c5148d924345e7ec10"
+  },
+  "core_review": {
+    "git_blob": "27b02d5ad8a321ba0aa6e1f753cd86cb4f1e97df",
+    "bytes": 3763,
+    "sha256": "830ff3854cb11f975576a60fcc0f9e13b8386d90ae88c6a80cb7110e49c89d43"
+  },
+  "file_count": 86,
+  "total_bytes": 12108648,
+  "install_exact_paths": true,
+  "original_bytes_unchanged": true,
+  "partial_admissions_not_promoted": true,
+  "native_or_certificate_replay": false,
+  "whole_main24_complete": false,
+  "refs_changed": false
+}

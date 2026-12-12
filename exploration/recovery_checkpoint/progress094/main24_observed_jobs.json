@@ -1,0 +1,2436 @@
+{
+  "total_count": 22,
+  "jobs": [
+    {
+      "id": 150735718439,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyIJw",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718439",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718439",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T17:54:47Z",
+      "completed_at": "2026-12-12T18:08:36Z",
+      "name": "Batch 0",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T17:54:48Z",
+          "completed_at": "2026-12-12T17:54:50Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T17:54:50Z",
+          "completed_at": "2026-12-12T17:55:00Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T17:55:00Z",
+          "completed_at": "2026-12-12T17:55:00Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T17:55:00Z",
+          "completed_at": "2026-12-12T17:55:01Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T17:55:01Z",
+          "completed_at": "2026-12-12T18:08:32Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:08:32Z",
+          "completed_at": "2026-12-12T18:08:32Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:08:32Z",
+          "completed_at": "2026-12-12T18:08:32Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:08:32Z",
+          "completed_at": "2026-12-12T18:08:33Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:08:33Z",
+          "completed_at": "2026-12-12T18:08:33Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:08:33Z",
+          "completed_at": "2026-12-12T18:08:33Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:08:33Z",
+          "completed_at": "2026-12-12T18:08:33Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718439",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005351,
+      "runner_name": "GitHub Actions 1000005351",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718607,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyIzw",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718607",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718607",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:19:20Z",
+      "completed_at": "2026-12-12T18:33:24Z",
+      "name": "Batch 8",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:19:21Z",
+          "completed_at": "2026-12-12T18:19:21Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:19:22Z",
+          "completed_at": "2026-12-12T18:19:32Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:19:32Z",
+          "completed_at": "2026-12-12T18:19:32Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:19:32Z",
+          "completed_at": "2026-12-12T18:19:32Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:19:32Z",
+          "completed_at": "2026-12-12T18:33:21Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:33:21Z",
+          "completed_at": "2026-12-12T18:33:21Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:33:21Z",
+          "completed_at": "2026-12-12T18:33:21Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:33:21Z",
+          "completed_at": "2026-12-12T18:33:22Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:33:22Z",
+          "completed_at": "2026-12-12T18:33:22Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:33:22Z",
+          "completed_at": "2026-12-12T18:33:22Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:33:22Z",
+          "completed_at": "2026-12-12T18:33:22Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718607",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005360,
+      "runner_name": "GitHub Actions 1000005360",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718610,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI0g",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718610",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718610",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:26:56Z",
+      "completed_at": "2026-12-12T18:45:17Z",
+      "name": "Batch 10",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:26:56Z",
+          "completed_at": "2026-12-12T18:26:57Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:26:57Z",
+          "completed_at": "2026-12-12T18:27:08Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:27:08Z",
+          "completed_at": "2026-12-12T18:27:08Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:27:08Z",
+          "completed_at": "2026-12-12T18:27:09Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:27:09Z",
+          "completed_at": "2026-12-12T18:45:15Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:45:15Z",
+          "completed_at": "2026-12-12T18:45:15Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:45:15Z",
+          "completed_at": "2026-12-12T18:45:15Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:45:15Z",
+          "completed_at": "2026-12-12T18:45:16Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:45:16Z",
+          "completed_at": "2026-12-12T18:45:16Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:45:16Z",
+          "completed_at": "2026-12-12T18:45:16Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:45:16Z",
+          "completed_at": "2026-12-12T18:45:16Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718610",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005362,
+      "runner_name": "GitHub Actions 1000005362",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718628,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI5A",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718628",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718628",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:33:45Z",
+      "completed_at": "2026-12-12T18:44:13Z",
+      "name": "Batch 12",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:33:46Z",
+          "completed_at": "2026-12-12T18:33:47Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:33:47Z",
+          "completed_at": "2026-12-12T18:33:58Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:33:58Z",
+          "completed_at": "2026-12-12T18:33:58Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:33:58Z",
+          "completed_at": "2026-12-12T18:33:58Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:33:58Z",
+          "completed_at": "2026-12-12T18:44:08Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:44:08Z",
+          "completed_at": "2026-12-12T18:44:08Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:44:08Z",
+          "completed_at": "2026-12-12T18:44:08Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:44:08Z",
+          "completed_at": "2026-12-12T18:44:10Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:44:10Z",
+          "completed_at": "2026-12-12T18:44:10Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:44:10Z",
+          "completed_at": "2026-12-12T18:44:10Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:44:10Z",
+          "completed_at": "2026-12-12T18:44:10Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718628",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005428,
+      "runner_name": "GitHub Actions 1000005428",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718630,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI5g",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718630",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718630",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:11:32Z",
+      "completed_at": "2026-12-12T18:27:46Z",
+      "name": "Batch 7",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:11:33Z",
+          "completed_at": "2026-12-12T18:11:34Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:11:34Z",
+          "completed_at": "2026-12-12T18:11:47Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:11:47Z",
+          "completed_at": "2026-12-12T18:11:47Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:11:47Z",
+          "completed_at": "2026-12-12T18:11:48Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:11:48Z",
+          "completed_at": "2026-12-12T18:27:42Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:27:42Z",
+          "completed_at": "2026-12-12T18:27:42Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:27:42Z",
+          "completed_at": "2026-12-12T18:27:42Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:27:42Z",
+          "completed_at": "2026-12-12T18:27:43Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:27:43Z",
+          "completed_at": "2026-12-12T18:27:43Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:27:43Z",
+          "completed_at": "2026-12-12T18:27:43Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:27:43Z",
+          "completed_at": "2026-12-12T18:27:43Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718630",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005358,
+      "runner_name": "GitHub Actions 1000005358",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718633,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI6Q",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718633",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718633",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:22:56Z",
+      "completed_at": "2026-12-12T18:36:57Z",
+      "name": "Batch 9",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:22:57Z",
+          "completed_at": "2026-12-12T18:22:58Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:22:58Z",
+          "completed_at": "2026-12-12T18:23:09Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:23:09Z",
+          "completed_at": "2026-12-12T18:23:09Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:23:09Z",
+          "completed_at": "2026-12-12T18:23:10Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:23:10Z",
+          "completed_at": "2026-12-12T18:36:51Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:36:51Z",
+          "completed_at": "2026-12-12T18:36:52Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:36:52Z",
+          "completed_at": "2026-12-12T18:36:52Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:36:52Z",
+          "completed_at": "2026-12-12T18:36:53Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:36:53Z",
+          "completed_at": "2026-12-12T18:36:54Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:36:54Z",
+          "completed_at": "2026-12-12T18:36:54Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:36:54Z",
+          "completed_at": "2026-12-12T18:36:54Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718633",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005361,
+      "runner_name": "GitHub Actions 1000005361",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718638,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI7g",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718638",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718638",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:27:47Z",
+      "completed_at": "2026-12-12T18:34:49Z",
+      "name": "Batch 11",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:27:48Z",
+          "completed_at": "2026-12-12T18:27:49Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:27:49Z",
+          "completed_at": "2026-12-12T18:28:00Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:28:00Z",
+          "completed_at": "2026-12-12T18:28:00Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:28:00Z",
+          "completed_at": "2026-12-12T18:28:00Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:28:00Z",
+          "completed_at": "2026-12-12T18:34:46Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:34:46Z",
+          "completed_at": "2026-12-12T18:34:46Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:34:46Z",
+          "completed_at": "2026-12-12T18:34:46Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:34:46Z",
+          "completed_at": "2026-12-12T18:34:47Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:34:47Z",
+          "completed_at": "2026-12-12T18:34:47Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:34:47Z",
+          "completed_at": "2026-12-12T18:34:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:34:47Z",
+          "completed_at": "2026-12-12T18:34:47Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718638",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005363,
+      "runner_name": "GitHub Actions 1000005363",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718639,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyI7w",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718639",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718639",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:08:53Z",
+      "completed_at": "2026-12-12T18:26:54Z",
+      "name": "Batch 6",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:08:53Z",
+          "completed_at": "2026-12-12T18:08:54Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:08:54Z",
+          "completed_at": "2026-12-12T18:09:04Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:09:04Z",
+          "completed_at": "2026-12-12T18:09:05Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:09:05Z",
+          "completed_at": "2026-12-12T18:09:05Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:09:05Z",
+          "completed_at": "2026-12-12T18:26:52Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:26:52Z",
+          "completed_at": "2026-12-12T18:26:52Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:26:52Z",
+          "completed_at": "2026-12-12T18:26:52Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:26:52Z",
+          "completed_at": "2026-12-12T18:26:53Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:26:53Z",
+          "completed_at": "2026-12-12T18:26:53Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:26:53Z",
+          "completed_at": "2026-12-12T18:26:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:26:53Z",
+          "completed_at": "2026-12-12T18:26:53Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718639",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005357,
+      "runner_name": "GitHub Actions 1000005357",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718664,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJCA",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718664",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718664",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:08:38Z",
+      "completed_at": "2026-12-12T18:22:55Z",
+      "name": "Batch 5",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:08:38Z",
+          "completed_at": "2026-12-12T18:08:39Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:08:39Z",
+          "completed_at": "2026-12-12T18:08:50Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:08:50Z",
+          "completed_at": "2026-12-12T18:08:50Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:08:50Z",
+          "completed_at": "2026-12-12T18:08:50Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:08:50Z",
+          "completed_at": "2026-12-12T18:22:52Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:22:52Z",
+          "completed_at": "2026-12-12T18:22:52Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:22:52Z",
+          "completed_at": "2026-12-12T18:22:52Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:22:52Z",
+          "completed_at": "2026-12-12T18:22:53Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:22:53Z",
+          "completed_at": "2026-12-12T18:22:53Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:22:53Z",
+          "completed_at": "2026-12-12T18:22:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:22:53Z",
+          "completed_at": "2026-12-12T18:22:53Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718664",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005356,
+      "runner_name": "GitHub Actions 1000005356",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718683,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJGw",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718683",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718683",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:35:03Z",
+      "completed_at": "2026-12-12T18:53:58Z",
+      "name": "Batch 13",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:35:04Z",
+          "completed_at": "2026-12-12T18:35:05Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:35:05Z",
+          "completed_at": "2026-12-12T18:35:15Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:35:15Z",
+          "completed_at": "2026-12-12T18:35:16Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:35:16Z",
+          "completed_at": "2026-12-12T18:35:16Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:35:16Z",
+          "completed_at": "2026-12-12T18:53:55Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:53:55Z",
+          "completed_at": "2026-12-12T18:53:55Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:53:55Z",
+          "completed_at": "2026-12-12T18:53:55Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:53:55Z",
+          "completed_at": "2026-12-12T18:53:56Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:53:56Z",
+          "completed_at": "2026-12-12T18:53:56Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:53:56Z",
+          "completed_at": "2026-12-12T18:53:56Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:53:56Z",
+          "completed_at": "2026-12-12T18:53:56Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718683",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005443,
+      "runner_name": "GitHub Actions 1000005443",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718694,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJJg",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718694",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718694",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T17:54:48Z",
+      "completed_at": "2026-12-12T18:08:51Z",
+      "name": "Batch 2",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T17:54:49Z",
+          "completed_at": "2026-12-12T17:54:51Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T17:54:51Z",
+          "completed_at": "2026-12-12T17:55:20Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T17:55:20Z",
+          "completed_at": "2026-12-12T17:55:21Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T17:55:21Z",
+          "completed_at": "2026-12-12T17:55:22Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T17:55:22Z",
+          "completed_at": "2026-12-12T18:08:46Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:08:46Z",
+          "completed_at": "2026-12-12T18:08:46Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:08:46Z",
+          "completed_at": "2026-12-12T18:08:46Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:08:46Z",
+          "completed_at": "2026-12-12T18:08:48Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:08:48Z",
+          "completed_at": "2026-12-12T18:08:48Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:08:48Z",
+          "completed_at": "2026-12-12T18:08:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:08:48Z",
+          "completed_at": "2026-12-12T18:08:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718694",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005354,
+      "runner_name": "GitHub Actions 1000005354",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718721,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJQQ",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718721",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718721",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T17:54:48Z",
+      "completed_at": "2026-12-12T18:06:51Z",
+      "name": "Batch 1",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T17:54:49Z",
+          "completed_at": "2026-12-12T17:54:51Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T17:54:51Z",
+          "completed_at": "2026-12-12T17:55:13Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T17:55:13Z",
+          "completed_at": "2026-12-12T17:55:13Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T17:55:13Z",
+          "completed_at": "2026-12-12T17:55:14Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T17:55:14Z",
+          "completed_at": "2026-12-12T18:06:45Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:06:45Z",
+          "completed_at": "2026-12-12T18:06:45Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:06:45Z",
+          "completed_at": "2026-12-12T18:06:45Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:06:45Z",
+          "completed_at": "2026-12-12T18:06:47Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:06:47Z",
+          "completed_at": "2026-12-12T18:06:47Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:06:47Z",
+          "completed_at": "2026-12-12T18:06:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:06:47Z",
+          "completed_at": "2026-12-12T18:06:47Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718721",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005352,
+      "runner_name": "GitHub Actions 1000005352",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718744,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJWA",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718744",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718744",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T18:06:53Z",
+      "completed_at": "2026-12-12T18:19:19Z",
+      "name": "Batch 4",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:06:54Z",
+          "completed_at": "2026-12-12T18:06:56Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:06:56Z",
+          "completed_at": "2026-12-12T18:07:10Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:07:10Z",
+          "completed_at": "2026-12-12T18:07:10Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:07:10Z",
+          "completed_at": "2026-12-12T18:07:11Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:07:11Z",
+          "completed_at": "2026-12-12T18:19:13Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:19:13Z",
+          "completed_at": "2026-12-12T18:19:13Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:19:13Z",
+          "completed_at": "2026-12-12T18:19:13Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:19:13Z",
+          "completed_at": "2026-12-12T18:19:16Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:19:16Z",
+          "completed_at": "2026-12-12T18:19:16Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:19:16Z",
+          "completed_at": "2026-12-12T18:19:16Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:19:16Z",
+          "completed_at": "2026-12-12T18:19:16Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718744",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005355,
+      "runner_name": "GitHub Actions 1000005355",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735718774,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyJdg",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735718774",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735718774",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:45Z",
+      "started_at": "2026-12-12T17:54:47Z",
+      "completed_at": "2026-12-12T18:11:30Z",
+      "name": "Batch 3",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T17:54:48Z",
+          "completed_at": "2026-12-12T17:54:49Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T17:54:49Z",
+          "completed_at": "2026-12-12T17:55:01Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T17:55:01Z",
+          "completed_at": "2026-12-12T17:55:02Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T17:55:02Z",
+          "completed_at": "2026-12-12T17:55:02Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T17:55:02Z",
+          "completed_at": "2026-12-12T18:11:27Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:11:27Z",
+          "completed_at": "2026-12-12T18:11:27Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:11:27Z",
+          "completed_at": "2026-12-12T18:11:27Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:11:27Z",
+          "completed_at": "2026-12-12T18:11:28Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:11:28Z",
+          "completed_at": "2026-12-12T18:11:28Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:11:28Z",
+          "completed_at": "2026-12-12T18:11:28Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:11:28Z",
+          "completed_at": "2026-12-12T18:11:28Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735718774",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005353,
+      "runner_name": "GitHub Actions 1000005353",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719828,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyNlA",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719828",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719828",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:37:10Z",
+      "completed_at": "2026-12-12T18:50:18Z",
+      "name": "Batch 14",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:37:11Z",
+          "completed_at": "2026-12-12T18:37:13Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:37:13Z",
+          "completed_at": "2026-12-12T18:37:27Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:37:27Z",
+          "completed_at": "2026-12-12T18:37:28Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:37:28Z",
+          "completed_at": "2026-12-12T18:37:29Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:37:29Z",
+          "completed_at": "2026-12-12T18:50:12Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:50:12Z",
+          "completed_at": "2026-12-12T18:50:12Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:50:12Z",
+          "completed_at": "2026-12-12T18:50:12Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:50:12Z",
+          "completed_at": "2026-12-12T18:50:14Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:50:15Z",
+          "completed_at": "2026-12-12T18:50:15Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:50:15Z",
+          "completed_at": "2026-12-12T18:50:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:50:15Z",
+          "completed_at": "2026-12-12T18:50:15Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719828",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005465,
+      "runner_name": "GitHub Actions 1000005465",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719885,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyNzQ",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719885",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719885",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:44:14Z",
+      "completed_at": "2026-12-12T18:52:05Z",
+      "name": "Batch 15",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:44:15Z",
+          "completed_at": "2026-12-12T18:44:16Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:44:16Z",
+          "completed_at": "2026-12-12T18:44:27Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:44:27Z",
+          "completed_at": "2026-12-12T18:44:27Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:44:27Z",
+          "completed_at": "2026-12-12T18:44:27Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:44:27Z",
+          "completed_at": "2026-12-12T18:51:59Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:51:59Z",
+          "completed_at": "2026-12-12T18:52:00Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:52:00Z",
+          "completed_at": "2026-12-12T18:52:00Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:52:00Z",
+          "completed_at": "2026-12-12T18:52:01Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:52:01Z",
+          "completed_at": "2026-12-12T18:52:01Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:52:01Z",
+          "completed_at": "2026-12-12T18:52:02Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:52:02Z",
+          "completed_at": "2026-12-12T18:52:02Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719885",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005502,
+      "runner_name": "GitHub Actions 1000005502",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719921,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyN8Q",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719921",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719921",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:50:19Z",
+      "completed_at": null,
+      "name": "Batch 17",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:50:20Z",
+          "completed_at": "2026-12-12T18:50:21Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:50:21Z",
+          "completed_at": "2026-12-12T18:50:33Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:50:33Z",
+          "completed_at": "2026-12-12T18:50:33Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:50:33Z",
+          "completed_at": "2026-12-12T18:50:33Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-12T18:50:33Z",
+          "completed_at": null
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "pending",
+          "conclusion": null,
+          "number": 8,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "pending",
+          "conclusion": null,
+          "number": 15,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "pending",
+          "conclusion": null,
+          "number": 16,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719921",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005505,
+      "runner_name": "GitHub Actions 1000005505",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719932,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyN_A",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719932",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719932",
+      "status": "queued",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T17:54:46Z",
+      "completed_at": null,
+      "name": "Batch 22",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719932",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 150735719933,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyN_Q",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719933",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719933",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:51:11Z",
+      "completed_at": null,
+      "name": "Batch 18",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:51:12Z",
+          "completed_at": "2026-12-12T18:51:12Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:51:12Z",
+          "completed_at": "2026-12-12T18:51:26Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:51:26Z",
+          "completed_at": "2026-12-12T18:51:26Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:51:26Z",
+          "completed_at": "2026-12-12T18:51:27Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-12T18:51:27Z",
+          "completed_at": null
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "pending",
+          "conclusion": null,
+          "number": 8,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "pending",
+          "conclusion": null,
+          "number": 15,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "pending",
+          "conclusion": null,
+          "number": 16,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719933",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005506,
+      "runner_name": "GitHub Actions 1000005506",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719934,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyN_g",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719934",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719934",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:45:19Z",
+      "completed_at": "2026-12-12T18:51:09Z",
+      "name": "Batch 16",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:45:19Z",
+          "completed_at": "2026-12-12T18:45:20Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:45:20Z",
+          "completed_at": "2026-12-12T18:45:30Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:45:30Z",
+          "completed_at": "2026-12-12T18:45:30Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:45:30Z",
+          "completed_at": "2026-12-12T18:45:30Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-12T18:45:30Z",
+          "completed_at": "2026-12-12T18:51:07Z"
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-12T18:51:07Z",
+          "completed_at": "2026-12-12T18:51:07Z"
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-12T18:51:07Z",
+          "completed_at": "2026-12-12T18:51:07Z"
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-12T18:51:07Z",
+          "completed_at": "2026-12-12T18:51:07Z"
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-12T18:51:07Z",
+          "completed_at": "2026-12-12T18:51:08Z"
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-12T18:51:08Z",
+          "completed_at": "2026-12-12T18:51:08Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-12T18:51:08Z",
+          "completed_at": "2026-12-12T18:51:08Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719934",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005503,
+      "runner_name": "GitHub Actions 1000005503",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735719969,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyOIQ",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735719969",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735719969",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:52:07Z",
+      "completed_at": null,
+      "name": "Batch 20",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:52:08Z",
+          "completed_at": "2026-12-12T18:52:09Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:52:09Z",
+          "completed_at": "2026-12-12T18:52:23Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:52:23Z",
+          "completed_at": "2026-12-12T18:52:24Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:52:24Z",
+          "completed_at": "2026-12-12T18:52:24Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-12T18:52:24Z",
+          "completed_at": null
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "pending",
+          "conclusion": null,
+          "number": 8,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "pending",
+          "conclusion": null,
+          "number": 15,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "pending",
+          "conclusion": null,
+          "number": 16,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735719969",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005507,
+      "runner_name": "GitHub Actions 1000005507",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 150735720001,
+      "run_id": 49006650322,
+      "workflow_name": "Repair remaining main24 H8 batches",
+      "head_branch": "research/five-cube-recovery-checkpoint",
+      "run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/runs/49006650322",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWMYQI88AAAAjGIyOQQ",
+      "head_sha": "5b03ac0a40b94fb4e6076db4bced7c2a2094015d",
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/jobs/150735720001",
+      "html_url": "https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49006650322/job/150735720001",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-12T17:54:46Z",
+      "started_at": "2026-12-12T18:53:59Z",
+      "completed_at": null,
+      "name": "Batch 21",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-12T18:54:00Z",
+          "completed_at": "2026-12-12T18:54:01Z"
+        },
+        {
+          "name": "Checkout the exact reviewed package and immutable history",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-12T18:54:01Z",
+          "completed_at": "2026-12-12T18:54:15Z"
+        },
+        {
+          "name": "Select Python 3.11",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-12T18:54:15Z",
+          "completed_at": "2026-12-12T18:54:16Z"
+        },
+        {
+          "name": "Authenticate the complete code and data boundary before imports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-12T18:54:16Z",
+          "completed_at": "2026-12-12T18:54:16Z"
+        },
+        {
+          "name": "Preflight, bounded direct repairs and independent cold subset replay",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-12T18:54:16Z",
+          "completed_at": null
+        },
+        {
+          "name": "Recover stopped partial output if normal log emission was interrupted",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Retry an incomplete recovery envelope",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Preserve every original, partial policy, journal and diagnostic",
+          "status": "pending",
+          "conclusion": null,
+          "number": 8,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Select Python 3.11",
+          "status": "pending",
+          "conclusion": null,
+          "number": 15,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post Checkout the exact reviewed package and immutable history",
+          "status": "pending",
+          "conclusion": null,
+          "number": 16,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/check-runs/150735720001",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005508,
+      "runner_name": "GitHub Actions 1000005508",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
