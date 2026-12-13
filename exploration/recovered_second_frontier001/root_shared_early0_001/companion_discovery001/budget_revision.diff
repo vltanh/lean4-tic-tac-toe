@@ -1,0 +1,178 @@
+--- worker.py@4bd175aec3c04dfeeee7cbbc6d5fd6b35fd14764
++++ worker.py@07258ef67da2dec4239d3f649904c8b8df21f842
+@@ -4,12 +4,13 @@
+ 
+ import argparse
+ from collections import Counter
++from contextlib import ExitStack, contextmanager
+-from contextlib import ExitStack
+ import gc
+ import hashlib
+ import importlib.util
+ import json
+ import os
++import signal
+ from pathlib import Path
+ import sys
+ import time
+@@ -154,6 +155,41 @@
+                    -sum((len(line & x)+1)**3 for line in live if q in line), q))
+ 
+ 
++class PublicCheckUnknown(Exception):
++    """A stopped exact check has no truth value."""
++
++
++@contextmanager
++def public_check_budget(seconds=3.0):
++    # Read the time before the remaining outer timer. This is conservative:
++    # restoration can shorten the outer deadline by this tiny read interval,
++    # but can never restart or extend its 170-second allowance.
++    started = time.monotonic()
++    remaining, interval = signal.getitimer(signal.ITIMER_REAL)
++    old_handler = signal.getsignal(signal.SIGALRM)
++    assert remaining > 0 and interval == 0
++    deadline = started+remaining
++    outer_expires_first = remaining <= seconds
++
++    def expired(*_):
++        if outer_expires_first or time.monotonic() >= deadline:
++            raise r.BudgetStop()
++        raise PublicCheckUnknown()
++
++    signal.signal(signal.SIGALRM, expired)
++    signal.setitimer(signal.ITIMER_REAL, max(0.000001, min(seconds, deadline-time.monotonic())))
++    try:
++        yield
++    finally:
++        signal.setitimer(signal.ITIMER_REAL, 0)
++        signal.signal(signal.SIGALRM, old_handler)
++        # A spent outer deadline escapes once, without a second pending alarm.
++        left = deadline-time.monotonic()
++        if left <= 0:
++            raise r.BudgetStop()
++        signal.setitimer(signal.ITIMER_REAL, left)
++
++
+ def main(a):
+     a.output.mkdir(parents=True, exist_ok=True)
+     if a.task == "prepare":
+@@ -215,7 +251,8 @@
+         frames[name] = {"f": f, "folder": folder, "imports": imports, "identity": identity,
+                         "frame_hash": frame_hash, "attempts": attempts, "old": old,
+                         "cursor": cursor, "supports": [], "seen": set(), "rejected": 0,
++                        "journal_replayed": False, "public_check_unknowns": 0,
++                        "last_admission_unknown": False}
+-                        "journal_replayed": False}
+ 
+     started = time.monotonic()
+     queries = positive_queries = 0
+@@ -252,7 +289,10 @@
+                   "fixed_reply_illegal_indices_excluded": int(name in FIXED),
+                   "retained_originals": len(t["supports"]), "queries_this_pass": queries,
+                   "positive_queries_this_pass": positive_queries,
++                  "rejected_actual_proposals": t["rejected"],
++                  "public_check_unknowns": t["public_check_unknowns"],
++                  "import_slice_seconds": 30, "public_check_cap_seconds": 3,
++                  "import_cursor": t["cursor"],
+-                  "rejected_actual_proposals": t["rejected"], "import_cursor": t["cursor"],
+                   "import_rows": len(t["imports"]), "budget_stopped": stopped,
+                   "seconds": time.monotonic()-started, "statistics": dict(cover.statistics)}
+         r.atomic(t["folder"]/"candidates.json", table)
+@@ -262,6 +302,7 @@
+ 
+     def admit(name, row, origin, saved=False):
+         t = frames[name]
++        t["last_admission_unknown"] = False
+         row = r.normalize(row, t["f"])
+         key = r.encoded(row)
+         if key in t["seen"]:
+@@ -271,7 +312,21 @@
+             t["cover"].discard(ticket)
+             return False
+         try:
++            with public_check_budget():
++                t["cover"].check(ticket)
++        except PublicCheckUnknown:
++            t["cover"].discard(ticket)
++            t["public_check_unknowns"] += 1
++            t["last_admission_unknown"] = True
++            with r.commit_section():
++                r.append(t["folder"]/"public_check_unknown.jsonl",
++                         {"candidate_only": True, "result": "UNKNOWN",
++                          "frame_sha256": t["frame_hash"], "row_sha256": ticket["row_sha256"],
++                          "witness": ticket["witness"], "origin": origin,
++                          "reason": "public_check_time_cap"})
++            if saved:
++                raise r.BudgetStop()
++            return False
+-            t["cover"].check(ticket)
+         except AssertionError:
+             t["cover"].discard(ticket)
+             if saved:
+@@ -302,15 +357,27 @@
+                 for row in t["old"]:
+                     admit(name, row, {"kind": "journal_replay"}, saved=True)
+                 t["journal_replayed"] = True
++            # Share the import slice across orientations, retaining search time.
++            import_until = time.monotonic()+30.0
++            while time.monotonic() < import_until:
++                advanced = False
++                for name, t in frames.items():
++                    if time.monotonic() >= import_until:
++                        break
++                    position = t["cursor"]
++                    if position == len(t["imports"]):
++                        continue
+-            for name, t in frames.items():
+-                for position in range(t["cursor"], len(t["imports"])):
+                     admit(name, t["imports"][position], {"kind": "retargeted_pool", "index": position})
+                     t["cursor"] = position+1
++                    advanced = True
+                     if t["cursor"] % 64 == 0:
+                         with r.commit_section():
+                             snapshot(name)
+                         r.runtime.collect_and_check()
++                if not advanced:
++                    break
++            with r.commit_section():
++                for name in frames:
+-                with r.commit_section():
+                     snapshot(name)
+ 
+             all_masks.update(h for t in frames.values() for row in t["supports"] for h in row[2])
+@@ -373,11 +440,21 @@
+                                         growth=growth, nodes=200000, axes=axes, check=False)
+                     event.update(growth=growth, axes=axes, statistics=dict(finder.statistics))
+                     if cert is not None:
++                        try:
++                            with public_check_budget():
++                                r.check_certificate(x, f.before | {q}, cert)
++                        except PublicCheckUnknown:
++                            t["public_check_unknowns"] += 1
++                            event["public_check_time_cap"] = True
++                        else:
++                            accepted = admit(name, [sorted(f.before | {q}), *cert],
++                                             {"kind": "native_search", "index": index, "reply": q})
++                            if accepted:
++                                event["result"] = "POSITIVE"
++                                positive_queries += 1
++                            else:
++                                assert t["last_admission_unknown"]
++                                event["public_check_time_cap"] = True
+-                        r.check_certificate(x, f.before | {q}, cert)
+-                        assert admit(name, [sorted(f.before | {q}), *cert],
+-                                     {"kind": "native_search", "index": index, "reply": q})
+-                        event["result"] = "POSITIVE"
+-                        positive_queries += 1
+                 with r.commit_section():
+                     r.append(t["folder"]/"attempts.jsonl", event)
+                     t["attempts"][index] += 1
+@@ -391,7 +468,6 @@
+             stopped = True
+         finally:
+             # Snapshot before native handles are closed, after disarming the alarm.
+-            import signal
+             signal.setitimer(signal.ITIMER_REAL, 0)
+             for name in frames:
+                 snapshot(name)

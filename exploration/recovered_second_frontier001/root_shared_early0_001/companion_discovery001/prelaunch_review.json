@@ -1,0 +1,58 @@
+{
+  "format": "COMPANION-DISCOVERY-PRELAUNCH-REVIEW-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "checks": {
+    "geometry_lines": 109,
+    "endpoint_variables": 112,
+    "exact_fixed_O7_states": 224,
+    "distinct_states": 224,
+    "all_endpoint_states_equal_cardinality_and_disjoint": true,
+    "no_endpoint_or_collision_actual_X_wins": true,
+    "collision_x": [
+      0,
+      1,
+      32,
+      34,
+      60,
+      90,
+      120
+    ],
+    "collision_before_o": [
+      4,
+      30,
+      31,
+      33,
+      62,
+      91
+    ],
+    "dependency_inputs": 24,
+    "static_tree_matches": 23,
+    "root_pool_basis127": true
+  },
+  "validation_limitations": [
+    "No native or Python execution was available in this session.",
+    "The prepared Actions process is the first Python/C++ execution of this harness.",
+    "These finite target-shape checks are not source or game-solution evidence."
+  ],
+  "reviewed_worker": {
+    "git_blob": "07258ef67da2dec4239d3f649904c8b8df21f842",
+    "bytes": 21368,
+    "sha256": "313cf42738eba8e5b206a1c44d88389c30c52239d2e45426ebc0ad9c381eddfd"
+  },
+  "reviewed_driver": {
+    "git_blob": "68ef1b94e736c49e5e3e1699b972cd48210f04f3",
+    "bytes": 7964,
+    "sha256": "5d0da5330a598ac5a8084ad18c6e270ab0868faa4ed2a94691c8f3af17306dc5"
+  },
+  "budget_revision": {
+    "public_check_seconds": 3,
+    "import_slice_seconds": 30,
+    "import_order": "round-robin",
+    "interruption_result": "UNKNOWN",
+    "positive_journal_and_nonce_commit_unchanged": true,
+    "outer_timer": "Restores original handler and conservative absolute remaining deadline on every exit; never allocates a fresh170-second period.",
+    "native_or_python_execution": false,
+    "expired_outer_deadline": "Raises BudgetStop immediately after restoring handler; no second pending alarm."
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "format": "MAIN60-H6-FROZEN-CANDIDATE-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001",
+  "basis": "226c73e4ff015e01a40e841285d467b1bc7f72e8",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/caller_obligations001/lean_candidate/Main60H6.lean",
+      "git_blob": "8028a91840ae20b0ccf3a4947a1f6b0985acd256",
+      "bytes": 2764,
+      "sha256": "037b0c2c340263a56f995b98494913088b0fb61fc41a95a0c13fd2d863ce84ce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/caller_obligations001/lean_candidate/manifest.json",
+      "git_blob": "0fbc61b4acf17118e2481e8880ca7eb524a82dad",
+      "bytes": 1424,
+      "sha256": "2ac24229a2349dda6a82605d43c87c61e5dbcff5b014dd5934bd813ca3b4b1d9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/__init__.py",
+      "git_blob": "e551ffce2562c6778fccb3801f9328d6e03ac065",
+      "bytes": 76,
+      "sha256": "c5c3d87db9a2fb9a7f301923ef4d208112ceafbfe62ac5b7287b06ecc33b2de5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/common.py",
+      "git_blob": "e2c0d7674b1acac0023591a95cc9d033436e5382",
+      "bytes": 6506,
+      "sha256": "d4d74acc43722067d172e91175c4ced661404994c284f293b096ebb62ce17a22"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/delivery.py",
+      "git_blob": "95a0da4b619dca741c199c7bae5729ca294165c6",
+      "bytes": 16241,
+      "sha256": "ed7974970e2986ec7d7172f88ea27628d43f7c750358a0acd9cdd4402f1ab77f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/domains.py",
+      "git_blob": "d533dfc353c36f135df249b38419b23ce16f59d4",
+      "bytes": 4313,
+      "sha256": "3609bcfbb7ec957394dfb815e28d95a01cbec492705e748b39c7cbb93bbce5a1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/driver.py",
+      "git_blob": "d18bcb211a63209a437ba6765922289093585f42",
+      "bytes": 9632,
+      "sha256": "c974ec4c51c9b81cb66c1d4828bbe3965c3cc26477aef74d485753bc5ea80bf1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/geometry_check.cpp",
+      "git_blob": "81905bc4c812498918469845e8f888425ab1643a",
+      "bytes": 5881,
+      "sha256": "2ae80cea6ee1553b361054f38ab3dedcfedb69e6365835ce075348f01f55e8c9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/README.md",
+      "git_blob": "ac0247d165f64d54249373c819a080899c00969d",
+      "bytes": 5071,
+      "sha256": "fb9afd9ef487977c2d0333f9a76234d23cb8567bd259eddd46d415279d66b386"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/core_static001.json",
+      "git_blob": "f916120454697611c406d517118042e43409c6e5",
+      "bytes": 5190,
+      "sha256": "5be7f96f7fa20bca4f139478e33f9b8b1ba52ac79f0ada5288cd62081f22ef5a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/root_driver_transport001.json",
+      "git_blob": "9978a88b2684787916d597887a05df1358efa892",
+      "bytes": 2439,
+      "sha256": "279f6c4f2b5a308669976919afe602f1b0a7a5db4a7bb958345b5d0cd8a431e2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/workflow.template.txt",
+      "git_blob": "60bbf76f66b31b3b1c4055911af45ed8c5638c4e",
+      "bytes": 7619,
+      "sha256": "fad49468c77e6d78af67550ab22928389b74dc263a5eab49442c98802a8a8017"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/source.py",
+      "git_blob": "cd37058345585decbf6960ad42301db7f9719aaa",
+      "bytes": 8030,
+      "sha256": "8b4b7729dba9d8e601eb207b2cffd32ac82e2587ba4df1e828710087747b3d83"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/verify.py",
+      "git_blob": "0cb5ec3f647910a2f3f7648ceba712b9f7bd431d",
+      "bytes": 16316,
+      "sha256": "d250079243fafef1c683c985f2b93267c00a8601e957691d2f11e7611767d298"
+    }
+  ],
+  "expected": {
+    "roots": 253416,
+    "interfaces": 28636008,
+    "forced_60": 114,
+    "retiming_excluded": 44
+  },
+  "child_authority_sha256": "39ec3647a5883df16cc44e6d6f7cdeca1444e35c1070c581de61a13b6d83cff5",
+  "review_status": {
+    "core": "PASS_STATIC_CORE",
+    "driver_export_workflow": "PASS_STATIC_REVIEW",
+    "conditional_Lean": "PASS_STATIC_CONDITIONAL"
+  },
+  "core_review": {
+    "git_blob": "f916120454697611c406d517118042e43409c6e5",
+    "bytes": 5190,
+    "sha256": "5be7f96f7fa20bca4f139478e33f9b8b1ba52ac79f0ada5288cd62081f22ef5a"
+  },
+  "root_review": {
+    "git_blob": "9978a88b2684787916d597887a05df1358efa892",
+    "bytes": 2439,
+    "sha256": "279f6c4f2b5a308669976919afe602f1b0a7a5db4a7bb958345b5d0cd8a431e2"
+  },
+  "pending": [
+    "Actual whole-main60 completion and independent acceptance",
+    "Exact dependency, authority, and workflow substitutions",
+    "Fresh H6 native/Python execution and durable recovery",
+    "Optional conditional Lean kernel check"
+  ],
+  "complete_local_H6_controller": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "refs_mutated": false,
+  "workflow_launchable": false
+}
