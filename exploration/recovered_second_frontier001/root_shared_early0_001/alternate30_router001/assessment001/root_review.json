@@ -1,0 +1,41 @@
+{
+  "format": "ALTERNATE-O6-30-ROOT-ASSESSMENT-REVIEW-V1",
+  "status": "PASS_REPRODUCED_GEOMETRY_AND_CANDIDATE_SCREEN",
+  "basis": "93311b1258de307f378f33bbe73b0021cdc15852",
+  "delivery": "151d6a8d98a6097a42dab9acc1fc8389a7d929ec",
+  "noncounter_delivery": "ea9b9a97ec5079a3477e32c44c1a8a7ae87598b5",
+  "root_recomputed": [
+    "Full 260130-board H6 census and both 246905-board H7 censuses.",
+    "Exact primary234072/alternate8 compact target mapping and740715 H6 interfaces.",
+    "All four reply/axis capacity ledgers; all4096 bounds reconstructed from24 templates and all246 used pattern witnesses.",
+    "Every selected crossing matching in the693-row candidate screen; exact11384 selected pairs and1441 residual indices/boards."
+  ],
+  "H6": {
+    "main60": 253416,
+    "broad30": 6555,
+    "narrow90": 114,
+    "retiming": 44,
+    "prior_X_win": 1
+  },
+  "H7": {
+    "counter": 234080,
+    "four": 56,
+    "one_endpoint": 12656,
+    "both_endpoints": 113
+  },
+  "mapping_sha256": "24965dbf95b952ebc7801bd935a18c38cd7eb2c3ad0639a5de701bc711931b80",
+  "H6_mapping_sha256": "fd55881884f56abe6d4005d752e7da09ffb248970ef03f2391be735c9617840f",
+  "noncounter": {
+    "matched_candidates": 11384,
+    "unknown": 1441,
+    "unknown_endpoint": 1389,
+    "unknown_four": 52,
+    "unknown_owns90": 0
+  },
+  "accepted_reuse_note": "The original assessment predates free-O7 acceptance. Checkpoint135 now preserves its accepted exact6441-board H7 source. A broader router must preserve the H7 entry and actual payload; its114-root H6 wrapper is narrower.",
+  "new_public_local_games_replayed": false,
+  "complete_new_source": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

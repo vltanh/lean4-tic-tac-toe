@@ -1,0 +1,544 @@
+{
+  "format": "ALTERNATE-O6-30-ROUTER-ASSESSMENT-V1",
+  "status": "EXHAUSTIVE_GEOMETRY_AND_NECESSARY_CAPACITY_ONLY",
+  "candidate_only": true,
+  "complete_source": false,
+  "evidence": {
+    "census_derive.js": {
+      "git_blob": "b95c43474804c2af3b782d5c2fe7b3c6ec48a094",
+      "bytes": 6679,
+      "sha256": "aba0c5c4f1209b7ae2d68763fbe47d862a7e8fbdbd488746d4a7eb2f9be89e74"
+    },
+    "census.json": {
+      "git_blob": "76c04587c966a0623b5f8f9da93f2040edc4e490",
+      "bytes": 54215,
+      "sha256": "1b0995794b64e19f38091270e2bab2ff64b964c71683303adcde38ee9fed90ef"
+    },
+    "capacity_census.js": {
+      "git_blob": "c9da3c7eae5bddaabfc7e44fd6741eaaf7b7c29e",
+      "bytes": 2827,
+      "sha256": "80c15acb8f52c8b7279dfa1969e1e1dbeb20921f5a02eb3ced4e44f2ef7ef435"
+    },
+    "template_witnesses.js": {
+      "git_blob": "76122a695d70e27776a2482b17067fd56e4bfa30",
+      "bytes": 3229,
+      "sha256": "120ca79b6219363e50c926343e107789645bd80906532a261a49e7a4749d93e2"
+    },
+    "capacity.json": {
+      "git_blob": "23511585951513933b8dc123cc88fd8c67447ce1",
+      "bytes": 1247251,
+      "sha256": "8e880ac2b21275abc49690d83a99d49b2f1559fb476763334b42cb9af44f0237"
+    },
+    "mapping_derive.js": {
+      "git_blob": "ef23f7d8ecdd8f7e66f25d130ffab3c8858e4335",
+      "bytes": 6273,
+      "sha256": "526266df9a1dd05305f32488395aa2bdda8eee8122f520e7caf553cb740da8c0"
+    },
+    "mapping.json": {
+      "git_blob": "feee6caf24e9c3b7d5e4826aee8847e4135ac84d",
+      "bytes": 25182,
+      "sha256": "d279ea413a5d71c9c60729fe6057f33bfd2b958ed941d51853442223422ec33b"
+    },
+    "discovery_targets.json": {
+      "git_blob": "32a86572a8e49f895b0fbeb1ca8f499ef06dde0a",
+      "bytes": 7614,
+      "sha256": "c14b9e4cec5610f311f6b3681ece2dfe71d0ce4d0c31aa9b97930ed8fa10f942"
+    },
+    "capacity_hints.json": {
+      "git_blob": "5fbff5ca6e995a92dd7f5b87a4fd93d513c75db3",
+      "bytes": 40282,
+      "sha256": "d26a8f8a8fe608ca890021a445276141e366c5a7470a5a89c43585264c68ecb8"
+    }
+  },
+  "external_inputs": {
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/domains.py": {
+      "git_blob": "2d74b2d3f0a90fb4704f16b9da2d37c1b10f85ac",
+      "bytes": 6963,
+      "sha256": "0cc1b3eea46bfdc2a5bc888a6574c06ce78492f22649e8641e8957a0931f983f"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/complete/force90/source.json": {
+      "git_blob": "e219d722ec81cc65b56befbe50546a692f1cd3a2",
+      "bytes": 56213,
+      "sha256": "eddc0afc4020ac16223d7679a8b74ef1cab0807bd42761d70340f8a52f095a2c"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/complete/force90/late.json": {
+      "git_blob": "2df849407b01f80540c60804879346fc97140a91",
+      "bytes": 6594,
+      "sha256": "b992672e171a742bad86fb785b3a12fd5064fd9b26ea1a8e88e8c023fa1e4283"
+    },
+    "exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive/source_proof/complete/force90/verified.json": {
+      "git_blob": "142864da07960a1d40ddbaffa27246d2744d4ba2",
+      "bytes": 6306,
+      "sha256": "701d919d9328e267e2e63ea52ee6768c8cad0c64a60fe8b2265d931200e84ec6"
+    },
+    "planar_table": {
+      "path": "exploration/recovered_last4_early104/diagnosis/planar_bounds.json",
+      "git_blob": "ac43ec7158b5c27a145e40c51ca01f5829d30488",
+      "bytes": 9598,
+      "sha256": "975228bf58e6747b492c7b49260e4de8ca830639dcbaac351ad224a06d15c036"
+    },
+    "template_receipt": {
+      "path": "exploration/recovered_last4_early104/diagnosis/verified_bounds.json",
+      "git_blob": "125f3b691a4a758529760fb12015c3b5436a2edc",
+      "bytes": 39325,
+      "sha256": "ab8e4b4ec394c3fdfb29d6b8fefec25ff3fa29c957561db1bbe90db362931ad6"
+    }
+  },
+  "decision": "Prefer O6=30 whenever the H6 position owns60 and30 is free. The old large force90 branch was a route choice; only the114 owns30 roots still require O6=90, and their exact H7 frame already has a published complete source.",
+  "H6_partition": {
+    "raw": 260130,
+    "excluded_X_win": 1,
+    "main60": 253416,
+    "broad_O30": 6555,
+    "narrow_O90": 114,
+    "retiming": 44,
+    "required": 260129
+  },
+  "new_H7_partition": {
+    "raw": 246905,
+    "counter_parent_safe": 234080,
+    "actual_X_four": 56,
+    "one_endpoint": 12656,
+    "both_endpoints": 113
+  },
+  "mapping": {
+    "primary_selected": 234072,
+    "alternate_selected": 8,
+    "raw_each": 234136,
+    "H6_interfaces": 740715,
+    "H7_predecessors": 3,
+    "ordinary_off_counter_wins": 25748800,
+    "forced_X8_handoffs": 234080,
+    "no_explicit_broad_finite_books": true
+  },
+  "reuse": {
+    "free_O7_owns90_H7_subset": 6441,
+    "new_H7_remaining_after_that_source_accepted": 240464,
+    "narrow_published_source_frame": {
+      "base_x": [
+        0,
+        1,
+        30,
+        60,
+        120
+      ],
+      "before_o": [
+        4,
+        31,
+        33,
+        62,
+        90,
+        91
+      ],
+      "degree": 2,
+      "name": "force90",
+      "raw": 6441,
+      "variables": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124
+      ]
+    },
+    "narrow_published_receipt_scope": "The existing frame receipt is referenced as published evidence. This assessment does not rerun its local certificate checks or build a new H6 adapter.",
+    "candidate_donors": {
+      "broad_H7_693_rows": {
+        "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/recovery001/pure_union_candidates.json",
+        "git_blob": "d12768028b8772647cd6393bc684fcb9ce74d9ac",
+        "bytes": 50177,
+        "sha256": "027a65450a0fe493bd1a97cd68461633263f5be5c70067d5283a598c9775e024"
+      },
+      "counter32_H8_rows": 302,
+      "counter34_H8_rows": 202,
+      "admission": "Preserve candidate row values. Final O/axis/masks and local games remain the same; freshly check each actual broad X matching and public certificate. No old selector or coverage count supplies validity."
+    }
+  },
+  "capacity": [
+    {
+      "frame": "old_force90_h7",
+      "free_cells_after_reply": 111,
+      "allowed_global_reply_count": 19,
+      "excluded_global_reply_count": 96,
+      "allowed_axis_pairs": 35,
+      "minimum_passing_reply_bounds_per_actual_board": 16,
+      "best": [
+        {
+          "reply": 20,
+          "minimum": 109,
+          "totals": [
+            109,
+            111,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 100,
+          "minimum": 109,
+          "totals": [
+            111,
+            109,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 24,
+          "minimum": 110,
+          "totals": [
+            110,
+            111,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 104,
+          "minimum": 110,
+          "totals": [
+            111,
+            110,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "alternate30_h7",
+      "free_cells_after_reply": 111,
+      "allowed_global_reply_count": 21,
+      "excluded_global_reply_count": 94,
+      "allowed_axis_pairs": 37,
+      "minimum_passing_reply_bounds_per_actual_board": 18,
+      "best": [
+        {
+          "reply": 20,
+          "minimum": 109,
+          "totals": [
+            109,
+            111,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 100,
+          "minimum": 109,
+          "totals": [
+            111,
+            109,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 24,
+          "minimum": 110,
+          "totals": [
+            110,
+            111,
+            111
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 44,
+          "minimum": 110,
+          "totals": [
+            110,
+            111,
+            113
+          ],
+          "axes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "alternate30_counter32_h8",
+      "free_cells_after_reply": 109,
+      "allowed_global_reply_count": 78,
+      "excluded_global_reply_count": 35,
+      "allowed_axis_pairs": 152,
+      "minimum_passing_reply_bounds_per_actual_board": 75,
+      "best": [
+        {
+          "reply": 20,
+          "minimum": 105,
+          "totals": [
+            105,
+            107,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 100,
+          "minimum": 105,
+          "totals": [
+            107,
+            105,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 24,
+          "minimum": 106,
+          "totals": [
+            106,
+            107,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 104,
+          "minimum": 106,
+          "totals": [
+            107,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "alternate30_counter34_h8",
+      "free_cells_after_reply": 109,
+      "allowed_global_reply_count": 80,
+      "excluded_global_reply_count": 33,
+      "allowed_axis_pairs": 152,
+      "minimum_passing_reply_bounds_per_actual_board": 77,
+      "best": [
+        {
+          "reply": 20,
+          "minimum": 105,
+          "totals": [
+            105,
+            107,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 100,
+          "minimum": 105,
+          "totals": [
+            107,
+            105,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 24,
+          "minimum": 106,
+          "totals": [
+            106,
+            107,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "reply": 104,
+          "minimum": 106,
+          "totals": [
+            107,
+            106,
+            108
+          ],
+          "axes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "capacity_interpretation": "H8 gains two units of support slack at replies20/100: minimum105 with109 free cells versus H7 minimum109 with111. This explains a stronger search target, not a certificate or a guarantee of discovery.",
+  "next_executable_scope": {
+    "frames": "The compact targets file defines234072 primary plus8 alternate H8 states. Search only those states, retain bounded timers and use current public checks on every admitted candidate.",
+    "adapter": "Once complete H8 providers exist, an ordinary H7 counter adapter should check the exact safe parent guard, choose the fixed orientation, return actual OWIN on off-counter X8 moves, and preserve the selected child provider owner/payload on its one forced continuation.",
+    "other_H7_obligations": "The56 actual-four,12656 one-endpoint and113 collision boards need direct or finite H7 providers. The owns90 subset may use the newly accepted free-O7 H7 boundary; do not substitute its narrower H6 wrapper.",
+    "router": "Compose with the accepted253416-root main60 H6 boundary, a guarded114-root narrow90 wrapper, and44 retiming roots only after exact source interfaces and input closures pass."
+  },
+  "limitations": {
+    "ordinary_H6_router_complete": false,
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false,
+    "new_public_certificate_replay": false
+  }
+}

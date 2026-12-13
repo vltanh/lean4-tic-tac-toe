@@ -1,0 +1,793 @@
+--- companion_discovery004/worker.py
++++ companion_discovery005/worker.py
+@@ -1,8 +1,10 @@
+-"""Bounded search of 109 leaves below the force30 index4022 exception."""
++"""Bounded two-frame H8 candidate discovery for the broader O6=30 counter route."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+ import argparse
++import base64
++from math import gcd
+ from collections import Counter
+ from contextlib import ExitStack, contextmanager
+ import gc
+@@ -19,10 +21,9 @@
+ HERE = Path(__file__).resolve().parent
+ ROOT = next(p for p in HERE.parents if (p/"ordinary-5x5x5/FiveCube/Board.lean").is_file())
+ GENERIC = ROOT/"exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive"
+-POOL = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/recovery001/pure_union_candidates.json"
+ PREVIOUS = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/runs/actions-49069909863-1"
+-NARROW = GENERIC/"source_proof/complete/force90"
+ CAPACITY = HERE/"seeds/reply_hints.json"
++TARGETS = HERE/"seeds/targets.json"
+ 
+ 
+ def encoded(value):
+@@ -92,39 +93,63 @@
+     assert pin == {k: PINS["files"][name][k] for k in ("bytes", "sha256")}
+ 
+ 
+-PARENT_BASE = frozenset((0, 1, 60, 90, 120))
+-PARENT_BEFORE = frozenset((4, 30, 31, 33, 62, 91))
+-PARENT_FRAME = d.Frame("force30_free_o7", PARENT_BASE, PARENT_BEFORE)
+-ROOT_INDEX = 4022
+-ROOT_X = frozenset((0, 1, 20, 60, 90, 100, 120))
+-assert PARENT_FRAME.decode(ROOT_INDEX) == ROOT_X
+-BASE = ROOT_X | {34}
+-BEFORE = PARENT_BEFORE | {32, 40}
+-FRAMES = {"h9": d.Frame("force30_4022_counter32_block40_h9", BASE, BEFORE)}
++BASE = frozenset((0, 1, 60, 120))
++BEFORE = frozenset((4, 30, 31, 33, 62, 91))
++FRAMES = {f"counter{q}": d.Frame(f"alternate30_counter{q}_h8",
++          BASE | ({34} if q == 32 else {32}), BEFORE | {q}) for q in (32, 34)}
+ FIXED = {}
+-f = FRAMES["h9"]
+-assert f.nx == 9 and f.degree == 1 and f.total == 109
+-assert not BASE & BEFORE and not d.won(BASE) and not d.won(BEFORE)
+-assert d.live_max(BASE, BEFORE) == 2
+-for index in range(f.total):
+-    assert d.status(f.decode(index), BEFORE)["kind"] == 0
+-PARENTS = list(range(f.total))
+-TARGET_INDEX = {"h9": {i: i for i in PARENTS}}
+-PARENT_INDEX = {"h9": dict(TARGET_INDEX["h9"])}
++RAW = 234136
++MAX_SUPPORTS = 1536
++STEP = 7919
++assert gcd(STEP, RAW) == 1
+ 
++target_data = read(TARGETS)
++assert target_data["format"] == "ALTERNATE-O6-30-COUNTER-DISCOVERY-TARGETS-V1"
++assert target_data["candidate_only"] is True and target_data["complete_source"] is False
++assert len(target_data["targets"]) == 2 and target_data["selected_H8_total"] == 234080
++for flag in ("whole_H6_router_complete", "ordinary_opening_complete", "concrete_Lean_instance"):
++    assert target_data[flag] is False
++SELECTION, SMALL, COUNTS = {}, {}, {}
++for name, item in zip(("counter32", "counter34"), target_data["targets"]):
++    f = FRAMES[name]
++    assert f.nx == 8 and f.degree == 3 and f.total == RAW and len(f.variables) == 113
++    assert item["frame"] == f.spec()
++    selection = item["selection"]
++    assert selection["mode"] == ("all_except" if name == "counter32" else "only")
++    key = "excluded_indices" if name == "counter32" else "indices"
++    assert set(selection) == {"mode", key}
++    indices = selection[key]
++    assert indices == sorted(set(indices)) and all(type(i) is int and 0 <= i < RAW for i in indices)
++    assert len(indices) == (64 if name == "counter32" else 8)
++    SELECTION[name], SMALL[name] = selection, frozenset(indices)
++    COUNTS[name] = RAW-len(indices) if name == "counter32" else len(indices)
++    assert item["target_count"] == COUNTS[name]
++assert SMALL["counter34"] <= SMALL["counter32"]
++assert FRAMES["counter32"].variables == FRAMES["counter34"].variables
++
++
++def targeted(name, index):
++    assert type(index) is int and 0 <= index < RAW
++    return index not in SMALL[name] if name == "counter32" else index in SMALL[name]
++
++
+ HINTS = read(CAPACITY)
+-assert HINTS["format"] == "FORCE30-4022-H9-REPLY-HINTS-V1"
+-assert HINTS["base_x"] == sorted(BASE) and HINTS["before_o8"] == sorted(BEFORE)
+-assert HINTS["available_free_cells_after_O9"] == 107
+-assert HINTS["raw_X9_positions"] == 109 and HINTS["allowed_reply_count"] == 109
++assert HINTS["format"] == "ALTERNATE-O6-30-H8-CAPACITY-HINTS-V1"
+ assert HINTS["candidate_only"] is True and HINTS["complete_source"] is False
+-RANKING = {"h9": HINTS["ranking"]}
+-AXES, AXIS_COST = {}, {}
+-for name, ranking in RANKING.items():
++assert len(HINTS["scopes"]) == 2
++RANKING, AXES, AXIS_COST = {}, {}, {}
++for name, scope in zip(("counter32", "counter34"), HINTS["scopes"]):
++    assert scope["frame"] == FRAMES[name].spec()
++    assert scope["available_free_cells_after_reply"] == 109 and scope["global_reply_count"] == 113
++    ranking = scope["ranking"]
++    assert len(ranking) == scope["allowed_global_replies"] == (78 if name == "counter32" else 80)
+     assert len({row["reply"] for row in ranking}) == len(ranking)
+-    assert all(row["axes"] == sorted(set(row["axes"])) and row["axes"] and
+-               all(type(axis) is int and axis in range(3) for axis in row["axes"])
++    assert all(type(row["reply"]) is int and row["reply"] in d.BOARD-FRAMES[name].base-FRAMES[name].before
++               and row["axes"] == sorted(set(row["axes"])) and row["axes"]
++               and all(type(axis) is int and axis in range(3) for axis in row["axes"])
++               and len(row["totals"]) == 3 and all(type(n) is int and n >= 0 for n in row["totals"])
+                for row in ranking)
++    RANKING[name] = ranking
+     AXES[name] = {row["reply"]: row["axes"] for row in ranking}
+     AXIS_COST[name] = {row["reply"]: row["totals"] for row in ranking}
+ 
+@@ -144,6 +169,11 @@
+     return [sorted(xy_cell(p) for p in row[0]), axis, masks]
+ 
+ 
++for name, f in FRAMES.items():
++    assert frozenset(map(xy_cell, f.base)) == f.base and frozenset(map(xy_cell, f.before)) == f.before
++    assert {f.index(frozenset(map(xy_cell, f.decode(i)))) for i in SMALL[name]} == SMALL[name]
++
++
+ def journals(path):
+     if not path.exists():
+         return []
+@@ -159,32 +189,30 @@
+     return [json.loads(line, object_pairs_hook=r.v.unique_object) for line in raw.splitlines() if line]
+ 
+ 
+-def proposals(name, groups):
++def append_limited(path, event):
++    caps = {"positive.jsonl": (1536 << 10, 1024),
++            "attempts.jsonl": (512 << 10, 2048),
++            "public_check_unknown.jsonl": (256 << 10, 1024)}
++    cap, row_cap = caps[path.name]
++    size = len(r.encoded(event))
++    assert size <= row_cap
++    if (path.stat().st_size if path.exists() else 0)+size > cap:
++        raise r.BudgetStop()
++    r.append(path, event)
++
++
++def proposals(name, originals):
+     f = FRAMES[name]
+     rows = {}
+-    # Original/XY donor rows are only proposals; this O40 frame is not XY-invariant.
+-    for priority, (label, source_before, originals) in enumerate(groups):
+-        source_before = frozenset(source_before)
+-        for original in originals:
+-            assert isinstance(original, list) and len(original) == 3 and r.flat(original[1:])
+-            for moved in (False, True):
+-                old = xy_row(original) if moved else original
+-                old_before = frozenset(map(xy_cell, source_before)) if moved else source_before
+-                final = frozenset(old[0])
+-                assert old_before < final and len(final) == len(old_before)+1
+-                q, = final-old_before
+-                if q in f.base | f.before:
+-                    continue
+-                final = f.before | {q}
+-                axis, masks = old[1], list(old[2])
+-                for p in f.base | final:
+-                    oriented = r.v.ORIENTED[axis][p]
+-                    masks[oriented % 5] &= ~(1 << (oriented // 5))
+-                row = r.normalize([sorted(final), axis, masks], f)
+-                rows.setdefault(r.encoded(row), (priority, row))
+-    ranked = sorted(rows.values(), key=lambda item:
+-                    (item[0], sum(h.bit_count() for h in item[1][2]), item[1]))
+-    return [row for _, row in ranked]
++    # O7 is unchanged from the narrow donor. Remove no masks and adopt no old truth flags.
++    for original in originals:
++        assert isinstance(original, list) and len(original) == 3 and r.flat(original[1:])
++        assert f.before < frozenset(original[0]) and len(original[0]) == 8
++        for row in (original, xy_row(original)):
++            row = r.normalize(row, f)
++            rows.setdefault(r.encoded(row), row)
++    assert len(rows) <= 2*len(originals)
++    return sorted(rows.values(), key=lambda row: (sum(h.bit_count() for h in row[2]), row))
+ 
+ 
+ def replies(name, x, rotation=0):
+@@ -195,7 +223,6 @@
+     if status["holes"]:
+         return [q for q in status["holes"] if q in allowed] if len(status["holes"]) == 1 else []
+     leading = [row["reply"] for row in RANKING[name][:4]]
+-    assert leading
+     rotation %= len(leading)
+     preferred = leading[rotation:]+leading[:rotation]
+     preferred += [row["reply"] for row in RANKING[name] if row["reply"] not in preferred]
+@@ -237,6 +264,7 @@
+         signal.setitimer(signal.ITIMER_REAL, left)
+ 
+ 
++
+ def main(a):
+     a.output.mkdir(parents=True, exist_ok=True)
+     if a.task == "prepare":
+@@ -249,191 +277,131 @@
+         print(json.dumps({"phase": "prepared", "libraries": len(libraries)}), flush=True)
+         return
+ 
+-    names = setup_names = ["h9"]
+-    union = read(POOL)
+-    assert union["format"] == "COMPANION-PURE-CANDIDATES-V1"
+-    assert union["candidate_only"] is True and union["complete_source"] is False
+-    assert union["frame"] == PARENT_FRAME.spec() and len(union["supports"]) == 693
+-    assert union["fixed_reply"] is None
+-    counter = {}
+-    for q in (32, 34):
+-        raw = read(PREVIOUS/f"counter{q}/candidates.json")
+-        assert raw["format"] == "COMPANION-PURE-CANDIDATES-V1"
+-        assert raw["candidate_only"] is True and raw["complete_source"] is False
+-        assert raw["frame"]["before_o"] == sorted(PARENT_BEFORE | {q})
+-        assert raw["frame"]["base_x"] == sorted(PARENT_BASE | ({34} if q == 32 else {32}))
+-        counter[q] = raw["supports"]
+-    assert len(counter[32]) == 302 and len(counter[34]) == 202
+-    narrow = read(NARROW/"source.json")
+-    assert narrow["format"] == "B30-EARLY0-H7-FRAME-SOURCE-V1"
+-    assert narrow["frame"]["base_x"] == [0, 1, 30, 60, 120]
+-    assert narrow["frame"]["before_o"] == [4, 31, 33, 62, 90, 91]
+-    assert len(narrow["supports"]) == 788
+-    late = read(NARROW/"late.json")
+-    assert late["format"] == "B30-EARLY0-H7-FRAME-FINITE-V1"
+-    assert set(late["entries"]) == {"14"}
+-    node = late["entries"]["14"]["node"]
+-    assert node["x"] == [0, 1, 7, 8, 30, 60, 120]
+-    assert node["o"] == [4, 20, 31, 33, 62, 90, 91]
+-    assert node["unknown"] == [] and len(node["book"]) == 111
+-    late_rows = []
+-    for q, certificate in node["book"].values():
+-        assert type(q) is int and q in d.BOARD-frozenset(node["o"])
+-        assert r.flat(certificate)
+-        late_rows.append([sorted(set(node["o"]) | {q}), *certificate])
+-    groups = [("counter32", PARENT_BEFORE | {32}, counter[32]),
+-              ("union693", PARENT_BEFORE, union["supports"]),
+-              ("counter34", PARENT_BEFORE | {34}, counter[34]),
+-              ("narrow788", narrow["frame"]["before_o"], narrow["supports"]),
+-              ("narrow_finite111", node["o"], late_rows)]
+-    all_masks = {h for _, _, rows in groups for row in rows for h in row[2]}
+-    frames = {}
+-    for name in setup_names:
+-        f = FRAMES[name]
+-        folder = a.output/name
+-        folder.mkdir(exist_ok=True)
+-        imports = proposals(name, groups)
+-        all_masks.update(h for row in imports for h in row[2])
+-        identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
+-                    "fixed_reply": FIXED.get(name), "inputs": meta(HERE/"pins.json"),
+-                    "target_indices": sorted(PARENT_INDEX[name]),
+-                    "import_pool_sha256": r.digest(r.encoded(imports))}
+-        lease = folder/"inputs.json"
+-        if lease.exists():
+-            assert read(lease) == identity
+-        else:
+-            r.atomic(lease, identity, immutable=True)
+-        saved = journals(folder/"positive.jsonl")
+-        history = journals(folder/"attempts.jsonl")
+-        frame_hash = r.digest(r.encoded(f.spec()))
+-        attempts = Counter()
+-        tried = {}
+-        for event in history:
+-            assert event["frame_sha256"] == frame_hash
+-            assert event["x"] == sorted(f.decode(event["index"]))
+-            assert event["result"] in ("UNKNOWN", "POSITIVE", "NO_LEGAL_SINGLE_BLOCK")
+-            attempts[event["index"]] += 1
+-            if type(event["reply"]) is int:
+-                tried.setdefault(event["index"], set()).add(event["reply"])
+-        old = []
+-        for event in saved:
+-            assert event["candidate_only"] is True and event["public_checked"] is True
+-            assert event["frame_sha256"] == frame_hash
+-            assert event["witness_x"] == sorted(f.decode(event["witness"]))
+-            row = r.normalize(event["row"], f)
+-            if name in FIXED:
+-                assert frozenset(row[0]) == f.before | {FIXED[name]}
+-            old.append(row)
+-        cursor = 0
+-        if (folder/"state.json").exists():
+-            state = read(folder/"state.json")
+-            assert state["identity"] == identity
+-            cursor = state["import_cursor"]
+-            assert type(cursor) is int and 0 <= cursor <= len(imports)
+-        frames[name] = {"f": f, "folder": folder, "imports": imports, "identity": identity,
+-                        "frame_hash": frame_hash, "attempts": attempts, "tried": tried, "old": old,
+-                        "cursor": cursor, "supports": [], "seen": set(), "rejected": 0,
+-                        "journal_replayed": False, "public_check_unknowns": 0,
+-                        "last_admission_unknown": False}
+-
++    name = a.task
++    names = [name]
++    f = FRAMES[name]
++    original = read(PREVIOUS/f"{name}/candidates.json")
++    assert original["format"] == "COMPANION-PURE-CANDIDATES-V1"
++    assert original["candidate_only"] is True and original["complete_source"] is False
++    assert original["frame"]["before_o"] == sorted(f.before)
++    assert original["frame"]["base_x"] == sorted(f.base | {90})
++    assert original["frame"]["degree"] == 2 and original["frame"]["raw"] == 6216
++    assert original["fixed_reply"] is None
++    assert len(original["supports"]) == (302 if name == "counter32" else 202)
++    imports = proposals(name, original["supports"])
++    all_masks = {h for row in imports for h in row[2]}
++    folder = a.output/name
++    folder.mkdir(exist_ok=True)
++    identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
++                "fixed_reply": None, "inputs": meta(HERE/"pins.json"),
++                "target_selection": SELECTION[name], "target_count": COUNTS[name],
++                "target_file": meta(TARGETS), "import_pool_sha256": r.digest(r.encoded(imports))}
++    lease = folder/"inputs.json"
++    if lease.exists():
++        assert read(lease) == identity
++    else:
++        r.atomic(lease, identity, immutable=True)
++    saved = journals(folder/"positive.jsonl")
++    history = journals(folder/"attempts.jsonl")
++    frame_hash = r.digest(r.encoded(f.spec()))
++    attempts, tried = Counter(), {}
++    for event in history:
++        assert event["frame_sha256"] == frame_hash and targeted(name, event["index"])
++        assert event["x"] == sorted(f.decode(event["index"]))
++        assert event["result"] in ("UNKNOWN", "POSITIVE", "NO_LEGAL_SINGLE_BLOCK")
++        attempts[event["index"]] += 1
++        if type(event["reply"]) is int:
++            tried.setdefault(event["index"], set()).add(event["reply"])
++    assert len(history) <= 256
++    old = []
++    for event in saved:
++        assert event["candidate_only"] is True and event["public_checked"] is True
++        assert event["frame_sha256"] == frame_hash
++        assert event["witness_x"] == sorted(f.decode(event["witness"]))
++        old.append(r.normalize(event["row"], f))
++    assert len(old) <= MAX_SUPPORTS
++    cursor = 0
++    if (folder/"state.json").exists():
++        state = read(folder/"state.json")
++        assert state["identity"] == identity
++        cursor = state["import_cursor"]
++        assert type(cursor) is int and 0 <= cursor <= len(imports)
++    frames = {name: {"f": f, "folder": folder, "imports": imports, "identity": identity,
++                    "frame_hash": frame_hash, "attempts": attempts, "tried": tried, "old": old,
++                    "cursor": cursor, "supports": [], "seen": set(), "rejected": 0,
++                    "journal_replayed": False, "public_check_unknowns": 0,
++                    "last_admission_unknown": False, "covered_domain": 0}}
++    t = frames[name]
+     started = time.monotonic()
+     queries = positive_queries = 0
+     stopped = False
+-    limit_queries = 128
+-    seconds_per_query = 1.5
++    limit_queries, seconds_per_query = 128, 1.5
+     old_runtime = r.runtime.state()
+ 
+-    def parent_done(parent):
+-        return any("cover" in t and t["cover"].get(TARGET_INDEX[name][parent])
+-                   for name, t in frames.items())
++    def targets_done():
++        if "cover" not in t:
++            return False
++        if name == "counter34":
++            return all(t["cover"].get(i) for i in SMALL[name])
++        if t["covered_domain"] < COUNTS[name]:
++            return False
++        excluded_covered = sum(bool(t["cover"].get(i)) for i in SMALL[name])
++        return t["covered_domain"]-excluded_covered == COUNTS[name]
+ 
+-    def snapshot(name):
+-        t = frames[name]
++    def snapshot(frame_name):
++        assert frame_name == name
+         if "cover" not in t:
+             return
+-        cover, f = t["cover"], t["f"]
++        cover = t["cover"]
+         values, covered = cover.copy()
+-        target = sorted(PARENT_INDEX[name])
+-        assert len(target) == 109 and all(cover.flags[i] != 1 for i in target)
+-        unknown = [i for i in target if not values[i]]
+-        table = {"format": "COMPANION-PURE-CANDIDATES-V1", "candidate_only": True,
+-                 "complete_source": False, "frame": f.spec(), "fixed_reply": FIXED.get(name),
+-                 "supports": t["supports"], "target_count": len(target),
+-                 "target_indices": target,
+-                 "domain_coverage": {"raw": f.total, "required": f.total-cover.flags.count(1),
+-                                     "covered": covered},
+-                 "candidate_covered_targets": len(target)-len(unknown),
+-                 "unknown_indices": unknown, "inputs": meta(HERE/"pins.json"),
+-                 "saved_selectors_used": False}
++        assert covered == t["covered_domain"]
++        unknown = bytearray((RAW+7)//8)
++        missing = 0
++        sample = []
++        indices = range(RAW) if name == "counter32" else sorted(SMALL[name])
++        for index in indices:
++            if not targeted(name, index):
++                continue
++            assert cover.flags[index] != 1
++            if not values[index]:
++                unknown[index >> 3] |= 1 << (index & 7)
++                missing += 1
++                if len(sample) < 32:
++                    sample.append(index)
++        assert sum(v.bit_count() for v in unknown) == missing
++        raw = bytes(unknown)
++        unknown_pin = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
++        bitset = {"encoding": "LSB0-COLEX-UNKNOWN-BITSET-V1", "universe": RAW,
++                  **unknown_pin, "set_bits": missing, "base64": base64.b64encode(raw).decode("ascii")}
++        table = {"format": "COMPANION-PURE-COMPACT-CANDIDATES-V1", "candidate_only": True,
++                 "complete_source": False, "frame": f.spec(), "fixed_reply": None,
++                 "supports": t["supports"], "target_count": COUNTS[name],
++                 "target_selection": SELECTION[name], "target_file": meta(TARGETS),
++                 "domain_coverage": {"raw": RAW, "required": RAW-cover.flags.count(1), "covered": covered},
++                 "candidate_covered_targets": COUNTS[name]-missing,
++                 "unknown_bitset": bitset, "inputs": meta(HERE/"pins.json"),
++                 "saved_selectors_used": False, "finite_books_materialized": False}
+         report = {"candidate_only": True, "complete_source": False, "pass": a.pass_number,
+-                  "target_count": len(target), "candidate_covered_targets": len(target)-len(unknown),
+-                  "all_targets_have_candidates": not unknown, "unknown": len(unknown),
+-                  "parent_root_index": ROOT_INDEX,
+-                  "unknown_leaf_indices": [i for i in PARENTS if not parent_done(i)],
+-                  "journal_replayed": t["journal_replayed"],
+-                  "raw": f.total, "excluded_actual_x_wins": cover.flags.count(1),
+-                  "fixed_reply_illegal_indices_excluded": int(name in FIXED),
++                  "frame": name, "target_count": COUNTS[name],
++                  "candidate_covered_targets": COUNTS[name]-missing,
++                  "all_targets_have_candidates": missing == 0, "unknown": missing,
++                  "unknown_sample": sample, "unknown_bitset": unknown_pin,
++                  "target_selection_sha256": r.digest(r.encoded(SELECTION[name])),
++                  "journal_replayed": t["journal_replayed"], "raw": RAW,
++                  "excluded_actual_x_wins": cover.flags.count(1),
+                   "retained_originals": len(t["supports"]), "queries_this_pass": queries,
+                   "positive_queries_this_pass": positive_queries,
+                   "rejected_actual_proposals": t["rejected"],
+                   "public_check_unknowns": t["public_check_unknowns"],
+                   "import_slice_seconds": 30, "public_check_cap_seconds": 3,
+-                  "import_cursor": t["cursor"],
+-                  "import_rows": len(t["imports"]), "budget_stopped": stopped,
+-                  "seconds": time.monotonic()-started, "statistics": dict(cover.statistics)}
+-        r.atomic(t["folder"]/"candidates.json", table)
+-        r.atomic(t["folder"]/"state.json", {"identity": t["identity"], "import_cursor": t["cursor"]})
+-        r.atomic(t["folder"]/"report.json", report)
+-        print(json.dumps({"phase": "snapshot", "frame": name, **report}, sort_keys=True), flush=True)
+-
+-    def finite_candidates():
+-        t = frames["h9"]
+-        if "cover" not in t:
+-            return
+-        book, missing = {}, []
+-        for index in PARENTS:
+-            x = t["f"].decode(index)
+-            p, = x-BASE
+-            token = t["cover"].get(index)
+-            if not token:
+-                missing.append(p)
+-                continue
+-            row = t["supports"][token-1]
+-            q, = frozenset(row[0])-BEFORE
+-            assert q in d.BOARD-x-BEFORE and not d.won(x)
+-            book[str(p)] = [q, row[1:]]
+-        child = {"x": sorted(BASE), "o": sorted(BEFORE),
+-                 "book": book, "unknown": sorted(missing)}
+-        r.atomic(a.output/"partial_child.json",
+-                 {"format": "FORCE30-4022-H8-CHILD-CANDIDATES-V1",
+-                  "candidate_only": True, "complete_source": False,
+-                  "root_index": ROOT_INDEX, "reply_chain": [32, 40],
+-                  "h9_frame": t["f"].spec(), "node": child})
+-        entries = []
+-        if not missing:
+-            assert len(book) == 109
+-            o7 = PARENT_BEFORE | {32}
+-            top = {}
+-            for p in sorted(d.BOARD-ROOT_X-o7):
+-                assert not d.won(ROOT_X | {p})
+-                if p == 34:
+-                    assert 40 in d.BOARD-ROOT_X-o7-{p}
+-                    top[str(p)] = [40, child]
+-                else:
+-                    assert 34 in d.BOARD-ROOT_X-o7-{p} and d.won(o7 | {34})
+-                    top[str(p)] = [34, "OWIN"]
+-            assert len(top) == 111
+-            entries = [{"index": ROOT_INDEX, "reply": 32,
+-                        "node": {"x": sorted(ROOT_X), "o": sorted(o7),
+-                                 "unknown": [], "book": top}}]
+-        r.atomic(a.output/"finite_candidates.json",
+-                 {"format": "FORCE30-FREE-O7-FINITE-CANDIDATES-V1",
+-                  "candidate_only": True, "complete_source": False,
+-                  "frame": PARENT_FRAME.spec(), "target_indices": [ROOT_INDEX],
+-                  "entries": entries,
+-                  "unknown_indices": [ROOT_INDEX] if missing else [],
+-                  "unknown_X9_cells": sorted(missing),
+-                  "adoption": "Proposals only. Every flat leaf and actual OWIN edge needs the cold source walker."})
++                  "import_cursor": t["cursor"], "import_rows": len(t["imports"]),
++                  "support_cap": MAX_SUPPORTS, "budget_stopped": stopped,
++                  "seconds": time.monotonic()-started, "statistics": dict(cover.statistics),
++                  "finite_books_materialized": False}
++        r.atomic(folder/"candidates.json", table)
++        r.atomic(folder/"state.json", {"identity": identity, "import_cursor": t["cursor"]})
++        r.atomic(folder/"report.json", report)
++        print(json.dumps({"phase": "snapshot", **report}, sort_keys=True), flush=True)
+ 
+     def admit(name, row, origin, saved=False):
+         t = frames[name]
+@@ -442,6 +410,8 @@
+         key = r.encoded(row)
+         if key in t["seen"]:
+             return False
++        if len(t["supports"]) >= MAX_SUPPORTS:
++            raise r.BudgetStop()
+         ticket = t["cover"].probe(row)
+         if not ticket["gain"]:
+             t["cover"].discard(ticket)
+@@ -454,7 +424,7 @@
+             t["public_check_unknowns"] += 1
+             t["last_admission_unknown"] = True
+             with r.commit_section():
+-                r.append(t["folder"]/"public_check_unknown.jsonl",
++                append_limited(t["folder"]/"public_check_unknown.jsonl",
+                          {"candidate_only": True, "result": "UNKNOWN",
+                           "frame_sha256": t["frame_hash"], "row_sha256": ticket["row_sha256"],
+                           "witness": ticket["witness"], "origin": origin,
+@@ -474,8 +444,9 @@
+                  "candidate_gain": ticket["gain"], "origin": origin}
+         with r.commit_section():
+             if not saved:
+-                r.append(t["folder"]/"positive.jsonl", event)
++                append_limited(t["folder"]/"positive.jsonl", event)
+             token = t["cover"].commit(ticket)
++            t["covered_domain"] += ticket["gain"]
+             t["supports"].append(row)
+             t["seen"].add(key)
+             assert token == len(t["supports"])
+@@ -483,93 +454,62 @@
+ 
+     with ExitStack() as stack:
+         try:
+-            # The public recurrence stays literal; these bounds only limit retention.
+             stack.enter_context(engine.limits(512))
+             stack.enter_context(r.runtime.bounded_runtime())
+             stack.enter_context(r.deadline(170))
+-            for name, t in frames.items():
+-                t["cover"] = stack.enter_context(Coverage(t["f"]))
+-                for row in t["old"]:
+-                    admit(name, row, {"kind": "journal_replay"}, saved=True)
+-                t["journal_replayed"] = True
+-            # Reserve search time after donor imports.
++            t["cover"] = stack.enter_context(Coverage(f))
++            assert all(flag != 1 for i, flag in enumerate(t["cover"].flags) if targeted(name, i))
++            for row in t["old"]:
++                admit(name, row, {"kind": "journal_replay"}, saved=True)
++            t["journal_replayed"] = True
+             import_until = time.monotonic()+30.0
+-            while time.monotonic() < import_until:
+-                advanced = False
+-                for name in names:
+-                    t = frames[name]
+-                    if time.monotonic() >= import_until or all(parent_done(i) for i in PARENTS):
+-                        break
+-                    position = t["cursor"]
+-                    if position == len(t["imports"]):
+-                        continue
+-                    admit(name, t["imports"][position], {"kind": "retargeted_pool", "index": position})
+-                    t["cursor"] = position+1
+-                    advanced = True
+-                    if t["cursor"] % 64 == 0:
+-                        with r.commit_section():
+-                            snapshot(name)
+-                        r.runtime.collect_and_check()
+-                if not advanced:
++            while time.monotonic() < import_until and not targets_done():
++                position = t["cursor"]
++                if position == len(imports):
+                     break
++                admit(name, imports[position], {"kind": "unchanged_O7_seed_or_XY", "index": position})
++                t["cursor"] = position+1
++                if t["cursor"] % 64 == 0:
++                    with r.commit_section():
++                        snapshot(name)
++                    r.runtime.collect_and_check()
+             with r.commit_section():
+-                for name in names:
+-                    snapshot(name)
++                snapshot(name)
+ 
+-            all_masks.update(h for t in frames.values() for row in t["supports"] for h in row[2])
++            all_masks.update(h for row in t["supports"] for h in row[2])
+             finder = stack.enter_context(engine.Finder(sorted(all_masks),
+-                        seed=101+110*a.pass_number, local_calls=200000, options=128))
+-            agendas = {}
+-            cursors = {}
+-            turn = 0
++                        seed=101+110*a.pass_number+(17 if name == "counter34" else 0),
++                        local_calls=200000, options=128))
++            scan_cursor = 0
++            offset = (a.pass_number*15259+(7919 if name == "counter34" else 0)) % RAW
++            tiny = sorted(SMALL[name]) if name == "counter34" else None
+ 
+-            def refill():
+-                agendas.clear()
+-                cursors.clear()
+-                for order, name in enumerate(names):
+-                    t, f = frames[name], frames[name]["f"]
+-                    items = [index for parent, index in TARGET_INDEX[name].items()
+-                             if not parent_done(parent)]
+-                    items.sort(key=lambda i: (t["attempts"][i],
+-                               (i*7919+order*7919+a.pass_number*15259) % max(1, f.total)))
+-                    agendas[name] = items
+-                    cursors[name] = 0
++            def next_target():
++                nonlocal scan_cursor
++                count = len(tiny) if tiny is not None else RAW
++                for _ in range(count):
++                    index = tiny[(scan_cursor+a.pass_number-1) % count] if tiny is not None else (offset+scan_cursor*STEP) % RAW
++                    scan_cursor += 1
++                    if targeted(name, index) and not t["cover"].get(index):
++                        return index
++                return None
+ 
+-            refill()
+-            while queries < limit_queries:
+-                selected = None
+-                for offset in range(len(names)):
+-                    name = names[(turn+offset) % len(names)]
+-                    items = agendas[name]
+-                    while cursors[name] < len(items):
+-                        index = items[cursors[name]]
+-                        cursors[name] += 1
+-                        if not parent_done(PARENT_INDEX[name][index]):
+-                            selected = (index, name)
+-                            turn = (turn+offset+1) % len(names)
+-                            break
+-                    if selected:
+-                        break
+-                if selected is None:
+-                    refill()
+-                    if not any(agendas.values()):
+-                        break
+-                    continue
+-                index, name = selected
+-                t, f = frames[name], FRAMES[name]
++            while queries < limit_queries and not targets_done():
++                index = next_target()
++                if index is None:
++                    break
+                 x = f.decode(index)
+-                n = t["attempts"][index]
++                n = attempts[index]
+                 choices = replies(name, x, a.pass_number-1)
+-                tried = t["tried"].get(index, set())
+-                fresh = [q for q in choices if q not in tried]
++                seen_replies = tried.get(index, set())
++                fresh = [q for q in choices if q not in seen_replies]
+                 q = fresh[0] if fresh else choices[n % len(choices)] if choices else None
+-                cert = None
+-                event = {"candidate_only": True, "frame_sha256": t["frame_hash"], "index": index,
++                event = {"candidate_only": True, "frame_sha256": frame_hash, "index": index,
+                          "x": sorted(x), "reply": q, "result": "UNKNOWN", "pass": a.pass_number}
+                 if q is None:
+                     event["result"] = "NO_LEGAL_SINGLE_BLOCK"
+                 else:
+-                    growth = 0 if n == 0 and a.pass_number < 3 else min(8, max(2, 2*n))
++                    growth = 0 if n == 0 and a.pass_number == 1 else min(8, max(2, 2*n))
+                     axes = sorted(AXES[name][q],
+                                   key=lambda axis: (AXIS_COST[name][q][axis],
+                                                     (axis-n-a.pass_number) % 3))
+@@ -584,33 +524,31 @@
+                             t["public_check_unknowns"] += 1
+                             event["public_check_time_cap"] = True
+                         else:
+-                            accepted = admit(name, [sorted(f.before | {q}), *cert],
+-                                             {"kind": "native_search", "index": index, "reply": q})
++                            row = [sorted(f.before | {q}), *cert]
++                            accepted = admit(name, row, {"kind": "native_search", "index": index, "reply": q})
+                             if accepted:
+                                 event["result"] = "POSITIVE"
+                                 positive_queries += 1
++                                event["XY_admitted"] = admit(name, xy_row(row),
++                                    {"kind": "XY_of_native_search", "index": index, "reply": q})
+                             else:
+                                 assert t["last_admission_unknown"]
+                                 event["public_check_time_cap"] = True
+                 with r.commit_section():
+-                    r.append(t["folder"]/"attempts.jsonl", event)
+-                    t["attempts"][index] += 1
++                    append_limited(folder/"attempts.jsonl", event)
++                    attempts[index] += 1
+                     if q is not None:
+-                        t["tried"].setdefault(index, set()).add(q)
++                        tried.setdefault(index, set()).add(q)
+                     queries += 1
+                     if queries % 8 == 0:
+-                        for frame_name in names:
+-                            snapshot(frame_name)
++                        snapshot(name)
+                 if queries % 8 == 0:
+                     r.runtime.collect_and_check()
+         except r.BudgetStop:
+             stopped = True
+         finally:
+-            # Snapshot before native handles are closed, after disarming the alarm.
+             signal.setitimer(signal.ITIMER_REAL, 0)
+-            for name in names:
+-                snapshot(name)
+-            finite_candidates()
++            snapshot(name)
+     assert r.runtime.state() == old_runtime
+     check_inputs()
+     check_loaded()
+@@ -623,7 +561,7 @@
+ 
+ if __name__ == "__main__":
+     parser = argparse.ArgumentParser()
+-    parser.add_argument("--task", choices=("prepare", "h9"), required=True)
+-    parser.add_argument("--pass-number", type=int, choices=(1, 2, 3), default=1)
++    parser.add_argument("--task", choices=("prepare", "counter32", "counter34"), required=True)
++    parser.add_argument("--pass-number", type=int, choices=(1, 2), default=1)
+     parser.add_argument("--output", type=Path, required=True)
+     main(parser.parse_args())
+--- companion_discovery004/driver.py
++++ companion_discovery005/driver.py
+@@ -169,12 +169,12 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery004.yml",
++              "workflow_path": ".github/workflows/companion_discovery005.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+               "complete_source": False, "source": source, "processes": [],
+-              "error": None, "plan": [["prepare", 1], ["h9", 1], ["h9", 2], ["h9", 3]]}
++              "error": None, "plan": [["prepare", 1], ["counter34", 1], ["counter32", 1], ["counter34", 2], ["counter32", 2]]}
+     atomic(output/"source.json", source)
+     try:
+         for task, number in report["plan"]:
+--- .github/workflows/companion_discovery004.yml
++++ .github/workflows/companion_discovery005.yml
+@@ -1,4 +1,4 @@
+-name: Single force30 finite child candidate discovery
++name: Broader O6=30 compact H8 candidate discovery
+ 
+ on:
+   workflow_dispatch:
+@@ -6,22 +6,22 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/companion_discovery004.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/pins.json
++      - .github/workflows/companion_discovery005.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: companion-discovery004-${{ github.ref }}
++  group: companion-discovery005-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+   discover:
+     runs-on: ubuntu-latest
+-    timeout-minutes: 22
++    timeout-minutes: 26
+     env:
+       PYTHONDONTWRITEBYTECODE: "1"
+       PYTHONUNBUFFERED: "1"
+@@ -41,16 +41,16 @@
+         with:
+           python-version: "3.11"
+       - name: Bounded candidate generation
+-        timeout-minutes: 17
++        timeout-minutes: 18
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: companion-discovery004-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: companion-discovery005-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30

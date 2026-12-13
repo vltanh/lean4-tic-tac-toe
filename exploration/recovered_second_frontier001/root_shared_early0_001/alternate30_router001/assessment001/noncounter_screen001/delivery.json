@@ -1,0 +1,24 @@
+{
+  "format": "ALTERNATE30-NONCOUNTER-SCREEN-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/alternate30_router001/assessment001/noncounter_screen001",
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/alternate30_router001/assessment001/noncounter_screen001/screen.js": {
+      "git_blob": "48b1004f5604379cd18ac5512cd8a095640654ab",
+      "bytes": 3860,
+      "sha256": "73004a0784cf5b261fe7ccac2313c7f304b96c99a523489f4270e7855248249c"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/alternate30_router001/assessment001/noncounter_screen001/report.json": {
+      "git_blob": "91d8383ceafa7fa0e2f02cb6793961ff9cd13e73",
+      "bytes": 649793,
+      "sha256": "5799d66878f60625e7988618d8f8ed2dcc3cc07f8a6f2b0cead02cdfe6511412"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/alternate30_router001/assessment001/noncounter_screen001/pins.json": {
+      "git_blob": "91783866890615584e6ff5f276c8b1d0dd5e81d9",
+      "bytes": 1204,
+      "sha256": "86f357bbd6138e9c8041142756c740358007f4c6108dd01d6557eeb046dd9428"
+    }
+  },
+  "expected_files": 3,
+  "candidate_only": true,
+  "complete_source": false
+}
