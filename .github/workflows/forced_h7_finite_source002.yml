@@ -1,0 +1,128 @@
+name: Literal22 ordinary forced-H7 source gate
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/forced_h7_finite_source002.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/__init__.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/domains.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/common.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/policy.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/source.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/source_check.cpp'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/assemble.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/verify.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/delivery.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/driver.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/authority.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: forced-h7-finite-source002-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002
+      AUTHORITY_SHA256: 9263fc7b91d193620c65035ccfb1246d8af6cba68dfdd5ef6a2f340f51f3f42f
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/forced_h7_finite_source002/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Checkout exact research commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate source, candidate inputs and Python
+        id: code
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,subprocess,py_compile,tempfile
+          from pathlib import Path
+          root=Path.cwd().resolve();prefix=os.environ["TASK_PREFIX"]
+          authority=root/prefix/"authority.json"
+          assert authority.is_file() and not authority.is_symlink() and authority.stat().st_size<=8<<20
+          raw=authority.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="FORCED-H7-FINITE-AUTHORITY-V1" and spec["prefix"]==prefix
+          assert spec["basis"]=="85a53f0bb3f97197909ee12deae7305c50e7d26e"
+          assert spec["candidate_inputs_supply_no_validity"] is True
+          assert spec["whole_H6_router_complete"] is False and spec["concrete_Lean_instance"] is False
+          own={prefix+"/"+name for name in ("__init__.py","domains.py","common.py","policy.py","source.py",
+              "source_check.cpp","assemble.py","verify.py","delivery.py","driver.py")}
+          assert set(spec["code"])==own
+          files=spec["files"]
+          assert set(spec["existing_files"]).isdisjoint(spec["new_files"])
+          assert set(spec["existing_files"])|set(spec["new_files"])==set(files)
+          assert set(spec["new_files"])>=own
+          def check(data,pin):
+              assert len(data)==pin["bytes"] and hashlib.sha256(data).hexdigest()==pin["sha256"]
+              if "git_blob" in pin:
+                  assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="forced-h7-compile-") as temporary:
+              for name,pin in files.items():
+                  relative=Path(name);path=root/name
+                  assert name and not relative.is_absolute() and str(relative)==name and ".." not in relative.parts
+                  assert path.resolve()==path and path.is_file() and not path.is_symlink()
+                  assert path.stat().st_size<=8<<20
+                  check(path.read_bytes(),pin)
+                  if name in spec["existing_files"]:
+                      previous=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20).stdout
+                      check(previous,pin)
+                  if name in own and name.endswith(".py"):
+                      target=Path(temporary)/(hashlib.sha256(name.encode()).hexdigest()+".pyc")
+                      py_compile.compile(str(path),cfile=str(target),doraise=True)
+          for name in spec["absent_initializers"]:
+              path=root/name;assert path.resolve()==path and not path.exists()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==os.environ["GITHUB_SHA"]
+          output=root/os.environ["SOURCE_RELATIVE"]
+          assert output==root/prefix/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])
+          assert not output.exists() and not (root/prefix/"complete.json").exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:stream.write("SOURCE_OUTPUT="+str(output)+"\n")
+          subprocess.run(["python3","-B",str(root/prefix/"driver.py"),"authenticate",
+              "--authority-sha256",os.environ["AUTHORITY_SHA256"],"--output",str(output)],check=True,timeout=120)
+          print(json.dumps({"authenticated_files":len(files)+1,"H7_roots":22,
+              "finite_callbacks":15195,"candidate_validity_inherited":False,"complete_broad_H7_source":False}))
+          PY
+      - name: Assemble candidates and run native,22 public batches and ordinary runtime gates
+        id: verify
+        timeout-minutes: 103
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 6060s python3 -B -u "$TASK_PREFIX/driver.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+      - name: Export stopped outputs as permanent hashed gzip parts
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          if [ -d "$SOURCE_OUTPUT" ]; then
+            timeout --signal=TERM --kill-after=15s 150s python3 -B -u "$TASK_PREFIX/driver.py" export --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+          fi
+      - name: Preserve source, receipts, durable parts and diagnostics
+        if: ${{ always() }}
+        timeout-minutes: 3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: forced-h7-finite-source002-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SOURCE_RELATIVE }}
+            ${{ env.SOURCE_RELATIVE }}.*.log
+            ${{ env.TASK_PREFIX }}/complete.json
+          if-no-files-found: warn
+          retention-days: 30
