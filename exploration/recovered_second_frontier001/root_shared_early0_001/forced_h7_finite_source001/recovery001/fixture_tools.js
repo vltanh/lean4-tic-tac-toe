@@ -1,0 +1,54 @@
+function makeForcedH7FiniteFixture(refs,u,deriveData,deriveObligations,options){
+"use strict";options=options||{};const a=u.parse(refs.authority),P=a.prefix,launch=u.parse(refs.source_binding),S=launch.source,OUT=launch.output,A=u.rawMeta(u.bytes(refs.authority)),data=deriveData(refs.candidates,refs.authority,u),ob=deriveObligations(refs.candidates,u),files={};
+const pin=raw=>u.rawMeta(u.bytes(raw)),put=(name,value)=>files[OUT+"/"+name]=u.encoded(value),meta=path=>pin(files[path]),merge=(...maps)=>Object.assign({},...maps);
+const initial=Object.fromEntries(Object.entries(a.files).map(([name,p])=>[name,u.pin(p)]));initial[P+"/authority.json"]=A;
+for(const[n,raw]of Object.entries(data.files))files[OUT+"/"+n]=raw;
+const dataPins=Object.fromEntries(Object.keys(data.files).map(n=>[OUT+"/"+n,meta(OUT+"/"+n)])),prepared=merge(initial,dataPins),loaded=Object.keys(a.files).filter(p=>p.endsWith(".py")).sort();
+put("assembly.json",{format:"FORCED-H7-FINITE-ASSEMBLY-V1",candidate_only:true,complete_source:false,scope:a.scope,proof_inputs:initial,statistics:a.statistics,data:dataPins,preserved_six_values_unchanged:true,candidate_validity_inherited:false});
+put("native.json",{format:"FORCED-H7-FINITE-NATIVE-RECEIPT-V1",scope:a.scope,native:{format:"FORCED-H7-FINITE-NATIVE-V1",root_count:26,lines:109,finite_nodes:28,callbacks:3104,terminals:3102,pure_terminals:2886,OWIN_terminals:216,max_remaining:2,fresh_actual_matchings:2886,all_actual_X_moves_nonwinning:true,all_OWIN_leaves_actual:true,saved_matching_truth_used:false,local_games_checked:false,roots:ob.native_roots},serialized_actual_books_reconstructed:true,proof_inputs:prepared});
+for(const index of a.scope.literal_indices)put("public-"+index+".json",{format:"FORCED-H7-FINITE-PUBLIC-ROOT-V1",scope:a.scope,index,...ob.publics[index],all_leaves_public_checked:true,all_OWIN_leaves_actual:true,candidate_validity_inherited:false,bounded_runtime_restored:true,proof_inputs:prepared,loaded_repository_python:loaded});
+const plays=ob.fixtures.map((f,i)=>{const kind=options.allDraw?"DRAW":i%2?"DRAW":"OWIN";return{...f,ordinary_steps:kind==="DRAW"?63-f.initial_X_marks:1,ordinary_result:kind,terminal_board_sha256:u.sha(u.bytes("synthetic terminal "+i))};}),kinds=Array.from(new Set(plays.map(p=>p.ordinary_result))).sort(),responses=plays.reduce((n,p)=>n+p.ordinary_steps-(p.ordinary_result==="DRAW"?1:0),0);
+put("runtime.json",{format:"FORCED-H7-FINITE-RUNTIME-V1",scope:a.scope,statistics:a.statistics,source_replies:26,finite_callbacks:3104,finite_terminals:3102,pure_terminals:2886,OWIN_terminals:216,opaque_public_payloads:3648+responses,callback_sha256:ob.callback_sha256,terminal_sha256:ob.terminal_sha256,unique_flat_rows:757,ordinary_plays:plays,ordinary_terminal_kinds:kinds,all_child_payload_identities_preserved:true,all_source_states_issued:true,parent_policies_unmodified:true,closed_and_foreign_states_rejected:true,ordinary_OWIN_stops:true,full_board_DRAW_guard_checked:true,issued_state_mutations_rejected:true,runtime_restored_after_nested_exception:true,loaded_repository_python:loaded,proof_inputs:prepared});
+const results=["native.json",...a.scope.literal_indices.map(i=>"public-"+i+".json"),"runtime.json"],proof=merge(prepared,Object.fromEntries(results.map(n=>[OUT+"/"+n,meta(OUT+"/"+n)])));
+put("verified.json",{format:"FORCED-H7-FINITE-COMPLETE-V1",complete_source:true,complete_declared_domain:true,scope:a.scope,statistics:a.statistics,local_H7_only:true,base_x:[0,1,60,120],before_o6:[4,30,31,33,62,91],runtime_source_replies:26,runtime_finite_callbacks:3104,runtime_finite_terminals:3102,max_reply_remaining:2,all_native_interfaces_fresh:true,all_native_matchings_fresh:true,all_pure_leaves_public_checked:true,all_OWIN_leaves_actual:true,all_runtime_callbacks_replayed:true,all_child_payload_identities_preserved:true,ordinary_OWIN_stops:true,full_board_DRAW_guard_checked:true,runtime_restored_after_nested_exception:true,preserved_six_values_unchanged:true,closed_and_foreign_states_rejected:true,issued_state_mutations_rejected:true,candidate_validity_inherited:false,public_pure_leaf_checks:2886,public_OWIN_leaf_checks:216,unique_flat_rows:757,ordinary_fixture_count:757,ordinary_terminal_kinds:kinds,callback_sha256:ob.callback_sha256,terminal_sha256:ob.terminal_sha256,complete_broad_H7_source:false,whole_H6_router_complete:false,ordinary_opening_complete:false,concrete_Lean_instance:false,proof_inputs:proof});
+put("performance.json",{fresh_explicit_and_no_argument_defaults_passed:true,proof_inputs:63,explicit_proof_inputs:64,default_proof_inputs:65,rss_kib:65536});
+put("termination_preflight.json",{registration:true,wait:true,all_children_reaped:true,source_or_search_executed:false});
+files[P+"/complete.json"]=u.encoded({format:"FORCED-H7-FINITE-DEFAULT-V1",root:OUT,authority:A,verified:meta(OUT+"/verified.json")});
+const phases=data.phase_names.map(name=>{
+ files[OUT+"/"+name+".log"]=options.emptyLogs?"":u.encoded({phase:name,synthetic:true});
+ const isPublic=name.startsWith("public-"),phase=isPublic?"public":name,argv=["/usr/bin/python3","-B","-u","/synthetic/repo/"+P+"/"+(name==="assemble"?"assemble.py":"verify.py"),"--authority-sha256",A.sha256,"--output","/synthetic/repo/"+OUT];
+ if(name!=="assemble")argv.push("--phase",phase);if(isPublic)argv.push("--index",name.slice(7));
+ return{name,argv,limit_seconds:name==="assemble"?120:name==="runtime"?1800:300,returncode:0,seconds:0.01,log:meta(OUT+"/"+name+".log")};
+});
+put("driver_report.json",{format:"FORCED-H7-FINITE-DRIVER-V1",scope:a.scope,complete_source:true,complete_declared_domain:true,complete_broad_H7_source:false,whole_H6_router_complete:false,ordinary_opening_complete:false,concrete_Lean_instance:false,phases,artifact_downloads:0,candidate_validity_inherited:false,failed:false,seconds:1,all_managed_children_stopped_before_export:true,unreaped_children:[]});
+return{files,refs,observed:{...S,job_status:"completed",job_conclusion:"success"},synthetic_only:true,source_or_native_execution:false};
+}
+
+function packForcedH7FiniteFixture(fixture,u,options){
+"use strict";options=options||{};const M=1048576,TAG="FORCED_H7_FINITE_DURABLE",a=u.parse(fixture.refs.authority),launch=u.parse(fixture.refs.source_binding),P=a.prefix,OUT=launch.output,S=launch.source,complete=options.complete!==false,objects={},records={},filePins={},rawPartPins={};let total=0,partInflations=0,maxPart=0;
+function gzip(raw){
+ const blocks=Math.max(1,Math.ceil(raw.length/65535)),out=new Uint8Array(raw.length+18+5*blocks);out.set([31,139,8,0,0,0,0,0,0,255]);let p=10,at=0;
+ for(let i=0;i<blocks;i++){const size=Math.min(65535,raw.length-at);out[p++]=i===blocks-1?1:0;out[p++]=size&255;out[p++]=size>>>8;out[p++]=(~size)&255;out[p++]=((~size)>>>8)&255;out.set(raw.subarray(at,at+size),p);p+=size;at+=size;}
+ let crc=0xffffffff;for(const b of raw){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}crc=(crc^0xffffffff)>>>0;
+ for(let i=0;i<4;i++){out[p+i]=(crc>>>(8*i))&255;out[p+4+i]=(raw.length>>>(8*i))&255;}return out;
+}
+function envelope(kind,raw,extra){
+ const pin=u.rawMeta(raw),b64=u.b64encode(raw),header={format:"FORCED-H7-FINITE-DURABLE-LOG-V1",kind,...pin,chunks:Math.ceil(b64.length/4096),...extra};
+ let log=TAG+"_BEGIN "+u.encoded(header).slice(0,-1)+"\n";for(let n=0;n<header.chunks;n++)log+=TAG+"_CHUNK "+n+" "+b64.slice(n*4096,(n+1)*4096)+"\n";log+=TAG+"_END "+pin.sha256+"\n";return{log,pin,framedBytes:u.bytes(log).length};
+}
+for(const name of Object.keys(fixture.files).sort()){
+ const raw=u.bytes(fixture.files[name]),pin=u.rawMeta(raw),parts=[];filePins[name]=pin;total+=raw.length;
+ for(let offset=0;offset<raw.length;offset+=M){
+  const block=raw.subarray(offset,Math.min(offset+M,raw.length)),rawPin=u.rawMeta(block),zipped=gzip(block),zipPin=u.rawMeta(zipped),file="objects/"+zipPin.sha256+".gz";
+  parts.push({number:parts.length,offset,raw:rawPin,gzip:zipPin,file});rawPartPins[file]=rawPin;partInflations++;maxPart=Math.max(maxPart,block.length);
+  if(!objects[file])objects[file]={bytes:zipped,raw:rawPin,file,...envelope("gzip-part",zipped,{raw:rawPin,file})};
+ }records[name]={raw:pin,parts};
+}
+const gzipBytes=Object.values(objects).reduce((n,o)=>n+o.bytes.length,0),objectBytes=Object.values(objects).reduce((n,o)=>n+o.framedBytes,0);
+const m={format:"FORCED-H7-FINITE-DURABLE-RESTORE-V1",authority:u.rawMeta(u.bytes(fixture.refs.authority)),source_run:String(S.run_id),source_attempt:String(S.run_attempt),source_head:S.head_sha,output:OUT,scope:a.scope,complete_source:complete,complete_declared_domain:complete,complete_broad_H7_source:false,whole_H6_router_complete:false,ordinary_opening_complete:false,concrete_Lean_instance:false,validation_error:complete?null:"Synthetic incomplete producer",raw_file_count:Object.keys(records).length,total_raw_bytes:total,objects:Object.keys(objects).length,files:records,limits:{max_files:80,max_file_bytes:8*M,max_raw_bytes:32*M,max_objects:128,max_gzip_bytes:16*M,max_stdout_bytes:24*M},artifact_required_for_restoration:false,restore_recipe:{module:P+"/delivery.py",module_pin:u.pin(a.code[P+"/delivery.py"]),mode:"restore",manifest_sha256_required:true,each_reconstructed_gzip_and_raw_part_checked:true,existing_files_checked_by_complete_file_hash:true,overwrites_forbidden:true},emission:{gzip_bytes:gzipBytes,object_stdout_bytes:objectBytes,manifest_stdout_bytes:0,total_application_stdout_bytes:0}};
+const extra={complete_source:complete,raw_files:m.raw_file_count};let rawText,e;
+for(let n=0;n<8;n++){rawText=u.encoded(m);e=envelope("manifest",u.bytes(rawText),extra);if(e.framedBytes===m.emission.manifest_stdout_bytes)break;m.emission.manifest_stdout_bytes=e.framedBytes;m.emission.total_application_stdout_bytes=objectBytes+e.framedBytes;}
+u.ok(e.framedBytes===m.emission.manifest_stdout_bytes,"Synthetic framing fixed point");
+const log=Object.values(objects).map(o=>o.log).join("")+e.log,transport={format:"FORCED-H7-FINITE-STREAMED-FILES-V1",manifest:{pin:e.pin,rawText,value:m,framedBytes:e.framedBytes},filePins,captured:{...fixture.files},binaryBase64:{},binarySummaries:{},missingFiles:[],allFilesHashChecked:true,hasManifest:true,source:S,sourceBinding:u.rawMeta(u.bytes(fixture.refs.source_binding)),sourceJobSuccess:fixture.observed.job_status==="completed"&&fixture.observed.job_conclusion==="success",manifestClaimsComplete:complete,unreferencedObjects:[],original_log:u.rawMeta(u.bytes(log)),objectSummary:{unique_objects:Object.keys(objects).length,raw_objects_checked:Object.keys(objects).length,unique_gzip_bytes:gzipBytes,raw_part_pins:rawPartPins,part_inflations:partInflations,maximum_raw_part_bytes:maxPart,verified_raw_file_bytes:total,captured_metadata_bytes:total,captured_binary_bytes:0},sourceCompletionAccepted:false,ordinary_opening_complete:false,python_or_native_execution:false,public_certificate_replay:false,diagnostic_failures:[]};
+return{transport,log,manifest:m,objects,synthetic_only:true};
+}
