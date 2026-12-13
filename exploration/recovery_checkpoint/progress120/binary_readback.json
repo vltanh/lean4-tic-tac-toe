@@ -1,0 +1,43 @@
+{
+  "format": "ROOT120-COMMITTED-EXACT-GZIP-READBACK-V1",
+  "status": "PASS",
+  "checks": [
+    {
+      "batch": 8,
+      "bytes": 2269542,
+      "sha256": "3add523c95e9cffb0cb22942c69a5a425f4e5f35863b241b1a4d23ea09a743f7",
+      "git_blob": "e6fa7378cc775863398e4123eb96f5ddc4802818",
+      "source": "fresh original API job log",
+      "committed_path_exact_readback": true,
+      "ref": "5dc119e36542aab442edf369fed29d95989be0e1"
+    },
+    {
+      "batch": 9,
+      "bytes": 2113979,
+      "sha256": "5c47a4f22da9bdf38dbacf4d4347fa000efc70ccddca7359c1428a405056ae48",
+      "git_blob": "2bf31eb5c67173a280b1cab18ea665e15ec94af5",
+      "source": "fresh original API job log",
+      "committed_path_exact_readback": true,
+      "ref": "5dc119e36542aab442edf369fed29d95989be0e1"
+    },
+    {
+      "batch": 10,
+      "bytes": 2332252,
+      "sha256": "1d49b06f9c0ad99c221e57c6b18cb3168154af1b2afd5b86142936578f7ba9da",
+      "git_blob": "1b69e930f4e3d1d6045e9b65f6daea4c7642d3de",
+      "source": "fresh original API job log",
+      "committed_path_exact_readback": true,
+      "ref": "5dc119e36542aab442edf369fed29d95989be0e1"
+    },
+    {
+      "batch": 11,
+      "bytes": 2266109,
+      "sha256": "0e975d3b687549190df13cea1a43b6761e8949862da2cb852990f1546f954d2e",
+      "git_blob": "8ca1a59fae7fe98151d20f1eeabf24b999ac12e4",
+      "source": "fresh original API job log",
+      "committed_path_exact_readback": true,
+      "ref": "5dc119e36542aab442edf369fed29d95989be0e1"
+    }
+  ],
+  "large_journals_reassembled": false
+}
