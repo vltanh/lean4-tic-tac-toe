@@ -1,0 +1,22 @@
+function replayRemainingFourH9LiftSample(u,g,makeLocal,refs){
+"use strict";const{ok,same,parse,encoded,bytes,rawMeta}=u,eq=(a,b,m)=>ok(same(a,b),m);
+const sample=parse(refs.sample),direct=parse(refs.h8),tables=Object.values(refs.tables011).map(parse),seed=parse(refs.seed011),p12=parse(refs.primary012),a5=parse(refs.alternate005),f4=parse(refs.finite004).entries[0].node.book["34"][1];
+ok(sample.counter_O8===32&&sample.forced_X9===34,"Fixed counter orientation");eq(sample.parents.map(e=>e.H7_index),[39460,122063,124058,169583],"Four fixed parents");
+function image(row,m){return m==="XY"?g.transform(row):row;}
+function crop(row,base,o){const[oldO,a,oldMasks]=row;ok(!oldO.some(p=>base.includes(p)),"O cannot become X");const m=oldMasks.slice();let xr=0,or=0;for(const p of [...base,...o]){const ij=g.C[p].filter((_,k)=>k!==a),bit=1<<(5*ij[0]+ij[1]),layer=g.C[p][a];if(m[layer]&bit){if(base.includes(p))xr++;else or++;m[layer]&=~bit;}}return{row:[o,a,m],removed_X_cells:xr,removed_O_cells:or};}
+function resolve(origin){if(origin.kind==="current011"||origin.kind==="seed011"){const e=(origin.kind==="current011"?tables:seed.entries).find(t=>t.H7_index===origin.H7_index);ok(e&&origin.row_index>=0&&origin.row_index<e.supports.length,"Original H8 row");return image(e.supports[origin.row_index],origin.motion);}throw Error("Unsupported direct origin");}
+const v=makeLocal(g,{maxStates:500000,maxMillis:15000});eq(v.check(a5.supports[0]),{result:"TRUE"},"Known positive sanity check");const reports=[],positive=[];
+for(const e of sample.parents){const d=direct.entries.find(t=>t.H7_index===e.H7_index);ok(d,"Direct frame");eq(e.frame.base_x,g.sort([...d.frame.base_x,34]),"H9 fixed X");eq(e.frame.before_o,g.sort([...d.frame.before_o,32]),"H9 beforeO8");eq(e.selection.map(s=>s.historical_X8),d.unknown_X8,"Selected historical X8 complement");
+const results=[];
+for(let j=0;j<e.proposals.length;j++){const p=e.proposals[j],o=p.origin;let raw;
+if(o.source==="finite004"){const leaf=f4.book[String(o.X9)];ok(leaf&&Array.isArray(leaf[1]),"Exact004 pure leaf");raw=image([g.sort([...f4.o,leaf[0]]),...leaf[1]],o.motion);}
+else if(o.kind==="own_H8_add_counter"){raw=resolve(o.source);raw=[g.sort([...raw[0],o.counter]),...raw.slice(1)];}
+else if(o.kind==="primary012_add_forced"){ok(o.source_row>=0&&o.source_row<p12.supports.length,"Original012 row");raw=image(p12.supports[o.source_row],o.motion);raw=[g.sort([...raw[0],o.forced_O7]),...raw.slice(1)];}
+else throw Error("Unexpected sample origin");
+const derived=crop(raw,e.frame.base_x,raw[0]);eq(derived.row,p.row,"Exact literal proposal reconstruction");eq([derived.removed_X_cells,derived.removed_O_cells],[p.removed_X_cells,p.removed_O_cells],"Exact cropping counters");ok(g.prepare(p.row,e.frame.base_x,e.frame.before_o),"Current H9 legal O/mask geometry");results.push({row:j,...v.check(p.row),removed_X_cells:p.removed_X_cells});}
+const covered=[],unresolved=[];
+for(const s of e.selection){ok(s.token>=1&&s.token<=e.proposals.length,"Selected token");const p=e.proposals[s.token-1],x=g.sort([...e.frame.base_x,s.historical_X8]);ok(g.match(g.prepare(p.row,e.frame.base_x,e.frame.before_o),x),"Fresh selected actual matching");if(results[s.token-1].result==="TRUE"){covered.push(s.historical_X8);positive.push({H7_index:e.H7_index,historical_X8:s.historical_X8,frame:e.frame,row:p.row,origin:p.origin,candidate_only:true,complete_source:false,fresh_native_public_gate_required:true});}else unresolved.push(s.historical_X8);}
+reports.push({H7_index:e.H7_index,results,locally_checked_matching_targets:covered,unresolved_targets:unresolved});}
+ok(positive.length===14&&reports.reduce((n,e)=>n+e.unresolved_targets.length,0)===18,"Exact bounded sample result");
+const stats=v.stats();return{report:{format:"REMAINING-FOUR-H9-LIFT-SAMPLE-AUDIT-V1",candidate_only:true,complete_source:false,actual_target_matchings:32,locally_checked_matching_targets:14,unresolved_targets:18,no_impossibility_inference:true,native_or_public_python_execution:false,source_validity_inherited:false,rows:reports,local_statistics:{states:stats.states,memo_entries:stats.memo_entries,hits:stats.hits,games:stats.games,maxStates:stats.maxStates,maxMillis:stats.maxMillis}},positive:{format:"REMAINING-FOUR-H9-POSITIVE-PROPOSALS-V1",candidate_only:true,complete_source:false,entries:positive}};
+}

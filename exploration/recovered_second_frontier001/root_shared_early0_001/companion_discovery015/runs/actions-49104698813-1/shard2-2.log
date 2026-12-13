@@ -1,0 +1,6 @@
+{"budget_stopped": false, "covered": 109, "frame": "h8_203431", "pass": 2, "phase": "snapshot", "queries": 0, "supports": 37, "unknown": 2}
+{"budget_stopped": false, "covered": 109, "frame": "h8_203431", "pass": 2, "phase": "snapshot", "queries": 0, "supports": 37, "unknown": 2}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 37928, "cyclic_objects_collected": 0, "frame": "h8_203431", "pass": 2, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard2"}
+{"budget_stopped": false, "covered": 2, "frame": "h9_203431", "pass": 2, "phase": "snapshot", "queries": 0, "supports": 2, "unknown": 0}
+{"budget_stopped": false, "covered": 2, "frame": "h9_203431", "pass": 2, "phase": "snapshot", "queries": 0, "supports": 2, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 36280, "cyclic_objects_collected": 0, "frame": "h9_203431", "pass": 2, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard2"}

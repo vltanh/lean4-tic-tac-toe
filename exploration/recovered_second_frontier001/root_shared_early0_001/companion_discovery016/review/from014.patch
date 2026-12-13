@@ -1,0 +1,144 @@
+--- companion_discovery014/worker.py
++++ companion_discovery016/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded primary H8 continuation from an exact compact discovery012 proposal pool."""
++"""Bounded primary H8 continuation from exact compact discovery012 and014 proposals."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -306,18 +306,19 @@
+     names = [name]
+     f = FRAMES[name]
+     original = read(SEEDS)
+-    assert original["format"] == "PRIMARY012-COMPACT-PROPOSALS-V1"
++    assert original["format"] == "PRIMARY012014-COMPACT-PROPOSALS-V1"
+     assert original["candidate_only"] is True and original["complete_source"] is False
+     assert original["frame"] == f.spec() and original["target_count"] == COUNTS[name]
+     assert original["target_file"] == meta(TARGETS)
+-    assert original["source_pool"] == {"bytes": 301923,
+-        "sha256": "5970afbaba218a598b0dfd7e4e560b8390b8d9137b1c2b24cf5303338cf8ddb8"}
++    assert original["source_pools"] == {
++        "012": {"bytes": 301923, "sha256": "5970afbaba218a598b0dfd7e4e560b8390b8d9137b1c2b24cf5303338cf8ddb8"},
++        "014": {"bytes": 283139, "sha256": "daa187b575b060ecbba429679aee78d7f5fa82c930b2b68befb744dc57a5eb10"}}
+     assert original["saved_selectors_used"] is False and original["XY_closed"] is True
+     assert original["fresh_local_games"] is False and original["fresh_public_runtime"] is False
+     assert original["ordinary_opening_complete"] is False and original["concrete_Lean_instance"] is False
+-    assert len(original["supports"]) == len(original["origins"]) == 2924
++    assert len(original["supports"]) == len(original["origins"]) == 3388
+     imports = proposals(name, original["supports"])
+-    assert len(imports) == 2924
++    assert len(imports) == 3388
+     assert {r.encoded(row) for row in imports} == {r.encoded(row) for row in original["supports"]}
+     all_masks = {h for row in imports for h in row[2]}
+     folder = a.output/name
+@@ -342,7 +343,7 @@
+         attempts[event["index"]] += 1
+         if type(event["reply"]) is int:
+             tried.setdefault(event["index"], set()).add(event["reply"])
+-    assert len(history) <= 576
++    assert len(history) <= 320
+     old = []
+     for event in saved:
+         assert event["candidate_only"] is True and event["public_checked"] is True
+@@ -365,7 +366,7 @@
+     started = time.monotonic()
+     queries = positive_queries = 0
+     stopped = False
+-    limit_queries, seconds_per_query = 288, 1.5
++    limit_queries, seconds_per_query = 160, 1.5
+     old_runtime = r.runtime.state()
+ 
+     def targets_done():
+@@ -418,7 +419,7 @@
+                   "positive_queries_this_pass": positive_queries,
+                   "rejected_actual_proposals": t["rejected"],
+                   "public_check_unknowns": t["public_check_unknowns"],
+-                  "import_slice_seconds": 30, "public_check_cap_seconds": 3,
++                  "import_slice_seconds": 45, "public_check_cap_seconds": 3,
+                   "import_cursor": t["cursor"], "import_rows": len(t["imports"]),
+                   "support_cap": MAX_SUPPORTS, "budget_stopped": stopped,
+                   "seconds": time.monotonic()-started, "statistics": dict(cover.statistics),
+@@ -487,7 +488,7 @@
+             for row in t["old"]:
+                 admit(name, row, {"kind": "journal_replay"}, saved=True)
+             t["journal_replayed"] = True
+-            import_until = time.monotonic()+30.0
++            import_until = time.monotonic()+45.0
+             while time.monotonic() < import_until and not targets_done():
+                 position = t["cursor"]
+                 if position == len(imports):
+@@ -503,10 +504,10 @@
+ 
+             all_masks.update(h for row in t["supports"] for h in row[2])
+             finder = stack.enter_context(engine.Finder(sorted(all_masks),
+-                        seed=1201+239*a.pass_number,
++                        seed=1601+317*a.pass_number,
+                         local_calls=200000, options=128))
+             scan_cursor = 0
+-            offset = (a.pass_number*37337+148963) % RAW
++            offset = (a.pass_number*41999+176837) % RAW
+ 
+             def next_target():
+                 nonlocal scan_cursor
+
+--- companion_discovery014/driver.py
++++ companion_discovery016/driver.py
+@@ -169,7 +169,7 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery014.yml",
++              "workflow_path": ".github/workflows/companion_discovery016.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+
+--- .github/workflows/companion_discovery014.yml
++++ .github/workflows/companion_discovery016.yml
+@@ -1,4 +1,4 @@
+-name: Primary H8 continuation from compact discovery012
++name: Primary H8 continuation from compact discovery012 and014
+ 
+ on:
+   workflow_dispatch:
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/companion_discovery014.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/pins.json
++      - .github/workflows/companion_discovery016.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: companion-discovery014-${{ github.ref }}
++  group: companion-discovery016-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 18
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: companion-discovery014-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: companion-discovery016-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30
