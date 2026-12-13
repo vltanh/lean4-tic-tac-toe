@@ -1,0 +1,3 @@
+{"budget_stopped": false, "covered": 108, "frame": "virtual_x34", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 35, "unknown": 1}
+{"budget_stopped": false, "covered": 109, "frame": "virtual_x34", "pass": 1, "phase": "snapshot", "queries": 1, "supports": 36, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 52120, "cyclic_objects_collected": 0, "frame": "virtual_x34", "pass": 1, "phase": "frame_done", "positive_queries": 1, "queries": 1, "task": "virtual_x34"}

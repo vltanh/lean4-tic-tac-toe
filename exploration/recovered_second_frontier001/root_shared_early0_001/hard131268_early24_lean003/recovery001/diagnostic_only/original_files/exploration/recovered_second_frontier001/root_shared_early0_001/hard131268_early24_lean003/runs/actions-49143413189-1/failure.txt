@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py", line 352, in run
+    phase("build",["lake","build",MODULE+".Strategy"],3600,8<<30,out,deadline,receipt["phases"])
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py", line 235, in phase
+    if code:raise subprocess.CalledProcessError(code,argv)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['lake', 'build', 'FiveCube.Hard131268Early24.Strategy']' returned non-zero exit status 1.
