@@ -1,0 +1,265 @@
+--- 013/worker.py
++++ 015/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded retiming continuation: fresh H8 seeds and selected counter-H9 leaves."""
++"""Focused retiming continuation: replay six H8 frames and search four residual H9 cells."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -108,18 +108,17 @@
+ assert BROAD.degree == 3 and BROAD.total == 246905
+ MAX_SUPPORTS = 111
+ STEP = 17
+-ACTIVE = (753, 1444, 38578, 42546, 103098, 104248, 106877, 108032, 123740,
+-          140876, 171301, 181797, 197571, 198061, 203431, 203833, 246791, 246904)
++ACTIVE = (753, 106877, 108032, 123740, 203431, 203833)
+ seed_data, h9_data, target_data = read(SEEDS), read(H9_SEEDS), read(TARGETS)
+-assert seed_data["format"] == "RETIMING44-013-PURE-PROPOSAL-SEEDS-V1"
+-assert h9_data["format"] == "RETIMING44-013-H9-PROPOSAL-SEEDS-V1"
+-assert target_data["format"] == "RETIMING44-013-TARGETS-V1"
++assert seed_data["format"] == "RETIMING44-015-PURE-PROPOSAL-SEEDS-V1"
++assert h9_data["format"] == "RETIMING44-015-H9-PROPOSAL-SEEDS-V1"
++assert target_data["format"] == "RETIMING44-015-TARGETS-V1"
+ for value in (seed_data, h9_data, target_data):
+     assert value["candidate_only"] is True and value["complete_source"] is False
+-assert seed_data["total_frames"] == 18 and seed_data["total_targets"] == 1998
+-assert h9_data["frame_count"] == 18 and h9_data["target_count"] == 117
++assert seed_data["total_frames"] == 6 and seed_data["total_targets"] == 666
++assert h9_data["frame_count"] == 6 and h9_data["target_count"] == 40
+ assert h9_data["counter_O8"] == 32 and h9_data["forced_X9"] == 34
+-assert target_data["active_parents"] == list(ACTIVE) and target_data["target_count"] == 1998
++assert target_data["active_parents"] == list(ACTIVE) and target_data["target_count"] == 666
+ entries = seed_data["entries"]
+ assert [e["H7_index"] for e in entries] == list(ACTIVE)
+ assert [e["H7_index"] for e in h9_data["entries"]] == list(ACTIVE)
+@@ -150,7 +149,7 @@
+     selected = tuple(cf.variables.index(p) for p in target["unknown_X8"])
+     assert list(selected) == h9["target_indices"] and tuple(sorted(set(selected))) == selected
+     assert all(d.status(cf.decode(i), cf.before)["kind"] == 0 for i in selected)
+-    assert len(h9["supports"]) <= 10
++    assert len(h9["supports"]) <= 21
+     for name, frame, row, chosen, role, seed_path in (
+             ("h8_"+str(index), f, entry, tuple(range(f.total)), "H8_DIRECT", SEEDS),
+             ("h9_"+str(index), cf, h9, selected, "H9_COUNTER32", H9_SEEDS)):
+@@ -159,11 +158,11 @@
+         COUNTS[name] = len(chosen)
+         SELECTION[name] = {"mode": "all"} if role == "H8_DIRECT" else {"mode": "only", "indices": list(chosen)}
+         assert gcd(STEP, frame.total) == 1
+-assert sum(len(e["supports"]) for e in entries) == 494
+-assert sum(len(e["supports"]) for e in h9_data["entries"]) == h9_data["retained_rows"] == 74
+-assert sum(COUNTS.values()) == 2115
++assert sum(len(e["supports"]) for e in entries) == 198
++assert sum(len(e["supports"]) for e in h9_data["entries"]) == h9_data["retained_rows"] == 58
++assert sum(COUNTS.values()) == 706
+ NAMES = tuple(FRAMES)
+-PARENT_SHARDS = {f"shard{i}": ACTIVE[a:b] for i, (a, b) in enumerate(((0, 5), (5, 10), (10, 14), (14, 18)))}
++PARENT_SHARDS = {f"shard{i}": ACTIVE[a:b] for i, (a, b) in enumerate(((0, 2), (2, 4), (4, 5), (5, 6)))}
+ SHARDS = {name: tuple(frame for index in parents for frame in ("h8_"+str(index), "h9_"+str(index)))
+           for name, parents in PARENT_SHARDS.items()}
+ assert tuple(name for names in SHARDS.values() for name in names) == NAMES
+@@ -173,10 +172,10 @@
+     return index in SELECTED[name]
+ 
+ MASK_DATA = read(MASK_HINTS, 16 << 10)
+-assert MASK_DATA["format"] == "RETIMING44-013-LOCAL-MASK-HINTS-V1"
++assert MASK_DATA["format"] == "RETIMING44-015-LOCAL-MASK-HINTS-V1"
+ assert MASK_DATA["candidate_only"] is True and MASK_DATA["complete_source"] is False
+ GLOBAL_MASKS = tuple(MASK_DATA["masks"])
+-assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 810
++assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 835
+ assert list(GLOBAL_MASKS) == sorted(set(GLOBAL_MASKS))
+ assert all(type(h) is int and 0 <= h < 1 << 25 for h in GLOBAL_MASKS)
+ 
+@@ -193,7 +192,7 @@
+ def journals(path):
+     if not path.exists():
+         return []
+-    caps = {"positive.jsonl": 128 << 10, "attempts.jsonl": 256 << 10,
++    caps = {"positive.jsonl": 128 << 10, "attempts.jsonl": 512 << 10,
+             "public_check_unknown.jsonl": 32 << 10}
+     assert path.name in caps and path.stat().st_size <= caps[path.name]
+     raw = path.read_bytes()
+@@ -209,7 +208,7 @@
+ 
+ def append_limited(path, event):
+     caps = {"positive.jsonl": (128 << 10, 1024),
+-            "attempts.jsonl": (256 << 10, 2048),
++            "attempts.jsonl": (512 << 10, 2048),
+             "public_check_unknown.jsonl": (32 << 10, 1024)}
+     cap, row_cap = caps[path.name]
+     size = len(r.encoded(event))
+@@ -226,7 +225,7 @@
+     for original in originals:
+         row = r.normalize(original, f)
+         rows.setdefault(r.encoded(row), row)
+-    assert len(rows) <= (37 if ROLES[name] == "H8_DIRECT" else 10)
++    assert len(rows) <= (37 if ROLES[name] == "H8_DIRECT" else 21)
+     return sorted(rows.values(), key=lambda row: (sum(h.bit_count() for h in row[2]), row))
+ 
+ def replies(name, x, rotation=0):
+@@ -285,7 +284,7 @@
+     RAW, support_cap = f.total, f.total
+     entry = ENTRIES[name]
+     role = ROLES[name]
+-    frame_seconds = 10 if role == "H8_DIRECT" else 20
++    frame_seconds = 30 if role == "H8_DIRECT" else 60
+     imports = proposals(name, entry["supports"])
+     all_masks = set(GLOBAL_MASKS)
+     all_masks.update(h for row in imports for h in row[2])
+@@ -312,7 +311,7 @@
+         attempts[event["index"]] += 1
+         if type(event["reply"]) is int:
+             tried.setdefault(event["index"], set()).add(event["reply"])
+-    assert len(history) <= 128
++    assert len(history) <= 256
+     old = []
+     for event in saved:
+         assert event["candidate_only"] is True and event["public_checked"] is True
+@@ -335,7 +334,7 @@
+     started = time.monotonic()
+     queries = positive_queries = 0
+     stopped = False
+-    limit_queries, seconds_per_query = (0 if role == "H8_DIRECT" else 64), 1.5
++    limit_queries, seconds_per_query = (0 if role == "H8_DIRECT" else 128), 3.0
+     old_runtime = r.runtime.state()
+ 
+     def targets_done():
+@@ -389,9 +388,9 @@
+                   "positive_queries_this_pass": positive_queries,
+                   "rejected_actual_proposals": t["rejected"],
+                   "public_check_unknowns": t["public_check_unknowns"],
+-                  "import_slice_seconds": 3, "frame_deadline_seconds": frame_seconds,
++                  "import_slice_seconds": 20, "frame_deadline_seconds": frame_seconds,
+                   "public_check_cap_seconds": 3, "global_local_mask_count": len(GLOBAL_MASKS),
+-                  "query_cap_per_frame_pass": limit_queries, "attempt_history_cap": 128,
++                  "query_cap_per_frame_pass": limit_queries, "attempt_history_cap": 256,
+                   "import_cursor": t["cursor"], "import_rows": len(t["imports"]),
+                   "support_cap": support_cap, "budget_stopped": stopped,
+                   "seconds": time.monotonic()-started, "statistics": dict(cover.statistics),
+@@ -413,7 +412,7 @@
+             assert len(book)+len(unknown_cells) == RAW and len(unknown_cells) == missing
+             node = {"x": sorted(f.base), "o": sorted(f.before),
+                     "book": book, "unknown": sorted(unknown_cells)}
+-            partial = {"format": "RETIMING44-013-PARTIAL-H8-V1",
++            partial = {"format": "RETIMING44-015-PARTIAL-H8-V1",
+                        "candidate_only": True, "complete_source": False,
+                        "H7_index": entry["H7_index"], "forced_O7": entry["forced_O7"],
+                        "frame": f.spec(), "node": node, "all_children_have_candidates": missing == 0,
+@@ -489,7 +488,7 @@
+             for row in t["old"]:
+                 admit(name, row, {"kind": "journal_replay"}, saved=True)
+             t["journal_replayed"] = True
+-            import_until = time.monotonic()+3.0
++            import_until = time.monotonic()+20.0
+             while time.monotonic() < import_until and not targets_done():
+                 position = t["cursor"]
+                 if position == len(imports):
+@@ -505,10 +504,10 @@
+ 
+             all_masks.update(h for row in t["supports"] for h in row[2])
+             finder = stack.enter_context(engine.Finder(sorted(all_masks),
+-                        seed=101+130*a.pass_number+entry["H7_index"],
+-                        local_calls=200000, options=128))
++                        seed=157+151*a.pass_number+entry["H7_index"],
++                        local_calls=500000, options=256))
+             scan_cursor = 0
+-            offset = (a.pass_number*29+entry["H7_index"]) % RAW
++            offset = (a.pass_number*43+entry["H7_index"]) % RAW
+ 
+             def next_target():
+                 nonlocal scan_cursor
+@@ -534,12 +533,12 @@
+                 if q is None:
+                     event["result"] = "NO_LEGAL_SINGLE_BLOCK"
+                 else:
+-                    growth = 0 if n == 0 and a.pass_number == 1 else min(8, max(2, 2*n))
++                    growth = 4 if a.pass_number == 1 and n < 4 else 8
+                     axes = sorted(AXES[name][q],
+                                   key=lambda axis: (AXIS_COST[name][q][axis],
+                                                     (axis-n-a.pass_number) % 3))
+                     cert = finder.fixed(x, f.before | {q}, seconds=seconds_per_query,
+-                                        growth=growth, nodes=200000, axes=axes, check=False)
++                                        growth=growth, nodes=500000, axes=axes, check=False)
+                     event.update(growth=growth, axes=axes, statistics=dict(finder.statistics))
+                     if cert is not None:
+                         try:
+@@ -623,7 +622,7 @@
+         partial = read(output/name/"partial_child.json", 16 << 10)
+         book = {str(f.variables[i]): [next(iter(frozenset(rows[t-1][0])-f.before)), rows[t-1][1:]]
+                 for i, t in enumerate(values) if t}
+-        assert partial["format"] == "RETIMING44-013-PARTIAL-H8-V1"
++        assert partial["format"] == "RETIMING44-015-PARTIAL-H8-V1"
+         assert partial["candidate_only"] is True and partial["complete_source"] is False
+         assert partial["inputs"] == meta(HERE/"pins.json")
+         assert partial["H7_index"] == ENTRIES[name]["H7_index"]
+@@ -694,8 +693,8 @@
+         else:
+             node = {"x": sorted(f.base), "o": sorted(f.before), "book": book, "unknown": []}
+             completed.append({"index": index, "reply": entry["forced_O7"], "node": node})
+-    assert len(completed)+len(unknown) == 18
+-    assert used_counter_nodes <= 117 and ordinary_owin_deviations == 108*used_counter_nodes
++    assert len(completed)+len(unknown) == 6
++    assert used_counter_nodes <= 40 and ordinary_owin_deviations == 108*used_counter_nodes
+     result = {"format": "ALTERNATE30-FORCED-FINITE-CANDIDATES-V1",
+               "candidate_only": True, "complete_source": False,
+               "frame": BROAD.spec(), "target_indices": list(ACTIVE),
+--- 013/driver.py
++++ 015/driver.py
+@@ -170,7 +170,7 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery013.yml",
++              "workflow_path": ".github/workflows/companion_discovery015.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+--- 013/workflow.yml
++++ 015/workflow.yml
+@@ -1,4 +1,4 @@
+-name: Retiming44 selected counter continuations
++name: Retiming44 focused six-parent continuation
+ 
+ on:
+   workflow_dispatch:
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/companion_discovery013.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/pins.json
++      - .github/workflows/companion_discovery015.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: companion-discovery013-${{ github.ref }}
++  group: companion-discovery015-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 38
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: companion-discovery013-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: companion-discovery015-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery015/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30
