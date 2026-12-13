@@ -1,0 +1,15 @@
+# Fresh 021 union and bounded continuation proposal
+
+The immutable original 021 candidates contribute exactly 56 newly matched H8 boards. The accepted primary sources cover 53,262 + 6,188 = 59,450 starts. The proposed new cold domain is therefore exactly 525 starts (469 from 020 and 56 from 021), leaving 420 unmatched starts: 320 regular and 100 held-out hard-pair positions.
+
+The derivation freshly checks all 6,657 previously selected witness rows on their actual boards, treating their row tokens only as untrusted proposals. It also exhaustively rechecks the full 3,290-row prior pool on all 476 old gaps, then checks the 38 new rows and their exact XY images. All 1,589,993 matching calls are fresh. No local-game, native or public certificate validity is inherited. The 525-start cold corpus has 424 literal rows, 418 selected support tokens, and exact separate H7/H8 masks. A source port using the unchanged batching contract would need four public batches and one runtime batch: nine phases, 28 exports and a 47-input default boundary. Its native callback count is 58,275; Python forced handoffs and actual OWIN samples are 525 each.
+
+The current gap incidence leaves 6,014 of 6,555 O6=30 H6 roots without a primary obligation, up 57 from the prior 5,957. This is conditional geometry, not a completed H6 controller. The corresponding earlier H5 completion moves remain 9,29,32,34,37,57. The nearest remaining hard-free bundles are fifth-cell39 requiring H8index4890 and fifth-cell59 requiring114887; both were still UNKNOWN after four queries. Further bundles are47 and107 with two gaps each, then40 and80 with six each. The actual accepted hard24 singleton is accounted for as a separate branch; no unaccepted Parent106/v116 result is used.
+
+## Proposed discovery022
+
+Keep all 420 target bits and all 100 hard bits, with hard-query cap0. Retain two512-query passes,1.5-second native queries,3-second public checks,170-second frame/210-second parent guards, zero prior Coverage imports and the current-only1024-record journal cap.
+
+Add the eight newly discovered mask hints, giving692. Import the compact query_schedule_seed only as historical scheduling counters and tried-reply sets. Every remaining regular target was already queried:161 have two attempts,39 have three and120 have four. A fresh unmodified run resets those counters and repeats initial reply/growth/seed choices, although the extra hints could change Finder's internal proposals. The sidecar permits continuation at the next untried reply and current bounded growth, while preserving fresh native/public admission. It must never create Coverage tokens or carry validity. Reconstruct pass2 state from this sidecar plus only the new current journal; do not append old1007 records to that journal. Use the supplied complete H5/H6 priority order.
+
+This packet proposes data and scheduling only. It contains no new producer/workflow, no ref changes, and no source-completion claim. Future cold/source validation remains mandatory.
