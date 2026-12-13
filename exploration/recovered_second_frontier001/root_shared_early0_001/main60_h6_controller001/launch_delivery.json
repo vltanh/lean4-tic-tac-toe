@@ -1,0 +1,198 @@
+{
+  "format": "MAIN60-H6-LAUNCH-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001",
+  "basis": "29a7a1dad0089d53212f6bf92c0d849421fd247b",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/caller_obligations001/lean_candidate/Main60H6.lean",
+      "git_blob": "8028a91840ae20b0ccf3a4947a1f6b0985acd256",
+      "bytes": 2764,
+      "sha256": "037b0c2c340263a56f995b98494913088b0fb61fc41a95a0c13fd2d863ce84ce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/caller_obligations001/lean_candidate/manifest.json",
+      "git_blob": "0fbc61b4acf17118e2481e8880ca7eb524a82dad",
+      "bytes": 1424,
+      "sha256": "2ac24229a2349dda6a82605d43c87c61e5dbcff5b014dd5934bd813ca3b4b1d9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/__init__.py",
+      "git_blob": "e551ffce2562c6778fccb3801f9328d6e03ac065",
+      "bytes": 76,
+      "sha256": "c5c3d87db9a2fb9a7f301923ef4d208112ceafbfe62ac5b7287b06ecc33b2de5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/common.py",
+      "git_blob": "e2c0d7674b1acac0023591a95cc9d033436e5382",
+      "bytes": 6506,
+      "sha256": "d4d74acc43722067d172e91175c4ced661404994c284f293b096ebb62ce17a22"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/delivery.py",
+      "git_blob": "95a0da4b619dca741c199c7bae5729ca294165c6",
+      "bytes": 16241,
+      "sha256": "ed7974970e2986ec7d7172f88ea27628d43f7c750358a0acd9cdd4402f1ab77f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/domains.py",
+      "git_blob": "d533dfc353c36f135df249b38419b23ce16f59d4",
+      "bytes": 4313,
+      "sha256": "3609bcfbb7ec957394dfb815e28d95a01cbec492705e748b39c7cbb93bbce5a1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/driver.py",
+      "git_blob": "d18bcb211a63209a437ba6765922289093585f42",
+      "bytes": 9632,
+      "sha256": "c974ec4c51c9b81cb66c1d4828bbe3965c3cc26477aef74d485753bc5ea80bf1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/geometry_check.cpp",
+      "git_blob": "81905bc4c812498918469845e8f888425ab1643a",
+      "bytes": 5881,
+      "sha256": "2ae80cea6ee1553b361054f38ab3dedcfedb69e6365835ce075348f01f55e8c9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/README.md",
+      "git_blob": "ac0247d165f64d54249373c819a080899c00969d",
+      "bytes": 5071,
+      "sha256": "fb9afd9ef487977c2d0333f9a76234d23cb8567bd259eddd46d415279d66b386"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/core_static001.json",
+      "git_blob": "f916120454697611c406d517118042e43409c6e5",
+      "bytes": 5190,
+      "sha256": "5be7f96f7fa20bca4f139478e33f9b8b1ba52ac79f0ada5288cd62081f22ef5a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/root_driver_transport001.json",
+      "git_blob": "9978a88b2684787916d597887a05df1358efa892",
+      "bytes": 2439,
+      "sha256": "279f6c4f2b5a308669976919afe602f1b0a7a5db4a7bb958345b5d0cd8a431e2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/workflow.template.txt",
+      "git_blob": "60bbf76f66b31b3b1c4055911af45ed8c5638c4e",
+      "bytes": 7619,
+      "sha256": "fad49468c77e6d78af67550ab22928389b74dc263a5eab49442c98802a8a8017"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/source.py",
+      "git_blob": "cd37058345585decbf6960ad42301db7f9719aaa",
+      "bytes": 8030,
+      "sha256": "8b4b7729dba9d8e601eb207b2cffd32ac82e2587ba4df1e828710087747b3d83"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/verify.py",
+      "git_blob": "0cb5ec3f647910a2f3f7648ceba712b9f7bd431d",
+      "bytes": 16316,
+      "sha256": "d250079243fafef1c683c985f2b93267c00a8601e957691d2f11e7611767d298"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/dependency.json",
+      "git_blob": "c346f57c66d86a7245b7398476d2ab2c5efbf3bc",
+      "bytes": 209204,
+      "sha256": "4c087df1494ff713870c4cb58d5177fe5e797e82252b16ef59d34219e70c266b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/authority.json",
+      "git_blob": "bcdbad1b7f8d8617280818ceb0906f4d13b15536",
+      "bytes": 266896,
+      "sha256": "ba590ca7227a78b741d3eb9f0018604935cad152f445a4f6aa3d8476847d2653"
+    },
+    {
+      "path": ".github/workflows/main60_h6_controller001.yml",
+      "git_blob": "866a9e537d7c03cbc4c01543e884efa3c8db5b09",
+      "bytes": 7698,
+      "sha256": "16c0988c312981f6061e5401d1a40e1cf823d35fcd6a65053063e5125484c2dd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/main60_h6_controller001/reviews/final_binding001.json",
+      "git_blob": "c5536584754db76dee5b5ca287b1fe265b29d8bb",
+      "bytes": 2730,
+      "sha256": "14ded2b91eacde65e2b02c9540603860a0c341a4fefc993225dc29cc939304f9"
+    }
+  ],
+  "executable_code_unchanged": true,
+  "accepted_child_handoff": {
+    "git_blob": "d7216444ab3ca40736b6dea9300066fbdb3f8fda",
+    "bytes": 125736,
+    "sha256": "6365d93b8926c932e42fd6e867a727feaac3b6eec093785cb6aa8a8c3703a57f"
+  },
+  "dependency": {
+    "git_blob": "c346f57c66d86a7245b7398476d2ab2c5efbf3bc",
+    "bytes": 209204,
+    "sha256": "4c087df1494ff713870c4cb58d5177fe5e797e82252b16ef59d34219e70c266b"
+  },
+  "authority": {
+    "git_blob": "bcdbad1b7f8d8617280818ceb0906f4d13b15536",
+    "bytes": 266896,
+    "sha256": "ba590ca7227a78b741d3eb9f0018604935cad152f445a4f6aa3d8476847d2653"
+  },
+  "workflow": {
+    "git_blob": "866a9e537d7c03cbc4c01543e884efa3c8db5b09",
+    "bytes": 7698,
+    "sha256": "16c0988c312981f6061e5401d1a40e1cf823d35fcd6a65053063e5125484c2dd"
+  },
+  "prerequired_archive_and_metadata": {
+    "manifest": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/runs/actions-49058286663-1/exports/durable/manifest.json",
+      "bytes": 137573,
+      "git_blob": "abf1d7d78cc0faba3fcf2dc8caf1abf5651322fa",
+      "sha256": "6f7fe037c438ac21193a0a1be245ab90710067e59165e7407c2ae98f26dde126"
+    },
+    "objects": 293,
+    "accepted_receipt": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/accepted_receipt.json",
+      "bytes": 2437,
+      "git_blob": "71221c0e9197c0d396dcd288d48c6786a191022b",
+      "sha256": "f007d9f786c83985bc278c1852632fc389221f93f5b7ad9789e37d7906103d51"
+    },
+    "default_inputs": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/default_inputs.json",
+      "bytes": 184701,
+      "git_blob": "32940a7bd33c15d075929567831d2d7391dbc25f",
+      "sha256": "a18d9a30f7f03d691b9bd6d1b13d13e2042bee7380b2f49375cc72fbc381ab3d"
+    },
+    "parent_restores_no_logical_files_before_child_restore": true
+  },
+  "counts": {
+    "files": 306,
+    "union_files": 319,
+    "existing": 14,
+    "new": 305,
+    "objects": 293,
+    "logical_before_restore": 0,
+    "H6_roots": 253416,
+    "H6_X7_interfaces": 28636008,
+    "child_default_inputs": 843,
+    "parent_initial_proof_inputs": 1149,
+    "expected_completed_proof_inputs": 1154
+  },
+  "reviews": {
+    "core": {
+      "git_blob": "f916120454697611c406d517118042e43409c6e5",
+      "bytes": 5190,
+      "sha256": "5be7f96f7fa20bca4f139478e33f9b8b1ba52ac79f0ada5288cd62081f22ef5a"
+    },
+    "driver_export_template": {
+      "git_blob": "9978a88b2684787916d597887a05df1358efa892",
+      "bytes": 2439,
+      "sha256": "279f6c4f2b5a308669976919afe602f1b0a7a5db4a7bb958345b5d0cd8a431e2"
+    },
+    "binding": {
+      "git_blob": "c5536584754db76dee5b5ca287b1fe265b29d8bb",
+      "bytes": 2730,
+      "sha256": "14ded2b91eacde65e2b02c9540603860a0c341a4fefc993225dc29cc939304f9"
+    }
+  },
+  "complete_local_H6_controller": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "workflow_launchable": true,
+  "refs_mutated": false,
+  "pending": [
+    "root and peer final binding review",
+    "fresh H6 native/Python gate and durable recovery"
+  ]
+}

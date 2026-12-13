@@ -1,0 +1,71 @@
+{
+  "format": "MAIN60-H6-FINAL-BINDING-CHECK-V1",
+  "status": "READY_FOR_FRESH_H6_GATE",
+  "basis": "29a7a1dad0089d53212f6bf92c0d849421fd247b",
+  "basis_tree": "08ac1eb34af2ed2116b1ee5eca040dc5e34f5637",
+  "executable_code_unchanged": true,
+  "previous_frozen_delivery": {
+    "git_blob": "9f59ea4477ef057d7554f736e3f3f9b4858f4524",
+    "bytes": 5668,
+    "sha256": "7769310cbd5787fc1615dc0285ccd6f8f7dddcab32766627d67bda3fc31b4a2b"
+  },
+  "dependency": {
+    "git_blob": "c346f57c66d86a7245b7398476d2ab2c5efbf3bc",
+    "bytes": 209204,
+    "sha256": "4c087df1494ff713870c4cb58d5177fe5e797e82252b16ef59d34219e70c266b"
+  },
+  "authority": {
+    "git_blob": "bcdbad1b7f8d8617280818ceb0906f4d13b15536",
+    "bytes": 266896,
+    "sha256": "ba590ca7227a78b741d3eb9f0018604935cad152f445a4f6aa3d8476847d2653"
+  },
+  "workflow": {
+    "git_blob": "866a9e537d7c03cbc4c01543e884efa3c8db5b09",
+    "bytes": 7698,
+    "sha256": "16c0988c312981f6061e5401d1a40e1cf823d35fcd6a65053063e5125484c2dd"
+  },
+  "accepted_handoff": {
+    "git_blob": "d7216444ab3ca40736b6dea9300066fbdb3f8fda",
+    "bytes": 125736,
+    "sha256": "6365d93b8926c932e42fd6e867a727feaac3b6eec093785cb6aa8a8c3703a57f"
+  },
+  "accepted_recovery": {
+    "git_blob": "71221c0e9197c0d396dcd288d48c6786a191022b",
+    "bytes": 2437,
+    "sha256": "f007d9f786c83985bc278c1852632fc389221f93f5b7ad9789e37d7906103d51"
+  },
+  "binding_checks": {
+    "default_inputs": 843,
+    "aggregate_inputs": 841,
+    "permanent_objects": 293,
+    "original_files": 167,
+    "scope": "exact accepted local H7 source",
+    "files": 306,
+    "union_files": 319,
+    "existing": 14,
+    "new": 305,
+    "objects": 293,
+    "logical_before_restore": 0,
+    "default_map_exactly_aggregate_plus_receipt_plus_descriptor": true,
+    "manifest_unique_objects_exact": true,
+    "manifest_original_files_match_handoff": true,
+    "restore_module_is_frozen_child_durable": true,
+    "all_8_executable_bytes_git_sha256_match_frozen_review": true,
+    "workflow_only_authority_and_basis_literal_substitutions": true,
+    "parent_initial_combined_inputs": 1149,
+    "expected_H6_completed_proof_inputs": 1154
+  },
+  "scope": {
+    "H6_roots": 253416,
+    "H6_X7_interfaces": 28636008,
+    "child_complete_local_H7_source_accepted": true,
+    "child_validity_inherited_from_completed_receipt": true,
+    "child_archive_freshly_replayed_by_H6": false,
+    "new_H6_execution": false,
+    "whole_H6_router_complete": false,
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false
+  },
+  "source_validation_origin": "Fresh native matching, public local-game and finite-terminal checks executed by the pinned producer; accepted with all exact successful phase receipts.",
+  "refs_mutated": false
+}
