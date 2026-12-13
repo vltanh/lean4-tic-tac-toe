@@ -1,0 +1,85 @@
+--- earlier_parent92_source001/source_check.cpp
++++ earlier_parent92_source002/source_check.cpp
+@@ -41,7 +41,7 @@
+     std::vector<Entry> supplied;std::vector<Witness> supplied_witnesses;
+     {
+         std::ifstream in(argv[2]);require(bool(in),"normalized input");
+-        require(integer(in,supports)==supports,"exact102 support rows");
++        require(integer(in,supports)==supports,"exact support rows");
+         for(int f=0;f<3;f++)for(int j=0;j<row_counts[f];j++){
+             require(integer(in,2)==f,"canonical frame grouping");
+             const int q=int(integer(in,124)),axis=int(integer(in,2));
+
+--- earlier_parent92_source001/verify.py
++++ earlier_parent92_source002/verify.py
+@@ -69,8 +69,12 @@
+             assert current.kind in ("counter","pending","single","mirror")
+             assert current.remaining==len(d.BOARD-current.x-current.o)==previous.remaining-2
+     assert current.remaining<previous.remaining
++def declared_tokens(family):
++    tokens=tuple(range(1,sum(d.ROW_COUNTS)+1))
++    assert set(family._rows)==set(tokens)==set(family._witnesses)
++    return tokens
+ def current_data(family):
+-    rows=[family._row(t) for t in range(1,103)]
++    rows=[family._row(t) for t in declared_tokens(family)]
+     bindings=[{"frame":f,"index":i,"cell":v[0],"token":v[1],"reply":v[2]}
+               for (f,i),v in sorted(family._bindings.items())]
+     witnesses=[{"token":t,"frame":v[0],"index":v[1],"cell":v[2]}
+@@ -303,7 +307,7 @@
+         assert payload_aliases==48
+         # One full virtual play per actual row witness.  Ordinary play freezes at
+         # its first real terminal; pure virtual play continues to a full board.
+-        for token in range(1,103):
++        for token in declared_tokens(family):
+             f,i,cell=family._witnesses[token];ff,row=family._row(token);assert ff==f
+             x=d.decode(f,i);o=frozenset(row[0])
+             payload=api.pure_policy(x,o,row[1:])
+--- source001/workflow.template.yml
++++ source002/workflow.template.yml
+@@ -3,19 +3,19 @@
+   push:
+     branches: [research/five-cube-recovery-checkpoint]
+     paths:
+-      - '.github/workflows/earlier_parent92_source001.yml'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/__init__.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/domains.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/common.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/policy.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/source.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/source_check.cpp'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/assemble.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/verify.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/delivery.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/driver.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/authority.json'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/seeds/candidates.json'
++      - '.github/workflows/earlier_parent92_source002.yml'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/__init__.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/domains.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/common.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/policy.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/source.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/source_check.cpp'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/assemble.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/verify.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/delivery.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/driver.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/authority.json'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/seeds/candidates.json'
+   workflow_dispatch:
+ permissions:
+   contents: read
+@@ -27,10 +27,10 @@
+     runs-on: ubuntu-latest
+     timeout-minutes: 110
+     env:
+-      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001
++      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002
+       AUTHORITY_SHA256: __AUTHORITY_SHA256__
+       PYTHONDONTWRITEBYTECODE: '1'
+-      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source002/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+     steps:
+       - name: Checkout exact research commit
+         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
