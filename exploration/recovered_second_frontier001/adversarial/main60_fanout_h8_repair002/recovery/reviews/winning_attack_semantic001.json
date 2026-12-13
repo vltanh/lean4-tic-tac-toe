@@ -1,0 +1,178 @@
+{
+  "format": "MAIN60-ALL-RESIDUAL-H8-RECOVERY-SEMANTIC-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "date_utc": "2026-12-13",
+  "scope": "Read-only exact-source projection, retained payloads, grouped admissions, raw journals, completed-subset cold closure and terminal-digest review. No duplicate actual archive decode or native replay.",
+  "reviewed": {
+    "checker": {
+      "git_blob": "459ac1c4b1d5eb54ce507177dffc3064c528ebd0",
+      "bytes": 34103,
+      "sha256": "9d7084dd3672b1d386cfb6076766ce2a8e905ff2db2900b2d9cbcdbf8522ccd3"
+    },
+    "decoder": {
+      "git_blob": "a2be619df7005efa31ad3277cd4146e4cb8f3f6d",
+      "bytes": 6474,
+      "sha256": "7c495713836602eab517e2abd3d6d130d46d70b1d9567788a566c1b7101fd451"
+    },
+    "reference_map": {
+      "git_blob": "6214effcea03bc35bc2931cb5e16cd49e14153d8",
+      "bytes": 2635,
+      "sha256": "96cf93c0415e86b7666bd0c2c32815265bdd1770c10f397cba475b2c540d27c7"
+    },
+    "exact_delta": {
+      "git_blob": "59cf8544f1d687e9b50a2670c1bfcc5f0d97507e",
+      "bytes": 38294,
+      "sha256": "f6f207781fdd442de3fded23b98cdeb1f1c94ad076368db34a0ed14dd3213020"
+    },
+    "authority": {
+      "git_blob": "98d43b99df60d49aa6f8f56d3da84a9694aaadfd",
+      "bytes": 30499,
+      "sha256": "c21bb0af3fe5ef84c7332b0907073357daf5ae72c1d38fdd4ea7b7778e442b3c"
+    },
+    "producer_verifier": {
+      "git_blob": "736118e805ffde06905414d54dab4a52412ced86",
+      "bytes": 24466,
+      "sha256": "910611d02fc86b6ab132757ae7ee22b74845a1b70652323cd3fa9f1cc4437c40"
+    },
+    "producer_repair": {
+      "git_blob": "f024cb7c6ba39551bed59a3caed8671b3afbdaec",
+      "bytes": 19702,
+      "sha256": "cce5fdd5a86345d13980aab7f244d3e64a4042656fcd67dfc70195a11954dc95"
+    },
+    "producer_boundary": {
+      "git_blob": "e03d581ab6b8c638d01e01b88924c8e1341da858",
+      "bytes": 18880,
+      "sha256": "757ab7e600603c4a365c616421c4db78318e30253a4f8fdd3b29082283c1bf0f"
+    }
+  },
+  "mechanical_reproduction": [
+    {
+      "part": "checker",
+      "replacements": 30,
+      "occurrences": 37,
+      "exact": true,
+      "donor": {
+        "git_blob": "610567786410278b5bed03ac23378464f256e317",
+        "bytes": 25433,
+        "sha256": "16f773d92270fb48ac4293a580f96dd5480ec81eebd95d4a4a11e6881414c43a"
+      },
+      "result": {
+        "git_blob": "459ac1c4b1d5eb54ce507177dffc3064c528ebd0",
+        "bytes": 34103,
+        "sha256": "9d7084dd3672b1d386cfb6076766ce2a8e905ff2db2900b2d9cbcdbf8522ccd3"
+      }
+    },
+    {
+      "part": "decoder",
+      "replacements": 7,
+      "occurrences": 8,
+      "exact": true,
+      "donor": {
+        "git_blob": "eb711ae1229d153a42c7934d3fbe744e36aadfcf",
+        "bytes": 5556,
+        "sha256": "9a29195761d37e0e43e6d259f785c1889e1ea52e98d5eb6e740492a8989e093a"
+      },
+      "result": {
+        "git_blob": "a2be619df7005efa31ad3277cd4146e4cb8f3f6d",
+        "bytes": 6474,
+        "sha256": "7c495713836602eab517e2abd3d6d130d46d70b1d9567788a566c1b7101fd451"
+      }
+    }
+  ],
+  "references": {
+    "authority": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/authority.json",
+      "git_blob": "98d43b99df60d49aa6f8f56d3da84a9694aaadfd",
+      "bytes": 30499,
+      "sha256": "c21bb0af3fe5ef84c7332b0907073357daf5ae72c1d38fdd4ea7b7778e442b3c"
+    },
+    "source_map": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/inputs/source_map.json",
+      "git_blob": "a990bf3d1d039ff5380e50914b5b5521bba2e4cf",
+      "bytes": 109181,
+      "sha256": "91a252165b0c64289cce856b9327ac5a2e0c43295f0ec174df00c996f8c23734"
+    },
+    "hints": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/inputs/observer_missing.json",
+      "git_blob": "0862c765dc3eba9c77996430e60aeb8ed63d4a09",
+      "bytes": 61748,
+      "sha256": "4a8f3cee8a96543dd0e98f121920702bccca10b07963d6741e6bbbda9e8da8f5"
+    },
+    "batch0_positive": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/inputs/batch0_positive.jsonl",
+      "git_blob": "24ac7458bc3347ba69acd1629b06b20185776be1",
+      "bytes": 2420,
+      "sha256": "6b6178557eece30a640d286a72e36a8753b7324c418703e0bf91d2953b6073bc"
+    }
+  },
+  "independent_geometry": {
+    "prior_core_review": {
+      "git_blob": "ccce5d64ca626ed14f5b51b24481509821558d8a",
+      "bytes": 10403,
+      "sha256": "c6e54d8d683cbbf66f0035ac5e8569a5bb369f05a849655769826f197d90d844"
+    },
+    "generator": {
+      "git_blob": "08a9b68393d77937f01f7fafc06adee8a339fabf",
+      "bytes": 4930,
+      "sha256": "03d0a9be8e41956c2fbb2ef48b4f9b6fa9c66d3825d3251e124f77c3e858b4b0"
+    },
+    "result": {
+      "git_blob": "24b0e3c32a16ba31180667578d02db27fbdd9522",
+      "bytes": 1029,
+      "sha256": "ed113c2139b4644dca965296077471cd524c6fde18fe040546d1ebb3c253ed58"
+    },
+    "counts": {
+      "parents": 96,
+      "legal_H8_bindings": 10656,
+      "retained_payloads": 10526,
+      "missing_aliases": 130,
+      "missing_actual_boards": 74,
+      "fresh_hint_boards": 4,
+      "fresh_hint_aliases": 8
+    },
+    "all_selected_H8_quiet": true
+  },
+  "findings": [
+    {
+      "boundary": "Exact source projection",
+      "result": "The consumer authenticates the 20 original candidate/target pairs against the immutable source map, rederives the exact 96 selected parents and reconstructs the canonical projected seed. It checks original colex/frame/forced-reply geometry and compares every existing payload value. The old source receipt is not adopted as a validity premise."
+    },
+    {
+      "boundary": "Every missing alias",
+      "result": "All 10,656 legal H8 arrivals are enumerated. The exact 130 missing bindings form 74 actual X8/O7 keys, and their full batch/parent/arrival aliases must equal the observer map. Each new allocation is either installed identically across every alias or absent across every alias; partially installed groups cannot pass."
+    },
+    {
+      "boundary": "Fresh original provenance",
+      "result": "The four old hint records have exact canonical raw chains and actual board identities. Hint-origin admissions must match their precise row number, policy and source hash. Native origins bind a durable START on the exact actual board/reply/profile. Propagated originals must match an already admitted policy and the same actual O7 set. Every added group has exactly one journal origin."
+    },
+    {
+      "boundary": "Persistent journals and limits",
+      "result": "All three raw canonical hash chains bind the fresh lease. The consumer enforces global distinct quiet replies, root/profile/reply uniqueness, eight starts per board/profile, 128 per profile and 384 total. UNKNOWN cannot contradict a native-positive original; POSITIVE must have a matching admitted original. Unfinished starts remain explicit. The report's current hashes and cardinalities must equal the preserved journal bytes."
+    },
+    {
+      "boundary": "Independent cold scope",
+      "result": "The exact 87 prepared inputs and 95 cold inputs are independently assembled. A receipt must name precisely the newly complete subset, preserve all 10,526 original payloads, retain every legal child, admit no H9 expansion and replay 111 flat actual terminals per completed parent. Cold counters, root depths, two pure full-board DRAW fixtures, loaded inputs and terminal transcript are compared to the exact reconstructed candidate."
+    },
+    {
+      "boundary": "Terminal ordering",
+      "result": "The transcript uses ascending complete parent and legal-X8 order, with sorted literal X8/O8 and unchanged flat policy values. This matches the frozen Python verifier's encoded terminal order. Full 96-parent completion would yield 10,656 callbacks/terminals and 96 finite parent nodes; no result is inferred merely from that expected count."
+    },
+    {
+      "boundary": "Partial and failed output",
+      "result": "Incomplete preparation, missing stopped-phase evidence, incoherent snapshots or an unfinished actual sibling boundary remain raw evidence only. A valid partial candidate keeps explicit missing groups and can claim only its fresh completed subset. Even an observed successful job does not imply whole-main60 or opening completion."
+    },
+    {
+      "boundary": "Decoder delta",
+      "result": "All seven declared decoder replacements and all 30 checker replacements reproduce the final bytes exactly. The decoder preserves bounded numbered framing, strict member hashes, exact source subset and identical complete retry checks. Actual-log and mutation-suite evidence is left to the recovery owner."
+    }
+  ],
+  "limitations": {
+    "actual_export_or_source_archive_replay": false,
+    "native_execution": false,
+    "public_certificate_replay": false,
+    "actual_mutation_suite_reexecuted": false,
+    "full_main60_or_opening_completion": false
+  },
+  "conclusion": "No blocker found in the frozen semantic recovery boundary. Actual recovery results can be bound additively after the owner's authenticated decode."
+}

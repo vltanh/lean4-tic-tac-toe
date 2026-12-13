@@ -1,0 +1,30 @@
+{
+  "quiet": {
+    "status": "PASS",
+    "texts": 40,
+    "members": 16,
+    "consumer_result_exact_match": true,
+    "gzip": {
+      "git_blob": "475605ed81a4c5bd5027bac34f0ec99564dc57b0",
+      "bytes": 113056,
+      "sha256": "b3e7a174fb22dd7a9a41156868b7dbe867e2cb818ebab2dcdb1929391b725d4a"
+    }
+  },
+  "repair": {
+    "status": "PASS",
+    "texts": 75,
+    "members": 60,
+    "metadata": 13,
+    "consumer_result_exact_match": true,
+    "gzip": {
+      "git_blob": "055956adb00368e20cc870a2291e740c38b3714c",
+      "bytes": 3720544,
+      "sha256": "f85b386deebbf4fca6ea62c24f01a3a11b63373319cdafd325db4430c3c0e575"
+    }
+  },
+  "fanout_batches": [
+    12,
+    13
+  ],
+  "fanout14_archive_only": true
+}

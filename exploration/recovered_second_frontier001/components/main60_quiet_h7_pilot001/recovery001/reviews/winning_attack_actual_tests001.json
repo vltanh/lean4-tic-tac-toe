@@ -1,0 +1,52 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-RECOVERY-ACTUAL-TEST-ADDENDUM-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "date_utc": "2026-12-13",
+  "prior_review": {
+    "git_blob": "660828ef7208720109fe0d2c323c5542fe557f42",
+    "bytes": 7407,
+    "sha256": "642dd39ca4f97cd76edd67971d0141e50387e7c322599e08a1a9c8e57fe79a13"
+  },
+  "checker": {
+    "git_blob": "ab9ce9cdbbd900fddae66fdda10109f0af7c9a00",
+    "bytes": 25765,
+    "sha256": "384a679598ccc637f6cae09425a829f81db488ff9b4570fba7414d8e5c7c5481"
+  },
+  "regression": {
+    "git_blob": "2f9edcfcc8fec06253788e026d279a8f5c87d0d5",
+    "bytes": 9759,
+    "sha256": "854890858d38d2706f2b4f2d171bc3cee7e12fb98f337df5967481d302c70a85"
+  },
+  "reported_result": {
+    "git_blob": "daf9195ec7ea073d352ae88b95ff72276d1e39bb",
+    "bytes": 9371,
+    "sha256": "748533acecc1bd960b0fbe4dc850c8600671907905bab1028404e6c247e23b7f"
+  },
+  "review_scope": "Read the complete small actual-output mutation harness and its exact saved result; no duplicate source log decode, native or certificate replay.",
+  "evidence": {
+    "source": {
+      "run": 49045232115,
+      "job": 150860893863,
+      "attempt": 1,
+      "head": "c942238433d71260242794ecb906a8898216c654",
+      "workflow": ".github/workflows/main60_quiet_h7_pilot001.yml",
+      "conclusion": "success"
+    },
+    "cases": 53,
+    "rejections": 43,
+    "accepted_cases": 7,
+    "raw_only_cases": 3,
+    "reported_all_passed": true
+  },
+  "findings": [
+    "The unchanged actual fixture requires exactly 16 completed roots, 19 STARTs, 16 positives, three UNKNOWN results and the fixed terminal digest.",
+    "The suite exercises source/authority/target/lease identity, both journal chains, START deduplication, candidate derivation, exact cold pins/counts/digest, full-board continuations and source-stage limits.",
+    "Accepted mutations keep mathematical and journal-derived counts fixed while checking the four permitted one-alarm diagnostic tuples or a durable positive lacking its final DONE. The no-cold case remains candidate-only; three interrupted/incomplete cases remain raw evidence only.",
+    "A rejected mutation may be caught at an earlier pin or chain boundary than its descriptive label. The saved diagnostics are preserved; this review does not claim every negative reaches a distinct downstream check."
+  ],
+  "actual_source_result_reexecuted_here": false,
+  "regression_reexecuted_here": false,
+  "native_or_certificate_replay": false,
+  "new_coverage_or_opening_claim": false
+}

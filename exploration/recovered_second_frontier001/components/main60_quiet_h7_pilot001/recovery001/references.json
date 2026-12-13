@@ -1,0 +1,90 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-RECOVERY-REFERENCE-DRAFT-V1",
+  "bound": true,
+  "source_run_pending": false,
+  "authority": {
+    "git_blob": "e8ec59929a319a5638fde6fda4abdfbcc2b44d26",
+    "bytes": 29811,
+    "sha256": "fb9208ed58f9228df7a31c358217b75d165eca73d0bb7a4935aef5def8d1f52b"
+  },
+  "references": {
+    "receipt": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-49042136468-1/verified.json",
+      "git_blob": "67e69bab91c92e657c3870801b652a879b7472d1",
+      "bytes": 52809,
+      "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5"
+    },
+    "remaining": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-49042136468-1/check/remaining.json",
+      "git_blob": "39c457046999b18add5e524f714fb02f894bba62",
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+    },
+    "report": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-49042136468-1/check/report.json",
+      "git_blob": "89ef9e80c5b01b8e36760c4bef5661750f688a28",
+      "bytes": 57638,
+      "sha256": "9399e90c0b832a8b033e6a204b34910ea625e09480b7bcebe0e47501e2475a3e"
+    },
+    "seed": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_literal4_propagation001/runs/actions-49042136468-1/seed.json",
+      "git_blob": "5563571bf5ed207a300539e3248e531854ced09a",
+      "bytes": 52364,
+      "sha256": "7626bbc2af537c4094b8a7725feb7b80c4eab98a82103bf70b8ac8320a792dbf"
+    }
+  },
+  "selection": {
+    "git_blob": "dcfa4d7ccb481c663427fedf30d99645aa9d12f4",
+    "bytes": 5350,
+    "sha256": "37eedfe76358d48821a6181d34624f9ca35591a7fbfa608566e034bb07fa7b84"
+  },
+  "decoder": {
+    "git_blob": "a9bf6c4656fea948c4a46fef38a829f13bbafbeb",
+    "bytes": 6842,
+    "sha256": "053be2504b603d2585caf0db4c60ee0cda31ecbb613b315d0f02e9cbca01241d"
+  },
+  "checker": {
+    "git_blob": "ab9ce9cdbbd900fddae66fdda10109f0af7c9a00",
+    "bytes": 25765,
+    "sha256": "384a679598ccc637f6cae09425a829f81db488ff9b4570fba7414d8e5c7c5481"
+  },
+  "codec": {
+    "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+    "bytes": 5736,
+    "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+  },
+  "helpers": {
+    "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a"
+  },
+  "common": {
+    "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+    "bytes": 3598,
+    "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+  },
+  "git_primitives": {
+    "git_blob": "22e94471105ca56b80a348738fbc37aae977bfaa"
+  },
+  "scope": "Run-bound recovery code for the exact launched120 job. Framing regressions passed; actual output/semantic mutation tests remain pending. No pilot result is inferred.",
+  "parser_regression": {
+    "code": {
+      "git_blob": "edd11f3cbf68de5adb1baf5ca8ffe299a4138360",
+      "bytes": 6718,
+      "sha256": "10542a20e715378c6aeba78e0cc038477e5a3f43e50afe9a02ce79b8a6ae470e"
+    },
+    "result": {
+      "git_blob": "407569bba8318a4ce44a9b143b78467ffef3e9ac",
+      "bytes": 5337,
+      "sha256": "52ca23a7fb2f67f77b4ee41f42865c452eb8904e3f34fa7cad8b149222edf784"
+    }
+  },
+  "diagnostic_counter_boundary": "For a reported budget stop only, model one pending alarm after protected positive install and before caller-side counters; journal/candidate/cold counts remain exact.",
+  "source_result_pending": true,
+  "source": {
+    "repository": "vltanh/lean4-tic-tac-toe",
+    "run": 49045232115,
+    "job": 150860893863,
+    "attempt": 1,
+    "head": "c942238433d71260242794ecb906a8898216c654",
+    "workflow": ".github/workflows/main60_quiet_h7_pilot001.yml"
+  }
+}

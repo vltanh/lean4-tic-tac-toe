@@ -1,0 +1,94 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-ROOT-RECOVERY-REVIEW-V1",
+  "reviewer": "root",
+  "status": "PASS",
+  "source": {
+    "run": 49045232115,
+    "job": 150860893863,
+    "attempt": 1,
+    "head": "c942238433d71260242794ecb906a8898216c654",
+    "workflow": ".github/workflows/main60_quiet_h7_pilot001.yml",
+    "conclusion": "success"
+  },
+  "pins": {
+    "decoder": {
+      "git_blob": "a9bf6c4656fea948c4a46fef38a829f13bbafbeb",
+      "bytes": 6842,
+      "sha256": "053be2504b603d2585caf0db4c60ee0cda31ecbb613b315d0f02e9cbca01241d"
+    },
+    "checker": {
+      "git_blob": "ab9ce9cdbbd900fddae66fdda10109f0af7c9a00",
+      "bytes": 25765,
+      "sha256": "384a679598ccc637f6cae09425a829f81db488ff9b4570fba7414d8e5c7c5481"
+    },
+    "reference_map": {
+      "git_blob": "85f3ef81339ad25e6407c3bd3cb24538cd9a8cb3",
+      "bytes": 3809,
+      "sha256": "dc02d0ba2f874ab85a5d9c73a567fe84a5130dd86e48c138c7fd66cc834cc14b"
+    },
+    "parser_regression": {
+      "git_blob": "edd11f3cbf68de5adb1baf5ca8ffe299a4138360",
+      "bytes": 6718,
+      "sha256": "10542a20e715378c6aeba78e0cc038477e5a3f43e50afe9a02ce79b8a6ae470e"
+    },
+    "semantic_peer": {
+      "git_blob": "660828ef7208720109fe0d2c323c5542fe557f42",
+      "bytes": 7407,
+      "sha256": "642dd39ca4f97cd76edd67971d0141e50387e7c322599e08a1a9c8e57fe79a13"
+    }
+  },
+  "read_only_review": [
+    "Read the complete frozen decoder and checker. The bounded protocol validates every numbered chunk, exact compressed/raw pins, gzip footer length, fixed member paths and hashes, retry identity and explicit partial/torn scope.",
+    "Read the38 framing cases and independently executed the unchanged suite; the exact complete result equals the saved result. Covered truncation, retries, duplicate/out-of-order chunks, size limits, unsafe/unknown members, invalid UTF8 evidence, JSON ambiguity and completion-scope promotion.",
+    "The checker binds the exact run/job/head/attempt, authority and accepted119 source references. It independently reconstructs16 targets/reply order, all68/70/73/30 closures, durable START/positive chains, phase-prefix counts, journal-derived candidate and exact cold digest.",
+    "Read and authenticated the semantic peer review. Its narrow interrupted diagnostic-counter model does not relax positive/candidate/cold counts or actual-board bindings."
+  ],
+  "fresh_execution": {
+    "original_api_run_and_job_fetched": true,
+    "all_actual_job_steps_success": true,
+    "original_api_log_fetched": true,
+    "full_frozen_decoder_and_checker_executed": true,
+    "authenticated_original_members": 16,
+    "parser_cases_passed": 38,
+    "completed_roots": 16,
+    "unknown_roots": 0,
+    "starts": 19,
+    "results": 19,
+    "pending": 0,
+    "positive_records": 16,
+    "unknown_results": 3,
+    "per_profile": {
+      "0": 19
+    },
+    "terminal_sha256": "ff1b9c1132c69f1b3539006b766fa5564cc3d5542ca5edf375fa2f3ec67c4ecf",
+    "completed_indices": [
+      99,
+      59450,
+      185232,
+      522863,
+      661505,
+      815534,
+      1131997,
+      1640663,
+      2349886,
+      2647001,
+      2900820,
+      5892533,
+      6942821,
+      6993475,
+      7057695,
+      7158645
+    ],
+    "actual_cold_terminals": 16,
+    "pure_full_board_DRAW_fixtures": 16
+  },
+  "limitations": {
+    "root_Python_or_native_execution": false,
+    "root_public_certificate_replay": false,
+    "large_historical_journal_replay": false,
+    "whole_main60_complete": false,
+    "whole_game_complete": false,
+    "direct_pool_gain_claimed": false
+  },
+  "conclusion": "Accept exactly the16 named quiet H7 roots backed by the fresh independent cold receipt. Direct pool measurement is unchanged; no symmetry image or broader coverage is inferred."
+}
