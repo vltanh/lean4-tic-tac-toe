@@ -1,0 +1,69 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT137-V1",
+  "basis": {
+    "head": "554697c1824f2e31c5e218681a61ec93f81cb7d0",
+    "tree": "1518eb57010f4fdc82fb1229630628e2a0975523"
+  },
+  "evidence_stage": {
+    "head": "9eeb05f7ca320d70780dcb99df50ff43b8de6cd7",
+    "tree": "48716dd99489e59889c004bc43a36665087fc053",
+    "new_files": 43
+  },
+  "publication": {
+    "new_files": 46,
+    "old_edits": 0,
+    "commits": 2,
+    "public_pr_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b"
+  },
+  "discovery005": {
+    "source": {
+      "run_id": 49077195345,
+      "job_id": 150963805982,
+      "head_sha": "554697c1824f2e31c5e218681a61ec93f81cb7d0",
+      "run_attempt": 1,
+      "workflow_path": ".github/workflows/companion_discovery005.yml"
+    },
+    "delivery": {
+      "git_blob": "42272b98c8ac0e772aca93d9590d2b288d8f43d3",
+      "bytes": 12423,
+      "sha256": "7650fca1b1a542a8104f365b4f6f14250b0b61040fc7ae6535be7d6682df0626"
+    },
+    "root_review": {
+      "git_blob": "1ee0d7b16e5d45184a596fbc9b7ebab01c968452",
+      "bytes": 1931,
+      "sha256": "e3f0419279b9a58b9129e30a85d9a8ae83300e98322901c81978d01787634d4f"
+    },
+    "classification": "partial_candidate_pools",
+    "covered": 134704,
+    "unknown": 99376,
+    "unknown_without90": 98905,
+    "original_members": 20,
+    "member_bytes": 654502,
+    "gzip_bytes": 127819,
+    "gzip_readback": true,
+    "complete_source": false
+  },
+  "retiming44": {
+    "delivery": "754080fefc579416bc4a1318d809aab8c0e2e8cc",
+    "root_review": {
+      "git_blob": "0563b3d53dfdadba7c9da2b8eb7410231974db56",
+      "bytes": 1386,
+      "sha256": "517d63f24a52ccdc0d814e56c2f90379be2efb17060c014f294c07ba7df80a52"
+    },
+    "roots": 44,
+    "interfaces": 4972,
+    "main60_handoffs": 4928,
+    "broad30_handoffs": 44,
+    "pending_existing_broad_forced_cases": 42,
+    "additional_search": false,
+    "complete_source": false
+  },
+  "main60_H7_accepted": true,
+  "main60_H6_accepted": true,
+  "force30_H7_accepted": true,
+  "force30_H6_accepted": true,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "pr_state": "open"
+}
