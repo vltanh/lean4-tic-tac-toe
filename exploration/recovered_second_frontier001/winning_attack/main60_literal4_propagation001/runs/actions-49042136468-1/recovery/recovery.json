@@ -1,0 +1,222 @@
+{
+  "format": "MAIN60-LITERAL4-SUCCESSFUL-LOSSLESS-RECOVERY-V1",
+  "source": {
+    "run": 49042136468,
+    "job": 150850823983,
+    "attempt": 1,
+    "head": "621380271e4b2177dceab1d61e220ba083f1cfb1",
+    "workflow": ".github/workflows/main60_literal4_propagation001.yml",
+    "conclusion": "success"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "original_log": {
+    "git_blob": "a5505a97ae797736a84734e57671c7987d3d7c68",
+    "bytes": 416072,
+    "sha256": "b34a877b746daa448636e48c55098b51ff272f87438fe22cb3873ef0dde4f159"
+  },
+  "original_log_exact_readback": true,
+  "original_gzip": {
+    "bytes": 274776,
+    "sha256": "5ee330f67e28717f455b8fdb6a56ab3c6c252f76bedc71b1e8516baf2d06153b",
+    "git_blob": "7893851911bde0c3cac098b76bc1f9ac891b4f2d"
+  },
+  "raw_export": {
+    "bytes": 964564,
+    "sha256": "a8a5acf1f79bea940b3fab9205bc498ad75fe8acf7a167fd383ab9f19eb84068"
+  },
+  "header": {
+    "candidate_only": true,
+    "chunks": 90,
+    "complete_source": false,
+    "format": "MAIN60-LITERAL4-LOG-V1",
+    "gzip": {
+      "bytes": 274776,
+      "sha256": "5ee330f67e28717f455b8fdb6a56ab3c6c252f76bedc71b1e8516baf2d06153b"
+    },
+    "json": {
+      "bytes": 964564,
+      "sha256": "a8a5acf1f79bea940b3fab9205bc498ad75fe8acf7a167fd383ab9f19eb84068"
+    },
+    "members": 21
+  },
+  "envelope_attempts": [
+    {
+      "complete": true,
+      "begin_line": 380,
+      "end_line": 471,
+      "chunks_received": 90
+    }
+  ],
+  "source_api": {
+    "run": {
+      "git_blob": "12f3811d4fbdb96b7c71aa4468acb0c4af09ff58",
+      "bytes": 12729,
+      "sha256": "1f1e9ecb9cd6aea8a9089582aa1823e4124913ce3a55ba01f8dd0a8afb1242a2"
+    },
+    "jobs": {
+      "git_blob": "885571656023a069923b74f0e162f6be3bfa5071",
+      "bytes": 2955,
+      "sha256": "74499840fed165fde84ab8a3f4b0f94f1f0ed85ea5cdecfb60b39b15e859ae72"
+    }
+  },
+  "original_member_pins": {
+    "check/manifest.json": {
+      "bytes": 608,
+      "sha256": "1f432a3e10b3425f1b9e6fa7c007e92273dc34fe901c6c39751df54ae6f94a6a",
+      "git_blob": "d7ddc17de9b11fb6e37aac4e49c626980b257c57"
+    },
+    "check/remaining.json": {
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b",
+      "git_blob": "39c457046999b18add5e524f714fb02f894bba62"
+    },
+    "check/report.json": {
+      "bytes": 57638,
+      "sha256": "9399e90c0b832a8b033e6a204b34910ea625e09480b7bcebe0e47501e2475a3e",
+      "git_blob": "89ef9e80c5b01b8e36760c4bef5661750f688a28"
+    },
+    "check/status.json": {
+      "bytes": 371,
+      "sha256": "dc825e49b26eada15fa9a7fb098fe4a8958e2fc398fbe3a6eeab0397ab7fe1ec",
+      "git_blob": "7eb83d7dc20700b88294a581a8474dd35831ec4f"
+    },
+    "logs/measure.log.tail": {
+      "bytes": 157,
+      "sha256": "2cd2e0cf71495b68c7d7665cc3de0e10a3a28a396e718d7d661249cfd4fbbb73",
+      "git_blob": "68a71dbc99ed58cc817a5b8722ad92ce969d952d"
+    },
+    "logs/prepare.log.tail": {
+      "bytes": 427,
+      "sha256": "c965853e9bfd5ea20f0d0c4c86198f19ed1391261dd0343c08b1670a2cd86237",
+      "git_blob": "8376cfe76f1f32321b96db0195460ea408a07653"
+    },
+    "logs/verify.log.tail": {
+      "bytes": 156,
+      "sha256": "bb162844eeb0b40ffaae17ffb16ca329b14379531c68a2b33073642f37dfd091",
+      "git_blob": "58c5daa65620d6b1266ea3d7bf6296b122d2532b"
+    },
+    "measure/manifest.json": {
+      "bytes": 608,
+      "sha256": "1d495ce3884974b09230509811914d74640f5ba30f5945f298f3fb78ceb6560a",
+      "git_blob": "6e020f3001d36d4fe50c4bf90d81c1bdb06ad01d"
+    },
+    "measure/remaining.json": {
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b",
+      "git_blob": "39c457046999b18add5e524f714fb02f894bba62"
+    },
+    "measure/report.json": {
+      "bytes": 57515,
+      "sha256": "70cf8d692be3e428c8e407b7fee729356f4723139cbb21c6da6c964a9ca31670",
+      "git_blob": "cd4ec5a83553adc1849f91f1f92d15fe9bd621a1"
+    },
+    "measure/status.json": {
+      "bytes": 372,
+      "sha256": "6d57477f1acf06bcc1f03c520dd4b4c3cda63b2d18c948bc4002e649bc4bff97",
+      "git_blob": "16ba353b2c702654cc23d5742e3654fb6db63391"
+    },
+    "preparation.json": {
+      "bytes": 128217,
+      "sha256": "fa5cfa8d8ff9963e90933d266a0cb127e719c1548bad748837e4171b289ebb41",
+      "git_blob": "f0a380bfe54984bc6fe756ee56671f0763889fb5"
+    },
+    "prior/catalog_authentication.json": {
+      "bytes": 2920,
+      "sha256": "554d68cb0846df7b99c93a5e996e0bf68ab43cad1919cccca60fc25969ef5e8f",
+      "git_blob": "41c7128e693c4273d22d9aef7c3fd38a030479d6"
+    },
+    "prior/historical100/bootstrap.json": {
+      "bytes": 49894,
+      "sha256": "98cc6ec5a442f20e99904fc316b63faebd512ff7e0a120d2fd610d0d6be2cf01",
+      "git_blob": "247d4943f43d7b3046f0eb95cb2037db6cc5f0ea"
+    },
+    "prior/preparation.json": {
+      "bytes": 70808,
+      "sha256": "3ae19e87a6f4f710d4134293494f9e32324a726441ff5965e04b10b9da88af36",
+      "git_blob": "e842e79cabc94bff751f3747ff58a0b3f4e741f7"
+    },
+    "prior/seed.json": {
+      "bytes": 49564,
+      "sha256": "120ada6aabf1c69a81fd3b6c844bb2db94e3886f3f8e9fc6ab4b873b9e9439f0",
+      "git_blob": "377d61d8c6011db53170a0b17482c7bbe87d8f82"
+    },
+    "run_result.json": {
+      "bytes": 270,
+      "sha256": "0afc693be0cc40e93c2472da6de1b4b12ab18ea666991506d03383f32a4d1c86",
+      "git_blob": "9523b48b8ef551ed57750bfc046b989f0153a35e"
+    },
+    "seed.json": {
+      "bytes": 52364,
+      "sha256": "7626bbc2af537c4094b8a7725feb7b80c4eab98a82103bf70b8ac8320a792dbf",
+      "git_blob": "5563571bf5ed207a300539e3248e531854ced09a"
+    },
+    "verified.json": {
+      "bytes": 52809,
+      "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5",
+      "git_blob": "67e69bab91c92e657c3870801b652a879b7472d1"
+    },
+    "work/inputs.json": {
+      "bytes": 53934,
+      "sha256": "d1797f78e9eb7b1fd719c5d69855ada71de6de3df4beebca95c1b0af292e48b2",
+      "git_blob": "b438016895cfafbd29a58fbabd0b52c881bcaf46"
+    },
+    "work/originals.jsonl": {
+      "bytes": 4035,
+      "sha256": "71babdc58653621a1af3e8dda43c7419361596cfd5f179c255f6751bdac13ddc",
+      "git_blob": "7f718e5a17a9b912e821c3a2827a50dce6981cfb"
+    }
+  },
+  "consumer": {
+    "git_blob": "38537c9311c9fe0ee79203fa0cdd3490d430e205",
+    "bytes": 22937,
+    "sha256": "d24e67b6cd4d9f321de520f2a54c301a2db0f3f1356e223caa55cd645a727059"
+  },
+  "consumer_inputs": {
+    "git_blob": "73cb9ecac23c9a3a4192ee62b4c9325a119d34f9",
+    "bytes": 5472,
+    "sha256": "6890fef6ef38ea9f6dffbee80813f75abda3fa43537a6d88c956d270db89b1ac"
+  },
+  "consumer_result": {
+    "git_blob": "b3fe48a17420b7254f904212c6629150b88197c7",
+    "bytes": 6459,
+    "sha256": "b8df12c9e73563782676df1c37886a30a3a54e84797b03e413c9ee7749f77c1b"
+  },
+  "parser_review": {
+    "git_blob": "941ce941c429c4ee657ee7299d9024e1efd708d4",
+    "bytes": 2982,
+    "sha256": "a78312f6642e731b780d102b6650a9806244d56f42fa87c059b045c7e63228a3"
+  },
+  "semantic_regression": {
+    "git_blob": "86fb2c69b0d6e0eea2f935764e757eeb1df8cbf8",
+    "bytes": 4854,
+    "sha256": "9abfbd98aa64d8994c6a20badd94ba11a40059bc0619f5dd719f8d1fae708cf1"
+  },
+  "semantic_peer_review": "Pending additive review; root acceptance is separate.",
+  "measurement": {
+    "originals": 45693,
+    "retained": 45498,
+    "covered": 7153175,
+    "gain": 7,
+    "remaining_required": 7059,
+    "remaining_by_flag": {
+      "0": 3934,
+      "1": 11,
+      "2": 3121,
+      "3": 4
+    },
+    "removed_indices": [
+      2369,
+      2373,
+      1088383,
+      1088405,
+      1088406,
+      5597579,
+      6199047
+    ]
+  },
+  "scope": "Fresh producer rechecks four actual and four native witnesses in each of two separate processes and enforces full binary equality. Recovery authenticates all exported bytes, proof-pin closures, journal and remaining geometry; full binary artifacts were not downloaded or independently replayed here.",
+  "native_or_certificate_replay_by_recoverer": false,
+  "whole_source_or_opening_claim": false,
+  "storage_evidence": "Original log was read back exactly, including its initial BOM. Every gzip/member Git identity was computed locally and matched the create_blob response; all byte/SHA256 checks match the original envelope."
+}

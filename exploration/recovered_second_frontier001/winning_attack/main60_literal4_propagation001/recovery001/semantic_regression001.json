@@ -1,0 +1,187 @@
+{
+  "format": "MAIN60-LITERAL4-SEMANTIC-REGRESSION-V1",
+  "status": "PASS",
+  "source_run": 49042136468,
+  "positive_cases": 1,
+  "negative_cases": 35,
+  "cases": [
+    {
+      "name": "observed_head",
+      "outcome": "REJECTED",
+      "detail": "Error: Observed run"
+    },
+    {
+      "name": "observed_repository",
+      "outcome": "REJECTED",
+      "detail": "Error: Observed workflow"
+    },
+    {
+      "name": "observed_job_failure_stays_partial",
+      "outcome": "NON_ACCEPTING",
+      "detail": "PARTIAL_EVIDENCE_ONLY"
+    },
+    {
+      "name": "mandatory_step_failure",
+      "outcome": "REJECTED",
+      "detail": "Error: Mandatory step Prepare measure and independently reconstruct the four originals"
+    },
+    {
+      "name": "source_head",
+      "outcome": "REJECTED",
+      "detail": "Error: Export identity"
+    },
+    {
+      "name": "static_pin_removed",
+      "outcome": "REJECTED",
+      "detail": "Error: Export static closure"
+    },
+    {
+      "name": "whole_source_scope",
+      "outcome": "REJECTED",
+      "detail": "Error: Candidate-only scope"
+    },
+    {
+      "name": "native_query_claim",
+      "outcome": "REJECTED",
+      "detail": "Error: Export boundary"
+    },
+    {
+      "name": "prior_runtime_copy_pin",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact fresh prior preparation"
+    },
+    {
+      "name": "history_pin_removed",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact fresh prior preparation"
+    },
+    {
+      "name": "prepared_closure_removed",
+      "outcome": "REJECTED",
+      "detail": "Error: Fresh preparation"
+    },
+    {
+      "name": "seed_order_flag",
+      "outcome": "REJECTED",
+      "detail": "Error: New original seed"
+    },
+    {
+      "name": "seed_piece_count",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact two-piece concatenation"
+    },
+    {
+      "name": "seed_byte_count",
+      "outcome": "REJECTED",
+      "detail": "Error: Seed byte count"
+    },
+    {
+      "name": "lease_actual_case",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact new lease"
+    },
+    {
+      "name": "actual_literal_payload",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact literal allocation"
+    },
+    {
+      "name": "actual_public_check",
+      "outcome": "REJECTED",
+      "detail": "Error: Actual literal witness"
+    },
+    {
+      "name": "native_witness_board",
+      "outcome": "REJECTED",
+      "detail": "Error: Native actual board"
+    },
+    {
+      "name": "native_public_check",
+      "outcome": "REJECTED",
+      "detail": "Error: Fresh native witness"
+    },
+    {
+      "name": "zero_gain_current_zero",
+      "outcome": "REJECTED",
+      "detail": "Error: Current zero positive gain"
+    },
+    {
+      "name": "old_target_token",
+      "outcome": "REJECTED",
+      "detail": "Error: Initially zero literal cannot have an old token"
+    },
+    {
+      "name": "literal_origin",
+      "outcome": "REJECTED",
+      "detail": "Error: Original provenance"
+    },
+    {
+      "name": "remaining_restores_literal",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact remaining subset and literal removal"
+    },
+    {
+      "name": "remaining_flag_census",
+      "outcome": "REJECTED",
+      "detail": "Error: Remaining geometry"
+    },
+    {
+      "name": "fresh_binary_hash",
+      "outcome": "REJECTED",
+      "detail": "Error: Both full binary hashes"
+    },
+    {
+      "name": "actual_check_count",
+      "outcome": "REJECTED",
+      "detail": "Error: Actual checks"
+    },
+    {
+      "name": "runtime_restoration",
+      "outcome": "REJECTED",
+      "detail": "Error: Completed report check"
+    },
+    {
+      "name": "fresh_process",
+      "outcome": "REJECTED",
+      "detail": "Error: Fresh-process scope"
+    },
+    {
+      "name": "fresh_status",
+      "outcome": "REJECTED",
+      "detail": "Error: Phase status"
+    },
+    {
+      "name": "receipt_pin_removed",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact completed receipt"
+    },
+    {
+      "name": "receipt_gain",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact completed receipt"
+    },
+    {
+      "name": "orchestrator_phase",
+      "outcome": "REJECTED",
+      "detail": "Error: Three fresh phases"
+    },
+    {
+      "name": "export_gain",
+      "outcome": "REJECTED",
+      "detail": "Error: Export completion summary"
+    },
+    {
+      "name": "missing_final_manifest",
+      "outcome": "REJECTED",
+      "detail": "Error: Missing exported file check/manifest.json"
+    },
+    {
+      "name": "source_candidate_hash",
+      "outcome": "REJECTED",
+      "detail": "Error: Exact byte/hash mismatch"
+    }
+  ],
+  "stage": "After authenticated framing: rehashed member mutations exercise the semantic consumer separately from parser checks.",
+  "native_or_certificate_replay": false,
+  "new_coverage_claim": false
+}

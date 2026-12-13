@@ -1,0 +1,62 @@
+{
+  "format": "MAIN60-LITERAL4-COMPONENTS-PARSER-REVIEW-V1",
+  "status": "PASS",
+  "reviewed": {
+    "decode": {
+      "git_blob": "2c5ec99a99e93b2a07584da531934866cea46f55",
+      "bytes": 4406,
+      "sha256": "e021ed055d21bc0b73fcd026dbac87baa6fad8e98b7aa06a20c7f2ae10d803af"
+    },
+    "common": {
+      "git_blob": "8d01aa25a03bfcd62d78ae15ca443c1a01f3cb0f",
+      "bytes": 3597,
+      "sha256": "03c05af15efa3ef78c7719425ed2f25bed134c420a3d77acf743fa6dbc766f34"
+    },
+    "delta": {
+      "git_blob": "43979616b1f9d234ae41ab716c1efb61d5641879",
+      "bytes": 4204,
+      "sha256": "16211cbb059c31b61c0cf11f1e3dc174725716352c33cf66215e491ba83873a7"
+    }
+  },
+  "donor_decoder": {
+    "git_blob": "4876be4a1717ab5b35ac1736cee19209682fe4b5"
+  },
+  "donor_common": {
+    "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e"
+  },
+  "codec": {
+    "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25"
+  },
+  "helpers": {
+    "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a"
+  },
+  "exact_reproduction": {
+    "decoder_replacements": 15,
+    "common_replacements": 4
+  },
+  "synthetic_regressions": {
+    "code": {
+      "name": "peer_review_literal4/parser_regression.js",
+      "git_blob": "84300d8748942769aeeb3b1309e23a550f8dcd71",
+      "bytes": 5036,
+      "sha256": "aa241e1f53cde977931ed166f9d0dadf39f3eac3362a0fa45ca79ec221a3e28f"
+    },
+    "result": {
+      "name": "peer_review_literal4/parser_regression.json",
+      "git_blob": "84befdbbc962510ed88073f67fcdadcb6b75221d",
+      "bytes": 4049,
+      "sha256": "ed215af21e2b396f76c0f8690ac7fcb36e6b0d210834e483ee91e1f846ddc6e2"
+    },
+    "cases": 30,
+    "all_passed": true
+  },
+  "findings": [
+    "All declared edits reproduce the exact two new function files. Gzip,UTF8,raw-line and strict-JSON primitives remain unchanged; bounds narrow to4MiB gzip,16MiB JSON and4MiB per member.",
+    "The exact small member whitelist matches the reviewed producer driver export. Only flat logs/*.log.tail diagnostics are additionally permitted; absolute,traversal,control and unexpected nested paths reject.",
+    "Chunk order,size and END hashes bind a complete envelope. Identical complete retries are accepted; diagnostic-delimited and direct torn retries preserve incomplete-attempt evidence. Conflicting complete envelopes reject.",
+    "Every original member is authenticated by its exact byte length and SHA. The parser does not treat a partial export or fresh_propagation=null as completed propagation; the separate semantic checker must establish any accepted result.",
+    "Thirty pure-V8 synthetic cases passed: complete/retry/torn/BOM protocols,member/path/size/scope corruptions,and duplicate or invalid JSON. No actual job was newly decoded or source code executed in this review."
+  ],
+  "scope": "Lossless framing,codec/JSON boundary and producer member schema only. Final source/run/receipt/current-input acceptance belongs to the separate semantic consumer.",
+  "execution_or_ref_mutation": false
+}

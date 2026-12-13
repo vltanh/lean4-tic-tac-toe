@@ -1,0 +1,235 @@
+{
+  "format": "MAIN60-LITERAL4-STRUCTURAL-RECOVERY-V1",
+  "status": "PASS",
+  "source": {
+    "run": 49042136468,
+    "job": 150850823983,
+    "attempt": 1,
+    "head": "621380271e4b2177dceab1d61e220ba083f1cfb1",
+    "workflow": ".github/workflows/main60_literal4_propagation001.yml",
+    "conclusion": "success"
+  },
+  "candidate_only": true,
+  "complete_source": false,
+  "accepted_scope": "Authenticated fresh candidate-coverage measurement, not complete main60 or an opening.",
+  "input_originals": 45693,
+  "new_actual_originals": 4,
+  "baseline_covered": 7153168,
+  "covered": 7153175,
+  "gain": 7,
+  "retained_originals": 45498,
+  "remaining_required": 7059,
+  "remaining_by_flag": {
+    "0": 3934,
+    "1": 11,
+    "2": 3121,
+    "3": 4
+  },
+  "removed_indices": [
+    2369,
+    2373,
+    1088383,
+    1088405,
+    1088406,
+    5597579,
+    6199047
+  ],
+  "original_rows": [
+    {
+      "index": 2369,
+      "reply": 24,
+      "row": [
+        [
+          4,
+          24,
+          31,
+          33,
+          60,
+          62,
+          91
+        ],
+        0,
+        [
+          11648896,
+          22725765,
+          28115320,
+          21001977,
+          21356412
+        ]
+      ],
+      "candidate_gain": 3,
+      "native_witness": 2369
+    },
+    {
+      "index": 2373,
+      "reply": 24,
+      "row": [
+        [
+          4,
+          24,
+          31,
+          33,
+          60,
+          62,
+          91
+        ],
+        1,
+        [
+          25509348,
+          5953044,
+          19219290,
+          7239395,
+          25411040
+        ]
+      ],
+      "candidate_gain": 1,
+      "native_witness": 2373
+    },
+    {
+      "index": 1088383,
+      "reply": 104,
+      "row": [
+        [
+          4,
+          31,
+          33,
+          60,
+          62,
+          91,
+          104
+        ],
+        1,
+        [
+          14794144,
+          22602773,
+          25510746,
+          25319353,
+          23961460
+        ]
+      ],
+      "candidate_gain": 1,
+      "native_witness": 1088383
+    },
+    {
+      "index": 1088405,
+      "reply": 104,
+      "row": [
+        [
+          4,
+          31,
+          33,
+          60,
+          62,
+          91,
+          104
+        ],
+        1,
+        [
+          7467488,
+          20501525,
+          27853660,
+          25180087,
+          13099000
+        ]
+      ],
+      "candidate_gain": 2,
+      "native_witness": 1088405
+    }
+  ],
+  "checks_per_process": {
+    "actual_literal_checks": 4,
+    "fresh_native_public_checks": 4,
+    "native_commits": 4
+  },
+  "proof_inputs_count": 258,
+  "static_inputs_count": 197,
+  "restored_accepted_inputs_count": 50,
+  "source_literal_proof_inputs_count": 25,
+  "reference_pins": {
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/authority.json": {
+      "bytes": 76214,
+      "sha256": "fe5fad94d965f7b64f72f4726eb9fc629c7ba14ca2edba54f7bad8806c80bb71"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/runs/actions-49030925396-1/check001/report.json": {
+      "bytes": 50510,
+      "sha256": "8dc275d55781d3bc5d2161939f995d59640dc5c2cdac1447e506c59023f8a087"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/runs/actions-49030925396-1/preparation.json": {
+      "bytes": 70668,
+      "sha256": "b8d6fe67e52bd6eeaa7ace5f0a5ea5602e526e6e2abafebb7a4b5ca7376ee497"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/runs/actions-49030925396-1/seed.json": {
+      "bytes": 49404,
+      "sha256": "cc9011908721b3f8d9586d691363805064f505eb818a34d9ee566e65783b0e3d"
+    },
+    "exploration/recovered_second_frontier001/components/main33_to_main60_001/runs/actions-49030925396-1/check001/remaining.json": {
+      "bytes": 54324,
+      "sha256": "52d4cf13a3c697ea288624ce227b7ccd7cda6f079490537d1894d11eb2c698fd"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_four_quiet001/runs/actions-49037176327-1/candidate.json": {
+      "bytes": 569,
+      "sha256": "2beec0d7b2b1f5714890966f7ea634f900dc190041a24e7d2ff1c5a1fbc98651"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_four_quiet001/runs/actions-49037176327-1/verified.json": {
+      "bytes": 6008,
+      "sha256": "63ea308a8947493afd073ef0d112603ade2d7c71fffb450e2c6b0d45f368a559"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment002/runs/actions-49024954626-1/check001/report.json": {
+      "bytes": 40179,
+      "sha256": "3db1b0a2350d77b762a3f6527c2b7ed60fbe5609d68fd78034655bff160045f3"
+    }
+  },
+  "literal_receipt": {
+    "bytes": 6008,
+    "sha256": "63ea308a8947493afd073ef0d112603ade2d7c71fffb450e2c6b0d45f368a559"
+  },
+  "receipt": {
+    "bytes": 52809,
+    "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5"
+  },
+  "original_journal": {
+    "bytes": 4035,
+    "sha256": "71babdc58653621a1af3e8dda43c7419361596cfd5f179c255f6751bdac13ddc"
+  },
+  "journal_tip": "39889d2b238a5f0e6436af89195ffbf8cc7e062f1df593644d7a00af31681b57",
+  "remaining": {
+    "bytes": 54333,
+    "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+  },
+  "full_binary_manifest": {
+    "classification.bin": {
+      "bytes": 7160245,
+      "sha256": "1fb670d62cdf6d7c043e8c466bd3c16fa062f0db29fb47b3652871670d33fb58"
+    },
+    "remaining.json": {
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+    },
+    "retained.json": {
+      "bytes": 3266806,
+      "sha256": "23edda3bc23518698c4843f037a580c840f067bc416b4e693fffd728875d4d54"
+    },
+    "selector.bin": {
+      "bytes": 28640980,
+      "sha256": "a15941019a13df8306770845a6c2b0cd149f6fd764c360a8488449475c1f2e89"
+    }
+  },
+  "full_binary_bytes_rehashed_by_recovery": false,
+  "full_binary_equality_required_by_authenticated_fresh_producer": true,
+  "all_exported_member_bytes_authenticated": true,
+  "independent_remaining_geometry": true,
+  "original_log": {
+    "bytes": 416072,
+    "sha256": "b34a877b746daa448636e48c55098b51ff272f87438fe22cb3873ef0dde4f159"
+  },
+  "original_gzip": {
+    "bytes": 274776,
+    "sha256": "5ee330f67e28717f455b8fdb6a56ab3c6c252f76bedc71b1e8516baf2d06153b"
+  },
+  "raw_export": {
+    "bytes": 964564,
+    "sha256": "a8a5acf1f79bea940b3fab9205bc498ad75fe8acf7a167fd383ab9f19eb84068"
+  },
+  "native_or_certificate_replay_performed": false,
+  "source_or_opening_completion_claim": false
+}
