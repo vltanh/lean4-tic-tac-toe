@@ -1,0 +1,71 @@
+{
+  "format": "FORCE30-FREE-O7-FINAL-BINDING-AUDIT-V1",
+  "result": "PASS_READY_FOR_FRESH_GATE",
+  "basis": "24a0c0265b58faa7d43b71a909c8327db5ce2daf",
+  "basis_tree": "954a36d689f1230bc37950743211fd93d4877938",
+  "authority": {
+    "git_blob": "b109f365c668b353527cd2640bb9b8fb6bd4d70f",
+    "bytes": 29638,
+    "sha256": "e13f060bf77240ba6830fb8614c0b502530821f98127199a8355ee356538358b"
+  },
+  "workflow": {
+    "git_blob": "ebd3af2837bb155537b900dc64e7b7d32ab2ea65",
+    "bytes": 7777,
+    "sha256": "f3a9b6c96fa8031a2a4125b35e450f0968b945349f4cb945e4227fc7ce2680bf"
+  },
+  "workflow_template": {
+    "git_blob": "8dfede85e3ea1557aaa6bdce734f4f43f70c7194",
+    "bytes": 7698,
+    "sha256": "6dff2e56255e164c49a3845829b5a2d1c5f6559f0033ed4e3ef882b223ef40be"
+  },
+  "workflow_only_two_literal_substitutions": true,
+  "all11_executable_files_unchanged": true,
+  "prior_package_map": {
+    "git_blob": "e453650745372e2b420bf6a7f0899f2b47b6bf58",
+    "bytes": 5105,
+    "sha256": "b6c682f87cb8a2de7a9564992ff38c7b87913d35b55fcb37bd6303f15c272cf5"
+  },
+  "static_inputs": 33,
+  "existing_basis_inputs": 20,
+  "new_code_and_candidates": 13,
+  "initial_inputs": 34,
+  "prepared_inputs": 39,
+  "receipt_inputs": 45,
+  "default_inputs": 47,
+  "successful_export_files": 20,
+  "candidates": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/recovery001/pure_union_candidates.json",
+      "git_blob": "d12768028b8772647cd6393bc684fcb9ce74d9ac",
+      "bytes": 50177,
+      "sha256": "027a65450a0fe493bd1a97cd68461633263f5be5c70067d5283a598c9775e024"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/runs/actions-49073125370-1/finite_candidates.json",
+      "git_blob": "186d1c83bae2bad1892dc9c22a4918b8a7d600fb",
+      "bytes": 9302,
+      "sha256": "62d24584212dc5353195eed8eeb6967643992b14707b3e9c63c1536da9a23e44"
+    }
+  ],
+  "literal_supports": 693,
+  "finite_statistics": {
+    "roots": 1,
+    "root_child_bindings": 111,
+    "finite_nodes": 2,
+    "callbacks": 220,
+    "terminals": 219,
+    "pure_terminals": 109,
+    "OWIN_terminals": 110,
+    "max_remaining": 2
+  },
+  "finite_terminal_sha256": "1e0bd77f6d3ca537ec490ed1523dc412a833a77cd6f5a092445e97f1f9efc929",
+  "checks": [
+    "Both original candidate blob bytes/Git hashes/SHA256 checked; exact frame shapes agree.",
+    "All20 old code/native identities match the immutable basis132 tree; all11 own code and both candidate paths are new relative to that basis.",
+    "All13 expected absent parent initializers are absent in the basis tree.",
+    "Independent finite structural walk checks exact legal keys/actual boards, X-before-O timing,110 genuine OWIN leaves and109 unoccupied flat leaf shapes.",
+    "Candidate validity remains unadopted; actual local games/matchings/runtime gate have not been executed."
+  ],
+  "source_complete": false,
+  "concrete_Lean_instance": false
+}

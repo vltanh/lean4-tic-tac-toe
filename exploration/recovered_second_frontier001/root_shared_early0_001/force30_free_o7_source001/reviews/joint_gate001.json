@@ -1,0 +1,133 @@
+{
+  "format": "FORCE30-FREE-O7-JOINT-GATE-INDEPENDENT-REVIEW-V1",
+  "status": "PASS_STATIC_GATE_READY_FOR_EXACT_DATA_BINDING",
+  "package_map": "e453650745372e2b420bf6a7f0899f2b47b6bf58",
+  "prior_seven_file_core_review": "62f6b8e85c007af22eac342c8d4ad4704e8aea2b",
+  "reviewed_code": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/domains.py": {
+      "git_blob": "64197a995396d654ed0ec114e5621f9ba9191523",
+      "bytes": 3877,
+      "sha256": "347b639890d3d41426f4233049e6638536eb54df72789df05604f24e214f1892"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/source_check.cpp": {
+      "git_blob": "e4424f42c9fd076ebed1acf86cab7873775303b4",
+      "bytes": 8975,
+      "sha256": "0999a03bcf76df21a3b57a082c4de51c1caa538485b3fb74f62ca9c7a75019be"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/policy.py": {
+      "git_blob": "1cd11a280a4c2f8779ff3609b0e781d47a006917",
+      "bytes": 3304,
+      "sha256": "dc37e27cdca357c7bdff94bb2d3814c04b23ca1996dbdf756c20ad9a906a631f"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/common.py": {
+      "git_blob": "551c8d6b9ecb627ca4b6a99d9fc95973f450934f",
+      "bytes": 9983,
+      "sha256": "e40322c134f6217313af64379ce968fb29f3a178944ab405c450f056a9acf332"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/source.py": {
+      "git_blob": "9a051a54608b1a85df779e5f028bba5d6d1fd317",
+      "bytes": 9003,
+      "sha256": "31746617d94488388786f3dfc897c224e10e722097b707dd226b73ed90bdf9c3"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/h6.py": {
+      "git_blob": "62ba12c6ff5ad735da77b1e3325ea7f7ec7f1742",
+      "bytes": 3957,
+      "sha256": "52539f47615b8ff6f52d050bd0d549c2da888cb6410f99624f6a0b5f4fc56a04"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/assemble.py": {
+      "git_blob": "6250219ecdbc6a6c17e6b0716e0f1ed3f2740ec3",
+      "bytes": 8354,
+      "sha256": "7297be934283a4966922197cd1fd93c9596850760c33d05f0689734376091d71"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/force30_free_o7_source001/verify.py": {
+      "git_blob": "d4f71ab8d8e0a03f9a59bf2f4d7da48a452aa641",
+      "bytes": 27522,
+      "sha256": "a35ad3c6e7868751403e5c4401c2d1886f38ddaf2033ceeb428a53039373e6f8"
+    }
+  },
+  "authority_bound": false,
+  "candidate_data_bound": false,
+  "python_or_native_executed": false,
+  "complete_source": false,
+  "complete_local_H6_controller": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "review_scope": "Full27,522-byte joint gate read, targeted reread of actual finite/pure walker, runtime source, ordinary wrapper and completion closure. All seven previously reviewed executable core byte/hash/Git pins are unchanged. Driver/export/workflow are under a separate root review.",
+  "findings": [
+    {
+      "topic": "Complete actual H7 domain",
+      "result": "Final native mode is distinct from candidate selection. It requires6,441 nonwinning quiet roots with zero uncovered positions, fresh crossing matchings for every selected direct board, exact direct/finite partition, every retained support used, and6,441 bytes each of zero flags and predecessor multiplicity2. Independent Python geometry is compared in the same run."
+    },
+    {
+      "topic": "Fresh direct and finite validity",
+      "result": "The public local setup is invoked for every retained direct row and check_cert for every selected actual direct binding. Every finite terminal passes public check_cert on its actual X/O sets, including literal actual OWIN leaves. The structural walker checks X victory before O replies, complete legal-X key sets, actual board equality, no already-won nonterminal O node, depth≤2, exact statistics and terminal transcript hashes."
+    },
+    {
+      "topic": "Every finite runtime callback",
+      "result": "Both the H7 source and ordinary H6 wrapper replay every finite callback. Nested states preserve the exact stored subtree object, all returned states have the correct owner and issued membership, remaining depth strictly decreases, literal OWIN leaves stop, pure leaf certificate values agree, and parent policies remain byte-identical."
+    },
+    {
+      "topic": "Ordinary H6 domain",
+      "result": "All114 starts play the legal forced O6=30; all12,882 legal X7 interfaces are traversed. Each H7 board occurs exactly twice. The observer binds each wrapper result to the identical child payload and actual boards; actual X wins are checked before any O reply, and actual O wins terminate the ordinary wrapper."
+    },
+    {
+      "topic": "Pure continuations and timing",
+      "result": "One virtual full-board continuation is run per retained support and per finite root with a pure leaf. The ordinary wrapper stops at actual OWIN while the public pure defender may continue virtually to a full-board DRAW. Observed ordinary terminal kinds are reported without requiring an unobserved DRAW. A fabricated premature DRAW is rejected whenever an ordinary pure continuation is reachable."
+    },
+    {
+      "topic": "Ownership and cleanup",
+      "result": "Fabricated, foreign, terminal, closed, occupied-cell and Boolean-move calls are rejected. Nested runtime exceptions restore the saved environment. Public payload object identity is checked through the temporary observer hooks, which are removed afterward. Input and loaded-module hashes are checked again before completion."
+    },
+    {
+      "topic": "Proof inputs and both defaults",
+      "result": "The completed receipt is written only after all native, certificate, source-runtime and ordinary-interface checks. Its exact closure is the immutable input union plus five data files and six result files. The default descriptor pins this exact receipt/root/authority. Both real no-argument constructors are instantiated and exercised; their proof_inputs must include both receipt and descriptor, and performance success is recorded only afterward."
+    },
+    {
+      "topic": "Scope",
+      "result": "This package can establish the exact free-O7 ordinary H7 source and its114-root O6=30 H6 controller. Its finite actual-OWIN branches are ordinary-game continuations; they are not substituted for pure virtual books. It leaves the broader H6 router, opening strategy and concrete Lean instantiation unresolved."
+    }
+  ],
+  "proposed4022_book": {
+    "conditional_on109_checked_H9_leaves": true,
+    "index": 4022,
+    "x7": [
+      0,
+      1,
+      20,
+      60,
+      90,
+      100,
+      120
+    ],
+    "before_o6": [
+      4,
+      30,
+      31,
+      33,
+      62,
+      91
+    ],
+    "root_reply": 32,
+    "forced_X8": 34,
+    "nested_reply": 40,
+    "root_OWIN_leaves": 110,
+    "nested_pure_leaves": 109,
+    "expected_statistics": {
+      "roots": 1,
+      "root_child_bindings": 111,
+      "finite_nodes": 2,
+      "callbacks": 220,
+      "terminals": 219,
+      "pure_terminals": 109,
+      "OWIN_terminals": 110,
+      "max_remaining": 2
+    },
+    "schema_change_needed": false
+  },
+  "remaining_gates": [
+    "Bind exact successful discovery output/member pins and completed finite candidate input; no saved coverage truth is adopted.",
+    "Run assembly and the joint verifier on the final immutable authority.",
+    "Recover and independently validate the resulting receipt/default closure before promoting completion."
+  ]
+}

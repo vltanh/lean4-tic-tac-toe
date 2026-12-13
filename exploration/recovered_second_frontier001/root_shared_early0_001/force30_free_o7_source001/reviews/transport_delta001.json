@@ -1,0 +1,101 @@
+{
+  "format": "FORCE30-FREE-O7-TRANSPORT-DELTA-AUDIT-V1",
+  "result": "PASS_STATIC_COMPARATIVE_AUDIT",
+  "scope": "Fresh frozen-byte author audit against the previously reviewed H6 transport; independent root review and execution are separate.",
+  "pins": {
+    "old_driver": {
+      "git_blob": "d18bcb211a63209a437ba6765922289093585f42",
+      "bytes": 9632,
+      "sha256": "c974ec4c51c9b81cb66c1d4828bbe3965c3cc26477aef74d485753bc5ea80bf1"
+    },
+    "old_delivery": {
+      "git_blob": "95a0da4b619dca741c199c7bae5729ca294165c6",
+      "bytes": 16241,
+      "sha256": "ed7974970e2986ec7d7172f88ea27628d43f7c750358a0acd9cdd4402f1ab77f"
+    },
+    "new_driver": {
+      "git_blob": "9e19d989a99811f5afd97613a51186327c1fbfc1",
+      "bytes": 10450,
+      "sha256": "4dd745ba44c6e63e603ee7febb2180c35205e927f3390ed5fbae93318552b0e6"
+    },
+    "new_delivery": {
+      "git_blob": "55c89502630e7738b7600f016ac393c99c7fbd96",
+      "bytes": 14772,
+      "sha256": "1850dd8d089b6cfcd1c43d65b7249213c89d37a0387bb99490a7934c6d048b3a"
+    }
+  },
+  "mechanical_checks": {
+    "process_control_prefix": "Exact after docstring/tag/error-wording substitutions.",
+    "identical_helpers": [
+      "raw_meta",
+      "relative",
+      "envelope"
+    ],
+    "framing": "Exact after protocol format substitution.",
+    "identical_blocks": [
+      "Per-file part export/hash loop",
+      "Bounded restore/part-union/emission-accounting loop"
+    ]
+  },
+  "driver_changes": [
+    "Uses initial_inputs instead of own/child restore union.",
+    "Replaces child restoration with fresh assembly. Limits remain900/3600 seconds inside4800 seconds.",
+    "Requires joint source/H6 frames,6441 H7 replies,114 starts,12882 interfaces, the original-output descriptor and actual dual-default performance success.",
+    "Rechecks exact receipt_inputs. Both completion flags are set only after success and reset on failure.",
+    "Signal registration preflight, group kill/reap, _UNREAPED fail-closed export, protected cleanup and bounded log tails remain unchanged."
+  ],
+  "delivery_changes": [
+    "Removes child archive restoration; static code and candidate inputs must already be authenticated.",
+    "completed() constructs source.Family() and h6.Family(), requires the same receipt/proof boundary and exact original output, and checks successful stopped driver and dual-default performance.",
+    "Decides completion before selecting files; partial exports omit both run/verified.json and HERE/complete.json.",
+    "Adds5 assembled source files and6 fresh gate outputs. A normal successful export has20 named files including the descriptor.",
+    "Binds numeric run/attempt and hexadecimal head to the exact actions-RUN-ATTEMPT output path.",
+    "Carries both frames and equal Boolean H7/H6 completion flags; whole-router, opening and Lean flags remain false.",
+    "Restore permits only declared output names or the successful descriptor, refuses receipts/descriptors in partial manifests, and reruns completed() for complete manifests."
+  ],
+  "limits": {
+    "max_files": 24,
+    "max_file_bytes": 67108864,
+    "max_raw_bytes": 134217728,
+    "max_objects": 192,
+    "max_gzip_bytes": 33554432,
+    "max_stdout_bytes": 50331648,
+    "raw_part_bytes": 1048576
+  },
+  "bounds_checked": [
+    "Per-file64MiB cap matches the policy JSONL cap; raw/gzip/framing totals are separate.",
+    "Manifest and compressed reads have preceding size checks and bounded reads.",
+    "Part count is exact ceil division; every offset/size is checked before inflation and writing.",
+    "Unique referenced objects equal manifest.objects and obey the192 cap; gzip/framing totals are independently recomputed.",
+    "Manifest framing uses the existing bounded fixed-point calculation and actual emitted byte count.",
+    "Existing files must match complete raw hashes; newly reconstructed files additionally check gzip and raw part hashes; overwrites are forbidden."
+  ],
+  "failure_checks": [
+    "Unresolved assembly prevents a completed source.",
+    "Semantic/default failure prevents complete export even if a receipt was temporarily written.",
+    "A successful Actions exit alone does not establish acceptance; original outputs and the completed manifest still require the external consumer.",
+    "Outer hard timeout may interrupt diagnostics; partial framing cannot be accepted as complete."
+  ],
+  "prospective_closure": {
+    "static_files": 33,
+    "with_authority": 34,
+    "receipt_inputs": 45,
+    "default_inputs": 47,
+    "condition": "One pure candidate file, one complete finite candidate file,11 own code files and20 public/native files."
+  },
+  "defects_requiring_change": [],
+  "code_changed": false,
+  "execution": {
+    "frozen_Git_hash_checks": true,
+    "V8_mechanical_comparison": true,
+    "Python": false,
+    "native": false,
+    "workflow": false
+  },
+  "pending": [
+    "Independent root review",
+    "Complete4022 candidate recovery",
+    "Authority basis132 binding",
+    "Fresh joint gate and original-output acceptance"
+  ]
+}
