@@ -1,0 +1,94 @@
+{
+  "format": "COMPANION-DISCOVERY003-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_opening_complete": false,
+  "basis_head": "29a7a1dad0089d53212f6bf92c0d849421fd247b",
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/worker.py": {
+      "git_blob": "e897c89ac63141baa9ec35e24bd1c1c69cb7a6e3",
+      "bytes": 28543,
+      "sha256": "28505032917717cd9cd0840f93005a76002b897aabf3fe62fc757ddb4e4ba967"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/driver.py": {
+      "git_blob": "063c0b9bf8bf65b2d7d54b5cd957182036cd0fdc",
+      "bytes": 7958,
+      "sha256": "b720860a6176f4974837822d29210b8fcd97bd630c5420f242ded19e73f6b313"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/pins.json": {
+      "git_blob": "33d0457a5c9ed24fd7129bbcb01d026a454261be",
+      "bytes": 12746,
+      "sha256": "bfea01cca5a29643708aa30865bb3f5c18aaaf5c8d7d33d1c8bc377987b42f56"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/README.md": {
+      "git_blob": "c7796ab57b3f0396667cb1db5bf9cf7404866d84",
+      "bytes": 2440,
+      "sha256": "2f86b2fae82d207208d591bad1bb5c50c3d52bc091cd28aa5e0318142a81d225"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/derivation.diff": {
+      "git_blob": "d79378bd7f17519107191f9060f262d277075584",
+      "bytes": 21740,
+      "sha256": "d47ec3451c181f4345e55af315d349e3443a3785f05be5d010b2cc2bd2dde43a"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/audit_inputs.js": {
+      "git_blob": "c8adae4d051c0085424025043dab44e5c984e1bd",
+      "bytes": 3650,
+      "sha256": "5a62082d776e61d1d5c1a1fa9ba8862305eeaff00e212515464f565b0de20346"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/prelaunch_review.json": {
+      "git_blob": "179a41f76d51661bd66a730a4fd5a37bb05be40a",
+      "bytes": 1276,
+      "sha256": "7ed6a01f84acf5acc1daa37c3e963051dcc7f7b3a9b6ab1c0f3cde2af77f9014"
+    },
+    ".github/workflows/companion_discovery003.yml": {
+      "git_blob": "f4b94e7488f07f86d0a134f94ae0ba53876168a0",
+      "bytes": 2151,
+      "sha256": "cc8a51cb936807e9b61b9fa377f8d671316c438a2aef6900ebfe5b9bed3efcb1"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/seeds/xy_pool.json": {
+      "git_blob": "cdffb27d6e23d1333ed69e3d83d009e26195e281",
+      "bytes": 54597,
+      "sha256": "33b55d3f6a7b2f6f0981b6ede95e200545a75596844aa7f8b2504fbecc0e8068"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/seeds/residual_targets.json": {
+      "git_blob": "b57cac05383922c1baf3daee43e442d1e0e7565b",
+      "bytes": 181594,
+      "sha256": "a7b8c41dcaa5fbf13f08084f6590c93bcce164b810df2f31f5526ff75f796edd"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/seeds/direct_capacity.json": {
+      "git_blob": "0545c96235e6296fbdfa1af645036b40964f2cd3",
+      "bytes": 114407,
+      "sha256": "204073ea1cb9b2148add461ef1d2e9e9250ba38f66ef4f5871a4c0d9928a1bbe"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/seeds/counter_capacity.json": {
+      "git_blob": "edc16bd42b7957bb3870716e69707be880a32739",
+      "bytes": 10896,
+      "sha256": "3596e809ef0a87cb320de8625f941d3b9a121192c3b980ddede914d1b5667724"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery002/runs/actions-49066612847-1/force30/attempts.jsonl": {
+      "git_blob": "8bd71efa143762831764cea5b6e9190b2c5262ba",
+      "bytes": 227489,
+      "sha256": "72c0d5d9f55fdfb711c36d5c9beef5f509009e3d79e62f458243d16f11ba18c0"
+    }
+  },
+  "exact_readback_files": 13,
+  "source_dependencies": {
+    "recovery002": "f6b95a0ce5e7e9422611e8fc3de7dfbcb1d4a38e",
+    "xy_package": "45d5e625ce848a7e2716605b71481f3fed6328ac",
+    "unchanged_imported_or_compiled_paths": 23
+  },
+  "plan": "Two direct passes on 198 explicit H7 residuals; two counter passes on the same parents' H8 continuations. At most 128 queries and 170 seconds per pass. No broad H8 search.",
+  "scope": "Discovery candidates only; all actual flat leaves and OWIN timing require independent cold source checking.",
+  "audit": {
+    "candidate_only": true,
+    "complete_source": false,
+    "targets": 198,
+    "xy_support_rows": 540,
+    "h7_variables": 114,
+    "h8_variables": 112,
+    "distinct_h8_indices": 198,
+    "both_orientation_interfaces": 43956,
+    "both_orientation_actual_OWIN_edges": 43560,
+    "scope": "Static geometry and proposal transformation only; no native or Python certificate execution."
+  }
+}

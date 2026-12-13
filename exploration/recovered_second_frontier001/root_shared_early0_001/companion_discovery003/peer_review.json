@@ -1,0 +1,88 @@
+{
+  "format": "COMPANION-DISCOVERY003-INDEPENDENT-SEMANTIC-REVIEW-V1",
+  "status": "PASS_FOR_BOUNDED_CANDIDATE_DISCOVERY",
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "reviewed": {
+    "delivery": "d574b020c932acd1e95b3acbae981f6ec736ea20",
+    "worker": {
+      "git_blob": "e897c89ac63141baa9ec35e24bd1c1c69cb7a6e3",
+      "bytes": 28543,
+      "sha256": "28505032917717cd9cd0840f93005a76002b897aabf3fe62fc757ddb4e4ba967"
+    },
+    "driver": {
+      "git_blob": "063c0b9bf8bf65b2d7d54b5cd957182036cd0fdc",
+      "bytes": 7958,
+      "sha256": "b720860a6176f4974837822d29210b8fcd97bd630c5420f242ded19e73f6b313"
+    },
+    "pins": {
+      "git_blob": "33d0457a5c9ed24fd7129bbcb01d026a454261be",
+      "bytes": 12746,
+      "sha256": "bfea01cca5a29643708aa30865bb3f5c18aaaf5c8d7d33d1c8bc377987b42f56"
+    },
+    "workflow": {
+      "git_blob": "f4b94e7488f07f86d0a134f94ae0ba53876168a0",
+      "bytes": 2151,
+      "sha256": "cc8a51cb936807e9b61b9fa377f8d671316c438a2aef6900ebfe5b9bed3efcb1"
+    }
+  },
+  "scope": "Full static read of worker, driver, workflow and input manifest; independent V8 byte-identity and target/pin comparisons. No Python/native search or public certificate execution.",
+  "inputs": {
+    "basis": "29a7a1dad0089d53212f6bf92c0d849421fd247b",
+    "files": 30,
+    "xy_pool": "cdffb27d6e23d1333ed69e3d83d009e26195e281",
+    "residual_targets": "b57cac05383922c1baf3daee43e442d1e0e7565b",
+    "direct_capacity": "0545c96235e6296fbdfa1af645036b40964f2cd3",
+    "counter_capacity": "edc16bd42b7957bb3870716e69707be880a32739",
+    "corrected_xy_derivation": "225e5dc608d72ff163dbdd7164950fae18e76ea3"
+  },
+  "findings": [
+    {
+      "topic": "Exact search domain",
+      "result": "The 198 sorted residual H7 indices are independently decoded against base X={0,1,60,90,120}, O6={4,30,31,33,62,91}; no search expansion to all 6216 H8 boards. Counter32 adds X=34/O=32; counter34 adds X=32/O=34. Both have 198 distinct mapped indices and identical colex index maps."
+    },
+    {
+      "topic": "Query guidance",
+      "result": "H7 uses its separate 21-reply census; each H8 orientation uses its own capacity ranking/axes. H7 bounds are not reused as H8 truth. Fixed-endpoint H7 books are not requested. Prior attempt logs affect ordering only; UNKNOWN and budget limits have no validity meaning."
+    },
+    {
+      "topic": "Symmetry and retargeting",
+      "result": "XY swaps axes 0 and 1, maps cells and support masks through the pinned ORIENTED maps, and preserves each exact frame. H7-to-H8 retargeting clears newly occupied cells and remains a proposal. Fresh Coverage witness checking is required before any retained row or XY image is committed."
+    },
+    {
+      "topic": "Resume and import identity",
+      "result": "Each pass reconstructs retained rows through fresh witness checks and nonce commits; saved coverage selectors are unused. Counter passes reconstruct direct force30 coverage but only import/snapshot the counter frames. Consequently the force30 candidate list used in the counter import-pool identity remains unchanged between counter passes."
+    },
+    {
+      "topic": "Finite candidate books",
+      "result": "For each parent without a freshly covered direct policy, at most one currently covered H8 orientation is selected. The generated root has exact actual X7/O7 and all 111 legal X8 keys. X8=the opposite endpoint hands off the exact H8 flat leaf and legal O8 reply. Every other X8 is checked nonwinning before the free opposite endpoint is played for an actual O8 line. Each leaf and OWIN edge remains a cold-gate obligation."
+    },
+    {
+      "topic": "Scheduling",
+      "result": "Fresh direct or either counter coverage marks a shared parent done, preventing duplicate searches for already-covered targets. Four serial bounded passes run two direct then two counter passes. Counter pass 3 begins with replies 20/100 as intended."
+    },
+    {
+      "topic": "Timers and admission",
+      "result": "public_check_budget and admit are byte-identical to the successful 002 implementation. The 170-second allowance is restored without extension; individual 3-second public checks may return UNKNOWN. Commit sections persist the journal before updating nonce-based candidate coverage."
+    },
+    {
+      "topic": "Process and export bounds",
+      "result": "The driver applies per-process wall/RSS/log limits, reaps the complete process group before continuing, and aborts further work if reaping fails. Export is bounded by 64 files, 2 MiB per member, 8 MiB raw members, 12 MiB JSON, 4 MiB gzip and 6 MiB base64, with skipped files recorded. Read-only workflow permissions and disabled checkout credentials are explicit."
+    },
+    {
+      "topic": "Completion boundary",
+      "result": "All outputs and bundles retain candidate_only=true and complete_source=false. A successful discovery job or zero residual candidates cannot establish the force30 source, H6 controller, ordinary opening, or a concrete Lean instance."
+    }
+  ],
+  "independent_comparisons": {
+    "worker_pin": true,
+    "driver_pin": true,
+    "all_four_seed_git_bindings": true,
+    "exact198_target_roster": true,
+    "timer_byte_identity_to002": true,
+    "admission_byte_identity_to002": true
+  },
+  "remaining_obligation": "Run the bounded discovery; preserve exact outputs. A separate source gate must replay actual selected matchings, local policies, full finite books, runtime interfaces and dependency closure before adopting any source completion."
+}
