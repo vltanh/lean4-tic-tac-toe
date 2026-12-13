@@ -1,0 +1,13 @@
+# Earlier parent116: bounded O6=104 candidate continuation
+
+This package searches the three finite pure-book domains for X6={0,1,20,60,116,120}, O5={4,31,33,62,91}, O6=104. The direct frame has112 selected X7 moves (90 is reserved for the counter). The two virtual endpoint frames each have109 moves. The exact H6 index is211436; its coordinate-XY companion is133737, with variable96 and O6=24.
+
+The immutable Parent106 originals supply77 useful unchanged rows, grouped23/22/32. The derivation independently reconstructs their original row positions, checks164 distinct local recurrences (217,650 states), and performs11,258 current-board crossing queries across all102 source rows. It recovers294/330 candidate bindings, leaving15 direct,17 left and4 right gaps. Neither the previous selector nor saved local/public flags provide admission. Every imported row is normalized and freshly checked by the current native matching and public certificate machinery before its nonce-protected journal commit.
+
+The producer is an exact six-group worker port of Parent106, with identity-only driver and workflow changes. Its128-query per-frame allowance,2-second Finder calls,3-second public-check cap,170-second total frame deadlines,210-second process watchdogs and process-group stop/reap guarantees are unchanged. Each40-second import slice is part of the170 seconds. There is one pass for each frame. Search masks are1030 untrusted hints; old failure reports are not permanent exclusions.
+
+A positive row must add current coverage, so at most113/109/109 retained rows can exist. The existing128 KiB positive journals and512 KiB attempt journals remain bounded. The33 possible exported members have an aggregate cap of3,145,728 bytes, beneath the unchanged32 MiB raw,8 MiB gzip and12 MiB base64 limits. A budget stop or missing import remains explicitly partial; no complete ordinary finite tree is fabricated from the repeating general counter.
+
+Reproduce the full input audit with references.json and check_inputs.js. The audit binds all28 runtime inputs, independently reads the23 inherited paths at checkpoint163, replays all8 code-edit groups/32 substitutions, reconstructs the three seed files, and checks the input lease and output arithmetic. No Python, native or public verifier execution is claimed by this V8 audit.
+
+All outputs remain candidates. Completion of330 finite pure bindings would still require a fresh cold source gate and the ordinary CounterDefenseGeneral controller with actual-free-cell rank. No ordinary strategy or concrete Lean instance is asserted here. Only the root agent may publish or launch this package.

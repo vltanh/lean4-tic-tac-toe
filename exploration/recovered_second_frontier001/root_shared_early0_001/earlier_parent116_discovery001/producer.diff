@@ -1,0 +1,195 @@
+--- earlier_parent106_discovery001/worker.py
++++ earlier_parent116_discovery001/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded earlier-parent106 proposals: O6=104 and two pure virtual books."""
++"""Bounded earlier-parent116 proposals: O6=104 and two pure virtual books."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -101,17 +101,17 @@
+     assert pin == {k: PINS["files"][name][k] for k in ("bytes", "sha256")}
+ 
+ 
+-X6 = frozenset((0, 1, 20, 60, 106, 120))
++X6 = frozenset((0, 1, 20, 60, 116, 120))
+ O5 = frozenset((4, 31, 33, 62, 91))
+ BEFORE = O5 | {104}
+ SPECIAL_X7, SPECIAL_O7 = 90, 30
+ MAX_SUPPORTS, STEP = 113, 17
+ seed_data, target_data = read(SEEDS), read(TARGETS)
+-assert seed_data["format"] == "EARLIER-PARENT106-EARLY104-PROPOSAL-SEEDS-V1"
+-assert target_data["format"] == "EARLIER-PARENT106-EARLY104-TARGETS-V1"
++assert seed_data["format"] == "EARLIER-PARENT116-EARLY104-PROPOSAL-SEEDS-V1"
++assert target_data["format"] == "EARLIER-PARENT116-EARLY104-TARGETS-V1"
+ for value in (seed_data, target_data):
+     assert value["candidate_only"] is True and value["complete_source"] is False
+-assert target_data["parent_variable"] == 106 and target_data["X6"] == sorted(X6)
++assert target_data["parent_variable"] == 116 and target_data["X6"] == sorted(X6)
+ assert target_data["before_O5"] == sorted(O5) and target_data["O6"] == 104
+ assert target_data["all_X7_interfaces"] == 113
+ assert target_data["special_X7"] == SPECIAL_X7 and target_data["mandatory_O7"] == SPECIAL_O7
+@@ -123,7 +123,7 @@
+ entries = seed_data["frames"]
+ assert [e["name"] for e in entries] == ["h7", "virtual_x32", "virtual_x34"]
+ FRAMES, ENTRIES, COUNTS, SELECTION, SELECTED, SEED_PATHS, ROLES = {}, {}, {}, {}, {}, {}, {}
+-for entry, expected_raw, expected_rows in zip(entries, (113, 109, 109), (22, 22, 35)):
++for entry, expected_raw, expected_rows in zip(entries, (113, 109, 109), (23, 22, 32)):
+     name, raw = entry["name"], entry["frame"]
+     f = d.Frame(raw["name"], frozenset(raw["base_x"]), frozenset(raw["before_o"]))
+     assert raw == f.spec() and f.degree == 1 and f.total == expected_raw
+@@ -157,17 +157,17 @@
+ FRAME_SECONDS = {"h7": 170, "virtual_x32": 170, "virtual_x34": 170}
+ QUERY_CAPS = {"h7": 128, "virtual_x32": 128, "virtual_x34": 128}
+ IMPORT_SECONDS = {"h7": 40, "virtual_x32": 40, "virtual_x34": 40}
+-FRAME_SEEDS = {"h7": 106001, "virtual_x32": 106032, "virtual_x34": 106034}
++FRAME_SEEDS = {"h7": 116001, "virtual_x32": 116032, "virtual_x34": 116034}
+ 
+ def targeted(name, index):
+     assert name in FRAMES and type(index) is int and 0 <= index < FRAMES[name].total
+     return index in SELECTED[name]
+ 
+ MASK_DATA = read(MASK_HINTS, 16 << 10)
+-assert MASK_DATA["format"] == "EARLIER-PARENT106-EARLY104-MASK-HINTS-V1"
++assert MASK_DATA["format"] == "EARLIER-PARENT116-EARLY104-MASK-HINTS-V1"
+ assert MASK_DATA["candidate_only"] is True and MASK_DATA["complete_source"] is False
+ GLOBAL_MASKS = tuple(MASK_DATA["masks"])
+-assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 1003
++assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 1030
+ assert list(GLOBAL_MASKS) == sorted(set(GLOBAL_MASKS))
+ assert all(type(h) is int and 0 <= h < 1 << 25 for h in GLOBAL_MASKS)
+ 
+@@ -217,7 +217,7 @@
+     for original in originals:
+         row = r.normalize(original, f)
+         rows.setdefault(r.encoded(row), row)
+-    assert len(rows) <= {"h7": 22, "virtual_x32": 22, "virtual_x34": 35}[name]
++    assert len(rows) <= {"h7": 23, "virtual_x32": 22, "virtual_x34": 32}[name]
+     return sorted(rows.values(), key=lambda row: (sum(h.bit_count() for h in row[2]), row))
+ 
+ def replies(name, x, rotation=0):
+@@ -285,7 +285,7 @@
+     identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
+                 "fixed_reply": None, "inputs": meta(HERE/"pins.json"),
+                 "target_selection": SELECTION[name], "target_count": COUNTS[name],
+-                "seed_file": meta(SEED_PATHS[name]), "frame_role": role, "parent_variable": 106,
++                "seed_file": meta(SEED_PATHS[name]), "frame_role": role, "parent_variable": 116,
+                 "scope_name": name, "import_pool_sha256": r.digest(r.encoded(imports))}
+     lease = folder/"inputs.json"
+     if lease.exists():
+@@ -362,7 +362,7 @@
+                  "supports": t["supports"], "target_count": COUNTS[name],
+                  "target_selection": SELECTION[name], "seed_file": meta(SEED_PATHS[name]),
+                  "frame_role": role,
+-                 "parent_variable": 106, "scope_name": name,
++                 "parent_variable": 116, "scope_name": name,
+                  "domain_coverage": {"raw": RAW, "required": RAW-cover.flags.count(1), "covered": covered},
+                  "candidate_covered_targets": COUNTS[name]-missing,
+                  "unknown_bitset": bitset, "inputs": meta(HERE/"pins.json"),
+@@ -403,9 +403,9 @@
+         assert len(book)+len(unknown_cells) == COUNTS[name] and len(unknown_cells) == missing
+         node = {"x": sorted(f.base), "o": sorted(f.before),
+                 "book": book, "unknown": sorted(unknown_cells)}
+-        partial = {"format": "EARLIER-PARENT106-EARLY104-PARTIAL-PURE-BOOK-V1",
++        partial = {"format": "EARLIER-PARENT116-EARLY104-PARTIAL-PURE-BOOK-V1",
+                    "candidate_only": True, "complete_source": False,
+-                   "parent_variable": 106, "scope_name": name, "frame_role": role,
++                   "parent_variable": 116, "scope_name": name, "frame_role": role,
+                    "frame": f.spec(), "node": node, "all_selected_children_have_candidates": missing == 0,
+                    "inputs": meta(HERE/"pins.json"), "saved_selectors_used": False,
+                    "ordinary_strategy_claimed": False}
+@@ -584,7 +584,7 @@
+     assert table["frame"] == f.spec() and table["fixed_reply"] is None
+     assert table["frame_role"] == ROLES[name]
+     assert table["inputs"] == meta(HERE/"pins.json") and table["seed_file"] == meta(SEEDS)
+-    assert table["parent_variable"] == 106 and table["scope_name"] == name
++    assert table["parent_variable"] == 116 and table["scope_name"] == name
+     assert table["target_selection"] == SELECTION[name] and table["target_count"] == COUNTS[name]
+     assert table["saved_selectors_used"] is False and table["finite_books_materialized"] is False
+     rows = [r.normalize(row, f) for row in table["supports"]]
+@@ -617,10 +617,10 @@
+     node = {"x": sorted(f.base), "o": sorted(f.before), "book": book,
+             "unknown": [f.variables[i] for i in missing]}
+     partial = read(output/name/"partial_child.json", 32 << 10)
+-    assert partial["format"] == "EARLIER-PARENT106-EARLY104-PARTIAL-PURE-BOOK-V1"
++    assert partial["format"] == "EARLIER-PARENT116-EARLY104-PARTIAL-PURE-BOOK-V1"
+     assert partial["candidate_only"] is True and partial["complete_source"] is False
+     assert partial["inputs"] == meta(HERE/"pins.json")
+-    assert partial["parent_variable"] == 106 and partial["scope_name"] == name
++    assert partial["parent_variable"] == 116 and partial["scope_name"] == name
+     assert partial["frame_role"] == ROLES[name] and partial["frame"] == f.spec()
+     assert partial["saved_selectors_used"] is False and partial["ordinary_strategy_claimed"] is False
+     assert partial["node"] == node
+@@ -644,9 +644,9 @@
+     all_candidates = not absent and all(not missing for missing in unknown.values())
+     # No ordinary finite tree is fabricated for the general two-book counter.
+     # Its proof may repeat common virtual replies before the eventual handoff.
+-    result = {"format": "EARLIER-PARENT106-EARLY104-ROUTE-CANDIDATES-V1",
++    result = {"format": "EARLIER-PARENT116-EARLY104-ROUTE-CANDIDATES-V1",
+               "candidate_only": True, "complete_source": False,
+-              "parent_variable": 106, "X6": sorted(X6), "before_O5": sorted(O5), "O6": 104,
++              "parent_variable": 116, "X6": sorted(X6), "before_O5": sorted(O5), "O6": 104,
+               "direct_selected_target_count": 112, "direct_partial_book": direct,
+               "special_X7": 90, "mandatory_O7": 30,
+               "counter_actual_x": sorted(X6 | {90}), "counter_actual_o": sorted(BEFORE | {30}),
+
+--- earlier_parent106_discovery001/driver.py
++++ earlier_parent116_discovery001/driver.py
+@@ -170,7 +170,7 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/earlier_parent106_discovery001.yml",
++              "workflow_path": ".github/workflows/earlier_parent116_discovery001.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+
+--- earlier_parent106_discovery001/workflow.yml
++++ earlier_parent116_discovery001/workflow.yml
+@@ -1,4 +1,4 @@
+-name: Earlier parent106 O6=104 candidate search
++name: Earlier parent116 O6=104 candidate search
+ 
+ on:
+   workflow_dispatch:
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/earlier_parent106_discovery001.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/pins.json
++      - .github/workflows/earlier_parent116_discovery001.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: earlier-parent106-discovery001-${{ github.ref }}
++  group: earlier-parent116-discovery001-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 20
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: earlier-parent106-discovery001-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent106_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: earlier-parent116-discovery001-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent116_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30

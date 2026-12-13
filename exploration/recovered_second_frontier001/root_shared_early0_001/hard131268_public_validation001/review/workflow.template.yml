@@ -1,0 +1,114 @@
+name: Fresh integrated public hard24 Lean validation
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/hard131268_public_validation001.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_public_validation001/validate.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_public_validation001/authority.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hard131268-public-validation-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_public_validation001
+      AUTHORITY_SHA256: __AUTHORITY_SHA256__
+      PUBLIC_CANDIDATE_SHA: __PUBLIC_CANDIDATE_SHA__
+      SOURCE_RELATIVE: validation_driver/exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_public_validation001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      LEAN_NUM_THREADS: '1'
+      LEAN_STACK_SIZE_KB: '65536'
+      LEAN_MAIN_USE_THREAD: '1'
+    steps:
+      - name: Checkout exact research validator
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          path: validation_driver
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Checkout immutable public integration candidate
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          path: public_candidate
+          ref: ${{ env.PUBLIC_CANDIDATE_SHA }}
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate exact public diff, source manifest and validator
+        id: inputs
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,py_compile,subprocess,tempfile
+          from pathlib import Path
+          workspace=Path.cwd().resolve();driver=workspace/"validation_driver";candidate=workspace/"public_candidate"
+          prefix=os.environ["TASK_PREFIX"];authority=driver/prefix/"authority.json"
+          assert authority.resolve()==authority and authority.is_file() and not authority.is_symlink()
+          assert authority.stat().st_size<=1<<20
+          raw=authority.read_bytes();assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="HARD24-PUBLIC-VALIDATION-AUTHORITY-V1" and spec["prefix"]==prefix
+          assert spec["public_base"]=="e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b"
+          assert spec["candidate"]["head_sha"]==os.environ["PUBLIC_CANDIDATE_SHA"]
+          assert spec["concrete_public_Lean_instance"] is False and spec["ordinary_opening_complete"] is False
+          assert set(spec["code"])=={prefix+"/validate.py"}
+          name=prefix+"/validate.py";path=driver/name;pin=spec["code"][name]
+          assert path.resolve()==path and path.is_file() and not path.is_symlink()
+          assert path.stat().st_size==pin["bytes"]<=1<<20
+          code=path.read_bytes()
+          assert hashlib.sha256(code).hexdigest()==pin["sha256"]
+          assert hashlib.sha1(b"blob "+str(len(code)).encode()+b"\0"+code).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="public-hard24-validator-") as temp:
+              py_compile.compile(str(path),cfile=str(Path(temp)/"validate.pyc"),doraise=True)
+          assert subprocess.check_output(["git","rev-parse","HEAD"],cwd=driver,text=True,timeout=30).strip()==os.environ["GITHUB_SHA"]
+          output=workspace/os.environ["SOURCE_RELATIVE"]
+          assert output==driver/prefix/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])
+          assert not output.exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:
+              stream.write("SOURCE_OUTPUT="+str(output)+"\n")
+              stream.write("PUBLIC_CANDIDATE_ROOT="+str(candidate)+"\n")
+          subprocess.run(["python3","-B",str(path),"authenticate","--authority-sha256",
+              os.environ["AUTHORITY_SHA256"],"--candidate-root",str(candidate),"--output",str(output)],
+              check=True,timeout=180)
+          PY
+      - name: Install exact Lean toolchain without cached project objects
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        timeout-minutes: 10
+        with:
+          lake-package-directory: public_candidate/ordinary-5x5x5
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Build the full public FiveCube library and audit the concrete theorem
+        id: proof
+        timeout-minutes: 123
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 7260s python3 -B -u "validation_driver/$TASK_PREFIX/validate.py" run --authority-sha256 "$AUTHORITY_SHA256" --candidate-root "$PUBLIC_CANDIDATE_ROOT" --output "$SOURCE_OUTPUT"
+      - name: Preserve integrated compiler and axiom evidence
+        if: ${{ always() }}
+        timeout-minutes: 3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hard131268-public-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.SOURCE_RELATIVE }}
+          if-no-files-found: warn
+          retention-days: 30

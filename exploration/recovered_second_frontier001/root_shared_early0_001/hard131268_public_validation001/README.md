@@ -1,0 +1,13 @@
+# Conditional public hard24 validation
+
+This package validates the integrated public tree after the frozen Lean004 receiver accepts the concrete local theorem. It leaves public refs unchanged.
+
+Root first applies the accepted source packet from `b83e055e23fbe0bcb9286186fc7ff57d66f5d4d9` to one detached commit directly on public base `e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b`. That commit contains every accepted Lean source, the source manifest and README, and exactly the three reviewed import/CI/lakefile replacements. Existing public foundations are preserved, including the three versions newer than the research compilation.
+
+Run `prepareHard24PublicValidation(u,git,refs)` from `review/prepare_validation.js` using the unchanged accepted-source helper and receiver, original immutable transport/refs, exact public input bytes, and the detached candidate commit/tree. The helper reruns Lean004 acceptance and produces the only authority and workflow to launch. This package deliberately contains a workflow template, not a bound launch.
+
+The workflow checks out the validator and public candidate separately. It authenticates the complete Git diff, all accepted source bytes, 22 public foundations and 5 unchanged configuration files. It rejects cached project build directories, then runs the full `lake build FiveCube` and the generated transitive axiom audit. Thus successful research compilation does not stand in for integrated public compilation. The allowed axioms remain `propext`, `Classical.choice` and `Quot.sound`.
+
+The runner inherits the reviewed process registration, signal, stop/reap and bounded-capture machinery byte-for-byte except event labels. It enforces a 7200-second total budget, 5400-second public build, 900-second audit, 8GiB address space per compiler process, 4GiB aggregate resident watchdog and 2MiB per-phase logs. All five complete evidence files are exported with exact hashes, bounded gzip framing and no dependency on an expiring artifact. Compiled objects are hashed and reproducible; the literal sources are already retained in Git and the accepted original archive.
+
+The twelve binder tests use synthetic compilation metadata and exercise exact public preservation, failed research acceptance, changed sources/configs/validator and invalid candidate ancestry. They do not execute Python or Lean. Before any original public-validation log is read, freeze its numeric source binding and independent five-file receiver/tests. Publication requires an accepted integrated result and a fresh lease check on the public base. The theorem remains a single H6 position with 113 X responses; no opening or empty-board result is claimed.

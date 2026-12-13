@@ -1,0 +1,36 @@
+--- public/.github/workflows/lean_action_ci.yml
++++ candidate/.github/workflows/lean_action_ci.yml
+@@ -73,6 +73,8 @@
+     runs-on: ubuntu-latest
+     env:
+       LEAN_NUM_THREADS: 1
++      LEAN_STACK_SIZE_KB: "65536"
++      LEAN_MAIN_USE_THREAD: "1"
+     steps:
+       - uses: actions/checkout@v7
+       - name: Verify counter81 collision
+@@ -90,6 +92,8 @@
+         working-directory: ordinary-5x5x5
+       - run: lake env lean scripts/AuditCounterGeneral.lean
+         working-directory: ordinary-5x5x5
++      - run: lake env lean -j1 -s65536 scripts/AuditHard131268Early24.lean
++        working-directory: ordinary-5x5x5
+       - run: lake env lean scripts/AuditTake31Postblock.lean
+         working-directory: ordinary-5x5x5
+       - run: lake build FiveCube.Counter81Collision.Audit
+
+--- public/ordinary-5x5x5/FiveCube.lean
++++ candidate/ordinary-5x5x5/FiveCube.lean
+@@ -21,3 +21,4 @@
+ import FiveCube.H24Guard.Strategy
+ import FiveCube.Take31Postblock.Strategy
+ import FiveCube.Counter81Collision.Strategy
++import FiveCube.Hard131268Early24.Strategy
+
+--- public/ordinary-5x5x5/lakefile.toml
++++ candidate/ordinary-5x5x5/lakefile.toml
+@@ -8,3 +8,4 @@
+ 
+ [[lean_lib]]
+ name = "FiveCube"
++moreLeanArgs = ["-j1", "-DElab.async=false"]
