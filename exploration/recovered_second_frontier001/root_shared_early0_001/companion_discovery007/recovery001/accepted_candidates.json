@@ -1,0 +1,514 @@
+{
+  "format": "COMPANION-DISCOVERY007-RECOVERY-V1",
+  "status": "RECOVERED_CANDIDATES_ONLY",
+  "candidate_only": true,
+  "complete_source": false,
+  "observed_source": {
+    "run_id": 49082000726,
+    "job_id": 150978909442,
+    "head_sha": "5fa212a8aeeeff37de5fe9b85df442b90712f5ef",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery007.yml",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "source_binding": {
+    "bytes": 347,
+    "sha256": "555a45b0b0539daed93f782343fa874a0344fb7d1ef1e02c1faecccdad9971d5"
+  },
+  "original_log": {
+    "bytes": 448174,
+    "sha256": "19d228efc784b002b675157f8c29aa9d89bd67703a6a6bda795f712ae4ac7060"
+  },
+  "inputs": {
+    "bytes": 114449,
+    "sha256": "cc08534369767bdf56ef98347d0f0ed5d6ea2e69eea01214e906e233d35fe207"
+  },
+  "files": 370,
+  "member_bytes": 1665068,
+  "all_member_hashes_checked": true,
+  "all_managed_processes_normal": true,
+  "H7_targets": 52,
+  "H8_targets": 5772,
+  "retained_support_rows": 692,
+  "candidate_covered_H8": 3197,
+  "unknown_H8": 2575,
+  "complete_candidate_parents": 2,
+  "unknown_parents": [
+    317,
+    703,
+    748,
+    753,
+    847,
+    897,
+    902,
+    1369,
+    1438,
+    1444,
+    30480,
+    38578,
+    39040,
+    39460,
+    39465,
+    42546,
+    51129,
+    73563,
+    103098,
+    104248,
+    104270,
+    106877,
+    108032,
+    108053,
+    122063,
+    122453,
+    123718,
+    123740,
+    124058,
+    126593,
+    127881,
+    127903,
+    139473,
+    140853,
+    140876,
+    167063,
+    169583,
+    169605,
+    171301,
+    181797,
+    197571,
+    198061,
+    198066,
+    203431,
+    203833,
+    203837,
+    240463,
+    246791,
+    246903,
+    246904
+  ],
+  "absent_frames": [],
+  "finite_original_present": true,
+  "exact_complete_parent_callbacks": 222,
+  "frames": [
+    {
+      "H7_index": 317,
+      "covered": 96,
+      "unknown": 15,
+      "supports": 26,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 494,
+      "covered": 111,
+      "unknown": 0,
+      "supports": 32,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 703,
+      "covered": 84,
+      "unknown": 27,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 748,
+      "covered": 78,
+      "unknown": 33,
+      "supports": 14,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 753,
+      "covered": 71,
+      "unknown": 40,
+      "supports": 13,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 847,
+      "covered": 103,
+      "unknown": 8,
+      "supports": 31,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 897,
+      "covered": 110,
+      "unknown": 1,
+      "supports": 29,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 902,
+      "covered": 108,
+      "unknown": 3,
+      "supports": 29,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 1369,
+      "covered": 82,
+      "unknown": 29,
+      "supports": 16,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 1438,
+      "covered": 62,
+      "unknown": 49,
+      "supports": 10,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 1444,
+      "covered": 36,
+      "unknown": 75,
+      "supports": 5,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 30480,
+      "covered": 86,
+      "unknown": 25,
+      "supports": 19,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 38578,
+      "covered": 26,
+      "unknown": 85,
+      "supports": 3,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 39040,
+      "covered": 98,
+      "unknown": 13,
+      "supports": 26,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 39460,
+      "covered": 55,
+      "unknown": 56,
+      "supports": 6,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 39465,
+      "covered": 41,
+      "unknown": 70,
+      "supports": 4,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 42546,
+      "covered": 79,
+      "unknown": 32,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 51129,
+      "covered": 96,
+      "unknown": 15,
+      "supports": 26,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 55798,
+      "covered": 111,
+      "unknown": 0,
+      "supports": 33,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 73563,
+      "covered": 84,
+      "unknown": 27,
+      "supports": 17,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 103098,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 104248,
+      "covered": 13,
+      "unknown": 98,
+      "supports": 2,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 104270,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 106877,
+      "covered": 76,
+      "unknown": 35,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 108032,
+      "covered": 95,
+      "unknown": 16,
+      "supports": 24,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 108053,
+      "covered": 89,
+      "unknown": 22,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 122063,
+      "covered": 14,
+      "unknown": 97,
+      "supports": 3,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 122453,
+      "covered": 99,
+      "unknown": 12,
+      "supports": 24,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 123718,
+      "covered": 77,
+      "unknown": 34,
+      "supports": 14,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 123740,
+      "covered": 78,
+      "unknown": 33,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 124058,
+      "covered": 14,
+      "unknown": 97,
+      "supports": 3,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 126593,
+      "covered": 90,
+      "unknown": 21,
+      "supports": 24,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 127881,
+      "covered": 99,
+      "unknown": 12,
+      "supports": 24,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 127903,
+      "covered": 102,
+      "unknown": 9,
+      "supports": 24,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 139473,
+      "covered": 81,
+      "unknown": 30,
+      "supports": 18,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 140853,
+      "covered": 62,
+      "unknown": 49,
+      "supports": 11,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 140876,
+      "covered": 32,
+      "unknown": 79,
+      "supports": 3,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 167063,
+      "covered": 93,
+      "unknown": 18,
+      "supports": 22,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 169583,
+      "covered": 58,
+      "unknown": 53,
+      "supports": 6,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 169605,
+      "covered": 41,
+      "unknown": 70,
+      "supports": 4,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 171301,
+      "covered": 23,
+      "unknown": 88,
+      "supports": 2,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 181797,
+      "covered": 71,
+      "unknown": 40,
+      "supports": 13,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 197571,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 198061,
+      "covered": 13,
+      "unknown": 98,
+      "supports": 2,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 198066,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 203431,
+      "covered": 76,
+      "unknown": 35,
+      "supports": 15,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 203833,
+      "covered": 92,
+      "unknown": 19,
+      "supports": 18,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 203837,
+      "covered": 92,
+      "unknown": 19,
+      "supports": 22,
+      "pass": 2,
+      "budget_stopped": true
+    },
+    {
+      "H7_index": 240463,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 246791,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 246903,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    },
+    {
+      "H7_index": 246904,
+      "covered": 0,
+      "unknown": 111,
+      "supports": 0,
+      "pass": 2,
+      "budget_stopped": false
+    }
+  ],
+  "all_local_games_freshly_replayed_by_consumer": false,
+  "matching_coverage_adopted_as_source_validity": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

@@ -23,3 +23,9 @@ Each frame has at most 111 positive rows and 24 attempted-query records across b
 Per-frame compact tables and partial children carry only freshly generated candidate selections. Final assembly checks the literal table-to-book binding and emits a finite parent only when all 111 legal child keys are present. Unknown or absent frames remain explicit. The book format uses the broad H7 colex frame, forced O7 reply and actual post-O7 board; every leaf is a free O8 reply with a flat proposal. A later cold source gate must check every selected local game, actual matching and ordinary interface.
 
 The same-frame XY shortcut is deliberately absent because these individual forced frames need not be invariant. The existing broader counter continuation is a separate run. All authority, whole-router, opening and concrete Lean completion claims remain false.
+
+## Original run recovered
+
+Run49082000726/job150978909442 completed successfully at checkpoint139. The frozen receiver authenticates370 original members totaling1,665,068 bytes. Root reproduced all19 synthetic cases before the first original-log retrieval. A later shared V8 cache reset required a second retrieval of that same log; its448,174-byte length and SHA256 matched exactly. Discovery was not rerun.
+
+The52 parents have3,197 candidate-covered H8 children and2,575 unknown, with692 retained rows. H7 parents494 and55798 have complete literal111-key candidate trees. The other50 remain explicit partial candidates. All10 managed processes completed normally. recovery001 contains the exact originals, all receiver inputs, byte/Git index and independent review. A cold ordinary source gate is still required before any parent is counted as a completed strategy.

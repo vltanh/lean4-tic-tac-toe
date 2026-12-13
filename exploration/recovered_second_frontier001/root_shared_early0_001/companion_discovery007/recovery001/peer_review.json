@@ -1,0 +1,84 @@
+{
+  "format": "COMPANION-DISCOVERY007-INDEPENDENT-RECOVERY-REVIEW-V1",
+  "result": "PASS_STATIC_CANDIDATE_RECOVERY_CONTRACT",
+  "reviewed": {
+    "delivery": {
+      "git_blob": "f18c4bb6b8aa2560d81ed12fc61cc49878671e09",
+      "bytes": 3645,
+      "sha256": "83dece96e05fe6aa879a9a669eae4413bad7378ff3151c536fd382d0d266eb8d"
+    },
+    "decoder": {
+      "git_blob": "78cbd3a99726cb97f9bd371ba3143bf776a76543",
+      "bytes": 4387,
+      "sha256": "bad789f2fa0d7c783f5f47a2090b03bba386177f7e26e4c1ffdc08559da6aaa0"
+    },
+    "consumer": {
+      "git_blob": "14e4e446705b25ebfb650678ae58662d756b945c",
+      "bytes": 12556,
+      "sha256": "9a8b6991a07f5f8b5947a03539ad04691cb4950d6386826cfd19f0d61c1dfa84"
+    },
+    "source_binding": {
+      "git_blob": "45e157df86d14c221a04cb233b2c5e1e9d4a2faa",
+      "bytes": 347,
+      "sha256": "555a45b0b0539daed93f782343fa874a0344fb7d1ef1e02c1faecccdad9971d5"
+    },
+    "producer_worker": {
+      "git_blob": "451581a9aa080e8e95a1142062ba8b466592b082",
+      "bytes": 28009,
+      "sha256": "1db23904e38a0083c7995d5ef0e1d7af12e2b830ffe7f36fc3588b55b3d199e4"
+    },
+    "producer_driver": {
+      "git_blob": "f3f6aca3d60a82f13be64bcdca9ff0f16a73a90d",
+      "bytes": 7962,
+      "sha256": "cd2d678c348c47de8bc7082077204529068964890350df924f3153e3944b3680"
+    },
+    "seed": {
+      "git_blob": "c3ab344b3e7311546fb3a8d26bab6d31871b32de",
+      "bytes": 498804,
+      "sha256": "95be43c07fe14154acbeae9f82be1565ba651ede9fda8187873e332882843211"
+    },
+    "pins": {
+      "git_blob": "84daa31975330e83e3cd334dec239904fcf67076",
+      "bytes": 114449,
+      "sha256": "cc08534369767bdf56ef98347d0f0ed5d6ea2e69eea01214e906e233d35fe207"
+    },
+    "synthetic_tests": {
+      "git_blob": "92aff94db5a55e38092e9d608765425b7d37d4ab",
+      "bytes": 11567,
+      "sha256": "193952aeec80529a590349f8b0891298843eb1c05f9d34803979e97538464687"
+    }
+  },
+  "checks": {
+    "all_nine_recovery_file_pins_checked": true,
+    "full_decoder_and_consumer_read": true,
+    "producer_snapshot_finalize_and_export_contracts_compared": true,
+    "exact_bound_original_source": {
+      "run_id": 49082000726,
+      "job_id": 150978909442,
+      "head_sha": "5fa212a8aeeeff37de5fe9b85df442b90712f5ef",
+      "run_attempt": 1
+    },
+    "frozen_seed_frames": 52,
+    "frozen_seed_rows": 650,
+    "all_parent_colex_and_forced_reply_sets_independently_checked": true,
+    "legal_X8_cells_per_frame": 111,
+    "total_interfaces": 5772,
+    "selector_bounds": "Exactly111 integer tokens, zero or a retained-row index",
+    "selected_leaf_binding": "For each legal X8 cell, the chosen row supplies exactly one legal O8 reply and its literal axis/mask pair; the partial node must equal the reconstructed book and sorted missing cells",
+    "bitset_binding": "The full14-byte unknown bitset, pin, base64 and set count must equal the reconstruction; the unused high bit is therefore zero",
+    "finite_binding": "Final entries equal exactly the complete111-key reconstructed parents; target52 and unknown/absent partitions must agree",
+    "empty_members": "Explicit zero-byte branches preserve empty process logs and journals without calling the nonempty-only base64 helper",
+    "interrupted_behavior": "Failed or incomplete managed runs remain diagnostics; absent frames count as111 unknown interfaces; torn journals are tolerated only diagnostically; contradictory snapshots are rejected",
+    "transport_bounds": "16MiB original log,8MiB gzip,24MiB envelope,512 members,2MiB/member and16MiB aggregate; declared member lengths and aggregate checked before decoding, gzip ISIZE checked before inflate",
+    "identity_handoff": "The frozen decoder authenticates source identity and returns the external binding pin. The consumer receives that exact decoded object and the same observed metadata."
+  },
+  "validation": {
+    "existing_19_synthetic_cases_read": true,
+    "existing_suite_reexecuted": false,
+    "original_outputs_read": false,
+    "Python_or_native_execution": false,
+    "local_game_validity_replayed": false,
+    "matching_validity_replayed": false
+  },
+  "scope": "Literal candidate metadata and byte provenance only. No source, ordinary opening, whole H6 router or concrete Lean instance is accepted."
+}

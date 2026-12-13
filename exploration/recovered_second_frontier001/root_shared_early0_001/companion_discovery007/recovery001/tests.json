@@ -1,0 +1,118 @@
+{
+  "format": "COMPANION-DISCOVERY007-SYNTHETIC-TESTS-V1",
+  "synthetic_metadata_only": true,
+  "original_outputs_read": false,
+  "status": "PASS_19_CASES",
+  "tests": [
+    {
+      "index": 0,
+      "name": "normal 52 unknown frames",
+      "result": "PASS"
+    },
+    {
+      "index": 1,
+      "name": "one literal complete candidate parent",
+      "result": "PASS"
+    },
+    {
+      "index": 2,
+      "name": "occupied O8 selector",
+      "result": "REJECTED",
+      "reason": "Error: Actual O8 reply"
+    },
+    {
+      "index": 3,
+      "name": "missing legal child",
+      "result": "REJECTED",
+      "reason": "Error: Literal partial book"
+    },
+    {
+      "index": 4,
+      "name": "changed leaf value",
+      "result": "REJECTED",
+      "reason": "Error: Literal partial book"
+    },
+    {
+      "index": 5,
+      "name": "finite unknown overlap",
+      "result": "REJECTED",
+      "reason": "Error: Unknown parent partition"
+    },
+    {
+      "index": 6,
+      "name": "wrong frame",
+      "result": "REJECTED",
+      "reason": "Error: Exact frame"
+    },
+    {
+      "index": 7,
+      "name": "false report coverage",
+      "result": "REJECTED",
+      "reason": "Error: Report counts"
+    },
+    {
+      "index": 8,
+      "name": "unissued positive row",
+      "result": "REJECTED",
+      "reason": "Error: Every retained row was journaled"
+    },
+    {
+      "index": 9,
+      "name": "normal frame missing",
+      "result": "REJECTED",
+      "reason": "Error: Normal missing frame"
+    },
+    {
+      "index": 10,
+      "name": "interrupted process is diagnostic only",
+      "result": "PASS"
+    },
+    {
+      "index": 11,
+      "name": "wrong observed source",
+      "result": "REJECTED",
+      "reason": "Error: Observed exact source"
+    },
+    {
+      "index": 12,
+      "name": "wrong source input pin",
+      "result": "REJECTED",
+      "reason": "Error: Frozen inputs"
+    },
+    {
+      "index": 13,
+      "name": "interrupted envelope",
+      "result": "REJECTED",
+      "reason": "Error: Complete envelope"
+    },
+    {
+      "index": 14,
+      "name": "oversize declared gzip",
+      "result": "REJECTED",
+      "reason": "Error: Pin shape"
+    },
+    {
+      "index": 15,
+      "name": "ISIZE rejected before inflate",
+      "result": "PASS"
+    },
+    {
+      "index": 16,
+      "name": "oversize member before decoding",
+      "result": "REJECTED",
+      "reason": "Error: Pin shape"
+    },
+    {
+      "index": 17,
+      "name": "member declared length mismatch",
+      "result": "REJECTED",
+      "reason": "Error: Member preallocation length"
+    },
+    {
+      "index": 18,
+      "name": "duplicate chunk ordinal",
+      "result": "REJECTED",
+      "reason": "Error: Exact chunk ordinal"
+    }
+  ]
+}
