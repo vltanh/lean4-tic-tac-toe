@@ -1,0 +1,58 @@
+{
+  "format": "RETIMING44-FOUR-CHILD-CORE-GATE-DRAFT-V2",
+  "bound_completed_children": false,
+  "finite22_acceptance_pending": true,
+  "source_execution_claimed": false,
+  "independent_geometry_reproduced": true,
+  "peer_core_review": "56ddb45aded62f6a97a40f55bcd2522a2d331c93",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/__init__.py",
+      "git_blob": "a1420c685058f4f3ac504a65cf201dc50791bee3",
+      "bytes": 85,
+      "sha256": "5500fb3ccb9e2caa21f031e362d8c8f62dff0c53a8b4fcf8e8acd20a872c35cd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/domains.py",
+      "git_blob": "3a93915d75071865576d0cae20c99018479813cc",
+      "bytes": 6700,
+      "sha256": "b04d5364c734f9e8c9dbb1ed0406af5ec608b724d7228ffcc28de34810fc2cf3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/common.py",
+      "git_blob": "b2c0086d67cde6e8a19ced5a81fa580f6e5c1591",
+      "bytes": 14151,
+      "sha256": "93358a69179b0bcbc36e256caf694683c003e28b164221055105f4de9e545fce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/source.py",
+      "git_blob": "7d9378949d60f3d9be39026df2994be2eda83240",
+      "bytes": 14992,
+      "sha256": "efcd7e8242ded12493ebf5f53225ac36b9ab26c59c9bf76048bc6d693a4e03c0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/verify.py",
+      "git_blob": "4506df9d52caccda18d256c82b1c54ca083adbcb",
+      "bytes": 20871,
+      "sha256": "10d1425519df95c7a83ffca8fb01d090c4a4b1f7a17e978dfabf49fb17b5acf9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/derive_expected.js",
+      "git_blob": "a72b0e0bd4bb8875c71d878e7a8f1ef594625765",
+      "bytes": 3762,
+      "sha256": "ead343c76c67f7896727a25ef7d4aee9a9ec0c37e03ed61b2ccbe4e61ca5e01f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/expected_geometry.json",
+      "git_blob": "c21c13754b931ef392c699f6943d52e1b689987a",
+      "bytes": 41185,
+      "sha256": "2f7fa07fbffd741c647d5f3a7216d40f3e5dbfc93a4664e45106d32e5025268b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/retiming44_adapter002/expected_fixture_plan.json",
+      "git_blob": "87476f21c03678acfc97f4c19a10e8ed0716dfdb",
+      "bytes": 5730,
+      "sha256": "a103751d38a1efbc669a69333a079c94788a640037bf8632220c9517d2648d66"
+    }
+  ]
+}
