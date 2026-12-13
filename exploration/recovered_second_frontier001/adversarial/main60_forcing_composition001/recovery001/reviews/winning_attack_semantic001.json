@@ -1,0 +1,71 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-RECOVERY-SEMANTIC-READONLY-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "proposed_path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/recovery001/reviews/winning_attack_semantic001.json",
+  "scope": "Domain, policy structure and preservation, partial/current-input boundaries, and local/global terminal digests. Decoder, streaming SHA and actual-result decoding are separate.",
+  "reviewed_files": {
+    "check.js": {
+      "git_blob": "f06299708d5f1a4796ca9bc5f32e4ed507db3305",
+      "bytes": 26644,
+      "sha256": "fd61342381d6c308b6fd2116513634c7b575481dde2388c819a2040bbb21f079"
+    },
+    "references.json": {
+      "git_blob": "91069c728d1fd8665262ba57938cd9aec535bc1b",
+      "bytes": 4246,
+      "sha256": "fd13418a17d17f1eda5077b940081ce621fb8cba5fe76f8570fada39497056eb"
+    },
+    "authority.json": {
+      "git_blob": "6b65db279891827890a349932db0e7b1d8eee108",
+      "bytes": 60566,
+      "sha256": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49"
+    }
+  },
+  "frozen_producer_core": {
+    "map": {
+      "git_blob": "4beb7051206be732939d060e21d1b569a4e9f6b9",
+      "bytes": 3472,
+      "sha256": "ff4f5a64d2232e01f9fc366cf26b8fb16463262e516382b1a92fa02b593bf799"
+    },
+    "unchanged_files": 10,
+    "prior_core_audit": {
+      "git_blob": "43709040d49b15eb078829faf0f42e76f4b847e2",
+      "bytes": 11182,
+      "sha256": "4a4fd40dc65c2b3f98d2a79cb87b5d5bf20664d96b42149bbb37607ec6dcb006"
+    }
+  },
+  "evidence": {
+    "git_blob": "846f99f95e7137798a00bdd7b8cea9704f1440d1",
+    "bytes": 2945,
+    "sha256": "6339a23716ad43108558d1d93134dcf52f346a59166c56aae757cb0c205e4601"
+  },
+  "checks": [
+    "Read the complete 26,644-byte checker. It binds the exact run, job, head, workflow and output prefix in the final reference map, separately from API success.",
+    "All seven referenced inputs match immutable Git/byte/SHA256 pins. All ten reviewed producer core files are unchanged. The accepted 96 receipt's entire 95-input map must remain within the 135 current static pins.",
+    "Independent 109-line geometry regenerates every selected colex board, forced O7 and all 2,963 indices. The per-line bound after O7 proves all 328,893 X8 arrivals quiet. The exact 24 slices are 23 × 128 + 19, without duplicated or omitted roots.",
+    "Closures independently recompute to 135 static,136 prepared,184 exported,140 per cold batch and 259 for the family. The aggregate adds all 24 source/receipt/performance triples and all 48 original source-member identities.",
+    "Every root binds exact actual X7/O7, all 111 legal book keys, legal O8 and a flat policy. No H9 node is admitted. All 96 repaired roots equal accepted repaired payloads; all 10526 old repair leaves are unchanged, and the exact 130 aliases regroup into 74 physical boards with identical values.",
+    "Local transcripts are recomputed from sorted actual [X8,O8,certificate] records. Their batch/root/arrival concatenation determines the global digest, including all 328893 binding occurrences.",
+    "Each shard requires its exact current 140-pin closure, completed indices/depth 1,111 n callbacks/terminals, forced-reply and no-shortcut invariants, two full-board DRAW fixtures, loaded-code pins and bounded performance. A receipt missing its performance can preserve a completed shard but cannot establish the aggregate.",
+    "The source index requires all 24 source/receipt/performance triples. The final receipt is compared as an exact reconstructed object:2963 roots,328893 callbacks/terminals,48 DRAW fixtures, global digest, repaired subset,259 pins and no-whole-main 60 scope.",
+    "Incomplete outputs remain diagnostic-only, candidate-only or an explicit current cold subset. Missing sources cannot carry a receipt; missing composition cannot carry cold completion; absent final receipt cannot claim the full forcing complement. A green job alone is insufficient.",
+    "The producer's all 328763-old-leaf preservation claim is distinguished from this consumer's independent 10526-leaf comparison. Original 48 source payloads remain artifact-only here: exact restore hashes/provenance are checked, but those bytes are not independently replayed.",
+    "Driver order remains restore,compose,24 isolated cold gates,aggregate; reported completion requires all 27 clean exits. Allocation validity comes from the frozen producer's fresh cold gate, not structural recovery alone."
+  ],
+  "findings": [],
+  "execution": {
+    "small_V8_pin_and_closure_checks": true,
+    "previous_independent_geometry_reused": true,
+    "actual_result_tests_available_at_review": false,
+    "large_log_or_bundle_decoded": false,
+    "Python_or_native_execution": false,
+    "certificate_replay": false,
+    "peer_files_changed": false,
+    "refs_changed": false
+  },
+  "limitations": [
+    "Final decoder6651fd5d and streamingSHA are identified by the final reference map but outside this semantic review.",
+    "Live recovery and actual-output mutations must be recorded separately."
+  ],
+  "result_scope": "Static consumer PASS only; no independent allocation or opening theorem."
+}

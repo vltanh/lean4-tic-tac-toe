@@ -1,0 +1,168 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-RECOVERY-DERIVATION-V1",
+  "decoder": {
+    "donor": {
+      "git_blob": "a2be619df7005efa31ad3277cd4146e4cb8f3f6d",
+      "bytes": 6474,
+      "sha256": "7c495713836602eab517e2abd3d6d130d46d70b1d9567788a566c1b7101fd451"
+    },
+    "target": {
+      "git_blob": "6651fd5d22b6915a6ce37e7184589c3269b5e708",
+      "bytes": 6836,
+      "sha256": "d10c9b61348e9fe00f0cd730b9d7d7e4feab9935ff8c8beee735638c46231d26"
+    },
+    "replacements": [
+      {
+        "before": "decodeMain60AllResidualH8Log",
+        "after": "decodeMain60ForcingCompositionLog",
+        "count": 1
+      },
+      {
+        "before": "tag=\"MAIN60_ALL_RESIDUAL_H8_BUNDLE\"",
+        "after": "tag=\"MAIN60_FORCING_COMPOSITION_BUNDLE\"",
+        "count": 1
+      },
+      {
+        "before": "MAIN60-ALL-RESIDUAL-H8-LOG-ENVELOPE-V1",
+        "after": "MAIN60-FORCING-COMPOSITION-LOG-V1",
+        "count": 1
+      },
+      {
+        "before": "ok(h.candidate_only===true&&h.complete_source===false,\"Envelope scope\");",
+        "after": "ok(h.whole_main60_complete===false&&h.native_queries===0&&typeof h.complete_forcing_family===\"boolean\",\"Envelope scope\");",
+        "count": 1
+      },
+      {
+        "before": "candidate_validation_error",
+        "after": "validation_error",
+        "count": 5
+      },
+      {
+        "before": "6*1024*1024",
+        "after": "12*1024*1024",
+        "count": 3
+      },
+      {
+        "before": "48*1024*1024",
+        "after": "96*1024*1024",
+        "count": 2
+      },
+      {
+        "before": "h.members<=128",
+        "after": "h.members<=256",
+        "count": 1
+      },
+      {
+        "before": "h.cold_checked_roots<=96",
+        "after": "h.cold_checked_roots<=2963",
+        "count": 1
+      },
+      {
+        "before": "value.format===\"MAIN60-ALL-RESIDUAL-H8-EXPORT-V1\"&&value.candidate_only===true&&value.complete_source===false",
+        "after": "value.format===\"MAIN60-FORCING-COMPOSITION-EXPORT-V1\"&&value.validation_only===true&&value.whole_main60_complete===false&&value.native_queries===0",
+        "count": 1
+      },
+      {
+        "before": "   const fixed=new Set([\"seed.json\",\"targets.json\",\"bootstrap.json\",\"artifact_api.json\",\"preflight.json\",\"inputs.json\",\"candidate.json\",\n    \"missing.json\",\"report.json\",\"positive.jsonl\",\"attempts.jsonl\",\"results.jsonl\",\n    \"verified.json\",\"verification_performance.json\",\"driver_report.json\",\"failure.txt\",\"termination_preflight.json\"]);\n",
+        "after": "   const fixed=new Set([\"bootstrap.json\",\"artifact_api.json\",\"composition.json\",\"grafts.json\",\"source_index.json\",\n    \"verified.json\",\"performance.json\",\"driver_report.json\",\"failure.txt\",\"termination_preflight.json\"]);\n",
+        "count": 1
+      },
+      {
+        "before": "||name.includes(\".torn.\")",
+        "after": "",
+        "count": 1
+      },
+      {
+        "before": "/^source\\/batch-(?:[01][0-9]|2[0-3])\\/(?:candidate|targets)\\.json$/.test(name)",
+        "after": "/^batches\\/batch-(?:[01][0-9]|2[0-3])\\/(?:source\\.json|verified\\.json|verification_performance\\.json|[^/]+\\.(?:next|pending))$/.test(name)",
+        "count": 1
+      },
+      {
+        "before": "total<=32*1024*1024",
+        "after": "total<=64*1024*1024",
+        "count": 1
+      },
+      {
+        "before": "   ok(value.source_fanout_run===49033182951&&value.source_zip_artifact_only===true&&same(value.repair_parent_indices,[2459,2817,2903,2908,6478,6480,6484,6527,6915,120220,149698,558692,636223,690182,690263,854893,1089799,1089868,1089874,1128938,1311418,1466933,1503870,1503939,1503945,2556559,2556628,2556634,2764228,2808583,2810347,2845328,2845421,2851218,2853610,2853633,2913935,3009353,3211988,3254568,3255405,3255423,3323329,3323398,3323404,3338449,3338793,3351982,3355573,3364728,3379389,3379733,3380217,3380218,3380220,3380231,3380242,3380849,3380873,3381154,3381178,3381508,3395872,3396727,3454258,3833231,4422644,4422713,4422719,4552099,5773933,5917169,5918573,5918597,6027582,6914709,6914778,6914784,7037057,7057324,7058728,7058752,7153713,7153729,7153735,7153736,7153767,7153782,7153788,7153792,7153793,7153802,7160139,7160144,7160153,7160228]),\"Exact96-parent source subset\");\n",
+        "after": "   ok(value.source_fanout_run===49033182951&&value.repair_run===49045232128&&value.original_source_zip_artifact_only===true,\"Exact original source runs\");\n   ok(u.object(value.original_source_files_artifact_only)&&Object.keys(value.original_source_files_artifact_only).length<=48,\"Original source pins\");\n   for(const[name,pin]of Object.entries(value.original_source_files_artifact_only)){\n    ok(/^source\\/batch-(?:[01][0-9]|2[0-3])\\/(?:candidate|targets)\\.json$/.test(name),\"Original source path\");u.pinShape(pin,16*1024*1024);\n   }\n",
+        "count": 1
+      },
+      {
+        "before": "value.all_partial_policies_and_full_journals_included===true",
+        "after": "value.all_available_composed_policies_included===true",
+        "count": 1
+      },
+      {
+        "before": "value.cold_checked_indices.every(i=>Number.isSafeInteger(i)&&value.repair_parent_indices.includes(i))",
+        "after": "value.cold_checked_indices.every(i=>Number.isSafeInteger(i)&&i>=0&&i<7160245)",
+        "count": 1
+      },
+      {
+        "before": "value.candidate_subset_complete===false",
+        "after": "value.candidate_family_complete===false&&value.complete_forcing_family===false",
+        "count": 1
+      },
+      {
+        "before": "   if(accepted)ok(accepted.compressedBase64===compressedBase64",
+        "after": "   ok(typeof value.prepared_inputs_valid===\"boolean\"&&typeof value.candidate_family_complete===\"boolean\"&&typeof value.complete_forcing_family===\"boolean\",\"Completion flags\");\n   ok(value.complete_forcing_family===active.header.complete_forcing_family,\"Family flag identity\");\n   if(value.complete_forcing_family)ok(value.prepared_inputs_valid&&value.candidate_family_complete&&value.validation_error===null&&value.cold_checked_indices.length===2963,\"Complete-family prerequisites\");\n   if(accepted)ok(accepted.compressedBase64===compressedBase64",
+        "count": 1
+      },
+      {
+        "before": "data.length<=112*1024*1024",
+        "after": "data.length<=16*1024*1024",
+        "count": 1
+      },
+      {
+        "before": "   u.checked(packed,active.header.gzip,12*1024*1024);\n   const raw=u.gunzip64(compressedBase64);",
+        "after": "   u.checked(packed,active.header.gzip,12*1024*1024);\n   ok(packed.length>=18,\"GZIP minimum length\");\n   const z=packed.length,isize=(packed[z-4]|packed[z-3]<<8|packed[z-2]<<16|packed[z-1]<<24)>>>0;\n   ok(isize===active.header.json.bytes&&isize<=96*1024*1024,\"GZIP ISIZE matches bounded raw header before inflate\");\n   const raw=u.gunzip64(compressedBase64);",
+        "count": 1
+      }
+    ],
+    "exact_reproduction": true
+  },
+  "stream_sha256": {
+    "donor_codec": {
+      "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "bytes": 5736,
+      "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+    },
+    "target": {
+      "git_blob": "f89acd9f7e8a443ade039f5c15bdbeb9f156c1b4",
+      "bytes": 2628,
+      "sha256": "f4eac91897575cafa2a77ce56565118c674533790e2f712c3289b4acd8b75ce1"
+    },
+    "constants_initial_state_rotations_and_compression_body_exact": true,
+    "change": "Use the same64 compression rounds with a reusable64-word schedule,64-byte residual buffer, incremental length and final SHA padding. Enforce128MiB total and one finalization.",
+    "canonical_terminal_stream_bound_bytes": 39796053,
+    "regression_comparisons": 126
+  },
+  "semantic_checker": {
+    "target": {
+      "git_blob": "f06299708d5f1a4796ca9bc5f32e4ed507db3305",
+      "bytes": 26644,
+      "sha256": "fd61342381d6c308b6fd2116513634c7b575481dde2388c819a2040bbb21f079"
+    },
+    "new_from_frozen_producer": true,
+    "scope": "Exact input unions, literal domain, accepted96 retained values/130 aliases, local and global terminal transcript, current receipts and explicit partial states. No certificate replay; original48 raw inputs remain artifact-only."
+  },
+  "tests": {
+    "script": {
+      "git_blob": "a339e4c54c10cbe3f37c3ea59a28af7105f90dae",
+      "bytes": 11486,
+      "sha256": "db9b56ac3a2a305188ae8586ef458b3713b54d3388b7383c4b3ec582b6a10dfd"
+    },
+    "result": {
+      "git_blob": "ae7f58d9174ec5d77edf2123483b946473be5881",
+      "bytes": 4747,
+      "sha256": "4bcc1fbfb1d3e8d776109565edc7853f36626b2e2e7f99f4113c7f874095d065"
+    },
+    "synthetic_partial_cases": 37,
+    "stream_comparisons": 126,
+    "actual_output_tested": false
+  },
+  "references": {
+    "git_blob": "91069c728d1fd8665262ba57938cd9aec535bc1b",
+    "bytes": 4246,
+    "sha256": "fd13418a17d17f1eda5077b940081ce621fb8cba5fe76f8570fada39497056eb"
+  }
+}

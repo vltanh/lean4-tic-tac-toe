@@ -1,0 +1,1022 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-ARTIFACT-ONLY-INPUTS-V1",
+  "scope": "Exact original source policy/target bytes required by the complete family receipt; omitted from the compact stdout export.",
+  "source": {
+    "run_id": 49050590217,
+    "job_id": 150878471363,
+    "run_attempt": 1,
+    "head_sha": "9fb0b3b6ed3597cee56748b39bbdf6efece9d61a",
+    "output": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1"
+  },
+  "source_map": {
+    "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/inputs/source_map.json",
+    "git_blob": "d1c56c16121fb86bf3bca2a09d8f09b234aa110a",
+    "bytes": 153199,
+    "sha256": "9be0dfb2cc29b583bc23c753e1472cb3a0bc972f58edec08186e836115e32cef"
+  },
+  "artifact": {
+    "id": 16644876436,
+    "name": "main60-fanout-observer-49039922485-1",
+    "bytes": 110453370,
+    "sha256": "121d5e4489c16a661ee9be98381398b3e78588903aed373d23813189d09aaaf0",
+    "observer_run": 49039922485,
+    "observer_head": "b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa"
+  },
+  "file_count": 48,
+  "total_bytes": 20260805,
+  "expected_complete_receipt_inputs": 259,
+  "other_expected_receipt_inputs": 211,
+  "files": {
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-00/candidate.json": {
+      "bytes": 865268,
+      "sha256": "d9675e76612fc0bb2a4ac08e95f8bc4c6fde6588012b62e32c99df4789c92e51"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-00/targets.json": {
+      "bytes": 12975,
+      "sha256": "af5b650427f2c266fa350d91f56403e5d29d3cefa4997580f726d13a74d70308"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-01/candidate.json": {
+      "bytes": 864588,
+      "sha256": "3de6a0e718d26a14550cacba69dec75679efaad7abd33ca2813d712402760454"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-01/targets.json": {
+      "bytes": 13242,
+      "sha256": "7edefa6501dab50594f17f9c2c87e483e17ee66852faa38a977a1179384ad013"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-02/candidate.json": {
+      "bytes": 864245,
+      "sha256": "02cb4f5f7e35e06eeb17f9117aa2cf2c7c2baa370a8daa43021ce65b86b78a31"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-02/targets.json": {
+      "bytes": 13494,
+      "sha256": "876696b9b2afd33ecb87ed2c2fee119121292a90b1767e6054ae242dcc0ba882"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-03/candidate.json": {
+      "bytes": 865867,
+      "sha256": "7564d40bfa892f66213f352d9f6ae72ed0aa5e67d897802834eaddf926ab445d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-03/targets.json": {
+      "bytes": 13585,
+      "sha256": "f8af01c44dda430158b9d3fca9f0e54ed1bdf566e4ead6f80bfc5ad62bcdb8eb"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-04/candidate.json": {
+      "bytes": 863050,
+      "sha256": "2caf3d9fd88bf60567c194761c940e01ba14e9a05656627e9c5acf1b3a915a37"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-04/targets.json": {
+      "bytes": 13649,
+      "sha256": "3bdffbe74d5124f58b098cce4364aafa04fea71fedf9a5f2d0fdf357aa355ea4"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-05/candidate.json": {
+      "bytes": 864701,
+      "sha256": "cfb843642f4220924716587b92b9a68577169b19ace925ca49b12b9a07f682ab"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-05/targets.json": {
+      "bytes": 13845,
+      "sha256": "471d5ac85718cec2ed1353c1a6eef2dc34ecb71730d8318f36715f287bd25351"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-06/candidate.json": {
+      "bytes": 865743,
+      "sha256": "e9294ff29f7943e2a55ad4b95c6c0e059539e408b2761a3a50f03c1e0c6fe8d5"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-06/targets.json": {
+      "bytes": 13913,
+      "sha256": "f085064426189b24a88cc8b22e712a8ee65c4ea5749e5ac9f0a12a003e6d91da"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-07/candidate.json": {
+      "bytes": 863413,
+      "sha256": "214eab45532ca18a1409c2d7416a95727d56152dff06a96c816f665f9fd68349"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-07/targets.json": {
+      "bytes": 13932,
+      "sha256": "7a7ad51e8a7021c2d43e245082954122ac117b9af5c030e528d1bd2e6d753e3c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-08/candidate.json": {
+      "bytes": 864941,
+      "sha256": "a628f298db379afc6caab5392ffe98d742833b6aade846f38599c801f0737468"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-08/targets.json": {
+      "bytes": 14042,
+      "sha256": "d33b16c7168571b971467777cacbcc4fd7bc675c1c14694b47a7bb5fd930e186"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-09/candidate.json": {
+      "bytes": 866224,
+      "sha256": "22041ab011897e4f1cb451bba453d16c8bc99922c0ca59009c6ef280640dec72"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-09/targets.json": {
+      "bytes": 14076,
+      "sha256": "ade3a392fec987719193a175ecb537ba7fcc8b2b2767a3493fd1630e376a7899"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-10/candidate.json": {
+      "bytes": 865461,
+      "sha256": "7eef483f71e2c00049e78c38622c33d2a8924e7d17fcfb0f12335998f0567f7c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-10/targets.json": {
+      "bytes": 14061,
+      "sha256": "775f009270b0d0a3ba783109e7fb7151a041abfc0d6d1f08ba0d1ce9d4f26cc3"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-11/candidate.json": {
+      "bytes": 865744,
+      "sha256": "f5bde7977dd27ce36f47a8fd395a801f206b87c3ba584e9743869b9f719ed7ae"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-11/targets.json": {
+      "bytes": 14081,
+      "sha256": "7abe8e40279a73f1fa879559ee4a3bb1ca8676259242f0a25604cdb1ca072558"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-12/candidate.json": {
+      "bytes": 862702,
+      "sha256": "6b1b9ff8a4606e8e152d54ff4b82aac4c7a42bc29cc201d1fb97bbf79fdf35de"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-12/targets.json": {
+      "bytes": 14056,
+      "sha256": "7a72e1bd614e528c13ef0f14e9b95902078c8aa689fc4ac632a1ac435cb97407"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-13/candidate.json": {
+      "bytes": 864126,
+      "sha256": "2ccb047534584a5a2d898b3f9ab024caebdcb8c14fee4986b867ebf638f4372d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-13/targets.json": {
+      "bytes": 14077,
+      "sha256": "34b4202d966a1123b2e6ee0fa3c6aea9e55b40a802ceec739da8834865252f46"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-14/candidate.json": {
+      "bytes": 865035,
+      "sha256": "2edcecedfec05d4958c6c2adb9ca4422e18bc9db654e37ce5859b06c91e25196"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-14/targets.json": {
+      "bytes": 14086,
+      "sha256": "88694b155116a219e2882dc21efc72e085a12732e5857226e0f6a4da7deb147e"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-15/candidate.json": {
+      "bytes": 864150,
+      "sha256": "7bab2c246cc119fe39dec52f69c209666cbd43018b04e377abb3e80a270fa18d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-15/targets.json": {
+      "bytes": 14328,
+      "sha256": "e5b07d7ec789971ac1d7a74f28ab6744cb907e127842bca1d61d2cf5c9a88d80"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-16/candidate.json": {
+      "bytes": 862060,
+      "sha256": "6cc2840fd25829d6ceed4724c676998d546ab94c6da5d0a52c55d6e0eec8b09c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-16/targets.json": {
+      "bytes": 14193,
+      "sha256": "b9e90c9477aa0d98876dd0ecb2e8e5a37d1b123953ca9bce6ba0af13370c615c"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-17/candidate.json": {
+      "bytes": 865760,
+      "sha256": "440a9ff4d9ee9d0709eb879c8d9066d53af6a8b9a5be08075af71d12f75f0ff1"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-17/targets.json": {
+      "bytes": 14404,
+      "sha256": "328119dc9cf87a2b8da89998ca0a178f02a403d0fb4275008abd37ecf4f55d58"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-18/candidate.json": {
+      "bytes": 866390,
+      "sha256": "ee171b4f2513559c2454dc8f35521edc7167dc758efa01ff824ba4476ca82475"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-18/targets.json": {
+      "bytes": 14415,
+      "sha256": "4e5490f80b9db4790d5ec46b36d378148e8da5f6aef298a5b4271af316023778"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-19/candidate.json": {
+      "bytes": 864556,
+      "sha256": "e7b2613d15d24c5b656b900e555e475e0e2fc9c4901127cdae6ffbf89d193d2f"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-19/targets.json": {
+      "bytes": 14163,
+      "sha256": "f218593d5472a2dc4acf48146b0203a87fe6fe4b463a2b3b8387cbfb322303d3"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-20/candidate.json": {
+      "bytes": 848451,
+      "sha256": "318be83bc5750ddf9233d12f8b2d10c1433efda6e07360a540d244bffa834479"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-20/targets.json": {
+      "bytes": 14320,
+      "sha256": "c9c79c088c5d0a79e79169d2153e88aed0a4b3c9a18140e7d734651a3ee4bed4"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-21/candidate.json": {
+      "bytes": 834140,
+      "sha256": "a0f26d0569440fdde2d73152391291484bb65d12e4b7daa53fa0687fb7eabd6d"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-21/targets.json": {
+      "bytes": 14481,
+      "sha256": "3fb08866b57f7efdeddd03fd4467ea4859ce3e7548badd249b61e4efd1359e5a"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-22/candidate.json": {
+      "bytes": 834601,
+      "sha256": "9186cb514d779e3c0e5180f0aa9ecbccd60ce147f2e0182001e83848ba82a0d2"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-22/targets.json": {
+      "bytes": 14480,
+      "sha256": "da50711c3c072d447d07cc6786e39b1d4a7df300bd6b65292629e6315a7d3cc9"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-23/candidate.json": {
+      "bytes": 123999,
+      "sha256": "5f2c1c983d2c7140ba323afb183ec39e88e6fdcb68508a7a9510f6e85123de48"
+    },
+    "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-23/targets.json": {
+      "bytes": 3692,
+      "sha256": "6f70c16bba272772bb6078185d3a892a868dddf03ab508a43445c4a67523e069"
+    }
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "source_job": 150821770573,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-00",
+      "archive_member_suffix": "batch-00/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2516604,
+        "sha256": "157fb96a666694fefb71d2305a7830ac399eb33eca8cf4a8a54b3fff0ccec5f7"
+      },
+      "json": {
+        "bytes": 20665336,
+        "sha256": "2d3efb1a8f3028d5eec9e579b71f0d5e787dff08255da63dbb5fc6f67a2466ea"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-00/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865268,
+            "sha256": "d9675e76612fc0bb2a4ac08e95f8bc4c6fde6588012b62e32c99df4789c92e51"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-00/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 12975,
+            "sha256": "af5b650427f2c266fa350d91f56403e5d29d3cefa4997580f726d13a74d70308"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "source_job": 150821770989,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-01",
+      "archive_member_suffix": "batch-01/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2544061,
+        "sha256": "addb7b556033aa380f78156c497614f88598fcc7276be2e5a28860e45ff4c52c"
+      },
+      "json": {
+        "bytes": 20557263,
+        "sha256": "8b1520b3ecf455a401582992b5439cb236a4fc30eab4ec97d88959feef3ae915"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-01/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864588,
+            "sha256": "3de6a0e718d26a14550cacba69dec75679efaad7abd33ca2813d712402760454"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-01/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13242,
+            "sha256": "7edefa6501dab50594f17f9c2c87e483e17ee66852faa38a977a1179384ad013"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "source_job": 150821770972,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-02",
+      "archive_member_suffix": "batch-02/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2583972,
+        "sha256": "ca39ede5ef64621ca19ed4f1a316c76f6c0bc76386dced515dd54ce273c20cfc"
+      },
+      "json": {
+        "bytes": 20773811,
+        "sha256": "48771d114dc04e7b1e4477c301f1a5ca21b375321342e24875a5bd8949946af0"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-02/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864245,
+            "sha256": "02cb4f5f7e35e06eeb17f9117aa2cf2c7c2baa370a8daa43021ce65b86b78a31"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-02/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13494,
+            "sha256": "876696b9b2afd33ecb87ed2c2fee119121292a90b1767e6054ae242dcc0ba882"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "source_job": 150821770835,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-03",
+      "archive_member_suffix": "batch-03/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2594068,
+        "sha256": "8eec0588b3399b1d2f65670d98f2c329154a84ba79986f199758ffb5e8f9b86b"
+      },
+      "json": {
+        "bytes": 20789137,
+        "sha256": "74ca1cfb3a6761c9c99b4a1411bc4ac8f16ec1496109644b78394d99e47c85ed"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-03/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865867,
+            "sha256": "7564d40bfa892f66213f352d9f6ae72ed0aa5e67d897802834eaddf926ab445d"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-03/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13585,
+            "sha256": "f8af01c44dda430158b9d3fca9f0e54ed1bdf566e4ead6f80bfc5ad62bcdb8eb"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "source_job": 150821770883,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-04",
+      "archive_member_suffix": "batch-04/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2434908,
+        "sha256": "bebda15d13339f15decdad08a88f935a01ba5e3b93be7603f4bb348991f736d2"
+      },
+      "json": {
+        "bytes": 19491399,
+        "sha256": "8bbaed4dadb5cdd693ff978202c4f6810288e530a06a01ef3c24d1f403515f75"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-04/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 863050,
+            "sha256": "2caf3d9fd88bf60567c194761c940e01ba14e9a05656627e9c5acf1b3a915a37"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-04/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13649,
+            "sha256": "3bdffbe74d5124f58b098cce4364aafa04fea71fedf9a5f2d0fdf357aa355ea4"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "source_job": 150821770996,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-05",
+      "archive_member_suffix": "batch-05/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2611555,
+        "sha256": "d09e44a781ebee06ea6ffd2b46f6bf3e59835fa90fa4abc4857b838a81595b5d"
+      },
+      "json": {
+        "bytes": 20916087,
+        "sha256": "df16e9eff4e9e31da892932bd62cb6b4cc656522b9dea23cda1a4647dcfbb051"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-05/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864701,
+            "sha256": "cfb843642f4220924716587b92b9a68577169b19ace925ca49b12b9a07f682ab"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-05/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13845,
+            "sha256": "471d5ac85718cec2ed1353c1a6eef2dc34ecb71730d8318f36715f287bd25351"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "source_job": 150821770890,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-06",
+      "archive_member_suffix": "batch-06/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2355724,
+        "sha256": "357057a2f9977b61cfadc4278460a7db45abb44f1f4804e01846c17aafaba39b"
+      },
+      "json": {
+        "bytes": 18909247,
+        "sha256": "f8ad9a6e070c4c542cd4178608ffbe7aa47eb29ec3aa97636577481f0c917f79"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-06/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865743,
+            "sha256": "e9294ff29f7943e2a55ad4b95c6c0e059539e408b2761a3a50f03c1e0c6fe8d5"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-06/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13913,
+            "sha256": "f085064426189b24a88cc8b22e712a8ee65c4ea5749e5ac9f0a12a003e6d91da"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "source_job": 150821770858,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-07",
+      "archive_member_suffix": "batch-07/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2416195,
+        "sha256": "a288ef057daa011cdc469995041861ff2b1d6f219c2ef043fdb0e760cef8e7a4"
+      },
+      "json": {
+        "bytes": 19580166,
+        "sha256": "6f2d0eb3d813e3417421685003a3549bbc9f40328e1cf183b25d6024c7849aef"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-07/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 863413,
+            "sha256": "214eab45532ca18a1409c2d7416a95727d56152dff06a96c816f665f9fd68349"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-07/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 13932,
+            "sha256": "7a7ad51e8a7021c2d43e245082954122ac117b9af5c030e528d1bd2e6d753e3c"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "source_job": 150821770903,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-08",
+      "archive_member_suffix": "batch-08/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2269542,
+        "sha256": "3add523c95e9cffb0cb22942c69a5a425f4e5f35863b241b1a4d23ea09a743f7"
+      },
+      "json": {
+        "bytes": 18162963,
+        "sha256": "fb08dacb0a6252e855dabf83a84cdc0a2be7eb3616c2612e3abcbf54d0ded53f"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-08/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864941,
+            "sha256": "a628f298db379afc6caab5392ffe98d742833b6aade846f38599c801f0737468"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-08/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14042,
+            "sha256": "d33b16c7168571b971467777cacbcc4fd7bc675c1c14694b47a7bb5fd930e186"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "source_job": 150821770898,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-09",
+      "archive_member_suffix": "batch-09/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2113979,
+        "sha256": "5c47a4f22da9bdf38dbacf4d4347fa000efc70ccddca7359c1428a405056ae48"
+      },
+      "json": {
+        "bytes": 16895823,
+        "sha256": "eb8c4df4e706c018aa084ef3cc37bc153dfbe3ef2eb8517f3f2bff58f52acfb0"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-09/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 866224,
+            "sha256": "22041ab011897e4f1cb451bba453d16c8bc99922c0ca59009c6ef280640dec72"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-09/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14076,
+            "sha256": "ade3a392fec987719193a175ecb537ba7fcc8b2b2767a3493fd1630e376a7899"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "source_job": 150821771100,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-10",
+      "archive_member_suffix": "batch-10/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2332252,
+        "sha256": "1d49b06f9c0ad99c221e57c6b18cb3168154af1b2afd5b86142936578f7ba9da"
+      },
+      "json": {
+        "bytes": 18642335,
+        "sha256": "c15725c91f30ee74941880272df28535897aaade00d0d2ed08e6976d1743eb28"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-10/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865461,
+            "sha256": "7eef483f71e2c00049e78c38622c33d2a8924e7d17fcfb0f12335998f0567f7c"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-10/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14061,
+            "sha256": "775f009270b0d0a3ba783109e7fb7151a041abfc0d6d1f08ba0d1ce9d4f26cc3"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "source_job": 150821770965,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11",
+      "archive_member_suffix": "batch-11/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2266109,
+        "sha256": "0e975d3b687549190df13cea1a43b6761e8949862da2cb852990f1546f954d2e"
+      },
+      "json": {
+        "bytes": 17779580,
+        "sha256": "90f8302047b920b5ffa03e9557ab68e17a688c15f88b13080f1ce6cf7cb4e3b9"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-11/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865744,
+            "sha256": "f5bde7977dd27ce36f47a8fd395a801f206b87c3ba584e9743869b9f719ed7ae"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-11/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14081,
+            "sha256": "7abe8e40279a73f1fa879559ee4a3bb1ca8676259242f0a25604cdb1ca072558"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "source_job": 150821771036,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-12",
+      "archive_member_suffix": "batch-12/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2591045,
+        "sha256": "b09a74ae90ca8cf807b6b1cae28ba7bef2ce3583ef57b4a97f437b5912e3c6b8"
+      },
+      "json": {
+        "bytes": 20667372,
+        "sha256": "f21b445a96e183c3a7e27b66aae253a017423c9c5a0ad4e59f2cb1ac5003b0cf"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-12/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 862702,
+            "sha256": "6b1b9ff8a4606e8e152d54ff4b82aac4c7a42bc29cc201d1fb97bbf79fdf35de"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-12/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14056,
+            "sha256": "7a72e1bd614e528c13ef0f14e9b95902078c8aa689fc4ac632a1ac435cb97407"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "source_job": 150821770958,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-13",
+      "archive_member_suffix": "batch-13/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2163518,
+        "sha256": "2eef101b06d3675343ab280494ce87a2e8422e7be86913bc4c4f107eaff8ceae"
+      },
+      "json": {
+        "bytes": 16820412,
+        "sha256": "b18f465d392131e20f4269d531e82ffa5c6d6861baa5670fcdf3af85049aff7c"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-13/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864126,
+            "sha256": "2ccb047534584a5a2d898b3f9ab024caebdcb8c14fee4986b867ebf638f4372d"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-13/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14077,
+            "sha256": "34b4202d966a1123b2e6ee0fa3c6aea9e55b40a802ceec739da8834865252f46"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "source_job": 150821772392,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-14",
+      "archive_member_suffix": "batch-14/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2610677,
+        "sha256": "7b7d432daf6e3d89c412dd9b96af35f459068af0f85ec0a78e4859769de5675f"
+      },
+      "json": {
+        "bytes": 21112424,
+        "sha256": "24abdfe89a597f4e601dc124bf37e81919bb18c148671fd1741cd8092b241fd7"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-14/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865035,
+            "sha256": "2edcecedfec05d4958c6c2adb9ca4422e18bc9db654e37ce5859b06c91e25196"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-14/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14086,
+            "sha256": "88694b155116a219e2882dc21efc72e085a12732e5857226e0f6a4da7deb147e"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 15,
+      "source_job": 150821772459,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-15",
+      "archive_member_suffix": "batch-15/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2164864,
+        "sha256": "582ce5a0505a23ccfe4aa44cf9c2617ea3ca16baa0c2dc55b3ef22a5c038fe7b"
+      },
+      "json": {
+        "bytes": 17383208,
+        "sha256": "2dc4050d029c17b8cb89b47f0f5a449f079cd6e60ed9de901c7d8ba8c568018d"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-15/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864150,
+            "sha256": "7bab2c246cc119fe39dec52f69c209666cbd43018b04e377abb3e80a270fa18d"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-15/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14328,
+            "sha256": "e5b07d7ec789971ac1d7a74f28ab6744cb907e127842bca1d61d2cf5c9a88d80"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "source_job": 150821772476,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-16",
+      "archive_member_suffix": "batch-16/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2629295,
+        "sha256": "767cbe924ccf49aceff381497f47be5c43d4fe9f9f3d3e4fe34d7a2242804a90"
+      },
+      "json": {
+        "bytes": 21408778,
+        "sha256": "ace951a255f9fb8c721edd151a86d77f6c82a167996edc361b54add830f9ca45"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-16/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 862060,
+            "sha256": "6cc2840fd25829d6ceed4724c676998d546ab94c6da5d0a52c55d6e0eec8b09c"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-16/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14193,
+            "sha256": "b9e90c9477aa0d98876dd0ecb2e8e5a37d1b123953ca9bce6ba0af13370c615c"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "source_job": 150821772549,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-17",
+      "archive_member_suffix": "batch-17/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 1976828,
+        "sha256": "73cb1aab008b94ed547cabde1d9aae1cf02fba3c27a1aedb9aac28c04a4864da"
+      },
+      "json": {
+        "bytes": 15879176,
+        "sha256": "0189e8f09db5dcbd736624dec31ebca6f5377c98861084e3d1e90a091c5d1b03"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-17/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 865760,
+            "sha256": "440a9ff4d9ee9d0709eb879c8d9066d53af6a8b9a5be08075af71d12f75f0ff1"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-17/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14404,
+            "sha256": "328119dc9cf87a2b8da89998ca0a178f02a403d0fb4275008abd37ecf4f55d58"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 18,
+      "source_job": 150821772469,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-18",
+      "archive_member_suffix": "batch-18/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2082656,
+        "sha256": "eb3eb29e10c743260c442a6a630f7d6f7d626be3a7907fa116fed4b956ca690a"
+      },
+      "json": {
+        "bytes": 17019492,
+        "sha256": "bea19a9abd8ac351a8f292ba70102a8196906f3df551c4b8ca771e7c94a8ef81"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-18/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 866390,
+            "sha256": "ee171b4f2513559c2454dc8f35521edc7167dc758efa01ff824ba4476ca82475"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-18/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14415,
+            "sha256": "4e5490f80b9db4790d5ec46b36d378148e8da5f6aef298a5b4271af316023778"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 19,
+      "source_job": 150821772701,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-19",
+      "archive_member_suffix": "batch-19/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2650241,
+        "sha256": "ce79bc2e59c3300825e2c22959d565444e6b3791a35517cb022897a321a575e9"
+      },
+      "json": {
+        "bytes": 21613887,
+        "sha256": "0b7b4d2961b167715229d32e3f3570aadfbc299965a96c6caa9dc3e2cc4bfe4d"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-19/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 864556,
+            "sha256": "e7b2613d15d24c5b656b900e555e475e0e2fc9c4901127cdae6ffbf89d193d2f"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-19/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14163,
+            "sha256": "f218593d5472a2dc4acf48146b0203a87fe6fe4b463a2b3b8387cbfb322303d3"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 20,
+      "source_job": 150821772438,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-20",
+      "archive_member_suffix": "batch-20/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 2406956,
+        "sha256": "6afa670f41d725479d58b2b9bb33250c711e81e7a12f92eab776c6714123b947"
+      },
+      "json": {
+        "bytes": 19900337,
+        "sha256": "fb3ebf117c2085181300f85b44c2ca20481b13b57f68a3725845f9fbabf1974d"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-20/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 848451,
+            "sha256": "318be83bc5750ddf9233d12f8b2d10c1433efda6e07360a540d244bffa834479"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-20/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14320,
+            "sha256": "c9c79c088c5d0a79e79169d2153e88aed0a4b3c9a18140e7d734651a3ee4bed4"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 21,
+      "source_job": 150821772464,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-21",
+      "archive_member_suffix": "batch-21/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 1974934,
+        "sha256": "6f9b7d24f4ce62626e4c975c1b75277a62257f155fb2570f62b37e4f74dbf85a"
+      },
+      "json": {
+        "bytes": 16336224,
+        "sha256": "73984c32d2556d58fb8b6348fbc054a20450d5ba7737b30d9d069255b2513c1c"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-21/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 834140,
+            "sha256": "a0f26d0569440fdde2d73152391291484bb65d12e4b7daa53fa0687fb7eabd6d"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-21/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14481,
+            "sha256": "3fb08866b57f7efdeddd03fd4467ea4859ce3e7548badd249b61e4efd1359e5a"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 22,
+      "source_job": 150821772495,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-22",
+      "archive_member_suffix": "batch-22/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 1888439,
+        "sha256": "554bef8feeafb01c45668dac2e2cffd2213e8a5705698bca74a292ca65b0ddf5"
+      },
+      "json": {
+        "bytes": 15441743,
+        "sha256": "c2c2e0a644ea096dd7cc6739c2c211d40e064d2195e717d4101e9bbfbcc0a1e3"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-22/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 834601,
+            "sha256": "9186cb514d779e3c0e5180f0aa9ecbccd60ce147f2e0182001e83848ba82a0d2"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-22/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 14480,
+            "sha256": "da50711c3c072d447d07cc6786e39b1d4a7df300bd6b65292629e6315a7d3cc9"
+          }
+        }
+      ]
+    },
+    {
+      "batch": 23,
+      "source_job": 150821772642,
+      "source_output": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-23",
+      "archive_member_suffix": "batch-23/source_bundle.json.gz",
+      "gzip": {
+        "bytes": 559109,
+        "sha256": "6e7c068956f344452bbcd03d69e1754e10c6f7f312f54b13377d70442588527a"
+      },
+      "json": {
+        "bytes": 4081919,
+        "sha256": "66fb19f92be673552a1d08f05b75b0194d13521e241810a6a642d9e3e51e88f5"
+      },
+      "selected_members": [
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-23/candidate.json",
+          "bundle_member": "materialized/candidate.json",
+          "pin": {
+            "bytes": 123999,
+            "sha256": "5f2c1c983d2c7140ba323afb183ec39e88e6fdcb68508a7a9510f6e85123de48"
+          }
+        },
+        {
+          "destination": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/runs/actions-49050590217-1/source/batch-23/targets.json",
+          "bundle_member": "targets.json",
+          "pin": {
+            "bytes": 3692,
+            "sha256": "6f70c16bba272772bb6078185d3a892a868dddf03ab508a43445c4a67523e069"
+          }
+        }
+      ]
+    }
+  ],
+  "restoration_contract": {
+    "producer_restore": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/restore.py",
+      "git_blob": "792d4a5da0e2ee74ccb0c46c1f8a1537b2eb27f5",
+      "bytes": 7094,
+      "sha256": "d929a394b98ea7029da26d3617366f75d16adfabde4fb01834e86b684a19c48b"
+    },
+    "metadata_api": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16644876436",
+    "zip_api": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16644876436/zip",
+    "credential_forwarded_to_signed_url": false,
+    "whole_zip_exact_hash_required": true,
+    "unique_member_suffix_and_zip_path_safety_required": true,
+    "per_bundle_gzip_max_bytes": 4194304,
+    "per_bundle_json_max_bytes": 33554432,
+    "all_24_source_run_head_output_and_full_member_maps_checked": true,
+    "selected_member_base64_canonical_and_sha_checked": true,
+    "fsynced_exact_restore_required": true,
+    "raw_historical_journal_replay_required": false,
+    "source_old_receipts_supply_no_validity": true,
+    "fresh_actual_terminals_are_checked_by_composition_producer": true
+  },
+  "availability": {
+    "in_stdout_bundle": false,
+    "raw_bytes_fetched_by_this_map_generator": false,
+    "already_present_as_committed_files_at_these_paths": false,
+    "expected_in_source_job_artifact": true,
+    "whole_source_bootstrap_must_restore_and_durably_export_exact_bytes": true
+  },
+  "completion_claim": false
+}

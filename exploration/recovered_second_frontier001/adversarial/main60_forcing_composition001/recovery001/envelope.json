@@ -1,0 +1,37 @@
+{
+  "header": {
+    "chunks": 1452,
+    "cold_checked_roots": 2963,
+    "complete_forcing_family": true,
+    "format": "MAIN60-FORCING-COMPOSITION-LOG-V1",
+    "gzip": {
+      "bytes": 4458749,
+      "sha256": "ff2f25b4cd7bac8684bccd2b08336937da6faecde8c87687511e77d7cd3161aa"
+    },
+    "json": {
+      "bytes": 28183583,
+      "sha256": "8cd16dd18bb44601d6d8cced658070752a89c4e6088fa3a6ab30d4816cc5f2d8"
+    },
+    "members": 108,
+    "native_queries": 0,
+    "validation_error": null,
+    "whole_main60_complete": false
+  },
+  "original_log": {
+    "bytes": 6094814,
+    "sha256": "4b19bf6260d4dd755868be6f05512b7c2fcb0df930e21e78b45510831d9a3396"
+  },
+  "envelope_attempts": [
+    {
+      "complete": true,
+      "begin_line": 350,
+      "end_line": 1803,
+      "chunks_received": 1452
+    }
+  ],
+  "complete_envelopes": 1,
+  "incomplete_envelopes": 0,
+  "expandedBytes": 21073825,
+  "authenticated_bundle": true,
+  "all_complete_envelopes_identical": true
+}

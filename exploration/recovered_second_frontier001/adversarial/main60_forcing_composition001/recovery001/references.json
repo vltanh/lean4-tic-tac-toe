@@ -1,0 +1,93 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-RECOVERY-REFERENCES-V1",
+  "source": {
+    "run_id": 49050590217,
+    "job_id": 150878471363,
+    "head_sha": "9fb0b3b6ed3597cee56748b39bbdf6efece9d61a",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/main60_full_forcing_composition001.yml"
+  },
+  "helpers": {
+    "codec": {
+      "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "bytes": 5736,
+      "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+    },
+    "helpers": {
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f"
+    },
+    "common": {
+      "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+      "bytes": 3598,
+      "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+    },
+    "stream_sha256": {
+      "git_blob": "f89acd9f7e8a443ade039f5c15bdbeb9f156c1b4",
+      "bytes": 2628,
+      "sha256": "f4eac91897575cafa2a77ce56565118c674533790e2f712c3289b4acd8b75ce1"
+    },
+    "decoder": {
+      "git_blob": "6651fd5d22b6915a6ce37e7184589c3269b5e708",
+      "bytes": 6836,
+      "sha256": "d10c9b61348e9fe00f0cd730b9d7d7e4feab9935ff8c8beee735638c46231d26"
+    },
+    "checker": {
+      "git_blob": "f06299708d5f1a4796ca9bc5f32e4ed507db3305",
+      "bytes": 26644,
+      "sha256": "fd61342381d6c308b6fd2116513634c7b575481dde2388c819a2040bbb21f079"
+    }
+  },
+  "references": {
+    "authority": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/authority.json",
+      "git_blob": "6b65db279891827890a349932db0e7b1d8eee108",
+      "bytes": 60566,
+      "sha256": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49"
+    },
+    "sourceMap": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/inputs/source_map.json",
+      "git_blob": "d1c56c16121fb86bf3bca2a09d8f09b234aa110a",
+      "bytes": 153199,
+      "sha256": "9be0dfb2cc29b583bc23c753e1472cb3a0bc972f58edec08186e836115e32cef"
+    },
+    "plan": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/geometry_screen001.json",
+      "git_blob": "a4c7d0b76ecc12b20ce3341a3c3b8f09dbc9e9dd",
+      "bytes": 826805,
+      "sha256": "7f3665b5954e6da7c3d0727eb9c1583c0d0dacea60f5d4f21190633193f554b8"
+    },
+    "repairSeed": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/runs/actions-49045232128-1/seed.json",
+      "git_blob": "0e0b92ca717e8bd774ea710bd88ca053d9abb22e",
+      "bytes": 638543,
+      "sha256": "63c55ccba86470ba7e708826360504ab38ec0b3434b75c0ec78d182829c02cfd"
+    },
+    "repairCandidate": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/runs/actions-49045232128-1/candidate.json",
+      "git_blob": "56a86c0fff62ad84268b2e6cde4ba4f4f0d86f52",
+      "bytes": 646002,
+      "sha256": "1b98ea1cfa94e841d086f6c3ff0ccee433706c85ee32def71cec5a8aa1f6fc34"
+    },
+    "repairTargets": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/runs/actions-49045232128-1/targets.json",
+      "git_blob": "2365fbf2cc7ff097a20bdfd2dab4a596f4f2781c",
+      "bytes": 20380,
+      "sha256": "10b2d0f734ea78e6ee52770034bd546fc84a4e691dab5f09984930b5029b21b1"
+    },
+    "repairReceipt": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002/runs/actions-49045232128-1/verified.json",
+      "git_blob": "eb7f516655ac96f30b9fc20bc80ce9c47c7028a6",
+      "bytes": 24176,
+      "sha256": "af287f099939bf7e64870b43cd25a15d511008b0d3937818e010c3113361de1f"
+    }
+  },
+  "api": {
+    "common": "eval('('+common+')')(codec,helpers)",
+    "decoder": "eval('('+decoder+')')(originalLog,u)",
+    "checker": "eval('('+checker+')')(decoded,u,eval('('+stream_sha256+')'),refs,observed)"
+  },
+  "scope": "Bounded transport/structure/current-input/terminal-digest recovery. No native, public certificate or source replay. Original48 bytes are artifact-only; exact source pins and accepted96 payloads are checked.",
+  "source_still_running_at_preparation": true
+}
