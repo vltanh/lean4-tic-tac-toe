@@ -1,0 +1,31 @@
+{
+  "format": "RETIMING44-ROOT-ASSESSMENT-REVIEW-V1",
+  "status": "PASS_EXACT_GEOMETRY_AND_BOARD_EXCHANGES",
+  "basis": "554697c1824f2e31c5e218681a61ec93f81cb7d0",
+  "delivery": "754080fefc579416bc4a1318d809aab8c0e2e8cc",
+  "derive": "ef20ff3ca90324a84ea7549951ea6803d07a2849",
+  "all_three_artifact_hashes_and_Git_identities_checked": true,
+  "root_derivation_reexecuted": true,
+  "exact_census_object_matched": true,
+  "roots": 44,
+  "actual_X7_interfaces": 4972,
+  "main60_handoffs": 4928,
+  "broad30_handoffs": 44,
+  "main60_indices_exactly_multiplicity3": true,
+  "regular_transcript": {
+    "encoding": "Canonical JSON array of[H6_colex_index,actual_X7_move,main60_H7_colex_index,virtual_O7_q,actual_O7_60]",
+    "bytes": 124073,
+    "sha256": "8ccb0005bf1f7bef391493c27d00f643ac05a7bb832dcfa01c1974f18a214a45"
+  },
+  "all_forced_replies_unique": true,
+  "all_handoff_boards_identical": true,
+  "matching_only_broad_proposals": 2,
+  "existing_broad_forced_residuals": 42,
+  "additional_search_outside_broad_residual": false,
+  "validity_boundary": "The main60 child is accepted. The exceptional broad child and actual ordinary runtime adapter still require completed providers and a fresh handoff gate.",
+  "native_or_Python_replay": false,
+  "complete_source": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

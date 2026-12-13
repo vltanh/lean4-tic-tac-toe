@@ -1,0 +1,10 @@
+{
+  "format": "COMPANION-DISCOVERY005-ROOT-RESIDUAL-SCOPE-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "raw_primary_unknown": 99376,
+  "unknown_owns90": 471,
+  "unknown_without90": 98905,
+  "scope": "The471 owns90 boards may use the accepted free-O7 H7 parent source. This does not certify their H8 flat candidates.",
+  "finite_books_materialized": false
+}

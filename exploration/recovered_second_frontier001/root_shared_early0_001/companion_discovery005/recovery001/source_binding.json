@@ -1,0 +1,15 @@
+{
+  "format": "COMPANION-DISCOVERY005-RECOVERY-SOURCE-BINDING-V1",
+  "source": {
+    "run_id": 49077195345,
+    "job_id": 150963805982,
+    "head_sha": "554697c1824f2e31c5e218681a61ec93f81cb7d0",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery005.yml"
+  },
+  "inputs": {
+    "bytes": 13296,
+    "sha256": "11e96ce5835980fcded5b6691344a146acbf24b448f28106a9ff90623f78fc4e"
+  },
+  "output": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery005/runs/actions-49077195345-1"
+}
