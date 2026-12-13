@@ -1,0 +1,749 @@
+{
+  "format": "HARD24-LEAN003-EXISTING-PUSH-FILTER-AUDIT-V1",
+  "basis": "bd2fe038d17891b135dd192cb7c88dc3fbef8a45",
+  "workflow_tree": "0977cd1c174193f82e943099aa8735559ed33576",
+  "exact_workflow_raw_readbacks": 134,
+  "branch": "research/five-cube-recovery-checkpoint",
+  "inspected_paths": [
+    ".github/workflows/hard131268_early24_lean003.yml",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/AuditHard131268Early24.lean",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/README.md",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/authority.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/generate.py",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/README.md",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/codec.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/common.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/consumer.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/decoder.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/derive_geometry.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/geometry_expected.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/helper.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/make_sha256.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/references.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_binding.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_fixture.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_gzip.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_packet.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/test_evidence.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/test_synthetic.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/Positions.expected.lean",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/changes_from_lean002.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/concrete_repair_audit.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/push_filter_audit.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_repair.js",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_result.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/bindings.json",
+    "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/candidates.json",
+    "ordinary-5x5x5/lakefile.toml"
+  ],
+  "old_workflows_triggered": [],
+  "excluded_or_nonmatching": [
+    {
+      "path": ".github/workflows/alternate30_counter362_h7_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/alternate30_direct341_h6_adapter001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/alternate30_direct_h7_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/alternate30_h6_subset2552_controller001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/center_x_attack_pilot.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/center_x_pairing_ab.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery004.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery005.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery006.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery007.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery008.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery009.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery010.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery011.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery012.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery013.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery014.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery015.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery016.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery017.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery018.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/companion_discovery019.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/early104_h8_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/early104_neighbors.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_broad_publish.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_counter_lemma.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_discovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_last4.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_last4_h7.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_partial_controller.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_small_complete.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_small_h8.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_take31.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/five_cube_take31_proof.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/force30_free_o7_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/forced_h7_finite_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/forced_h7_finite_source002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/forced_h7_finite_source003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/hard131268_early24_discovery001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/hard131268_early24_lean001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/hard131268_early24_lean002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/hard131268_early24_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_composition.yml",
+      "reason": "research branch excluded",
+      "path_matches": [
+        "ordinary-5x5x5/lakefile.toml"
+      ]
+    },
+    {
+      "path": ".github/workflows/last4_fiber_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_fibers.yml",
+      "reason": "research branch excluded",
+      "path_matches": [
+        "ordinary-5x5x5/lakefile.toml"
+      ]
+    },
+    {
+      "path": ".github/workflows/last4_fibers_strong.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_forced_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_literal_b.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_literal_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_primary_gate.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_quiet_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/last4_recovery.yml",
+      "reason": "no push event"
+    },
+    {
+      "path": ".github/workflows/lean_action_ci.yml",
+      "reason": "research branch excluded",
+      "path_matches": [
+        ".github/workflows/hard131268_early24_lean003.yml",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/AuditHard131268Early24.lean",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/README.md",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/authority.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/generate.py",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/README.md",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/codec.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/common.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/consumer.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/decoder.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/derive_geometry.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/geometry_expected.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/helper.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/make_sha256.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/references.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_binding.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_fixture.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_gzip.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/synthetic_packet.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/test_evidence.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/test_synthetic.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/Positions.expected.lean",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/changes_from_lean002.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/concrete_repair_audit.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/push_filter_audit.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_repair.js",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_result.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/bindings.json",
+        "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/candidates.json",
+        "ordinary-5x5x5/lakefile.toml"
+      ]
+    },
+    {
+      "path": ".github/workflows/main24_artifact_observer.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_batch19_h8_repair001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_h8_fanout002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_h9_complement001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_outside_fours001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_outside_fours002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main24_q87_catalog001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main33_cross_pool_catalog001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main33_four88_reuse001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main33_to_main60_actual001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_all_residual_h8_repair002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_candidate_continuation006.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_candidate_continuation007.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_candidate_continuation008.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_failure004_observer.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_fanout_h8_repair001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_fanout_observer001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_forcing_fanout001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_forcing_pilot001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_fork_native002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_fork_native003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_fork_shadow001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_four45_reuse001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_four_quiet001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_full_forcing_composition001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_h6_controller001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_literal4_propagation001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_original_log_relay001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_pilot_projection001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_quiet_h7_fanout001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_quiet_h7_pilot001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_search_memory001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_snapshot_stream_regression001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_whole_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_xy_enrichment001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_xy_enrichment002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_xy_failure_relay001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/main60_xy_fresh_check001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint117_ordinary001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint117_publication001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint117_publication002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint_full_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint_full_source_geometry001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/midpoint_publication001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/narrow90_h6_adapter001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/ordinary_third633_composition001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/palomar_preflight.yml",
+      "reason": "no push event"
+    },
+    {
+      "path": ".github/workflows/primary32_counter_h7_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/quiet33_candidate_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/quiet33_main0_artifact_relay.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/quiet33_main_stream001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/quiet33_midpoint_continue004.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/remaining_fourth124_source001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/retiming44_adapter002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/second30_artifact_relay.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/second30_canonical_continue.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/second30_canonical_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/second30_publication_guard.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_cold56_001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_finite.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_finite002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_finite003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared33_midpoint_quiet001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_four_books_cold.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_four_books_continuation.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_four_books_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_main24_candidates.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_main24_continue.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_main24_continue003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared91_main24_continue004_stream001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidate_recovery.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidates002.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidates003.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidates004.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/shared_early0_candidates005.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/third163124_ordinary001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    },
+    {
+      "path": ".github/workflows/third633_canonical001.yml",
+      "reason": "no changed path matches",
+      "path_matches": []
+    }
+  ],
+  "coverage": "The Lean003 package and the single lakefile edit only; root checks other checkpoint163 changes separately.",
+  "pull_request_publication_performed": false
+}

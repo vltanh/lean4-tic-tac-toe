@@ -1,0 +1,83 @@
+{
+  "format": "HARD24-LEAN003-EXACT-REPLAY-RESULT-V1",
+  "all_hunks_exact": true,
+  "rows": [
+    {
+      "key": "generator",
+      "hunks": 1,
+      "replacements": 1,
+      "pin": {
+        "bytes": 22483,
+        "sha256": "2d409095426b2a3115dc9327bb920fa93eecf7b8343ad6e6fd9bd49da7f7eca7",
+        "git_blob": "0bba04e0f2723aeb3ef417dcb1b47f30f4d06857"
+      }
+    },
+    {
+      "key": "runner",
+      "hunks": 3,
+      "replacements": 3,
+      "pin": {
+        "bytes": 20757,
+        "sha256": "84f9a96da16b19fd082b538798c5481662cb1bec25b1ae0bd5ed91a6599e22ee",
+        "git_blob": "6d684b2cd9948b63657ece5fde7d5219be06f54a"
+      }
+    },
+    {
+      "key": "lakefile",
+      "hunks": 1,
+      "replacements": 1,
+      "pin": {
+        "bytes": 187,
+        "sha256": "66ec171dcd255a4189e0b3e9a7e66f2cc4762c79d62b9e3acafaa56fef4ecf95",
+        "git_blob": "8950a400a4a4bd1e8d643aa291cef0b94429d8f2"
+      }
+    },
+    {
+      "key": "workflow",
+      "hunks": 6,
+      "replacements": 13,
+      "pin": {
+        "bytes": 7831,
+        "sha256": "09a24e1640a7b4bd84d62c96ab0e8056e49a441fb238470b259f0f52deba3930",
+        "git_blob": "b314c1c6488d092636950ba5e89d4dc9e0e1bb76"
+      }
+    },
+    {
+      "key": "consumer",
+      "hunks": 4,
+      "replacements": 5,
+      "pin": {
+        "bytes": 17291,
+        "sha256": "f8f8ce9b2fac3a93bb4cb850f29e69cb8f49ed00f621e4d2a3334eca8a6950ee",
+        "git_blob": "791285eea8c08f2058ad14bf91b640c051ac6142"
+      }
+    },
+    {
+      "key": "fixture",
+      "hunks": 2,
+      "replacements": 2,
+      "pin": {
+        "bytes": 7610,
+        "sha256": "91b98b6a1d4f4a1b0cee7f1fac6157f897fb6d51bb56bda9321b953933399f8d",
+        "git_blob": "2b34bf5042b04878efbf310b715977bb9284ecb3"
+      }
+    },
+    {
+      "key": "tests",
+      "hunks": 1,
+      "replacements": 1,
+      "pin": {
+        "bytes": 12517,
+        "sha256": "49a6c92a57f212b9cef46fed51e4d8feeeb27aa0feb912a080d6bb8c5d81acf2",
+        "git_blob": "12ad34a64a04a8659b6cbe3c47fb38fa15a1405c"
+      }
+    }
+  ],
+  "unchanged_basis_files": 28,
+  "modified_basis_files": 1,
+  "new_package_files": 5,
+  "total_proof_inputs": 34,
+  "all_proof_statements_and_axiom_audit_unchanged": true,
+  "Python_or_Lean_executed": false,
+  "concrete_Lean_instance": false
+}

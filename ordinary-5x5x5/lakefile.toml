@@ -8,3 +8,4 @@ path = ".."
 
 [[lean_lib]]
 name = "FiveCube"
+moreLeanArgs = ["-j1", "-DElab.async=false"]

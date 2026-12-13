@@ -1,0 +1,20 @@
+{
+  "format": "HARD131268-EARLY24-LEAN-PREOUTPUT-GEOMETRY-V1",
+  "source_bindings": {
+    "git_blob": "3bf3df548da65e274d2fd8245214fea8aea050d1",
+    "bytes": 47395,
+    "sha256": "a4c773d2157cc637c987942e05eb7087f39be2ff7f5ff284ac316453e30e893d"
+  },
+  "lines": 109,
+  "pure_leaf_bindings": 330,
+  "direct_H7_bindings": 112,
+  "virtual_book_children": [
+    109,
+    109
+  ],
+  "used_supports": 96,
+  "crossing_pairs": 7279,
+  "component_uses": 8929,
+  "local_proof_values_not_adopted": true,
+  "Lean_executed": false
+}

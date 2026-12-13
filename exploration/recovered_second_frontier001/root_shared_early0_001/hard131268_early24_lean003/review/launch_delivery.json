@@ -1,0 +1,164 @@
+{
+  "format": "HARD131268-EARLY24-LEAN003-LAUNCH-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003",
+  "basis": "bd2fe038d17891b135dd192cb7c88dc3fbef8a45",
+  "files": [
+    {
+      "path": ".github/workflows/hard131268_early24_lean003.yml",
+      "git_blob": "b314c1c6488d092636950ba5e89d4dc9e0e1bb76",
+      "bytes": 7831,
+      "sha256": "09a24e1640a7b4bd84d62c96ab0e8056e49a441fb238470b259f0f52deba3930"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/AuditHard131268Early24.lean",
+      "bytes": 1439,
+      "sha256": "bc629fcca58888b974f490268e616c66b3a44599780152b1b15ff0b3440b42bb",
+      "git_blob": "16e5d248b62abb86611bb1ea2583cc02ead9b6ad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/authority.json",
+      "git_blob": "1de50f1149e76a2b698304ef6c8446751307fd2b",
+      "bytes": 16659,
+      "sha256": "0b664c468d19f70fe104b3560d7da29e22ac3eddd3cb30e8a1dc2ecc401fde3e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/generate.py",
+      "git_blob": "0bba04e0f2723aeb3ef417dcb1b47f30f4d06857",
+      "bytes": 22483,
+      "sha256": "2d409095426b2a3115dc9327bb920fa93eecf7b8343ad6e6fd9bd49da7f7eca7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/README.md",
+      "git_blob": "e5239d76758945487032c851e7769101534bc42f",
+      "bytes": 2123,
+      "sha256": "9dadd1dec8c7e14747ba3f344cb47b67ee9273d6ea69e71972d491da282eb45f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/changes_from_lean002.json",
+      "git_blob": "d7b4b7721a7a17eb5f45f49476e0d7d9ea7dce97",
+      "bytes": 10636,
+      "sha256": "814c4d82441e8d982ddefb3d58c2531cefa5f382d11bad896700313f85ebde28"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/concrete_repair_audit.json",
+      "git_blob": "ed1ff7b6dda0a3cbbaf7608f32e003a0fdada1f0",
+      "bytes": 9747,
+      "sha256": "42fc6064379cb8425111f5efb149458b07c0ed4df144c3b3f7ea85b2e620aea8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/Positions.expected.lean",
+      "git_blob": "c906a96cb5d5c403ded10d085468492418f80d3c",
+      "bytes": 5095,
+      "sha256": "6f43a55b4aac078f6b5c6c49241b5879f74d81427d1cd2b899c653bf31aed6c2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/push_filter_audit.json",
+      "git_blob": "b47c07ad325290d39b88d44df5788af8b6099221",
+      "bytes": 27508,
+      "sha256": "05378ebe40fc2f5e881387cc4ddbff23329b9b7d5491fadb24c7ac7f59929ea2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_references.json",
+      "git_blob": "e3d3f1021456a5a608d324424c2e15fe390f018b",
+      "bytes": 4032,
+      "sha256": "54e1f714dfc885a377db5bf138b9acc3317ccbcf77f0f237528db1248ca8694f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_repair.js",
+      "git_blob": "6804dd6b6e8cf25003b030d6454823415520d2ce",
+      "bytes": 3596,
+      "sha256": "f95e7ae2485325e7629e0cfc9ff29454ed5b341e6414d4946f28b55b01264ba3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/replay_result.json",
+      "git_blob": "5456b3adcda86ec6e863230b83b4505b01d4aea5",
+      "bytes": 2273,
+      "sha256": "f73ebb325e6c15908440c8617219c5e2d6b8e9f96c186648c7b497d385777f00"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/scoped_synthesis_peer.json",
+      "git_blob": "ac2773e42b0f45b300869686fbf17a1eca6cba94",
+      "bytes": 1295,
+      "sha256": "90fdd44ea2cb28d6047c9f3a024d912b1a594d16221787e23fd1e37f1b7c1931"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/review/workflow_events.json",
+      "git_blob": "ec9242835b573923d7c9110feeb7de31a353eb22",
+      "bytes": 123990,
+      "sha256": "cdd2dfc6746f500533a27de3fadad4d6250fa6f34785a9d853452cf2d68213a4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py",
+      "git_blob": "6d684b2cd9948b63657ece5fde7d5219be06f54a",
+      "bytes": 20757,
+      "sha256": "84f9a96da16b19fd082b538798c5481662cb1bec25b1ae0bd5ed91a6599e22ee"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/bindings.json",
+      "bytes": 47395,
+      "sha256": "a4c773d2157cc637c987942e05eb7087f39be2ff7f5ff284ac316453e30e893d",
+      "git_blob": "3bf3df548da65e274d2fd8245214fea8aea050d1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/candidates.json",
+      "bytes": 21659,
+      "sha256": "dce25a5f41fb6a496930d4776446a232eaf6eb0460e0c76d67f0e88fbd533d33",
+      "git_blob": "4a8ace7bc29c28cc92e6439fe17b4ac41df4b4aa"
+    },
+    {
+      "path": "ordinary-5x5x5/lakefile.toml",
+      "git_blob": "8950a400a4a4bd1e8d643aa291cef0b94429d8f2",
+      "bytes": 187,
+      "sha256": "66ec171dcd255a4189e0b3e9a7e66f2cc4762c79d62b9e3acafaa56fef4ecf95"
+    }
+  ],
+  "basis_modifications": [
+    {
+      "path": "ordinary-5x5x5/lakefile.toml",
+      "old": {
+        "bytes": 142,
+        "git_blob": "76c62f2576e76dc52ac6cbbebdea6ff2121ef031",
+        "sha256": "b21803703915b013410c083b8f09a43c1c64097464048f49f241d3968f5a2091"
+      },
+      "replacement": {
+        "bytes": 187,
+        "git_blob": "8950a400a4a4bd1e8d643aa291cef0b94429d8f2",
+        "sha256": "66ec171dcd255a4189e0b3e9a7e66f2cc4762c79d62b9e3acafaa56fef4ecf95"
+      },
+      "authorized_by_root": true
+    }
+  ],
+  "proof_inputs": {
+    "unchanged_basis": 28,
+    "modified_basis": 1,
+    "new_package": 5,
+    "total": 34
+  },
+  "strict_blind_receiver": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/recovery001/delivery.json",
+    "git_blob": "c77c3921c86fd91c0d94ed0888a23ecfb8c4f2b6",
+    "bytes": 5345,
+    "sha256": "12ad5d856894bdfc10eb1d7440f7886bfee7da71dd031c4d0d098c54eed7598e"
+  },
+  "actual_source_outputs_read": false,
+  "concrete_Lean_instance": false,
+  "ordinary_opening_complete": false,
+  "exact_changes": {
+    "generator": 1,
+    "runner": 3,
+    "lakefile": 1,
+    "workflow_groups": 6,
+    "workflow_replacements": 13,
+    "consumer_groups": 4,
+    "consumer_replacements": 5
+  },
+  "verified": {
+    "all_pins_readback": true,
+    "existing_28_raw_files_at_basis_exact": true,
+    "old_configuration_raw_at_basis_exact": true,
+    "all134_existing_workflow_filters_read": true,
+    "no_old_workflow_triggered_by_this_package": true,
+    "synthetic_cases": 72
+  },
+  "pending": "Fresh original Lean compilation and axiom audit; no theorem success is claimed."
+}

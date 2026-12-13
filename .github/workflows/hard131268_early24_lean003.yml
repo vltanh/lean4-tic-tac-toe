@@ -1,0 +1,133 @@
+name: Concrete hard24 LocalBooks and H6 Lean theorem, bounded compiler and proof synthesis
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/hard131268_early24_lean003.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/generate.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runner.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/AuditHard131268Early24.lean'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/authority.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/seeds/*.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hard131268-early24-lean-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003
+      AUTHORITY_SHA256: 0b664c468d19f70fe104b3560d7da29e22ac3eddd3cb30e8a1dc2ecc401fde3e
+      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean003/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      LEAN_NUM_THREADS: '1'
+      LEAN_STACK_SIZE_KB: '65536'
+      LEAN_MAIN_USE_THREAD: '1'
+    steps:
+      - name: Checkout exact research commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate generator, all Lean premises and candidate values
+        id: inputs
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,py_compile,subprocess,tempfile
+          from pathlib import Path
+          root=Path.cwd().resolve();prefix=os.environ["TASK_PREFIX"]
+          authority=root/prefix/"authority.json"
+          assert authority.is_file() and not authority.is_symlink() and authority.stat().st_size<=1<<20
+          raw=authority.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="HARD131268-EARLY24-LEAN-AUTHORITY-V1" and spec["prefix"]==prefix
+          assert spec["basis"]=="bd2fe038d17891b135dd192cb7c88dc3fbef8a45"
+          assert spec["module"]=="FiveCube.Hard131268Early24"
+          assert spec["formal_entry_theorem"]=="FiveCube.Hard131268Early24.nonloss_before_O6"
+          assert spec["concrete_Lean_instance"] is False and spec["ordinary_opening_complete"] is False
+          own={prefix+"/"+name for name in ("generate.py","runner.py","AuditHard131268Early24.lean")}
+          assert set(spec["code"])==own and len(spec["files"])==34
+          assert len(spec["existing_files"])==28 and len(spec["new_files"])==5
+          assert spec["modified_files"]=={"ordinary-5x5x5/lakefile.toml":{"bytes":142,"git_blob":"76c62f2576e76dc52ac6cbbebdea6ff2121ef031","sha256":"b21803703915b013410c083b8f09a43c1c64097464048f49f241d3968f5a2091"}}
+          assert set(spec["existing_files"]).isdisjoint(spec["new_files"])
+          assert set(spec["existing_files"]).isdisjoint(spec["modified_files"])
+          assert set(spec["new_files"]).isdisjoint(spec["modified_files"])
+          assert set(spec["existing_files"])|set(spec["new_files"])|set(spec["modified_files"])==set(spec["files"])
+          def check(data,pin):
+              assert len(data)==pin["bytes"] and hashlib.sha256(data).hexdigest()==pin["sha256"]
+              assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="hard24-lean-compile-") as temp:
+              for name,pin in spec["files"].items():
+                  relative=Path(name);path=root/name
+                  assert name and not relative.is_absolute() and str(relative)==name and ".." not in relative.parts
+                  assert path.resolve()==path and path.is_file() and not path.is_symlink()
+                  assert path.stat().st_size<=8<<20
+                  check(path.read_bytes(),pin)
+                  if name in spec["existing_files"]:
+                      previous=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20).stdout
+                      check(previous,pin)
+                  elif name in spec["modified_files"]:
+                      previous=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20).stdout
+                      check(previous,spec["modified_files"][name])
+                  if name in own and name.endswith(".py"):
+                      target=Path(temp)/(hashlib.sha256(name.encode()).hexdigest()+".pyc")
+                      py_compile.compile(str(path),cfile=str(target),doraise=True)
+          assert (root/"lean-toolchain").read_text()==(root/"ordinary-5x5x5/lean-toolchain").read_text()=="leanprover/lean4:v4.36.0\n"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==os.environ["GITHUB_SHA"]
+          output=root/os.environ["SOURCE_RELATIVE"]
+          assert output==root/prefix/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])
+          assert not output.exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:stream.write("SOURCE_OUTPUT="+str(output)+"\n")
+          subprocess.run(["python3","-B",str(root/prefix/"runner.py"),"authenticate",
+              "--authority-sha256",os.environ["AUTHORITY_SHA256"],"--output",str(output)],check=True,timeout=120)
+          PY
+      - name: Install the pinned proof-search canonicalizer
+        timeout-minutes: 5
+        shell: bash
+        run: python3 -m pip install --disable-pip-version-check pynauty==2.8.8.1
+      - name: Install the exact repository Lean toolchain without cached project objects
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        timeout-minutes: 10
+        with:
+          lake-package-directory: ordinary-5x5x5
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Generate explicit books, compile the concrete theorem and audit its axioms
+        id: proof
+        timeout-minutes: 93
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 5460s python3 -B -u "$TASK_PREFIX/runner.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+      - name: Preserve every generated proof, compiler log and exact compressed evidence
+        if: ${{ always() }}
+        timeout-minutes: 3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hard131268-early24-lean-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SOURCE_RELATIVE }}
+            ordinary-5x5x5/FiveCube/Hard131268Early24
+            ordinary-5x5x5/scripts/AuditHard131268Early24.lean
+          if-no-files-found: warn
+          retention-days: 30

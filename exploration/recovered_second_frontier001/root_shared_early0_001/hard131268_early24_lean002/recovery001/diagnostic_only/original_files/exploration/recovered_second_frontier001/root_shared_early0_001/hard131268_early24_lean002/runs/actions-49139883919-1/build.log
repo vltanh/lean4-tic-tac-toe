@@ -1,0 +1,86 @@
+✔ [1/12] Built FiveCube.Board (797ms)
+✔ [3/12] Built FiveCube.Pairing (8.9s)
+✔ [5/12] Built FiveCube.Openings (373ms)
+✔ [8/18] Built FiveCube.Census (4.2s)
+✔ [10/18] Built FiveCube.Positions (2.7s)
+✔ [12/18] Built TicTacToe.Common.Positional (349ms)
+✔ [14/18] Built TicTacToe.Common.GuardEmbedding (289ms)
+✔ [16/30] Built FiveCube.LocalDefense (226ms)
+✔ [18/94] Built TicTacToe.Common.Board (300ms)
+✔ [20/94] Built TicTacToe.Common.Enumeration (271ms)
+✔ [22/94] Built TicTacToe.Common.Misere (333ms)
+✔ [24/94] Built TicTacToe.Common.Bitboard (372ms)
+✔ [27/146] Built TicTacToe.Common.Pairing (329ms)
+✔ [29/146] Built TicTacToe.Common.Ordinary (269ms)
+✔ [31/146] Built TicTacToe.Common.OrdinaryMoves (332ms)
+✔ [33/146] Built TicTacToe.Common.OrdinaryAcross (428ms)
+✔ [34/146] Built TicTacToe.Common.OrdinarySymmetry (358ms)
+✔ [37/146] Built TicTacToe.Common.LocalFamilies (426ms)
+✔ [39/146] Built TicTacToe.Common.LocalMoves (244ms)
+✔ [41/146] Built FiveCube.BitboardDefense (609ms)
+✔ [43/146] Built FiveCube.CounterDefense (3.0s)
+✖ [44/146] Building FiveCube.Hard131268Early24.Local0 (596ms)
+trace: .> LEAN_PATH=/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.lake/build/lib/lean:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/FiveCube/Hard131268Early24/Local0.lean -o /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean/FiveCube/Hard131268Early24/Local0.olean -i /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean/FiveCube/Hard131268Early24/Local0.ilean -c /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/ir/FiveCube/Hard131268Early24/Local0.c --setup /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/ir/FiveCube/Hard131268Early24/Local0.setup.json --json
+info: stderr:
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+error: Lean exited with code 134
+✔ [51/146] Built FiveCube.CounterDefenseGeneral (289ms)
+✖ [101/146] Building FiveCube.Hard131268Early24.Positions (2.2s)
+trace: .> LEAN_PATH=/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.lake/build/lib/lean:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/FiveCube/Hard131268Early24/Positions.lean -o /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean/FiveCube/Hard131268Early24/Positions.olean -i /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/lib/lean/FiveCube/Hard131268Early24/Positions.ilean -c /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/ir/FiveCube/Hard131268Early24/Positions.c --setup /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/ordinary-5x5x5/.lake/build/ir/FiveCube/Hard131268Early24/Positions.setup.json --json
+error: FiveCube/Hard131268Early24/Positions.lean:45:2: failed to synthesize
+  Decidable
+    (∀ (p : Fin 125),
+      TicTacToe.Bitboard.vacant x6 o6 p = true →
+        p = 2 ∨
+          p = 3 ∨
+            p = 5 ∨
+              p = 6 ∨
+                p = 7 ∨
+                  p = 8 ∨
+                    p = 9 ∨
+                      p = 10 ∨
+                        p = 11 ∨
+                          p = 12 ∨
+                            p = 13 ∨
+                              p = 14 ∨
+                                p = 15 ∨
+                                  p = 16 ∨
+                                    p = 17 ∨
+                                      p = 18 ∨
+                                        p = 19 ∨
+                                          p = 21 ∨
+                                            p = 22 ∨
+                                              p = 23 ∨
+                                                p = 25 ∨
+                                                  p = 26 ∨
+                                                    p = 27 ∨
+                                                      p = 28 ∨
+                                                        p = 29 ∨
+                                                          p = 30 ∨
+                                                            p = 32 ∨
+                                                              p = 34 ∨
+                                                                p = 35 ∨
+                                                                  p = 36 ∨
+                                                                    p = 37 ∨
+                                                                      p = 38 ∨
+                                                                        p = 39 ∨
+                                                                          p = 40 ∨
+                                                                            p = 41 ∨
+                                                                              p = 42 ∨
+                                                                                p = 43 ∨
+                                                                                  p = 44 ∨
+                                                                                    p = 45 ∨
+                                                                                      p = 46 ∨
+                                                                                        p = 47 ∨
+                                                                                          p = 48 ∨
+                                                                                            p = 49 ∨
+                                                                                              p = 50 ∨
+                                                                                                p = 51 ∨
+                                                                                                  p = 52 ∨
+                                                                                                    p = 53 ∨ p = 54 ∨ ⋯)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Some required targets logged failures:
+- FiveCube.Hard131268Early24.Local0
+- FiveCube.Hard131268Early24.Positions
+error: build failed
