@@ -1,0 +1,11 @@
+{"budget_stopped": false, "covered": 63, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 11, "unknown": 46}
+{"budget_stopped": false, "covered": 63, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 8, "supports": 11, "unknown": 46}
+{"budget_stopped": false, "covered": 63, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 16, "supports": 11, "unknown": 46}
+{"budget_stopped": false, "covered": 67, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 24, "supports": 12, "unknown": 42}
+{"budget_stopped": false, "covered": 73, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 32, "supports": 14, "unknown": 36}
+{"budget_stopped": false, "covered": 81, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 40, "supports": 18, "unknown": 28}
+{"budget_stopped": false, "covered": 93, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 48, "supports": 22, "unknown": 16}
+{"budget_stopped": false, "covered": 95, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 56, "supports": 24, "unknown": 14}
+{"budget_stopped": false, "covered": 100, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 64, "supports": 27, "unknown": 9}
+{"budget_stopped": false, "covered": 100, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 64, "supports": 27, "unknown": 9}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 58784, "cyclic_objects_collected": 0, "frame": "virtual_x32", "pass": 1, "phase": "frame_done", "positive_queries": 16, "queries": 64, "task": "virtual_x32"}
