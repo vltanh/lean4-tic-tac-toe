@@ -1,0 +1,15 @@
+# Discovery019 blind candidate recovery
+
+This receiver is frozen before original019 output access. It ports the accepted018 decoder and candidate consumer to the exact1,670 residual H8 targets, the final8053-byte runtime roster and653 untrusted Finder masks. The source binding is an external numeric run/job/attempt/head/workflow record, frozen separately before outputs. The included999019/888019 binding is synthetic only.
+
+Run `decodeCompanion019(log,u,refs,observed)` and then `checkCompanion019Candidates(decoded,u,refs,observed)`. The exact raw references are `{source_binding, targets}`. Observed metadata uses `status` and `conclusion`, in addition to the five source-identity fields. Every accepted result remains candidate-only, with source_completion_accepted false and no ordinary or Lean claim.
+
+The decoder preserves the original bounded gzip/member protocol:8MiB log,4MiB gzip,12MiB envelope,8MiB total member data,2MiB single members. The consumer requires the exact three-phase plan, ten required member names and at most three optional journals. The complete1,670-bit selected domain, quiet raw234,136 geometry labels, zero imports, current selector unknown bits and retained rows are bound independently of saved prior coverage. The separate58,725 prior candidate-covered boards are not imported or revalidated here.
+
+The target file fixes sixteen distinct hard20/100 XY orbits at the start of each pass, followed by1,570 regular targets and the remaining84 hard targets. The consumer independently decodes this plan and checks the new hard query report fields: an integer committed count no greater than min(16, all queries), with cap exactly16. It does not replay query journals or assert that all reserved queries finished. A deadline may interrupt a final query before its attempt commit; existing positive-query interruption semantics remain intact. A full candidate pool can be reported after fewer hard attempts if coverage already closes its targets.
+
+`changes_from018.json` records exact replacements for all six production/test code files. `replay_port.js` verifies every old/new byte and Git pin. The60 focused synthetic cases include a full stored-gzip path, partial/missing/abnormal outputs, padding/allocation/journal bounds, source identity, zero-import scope, hard quotas, interrupted commits and changed hard-plan inputs. The2052-row shape-only fixture explicitly uses raw-domain coverage2052 because the selected domain is now smaller. No synthetic zero-mask row is treated as a valid game certificate.
+
+`actual_binding_tests.js` adds three metadata-only fixtures after the actual source record is frozen: complete and partial shapes plus wrong-job rejection before inflation. No original019 output was retrieved for this package. Fresh cold matching/public admission is required before any source-validity use.
+
+The actual-binding helper's stale3337 assertion is corrected to1670. Its three cases also passed against the explicitly synthetic binding; actual run metadata remains pending. The exact port now has52 replacement occurrences. Production decoder/consumer and the60-case evidence are unchanged.

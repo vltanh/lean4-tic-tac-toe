@@ -25,6 +25,8 @@ jobs:
       SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
       PYTHONDONTWRITEBYTECODE: '1'
       LEAN_NUM_THREADS: '1'
+      LEAN_STACK_SIZE_KB: '65536'
+      LEAN_MAIN_USE_THREAD: '1'
     steps:
       - name: Checkout exact research commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1

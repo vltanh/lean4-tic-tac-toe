@@ -1,0 +1,96 @@
+async function testHard24Recovery(u,api,refs,options){
+"use strict";options=options||{};
+const eq=(a,b,m)=>u.ok(u.same(a,b),m),a=u.parse(refs.authority),e=u.parse(refs.expected_data),P=a.prefix,OUT=u.parse(refs.source_binding).output;
+const fixture=options.fixture||api.make(refs,u),packed=options.packed||api.pack(fixture,u),base=packed.transport,observed=fixture.observed,results=[];
+const accepted="ACCEPT_COMPLETE_PRODUCER_HARD24_CONTROLLER",check=(t=base,r=refs,o=observed)=>api.check(t,u,r,o);
+async function reject(fn,needle){let error=null;try{await fn();}catch(e){error=String(e.message||e);}u.ok(error!==null,"Expected rejection");if(needle)u.ok(error.includes(needle),"Wrong rejection: "+error+" expected "+needle);return error;}
+function editRefs(change){const r={...refs};change(r);return r;}
+function mutate(name,change){const n=name==="complete.json"?P+"/complete.json":OUT+"/"+name,t={...base,captured:{...base.captured},filePins:{...base.filePins}},v=u.parse(t.captured[n]);change(v);const raw=u.encoded(v);t.captured[n]=raw;t.filePins[n]=u.rawMeta(u.bytes(raw));return t;}
+async function pipeline(f=fixture,p=packed,o=observed){const d=api.decode(p.log,u,api.makeSHA),m=api.manifest(d,u,f.refs,o),s=await api.stream(d,m,u,api.makeSHA);return{decoded:d,plan:m,stream:s,result:api.check(s,u,f.refs,o)};}
+function changedManifest(change){const d=api.decode(packed.log,u,api.makeSHA);change(d.manifest.value);d.manifest.rawText=u.encoded(d.manifest.value);d.manifest.pin=u.rawMeta(u.bytes(d.manifest.rawText));return d;}
+const cases=[],add=(name,run)=>cases.push({name,run});
+add("complete22_file_pipeline",async()=>{const x=await pipeline();u.ok(x.result.status===accepted,"Complete original-shaped metadata");eq([x.result.original_files,x.result.static_input_count,x.result.initial_input_count,x.result.prepared_input_count,x.result.receipt_input_count,x.result.explicit_input_count,x.result.default_input_count],[22,32,33,37,41,42,43],"Exact closure");eq(x.result,check(),"Independent stream/direct handoff");});
+add("valid_actual_full_board_DRAW",()=>{const f=options.drawFixture||api.make(refs,u,{drawFixture:0}),p=options.drawPacked||api.pack(f,u),r=check(p.transport);eq(r.ordinary_fixture_results,{DRAW:1,OWIN:110},"Real nonwinning full-board geometry allowed");});
+add("zero_byte_six_process_logs",async()=>{const f=api.make(refs,u,{emptyLogs:true}),p=api.pack(f,u),x=await pipeline(f,p);u.ok(x.result.status===accepted&&x.result.original_gzip_objects===16,"Empty logs consume no object");});
+add("empty_original_log_diagnostic",async()=>{const d=api.decode("",u,api.makeSHA),m=api.manifest(d,u,refs,observed),s=await api.stream(d,m,u,api.makeSHA);u.ok(check(s).status==="RECOVERED_DIAGNOSTICS_ONLY","No-manifest diagnostic");});
+add("wrong_original_job",()=>reject(()=>check(base,refs,{...observed,job_id:observed.job_id+1}),"Observed original job_id"));
+add("wrong_original_head",()=>reject(()=>check(base,refs,{...observed,head_sha:"0".repeat(40)}),"Observed original head_sha"));
+add("wrong_original_attempt",()=>reject(()=>check(base,refs,{...observed,run_attempt:2}),"Observed original run_attempt"));
+add("string_source_ID",()=>reject(()=>check(base,editRefs(r=>{const b=u.parse(r.source_binding);b.source.run_id=String(b.source.run_id);r.source_binding=u.encoded(b);})),"Numeric source ID"));
+add("binding_authority_changed",()=>reject(()=>check(base,editRefs(r=>{const b=u.parse(r.source_binding);b.authority.sha256="0".repeat(64);r.source_binding=u.encoded(b);})),"Binding authority"));
+add("binding_output_changed",()=>reject(()=>check(base,editRefs(r=>{const b=u.parse(r.source_binding);b.output+="-copy";r.source_binding=u.encoded(b);})),"Original output directory"));
+add("authority_bytes_changed",()=>reject(()=>check(base,editRefs(r=>r.authority+=" ")),"Frozen authority"));
+add("candidate_bytes_changed",()=>reject(()=>check(base,editRefs(r=>r.candidates+=" ")),"Frozen105-row candidates"));
+add("expected_data_changed",()=>reject(()=>check(base,editRefs(r=>r.expected_data+=" ")),"Frozen independently derived data"));
+add("failed_original_remains_diagnostic",()=>{const r=check({...base,sourceJobSuccess:false},refs,{...observed,job_conclusion:"failure"});u.ok(r.status==="RECOVERED_DIAGNOSTICS_ONLY"&&!r.sourceCompletionAccepted,"Failed job cannot complete");});
+add("missing_original_file",()=>{const t={...base,filePins:{...base.filePins}};delete t.filePins[OUT+"/source.txt"];return reject(()=>check(t),"All22 exact original files");});
+add("unhashed_original_text_change",()=>{const t={...base,captured:{...base.captured}};t.captured[OUT+"/runtime.json"]+=" ";return reject(()=>check(t),"Every complete original file hash");});
+add("rehash_changed_selected_binding",()=>reject(()=>check(mutate("index.json",v=>v.bindings[0].token++)),"Independent prepared data index.json"));
+add("rehash_changed_policy_row",()=>{const n=OUT+"/policies.jsonl",t={...base,captured:{...base.captured},filePins:{...base.filePins}};t.captured[n]+="\n";t.filePins[n]=u.rawMeta(u.bytes(t.captured[n]));return reject(()=>check(t),"Independent prepared data policies.jsonl");});
+add("candidate_selection_false_completion",()=>reject(()=>check(mutate("selection.json",v=>v.complete_source=true)),"Exact candidate-selection report"));
+add("assembly_uses_saved_selector",()=>reject(()=>check(mutate("assembly.json",v=>v.saved_candidate_selector_used=true)),"Exact fresh assembly report"));
+add("native_wrong_forced_reply",()=>reject(()=>check(mutate("native.json",v=>v.native.bindings.find(r=>r.frame===1&&r.cell===40).reply=40)),"Exact fresh native and Python geometry receipt"));
+add("native_not_fresh",()=>reject(()=>check(mutate("native.json",v=>v.native.complete_matching_binding_gate=false)),"Exact fresh native and Python geometry receipt"));
+add("public_wrong_certificate_count",()=>reject(()=>check(mutate("certificates.json",v=>v.actual_certificate_checks=330)),"Exact435 fresh public certificate checks"));
+add("public_wrong_local_game_count",()=>reject(()=>check(mutate("certificates.json",v=>v.planar_local_games=520)),"Exact435 fresh public certificate checks"));
+add("public_wrong_binding_digest",()=>reject(()=>check(mutate("certificates.json",v=>v.binding_sha256="0".repeat(64))),"Exact435 fresh public certificate checks"));
+add("virtual_policies_stop_at_Owin",()=>reject(()=>check(mutate("certificates.json",v=>v.virtual_policies_stop_at_O_wins=true)),"Exact435 fresh public certificate checks"));
+add("old_selector_counter_counts",()=>reject(()=>check(mutate("runtime.json",v=>v.initial_counter_cases={endpoint:2,equal:73,unequal:36,full_pass:0})),"Exact ordinary general-counter runtime fields"));
+add("shallow_handoff_rank_claim",()=>reject(()=>check(mutate("runtime.json",v=>{v.rank_semantics="finite_book_depth";v.max_start_remaining=2;})),"Exact ordinary general-counter runtime fields"));
+add("wrong_safeNext_digest",()=>reject(()=>check(mutate("runtime.json",v=>v.safeNext_sha256="0".repeat(64))),"Exact ordinary general-counter runtime fields"));
+add("wrong_pending_OWIN_count",()=>reject(()=>check(mutate("runtime.json",v=>v.pending_actual_OWIN=3270)),"Exact ordinary general-counter runtime fields"));
+add("overclaimed_per_callback_rehash",()=>reject(()=>check(mutate("runtime.json",v=>v.strict_rehash_at_every_runtime_callback=true)),"Exact ordinary general-counter runtime fields"));
+add("missing_pure_row_fixture",()=>reject(()=>check(mutate("runtime.json",v=>v.pure_full_board_fixtures.pop())),"All105 virtual and111 ordinary fixtures"));
+add("wrong_virtual_full_board_length",()=>reject(()=>check(mutate("runtime.json",v=>v.pure_full_board_fixtures[34].virtual_steps=56)),"Exact row fixture domain virtual_steps"));
+add("premature_pure_fixture_DRAW",()=>reject(()=>check(mutate("runtime.json",v=>{v.pure_full_board_fixtures[0].ordinary_result="DRAW";})),"Actual full-board DRAW timing"));
+add("late_pure_fixture_OWIN",()=>reject(()=>check(mutate("runtime.json",v=>{const f=v.pure_full_board_fixtures[1];f.ordinary_result="OWIN";})),"Actual OWIN then virtual continuation"));
+add("virtual_after_terminal_count_wrong",()=>reject(()=>check(mutate("runtime.json",v=>v.pure_full_board_fixtures[0].virtual_steps_after_actual_terminal--)),"Pure virtual fullplay accounting"));
+add("no_virtual_Owin_continuation_exercised",()=>reject(()=>check(mutate("runtime.json",v=>{for(const f of v.pure_full_board_fixtures){f.ordinary_result="DRAW";f.ordinary_steps=f.virtual_steps;f.virtual_steps_after_actual_terminal=0;}})),"Virtual O wins do not truncate full plays"));
+add("ordinary_fixture_first_move_wrong",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_counter_fixtures[0].initial_X8++)),"Every initial counter move fixture"));
+add("common_reply_not_exercised",()=>reject(()=>check(mutate("runtime.json",v=>{const i=e.runtime.initial_counter_records.findIndex(r=>r[1]==="equal");v.ordinary_counter_fixtures[i].max_consecutive_equal_previews=0;})),"Common replies actually exercised"));
+add("invented_finite_book_adoption",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_counter_fixtures[0].finite_book_adoptions=1)),"Only initial endpoint fixtures adopt a finite book"));
+add("ordinary_final_X_duplicate",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_counter_fixtures[0].final_x.push(0))),"Sorted unique final X"));
+add("ordinary_final_mark_overlap",()=>reject(()=>check(mutate("runtime.json",v=>{const f=v.ordinary_counter_fixtures[0];f.final_o.push(f.final_x[0]);f.final_o.sort((a,b)=>a-b);})),"Actual final board extends the fixed nonwinning history"));
+add("ordinary_final_X_win",()=>reject(()=>check(mutate("runtime.json",v=>{const f=v.ordinary_counter_fixtures.find(f=>!f.final_o.includes(40)&&!f.final_o.includes(80)&&f.initial_X8!==40&&f.initial_X8!==80);u.ok(f,"Synthetic X-win target");f.final_x=[...new Set([0,1,20,60,90,100,120,f.initial_X8,40,80])].sort((a,b)=>a-b);f.ordinary_steps=f.final_x.length-7;for(let p=0;f.final_o.length<7+f.ordinary_steps;p++)if(!f.final_x.includes(p)&&!f.final_o.includes(p))f.final_o.push(p);f.final_o.sort((a,b)=>a-b);})),"Actual final board extends the fixed nonwinning history"));
+add("ordinary_final_missing_first_O_reply",()=>reject(()=>check(mutate("runtime.json",v=>{const f=v.ordinary_counter_fixtures[0],q=e.runtime.initial_counter_records[0][2];f.final_o=f.final_o.filter(p=>p!==q);} )),"Actual final board extends the fixed nonwinning history"));
+add("ordinary_premature_DRAW",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_counter_fixtures[0].result="DRAW")),"Full ordinary DRAW geometry"));
+add("ordinary_wrong_step_rank",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_counter_fixtures[0].ordinary_steps++)),"One actual X mark per ordinary step"));
+add("invented_ordinary_terminal_kind",()=>reject(()=>check(mutate("runtime.json",v=>v.ordinary_terminal_kinds=["OWIN"])),"Only actual observed ordinary terminal kinds"));
+add("unbound_loaded_module",()=>reject(()=>check(mutate("runtime.json",v=>{v.loaded_repository_python.push(P+"/unbound.py");v.loaded_repository_python.sort();})),"All loaded repository modules pinned"));
+add("missing_public_runtime_module",()=>reject(()=>check(mutate("runtime.json",v=>v.loaded_repository_python=v.loaded_repository_python.filter(p=>p!=="ordinary-5x5x5/three_round/verify.py"))),"Actual public primitive module loaded"));
+add("missing_mutation_probe",()=>reject(()=>check(mutate("guards.json",v=>v.checks.splice(2,1))),"Exact21 state/terminal/cache guards"));
+add("synthetic_guards_promoted_to_premises",()=>reject(()=>check(mutate("guards.json",v=>v.synthetic_transition_guards_are_not_certificate_premises=false)),"Exact21 state/terminal/cache guards"));
+add("full_pass_rank_wrong",()=>reject(()=>check(mutate("guards.json",v=>v.synthetic_full_pass_rank=[3,2,0])),"Exact21 state/terminal/cache guards"));
+add("fullplay_digest_unlinked_to_aggregate",()=>reject(()=>check(mutate("runtime.json",v=>v.pure_fixture_sha256="0".repeat(64))),"Exact ordinary general-counter completion receipt"));
+add("receipt_input_omitted",()=>reject(()=>check(mutate("verified.json",v=>delete v.proof_inputs[OUT+"/guards.json"])),"Exact ordinary general-counter completion receipt"));
+add("unearned_Lean_book_claim",()=>reject(()=>check(mutate("verified.json",v=>v.concrete_Lean_LocalBooks_generated_by_this_gate=true)),"Exact ordinary general-counter completion receipt"));
+add("unearned_whole_H6_claim",()=>reject(()=>check(mutate("verified.json",v=>v.whole_H6_router_complete=true)),"Exact ordinary general-counter completion receipt"));
+add("default_wrong_original_root",()=>reject(()=>check(mutate("complete.json",v=>v.root+="-copy")),"Original no-argument default descriptor"));
+add("default_boundary_missing_source_pin",()=>reject(()=>check(mutate("default_contract.json",v=>delete v.proof_inputs[P+"/source.py"])),"Actual explicit/default rank/counter contract"));
+add("default_constructor_not_checked",()=>reject(()=>check(mutate("default_contract.json",v=>v.real_no_argument_constructor_passed=false)),"Actual explicit/default rank/counter contract"));
+add("resident_memory_cap",()=>reject(()=>check(mutate("performance.json",v=>v.rss_kib=245761)),"Resident-memory cap"));
+add("wrong_default_input_count",()=>reject(()=>check(mutate("performance.json",v=>v.default_proof_inputs=42)),"Fresh actual default boundaries"));
+add("failed_driver_complete_manifest",()=>reject(()=>check(mutate("driver_report.json",v=>v.failed=true)),"Successful original driver"));
+add("unreaped_child",()=>reject(()=>check(mutate("driver_report.json",v=>v.unreaped_children=[123])),"All managed children reaped"));
+add("missing_public_phase",()=>reject(()=>check(mutate("driver_report.json",v=>v.phases.splice(2,1))),"All six isolated phases"));
+add("wrong_phase_authority",()=>reject(()=>check(mutate("driver_report.json",v=>v.phases[0].argv[5]="0".repeat(64))),"Exact phase authority/output"));
+add("wrong_runtime_budget",()=>reject(()=>check(mutate("driver_report.json",v=>v.phases[3].limit_seconds=1831)),"Exact process budget"));
+add("wrong_phase_log_pin",()=>reject(()=>check(mutate("driver_report.json",v=>v.phases[0].log.sha256="0".repeat(64))),"Exact original phase log"));
+add("failed_signal_preflight",()=>reject(()=>check(mutate("termination_preflight.json",v=>v.all_children_reaped=false)),"Real-signal process preflight"));
+add("partial_export_diagnostic_only",async()=>{const f={...fixture,files:{...fixture.files}};for(const n of [P+"/complete.json",OUT+"/verified.json",OUT+"/default_contract.json"])delete f.files[n];const p=api.pack(f,u,{complete:false}),x=await pipeline(f,p);u.ok(x.result.status==="RECOVERED_DIAGNOSTICS_ONLY"&&!x.result.sourceCompletionAccepted,"Partial metadata cannot complete");});
+add("partial_manifest_cannot_carry_verified",async()=>{const p=api.pack(fixture,u,{complete:false}),d=api.decode(p.log,u,api.makeSHA);return reject(()=>api.manifest(d,u,refs,observed),"Completed descriptor/receipt requires complete claim");});
+add("missing_gzip_object_diagnostic",async()=>{const d=api.decode(packed.log,u,api.makeSHA);delete d.objects[Object.keys(d.objects)[0]];const m=api.manifest(d,u,refs,observed),s=await api.stream(d,m,u,api.makeSHA);u.ok(check(s).status==="RECOVERED_DIAGNOSTICS_ONLY","Missing object cannot complete");});
+add("orphan_object_diagnostic",()=>{u.ok(check({...base,unreferencedObjects:["objects/"+"0".repeat(64)+".gz"]}).status==="RECOVERED_DIAGNOSTICS_ONLY","Orphan prevents completion");});
+add("manifest_completion_flags_disagree",()=>{const d=changedManifest(m=>m.complete_source=false);return reject(()=>api.manifest(d,u,refs,observed),"Joint local scope");});
+add("manifest_raw_total_cap",()=>{const d=changedManifest(m=>m.total_raw_bytes=16*1048576+1);return reject(()=>api.manifest(d,u,refs,observed),"Totals");});
+add("manifest_part_interval",()=>{const d=changedManifest(m=>Object.values(m.files).find(r=>r.parts.length).parts[0].raw.bytes++);return reject(()=>api.manifest(d,u,refs,observed),"Exact part intervals");});
+add("manifest_object_total",()=>{const d=changedManifest(m=>m.objects++);return reject(()=>api.manifest(d,u,refs,observed),"Exact manifest totals");});
+add("interrupted_envelope_diagnostic",async()=>{const lines=packed.log.split("\n"),end=lines.findIndex(l=>l.startsWith("HARD131268_EARLY24_DURABLE_END ")),d=api.decode(lines.slice(0,end).join("\n"),u,api.makeSHA);u.ok(d.incomplete_envelopes===1&&!d.has_manifest,"Interrupted envelope");const m=api.manifest(d,u,refs,observed),s=await api.stream(d,m,u,api.makeSHA);u.ok(check(s).status==="RECOVERED_DIAGNOSTICS_ONLY","No incomplete envelope acceptance");});
+add("wrong_chunk_ordinal",()=>reject(()=>api.decode(packed.log.replace("HARD131268_EARLY24_DURABLE_CHUNK 0 ","HARD131268_EARLY24_DURABLE_CHUNK 1 "),u,api.makeSHA),"Exact durable chunk order"));
+add("noncanonical_base64",()=>reject(()=>api.decode(packed.log.replace(/(HARD131268_EARLY24_DURABLE_CHUNK 0 )([A-Za-z0-9+/])/,"$1!"),u,api.makeSHA),"Durable chunk shape"));
+add("inflation_ISIZE_bound_before_allocation",async()=>{const d=api.decode(packed.log,u,api.makeSHA),m=api.manifest(d,u,refs,observed),o=d.objects[Object.keys(d.objects)[0]],z=u.b64decode(o.compressedBase64);z[z.length-4]=1;z[z.length-3]=0;z[z.length-2]=16;z[z.length-1]=0;o.compressedBase64=u.b64encode(z);o.gzip=u.rawMeta(z);let called=false;await reject(()=>api.stream(d,m,{...u,gunzip64:()=>{called=true;throw Error("Unexpected allocation");}},api.makeSHA),"Exact1MiB ISIZE before allocation");u.ok(!called,"Reject before allocating oversized raw part");});
+const start=options.start||0,count=options.count===undefined?cases.length:options.count;
+u.ok(Number.isSafeInteger(start)&&start>=0&&start<=cases.length&&Number.isSafeInteger(count)&&count>=0,"Bounded test slice");
+for(let i=start;i<Math.min(start+count,cases.length);i++){const c=cases[i],begin=Date.now();await c.run();const row={index:i,name:c.name,pass:true,seconds:(Date.now()-begin)/1000};results.push(row);if(options.progress)await options.progress(row);}
+return{format:"HARD131268-EARLY24-BLIND-SYNTHETIC-TESTS-V1",total_cases:cases.length,start,executed:results.length,passed:results.length,results,synthetic_metadata_only:true,original_parent_outputs_read:false,source_or_native_execution:false};
+}

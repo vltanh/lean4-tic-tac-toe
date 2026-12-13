@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean001/runner.py", line 339, in run
+    phase("toolchain",["lake","env","lean","--version"],120,512<<20,out,deadline,receipt["phases"])
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/hard131268_early24_lean001/runner.py", line 229, in phase
+    if code:raise subprocess.CalledProcessError(code,argv)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+subprocess.CalledProcessError: Command '['lake', 'env', 'lean', '--version']' died with <Signals.SIGABRT: 6>.

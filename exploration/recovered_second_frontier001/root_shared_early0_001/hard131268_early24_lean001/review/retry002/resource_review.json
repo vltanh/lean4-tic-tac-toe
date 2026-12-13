@@ -1,0 +1,111 @@
+{
+  "format": "HARD24-LEAN-STACK-RETRY-REVIEW-V1",
+  "previous_run": {
+    "run_id": 49133922685,
+    "job_id": 151143201795,
+    "run_attempt": 1,
+    "head_sha": "63aec9277d1663a9e802a176516b78697b20453a",
+    "status": "completed",
+    "conclusion": "failure"
+  },
+  "diagnostic": {
+    "receipt": {
+      "git_blob": "bf55abb1398ba685e08649abb8ec8631e517c801",
+      "bytes": 8031,
+      "sha256": "4db2807020de18712665ab6b9a4be621caf3fbb3ccd0ec87ac4a269b294e813e"
+    },
+    "toolchain_log": {
+      "git_blob": "a87d508b9de10c249dddafba203b29526c5374ad",
+      "bytes": 132,
+      "sha256": "8359249f494db5081050f585a4c9d589f4edb85f31252481b841f195761fd4f1"
+    },
+    "generation_started": false,
+    "phase": "toolchain",
+    "returncode": -6,
+    "seconds": 0.17765224900000476,
+    "peak_group_rss_bytes": 25456640,
+    "address_space_limit_bytes": 536870912
+  },
+  "primary_source": {
+    "repository": "leanprover/lean4",
+    "tag": "v4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "files": [
+      {
+        "path": "src/runtime/thread.cpp",
+        "git_blob": "1bcb286ae840712882185aab2c2e4ef38e546ed6",
+        "bytes": 6240,
+        "sha256": "9ceea2fd9789dd4775876ca8ce8d7b95dc9fb84bad8f4d94853f6c7807fe651d"
+      },
+      {
+        "path": "src/runtime/thread.h",
+        "git_blob": "07e18dc104a4db81d0b848f900c3e4e00a67d2fd",
+        "bytes": 9101,
+        "sha256": "6f4412733c02633c9f1c7c0a25001b1b54648c04d69eb82278787ecc6bb7c97a"
+      },
+      {
+        "path": "src/runtime/object.cpp",
+        "git_blob": "fb7a5ccc488f33d03683117f55a42fec01dd0081",
+        "bytes": 102985,
+        "sha256": "8191f01219b25f6e5c2d31cec7484fb2af079376f2678f1ec9382760b10df2e7"
+      },
+      {
+        "path": "src/Lean/Shell.lean",
+        "git_blob": "eda810d0d63b4ece906150f9a26462614991c25d",
+        "bytes": 22865,
+        "sha256": "eb1def57643edbbd2340e12db3174a80b1ff5ea014a948b0c0a5860423d694b4"
+      },
+      {
+        "path": "CMakePresets.json",
+        "git_blob": "4ec17a720671242c1f4f40b692c91b2172dd58b0",
+        "bytes": 4150,
+        "sha256": "cb1712cc7e866d763aba2dbad9b380afe3c4a7cc8e80fb027b67d6c850b86d34"
+      }
+    ]
+  },
+  "findings": [
+    "The 64-bit runtime default thread-stack reservation is 1 GiB. The release preset does not override it; debug/sanitize use a separate 16 MiB override.",
+    "lean_run_main sets the stack size from LEAN_STACK_SIZE_KB before creating its main thread. A 1 GiB reservation exceeds the failed probe's 512 MiB address-space cap, consistent with the captured pthread_create failure at low resident use.",
+    "The documented environment setting is read by both standalone Lean executables such as Lake and the Lean compiler shell. LEAN_MAIN_USE_THREAD=1 retains the normal guarded worker-thread startup.",
+    "LEAN_NUM_THREADS=1 configures the standalone task manager. The compiler shell's default worker count is hardware concurrency; this retry does not claim to force every compiler to one worker.",
+    "Actual success still requires a new successful compiler run and unchanged blind recovery; source inspection alone is not execution evidence."
+  ],
+  "change": {
+    "workflow_before": {
+      "git_blob": "c8c74d950891b42915503af151a3428dab81b464",
+      "bytes": 7026,
+      "sha256": "b5b6559833423527c66c58aa33948c8d9b6609086349317680248ff981c19162"
+    },
+    "workflow_after": {
+      "path": ".github/workflows/hard131268_early24_lean001.yml",
+      "git_blob": "af84a948511e52ef48565d2500a5d2b7e8c025ed",
+      "bytes": 7092,
+      "sha256": "32200e0908d190ad1c4fc6d408990c23af6df3a9143bfd7a4064b7df6ecb823d"
+    },
+    "exact_edit": {
+      "before": "      LEAN_NUM_THREADS: '1'\n",
+      "after": "      LEAN_NUM_THREADS: '1'\n      LEAN_STACK_SIZE_KB: '65536'\n      LEAN_MAIN_USE_THREAD: '1'\n"
+    },
+    "thread_stack_payload_bytes": 67108864,
+    "runtime_stack_buffer_bytes": 131072,
+    "total_requested_thread_stack_bytes": 67239936
+  },
+  "retained": {
+    "generator": "3e8e7eda5c8b0d38706403ac274a18c9be2382e5",
+    "runner": "eb2980684e8286566eb85c1021fb21bb47104935",
+    "authority": "7e8f4ddb161ccd3afe91b6cbbde2f53f6270fabf",
+    "axiom_audit": "16e5d248b62abb86611bb1ea2583cc02ead9b6ad",
+    "all34_proof_inputs_unchanged": true,
+    "all_phase_address_space_limits_unchanged": true,
+    "group_RSS_watchdog_bytes": 4294967296,
+    "parent_time_and_log_caps_unchanged": true,
+    "blind_decoder": "fd8065431db2d368029bc669fdf1cc71b9e8bfa9",
+    "blind_consumer": "81db088301b63279f78fc34d206d86ef71237b05",
+    "synthetic_suite": "008f7c33909aa22b095705a37d607fa4ab89a091",
+    "numeric_binding": "A new recovery002 binding must identify the retry run; recovery001 stays unchanged."
+  },
+  "Lean_executed_in_this_review": false,
+  "concrete_Lean_instance": false,
+  "ordinary_opening_complete": false,
+  "refs_changed": false
+}
