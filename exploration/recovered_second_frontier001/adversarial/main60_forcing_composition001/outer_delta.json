@@ -1,0 +1,578 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-OUTER-DELTA-V1",
+  "driver": {
+    "donor": {
+      "git_blob": "8b98b3bd6b545a253a620aa661b6e2adf966ecab",
+      "bytes": 15888,
+      "sha256": "495ab32debe64deaaface6f72bcf533ef2e5ee3bf6a4439f2902c310b2464ede"
+    },
+    "target": {
+      "git_blob": "1be0058a1c5261d9bdd0b142cfec427d27f77c02",
+      "bytes": 15804,
+      "sha256": "0c0b1338aabcaf66fb64d0052ba81fdc445095475210e45a392156a5b8428547"
+    },
+    "method": "Split text on newline, then apply these exact zero-based line hunks from last to first, verifying old_lines before each splice; join with newline.",
+    "hunks": [
+      {
+        "start_line_zero_based": 0,
+        "old_lines": [
+          "\"\"\"Authenticate, restore, stop and export the exact all-batch H8 residual repair.\"\"\""
+        ],
+        "new_lines": [
+          "\"\"\"Bounded24-process exhaustive replay of the fixed2963 forcing family.\"\"\""
+        ]
+      },
+      {
+        "start_line_zero_based": 15,
+        "old_lines": [
+          "import boundary as b"
+        ],
+        "new_lines": [
+          "import common as b"
+        ]
+      },
+      {
+        "start_line_zero_based": 124,
+        "old_lines": [
+          "    emit(\"MAIN60_ALL_RESIDUAL_H8_TERMINATION_PREFLIGHT\","
+        ],
+        "new_lines": [
+          "    emit(\"MAIN60_FORCING_COMPOSITION_TERMINATION_PREFLIGHT\","
+        ]
+      },
+      {
+        "start_line_zero_based": 139,
+        "old_lines": [
+          "    assert out.is_dir()",
+          "    pins=b.inputs(spec);b.recheck(pins)",
+          "    lock=(out/\"writer.lock\").open(\"a\")",
+          "    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)"
+        ],
+        "new_lines": [
+          "    assert out.is_dir();pins=b.inputs(spec);b.recheck(pins)",
+          "    lock=(out/\"writer.lock\").open(\"a\");fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)"
+        ]
+      },
+      {
+        "start_line_zero_based": 144,
+        "old_lines": [
+          "        fixed={\"seed.json\",\"targets.json\",\"bootstrap.json\",\"artifact_api.json\",\"preflight.json\",",
+          "               \"inputs.json\",\"candidate.json\",\"missing.json\",\"report.json\",\"positive.jsonl\",",
+          "               \"attempts.jsonl\",\"results.jsonl\",\"verified.json\",\"verification_performance.json\",",
+          "               \"driver_report.json\",\"failure.txt\",\"termination_preflight.json\"}",
+          "        names=[]"
+        ],
+        "new_lines": [
+          "        fixed={\"bootstrap.json\",\"artifact_api.json\",\"composition.json\",\"grafts.json\",\"source_index.json\",",
+          "               \"verified.json\",\"performance.json\",\"driver_report.json\",\"failure.txt\",\"termination_preflight.json\"}",
+          "        files={};total=0;original_sources={}"
+        ]
+      },
+      {
+        "start_line_zero_based": 151,
+        "old_lines": [
+          "            if relative.parts[0] in (\"artifact\",\"exports\"):continue"
+        ],
+        "new_lines": [
+          "            if relative.parts[0] in (\"artifact\",\"exports\",\"source\"):continue"
+        ]
+      },
+      {
+        "start_line_zero_based": 153,
+        "old_lines": [
+          "            if path.is_dir():continue",
+          "            if relative.as_posix()==\"writer.lock\":continue",
+          "            if relative.parts[0]==\"source\":",
+          "                assert len(relative.parts)==3 and relative.parts[1].startswith(\"batch-\")",
+          "                assert relative.parts[2] in (\"candidate.json\",\"targets.json\")"
+        ],
+        "new_lines": [
+          "            if path.is_dir() or path.name==\"writer.lock\":continue",
+          "            if relative.parts[0]==\"batches\":",
+          "                assert len(relative.parts)==3 and relative.parts[1] in {\"batch-\"+str(k).zfill(2) for k in range(24)}",
+          "                assert path.name in (\"source.json\",\"verified.json\",\"verification_performance.json\") or path.name.endswith((\".pending\",\".next\"))"
+        ]
+      },
+      {
+        "start_line_zero_based": 159,
+        "old_lines": [
+          "                assert len(relative.parts)==1",
+          "                assert path.name in fixed or path.suffix==\".log\" or \".torn.\" in path.name or path.name.endswith((\".next\",\".pending\"))",
+          "            assert path.is_file();names.append(relative.as_posix())",
+          "        files={};total=0",
+          "        for name in names:",
+          "            raw=(out/name).read_bytes();total+=len(raw)",
+          "            assert len(raw)<=16<<20 and total<=32<<20",
+          "            files[name]={**raw_meta(raw),\"encoding\":\"base64\",\"content\":base64.b64encode(raw).decode()}",
+          "        verified=[];candidate_complete=False;validation_error=None;prepared=False"
+        ],
+        "new_lines": [
+          "                assert len(relative.parts)==1 and (path.name in fixed or path.suffix==\".log\" or path.name.endswith((\".pending\",\".next\")))",
+          "            raw=path.read_bytes();total+=len(raw);assert len(raw)<=16<<20 and total<=64<<20",
+          "            files[relative.as_posix()]={**raw_meta(raw),\"encoding\":\"base64\",\"content\":base64.b64encode(raw).decode()}",
+          "            b.rss()",
+          "        checked=[];family_complete=False;candidate_complete=False;prepared=False;validation_error=None"
+        ]
+      },
+      {
+        "start_line_zero_based": 169,
+        "old_lines": [
+          "            if (out/\"bootstrap.json\").is_file():",
+          "                pins=b.inputs(spec,out);b.recheck(pins)",
+          "                seed,groups,known=b.seed(spec,out);prepared=True",
+          "            else:raise AssertionError(\"Bootstrap incomplete\")",
+          "            if (out/\"candidate.json\").is_file():",
+          "                candidate=b.load(out/\"candidate.json\")",
+          "                b.retained(seed,candidate);candidate_complete=candidate[\"complete_candidate\"]"
+        ],
+        "new_lines": [
+          "            pins=b.prepared_inputs(spec,out)",
+          "            boot=b.load(out/\"bootstrap.json\")",
+          "            for name,pin in boot[\"source_files\"].items():",
+          "                assert b.meta(out/name)==pin;original_sources[name]=pin",
+          "                pins[str((out/name).relative_to(ROOT))]=pin",
+          "            assert len(original_sources)==48",
+          "            prepared=True",
+          "            if (out/\"composition.json\").is_file():",
+          "                composition=b.load(out/\"composition.json\")",
+          "                assert composition[\"complete_candidate\"] is True and composition[\"expected\"]==b.EXPECTED",
+          "                for record in composition[\"batches\"]:",
+          "                    assert b.meta(b.batch_path(out,record[\"batch\"],\"source.json\"))==record[\"source\"]",
+          "                assert len(composition[\"batches\"])==24",
+          "                candidate_complete=True",
+          "            plan=b.load(b.safe(spec[\"plan\"]));all_indices=[t[\"index\"] for t in plan[\"targets\"]]",
+          "            for batch in range(24):",
+          "                path=b.batch_path(out,batch,\"verified.json\")",
+          "                if not path.is_file():continue",
+          "                receipt=b.load(path)",
+          "                assert receipt[\"format\"]==\"MAIN60-FORCING-COMPOSITION-BATCH-COLD-V1\"",
+          "                assert receipt[\"complete_exact_subset\"] is True and receipt[\"batch\"]==batch",
+          "                assert receipt[\"complete_indices\"]==all_indices[128*batch:128*(batch+1)] and receipt[\"unknown_indices\"]==[]",
+          "                assert receipt[\"proof_inputs\"]==b.prepared_inputs(spec,out,batch)",
+          "                assert receipt[\"actual_terminal_occurrences\"]==receipt[\"actual_callbacks\"]==111*len(receipt[\"complete_indices\"])",
+          "                b.recheck(receipt[\"proof_inputs\"]);checked.extend(receipt[\"complete_indices\"])"
+        ]
+      },
+      {
+        "start_line_zero_based": 178,
+        "old_lines": [
+          "                assert receipt[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-COLD-SUBSET-V1\"",
+          "                assert receipt[\"complete_exact_subset\"] is True and receipt[\"whole_main60_complete\"] is False",
+          "                assert receipt[\"selected_parent_count\"]==receipt[\"preserved_seed_parent_count\"]==96",
+          "                assert receipt[\"old_receipts_expanded\"] is False",
+          "                assert receipt[\"complete_indices\"]==sorted(set(receipt[\"complete_indices\"]))",
+          "                assert set(receipt[\"complete_indices\"])<=set(b.REPAIR_PARENTS)",
+          "                assert receipt[\"root_count\"]==receipt[\"new_completed_roots\"]==len(receipt[\"complete_indices\"])>0",
+          "                assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==111*receipt[\"root_count\"]",
+          "                assert receipt[\"proof_inputs\"][str((out/\"candidate.json\").relative_to(ROOT))]==b.meta(out/\"candidate.json\")",
+          "                b.recheck(receipt[\"proof_inputs\"]);verified=receipt[\"complete_indices\"]"
+        ],
+        "new_lines": [
+          "                assert receipt[\"format\"]==\"MAIN60-FORCING-COMPOSITION-COLD-FAMILY-V1\"",
+          "                assert receipt[\"complete_exact_subset\"] is True and receipt[\"complete_forcing_family\"] is True",
+          "                assert receipt[\"root_count\"]==2963 and receipt[\"root_indices\"]==checked==all_indices",
+          "                assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==328893",
+          "                assert receipt[\"unknown_indices\"]==[] and receipt[\"whole_main60_complete\"] is False",
+          "                assert receipt[\"old_receipts_expanded\"] is False and receipt[\"native_queries\"]==0",
+          "                b.recheck(receipt[\"proof_inputs\"]);family_complete=True",
+          "            b.recheck(pins)"
+        ]
+      },
+      {
+        "start_line_zero_based": 190,
+        "old_lines": [
+          "            verified=[];candidate_complete=False",
+          "        value={\"format\":\"MAIN60-ALL-RESIDUAL-H8-EXPORT-V1\",\"candidate_only\":True,\"complete_source\":False,"
+        ],
+        "new_lines": [
+          "            checked=[];family_complete=False;candidate_complete=False",
+          "        value={\"format\":\"MAIN60-FORCING-COMPOSITION-EXPORT-V1\",\"validation_only\":True,\"whole_main60_complete\":False,"
+        ]
+      },
+      {
+        "start_line_zero_based": 193,
+        "old_lines": [
+          "               \"source_head\":os.environ.get(\"GITHUB_SHA\"),\"source_fanout_run\":49033182951,",
+          "               \"repair_parent_indices\":list(b.REPAIR_PARENTS),\"candidate_validation_error\":validation_error,",
+          "               \"output\":str(out.relative_to(ROOT)),\"inputs\":pins,\"prepared_inputs_valid\":prepared,",
+          "               \"authority\":b.meta(HERE/\"authority.json\"),\"candidate_subset_complete\":candidate_complete,",
+          "               \"cold_checked_indices\":verified,\"whole_main60_complete\":False,\"files\":files,",
+          "               \"all_partial_policies_and_full_journals_included\":True,\"source_zip_artifact_only\":True}",
+          "        raw=encoded(value);packed=gzip.compress(raw,compresslevel=9,mtime=0)",
+          "        assert len(raw)<=48<<20 and len(packed)<=6<<20",
+          "        header={\"format\":\"MAIN60-ALL-RESIDUAL-H8-LOG-ENVELOPE-V1\",\"gzip\":raw_meta(packed),\"json\":raw_meta(raw),",
+          "                \"members\":len(files),\"candidate_only\":True,\"complete_source\":False,",
+          "                \"cold_checked_roots\":len(verified),\"candidate_validation_error\":validation_error}"
+        ],
+        "new_lines": [
+          "               \"source_head\":os.environ.get(\"GITHUB_SHA\"),\"source_fanout_run\":49033182951,\"repair_run\":49045232128,",
+          "               \"output\":str(out.relative_to(ROOT)),\"authority\":b.meta(HERE/\"authority.json\"),",
+          "               \"inputs\":dict(sorted(pins.items())),\"prepared_inputs_valid\":prepared,",
+          "               \"validation_error\":validation_error,\"candidate_family_complete\":candidate_complete,",
+          "               \"complete_forcing_family\":family_complete,\"cold_checked_indices\":checked,",
+          "               \"files\":files,\"all_available_composed_policies_included\":True,",
+          "               \"original_source_files_artifact_only\":original_sources,\"original_source_zip_artifact_only\":True,",
+          "               \"native_queries\":0}",
+          "        raw=encoded(value);packed=gzip.compress(raw,compresslevel=9,mtime=0);b.rss()",
+          "        assert len(raw)<=96<<20 and len(packed)<=12<<20",
+          "        header={\"format\":\"MAIN60-FORCING-COMPOSITION-LOG-V1\",\"gzip\":raw_meta(packed),\"json\":raw_meta(raw),",
+          "                \"members\":len(files),\"complete_forcing_family\":family_complete,\"cold_checked_roots\":len(checked),",
+          "                \"validation_error\":validation_error,\"whole_main60_complete\":False,\"native_queries\":0}"
+        ]
+      },
+      {
+        "start_line_zero_based": 207,
+        "old_lines": [
+          "        print(\"MAIN60_ALL_RESIDUAL_H8_BUNDLE_BEGIN \"+encoded({**header,\"chunks\":chunks}).decode().strip(),flush=True)",
+          "        for i in range(chunks):",
+          "            print(\"MAIN60_ALL_RESIDUAL_H8_BUNDLE_CHUNK \"+str(i)+\" \"+text[4096*i:4096*(i+1)],flush=True)",
+          "        print(\"MAIN60_ALL_RESIDUAL_H8_BUNDLE_END \"+header[\"gzip\"][\"sha256\"],flush=True)"
+        ],
+        "new_lines": [
+          "        print(\"MAIN60_FORCING_COMPOSITION_BUNDLE_BEGIN \"+encoded({**header,\"chunks\":chunks}).decode().strip(),flush=True)",
+          "        for i in range(chunks):print(\"MAIN60_FORCING_COMPOSITION_BUNDLE_CHUNK \"+str(i)+\" \"+text[4096*i:4096*(i+1)],flush=True)",
+          "        print(\"MAIN60_FORCING_COMPOSITION_BUNDLE_END \"+header[\"gzip\"][\"sha256\"],flush=True)"
+        ]
+      },
+      {
+        "start_line_zero_based": 212,
+        "old_lines": [
+          "    finally:",
+          "        fcntl.flock(lock,fcntl.LOCK_UN);lock.close()"
+        ],
+        "new_lines": [
+          "    finally:fcntl.flock(lock,fcntl.LOCK_UN);lock.close()"
+        ]
+      },
+      {
+        "start_line_zero_based": 217,
+        "old_lines": [
+          "    assert remaining>0,\"Whole pilot budget exhausted\""
+        ],
+        "new_lines": [
+          "    assert remaining>0,\"Whole composition budget exhausted\""
+        ]
+      },
+      {
+        "start_line_zero_based": 229,
+        "old_lines": [],
+        "new_lines": [
+          "        emit(\"MAIN60_FORCING_COMPOSITION_PHASE\",{\"name\":name,\"returncode\":code,\"seconds\":time.monotonic()-started})"
+        ]
+      },
+      {
+        "start_line_zero_based": 233,
+        "old_lines": [
+          "            print(\"MAIN60_ALL_RESIDUAL_H8_PHASE_LOG \"+name+\"\\n\"+raw.decode(\"utf-8\",\"replace\"),flush=True)"
+        ],
+        "new_lines": [
+          "            print(\"MAIN60_FORCING_COMPOSITION_PHASE_LOG \"+name+\"\\n\"+raw.decode(\"utf-8\",\"replace\"),flush=True)"
+        ]
+      },
+      {
+        "start_line_zero_based": 240,
+        "old_lines": [
+          "    assert not out.exists()",
+          "    out.parent.mkdir(parents=True,exist_ok=True)"
+        ],
+        "new_lines": [
+          "    assert not out.exists();out.parent.mkdir(parents=True,exist_ok=True)"
+        ]
+      },
+      {
+        "start_line_zero_based": 243,
+        "old_lines": [
+          "    observation={\"format\":\"MAIN60-ALL-RESIDUAL-H8-DRIVER-V1\",\"candidate_only\":True,",
+          "                 \"complete_source\":False,\"profiles\":[0,1,2],\"phases\":[]}"
+        ],
+        "new_lines": [
+          "    observation={\"format\":\"MAIN60-FORCING-COMPOSITION-DRIVER-V1\",\"validation_only\":True,",
+          "                 \"whole_main60_complete\":False,\"phases\":[],\"native_queries\":0}"
+        ]
+      },
+      {
+        "start_line_zero_based": 247,
+        "old_lines": [
+          "    started=time.monotonic();deadline=started+6000",
+          "    failed=False"
+        ],
+        "new_lines": [
+          "    started=time.monotonic();deadline=started+6000;failed=False"
+        ]
+      },
+      {
+        "start_line_zero_based": 250,
+        "old_lines": [
+          "        # Bootstrap creates the new output; its log is moved only after cleanup.",
+          "        prelog=out.with_name(out.name+\".bootstrap.log\");assert not prelog.exists()",
+          "        argv=[sys.executable,\"-B\",\"-u\",str(HERE/\"bootstrap.py\"),",
+          "              \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)]",
+          "        record={\"name\":\"bootstrap\",\"argv\":argv,\"limit_seconds\":600};observation[\"phases\"].append(record)"
+        ],
+        "new_lines": [
+          "        prelog=out.with_name(out.name+\".restore.log\");assert not prelog.exists()",
+          "        argv=[sys.executable,\"-B\",\"-u\",str(HERE/\"restore.py\"),\"--authority-sha256\",",
+          "              b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)]",
+          "        record={\"name\":\"restore\",\"argv\":argv,\"limit_seconds\":600};observation[\"phases\"].append(record)"
+        ]
+      },
+      {
+        "start_line_zero_based": 262,
+        "old_lines": [
+          "            if prelog.exists():os.replace(prelog,out/\"bootstrap.log\");record[\"log\"]=b.meta(out/\"bootstrap.log\")"
+        ],
+        "new_lines": [
+          "            if prelog.exists():os.replace(prelog,out/\"restore.log\");record[\"log\"]=b.meta(out/\"restore.log\")"
+        ]
+      },
+      {
+        "start_line_zero_based": 265,
+        "old_lines": [
+          "        phase(\"preflight\",[sys.executable,\"-B\",\"-u\",str(HERE/\"preflight.py\"),",
+          "              \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)],",
+          "              600,out,deadline,observation)",
+          "        for pid in (0,1,2):",
+          "            argv=[sys.executable,\"-B\",\"-u\",str(HERE/\"repair.py\"),",
+          "                  \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],",
+          "                  \"--output\",str(out),\"--profile\",str(pid)]",
+          "            phase(\"repair\"+str(pid),argv,900,out,deadline,observation)",
+          "            report=b.load(out/\"report.json\")",
+          "            assert report[\"seed_fully_rechecked\"] is True and report[\"runtime_restored\"] is True",
+          "            if report[\"unknown_H8_bindings\"]==0:break",
+          "        if report[\"new_complete_parents\"]>0:",
+          "            phase(\"cold\",[sys.executable,\"-B\",\"-u\",str(HERE/\"verify.py\"),",
+          "                  \"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)],"
+        ],
+        "new_lines": [
+          "        args=[\"--authority-sha256\",b.meta(HERE/\"authority.json\")[\"sha256\"],\"--output\",str(out)]",
+          "        phase(\"compose\",[sys.executable,\"-B\",\"-u\",str(HERE/\"compose.py\"),*args],600,out,deadline,observation)",
+          "        for batch in range(24):",
+          "            phase(\"cold\"+str(batch).zfill(2),",
+          "                  [sys.executable,\"-B\",\"-u\",str(HERE/\"verify.py\"),*args,\"--batch\",str(batch),\"--seconds\",\"1800\"],"
+        ]
+      },
+      {
+        "start_line_zero_based": 280,
+        "old_lines": [
+          "            receipt=b.load(out/\"verified.json\")",
+          "            assert receipt[\"complete_exact_subset\"] is True",
+          "            assert receipt[\"complete_indices\"]==report[\"new_complete_indices\"]",
+          "            assert receipt[\"root_count\"]==report[\"new_complete_parents\"]",
+          "            assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==111*receipt[\"root_count\"]",
+          "            assert receipt[\"old_receipts_expanded\"] is False",
+          "            b.recheck(receipt[\"proof_inputs\"])",
+          "            observation[\"independent_cold_completed\"]=True",
+          "            observation[\"fresh_cold_indices\"]=receipt[\"complete_indices\"]",
+          "        else:",
+          "            assert report[\"new_complete_indices\"]==[] and not (out/\"verified.json\").exists()",
+          "            observation[\"independent_cold_completed\"]=False",
+          "            observation[\"fresh_cold_indices\"]=[]",
+          "            observation[\"cold_skipped_reason\"]=\"No newly completed selected parent\""
+        ],
+        "new_lines": [
+          "        phase(\"aggregate\",[sys.executable,\"-B\",\"-u\",str(HERE/\"aggregate.py\"),*args],600,out,deadline,observation)",
+          "        receipt=b.load(out/\"verified.json\");assert receipt[\"complete_forcing_family\"] is True",
+          "        assert receipt[\"root_count\"]==2963 and receipt[\"actual_terminal_occurrences\"]==328893",
+          "        b.recheck(receipt[\"proof_inputs\"]);observation[\"complete_forcing_family\"]=True"
+        ]
+      },
+      {
+        "start_line_zero_based": 296,
+        "old_lines": [
+          "        immutable(out/\"failure.txt\",traceback.format_exc().encode())",
+          "        raise"
+        ],
+        "new_lines": [
+          "        immutable(out/\"failure.txt\",traceback.format_exc().encode());raise"
+        ]
+      },
+      {
+        "start_line_zero_based": 308,
+        "old_lines": [
+          "    p=argparse.ArgumentParser()",
+          "    p.add_argument(\"mode\",choices=(\"authenticate\",\"run\",\"export\"))",
+          "    p.add_argument(\"--authority-sha256\",required=True)",
+          "    p.add_argument(\"--output\",type=Path,required=True)"
+        ],
+        "new_lines": [
+          "    p=argparse.ArgumentParser();p.add_argument(\"mode\",choices=(\"authenticate\",\"run\",\"export\"))",
+          "    p.add_argument(\"--authority-sha256\",required=True);p.add_argument(\"--output\",type=Path,required=True)"
+        ]
+      },
+      {
+        "start_line_zero_based": 315,
+        "old_lines": [
+          "        assert not out.exists();print(\"Exact all-batch H8 residual inputs, artifact pins and code authenticated.\",flush=True)"
+        ],
+        "new_lines": [
+          "        assert not out.exists();print(\"Exact24-batch source and accepted96 repair authenticated.\",flush=True)"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "donor": {
+      "git_blob": "6d9649ffe9f9676754b3da2fed2747d61bb2423d",
+      "bytes": 7536,
+      "sha256": "9803975c7e6bf38c4a4e10f71649ea9ddf79bddf7d7a1051cfe10f8f45262c4d"
+    },
+    "target": {
+      "git_blob": "9ea539d45841e48a6a911baf8f9f6b0ae936131d",
+      "bytes": 7537,
+      "sha256": "1a82e9211f34a8c614f4b6daa4b71bfcfd3543ce695cb991ec90bf796dfe23b3"
+    },
+    "replacements": [
+      {
+        "before": "name: Main60 all residual H8 repair",
+        "after": "name: Main60 full forcing composition",
+        "count": 1
+      },
+      {
+        "before": "main60_all_residual_h8_repair002.yml",
+        "after": "main60_full_forcing_composition001.yml",
+        "count": 1
+      },
+      {
+        "before": "exploration/recovered_second_frontier001/adversarial/main60_fanout_h8_repair002",
+        "after": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001",
+        "count": 15
+      },
+      {
+        "before": "      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/boundary.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/bootstrap.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/repair.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/preflight.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/verify.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/driver.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/geometry.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/schedule.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/transport.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/source_protocol.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/engine/engine.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/engine/native_finder.cpp'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/authority.json'\n",
+        "after": "      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/common.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/restore.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/compose.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/verify.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/aggregate.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/driver.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/geometry.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/transport.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/source_protocol.py'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/inputs/source_map.json'\n      - 'exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/authority.json'\n",
+        "count": 1
+      },
+      {
+        "before": "main60-all-residual-h8-",
+        "after": "main60-full-forcing-composition-",
+        "count": 2
+      },
+      {
+        "before": "  repair:\n",
+        "after": "  compose:\n",
+        "count": 1
+      },
+      {
+        "before": "c21bb0af3fe5ef84c7332b0907073357daf5ae72c1d38fdd4ea7b7778e442b3c",
+        "after": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49",
+        "count": 1
+      },
+      {
+        "before": "ALL_RESIDUAL_",
+        "after": "FORCING_COMPOSITION_",
+        "count": 8
+      },
+      {
+        "before": "Authenticate44 inputs and compile private Python",
+        "after": "Authenticate135 inputs and compile private Python",
+        "count": 1
+      },
+      {
+        "before": "\"MAIN60-ALL-RESIDUAL-H8-AUTHORITY-V1\"",
+        "after": "\"MAIN60-FORCING-COMPOSITION-AUTHORITY-V1\"",
+        "count": 1
+      },
+      {
+        "before": "assert spec[\"candidate_only\"] is True and spec[\"complete_source\"] is False",
+        "after": "assert spec[\"validation_only\"] is True and spec[\"no_Finder_or_saved_selectors\"] is True",
+        "count": 1
+      },
+      {
+        "before": "\"4935278dc46b6c9b9203f8b1183e1d6526bd6c83\"",
+        "after": "\"98030fe93a6437ea7f0ab69c3dd9221345ecd844\"",
+        "count": 1
+      },
+      {
+        "before": "assert len(spec[\"files\"])==43 and len(spec[\"existing_files\"])==25 and len(spec[\"new_files\"])==18",
+        "after": "assert len(spec[\"files\"])==134 and len(spec[\"existing_files\"])==122 and len(spec[\"new_files\"])==12",
+        "count": 1
+      },
+      {
+        "before": "assert [spec[k] for k in (\"expected_static_inputs\",\"expected_prepared_inputs\",\"expected_cold_inputs\")]==[44,87,95]",
+        "after": "assert [spec[k] for k in (\"expected_static_inputs\",\"expected_prepared_inputs\",\"expected_batch_cold_inputs\",\"expected_family_cold_inputs\")]==[135,136,140,259]",
+        "count": 1
+      },
+      {
+        "before": "prefix=\"main60-all-residual-compile-\"",
+        "after": "prefix=\"main60-forcing-composition-compile-\"",
+        "count": 1
+      },
+      {
+        "before": "print(json.dumps({\"static_inputs\":44,\"parents\":96,\"known_bindings\":10526,\"missing_aliases\":130,\"missing_boards\":74,\"native_queries_maximum\":384}))",
+        "after": "print(json.dumps({\"static_inputs\":135,\"parents\":2963,\"actual_terminal_occurrences\":328893,\"preserved_payloads\":328763,\"grafted_aliases\":130,\"native_queries\":0}))",
+        "count": 1
+      },
+      {
+        "before": "Restore source policies and run bounded repair with cold subset",
+        "after": "Restore24 policies and freshly replay the full forcing family",
+        "count": 1
+      },
+      {
+        "before": "        id: repair\n",
+        "after": "        id: compose\n",
+        "count": 1
+      },
+      {
+        "before": "Export stopped policies and exact journals",
+        "after": "Export stopped policies and fresh receipts",
+        "count": 1
+      },
+      {
+        "before": "Preserve source ZIP, policies, journals and diagnostics",
+        "after": "Preserve source ZIP, original policies, fresh receipts and diagnostics",
+        "count": 1
+      },
+      {
+        "before": "}.bootstrap.log",
+        "after": "}.restore.log",
+        "count": 1
+      }
+    ]
+  },
+  "lifecycle": {
+    "request_stop_byte_identical": true,
+    "stop_byte_identical": true,
+    "managed_process_byte_identical": true,
+    "termination_preflight_only_label": {
+      "old": "ALL_RESIDUAL_H8",
+      "new": "FORCING_COMPOSITION"
+    },
+    "same_module_state": true,
+    "all_managed_children_stopped_before_export": true
+  },
+  "authority": {
+    "git_blob": "6b65db279891827890a349932db0e7b1d8eee108",
+    "bytes": 60566,
+    "sha256": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49"
+  },
+  "closure": {
+    "existing": 122,
+    "new_package_files": 12,
+    "static_with_authority": 135,
+    "prepared": 136,
+    "batch_cold": 140,
+    "family_cold": 259
+  },
+  "bounds": {
+    "rss_kib": 245760,
+    "controller_seconds": 6000,
+    "restore_seconds": 600,
+    "compose_seconds": 600,
+    "cold_seconds_per_batch": 1800,
+    "aggregate_seconds": 600,
+    "job_minutes": 120,
+    "run_step_minutes": 102,
+    "shell_seconds": 6075,
+    "export_seconds": 270,
+    "native_queries": 0
+  },
+  "mechanically_reproduced": {
+    "driver": true,
+    "workflow": true
+  },
+  "execution": {
+    "Python": false,
+    "native": false,
+    "certificate_replay": false
+  }
+}

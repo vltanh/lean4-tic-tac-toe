@@ -1,0 +1,193 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-DOMAIN-PRESERVATION-COLD-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "date_utc": "2026-12-13",
+  "scope": "Frozen composition core: exact 2963 domain, preservation of existing leaves, only 130 grafts, fresh per-shard actual replay, and all 24 aggregate completeness. Final launch authority, HTTP lifecycle, workflow and export receive separate review.",
+  "prefix": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001",
+  "basis": "98030fe93a6437ea7f0ab69c3dd9221345ecd844",
+  "reviewed_map": {
+    "git_blob": "4beb7051206be732939d060e21d1b569a4e9f6b9",
+    "bytes": 3472,
+    "sha256": "ff4f5a64d2232e01f9fc366cf26b8fb16463262e516382b1a92fa02b593bf799"
+  },
+  "reviewed_files": [
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/source_protocol.py",
+      "git_blob": "ecfbc3fe5c3e3870175ae8e84aaef1db3ee593c0",
+      "bytes": 8900,
+      "sha256": "77c2befc10c13c3dd3f7baf2e9ba1f685a227fb2cb65882a8f1c1101436cc183"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/common.py",
+      "git_blob": "a0ce3efa6414b1bf28e7ecad1d7330d3db9af481",
+      "bytes": 14630,
+      "sha256": "1c8670d8687210041cbd8f3d507f7aef75a3f15a78f5cbcfcfc80efb71b53592"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/verify.py",
+      "git_blob": "dfd62fb2b7c7c1d764b137e7e14941fd4f316ebf",
+      "bytes": 11611,
+      "sha256": "b71fa862c07f06306125ec1877f5885d388b0f88aa107587d4e0cdc010dc86fd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/aggregate.py",
+      "git_blob": "7337924c73847c0b35a0ed681b42085e85deb618",
+      "bytes": 9221,
+      "sha256": "cbd83411b3207ebb2b3a038dd372fc7592af40cf0218dcca01f43e22f06facb6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/geometry.py",
+      "git_blob": "235ecdfa466c9c49b470da51df82db9ec124c1ce",
+      "bytes": 5624,
+      "sha256": "f566392553548faffedc8556363593e77e8f465e59bce8340aacefb13709759e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/driver.py",
+      "git_blob": "1be0058a1c5261d9bdd0b142cfec427d27f77c02",
+      "bytes": 15804,
+      "sha256": "0c0b1338aabcaf66fb64d0052ba81fdc445095475210e45a392156a5b8428547"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/transport.py",
+      "git_blob": "dfd5c6661514925c1bdcf2713e5b7e58e550d21e",
+      "bytes": 5614,
+      "sha256": "040ddddb11d3482d0050224fea5d780b8140925bc1349615fb7d3cdca7736f9f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/inputs/source_map.json",
+      "git_blob": "d1c56c16121fb86bf3bca2a09d8f09b234aa110a",
+      "bytes": 153199,
+      "sha256": "9be0dfb2cc29b583bc23c753e1472cb3a0bc972f58edec08186e836115e32cef"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/restore.py",
+      "git_blob": "792d4a5da0e2ee74ccb0c46c1f8a1537b2eb27f5",
+      "bytes": 7094,
+      "sha256": "d929a394b98ea7029da26d3617366f75d16adfabde4fb01834e86b684a19c48b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/compose.py",
+      "git_blob": "662ba4ead90951991fb87f940074430ee21a6f46",
+      "bytes": 3575,
+      "sha256": "4e356f05cff0c01fcbf856510c665d808aae3fe5cff2e95c46ecb57ac483af86"
+    }
+  ],
+  "fully_read_core": [
+    "common.py",
+    "compose.py",
+    "verify.py",
+    "aggregate.py",
+    "geometry.py",
+    "restore.py"
+  ],
+  "other_read_scope": {
+    "driver.py": "Fresh-process verify loop and phase arguments inspected; full lifecycle/export excluded.",
+    "source_protocol.py": "Hash-authenticated unchanged donor protocol; previously reviewed boundary reused.",
+    "transport.py": "Hash-authenticated unchanged donor transport; full outer HTTP review excluded."
+  },
+  "independent_data_inputs": {
+    "plan": {
+      "git_blob": "a4c7d0b76ecc12b20ce3341a3c3b8f09dbc9e9dd",
+      "bytes": 826805,
+      "sha256": "7f3665b5954e6da7c3d0727eb9c1583c0d0dacea60f5d4f21190633193f554b8"
+    },
+    "source_map": {
+      "git_blob": "d1c56c16121fb86bf3bca2a09d8f09b234aa110a",
+      "bytes": 153199,
+      "sha256": "9be0dfb2cc29b583bc23c753e1472cb3a0bc972f58edec08186e836115e32cef"
+    },
+    "repair_seed": {
+      "git_blob": "0e0b92ca717e8bd774ea710bd88ca053d9abb22e",
+      "bytes": 638543,
+      "sha256": "63c55ccba86470ba7e708826360504ab38ec0b3434b75c0ec78d182829c02cfd"
+    },
+    "repair_candidate": {
+      "git_blob": "56a86c0fff62ad84268b2e6cde4ba4f4f0d86f52",
+      "bytes": 646002,
+      "sha256": "1b98ea1cfa94e841d086f6c3ff0ccee433706c85ee32def71cec5a8aa1f6fc34"
+    },
+    "repair_targets": {
+      "git_blob": "2365fbf2cc7ff097a20bdfd2dab4a596f4f2781c",
+      "bytes": 20380,
+      "sha256": "10b2d0f734ea78e6ee52770034bd546fc84a4e691dab5f09984930b5029b21b1"
+    },
+    "repair_receipt": {
+      "git_blob": "eb7f516655ac96f30b9fc20bc80ce9c47c7028a6",
+      "bytes": 24176,
+      "sha256": "af287f099939bf7e64870b43cd25a15d511008b0d3937818e010c3113361de1f"
+    }
+  },
+  "independent_check": {
+    "generator": {
+      "git_blob": "8437d7e804b201434320790da0c430c397d2e306",
+      "bytes": 6735,
+      "sha256": "a2e7d9f14b5a1facad3cd81ca8ffd4fc0a79200b0239c296fda3213d15abaef8"
+    },
+    "result": {
+      "git_blob": "3e0efe7d0a3801145937b025320757c7eaa1b515",
+      "bytes": 2720,
+      "sha256": "c78070c8d8771c3f37e18627b19b3ef939a73d33c59619189690cfaeaf7af890"
+    },
+    "execution": "Pure V8 geometry, policy structure, exact JSON value preservation and terminal transcript hashing. No allocation validity, native engine or source gate was replayed.",
+    "line_generation": "109 independent coordinate-direction lines",
+    "parents": 2963,
+    "shards": 24,
+    "shard_sizes": "23 x 128 plus 19",
+    "all_actual_H8_bindings": 328893,
+    "all_actual_H8_quiet": true,
+    "repair_parents": 96,
+    "unchanged_old_repair_leaves": 10526,
+    "new_aliases": 130,
+    "new_actual_boards": 74,
+    "repaired_terminal_transcript": "287db5fe240ae26a801e3be61e460daf5ba54efa4e98e4fdf5a47ec00d560583",
+    "prior_observed_job_map": {
+      "git_blob": "c8487ba362ef4457e7903f775dd5e4ec19932243",
+      "bytes": 98681,
+      "sha256": "84d7ef27c336df11b385859e80ffb23d66f97fb40a4a07b1010e581247c6f3f0"
+    },
+    "all24_source_job_identity_and_success_checks": true,
+    "original20_affected_batch_member_maps_match_previous_repair_source_map": true
+  },
+  "cold_donor_comparison": {
+    "evidence": {
+      "git_blob": "3739ef379d955bcc58767a6c82aa59c940e0ed7e",
+      "bytes": 860,
+      "sha256": "df5606a1f241b0082d95caad1dd7eba710dbbc411fa8246cef82bbf83ec8a545"
+    },
+    "recursive_replay_and_fullplay_byte_identical": true,
+    "partial_ready_byte_identical": true,
+    "timed_block_only_changes": [
+      "Timeout label",
+      "Explicit root replay budget=1 instead of the donor default2"
+    ],
+    "no_new_H9_layer": true
+  },
+  "findings": [
+    "The immutable plan lists every one of the 2,963 selected actual single-four parents in sorted colex order. common.authenticate compares every exact X7/O6/reply tuple against the independent full-four domain and enforces the 24 disjoint 128/19 slices. It imports no saved selector as a validity premise.",
+    "The restoration boundary authenticates the exact observer artifact and each source gzip/raw envelope, then rehashes the 48 selected candidate/target members. Original journals and source receipts are not used to establish terminal validity. The aggregate does not depend on unfinished large-journal recovery.",
+    "source_pair binds each candidate and target list to the corresponding immutable member hashes and exact plan slice. shape requires the complete 111-arrival partition, disjoint book/UNKNOWN keys, exact actual node boards, a unique forced O7 and quiet actual H8 geometry.",
+    "project_batch requires every partial old parent to equal its seed entry exactly. Every old reply/certificate payload must remain equal; new book keys are exactly the old keys plus the declared missing arrivals. Completed old parents must lie outside the repair subset and are copied unchanged.",
+    "Composition checks all 96 repaired parents, 130 distinct batch/parent/arrival aliases and 74 physical pre-O8 boards. Repeated aliases for one physical board must carry the identical reply/certificate pair. The remaining 328,763 old payloads are preserved as values; canonical output serialization may differ from old file whitespace.",
+    "Every shard is structurally reprojected before public replay. partial_ready(...,budget=1) forbids incomplete or deeper nodes. The unchanged recursive checker independently visits every legal X child, checks the actual X/O board, enforces legal/forced O replies and freshly checks each flat certificate.",
+    "Each shard must produce exactly 111 actual terminal callbacks per parent, zero forced H8 replies, one finite node per parent and remaining depth 1. The fullplay bridge continues after virtual O wins and stops only on actual full-board DRAW, with two 56-step fixtures per shard.",
+    "Per-shard receipts are written only after fresh terminal replay, fixtures, nested runtime restoration, loaded-module pin checks and full input recheck. Source and proof pins include the new composed shard and its original source pair.",
+    "The aggregate requires all 24 fresh current receipts and exact proof-input equality. It checks every index/depth/count/fixture/performance field, recomputes each local terminal transcript and concatenates the global numeric-order transcript. No missing, duplicated or mismatched shard can satisfy the 2963/328893 totals.",
+    "The aggregate again verifies old-value preservation and the exact 130-graft map, then writes an explicit shard index and complete fixed-family receipt. It leaves whole_main60_complete and new_opening_claimed false. No native Finder call or new search exists in this core.",
+    "RSS and time assertions, process isolation and source provenance remain explicit. The driver loop was inspected to confirm a separate verify process for each batch; final workflow/managed-child/export review remains outside this audit."
+  ],
+  "boundaries": {
+    "old_source_candidate_validity_adopted": false,
+    "fresh_full_328893_gate_executed_here": false,
+    "full_original24_archives_decoded_here": false,
+    "no_repository_refs_changed": true,
+    "no_python_native_or_certificate_replay": true,
+    "no_whole_main60_or_opening_claim": true,
+    "final_authority_and_outer_launch_pending": true
+  },
+  "reproducibility": {
+    "invocation": "eval(independent_geometry_js)(plan,source_map,repair_seed,repair_candidate,repair_targets,repair_receipt,sha256Bytes,utf8Bytes)",
+    "expected_status": "PASS",
+    "codec_git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25"
+  }
+}

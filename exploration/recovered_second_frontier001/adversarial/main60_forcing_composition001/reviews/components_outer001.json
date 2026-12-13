@@ -1,0 +1,140 @@
+{
+  "format": "MAIN60-FORCING-COMPOSITION-COMPONENTS-OUTER-REVIEW-V1",
+  "status": "PASS",
+  "scope": "Read-only authority, generated-input closure, launcher lifecycle, conditional completion and stopped export. The independent mathematical cold-core review remains separate.",
+  "targets": {
+    "authority": {
+      "git_blob": "6b65db279891827890a349932db0e7b1d8eee108",
+      "bytes": 60566,
+      "sha256": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49"
+    },
+    "driver": {
+      "git_blob": "1be0058a1c5261d9bdd0b142cfec427d27f77c02",
+      "bytes": 15804,
+      "sha256": "0c0b1338aabcaf66fb64d0052ba81fdc445095475210e45a392156a5b8428547"
+    },
+    "workflow": {
+      "git_blob": "9ea539d45841e48a6a911baf8f9f6b0ae936131d",
+      "bytes": 7537,
+      "sha256": "1a82e9211f34a8c614f4b6daa4b71bfcfd3543ce695cb991ec90bf796dfe23b3"
+    },
+    "recipe": {
+      "git_blob": "6e561f49610d8372bed1245313200241e4e56c9f",
+      "bytes": 9600,
+      "sha256": "e901cfb9088866e5b956eb62562e299f8b33605e690e78e8fdfad19268e7835e"
+    },
+    "proposal": {
+      "git_blob": "3c3fdd440e5fd11cf9fad4ef6d8a4ff5e93b6ae9",
+      "bytes": 5118,
+      "sha256": "cd10568c52b8e30bc0a61ebf947ecc0e09ce978b50e02613d58bd30af764a623"
+    },
+    "delta": {
+      "git_blob": "a6da0eca89aa4e26b0e6b29f28f22c14af8ca8e7",
+      "bytes": 31232,
+      "sha256": "756ae7a3753822688c08f03e8f4a6c1dc615d8b74a673cf3a6158ab4aa06f46e"
+    },
+    "common": {
+      "git_blob": "a0ce3efa6414b1bf28e7ecad1d7330d3db9af481",
+      "bytes": 14630,
+      "sha256": "1c8670d8687210041cbd8f3d507f7aef75a3f15a78f5cbcfcfc80efb71b53592"
+    },
+    "compose": {
+      "git_blob": "662ba4ead90951991fb87f940074430ee21a6f46",
+      "bytes": 3575,
+      "sha256": "4e356f05cff0c01fcbf856510c665d808aae3fe5cff2e95c46ecb57ac483af86"
+    },
+    "aggregate": {
+      "git_blob": "7337924c73847c0b35a0ed681b42085e85deb618",
+      "bytes": 9221,
+      "sha256": "cbd83411b3207ebb2b3a038dd372fc7592af40cf0218dcca01f43e22f06facb6"
+    },
+    "restore": {
+      "git_blob": "792d4a5da0e2ee74ccb0c46c1f8a1537b2eb27f5",
+      "bytes": 7094,
+      "sha256": "d929a394b98ea7029da26d3617366f75d16adfabde4fb01834e86b684a19c48b"
+    },
+    "README": {
+      "git_blob": "254ee36c0d126027af9bd7d99d94b6dabf4a8d98",
+      "bytes": 3920,
+      "sha256": "d272430a2133e31f1896f19a7adc8b9649ecebf8f1bc68ea9a47eeeab22a0210"
+    }
+  },
+  "basis": "98030fe93a6437ea7f0ab69c3dd9221345ecd844",
+  "independent_checks": {
+    "format": "MAIN60-FORCING-COMPOSITION-OUTER-INDEPENDENT-CHECK-V1",
+    "driver_hunks": 27,
+    "workflow_replacements": 21,
+    "exact_driver_reproduction": true,
+    "exact_workflow_reproduction": true,
+    "unchanged_lifecycle": [
+      "request_stop",
+      "stop",
+      "managed_process"
+    ],
+    "authority": {
+      "git_blob": "6b65db279891827890a349932db0e7b1d8eee108",
+      "bytes": 60566,
+      "sha256": "4fc7fad232520e2401ee74f2964909af4e8da286f7e822e011c60e7c2a538b49"
+    },
+    "closures": {
+      "existing": 122,
+      "new_files": 12,
+      "static": 135,
+      "prepared": 136,
+      "batch": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "family": 259
+    },
+    "execution": {
+      "Python": false,
+      "native": false,
+      "certificate_replay": false
+    }
+  },
+  "findings": [
+    "All 27 ordered driver hunks and all 21 workflow replacements reproduce the frozen targets exactly. request_stop, stop and managed_process are byte-identical to the reviewed residual-repair launcher. The real-signal regression differs only in its output label.",
+    "Authority contains exactly 122 historical and 12 new files, with disjoint lists and no extra entries. The authority itself yields 135 static inputs. I fetched the accepted 96-root receipt and independently matched all 95 proof-input paths and byte/SHA pins to the new authority; its 10,656 terminals, 130 new aliases, 74 actual boards and depth-one scope agree.",
+    "Independent path-union construction gives 136 prepared inputs; every fresh batch adds its exact original candidate/targets, composed source and shared composition record to obtain 140; all 24 unions plus their 48 receipt/performance files, graft map and index give exactly 259 final inputs.",
+    "The workflow checks current byte/SHA pins and optional Git identity before any project imports, compares all 122 historical files against immutable121, checks copy provenance, absent output and actual HEAD, and compiles only private Python. The two-key/three-key pin schema is handled explicitly.",
+    "Restore authenticates exact artifact16644876436, source observer run/head, whole 110,453,370-byte ZIP digest and each of 24 compressed/raw/member maps. It strips credentials on redirects, materializes only 48 pinned source candidate/target files and retains originals. Original source validity is not adopted.",
+    "Composition compares every old payload and grafts only the authenticated 130 missing aliases. All 24 fresh cold processes run in ascending order under the same authority. Aggregate reprojects every batch, requires exact fresh proof inputs, 328,893 actual terminals, 48 pure DRAW fixtures, exact local/global digests and current file hashes before writing the family receipt.",
+    "Each subprocess has its own managed process group; deferred SIGTERM during launch and exited-leader descendants are stopped before export. No Finder or native search is invoked. Bounds remain 240MiB live RSS, 600-second restore/compose/aggregate, at most 1800 seconds per cold child and 6000 seconds overall.",
+    "The 120-minute job provides explicit authentication, 102-minute run, five-minute fallback export and five-minute artifact stages. Shell timeouts stop groups; checksum-gated fallback runs only after authenticated code, and raw selected-output artifacts upload unconditionally.",
+    "Stopped export locks the writer, rehashes every available accepted batch closure, includes all composed policies/receipts and partial files, and labels family completion only after the aggregate receipt and exact full index. Original source files and ZIP remain artifact-only with exact hashes. The post-END marker is written only after all numbered chunks.",
+    "complete_forcing_family is restricted to the immutable 2963-parent complement. whole_main60_complete and new_opening_claimed remain false. Partial batches, a failed child or incomplete aggregate cannot establish this family."
+  ],
+  "limits_of_review": {
+    "all122_historical_file_bytes_refetched": false,
+    "root_immutable_tree_validation_separate": true,
+    "source_math_core_review": "43709040d49b15eb078829faf0f42e76f4b847e2",
+    "Python_executed": false,
+    "native_executed": false,
+    "certificate_replay": false,
+    "network_artifact_download": false,
+    "refs_changed": false
+  }
+}
