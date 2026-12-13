@@ -1,0 +1,129 @@
+{
+  "format": "MAIN60-WHOLE-SOURCE-CORE-READONLY-REVIEW-V1",
+  "status": "PASS_STATIC_CORE",
+  "reviewer": "components",
+  "targets": {
+    "domains": {
+      "git_blob": "144b4a814050aa69ec8044e918ca38e84739c167",
+      "bytes": 6226,
+      "sha256": "ad99a01105ed1c6a28f51586e143bdf8516677e85bb55a3e7b53ea233b505622"
+    },
+    "native": {
+      "git_blob": "b8c110b98fae3faf9a197456430e0658ba878d13",
+      "bytes": 6745,
+      "sha256": "928c98bab7edc6223dc7370d65e1395219d80765b8494f795fc380914a5d8838"
+    },
+    "policy": {
+      "git_blob": "1de2e7e77d87be946209292b69f498b210e1def5",
+      "bytes": 3909,
+      "sha256": "1079a4f8532c8078588db3116d8dc93fffa3ab5890822d5d5acd7a99e3fbd60d"
+    }
+  },
+  "references": {
+    "exact_donor_bundle": {
+      "git_blob": "eecbe4f5da05ecc818a2595af2f0b8888bf459f9",
+      "bytes": 100258,
+      "sha256": "7660d627f4576519837e837c5320899a6b3781d1461d471789b43eb6c25c3f36"
+    },
+    "donor_domains": {
+      "git_blob": "144b4a814050aa69ec8044e918ca38e84739c167",
+      "bytes": 6226,
+      "sha256": "ad99a01105ed1c6a28f51586e143bdf8516677e85bb55a3e7b53ea233b505622"
+    },
+    "donor_native": {
+      "git_blob": "528d325741d5585a8c4262e290ef0bf132ec45be",
+      "bytes": 7081,
+      "sha256": "83fb76ed2c2ceb8a59b17cdc0b8c0f25342cc7661eadbda128d2f36e1e851330"
+    },
+    "published_bulk_checker": {
+      "path": "ordinary-5x5x5/bulk_verify/check.cpp",
+      "git_blob": "35fff1f2489203eb1925c769b72307d3ca4456b9",
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "independent_win_generator": {
+      "git_blob": "cf08792eca3ff16dd96eb8c0ac23691046ff70ea",
+      "bytes": 2311,
+      "sha256": "dde498366e3bbc7e528d658b4375aef1186b6781328b0c9dae3f6233472041ce"
+    },
+    "independent_win_census": {
+      "git_blob": "d7b302a01036dfeb7552a4098b5b584fdab95f86",
+      "bytes": 3369,
+      "sha256": "ea65a41c78c56bef08d5b4043eb17ba67e7b668e65711415c04ccd07a1a3b198"
+    }
+  },
+  "mechanical": {
+    "domains_byte_identical_to_progress042_donor": true,
+    "native_delta_reproduced_exactly": true,
+    "native_line_hunks": [
+      {
+        "old_line": 0,
+        "new_line": 0,
+        "old": [
+          "// Independent variable-O7 source replay. No discovery kernel or saved Hall truth."
+        ],
+        "new": [
+          "// Independent complete main60 matching replay. No discovery kernel or saved matching truth."
+        ]
+      },
+      {
+        "old_line": 76,
+        "new_line": 76,
+        "old": [
+          "    Matching matching;std::uint64_t checked=0,hall_checked=0,unsupported=0,forced=0;"
+        ],
+        "new": [
+          "    Matching matching;std::uint64_t checked=0,forced=0;"
+        ]
+      },
+      {
+        "old_line": 99,
+        "new_line": 99,
+        "old": [
+          "            if(!row.hall_ready){row.hall=fivecube_hall::build(row.crossing,4);row.hall_ready=true;}",
+          "            if(row.hall.supported){require(row.hall.accepts(extra)==valid,\"Hall/matching disagreement\");hall_checked++;}",
+          "            else unsupported++;"
+        ],
+        "new": []
+      },
+      {
+        "old_line": 120,
+        "new_line": 117,
+        "old": [
+          "      <<\",\\\"forced_replies_checked\\\":\"<<forced<<\",\\\"Hall_comparisons\\\":\"<<hall_checked",
+          "      <<\",\\\"unsupported_Hall_matching_only\\\":\"<<unsupported<<\"}\\n\";"
+        ],
+        "new": [
+          "      <<\",\\\"forced_replies_checked\\\":\"<<forced<<\",\\\"saved_matching_truth_used\\\":false}\\n\";"
+        ]
+      }
+    ],
+    "core_native_geometry_admission_and_actual_matching_unchanged": true
+  },
+  "findings": [
+    "The independent domain is byte-identical to the authenticated exact source donor. It fixes BASE={0,1,120}, O6={4,31,33,60,62,91}, all 116 remaining cells, degree four, the colex enumeration and 7,160,245 total positions. The Python and native geometry gates retain exact quiet/win/four/fork counts.",
+    "An independent endpoint-based 109-line census finds 70 lines not hit by O6. Exactly eleven contain one BASE mark and 59 contain none. Four variable X marks can complete exactly those eleven one-BASE lines. Their explicitly reconstructed colex indices equal the domain and native exclusion sets. No quiet, single-four or fork position is excluded by this reasoning.",
+    "The four native line hunks change a comment, obsolete diagnostic counters, the auxiliary cached Hall comparison, and its report fields. Every direct binding still clears the published matching owner array and requires a fresh matching for that actual variable-X set. The included published checker duplicates each live crossing line into two left vertices and requires an injective assignment to unoccupied nonlocal cells. No cached Hall truth or discovery selector validity is accepted.",
+    "The native normalized-input, little-endian length, exact colex, selected-token bounds, disjointness, eleven winning-zero entries, late/direct exclusivity, forced-hole, all-used-original and complete nonwinning partition checks are unchanged. The finite late map is structural only at this native layer; terminal certificate checks remain required by the Python full-source gate.",
+    "The policy root binds the exact decoded actual H7 X set and fixed O6, requires its actual reply to be legal, and admits only a classified four or fork. Each finite node binds exact actual X/O boards, no prior X win, empty unknown list and exactly every canonical legal child key. It preserves 111 children at H7 and 109 at H8, and forbids a deeper finite layer.",
+    "Every finite response checks actual reply occupancy, current wins, all current forced holes and the overlapping open-three tail condition. Flat terminal shapes are validated, and every actual terminal is passed to the caller-supplied callback with its exact X/O set and path. Actual terminal validity is not inferred by root_stats when no callback is supplied.",
+    "The declared expected counts are mutually consistent: 3,125 x 111 = 346,875 root bindings; 110 nested H8 nodes replace 110 flat leaves by 110 x 109 terminals, yielding 358,755 terminal occurrences, 358,865 callbacks, 3,235 finite nodes and maximum remaining depth two. These are expected gate invariants, not a replay result in this review.",
+    "Declared direct partition arithmetic is exact: 7,153,175 accepted baseline direct bindings plus 3,934 separately checked quiet flat roots equals 7,157,109 direct bindings; adding 3,125 finite roots equals 7,160,234 nonwinning positions."
+  ],
+  "pending_review_boundaries": [
+    "Common, assembly, runtime and full-source verifier were not frozen for this core review.",
+    "The full verifier must freshly validate local planar games, all actual finite terminal certificates and the exact final combined counts; the structural policy callback must not be omitted in that gate.",
+    "Final source-data and current proof-input closure, default receipt, runtime ordinary timing, actual terminal behavior, and launch/export lifecycle remain separate review scopes."
+  ],
+  "execution": {
+    "python": false,
+    "native": false,
+    "source_certificate_replay": false,
+    "ref_mutation": false
+  },
+  "claims": {
+    "complete_source": false,
+    "ordinary_prefix_complete": false,
+    "first_class_lean_proof": false
+  }
+}

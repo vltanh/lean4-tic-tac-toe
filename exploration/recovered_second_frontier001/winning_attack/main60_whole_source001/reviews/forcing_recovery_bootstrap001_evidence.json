@@ -1,0 +1,180 @@
+{
+  "format": "MAIN60-WHOLE-BOOTSTRAP-INDEPENDENT-BYTE-EVIDENCE-V1",
+  "reviewer": "forcing_recovery",
+  "basis": "72f37624f73825d6ad4819bada43a852c4ead93b",
+  "premises": {
+    "git_blob": "7c34df6734be5d25abf89e8f7db9c74da6ba5c93",
+    "bytes": 348730,
+    "sha256": "0c00a2e18d7743b57c2da66c238f207ed8ea0086432370cdffc5489e0eb12c9f"
+  },
+  "inventory": {
+    "git_blob": "a8d4a41f9d9163edde562ffba90a742a310af9f2",
+    "bytes": 216615,
+    "sha256": "18b2d8b41ee8fc8dfe0381bd53566ef64c083b41f62418b7ef1aaf1961eec982"
+  },
+  "counts": {
+    "proof_inputs": 791,
+    "bootstrap_inputs": 63,
+    "baseline": 3,
+    "forcing": 48,
+    "pilot": 12
+  },
+  "all_bootstrap_pins_in_proof_inputs": true,
+  "forcing48_exact_contract": {
+    "git_blob": "08beb1edbbea64d770d1ed810917177d191acd33",
+    "bytes": 47866,
+    "sha256": "80cf4b730844d27c0fe448d0ad918586f1ae5913b73bc491a8bb393ef9e93feb"
+  },
+  "all_pilot12_pins_match_old_receipt": true,
+  "old_pilot_receipt": {
+    "git_blob": "c685f2f1fafabf25edaaeac7f3b3031dff512e73",
+    "bytes": 16436,
+    "sha256": "9f7b6f1b409d53e7a36005e35182907292a97fe3717c504a3f7d3dbae2d5a24b"
+  },
+  "six_actual_copy_sources": [
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/common.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/common.py",
+      "source_pin": {
+        "bytes": 3915,
+        "git_blob": "f895f274f6d0ebef2cf32edd165964b001b857eb",
+        "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+      },
+      "destination_pin": {
+        "bytes": 3915,
+        "sha256": "748fbb347aab0ab105ab1ebf52d125e899597391a8b0e4409c6994eaec46bf0b"
+      },
+      "actual_git_sha256_size_checked": true
+    },
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/domains.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/domains.py",
+      "source_pin": {
+        "bytes": 6627,
+        "git_blob": "8112bb8706ebdda9640e07da34e9d16daae2e4c1",
+        "sha256": "52b3fee064a2c811c1349c46ee4a2b031e5093947b4f46b40b2fe59d1019f807"
+      },
+      "destination_pin": {
+        "bytes": 6627,
+        "sha256": "52b3fee064a2c811c1349c46ee4a2b031e5093947b4f46b40b2fe59d1019f807"
+      },
+      "actual_git_sha256_size_checked": true
+    },
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/engine/engine.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/engine/engine.py",
+      "source_pin": {
+        "bytes": 5752,
+        "git_blob": "e2b603291b16b2869f425b4d30687e743d2b26ec",
+        "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+      },
+      "destination_pin": {
+        "bytes": 5752,
+        "sha256": "177edddacd2e7be800efb85621c6ddcf49e67c0559cbad1ca12b7c584afb4024"
+      },
+      "actual_git_sha256_size_checked": true
+    },
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/marking_v2.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/marking_v2.py",
+      "source_pin": {
+        "bytes": 7288,
+        "git_blob": "ced5556f165725547446021886b832e2b9efa3a6",
+        "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+      },
+      "destination_pin": {
+        "bytes": 7288,
+        "sha256": "3e8e2e21c0389c54102a486a3899c949e7342ea3138fa8ea66d12ecef8bfcfd3"
+      },
+      "actual_git_sha256_size_checked": true
+    },
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/snapshot_stream001.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/snapshot_stream001.py",
+      "source_pin": {
+        "bytes": 2918,
+        "git_blob": "d25676aa64717e0e01f2c75199c28c161f7b2931",
+        "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+      },
+      "destination_pin": {
+        "bytes": 2918,
+        "sha256": "5115e325b58d4fc9c1138954006182ae9fa445e36c71d8b5d075aa84e2fc2917"
+      },
+      "actual_git_sha256_size_checked": true
+    },
+    {
+      "source": "exploration/recovered_second_frontier001/root_shared_early0_001/main60/worker_search_memory_v5.py",
+      "destination": "exploration/recovered_second_frontier001/adversarial/main60_xy_enrichment001/runs/actions-49012155102-1/runtime/worker.py",
+      "source_pin": {
+        "bytes": 16218,
+        "git_blob": "f76812c606d57449b4e40dece673533b7f48b6c1",
+        "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+      },
+      "destination_pin": {
+        "bytes": 16218,
+        "sha256": "25a5801a4107fd474f70bddef859b7dcbfcfc2c89665f0f71a6fbf9975257dbd"
+      },
+      "actual_git_sha256_size_checked": true
+    }
+  ],
+  "journal_manifest": {
+    "git_blob": "2f67bfb68ee8e78cd48652aa1b188caf4429b675",
+    "bytes": 5978,
+    "sha256": "eb7044ec283495f47af61c13800db8b622f55412a544557be9c452d8099efa23"
+  },
+  "actual_journal_concatenation": {
+    "copies": 6,
+    "journal_parts": 17,
+    "journal_bytes": 17548181,
+    "journal_sha256": "11b6dce5cc3870d56d38ff546d7dc1f8920d61a95da8a9058f3c06a918c665f5",
+    "journal_git_blob": "dcd1d8f5c5b6c016ec2fd327ddc69cbab0282809"
+  },
+  "baseline_classification_pin_equals_pilot_classification_pin": true,
+  "artifact_connector_structured_observations": {
+    "baseline": {
+      "id": 16645149134,
+      "name": "main60-literal4-propagation001-49042136468-1",
+      "size_in_bytes": 50328250,
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16645149134",
+      "archive_download_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16645149134/zip",
+      "expired": false,
+      "created_at": "2026-12-12T23:49:41Z",
+      "expires_at": "2027-01-11T23:49:38Z",
+      "updated_at": "2026-12-12T23:49:41Z",
+      "digest": "sha256:51758fa34a57c4b3e1a76ff36d1bd4dc55257bacab506f72d3d0000ff8aa3595",
+      "workflow_run": {
+        "id": 49042136468,
+        "repository_id": 1489375267,
+        "head_repository_id": 1489375267,
+        "head_branch": "research/five-cube-recovery-checkpoint",
+        "head_sha": "621380271e4b2177dceab1d61e220ba083f1cfb1"
+      }
+    },
+    "forcing": {
+      "id": 16644876436,
+      "name": "main60-fanout-observer-49039922485-1",
+      "size_in_bytes": 110453370,
+      "url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16644876436",
+      "archive_download_url": "https://api.github.com/repos/vltanh/lean4-tic-tac-toe/actions/artifacts/16644876436/zip",
+      "expired": false,
+      "created_at": "2026-12-12T23:25:39Z",
+      "expires_at": "2027-01-11T23:25:34Z",
+      "updated_at": "2026-12-12T23:25:39Z",
+      "digest": "sha256:121d5e4489c16a661ee9be98381398b3e78588903aed373d23813189d09aaaf0",
+      "workflow_run": {
+        "id": 49039922485,
+        "repository_id": 1489375267,
+        "head_repository_id": 1489375267,
+        "head_branch": "research/five-cube-recovery-checkpoint",
+        "head_sha": "b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa"
+      }
+    }
+  },
+  "artifact_archives_downloaded_here": false,
+  "retained_selector_obligations_hints_derived_here": false,
+  "derived_four_require_exact_old_hashes_before_install": true,
+  "python_execution_here": false,
+  "historical_validity_adopted": false,
+  "whole_main60_complete": false,
+  "ordinary_opening_complete": false
+}

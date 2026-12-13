@@ -1,0 +1,86 @@
+{
+  "format": "MAIN60-WHOLE-EXECUTABLE-DRAFT-MAP-V1",
+  "status": "partial_draft_not_reviewed",
+  "prefix": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001",
+  "basis": "72f37624f73825d6ad4819bada43a852c4ead93b",
+  "prior_core_review": "5e27643482002e06c76bc98badc50c6ff14d113f",
+  "files": {
+    "domains.py": {
+      "git_blob": "144b4a814050aa69ec8044e918ca38e84739c167",
+      "bytes": 6226,
+      "sha256": "ad99a01105ed1c6a28f51586e143bdf8516677e85bb55a3e7b53ea233b505622"
+    },
+    "source_check.cpp": {
+      "git_blob": "b8c110b98fae3faf9a197456430e0658ba878d13",
+      "bytes": 6745,
+      "sha256": "928c98bab7edc6223dc7370d65e1395219d80765b8494f795fc380914a5d8838"
+    },
+    "policy.py": {
+      "git_blob": "1de2e7e77d87be946209292b69f498b210e1def5",
+      "bytes": 3909,
+      "sha256": "1079a4f8532c8078588db3116d8dc93fffa3ab5890822d5d5acd7a99e3fbd60d"
+    },
+    "common.py": {
+      "git_blob": "b19e1f94f456ee095853e4b30c68831784181c3b",
+      "bytes": 10027,
+      "sha256": "e3572109f08812be7bb8359a1380fd3870b989eb9b8ac2bb4bf6d1fe682e7f2e"
+    },
+    "source.py": {
+      "git_blob": "cd970d5daec04655ddf7573f0625214c490e12b3",
+      "bytes": 10309,
+      "sha256": "168bc09a674f5e876aecbed558a444e35d5afeca67ea12a56860117f01423d78"
+    },
+    "assemble.py": {
+      "git_blob": "1f023991c4c2c482a9b62ea4c837fa187713297d",
+      "bytes": 7701,
+      "sha256": "f86f0865a87b5f4a4737b758fc7db3440351b870b31e0158915e9e93dca3d3b0"
+    },
+    "gate.py": {
+      "git_blob": "01fe83dc325001a54b3cd90c748096e5642b2d8a",
+      "bytes": 18536,
+      "sha256": "250eacf4ae8da4984552554f7124086a5487067cab03082fc0ff39b6a69d4351"
+    },
+    "durable.py": {
+      "git_blob": "139ad1ac3820aee7b5d58c7bdf2b66e05de3428a",
+      "bytes": 15632,
+      "sha256": "cbb75c70f8678fbcf5bc4b25dafaeefe5537d088738400534e84629d2e8f77b3"
+    },
+    "restore_pilot.py": {
+      "git_blob": "d4169656d94a7c8493fec94c462cd4b55c712713",
+      "bytes": 6206,
+      "sha256": "961e5ae47c320415b3f129dc5219dc999d22cdc2e001229c06fe34f4a6bb9868"
+    },
+    "restore.py": {
+      "git_blob": "0a98194f3520172407583cd129df683efab95afc",
+      "bytes": 9854,
+      "sha256": "ae1afd644e4b2a0313a1dcac0755b6ec272b12c67b13377acbe47b151667a715"
+    },
+    "transport.py": {
+      "git_blob": "dfd5c6661514925c1bdcf2713e5b7e58e550d21e",
+      "bytes": 5614,
+      "sha256": "040ddddb11d3482d0050224fea5d780b8140925bc1349615fb7d3cdca7736f9f"
+    },
+    "driver.py": {
+      "git_blob": "aefdaafb3042af3ec1ae4b2b0d174ada39e22439",
+      "bytes": 10318,
+      "sha256": "a4b8ff4e4d0fba6cf80057b2e441964fd8158ae0e34fe9a7d4b3cf2283948ce7"
+    },
+    "__init__.py": {
+      "git_blob": "3df83d6c94912544ce3ad212983376b3a1a3ac16",
+      "bytes": 74,
+      "sha256": "13e44876212d1edec0d2e9627e20b8695227ef9792e953e76206fed7d7c3ba2a"
+    },
+    "premises.json": {
+      "git_blob": "7c34df6734be5d25abf89e8f7db9c74da6ba5c93",
+      "bytes": 348730,
+      "sha256": "0c00a2e18d7743b57c2da66c238f207ed8ea0086432370cdffc5489e0eb12c9f"
+    }
+  },
+  "pending": [
+    "authority",
+    "final basis",
+    "workflow",
+    "review",
+    "fresh execution"
+  ]
+}

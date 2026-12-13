@@ -1,0 +1,128 @@
+name: Main60 complete local source gate
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/main60_whole_source001.yml'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/__init__.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/assemble.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/common.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/domains.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/driver.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/durable.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/gate.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/policy.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/restore.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/restore_pilot.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/source.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/source_check.cpp'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/transport.py'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/premises.json'
+      - 'exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/authority.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: main60-whole-source-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 270
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/winning_attack/main60_whole_source001
+      AUTHORITY_SHA256: 39ec3647a5883df16cc44e6d6f7cdeca1444e35c1070c581de61a13b6d83cff5
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_RELATIVE: exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Checkout exact research commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate 743 inputs and compile private Python
+        id: code
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,subprocess,py_compile,tempfile
+          from pathlib import Path
+          root=Path.cwd().resolve();prefix=os.environ["TASK_PREFIX"]
+          raw=(root/prefix/"authority.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              value=dict(items);assert len(value)==len(items);return value
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="MAIN60-WHOLE-AUTHORITY-V1"
+          assert spec["prefix"]==prefix and spec["basis"]=="72f37624f73825d6ad4819bada43a852c4ead93b"
+          assert spec["local_H7_only"] is True and spec["ordinary_opening_complete"] is False
+          assert spec["candidate_inputs_supply_no_validity"] is True
+          assert len(spec["files"])==742 and len(spec["existing_files"])==728 and len(spec["new_files"])==14
+          assert set(spec["existing_files"]).isdisjoint(spec["new_files"])
+          assert sorted(spec["existing_files"]+spec["new_files"])==sorted(spec["files"])
+          assert spec["expected_static_inputs"]==743 and spec["expected_prepared_inputs"]==806
+          assert spec["bootstrap_inputs"]==63 and spec["finite_positions"]==3125 and spec["direct_positions"]==7157109
+          def check(data,pin):
+              assert len(data)==pin["bytes"] and hashlib.sha256(data).hexdigest()==pin["sha256"]
+              if "git_blob" in pin:
+                  assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="main60-whole-compile-") as temporary:
+              for name,pin in spec["files"].items():
+                  relative=Path(name);path=root/name
+                  assert name and not relative.is_absolute() and str(relative)==name and ".." not in relative.parts
+                  assert path.resolve()==path and path.is_file() and not path.is_symlink()
+                  check(path.read_bytes(),pin)
+                  if name in spec["existing_files"]:
+                      old=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20).stdout
+                      check(old,pin)
+                  if name in spec["new_files"] and name.endswith(".py"):
+                      py_compile.compile(str(path),cfile=str(Path(temporary)/(hashlib.sha256(name.encode()).hexdigest()+".pyc")),doraise=True)
+          for name in spec["absent_initializers"]:
+              path=root/name
+              assert path.resolve()==path and not path.exists()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==os.environ["GITHUB_SHA"]
+          output=root/prefix/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])
+          assert output==root/os.environ["SOURCE_RELATIVE"] and not output.exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:stream.write("SOURCE_OUTPUT="+str(output)+"\n")
+          subprocess.run(["python3","-B",str(root/prefix/"driver.py"),"authenticate",
+              "--authority-sha256",os.environ["AUTHORITY_SHA256"],"--output",str(output)],check=True,timeout=120)
+          print(json.dumps({"static_inputs":743,"restored_inputs":63,"direct_matchings":7157109,
+              "finite_roots":3125,"finite_terminals":358755,"runtime_callbacks":358865}))
+          PY
+      - name: Restore exact bytes and run all independent source gates
+        id: verify
+        timeout-minutes: 248
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 14700s python3 -B -u "$TASK_PREFIX/driver.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+      - name: Export stopped outputs as permanent hashed gzip parts
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 8
+        shell: bash
+        run: |
+          if [ -d "$SOURCE_OUTPUT" ]; then
+            timeout --signal=TERM --kill-after=15s 450s python3 -B -u "$TASK_PREFIX/driver.py" export --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+          fi
+      - name: Preserve exact candidates, fresh receipts, durable parts and diagnostics
+        if: ${{ always() }}
+        timeout-minutes: 8
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: main60-whole-source-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SOURCE_RELATIVE }}
+            ${{ env.SOURCE_RELATIVE }}.restore.log
+            ${{ env.TASK_PREFIX }}/complete.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,117 @@
+{
+  "format": "MAIN60-WHOLE-BOOTSTRAP-DURABLE-PEER-REVIEW-V1",
+  "status": "PASS_FOR_BOUNDED_FRESH_EXECUTION",
+  "reviewer": "forcing_recovery",
+  "basis": "72f37624f73825d6ad4819bada43a852c4ead93b",
+  "scope": "Independent byte provenance and source review of the 63-input bootstrap, exact12 pilot restoration, and bounded artifact-free durable export/restore. Whole native/public-certificate execution is a separate gate.",
+  "reviewed": {
+    "premises": {
+      "git_blob": "7c34df6734be5d25abf89e8f7db9c74da6ba5c93",
+      "bytes": 348730,
+      "sha256": "0c00a2e18d7743b57c2da66c238f207ed8ea0086432370cdffc5489e0eb12c9f"
+    },
+    "inventory": {
+      "git_blob": "a8d4a41f9d9163edde562ffba90a742a310af9f2",
+      "bytes": 216615,
+      "sha256": "18b2d8b41ee8fc8dfe0381bd53566ef64c083b41f62418b7ef1aaf1961eec982"
+    },
+    "restore_pilot.py": {
+      "git_blob": "d4169656d94a7c8493fec94c462cd4b55c712713",
+      "bytes": 6206,
+      "sha256": "961e5ae47c320415b3f129dc5219dc999d22cdc2e001229c06fe34f4a6bb9868"
+    },
+    "restore.py": {
+      "git_blob": "0a98194f3520172407583cd129df683efab95afc",
+      "bytes": 9854,
+      "sha256": "ae1afd644e4b2a0313a1dcac0755b6ec272b12c67b13377acbe47b151667a715"
+    },
+    "durable.py": {
+      "git_blob": "139ad1ac3820aee7b5d58c7bdf2b66e05de3428a",
+      "bytes": 15632,
+      "sha256": "cbb75c70f8678fbcf5bc4b25dafaeefe5537d088738400534e84629d2e8f77b3"
+    },
+    "common.py": {
+      "git_blob": "b19e1f94f456ee095853e4b30c68831784181c3b",
+      "bytes": 10027,
+      "sha256": "e3572109f08812be7bb8359a1380fd3870b989eb9b8ac2bb4bf6d1fe682e7f2e"
+    },
+    "transport.py": {
+      "git_blob": "dfd5c6661514925c1bdcf2713e5b7e58e550d21e",
+      "bytes": 5614,
+      "sha256": "040ddddb11d3482d0050224fea5d780b8140925bc1349615fb7d3cdca7736f9f"
+    }
+  },
+  "byte_evidence": {
+    "git_blob": "8ea0d375aafd33025423046a18ac24e359e5469c",
+    "bytes": 7793,
+    "sha256": "45e78cf0e2ef5dc392dd78caf0398a0d5c3d3a2275a617541001e2b65193d518"
+  },
+  "checks": {
+    "all_63_bootstrap_pins_in_791_proof_inputs": true,
+    "bootstrap_partition_3_baseline_48_forcing_12_pilot": true,
+    "forcing48_match_frozen_current_family_contract": true,
+    "all_12_pilot_outputs_match_original_receipt_pins": true,
+    "six_runtime_copy_sources_actual_bytes_verified": true,
+    "journal_17_contiguous_parts_actual_bytes_and_full_sha256_git_verified": true,
+    "baseline_classification_pin_equals_pilot_pin": true,
+    "pilot_derivation_matches_original_prepare_and_geometry_structure": true,
+    "all_pilot_installs_require_exact_old_byte_hashes": true,
+    "baseline_and_forcing_artifact_ids_names_sizes_digests_run_heads_freshly_observed": true,
+    "artifact_download_credentials_remain_on_GitHub_API": true,
+    "zip_downloads_stream_to_disk_with_exact_size_hash_deadline": true,
+    "selected_zip_members_unique_path_checked_bounded_and_hashed": true,
+    "forcing_gzip_and_json_and_selected_originals_all_exact_pinned": true,
+    "all_prepared_inputs_rechecked_and_receipt_provenance_bound": true,
+    "existing_outputs_not_overwritten": true,
+    "durable_requires_all_managed_children_stopped": true,
+    "durable_manifest_and_objects_stat_bounded_before_allocation": true,
+    "durable_exact_file_partition_checked_before_write": true,
+    "durable_distinct_objects_and_metadata_counted": true,
+    "durable_gzip_raw_complete_file_hashes_checked": true,
+    "durable_no_artifact_download_on_restore": true,
+    "default_descriptor_exported_only_after_full_completion_validation": true,
+    "partial_diagnostics_do_not_promote_source_completion": true
+  },
+  "resolved_findings": [
+    {
+      "issue": "Whole manifest/object read before allocation cap",
+      "resolution": "Stat checks and bounded reads enforce 2MiB manifest and1MiB+4096 compressed-object limits."
+    },
+    {
+      "issue": "Advertised per-file size not bounding cumulative part writes",
+      "resolution": "Exact ceil partition, ordinal offsets, part lengths and cumulative bounds precede restore writes."
+    },
+    {
+      "issue": "Declared object count not checked against actual references",
+      "resolution": "Unique object records must agree in metadata, respect512 count and equal manifest.objects."
+    },
+    {
+      "issue": "Partial export could include a global completion descriptor",
+      "resolution": "Full completion validation runs before descriptor inclusion; partial exports omit complete.json."
+    }
+  ],
+  "limits": {
+    "rss_kib": 245760,
+    "restore_seconds": 900,
+    "max_file_bytes": 67108864,
+    "raw_part_bytes": 1048576,
+    "manifest_bytes": 2097152,
+    "max_raw_bytes": 268435456,
+    "max_files": 512,
+    "max_objects": 512,
+    "max_gzip_bytes": 50331648,
+    "max_application_stdout_bytes": 75497472
+  },
+  "scope_boundaries": {
+    "four_pilot_derivations_executed_here": false,
+    "artifact_zip_bytes_downloaded_here": false,
+    "python_executed_here": false,
+    "native_or_public_certificate_replay_here": false,
+    "all_728_static_sha256_recomputed_here": false,
+    "historical_receipt_validity_adopted": false,
+    "whole_main60_complete": false,
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false
+  },
+  "next_required_gate": "First pinned workflow execution must restore all63 exact inputs, pass every fresh native/local/finite/interface/default phase, and export the resulting bytes. This review does not assert those outcomes."
+}
