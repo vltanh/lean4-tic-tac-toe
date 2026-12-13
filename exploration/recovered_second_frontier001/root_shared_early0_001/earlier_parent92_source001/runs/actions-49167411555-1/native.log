@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/verify.py", line 784, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/verify.py", line 772, in main
+    if args.phase=="native":result=native(spec,out,family,pins)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/verify.py", line 81, in native
+    assert (out/"source.txt").read_bytes()==b.normalized(rows,bindings,witnesses)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

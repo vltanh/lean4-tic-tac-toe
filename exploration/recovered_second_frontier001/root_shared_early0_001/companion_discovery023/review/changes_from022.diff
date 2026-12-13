@@ -1,0 +1,281 @@
+--- a/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/worker.py
++++ b/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded residual search with scheduling-only historical query counters."""
++"""Bounded residual search with fresh-mask endpoint retries and scheduling-only history."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -102,7 +102,7 @@
+ RAW = 234136
+ MAX_SUPPORTS = 4096
+ target_data = read(TARGETS)
+-assert target_data["format"] == "PRIMARY021-UNION-RESIDUAL-TARGETS-V1"
++assert target_data["format"] == "PRIMARY022-UNION-RESIDUAL-TARGETS-V1"
+ assert target_data["candidate_only"] is True and target_data["complete_source"] is False
+ assert target_data["coverage_validity_inherited"] is False
+ f = FRAMES["counter32"]
+@@ -119,16 +119,17 @@
+ assert selection == {"mode": "only_pinned_bitset", **{k: mask[k] for k in ("encoding", "universe", "bytes", "sha256")}}
+ SELECTION = {"counter32": selection}
+ TARGET_INDICES = array("I", (i for i in range(RAW) if SELECTED[i >> 3] & (1 << (i & 7))))
+-assert TARGET_INDICES.itemsize == 4 and len(TARGET_INDICES) == 420
+-assert mask["sha256"] == "fc9d624807c9d71c480dae88feed09e716a84b3c4736c5b862391fefa849546d"
++assert TARGET_INDICES.itemsize == 4 and len(TARGET_INDICES) == 390
++assert mask["sha256"] == "c6e08f2a2e693eaf666bf5b24a4c8af6a39559dbe461d4d04999b01671c20c70"
+ COUNTS = {"counter32": len(TARGET_INDICES)}
+-assert target_data["target_count"] == COUNTS["counter32"] == 420
+-assert target_data["prior_target_count"] == 60395 and target_data["prior_candidate_covered"] == 59975
++assert target_data["target_count"] == COUNTS["counter32"] == 390
++assert target_data["prior_target_count"] == 60395 and target_data["prior_candidate_covered"] == 60005
+ assert target_data["prior_candidate_covered"]+COUNTS["counter32"] == target_data["prior_target_count"]
+ assert (target_data["prior_base_candidate_covered"], target_data["prior_residual_candidate_covered"],
+-        target_data["current020_additional_covered"], target_data["current021_additional_covered"]) == (53262, 6188, 469, 56)
+-assert target_data["accepted_primary_positions"] == 59450
+-assert target_data["unaccepted_prior_candidate_positions"] == 525
++        target_data["current020_additional_covered"], target_data["current021_additional_covered"],
++        target_data["current022_additional_covered"]) == (53262, 6188, 469, 56, 30)
++assert target_data["accepted_primary_positions"] == 59975
++assert target_data["unaccepted_prior_candidate_positions"] == 30
+ assert target_data["prior_coverage_is_candidate_only"] is True
+ assert target_data["current_Coverage_prior_imports"] == 0
+ assert target_data["query_scope_from_prior_candidates"] is True
+@@ -147,12 +148,12 @@
+ HARD_PREFIX = tuple(target_data["hard_prefix"])
+ assert len(HARD_TARGETS) == 100 and HARD_PREFIX == ()
+ assert target_data["hard_prefix_rule"] == "empty_hard_queries_disabled"
+-assert target_data["regular_query_count"] == 320 and target_data["hard_adaptive_search_separate"] is True
+-assert all(i not in HARD_TARGETS for i in QUERY_ORDER[:320])
+-assert frozenset(QUERY_ORDER[320:]) == HARD_TARGETS
++assert target_data["regular_query_count"] == 290 and target_data["hard_adaptive_search_separate"] is True
++assert all(i not in HARD_TARGETS for i in QUERY_ORDER[:290])
++assert frozenset(QUERY_ORDER[290:]) == HARD_TARGETS
+ assert target_data["hard_query_excluded_indices"] == sorted(HARD_TARGETS)
+ for subset, key, count in ((HARD_TARGETS, "hard_query_excluded_mask", 100),
+-                           (set(TARGET_INDICES)-HARD_TARGETS, "regular_query_mask", 320)):
++                           (set(TARGET_INDICES)-HARD_TARGETS, "regular_query_mask", 290)):
+     raw = bytearray(29267)
+     for index in subset:
+         raw[index >> 3] |= 1 << (index & 7)
+@@ -160,6 +161,11 @@
+         "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(), "set_bits": count}
+ 
+ 
++ENDPOINT_RETRY = {"rule": "first_uncovered_visit_per_target_per_pass",
++                  "replies_by_pass": [[20, 100], [100, 20]], "growth": 8, "cap_per_pass": 290}
++assert target_data["endpoint_retry"] == ENDPOINT_RETRY
++
++
+ def targeted(name, index):
+     assert name == "counter32" and type(index) is int and 0 <= index < RAW
+     return bool(SELECTED[index >> 3] & (1 << (index & 7)))
+@@ -191,17 +197,17 @@
+ assert set(HISTORICAL) == {"format", "candidate_only", "complete_source", "frame", "entries",
+     "hard_targets_excluded_from_queries", "prior_coverage_imported", "prior_journal",
+     "prior_validity_inherited", "prior_worker", "regular_targets", "selected_residual", "usage"}
+-assert HISTORICAL["format"] == "PRIMARY022-HISTORICAL-QUERY-SCHEDULE-PROPOSAL-V1"
++assert HISTORICAL["format"] == "PRIMARY023-HISTORICAL-QUERY-SCHEDULE-PROPOSAL-V1"
+ assert HISTORICAL["candidate_only"] is True and HISTORICAL["complete_source"] is False
+ assert HISTORICAL["prior_coverage_imported"] is False and HISTORICAL["prior_validity_inherited"] is False
+ assert target_data["historical_schedule_only"] is True
+ assert meta(SCHEDULE) == target_data["historical_query_schedule"]
+ assert HISTORICAL["frame"] == FRAMES["counter32"].spec()
+-assert HISTORICAL["selected_residual"] == {**mask, "set_bits": 420}
++assert HISTORICAL["selected_residual"] == {**mask, "set_bits": 390}
+ assert HISTORICAL["prior_journal"] == target_data["previous_query_journal"]
+ assert HISTORICAL["prior_worker"] == target_data["previous_query_worker"]
+-assert HISTORICAL["regular_targets"] == 320 and HISTORICAL["hard_targets_excluded_from_queries"] == 100
+-assert isinstance(HISTORICAL["entries"], list) and len(HISTORICAL["entries"]) == 320
++assert HISTORICAL["regular_targets"] == 290 and HISTORICAL["hard_targets_excluded_from_queries"] == 100
++assert isinstance(HISTORICAL["entries"], list) and len(HISTORICAL["entries"]) == 290
+ assert [e["index"] for e in HISTORICAL["entries"]] == [i for i in TARGET_INDICES if i not in HARD_TARGETS]
+ positions = set()
+ for entry in HISTORICAL["entries"]:
+@@ -209,17 +215,17 @@
+     index, n = entry["index"], entry["completed_attempts"]
+     assert type(index) is int and targeted("counter32", index) and index not in HARD_TARGETS
+     x = FRAMES["counter32"].decode(index)
+-    assert entry["x"] == sorted(x) and type(n) is int and 2 <= n <= 4
+-    assert type(entry["last_growth"]) is int and entry["last_growth"] == 2*(n-1)
++    assert entry["x"] == sorted(x) and type(n) is int and 4 <= n <= 8
++    assert type(entry["last_growth"]) is int and entry["last_growth"] == min(8, max(2, 2*(n-1)))
+     prior_position = entry["prior_scan_position"]
+-    assert type(prior_position) is int and 0 <= prior_position < 376 and prior_position not in positions
++    assert type(prior_position) is int and 0 <= prior_position < 320 and prior_position not in positions
+     positions.add(prior_position)
+     replies_seen = entry["tried_replies"]
+     assert isinstance(replies_seen, list) and replies_seen == sorted(set(replies_seen)) and len(replies_seen) == n
+     assert all(type(q) is int and q in AXES["counter32"] and q not in x | FRAMES["counter32"].before for q in replies_seen)
+-assert Counter(e["completed_attempts"] for e in HISTORICAL["entries"]) == {2: 161, 3: 39, 4: 120}
++assert Counter(e["completed_attempts"] for e in HISTORICAL["entries"]) == {4: 76, 5: 14, 6: 45, 7: 35, 8: 120}
+ HISTORICAL_ATTEMPTS = sum(e["completed_attempts"] for e in HISTORICAL["entries"])
+-assert HISTORICAL_ATTEMPTS == 919
++assert HISTORICAL_ATTEMPTS == 1849
+ 
+ 
+ def xy_cell(p):
+@@ -337,14 +343,14 @@
+     names = [name]
+     f = FRAMES[name]
+     original = read(SEEDS)
+-    assert original["format"] == "PRIMARY021-FINDER-MASK-HINTS-V1"
++    assert original["format"] == "PRIMARY022-FINDER-MASK-HINTS-V1"
+     assert original["candidate_only"] is True and original["complete_source"] is False
+     assert original["frame"] == f.spec()
+     assert original["source_previous_hints"] == target_data["prior_finder_hints"]
+-    assert original["source_original021"] == target_data["original021"]
++    assert original["source_original022"] == target_data["original022"]
+     assert original["hints_only"] is True and original["native_or_public_validity_inherited"] is False
+     assert original["current_Coverage_prior_imports"] == 0
+-    assert original["mask_count"] == len(original["masks"]) == 692
++    assert original["mask_count"] == len(original["masks"]) == 696
+     assert original["masks"] == sorted(set(original["masks"]))
+     assert all(type(h) is int and 0 <= h < 1 << 25 for h in original["masks"])
+     # Hints can guide Finder proposals. They never create Coverage rows or tokens.
+@@ -358,9 +364,9 @@
+                 "target_file": meta(TARGETS), "import_pool_sha256": r.digest(r.encoded(imports)),
+                 "search_scope": "literal_residual_only", "prior_coverage_imported": False,
+                 "finder_hint_file": meta(SEEDS), "finder_hint_mask_count": len(all_masks),
+-                "query_scope": "regular_only", "query_target_count": 320, "held_out_hard_targets": 100,
++                "query_scope": "regular_only", "query_target_count": 290, "held_out_hard_targets": 100,
+                 "historical_query_schedule": meta(SCHEDULE), "historical_completed_attempts": HISTORICAL_ATTEMPTS,
+-                "historical_schedule_only": True}
++                "historical_schedule_only": True, "endpoint_retry": ENDPOINT_RETRY}
+     lease = folder/"inputs.json"
+     if lease.exists():
+         assert read(lease) == identity
+@@ -376,6 +382,9 @@
+         assert event["frame_sha256"] == frame_hash and targeted(name, event["index"])
+         assert event["x"] == sorted(f.decode(event["index"]))
+         assert event["result"] in ("UNKNOWN", "POSITIVE", "NO_LEGAL_SINGLE_BLOCK")
++        assert type(event["endpoint_retry"]) is bool
++        if event["endpoint_retry"]:
++            assert event["reply"] in (20, 100) and event["growth"] == 8
+         attempts[event["index"]] += 1
+         if type(event["reply"]) is int:
+             tried.setdefault(event["index"], set()).add(event["reply"])
+@@ -400,7 +409,8 @@
+                     "last_admission_unknown": False, "covered_domain": 0}}
+     t = frames[name]
+     started = time.monotonic()
+-    queries = positive_queries = hard_queries = 0
++    queries = positive_queries = hard_queries = endpoint_retry_queries = 0
++    endpoint_retry_seen = set()
+     stopped = False
+     limit_queries, seconds_per_query = 512, 1.5
+     old_runtime = r.runtime.state()
+@@ -455,7 +465,10 @@
+                   "retained_originals": len(t["supports"]), "queries_this_pass": queries,
+                   "positive_queries_this_pass": positive_queries,
+                   "hard_queries_this_pass": hard_queries, "hard_query_cap_per_pass": HARD_QUERY_CAP,
+-                  "query_scope": "regular_only", "query_target_count": 320,
++                  "endpoint_retry_queries_this_pass": endpoint_retry_queries,
++                  "endpoint_retry_cap_per_pass": ENDPOINT_RETRY["cap_per_pass"],
++                  "endpoint_retry_growth": ENDPOINT_RETRY["growth"],
++                  "query_scope": "regular_only", "query_target_count": 290,
+                   "query_unknown": missing-hard_missing, "held_out_hard_targets": 100,
+                   "held_out_hard_unknown": hard_missing,
+                   "rejected_actual_proposals": t["rejected"],
+@@ -540,7 +553,7 @@
+ 
+             all_masks.update(h for row in t["supports"] for h in row[2])
+             finder = stack.enter_context(engine.Finder(sorted(all_masks),
+-                        seed=2017+503*a.pass_number,
++                        seed=3011+607*a.pass_number,
+                         local_calls=200000, options=128))
+             scan_cursor = 0
+ 
+@@ -565,13 +578,16 @@
+                 choices = replies(name, x, a.pass_number-1)
+                 seen_replies = tried.get(index, set())
+                 fresh = [q for q in choices if q not in seen_replies]
+-                q = fresh[0] if fresh else choices[n % len(choices)] if choices else None
++                endpoints = [q for q in ENDPOINT_RETRY["replies_by_pass"][a.pass_number-1] if q in choices]
++                endpoint_retry = index not in endpoint_retry_seen and bool(endpoints)
++                q = endpoints[0] if endpoint_retry else fresh[0] if fresh else choices[n % len(choices)] if choices else None
+                 event = {"candidate_only": True, "frame_sha256": frame_hash, "index": index,
+-                         "x": sorted(x), "reply": q, "result": "UNKNOWN", "pass": a.pass_number}
++                         "x": sorted(x), "reply": q, "result": "UNKNOWN", "pass": a.pass_number,
++                         "endpoint_retry": endpoint_retry}
+                 if q is None:
+                     event["result"] = "NO_LEGAL_SINGLE_BLOCK"
+                 else:
+-                    growth = 0 if n == 0 and a.pass_number == 1 else min(8, max(2, 2*n))
++                    growth = ENDPOINT_RETRY["growth"] if endpoint_retry else 0 if n == 0 and a.pass_number == 1 else min(8, max(2, 2*n))
+                     axes = sorted(AXES[name][q],
+                                   key=lambda axis: (AXIS_COST[name][q][axis],
+                                                     (axis-n-a.pass_number) % 3))
+@@ -602,6 +618,10 @@
+                     if q is not None:
+                         tried.setdefault(index, set()).add(q)
+                     queries += 1
++                    if endpoint_retry:
++                        endpoint_retry_seen.add(index)
++                        endpoint_retry_queries += 1
++                        assert endpoint_retry_queries == len(endpoint_retry_seen) <= ENDPOINT_RETRY["cap_per_pass"]
+                     if index in HARD_TARGETS:
+                         hard_queries += 1
+                         assert hard_queries <= HARD_QUERY_CAP
+@@ -621,6 +641,8 @@
+     print(json.dumps({"phase": "pass_done", "task": a.task, "pass": a.pass_number,
+                       "candidate_only": True, "complete_source": False, "queries": queries,
+                       "positive_queries": positive_queries, "hard_queries": hard_queries,
++                      "endpoint_retry_queries": endpoint_retry_queries,
++                      "endpoint_retry_cap": ENDPOINT_RETRY["cap_per_pass"],
+                       "hard_query_cap": HARD_QUERY_CAP, "budget_stopped": stopped,
+                       **r.runtime.collect_and_check()}, sort_keys=True), flush=True)
+ 
+--- a/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/driver.py
++++ b/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/driver.py
+@@ -169,7 +169,7 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery022.yml",
++              "workflow_path": ".github/workflows/companion_discovery023.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+--- a/.github/workflows/companion_discovery022.yml
++++ b/.github/workflows/companion_discovery023.yml
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/companion_discovery022.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/pins.json
++      - .github/workflows/companion_discovery023.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: companion-discovery022-${{ github.ref }}
++  group: companion-discovery023-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 18
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: companion-discovery022-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery022/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: companion-discovery023-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery023/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30

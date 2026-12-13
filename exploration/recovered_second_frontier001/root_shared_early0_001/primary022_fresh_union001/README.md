@@ -1,0 +1,9 @@
+# Fresh Discovery022 union and earlier-branch census
+
+Exact result:59,975 separately accepted primary positions,30 new candidate positions,390 unresolved positions (290 regular and100 hard). The twelve archived022 rows are already XY closed; all twelve are selected. Fresh V8 checks pass60 planar slices (23 distinct recurrences,45,760 states) and4,877 current-row crossing attempts. All3,328 previous proposal rows were exhaustively rechecked against each of the420 prior residual boards and still match none (1,397,760 checks). Total fresh matching attempts:1,402,637.
+
+Accepted source001/003/004 domains are checked as disjoint immutable premises, totaling53,262+6,188+525. Their accepted receipts and default47 boundary are bound by exact raw hashes; the accepted sources are not re-executed here. No candidate selector or candidate validity is inherited. The fresh30-hit domain and original provenance remain separate.
+
+The residual census now leaves522 of6,555 O30 H6 starts blocked and6,033 conditionally clear,19 more than before. There are370 one-gap H6 starts from330 target opportunities. No additional H5 continuation closes yet. X5=39/59 still need just4890/114887 respectively; the next paired bundles are47/107. These counts omit later alternative-parent composition unless explicitly represented by this O30 geometry.
+
+Resolve the exact raw references and call derivePrimary022Union(u,refs,optionalProgress). It reproduces all ten machine-readable outputs, including every target-to-H6/H5 incidence, canonical candidate/domain bytes, priority order and cumulative scheduling sidecar. The evidence uses only archived immutable Git blobs; no original endpoint was read. New ordinary source validation, a concrete Lean instance, whole-H5 routing and opening completeness are not claimed.

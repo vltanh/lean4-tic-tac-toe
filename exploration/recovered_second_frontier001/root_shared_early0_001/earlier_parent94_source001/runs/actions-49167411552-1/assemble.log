@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent94_source001/assemble.py", line 72, in <module>
+    value=assemble(b.authority(args.authority_sha256),args.output.resolve())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent94_source001/assemble.py", line 33, in assemble
+    result=subprocess.run([str(exe),"--select",str(path)],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/tmp/parent94-assembly-g0lfewgn/source_check', '--select', '/tmp/parent94-assembly-g0lfewgn/candidates.txt']' returned non-zero exit status 1.
