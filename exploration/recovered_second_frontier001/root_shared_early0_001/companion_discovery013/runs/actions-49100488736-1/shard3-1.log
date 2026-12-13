@@ -1,0 +1,24 @@
+{"budget_stopped": false, "covered": 71, "frame": "h8_203431", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 12, "unknown": 40}
+{"budget_stopped": false, "covered": 71, "frame": "h8_203431", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 12, "unknown": 40}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 38952, "cyclic_objects_collected": 0, "frame": "h8_203431", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 2, "frame": "h9_203431", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 2, "unknown": 0}
+{"budget_stopped": false, "covered": 2, "frame": "h9_203431", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 2, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 36040, "cyclic_objects_collected": 0, "frame": "h9_203431", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 88, "frame": "h8_203833", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 16, "unknown": 23}
+{"budget_stopped": false, "covered": 88, "frame": "h8_203833", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 16, "unknown": 23}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 38856, "cyclic_objects_collected": 0, "frame": "h8_203833", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 3, "frame": "h9_203833", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 3, "unknown": 0}
+{"budget_stopped": false, "covered": 3, "frame": "h9_203833", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 3, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 37836, "cyclic_objects_collected": 0, "frame": "h9_203833", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 107, "frame": "h8_246791", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 20, "unknown": 4}
+{"budget_stopped": false, "covered": 107, "frame": "h8_246791", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 20, "unknown": 4}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 43180, "cyclic_objects_collected": 0, "frame": "h8_246791", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 4, "frame": "h9_246791", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 3, "unknown": 0}
+{"budget_stopped": false, "covered": 4, "frame": "h9_246791", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 3, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 42592, "cyclic_objects_collected": 0, "frame": "h9_246791", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 98, "frame": "h8_246904", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 22, "unknown": 13}
+{"budget_stopped": false, "covered": 98, "frame": "h8_246904", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 22, "unknown": 13}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 43228, "cyclic_objects_collected": 0, "frame": "h8_246904", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}
+{"budget_stopped": false, "covered": 13, "frame": "h9_246904", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 9, "unknown": 0}
+{"budget_stopped": false, "covered": 13, "frame": "h9_246904", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 9, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 43656, "cyclic_objects_collected": 0, "frame": "h9_246904", "pass": 1, "phase": "frame_done", "positive_queries": 0, "queries": 0, "task": "shard3"}

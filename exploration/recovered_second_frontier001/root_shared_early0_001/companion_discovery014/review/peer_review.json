@@ -1,0 +1,200 @@
+{
+  "format": "COMPANION-DISCOVERY014-INDEPENDENT-DELTA-REVIEW-V1",
+  "verdict": "PASS_STATIC_DELTA_AND_REPRODUCED_INPUT_AUDIT",
+  "reviewer": "main60_integration",
+  "producer_delivery": {
+    "git_blob": "7e07d0dd3232f395f6e78ff03dcb6cd2e0db7d63",
+    "bytes": 3962,
+    "sha256": "24f43c4af9ce719a55a58345b78d313715e21106950c9e17ae85873fb602ea62"
+  },
+  "compaction_delivery": {
+    "git_blob": "f281aa46143ca4fa35f638f4ba043c139dff57fe",
+    "bytes": 2451,
+    "sha256": "7dd70424199325d9744861cb175ab3142ca158c4ce33e80e8ba86fe8cd7b2ec7"
+  },
+  "reviewed_source_files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/worker.py",
+      "bytes": 26589,
+      "git_blob": "e666bcebcd0f540f9a363dbbea8f5a6844a6746b",
+      "sha256": "31c32404d86cf19363d8e33cf7e4bac53f853297ad29677cc0a97146898e8fa7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/driver.py",
+      "bytes": 7894,
+      "git_blob": "f5541f6ae01be3df0ccc84fcd67bd2bc1362a8ed",
+      "sha256": "e8048eda1bbe88f27127636c0397fc7bc5fecc40a2bd0bcebd6b4f003dfafd69"
+    },
+    {
+      "path": ".github/workflows/companion_discovery014.yml",
+      "bytes": 2155,
+      "git_blob": "1599031d7ce6bf14e2971aa672e9a990e35ca792",
+      "sha256": "6c0aaef0484609646fdb790b61088127647e8921f0c1692dd6e0b8dd47581e87"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/audit_inputs.js",
+      "bytes": 13629,
+      "git_blob": "79b6787d73380d0b427e895be304a08c834b80b5",
+      "sha256": "4d9237de0454b0cbcca54c325e088a742b8a8cbfbcc9f7d68e9bb278187e7f94"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/pins.json",
+      "bytes": 7826,
+      "git_blob": "7b2e29272a84e98e8fe5b06c7a198d027cac7134",
+      "sha256": "3aa55898671f2a81bf17771c294c05ccf734a53f13cc12bc90c5895090644a59"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/review/worker_edits.json",
+      "bytes": 2530,
+      "git_blob": "b4ec43af2f5b07d9f82b3cb3dcb2192d7c4a5bff",
+      "sha256": "91ee085ba84e5bd5aadb284ec60224b83e9d73401c97cf8c3de1fe2474751357"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/primary012_compaction001/scan.js",
+      "bytes": 7351,
+      "git_blob": "51a119bf06ae4e3306a450d8e7b64a778d23a9fd",
+      "sha256": "58ac7b68e49ab3c0b191e1069a185516baa64f408271e20468ec3527c76599de"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/primary012_compaction001/finish.js",
+      "bytes": 5176,
+      "git_blob": "9652831cc16c11d1636a6fac8649938d89c14faa",
+      "sha256": "fd3f8f3e65261ddba9358b0e8088de04ba06137c5e5ac29f29a95a32f3636789"
+    }
+  ],
+  "exact_byte_checks": {
+    "producer_file_paths": 14,
+    "compaction_file_paths": 7,
+    "all_declared_bytes_sha256_and_git_blob_ids_checked": true,
+    "audit_reference_inputs_all_hash_and_git_checked": true
+  },
+  "baseline": {
+    "worker": {
+      "git_blob": "1bee22308d7c09c39bed2ba2bcbc8ed7c6d479f2",
+      "bytes": 26286,
+      "sha256": "65c6dee24bf6f03b66d18babd1e34e570859a687a37e74983a57bd61bc3b1286"
+    },
+    "driver": {
+      "git_blob": "7b84d485fbe0d293c2f51a95b276704edd064a5f",
+      "bytes": 7894,
+      "sha256": "a0f45fbc346d3f5c30ae690b35bde07ecf3f306befb316bd7d9d98d185dac491"
+    },
+    "workflow": {
+      "git_blob": "e8dfd599a9474d23184b322444436233cb206aa8",
+      "bytes": 2148,
+      "sha256": "e730eb75420af18a933f62d91627b3007a045b2ecb4ba1d5e2d2c8e4d23d5030"
+    }
+  },
+  "delta_checks": {
+    "six_literal_worker_edits_replayed_exactly": true,
+    "driver_only_changes_workflow_path": true,
+    "workflow_changes_only_identity_fields": true,
+    "public_deadline_and_admission_code_unchanged": true,
+    "shared_outer_timer_restoration_unchanged": true,
+    "imports_still_require_fresh_native_matching_and_public_certificate_admission": true,
+    "current_coverage_starts_empty": true,
+    "old_selectors_not_adopted": true
+  },
+  "compaction_review": {
+    "full_scan_and_finish_sources_read": true,
+    "original_rows": 3540,
+    "retained_original_rows": 2884,
+    "added_exact_XY_images": 40,
+    "compact_rows": 2924,
+    "every_compact_row_origin_reconstructed_and_checked": true,
+    "XY_closure_reconstructed_and_checked": true,
+    "first_witness_usage_and_frequency_filtering_preserve_exact_row_values": true,
+    "old_unknowns_require_fresh_zero_match_scan_against_closed_pool": true,
+    "matching_is_injective_two_cell_crossing_matching_on_actual_X8": true,
+    "original_and_compact_matching_scans_independently_executed_in_this_review": false,
+    "prior_compaction_counts_are_candidate_evidence_only": true
+  },
+  "independently_executed_input_audit": {
+    "source": {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/audit_inputs.js",
+      "bytes": 13629,
+      "git_blob": "79b6787d73380d0b427e895be304a08c834b80b5",
+      "sha256": "4d9237de0454b0cbcca54c325e088a742b8a8cbfbcc9f7d68e9bb278187e7f94"
+    },
+    "expected_result": {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery014/input_audit.json",
+      "bytes": 4084,
+      "git_blob": "457289b7cd10997956f30fedb3274e090c7b8713",
+      "sha256": "21023164d65853226d056280eda9bd5120c96d9149f5c3fc438b2a4bb7b97b6c"
+    },
+    "exact_result_equality": true,
+    "raw_H8": 234136,
+    "selected_H8": 60395,
+    "target_mask": {
+      "bytes": 29267,
+      "sha256": "474acb343879fb95b700883328a5263c6fc3f1c1b9ac088fdfeca8ceeb5aa829"
+    },
+    "actual_X8_wins": 0,
+    "imports": 2924,
+    "masks": 377,
+    "import_pool": {
+      "bytes": 215964,
+      "sha256": "89971c908b4d800ea8342ef083db10e1faceee5ff7f9a912090bed37ef53fa2c"
+    },
+    "capacity_allowed_replies": 78,
+    "query_bounds": {
+      "import_rows": 2924,
+      "query_passes": 2,
+      "queries_per_pass": 288,
+      "history_events": 576,
+      "extra_interrupted_query_allowance_per_pass": 1,
+      "at_most_two_admissions_per_query": true,
+      "maximum_rows": 4080,
+      "support_cap": 4096
+    },
+    "runtime_bounds": {
+      "outer_worker_seconds": 170,
+      "public_check_seconds": 3,
+      "import_slice_seconds": 30,
+      "query_seconds": 1.5,
+      "query_nodes": 200000,
+      "local_calls": 200000,
+      "options": 128,
+      "prepare_wall_seconds": 120,
+      "worker_process_wall_seconds": 210,
+      "prepare_rss_kib": 393216,
+      "worker_rss_kib": 245760,
+      "process_log_bytes": 262144,
+      "maximum_positive_event_bytes": 365,
+      "maximum_positive_journal_bytes": 1489200,
+      "positive_journal_cap": 2097152,
+      "attempt_journal_cap": 2097152,
+      "unknown_journal_cap": 262144,
+      "export_file_cap": 2097152,
+      "export_files_cap": 64,
+      "export_member_bytes_cap": 8388608,
+      "export_json_bytes_cap": 12582912,
+      "export_gzip_bytes_cap": 4194304
+    },
+    "prior_candidate_covered_targets": 49602,
+    "prior_unknown_targets": 10793,
+    "prior_unknown_bitset": {
+      "bytes": 29267,
+      "sha256": "f32ba3160615e498cb669eda1a6971fc801de70c1dc096711e121569c88ba751"
+    },
+    "fresh_crossing_matching_in_this_audit": false
+  },
+  "scope": {
+    "candidate_only": true,
+    "complete_source": false,
+    "source_validity_adopted": false,
+    "Python_or_native_execution_performed": false,
+    "local_recurrence_or_public_certificate_replay_performed": false,
+    "original_014_outputs_read": false,
+    "workflow_launched_by_reviewer": false,
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false
+  },
+  "findings": [
+    "The compact seed contains only byte-preserved original rows and exact XY images. Runtime normalization reproduces precisely its 2,924-row set.",
+    "The selected domain remains the literal 60,395-target mask. No compaction selector or old candidate coverage supplies current admission.",
+    "The conservative row bound is 2,924 + 2 passes * 2 admissions * (288 queries + 1 interrupted-query allowance) = 4,080, below the unchanged 4,096 support cap.",
+    "The 576-event history cap and 1,489,200-byte positive-journal bound fit existing limits. The 170-second shared deadline, 30-second import slice, 1.5-second native queries and 3-second public checks are unchanged.",
+    "No blocking defect found in the six-edit producer delta or the compactor. Root independently owns the full compaction matching/census replay before launch."
+  ]
+}

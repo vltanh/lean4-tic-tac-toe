@@ -1,0 +1,1406 @@
+{
+  "format": "COMPANION-DISCOVERY013-ORIGINAL-PRESERVATION-V1",
+  "source": {
+    "run_id": 49100488736,
+    "job_id": 151037224350,
+    "head_sha": "64f5d0b55c82e80bb81c126dd0462c33603fa64c",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery013.yml",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "frozen_receiver_delivery": {
+    "git_blob": "51ba051ecb51e62809b62dd04c78c71d154e8eaa",
+    "bytes": 3186,
+    "sha256": "aa0f4626bd7cfc92730e4ecefd22734fd289446ada4645be091377b81326bf23"
+  },
+  "original_log": {
+    "git_blob": "5c94ee5cfdb56bf8fb1c04160135ae3b071e6155",
+    "bytes": 252501,
+    "sha256": "1ac3f5f37cbd0a018fb211c66e59201a7b03d7bb22fac7001bf4b96c46728910"
+  },
+  "source_binding": {
+    "git_blob": "198f8ad54e2c0ea126e5b709fdc7af88096c9e89",
+    "bytes": 347,
+    "sha256": "a7116ebb381527f17b5ce6185206364be70c8de484f6a986fe22cd0b00162917"
+  },
+  "original_bundle": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/recovery001/original_bundle.json",
+    "git_blob": "d9aa7fdf07cabc1b4f8dbf2f337143e8f3e4b416",
+    "bytes": 1293396,
+    "sha256": "b12ed70385f0d48d7e382f66e7585bf963b3df32848cd5d6c7db236423f0ab96"
+  },
+  "original_bundle_gzip": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/recovery001/original_bundle.json.gz",
+    "git_blob": "d3750712b0330bbe8d830c521a21d848ae87f8d8",
+    "bytes": 165473,
+    "sha256": "ca3c08b83f3bec45f9120be7c958b51317df4348d8d3df65a0bb753e1f2184a2"
+  },
+  "candidate_file_index": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/recovery001/candidate_file_index.json",
+    "git_blob": "e9acb84f7fee06c554a406088b7b8122e22e0b9a",
+    "bytes": 13674,
+    "sha256": "64916f68c5c60f26ebf613fb3bb6c8563eb992c8f86db83bcd99a2f0d4280aa0"
+  },
+  "member_count": 218,
+  "member_bytes": 948493,
+  "members": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/build.json",
+      "bytes": 581,
+      "sha256": "59471e1bc490ea645a73b9555d056090b5f4a2b423160e0167ab44793e17d996",
+      "git_blob": "f630893f776340a79bff7fb4957cc34f70861a4f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/driver_report.json",
+      "bytes": 2531,
+      "sha256": "34959bc00c342844b86846d92860e857dca9ec10fae7c0062c0faf55bf3e4d23",
+      "git_blob": "34b049f3515b9ea7d1bbdee3aa09adf6eb7b0d77"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/finalize-1.log",
+      "bytes": 176,
+      "sha256": "97923a9025dc27514fa966d5ca188b4d4599e6926529b242ef994294bfef0ac3",
+      "git_blob": "3d53b00ad3951b7e7501b2b94cff171639a88947"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/finite_candidates.json",
+      "bytes": 231002,
+      "sha256": "38f2917f631f397e2dd63726605fdc1cfe3d543d436dcfc1236395dc10ecc717",
+      "git_blob": "96771ac7b01543b815147ead80905a7d0addfab5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/candidates.json",
+      "bytes": 2999,
+      "sha256": "8be62c44e34fca962273d961e1b55f2722fe5f23ef395ead4548ae94a76979f1",
+      "git_blob": "f98172074a17545dfce660c10c6ee6f165fd9121"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/inputs.json",
+      "bytes": 969,
+      "sha256": "013c3d04ed4ed25a7b03117ae548007fdc20a50d98b4ebbb67637e94f8eac7f2",
+      "git_blob": "4ba2b68a090a5e54f9918811bb83745fc8763e63"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/partial_child.json",
+      "bytes": 7049,
+      "sha256": "2d0dbe8952662c13d1fd24909f15b5247a0866a2c25d714ace8d7e698063dcca",
+      "git_blob": "76ca6e71483a3f10023624689bf97ac8d616752f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/positive.jsonl",
+      "bytes": 6287,
+      "sha256": "9a10107bd9e5bf9adbd26dd1b311de8fd147d357d546d0738b34f15f69beb9e6",
+      "git_blob": "c075652d1ff692ba728293bba48accce4ab3f855"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/report.json",
+      "bytes": 1065,
+      "sha256": "260e53f93b0ac67fdc6e8d0ed16b3be23df2774be116713fc6a1f4cc1adab59f",
+      "git_blob": "167e153eb36c59fdd705621ba6bc7f51fe298d14"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_103098/state.json",
+      "bytes": 1001,
+      "sha256": "f32aafc968ceed8fcd1ed455d0ae242ab5d5c5d631e06a7382b2dde03502c3ea",
+      "git_blob": "f8350b7aac039d662d459a04a96b68238bdff0d4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/candidates.json",
+      "bytes": 3072,
+      "sha256": "4b329692bdeeffc0dc7f9eaedabe63961b1f5fc07960d117d663413dc6c781c8",
+      "git_blob": "00ed419b2b62e9ee3e29203541006133a81c2bf9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/inputs.json",
+      "bytes": 969,
+      "sha256": "91f2e0188327a1824213eef02e407ccff9b0d8b9d3b45e25de322ae759b35de5",
+      "git_blob": "a42bf8a3bc21fd727b9ec69c85597dd28bf7325e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/partial_child.json",
+      "bytes": 6842,
+      "sha256": "4e5a51dacf3fd067252303535363981bed23cd1452f8fae51ecb61ca6125bbaa",
+      "git_blob": "c0c027dc3f5f3d3d0c811d0aff06beaed63ee699"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/positive.jsonl",
+      "bytes": 6614,
+      "sha256": "2b9feca0212bdffd849fa4f56995a08bbbd76e83b7b3a58a983a5b5983e31ecf",
+      "git_blob": "edb18e14cd9eb70e41e8390abc7fa90d955eab85"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/report.json",
+      "bytes": 1075,
+      "sha256": "192b54c37288360517c7d91249e80c0e6320b29fa3a6a4d6a92e10360446d119",
+      "git_blob": "eb5cd6880ec78f17f1c2c50073d3e24b3eda2480"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_104248/state.json",
+      "bytes": 1001,
+      "sha256": "006c585b1c76ccbf11ef9a895958b7c075762884f5414711cd978fa207460acf",
+      "git_blob": "316a427a40681bbcb64fb1d05ffda5d0feb718fd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/candidates.json",
+      "bytes": 3398,
+      "sha256": "95b37ab5dc2438f647bdbca2095ab5b1c2c46b7debc6feeb6dcd18c3a918789f",
+      "git_blob": "d785380b8cc684c6d7939201cb4d1c70a5f454e3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/inputs.json",
+      "bytes": 969,
+      "sha256": "54ddd4f3a500f9b0daa221a78e74bf993a01e14cbd7e1dd0c0b3001645d1ca17",
+      "git_blob": "440b4794f0813b13fd26da8145aa3155b8c28d3e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/partial_child.json",
+      "bytes": 6317,
+      "sha256": "89699c0efdb0c1cb1f49e129be251471b56249d54fa59cffa0bca5250a3b6959",
+      "git_blob": "6e4e2210d1ea46baec82adf95b88e9bf8eae14f9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/positive.jsonl",
+      "bytes": 8231,
+      "sha256": "323808e316163d819c5fbe6fc147b57813f421a8b42ea71e2534c0ed1eec25ad",
+      "git_blob": "517996378a324952981e3ba896a6dd713f435d4e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/report.json",
+      "bytes": 1092,
+      "sha256": "d050e5a3a3ed0da32bad588d4140de133cbda4524c06219b51fabb9caa085ccb",
+      "git_blob": "40f92c55914f9abc12c31e048de1949ee560dcb7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_106877/state.json",
+      "bytes": 1001,
+      "sha256": "904fc65bb76f3af147994286c65ed989effca36163ae8b01687cfa023d4f45ca",
+      "git_blob": "3aaacd715a13c5836253dca4cd366c5cb1c8800f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/candidates.json",
+      "bytes": 3539,
+      "sha256": "9416cc3be1581619c3399c432e38fde8364c9e990dfa856b27c0c6157444d683",
+      "git_blob": "7165d6e3f15930c67da3d6007bed74b97b0287ba"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/inputs.json",
+      "bytes": 969,
+      "sha256": "2ebe406a1c1dec30fc8ff45465120bd135b849a4da0b950889aa6369b38a979d",
+      "git_blob": "dc12fec28dab2ce163461a8b376bd451f981a6ec"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/partial_child.json",
+      "bytes": 6632,
+      "sha256": "271afdeecec39e049dc7d6e13c3f6de2ca3b0b3edda02d41bdb522f589debb68",
+      "git_blob": "429493f945f1b7772abf80628f3f940e9682e2b1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/positive.jsonl",
+      "bytes": 8891,
+      "sha256": "c202dd2da3397fcf4ba01f3585a64905be0ab9c6bc532f4944b23d54108beafc",
+      "git_blob": "52805a72e3d2629c7b6e0dfdd2c43deb799d90ff"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/report.json",
+      "bytes": 1073,
+      "sha256": "8c6ddb67ad99f759d1a0f2bb463b3d1f194e785b700740a0d54829d4bf7fc982",
+      "git_blob": "fa86e5fc336d78977b4ee7cb6de81aaf98e1a8c1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_108032/state.json",
+      "bytes": 1001,
+      "sha256": "d9b793048f875e0d18f57b76e002f3d3a243ab57e75b5953acf96d2ff6c5d8d7",
+      "git_blob": "d82c2c164768f300961c46e3ab7be96d1d907553"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/candidates.json",
+      "bytes": 3624,
+      "sha256": "e321bd2f0eab6f2cd78c98ff1c765f3d5eb51062e15256af300617684f336abb",
+      "git_blob": "d37091801362b0785dbb685838a9c9203fb31410"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/inputs.json",
+      "bytes": 969,
+      "sha256": "ed215885df9d8f3f868fb9d714ecb024143a6fbf523ad19d65222fa4a92726ff",
+      "git_blob": "69b729fd2ca997fb5594ba52e2a2ad1627d8c46e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/partial_child.json",
+      "bytes": 6491,
+      "sha256": "21ceecee02340f8953d791eab2752ed08ead54a3aaadd7f272b210eb9eac58c2",
+      "git_blob": "d61065dadec7144200de71d03140dcfe770dd771"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/positive.jsonl",
+      "bytes": 9260,
+      "sha256": "7bfb8937f29c32ae1496225fd2386b3e377338e805230c273448b613b796b810",
+      "git_blob": "d8688262e653c2408d94ce00919ce86ebebe0a8e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/report.json",
+      "bytes": 1084,
+      "sha256": "d2cc1311f10584b3801e44c41ea38b2b8dd61fe842feb72fcdeabd2295bc60ec",
+      "git_blob": "672299bd8f2db80143c150e2aee48766c1f862fa"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_123740/state.json",
+      "bytes": 1001,
+      "sha256": "8fde4dfc11cf8ee6de0f21d88571ca157ed541036841aabbd0b96a2ee5ae028a",
+      "git_blob": "c1f3c646b7c497b9689cef7dd18ed8cf803bcd79"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/candidates.json",
+      "bytes": 3060,
+      "sha256": "29d07579eaab87754ef86b0a07e7f4591c24d5ba1086a403344eaeda7e2c323b",
+      "git_blob": "760ad523a9910f763b370c7c78a120ff1a7e007f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/inputs.json",
+      "bytes": 969,
+      "sha256": "68f662c5779cc057e07416b923eab466dbeb4d88a9b6defc56fccbb72ea7d43e",
+      "git_blob": "9f0012c17f20c5a5f348d4d703026a776f977b3b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/partial_child.json",
+      "bytes": 7136,
+      "sha256": "eca7960bdc1f81b4caba8d198741bbd38a2657622c0237c3066e73aa3bdd4258",
+      "git_blob": "5efcc2ce2afe9aea824a3a31f2ced21c93d0bc00"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/positive.jsonl",
+      "bytes": 6625,
+      "sha256": "0fa6e82c4b0e7a22b6089e797fdc2ca3225e0a8169ed476b9931c8dc9a6039a2",
+      "git_blob": "5cc377734713078ea8da60f210f7f856cf4e5ed6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/report.json",
+      "bytes": 1056,
+      "sha256": "7ebc93da6fc59d63def1961011a8e4c6556ce6206d9f610ae255dd706b352ab6",
+      "git_blob": "3508ef1a00656ca7ccde26a31208130ef5badc96"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_140876/state.json",
+      "bytes": 1001,
+      "sha256": "2687b6bbde4e756298c3e74340da8bff15cef46782d73067ed07f1008c19aba2",
+      "git_blob": "648b209a821936d6f733a48ef337cd8162e39c25"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/candidates.json",
+      "bytes": 3047,
+      "sha256": "18d34284ddcfe282b71372ca071af25918924c3f85aad703d0e651cf0d486876",
+      "git_blob": "075a42eeb7bd1bf51fe28cb59ebc7a6acd44c269"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/inputs.json",
+      "bytes": 964,
+      "sha256": "5bead8278cec611c15ec95408a8387ee00d81e918e4c5e553027e5dc354aac48",
+      "git_blob": "91a863e283487ef0221dad083770d5ff2065efc4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/partial_child.json",
+      "bytes": 7173,
+      "sha256": "e16506b83cb7e45cfe4a36aa5bcd018b246c54b0d4ee8082ca14fc003f3f81bb",
+      "git_blob": "147fc11310e552d36a9bf0fab8ead85ec5e60169"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/positive.jsonl",
+      "bytes": 6597,
+      "sha256": "17c0795faf5664a6f7159cee3821734b5821149466e533cc86ad9ad5352afebb",
+      "git_blob": "b96a3e5a8be0f3dad9bce8a438472d8902a91d38"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/report.json",
+      "bytes": 1054,
+      "sha256": "adceb57dcc6cdeb254c4e5fe471fb1e7de443001a29aa6d00e97e630c8c757d9",
+      "git_blob": "ed95109d3ce50108546cfc5d91c90382fbe79ee8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_1444/state.json",
+      "bytes": 996,
+      "sha256": "d5736a896a3b689e8e55fa5ec7b14e130c2f769a1986377098ff50adcb4d3bdc",
+      "git_blob": "f8cdef88a2001e066eba735866888a44b36d0490"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/candidates.json",
+      "bytes": 3460,
+      "sha256": "20dcaefd33ab844afab8a939236721807300dd6ffd6cac681470ed45c0afebcd",
+      "git_blob": "ad700c29cc6e78b14dd53a99ab626c3091bd0f9e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/inputs.json",
+      "bytes": 970,
+      "sha256": "bc486a63debd3ef3a5c3285bf977a66aa21ac0981c70295c139b44268fc79f92",
+      "git_blob": "60b500059a8da8082e0bd720cab2a3716382acd6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/partial_child.json",
+      "bytes": 7288,
+      "sha256": "d92c4339302e6935c1ead8c13999ce581d7d90592420d0f9ee88cbe3e54a19d2",
+      "git_blob": "63c9e97b240bd412ef6eca00a71ab39889204edd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/positive.jsonl",
+      "bytes": 8367,
+      "sha256": "14637412e941fc7c2895f5a9aeaeb2006e097fa8d628d15d47297f2ca7367aae",
+      "git_blob": "5b9c52e25c7b4c08ce2d566933e8a4c7a307ab7a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/report.json",
+      "bytes": 1047,
+      "sha256": "9bcca426ebaa24d32ded0ed95b9eb3cf28f741d9e1e7a3e0d81384771ad0fda1",
+      "git_blob": "9fc91d0521de6162251d28f7c37aa99b60328be9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_171301/state.json",
+      "bytes": 1002,
+      "sha256": "af1bba18eedcbdc942eb8c83b70b05b06e5068d83f78713b3ee351020d432dc5",
+      "git_blob": "a5235f6d0d8bf932448dee1f5454167c412e479b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/candidates.json",
+      "bytes": 3972,
+      "sha256": "0b54ce654e44b05b0473ca2700e5ac65fecea939811d2fd6caf5ebf22a622425",
+      "git_blob": "d41e9c5df8edfe2784ee9b3458346169506fa546"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/inputs.json",
+      "bytes": 970,
+      "sha256": "2c29cdf8d96315b3eb23e1f59bd2ee51f2b4963f3d775e9d7344efa31b4621c8",
+      "git_blob": "f93051292092257d4a6c1918f5c6af2e3a634b36"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/partial_child.json",
+      "bytes": 7153,
+      "sha256": "f7e6656fb432297e28bb95d4331df44f9020fb627a1780570ae268a32e295a57",
+      "git_blob": "04588ccbb2deaeccaa0cf08770cb7c5bc718de48"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/positive.jsonl",
+      "bytes": 10702,
+      "sha256": "c7ab0fdd4736b14519edd86c42b9f3e580145581e0ca3410d606f0c67ba9ca56",
+      "git_blob": "c2e8bc5e29f9df33d7c526fe6726fe3ae31f001b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/report.json",
+      "bytes": 1052,
+      "sha256": "5ae93658d3f2be1da65aeea1080fbe0e303e251a327ca35d6a7a24c20248f2b6",
+      "git_blob": "ea802d57bd17b4adf2b60bef2fdb91f3ed0c0dc4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_181797/state.json",
+      "bytes": 1002,
+      "sha256": "ed21fddcf02365c0835ba9b0b3ebc9f8d66249bce387cae1f19b33c308487aa6",
+      "git_blob": "160fb21c71746cf19ad78bbf68af73dc98e44d44"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/candidates.json",
+      "bytes": 3010,
+      "sha256": "29fe39b37ebd9e3bbb7c9e1f8814e4490a342f614cd9fdb3f796dcc9f77987c4",
+      "git_blob": "e2819109c82962d9f4d54cdd3f6bc79cd41436d6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/inputs.json",
+      "bytes": 970,
+      "sha256": "2992b5f85bd1cace6fe8bb25ff0e12ba261192f5b1b353c3096a9b7a5ab25671",
+      "git_blob": "32d32a749009714d649b2de641f9872435f93183"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/partial_child.json",
+      "bytes": 6994,
+      "sha256": "dec136a83a96c35f12c42234b2fe22daa0c41a4f3eae30daca5473fd930757e1",
+      "git_blob": "4da1dbaae2404c41b969ea4638916243680d8215"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/positive.jsonl",
+      "bytes": 6352,
+      "sha256": "6037f78c6cd119d80c6f8db2a31f5f354f2f25022d50f6df79610ab3a94eaae0",
+      "git_blob": "6bee534480ad5a04f924d8ccb6e86f0002d1f352"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/report.json",
+      "bytes": 1066,
+      "sha256": "d2eaea82c89b7ef1aca8ea6c8eb8d4022e02a9555e32381f0bb012e9cebf6cd2",
+      "git_blob": "04aca27321c53cc4610e2b2937073ca8881f2a2b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_197571/state.json",
+      "bytes": 1002,
+      "sha256": "a51a1ca47157842e57a638e5fbf48fa341a6c5284b1bb75150beb4447f3a3740",
+      "git_blob": "8e7747d08718e8db33d09dac6f34941d1ba63e4a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/candidates.json",
+      "bytes": 3091,
+      "sha256": "e97b342b18bd7dbc56953aded443912e127d778a65b1891e6b25d69a23dcdfc7",
+      "git_blob": "6e3fad59e0a958792bf3370386141bc6fcd3212d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/inputs.json",
+      "bytes": 970,
+      "sha256": "ab49b7d87baa525be48907d95a5c3748d6f9b09cba3dda48c9a60c374d8e88cc",
+      "git_blob": "60dc33c8db28e5fc6d039fbf1b46356b3e7810fc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/partial_child.json",
+      "bytes": 6811,
+      "sha256": "d8bb7cf1abb4df078371874d397f262e47d28801ddeb712d39676945b1e92eac",
+      "git_blob": "19be4d67fd03c9737fa19c863c2a30becaea6162"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/positive.jsonl",
+      "bytes": 6689,
+      "sha256": "99a0e20beb88835dd6133ad752f425e374d58cda8d1084154d967047bb7872d7",
+      "git_blob": "1ecd6b860651de170da9d2c1ac1166045d6e12a0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/report.json",
+      "bytes": 1074,
+      "sha256": "3c9de112fa856f7b0a9456c745af38070ddbbd0fe7f040d55f43475e24b6d1bf",
+      "git_blob": "07fedbc6aaecbed37c9acae08b46dd6f954e3229"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_198061/state.json",
+      "bytes": 1002,
+      "sha256": "727ab9e7902fa92d372e82d06796755a3515cf01346e9f5636e26ab63c4aec09",
+      "git_blob": "3354d05ffd2d70ebb2f6ca4c6714e67824f563ff"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/candidates.json",
+      "bytes": 3449,
+      "sha256": "f05162ed5e16e854991555d4cdf52838d02d0115e16dd590c7dd625d8eb09f37",
+      "git_blob": "5e1c7d9eb2951c0f1e4c12f2247fdee9d7a49f3a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/inputs.json",
+      "bytes": 970,
+      "sha256": "6b31b5406438224edcfda6eb238e3b94e89782fa97abe9d82f0909f9771947ee",
+      "git_blob": "fb3dc7bf434ae7a09063601aa2026cd1c04843c0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/partial_child.json",
+      "bytes": 6411,
+      "sha256": "1b418203352770b75dbdc4b7f7ebee7d7ac27e11fcfede643dc79d9ab10870da",
+      "git_blob": "842866a952c0e38918b16527dddc5d1670be161d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/positive.jsonl",
+      "bytes": 8357,
+      "sha256": "ddc2abf5786f7f23319d5378ce2b348f83f45de4f75b1cb78f18c0ed71a35fce",
+      "git_blob": "c828a1d4d445003069c3299d6db993f63bfbb145"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/report.json",
+      "bytes": 1095,
+      "sha256": "0ceab33fe326c08a45e7cfe77dc0bd6dd90f892f11910d190941412f546faddc",
+      "git_blob": "f5c5d86003fa00b06e2d652ef14e7cebffc538db"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203431/state.json",
+      "bytes": 1002,
+      "sha256": "60d2e67a7f944167b19b9c71ea9eda78863e2aa9490be05cd495e966cc631fbf",
+      "git_blob": "9601f26f8006b65a57c93121d67f6db8de810553"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/candidates.json",
+      "bytes": 3667,
+      "sha256": "a6c4c4fab6313f53301b341af1e62ce5843d3c180edb10487bd61994cb9b4c29",
+      "git_blob": "f81e0ebbc6b3880a4dae10af9ad17a1b0cbf6e9f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/inputs.json",
+      "bytes": 970,
+      "sha256": "91eb26daeb160d523cd02e45a31c29bb9add10df804909ac40f8e078f1b5833e",
+      "git_blob": "66fff42b602873733f95d0c98b4205803361c8aa"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/partial_child.json",
+      "bytes": 6780,
+      "sha256": "736747359cb98771db5906aab77c0d01dcd1a2814432cc5e0b55d85c815fd332",
+      "git_blob": "c04ae9642893dfb65c168dfdb876fa939f4a4b04"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/positive.jsonl",
+      "bytes": 9363,
+      "sha256": "55d15e6f5386b3bddd03b485235d4e30249740600c7aed0e2c56f396bcba131b",
+      "git_blob": "727cb9509d66e98565bf3aaba51a3d667afda5fa"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/report.json",
+      "bytes": 1073,
+      "sha256": "5fe3a311edb4a83ce48abac667622edbddb03c96222b669744df7d650950b4fe",
+      "git_blob": "bfedbdfec37446b79843dd6d8354542a925a5f09"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_203833/state.json",
+      "bytes": 1002,
+      "sha256": "5ce284eeeb8a5e8285c4a22f1fb1e7bbfa10777ad6bcfdcc0ef6342eeb5e6296",
+      "git_blob": "f7d411d175fd2fd4c5ccd11ee5b7ff70e07e3e5d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/candidates.json",
+      "bytes": 3047,
+      "sha256": "a8f029fcb80ec7314b4ada00115bf6a24298b68ce601124fd15eba7921eea8d6",
+      "git_blob": "06cafa9105d261f387b54499fc1d3830c443644b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/inputs.json",
+      "bytes": 970,
+      "sha256": "26f74e233a7f8f61fee868240d564fe2148d38354bcad46a5cc7875c5999ffe9",
+      "git_blob": "14a0d70105bc2967c9b4e2b14221ea8d346ed997"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/partial_child.json",
+      "bytes": 7020,
+      "sha256": "7635ca2922753928ec7f9d6ad2077ef7ad7961d18659676d3416a3cd47c9487a",
+      "git_blob": "a9480540b1ff69292ab47fad73e0b21a85da3734"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/positive.jsonl",
+      "bytes": 6653,
+      "sha256": "afd2ad982714266e44ab302e76bae824ebb7b72e2a35847d5cb27c8739596d37",
+      "git_blob": "fad52e042a55e38484813a277bb61e3767a955a5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/report.json",
+      "bytes": 1053,
+      "sha256": "716c14e09b8c75f3cc8d26e9c6a62b8de0fb5725df61ce4f9354c2d369c26cd2",
+      "git_blob": "69929e30ce62af3e341214e7eac0272a0bde2975"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246791/state.json",
+      "bytes": 1002,
+      "sha256": "de689de5949d19813a1eaffa69fd9e46abe1766035a2ee1e2ca53e6a61700f1a",
+      "git_blob": "104962e63bdf7f46252ea6edc159c66cc2ab431e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/candidates.json",
+      "bytes": 3199,
+      "sha256": "24631ea779083f54ba84c53ed4397dfcf0b5bdd832065165b14176c35e3c0e3d",
+      "git_blob": "a98155f9ed64910818cf7d338b4541654bb4976a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/inputs.json",
+      "bytes": 970,
+      "sha256": "002eb0d13cddec362faed01a19b861c593458ec43b63b80366f2649b71bcff7b",
+      "git_blob": "cabc9af317b83d81d3d83dbad5249e28efd9c663"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/partial_child.json",
+      "bytes": 6518,
+      "sha256": "5d9fef605b000ad3a85f8e6c3872147e3f74be7e5d252ffce8c3074f3a8a89ba",
+      "git_blob": "7f7c98ae6ad213623cdca01cbd98651e419546fe"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/positive.jsonl",
+      "bytes": 7316,
+      "sha256": "70d17bee0bf7107c312cd304254b2cfa41deb84295315db08cab3ae5a533bc67",
+      "git_blob": "d4500f4298602aecd9ede7e7071fe687de4dda93"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/report.json",
+      "bytes": 1078,
+      "sha256": "13828e7516760ee764bd67507238fbf704622d4e33b8a1f8dad70c7710198315",
+      "git_blob": "51b485d8c328e5e679ecdc334872b5a06ac87c2f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_246904/state.json",
+      "bytes": 1002,
+      "sha256": "e7c6df421e02b819e8ef41e94b7efd1c9a14100a998856f293d8159e158aac09",
+      "git_blob": "6dec2e761b624c2cbf886500943d25d29aa115de"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/candidates.json",
+      "bytes": 3435,
+      "sha256": "964d504002c969120682aa3490443306e2596a9485cdae6fac89f889941edb95",
+      "git_blob": "00cdfdfb93cdbd09f7466f2cd5584a03e41ccd8e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/inputs.json",
+      "bytes": 967,
+      "sha256": "3dde900be0ba812e5454eaadfd0310bf895d31cdcae42f85500962525eec4fd9",
+      "git_blob": "ea33689339df6bcd1f2321b59a41d9cfc753d469"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/partial_child.json",
+      "bytes": 7343,
+      "sha256": "c07afd4533068a4681a540565433a76349758090552b2e52fac3793d4abda082",
+      "git_blob": "4b0e75059538ff96de2f2ba246ef241620a2ff59"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/positive.jsonl",
+      "bytes": 8269,
+      "sha256": "d71e52af472895429567c1b27ebf1639a03bbe12584fae35d291dfb446bcb5f7",
+      "git_blob": "a9e9f1aafa5d9a068ab06fb7e0c0a06d295886f3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/report.json",
+      "bytes": 1045,
+      "sha256": "d1fad45f5f46ae7d7b72364325b7ad7eccf819c4e95ddd88f13d393e392a0389",
+      "git_blob": "20e7af997b394083f6524e2e6a82caa8d4b128c2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_38578/state.json",
+      "bytes": 999,
+      "sha256": "57a1dc6354a4cd5778cc2a9de8af34d909e9532bfed5a030e11e7d376433e1bb",
+      "git_blob": "a3d55b418d87c6bc59a78b05fdba67573ac2dffb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/candidates.json",
+      "bytes": 3913,
+      "sha256": "fdc17d2cd4ac3c0a840840b354fe7945a6661a97d21b09cc97197ff2e8c70a78",
+      "git_blob": "02501f331b74f4787fab7f66d0f5c948fac7fedb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/inputs.json",
+      "bytes": 967,
+      "sha256": "b59798d45ed83946be3c4794c6da9c939ecc11452aa1a7124e6634546cc9e538",
+      "git_blob": "e9eebe2ee71ea7974a230536344ac9342f3a11e7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/partial_child.json",
+      "bytes": 7096,
+      "sha256": "a5bc4c32eabe0cdfb925273477d95add06340786eda834451babc6d9334cc3a7",
+      "git_blob": "4cbac75cf206c64a2e1a7083b4a6bcb5832f6205"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/positive.jsonl",
+      "bytes": 10539,
+      "sha256": "e32677d4288493b15a96d25991296c044c1fc6ec95ca3fc88dabffafd5427621",
+      "git_blob": "492e6bf6286e2f9653f60ca0a409000ce398b5f5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/report.json",
+      "bytes": 1050,
+      "sha256": "74057eaa9cd29bdef74b56f9aff320f9a4bb8fa07e3c4030fc01a66007f4c633",
+      "git_blob": "429694ece9a689415599d4ff60279358b7e92425"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_42546/state.json",
+      "bytes": 999,
+      "sha256": "1c650105f53aabacbf396ad1315493dacdbae480a15653c7ce02a1855c48e20b",
+      "git_blob": "fd0a777cdbcd86da438899a546a3e636581305aa"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/candidates.json",
+      "bytes": 3617,
+      "sha256": "9e6bc9c1bb0b178d36e3ed86e88a081ab96aab8f792d969af1d42a072be8f7bf",
+      "git_blob": "04d2c558171a4b5bacc6b2bb575b77aca6f01ca1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/inputs.json",
+      "bytes": 962,
+      "sha256": "df58d05c6f7c4b2ae6e307cbb446b870bbc6224d2f7c41cd34752517032d40f5",
+      "git_blob": "06265f17b5b12404892192c77f381eea8745e840"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/partial_child.json",
+      "bytes": 6580,
+      "sha256": "f66aaccfc536a02d6e17d4bc29029f62cbd6f78d654ed94302be7064e9890e0f",
+      "git_blob": "e6e6de56c68709021baecebc71445c9383641b52"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/positive.jsonl",
+      "bytes": 9235,
+      "sha256": "ddf9804a9a35e4aead81675500ffb89118b381c5402cef6b4c68549285472714",
+      "git_blob": "54eedffa1ad3cc5cacdebda4b0e34ba7749bbd9a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/report.json",
+      "bytes": 1082,
+      "sha256": "fb7a8e90232ef549347a231495a4d71fcf9f9dd4293bc6e6d7ead14210e3c977",
+      "git_blob": "024035f7198e65027437b24c3e2a0c2d5f6a1cad"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h8_753/state.json",
+      "bytes": 994,
+      "sha256": "3c9f3096323d25d59209f9c64c109b63787d1bc512d1a94616f2d9a00d9da835",
+      "git_blob": "43b628692fef45c95d3ac0c58e325c80ce8bd666"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_103098/candidates.json",
+      "bytes": 2119,
+      "sha256": "5023bbc113172231d00d3bc074267b7237e4510c3e9c63a166dd128bb5ccf83b",
+      "git_blob": "d66530bab727b6560c61eaaaf2ef7c7fc5d0e67a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_103098/inputs.json",
+      "bytes": 1008,
+      "sha256": "2857a8fade88fe66fe1ac352c4da7e6f2300279e0c30227e6d48830e04f3fd7f",
+      "git_blob": "c2c0834fde7978f6357743475b0e87f175110bca"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_103098/positive.jsonl",
+      "bytes": 2349,
+      "sha256": "574d59788106ef01e593b1c613d419dd3a9a75e9be600167b6d187048b2b85a3",
+      "git_blob": "ab0b23664657caec1add0ca24eef038f0ce01ba4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_103098/report.json",
+      "bytes": 1030,
+      "sha256": "b6875dceb13ec8921c9cbec0e9a7dc1a687f80f23d4a2287a266eb38d859b0c1",
+      "git_blob": "5d4cbffc58245919aacf5dd5ed3ee3f5badd0849"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_103098/state.json",
+      "bytes": 1039,
+      "sha256": "1740d4993543e404a5f7cbf81545d9ff75390560137c1559bde232599e610f02",
+      "git_blob": "0913966d5ed2ca99a8486c814a9492b306e5804f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_104248/candidates.json",
+      "bytes": 2288,
+      "sha256": "22b6ab36104da88804a60c7e77a62ab43e856d29ae9e167cc325a13f84c507f2",
+      "git_blob": "d6d416562cd48fa4d4247d3e366cbd1663a2362e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_104248/inputs.json",
+      "bytes": 1017,
+      "sha256": "a0c517d07e3a54d78f9dff78a0be1b9606322811d82dd5bfe069015b38ee0026",
+      "git_blob": "2c79b19caa859626fa98cd03e8a4b8c277136599"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_104248/positive.jsonl",
+      "bytes": 3027,
+      "sha256": "0c5236dd252620a9f88dbc124eb4f9e20a6e1893826927c18c65ffedd367077a",
+      "git_blob": "491e91ad09f58ce377549eb6c9074a0342911371"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_104248/report.json",
+      "bytes": 1032,
+      "sha256": "5913da9a152b85486623091b4e340ea3d5eeefe19f53eb5823df10fd7569db8e",
+      "git_blob": "6e3b058abcace33e9839689fde682d46562e6047"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_104248/state.json",
+      "bytes": 1048,
+      "sha256": "b0cd49faea3e750b9fa9c5b07c59aa9d8bbc5cc30989b9e73612298900b8d089",
+      "git_blob": "8bfd80378e067e66d09ffe997c24b03768fcac66"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_106877/candidates.json",
+      "bytes": 1714,
+      "sha256": "f520493d63b66c770bcf836b5d4ff426ecc83a0b82a0fa5a43542a42e4885b1e",
+      "git_blob": "bf583a66394c4a53be12776c063c017d42b49449"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_106877/inputs.json",
+      "bytes": 989,
+      "sha256": "9dc8dd7cb15acc3a9b7cb0ae6e3a0f8d1570aa106d4457977a9512368369ec6a",
+      "git_blob": "b4217c0ca747262023a1ce0de98fd159b820cfff"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_106877/positive.jsonl",
+      "bytes": 671,
+      "sha256": "0c7739d175838ed693651e05b1663aaaa48ff786222f42d1b3083d62986a3caa",
+      "git_blob": "a5c2f069fc0ffa6fe24ab3e1cdab8af1b270b674"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_106877/report.json",
+      "bytes": 1031,
+      "sha256": "b2b53175c3760c2dd9c68010bc3531f58b33e4588a53556e5dc742574e0ed05c",
+      "git_blob": "da4385dc28d4bf60230f9c61b0f480d9f95d2159"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_106877/state.json",
+      "bytes": 1020,
+      "sha256": "cf288643c020d0d158e3ef93de534570240b0a847ea835ae8bf2dbf6a2555d74",
+      "git_blob": "99970915a602b7ef32efd8279a48d1e1c1e0b097"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_108032/candidates.json",
+      "bytes": 1794,
+      "sha256": "e1878bc7e6e9841e4cfd603cdfe4be09a83525d5b6f1fc5bc3ec3364718216e6",
+      "git_blob": "fdd8da7e4f29903a24992b3d0cd1bd6624371308"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_108032/inputs.json",
+      "bytes": 993,
+      "sha256": "2122278ffc498f9d69ec4ceb8e4757d3004671907d036c1c1d8a1a5d455edd21",
+      "git_blob": "29fab4b86a782d3634b50e00716721691ac9c016"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_108032/positive.jsonl",
+      "bytes": 1004,
+      "sha256": "784bc4a1bb56868d30e6ce0edcf9e434d81ba7f09d50dbb842eeebc5f2117043",
+      "git_blob": "73d66917b257ddc97c3f90574e1730485a402302"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_108032/report.json",
+      "bytes": 1031,
+      "sha256": "2782240c9aad1e21f2d605d4cfbcb9166725e967a64e4471bbacdaf109859589",
+      "git_blob": "53251d6b0b30ce244a7b21503d469a7402f990af"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_108032/state.json",
+      "bytes": 1024,
+      "sha256": "5ab3ca4e813af596e9148521d91cd8040ec8aad4d62d3b165305e0e747389586",
+      "git_blob": "f7419aeb8d7738cd5359943c83d600312914818c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/attempts.jsonl",
+      "bytes": 57042,
+      "sha256": "f7e846a6259e715602409db86f8e2b37b36f62648e80c5884f33658b9600b13f",
+      "git_blob": "bf3abc13bc97728711a2d1ea3074a19c29c786d8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/candidates.json",
+      "bytes": 2533,
+      "sha256": "eb55f72cc1b75bf5500da717d2d956565daf93aa731374609e3e37c814dbc612",
+      "git_blob": "3c51b2a5e14ea5ea344da23ae611900fbfad3e4e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/inputs.json",
+      "bytes": 1029,
+      "sha256": "1846ba2976a67d36371e5c15f9b8779c82653a1340a316919260a82206448087",
+      "git_blob": "3e7fabb4ec0ae283c53313375665b15db55f14e5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/positive.jsonl",
+      "bytes": 4057,
+      "sha256": "59bc08370aac6e7d71fa9b627c51d9050c233d2a6080b7bd193d02dcb3598842",
+      "git_blob": "61b465b7bd8616717577626cdfa50b70779a8443"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/report.json",
+      "bytes": 1048,
+      "sha256": "e38cc2acbaa4b2c3660edfc6f359a734fa964a9812c55f748c3dd4dea346a871",
+      "git_blob": "2fc1f3b0b34889a9785ffe68e7538ae8ab7ebbd1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_123740/state.json",
+      "bytes": 1060,
+      "sha256": "44cbda30c711469e48fc8ecb29d60c88df077aceadce3a36842c8832a9708378",
+      "git_blob": "e01a00067395bbc50c745868c6d9ee28681e9045"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/attempts.jsonl",
+      "bytes": 887,
+      "sha256": "e70ff2bc4db054a59b1a561a0b55f056c9fc8731d9afd05fa09e7bf52cbb146e",
+      "git_blob": "8f6d1b8cb69ae6f5dc7bdb2a07efa2fe0aabae23"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/candidates.json",
+      "bytes": 1877,
+      "sha256": "6436764e0218eeb908f25f7180474c931855e654604ddc198003861da3a6deb6",
+      "git_blob": "d9d9ab5fb0a05ba98b804dfe0a69c4503704aaeb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/inputs.json",
+      "bytes": 999,
+      "sha256": "e7a000b48a1261848521e16e34c179d5990662224e73586ec14c45332fdf65d8",
+      "git_blob": "7b9e2cd65ae4877c98ec7ce6693f74466043cbdf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/positive.jsonl",
+      "bytes": 1347,
+      "sha256": "f8c192037fe41a594082201d5c9f615ed5aea42a3a2f0a58a24c685425584c32",
+      "git_blob": "b7e9cc4cc4841241f0e5ef0b0d4731aee96f6abf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/report.json",
+      "bytes": 1030,
+      "sha256": "655f3c31bd1c823ac203fb11029306be56d70391c902233bd7ae272095312641",
+      "git_blob": "059b5657517e1702d7c36a36b033607993b80abb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_140876/state.json",
+      "bytes": 1030,
+      "sha256": "d5154b88460346dcbd5c1a868b201ee48766b4c187883f7d9fe74d1044869874",
+      "git_blob": "904506cac10d0e9a5c175c5e9f99b1b7d4070f9c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/attempts.jsonl",
+      "bytes": 891,
+      "sha256": "a971b9d968ca2ab639712f7b8a8478f99ca625ca75dea83008dbe1aed2ff01b4",
+      "git_blob": "7c3d163c89558d367b3ab227f2de19f14d37d16b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/candidates.json",
+      "bytes": 1943,
+      "sha256": "ca7fa0fc993b64ad6e09392c76f50dca7951ee412ec990249b8b022b0184d0f9",
+      "git_blob": "02b7523e8681e58d66faed9b21142f98053504ea"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/inputs.json",
+      "bytes": 994,
+      "sha256": "4716657670d757449cf8de85276f832800a678b498ce15b801b2955c87b770e2",
+      "git_blob": "42bf6f6ffc0348feefab32ceb011c0f90c754d68"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/positive.jsonl",
+      "bytes": 1673,
+      "sha256": "1cf5e3fbdf1e21c20bb3f9a0f55eefb839e4e48bf5f15fc7454a5fcd4f9daffb",
+      "git_blob": "5d3b27c184acef053e6c61542868e3f365689e61"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/report.json",
+      "bytes": 1028,
+      "sha256": "da8bf8bd3d4efa03a41afe83fe9ec0069661a7f3de2578df7ae80b4307855984",
+      "git_blob": "eb44ec178df5d2fb59258e30511384d0d43d90c5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_1444/state.json",
+      "bytes": 1025,
+      "sha256": "266e1a4ea0fec2cff5de5e7040887761e9d650510faecc35700159538430c9fb",
+      "git_blob": "5ab4666c9dfc0dc8e1347eb6046acbcd7411ea5d"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_171301/candidates.json",
+      "bytes": 1718,
+      "sha256": "4ac7bab3d4d84c2c274a4be7312ba7124aad4905195d263f493952b553e3e335",
+      "git_blob": "9ca800a09c761d378d29f93b07855022d2c41cb1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_171301/inputs.json",
+      "bytes": 992,
+      "sha256": "96ac943238c0b601ad75d297158a02d9ea5781de61a040e06f3c372082e35ae8",
+      "git_blob": "89b15f6f9aa6b6c393313eb962d1d852d08c3e1c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_171301/positive.jsonl",
+      "bytes": 678,
+      "sha256": "f59da87635780a119dbf4d95e8060adc1de7c1661e37ab85d6d3bb46df5dea14",
+      "git_blob": "9dfd26204b506da4f21093f03589ba6e94d9e8d4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_171301/report.json",
+      "bytes": 1031,
+      "sha256": "a906c0c7bbd98aa5f17739695e711be9972229b4962ae08f150a5186afaeee78",
+      "git_blob": "793963044f00fad5401b328ba0711b66d1edd6b8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_171301/state.json",
+      "bytes": 1023,
+      "sha256": "12b5d2baa292c17c65ec3d2128aa8e8d6895411f300f446193a6e8d8c61173d1",
+      "git_blob": "ae92179d2d2ed1e0413caee456d73ee9a7b40d00"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/attempts.jsonl",
+      "bytes": 32807,
+      "sha256": "cb452145b04d1dd43a40cbd3b15250133e34d4aed0f801ab8f8cb2d0c008cc5e",
+      "git_blob": "b64334b9e5b6d0325dc90419c9b252e39717ca08"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/candidates.json",
+      "bytes": 1878,
+      "sha256": "94750a128f57cce11b13c285888d03e7a9bbd33dbf331292ab3c95e2d74cb9e6",
+      "git_blob": "d29838cf0dc0155a808c4d2195f2eb0de072b989"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/inputs.json",
+      "bytes": 997,
+      "sha256": "ffba6b8c114aaeffca411e8d591fb0322048aa4fa7892bbe06adae78587f41ef",
+      "git_blob": "a55a0b0a3a13741bd1ce7a1b9072bad9704ab8f7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/positive.jsonl",
+      "bytes": 1361,
+      "sha256": "7dd164de9a20b92b2209b47ccdbdcd13dcfc242ea465b53819ca55de4252728b",
+      "git_blob": "c84e79b1f3fb349dfbb55bd7a59ab18b072121fe"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/report.json",
+      "bytes": 1029,
+      "sha256": "310e512c6e84089b509ac717bd2747e2ee0e6ce682cb32020216cca2a5e70e65",
+      "git_blob": "e217baf8f9d12b371b9381e5d6921c4a5dc9d39e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_181797/state.json",
+      "bytes": 1028,
+      "sha256": "fefe9bdd8f3c654d61bd846c1d9c0deb9724d433b86b07a1e674b825b6829c12",
+      "git_blob": "17d848c37d3a4c8f08b578599f0ec878f117f752"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_197571/candidates.json",
+      "bytes": 2121,
+      "sha256": "11b50d537a5050adfd06d969b1eb4bb054446f33a033a65575c91aabea483965",
+      "git_blob": "26de285e79736bedb4d0599f92b7a5808efad123"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_197571/inputs.json",
+      "bytes": 1009,
+      "sha256": "724e14dcab075aee27db2be3f70121383617ebcf2d95e7a87cb08c8d21c189c0",
+      "git_blob": "c814215d0d675f75cdafc0b5abed1e9a1a592408"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_197571/positive.jsonl",
+      "bytes": 2369,
+      "sha256": "7ca39b25f28d91e454e0cff351f933a442d6ed16fd5953e7ebc26985adb46c1c",
+      "git_blob": "cc96007516b571fbe645ba539edddaddb7e305f2"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_197571/report.json",
+      "bytes": 1030,
+      "sha256": "74ad9533d10e3ab804e88204e3869c399ca0b2c94d01c4509e62ee30765e0158",
+      "git_blob": "3a3e835d074e8b8aaca6e0085ea2dbcc8c89cc8c"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_197571/state.json",
+      "bytes": 1040,
+      "sha256": "e0f4af9993716b1714863a79ca9f388c3ce383c07224308ae7e589b8c12681a5",
+      "git_blob": "8f2461d55ef045162dea1504891e4fc4cb52205a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_198061/candidates.json",
+      "bytes": 2368,
+      "sha256": "5de70d70ff100df85117df2321bddf40e539ff4259d566e89701ca8f8446736c",
+      "git_blob": "819a77c856ae129c34b386cb7f233ff4de776075"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_198061/inputs.json",
+      "bytes": 1018,
+      "sha256": "c3ade8d9e85ccc88548dbdc880e0facee10fcc8a577508e58b20146596b56f2c",
+      "git_blob": "0e6d56081dea371a791988c3d083c7916ba2a095"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_198061/positive.jsonl",
+      "bytes": 3389,
+      "sha256": "3c27d60e0340a4bb7458b36af8afebc04ed1357f2417c6da8ec30ae092343faf",
+      "git_blob": "4b409d86a6305f07c08092451b412e5b4144ebea"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_198061/report.json",
+      "bytes": 1041,
+      "sha256": "8c892538d98a0ba4b010ecf5035046e467f95013a7a03ad8903b98eca1148e5a",
+      "git_blob": "ba02b9ba0815d3fcdb025b9eaa1dc756621280d3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_198061/state.json",
+      "bytes": 1050,
+      "sha256": "6b2a832d0a7921c1fdb2f24e26011397535f6bd465b6ecc5791f79c3a5e56a0e",
+      "git_blob": "74560b31400e0ec216484743c5f58f0eea2a16ec"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203431/candidates.json",
+      "bytes": 1715,
+      "sha256": "be848c93967fdeb9ab8dac7778c5f8ab997f2bc557b9af614b1c2db863cbe60b",
+      "git_blob": "cc2a9e06e728bd719e7683c72144211bf45711ac"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203431/inputs.json",
+      "bytes": 991,
+      "sha256": "09e9d6d60eca28faeaf3978cb9e4bee4ca82494267340300486ff93cd32e01f3",
+      "git_blob": "e38485050b2201581736b459aebfc611657e65d7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203431/positive.jsonl",
+      "bytes": 675,
+      "sha256": "493819ac55a6fa8384f5258b6e7d1e185c012e648049d4140b4314e432df4949",
+      "git_blob": "24942c74e83d0ab316b514201ee98a58a2410d05"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203431/report.json",
+      "bytes": 1031,
+      "sha256": "ad050b3e4a31acbb505cefc3f4f3c24658d7a671af448dc3ec12cf7d78a02394",
+      "git_blob": "cf829d5c8fc81f5568a94bec6a0310fe4aab2284"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203431/state.json",
+      "bytes": 1022,
+      "sha256": "808a4b7953efc6643cf85c168bb13f06b3427af2d9aeda7d143789a9d753eea2",
+      "git_blob": "b6624ded40a0892cc0b1201d41e7b7a53852a91a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203833/candidates.json",
+      "bytes": 1794,
+      "sha256": "f3269219539e6fc97f31fed673e460d24e9d17520e40a9640ea4643b4a090bd2",
+      "git_blob": "2128d23574e7e1bc37004be332c15ff23cb09945"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203833/inputs.json",
+      "bytes": 994,
+      "sha256": "9367c16a666e1240a6471b69f11d269920104fee442ca6c2e3fca75be3cfa802",
+      "git_blob": "b5090a4f0f3f0bef032b32025f831f1b70dc6b91"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203833/positive.jsonl",
+      "bytes": 1013,
+      "sha256": "20997675ad9a84b01038e69b7a7fe03c582be7bd4ef41a5a730e8ff411b6cd2f",
+      "git_blob": "3f08b4c0f8eabd4d927f28ab0225dea0de132392"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203833/report.json",
+      "bytes": 1031,
+      "sha256": "8dbe1feec48e17cac21dffef68952c6bf6420da79479ab8a79067558bc3cbb78",
+      "git_blob": "c1259f242818d1069b626a52cab7633147f8463a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_203833/state.json",
+      "bytes": 1025,
+      "sha256": "921396c65a68d0ba5bc07d0bfcf77dd0feaa96da7deff218f9f642c689c79d8c",
+      "git_blob": "f6d6fc8b17a58028ba85b49ddd2855443eb0bde5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246791/candidates.json",
+      "bytes": 1794,
+      "sha256": "b8aa6e6ebee89d8524da1e11839ee1ba0e3b330facbbed3f2c3cb7b47e4b65fc",
+      "git_blob": "b1c1678a1e0477f6a20c158abdf31309e4ea9edf"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246791/inputs.json",
+      "bytes": 997,
+      "sha256": "aec996a8ae998616387dc3f038242b76646594f844463f9c2107b8f49ad82a78",
+      "git_blob": "7689e05605004ccecbad108046739c1216e32747"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246791/positive.jsonl",
+      "bytes": 1009,
+      "sha256": "e0fde4ddfb6ec4ded0060fa0e945699c510dad4193b99c870418ef035fe30ec0",
+      "git_blob": "6391200524b9cf449a80347785c16b410051b2b9"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246791/report.json",
+      "bytes": 1031,
+      "sha256": "77e1d468023f98b8def8566f59b536b3a3e80a982ee10038bff2a2c7ed2a51c0",
+      "git_blob": "e910822fe5373e113d875f957c00ab33aee18147"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246791/state.json",
+      "bytes": 1028,
+      "sha256": "586e6a0c88ec454a146680a9dbeea4a8a215651705a39b18016d26338b3ad1fa",
+      "git_blob": "1acfb5cbfaea579fc98cfb841fc4ab49db06fc69"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246904/candidates.json",
+      "bytes": 2276,
+      "sha256": "6ada6baf6b649faa784675a53fcd80c5b1ed79e429895ec34b4b1d79b772d5bc",
+      "git_blob": "b640fd37fe13070cde5cb4bb1c9d32843d716ae8"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246904/inputs.json",
+      "bytes": 1023,
+      "sha256": "d5c3c1fa0ac3ea9e2dbb1cae54461175d376db48d42f90096b85ef43f81c4368",
+      "git_blob": "96d9a6a41047c2d8d7066fcc97bf9aac779b5b3f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246904/positive.jsonl",
+      "bytes": 3033,
+      "sha256": "ab5b6acb4809fd61b6d71364ec6276aab274b7c968a4c81d8e88397649779355",
+      "git_blob": "8b665790bd6b4f16aaf4ab133fbc32036a5033df"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246904/report.json",
+      "bytes": 1033,
+      "sha256": "c0d7cd06a443b4bb4d5d5d77ba678e12846e0ff9866b8b8d8851c5b5d76b28ed",
+      "git_blob": "212474388717cd5014f671b4f55d254411d62e8f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_246904/state.json",
+      "bytes": 1054,
+      "sha256": "c02c596c43176e50b589b531c4e55f8080f90e51cbbf3afddd4332746e26f6d0",
+      "git_blob": "efa72e4f5e82b1240105cfc8c84f1dc5e287e852"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_38578/candidates.json",
+      "bytes": 1714,
+      "sha256": "c1ac27a965f7caffc598eb02f7a4a3353d1d1c116431309fe45c26d78b072c7f",
+      "git_blob": "1a036a466026d5b6a360708efd3a53263bde4ec1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_38578/inputs.json",
+      "bytes": 988,
+      "sha256": "6cf1c4d281b4d7dc5936453ddd9555b6c4998670c669452c2fbc0404d91877b6",
+      "git_blob": "d49080887838f7e6383b61eff98f04b1fd09784a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_38578/positive.jsonl",
+      "bytes": 670,
+      "sha256": "726203753c643792c4531eb0b778fdc95dad28751cac83535f906bd9aacbe3bc",
+      "git_blob": "f6da38806c8e1e31fb6963c65f603df2730f05a1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_38578/report.json",
+      "bytes": 1030,
+      "sha256": "3bf29371d06a544408808671048cee74e3defbf89f27e436ac34bf258d9cbcf9",
+      "git_blob": "39524048659515fc3ce63cd427ffc7571363d7f7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_38578/state.json",
+      "bytes": 1019,
+      "sha256": "e5192af46cc3519c45aa4c368ff8a37d58eb3b07ff9666c2975eca8e977ccc02",
+      "git_blob": "e31dfb34ccfed7c6f4e503a16d59ea382408c1d3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/attempts.jsonl",
+      "bytes": 11997,
+      "sha256": "1ed3a8e121097d94451b57859072f591985a80f7514d53507f608aea9f94ff41",
+      "git_blob": "91990d2c116d78b76031c6bca22359157179c118"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/candidates.json",
+      "bytes": 1867,
+      "sha256": "303e0703e957236db52c9e738c91866658f0c170f97ffbd92becfe5be072b449",
+      "git_blob": "f996e7253f27f65989952602ccbfe1efd8d5975f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/inputs.json",
+      "bytes": 993,
+      "sha256": "93151b2ec4bb1ce9d7d26ff261d7aba7355d1b34a8d414cdcbc41286b428c51f",
+      "git_blob": "1e60aaf5df30f3f5d23e7ec90540fa30f2b1b783"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/positive.jsonl",
+      "bytes": 1341,
+      "sha256": "74b3c5416e27fcd91e6975746a3d0409177704fa1539a42396ade278a1c0cf5c",
+      "git_blob": "0209ca5c502204e5db1177025f0260e685c7ca49"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/report.json",
+      "bytes": 1029,
+      "sha256": "4f706bec051d1349975c4d956020e4ae3211104a7712d6152616334cd25e9829",
+      "git_blob": "f084ba9b69c5a2d2a70bf43cd1b83d8c1367b683"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_42546/state.json",
+      "bytes": 1024,
+      "sha256": "133f0c403225c302e2c3b44df74512fccdbbd9e6d19dfcd3d2a7d1adb5cba82d",
+      "git_blob": "1f54f6af56a419cc17def645ac2b2704ef2e0040"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/attempts.jsonl",
+      "bytes": 57088,
+      "sha256": "e834f9a27724997ef098c69f60ef059a281075b06bbb7e291133f510b5314fb0",
+      "git_blob": "964ac6e7d20e5d541809c057c61c0efdbb29de60"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/candidates.json",
+      "bytes": 2526,
+      "sha256": "09a1747c222f61c24d899c9ef288dd929686add4c23c75b974e9109edc8ca568",
+      "git_blob": "9490fd7ddfe66b181943f99667887f2b74bd2305"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/inputs.json",
+      "bytes": 1023,
+      "sha256": "18076a91892f9842d721726fac9ffefc542b7c5159a68414c2ec4b5631b7197d",
+      "git_blob": "ec02b3def47a9f5333169182998b3fad9050eaa3"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/positive.jsonl",
+      "bytes": 4053,
+      "sha256": "2bbf2ea8c6e69ecd3fd0ab0311ba5d8b7d3ddd61b8a5f7fe390296de990d1bb1",
+      "git_blob": "e4bb5cf45cbce96daccd92ae510b47d4f4cc1dca"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/report.json",
+      "bytes": 1043,
+      "sha256": "e3f69f82e5b3a6c87727b70cdca50c4b51757ba62d59a222a3aacf676228eaf0",
+      "git_blob": "1136a6197b6929eb6fa804496f8bc9c11289cbf6"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/h9_753/state.json",
+      "bytes": 1054,
+      "sha256": "7340da059aed6c202a3b36875f245b7d0eaafdb3d5c16f145e224d4b8d520b08",
+      "git_blob": "bfbe236ec1545d11c14d78b93bbaa2fc9cc90c25"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/prepare-1.log",
+      "bytes": 1380,
+      "sha256": "d44eca8bbe268810cdda2830af79775b16464c19834cf059aada6754416001eb",
+      "git_blob": "21c139086ad6b7544f59a75086c88e4e5f89cb3a"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard0-1.log",
+      "bytes": 6678,
+      "sha256": "6efa30de86702b815684a47d594a9ab2ac65df21907e8ddda1c7554705d759bf",
+      "git_blob": "e0388cd72a17e3c128575c131505c409782cba95"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard0-2.log",
+      "bytes": 6269,
+      "sha256": "8f7cf0f0d91bb557296b9f5f17934d96a364b21d8e9ec84678ff2ce17c15be51",
+      "git_blob": "378dda244b7f9cd88564b1f2676b2285f80ea8ff"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard1-1.log",
+      "bytes": 6336,
+      "sha256": "85591e77bdb4e2f9c41c19db2e895d577006f1fa26074c4e8f2375547a79da49",
+      "git_blob": "84e9e65ec74dbd50c0bd8bc4fcdead4c3767734e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard1-2.log",
+      "bytes": 6341,
+      "sha256": "72adc45b9e3c28de3b797b4ac6d1525b6f10ef57216f11cc191b2e4e416a1ae0",
+      "git_blob": "82b1790bfd2d28fa69f85b6a78d43e17dddd0e84"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard2-1.log",
+      "bytes": 5279,
+      "sha256": "c411d1a7cee45eee982f503086bd71cfb78db26bbd8d77bc6877e7e94a7953da",
+      "git_blob": "944918e7cb8f4b5d2438be8672f05c1194188ecd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard2-2.log",
+      "bytes": 4311,
+      "sha256": "75ba7e920031d6e23aecaa2fe2468a67696c19e1ceca76b95a7d9177a9447eed",
+      "git_blob": "65062f84e61dc00a7d938d90cdb826e7cdb332ac"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard3-1.log",
+      "bytes": 4170,
+      "sha256": "bd793aea4cedf32719c0906c79a25ce25b7d5c22786e967dabb8fa07512ee548",
+      "git_blob": "e14ad8ceab778ed023d72f541eff9ce32d9a5eca"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/shard3-2.log",
+      "bytes": 4172,
+      "sha256": "fe795d4194240e273000c1c25dc167e168ef71f076cddb8a21bd5d4a7f38127f",
+      "git_blob": "e67f7f32f1bff6c7b00eb3f2e4094ec07a137ed5"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/source.json",
+      "bytes": 303,
+      "sha256": "1c886644071dc5a571987946b4f227996814d00a28d7b8e898f34a6563bf66b0",
+      "git_blob": "5d75239b2b3cddb9b9e8a032a811540534336ace"
+    }
+  ],
+  "all_raw_member_blobs_created": true,
+  "all_raw_member_blobs_read_back_exact": true,
+  "original_bundle_utf8_read_back_exact": true,
+  "original_gzip_blob_id_checked_against_exact_decoder_bytes": true,
+  "original_gzip_staged_base64_readback_pending_root": true,
+  "finite_candidates_original": {
+    "name": "finite_candidates.json",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery013/runs/actions-49100488736-1/finite_candidates.json",
+    "bytes": 231002,
+    "sha256": "38f2917f631f397e2dd63726605fdc1cfe3d543d436dcfc1236395dc10ecc717",
+    "git_blob": "96771ac7b01543b815147ead80905a7d0addfab5"
+  },
+  "candidate_metadata_summary": {
+    "status": "RECOVERED_CANDIDATES_ONLY",
+    "H8_covered": 1834,
+    "H8_targets": 1998,
+    "H9_covered": 112,
+    "H9_targets": 117,
+    "retained_support_rows": 535,
+    "complete_parent_indices": [
+      1444,
+      38578,
+      42546,
+      103098,
+      104248,
+      140876,
+      171301,
+      181797,
+      197571,
+      198061,
+      246791,
+      246904
+    ],
+    "unknown_parents": [
+      753,
+      106877,
+      108032,
+      123740,
+      203431,
+      203833
+    ]
+  },
+  "raw_values_changed": false,
+  "candidate_only": true,
+  "complete_source": false,
+  "source_validity_adopted": false,
+  "root_independent_recovery_receipt_is_separate": true,
+  "job_log_endpoint_called_by_preserver": false,
+  "restoration": "The original gzip inflates to the exact original_bundle.json bytes. Its members[name].base64 restores each byte-pinned member to bundle.output + '/' + name. The 218 exact raw paths listed here are also preserved as independent Git blobs."
+}
