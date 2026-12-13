@@ -1,0 +1,300 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-BATCH-ARCHIVE-V1",
+  "batch": 37,
+  "source": {
+    "run": 49049073826,
+    "job": 150873496354,
+    "attempt": 1,
+    "head": "73c71f4e065d6fc675f422e6170cbe13c8411762",
+    "workflow": ".github/workflows/main60_quiet_h7_fanout001.yml",
+    "batch": 37,
+    "job_name": "quiet-batch-37",
+    "conclusion": "success"
+  },
+  "source_job_metadata": {
+    "id": 150873496354,
+    "name": "quiet-batch-37",
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-13T01:11:12Z",
+    "completed_at": "2026-12-13T01:14:19Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-13T01:11:12Z",
+        "completed_at": "2026-12-13T01:11:13Z"
+      },
+      {
+        "name": "Checkout exact research commit",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-13T01:11:13Z",
+        "completed_at": "2026-12-13T01:12:25Z"
+      },
+      {
+        "name": "Set up Python",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-13T01:12:25Z",
+        "completed_at": "2026-12-13T01:12:25Z"
+      },
+      {
+        "name": "Authenticate 89 static inputs and immutable basis",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-13T01:12:25Z",
+        "completed_at": "2026-12-13T01:12:26Z"
+      },
+      {
+        "name": "Prepare then search and cold-check quiet subset",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-13T01:12:26Z",
+        "completed_at": "2026-12-13T01:14:16Z"
+      },
+      {
+        "name": "Export stopped exact evidence if final envelope is incomplete",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-13T01:14:16Z",
+        "completed_at": "2026-12-13T01:14:16Z"
+      },
+      {
+        "name": "Preserve journals, policies, receipts and full diagnostics",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-13T01:14:16Z",
+        "completed_at": "2026-12-13T01:14:17Z"
+      },
+      {
+        "name": "Post Set up Python",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13,
+        "started_at": "2026-12-13T01:14:17Z",
+        "completed_at": "2026-12-13T01:14:17Z"
+      },
+      {
+        "name": "Post Checkout exact research commit",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14,
+        "started_at": "2026-12-13T01:14:17Z",
+        "completed_at": "2026-12-13T01:14:17Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-13T01:14:17Z",
+        "completed_at": "2026-12-13T01:14:17Z"
+      }
+    ]
+  },
+  "original_log": {
+    "git_blob": "62b6145b2e1619db019ed0ebf60c7857ca817980",
+    "bytes": 317281,
+    "sha256": "0b1befdbe8b84eba1006e460213dd717c593e7801823e3da3f28f2db98a355a4"
+  },
+  "gzip": {
+    "git_blob": "849344683f501db220c20f9fa40052ff925a4b0b",
+    "bytes": 171903,
+    "sha256": "59c7bd4b6bcbfab2bfe28f258925dd35bfcbec4559269f11848230422d302f72"
+  },
+  "json": {
+    "bytes": 666743,
+    "sha256": "db9e8e67f47c628d698b99615b2e9e21a9d1f31d5c45391a64fbbf2479f8e586"
+  },
+  "original_members": {
+    "attempts.jsonl": {
+      "bytes": 103650,
+      "sha256": "1dcb8158e7ef213bd866702741c732fc3a553e488885eede7b7841de54bff522",
+      "git_blob": "a865149e8bff8bc2e5e8a3f2f9cfee5a98311410"
+    },
+    "candidate.json": {
+      "bytes": 5982,
+      "sha256": "d762a0c86cd235e522915f5d594f9ce1f448e7fbfee501ed1f8d7bd75db78354",
+      "git_blob": "f1d161347c93e1088488928e36c27024a8df998e"
+    },
+    "diagnostics/cold.log.tail": {
+      "bytes": 175,
+      "sha256": "aa6bd2b5af74c4bd538b02ad4c7390a42fcf584b73b4b8ebce6874176d5b3045",
+      "git_blob": "fbd22ca8cf84d6cf6bd066f70cd9de5fd42af90c"
+    },
+    "diagnostics/prepare.log.tail": {
+      "bytes": 32228,
+      "sha256": "b05cf2a7b754e6d91b2a8f3e01c71ab6563d9a0ca438d5adf290e73e95bdcb71",
+      "git_blob": "a2b6947dfe8ffcd1a56547334341c9d50669cb56"
+    },
+    "diagnostics/profile0.log.tail": {
+      "bytes": 12151,
+      "sha256": "b54aa639576598ec525b9247d575e4f8910909f5d24e0b4bb77378d2f3c034b1",
+      "git_blob": "8952fff9d39064ac0105f1b9a6aa3446632b5801"
+    },
+    "hint_source.json": {
+      "bytes": 570,
+      "sha256": "285a565c2cfb1239e317f5c2f9b5514f460fbc8d5619de6678dbd5237472cf04",
+      "git_blob": "308a3a4aadc3b2ac1d29a4645905069776daaed7"
+    },
+    "inputs.json": {
+      "bytes": 29063,
+      "sha256": "8d7a31e9d6c8ece657dc3d7003125ecd3f67012076ec82114fc8678a5ae62e81",
+      "git_blob": "fc8a211dc5553ee3b3fffc35faf93312f572f3a7"
+    },
+    "mask_hints.json": {
+      "bytes": 136097,
+      "sha256": "08504169bae5f30722be38af699fb612fcd7a13b4c23851d603628cd85c53d0e",
+      "git_blob": "b4cec01940eeb59aef79c318b42ab70220c833dc"
+    },
+    "phase0.json": {
+      "bytes": 20404,
+      "sha256": "b65274307c19d98ba1392e65bbc675034fae376bac7c5219a5bbb70163d9088c",
+      "git_blob": "93a540a4170ad3fe7aacadb5d077b48715d93b98"
+    },
+    "positive.jsonl": {
+      "bytes": 34275,
+      "sha256": "33ef5186fb89c2f17ab9af914e983a6acf6a8b376596872289c6b3c01a132088",
+      "git_blob": "08a523e3389d7eeb215d80676b8080d41594fb17"
+    },
+    "preflight.json": {
+      "bytes": 30906,
+      "sha256": "86862a6776840c8e300b6002926a5e7108adb666780740166fc84ec27ff9a8ef",
+      "git_blob": "726dad68577d6882c4880777c30ebfd9ac5a8c22"
+    },
+    "report.json": {
+      "bytes": 20404,
+      "sha256": "b65274307c19d98ba1392e65bbc675034fae376bac7c5219a5bbb70163d9088c",
+      "git_blob": "93a540a4170ad3fe7aacadb5d077b48715d93b98"
+    },
+    "run_result.json": {
+      "bytes": 2606,
+      "sha256": "2406d06a111c13e8bdc5a0d8527646a2154d1d39dc3ba25324b1a84c3678904c",
+      "git_blob": "79c92bd05f6b8e9305a3c573147653d057f8ec63"
+    },
+    "targets.json": {
+      "bytes": 29472,
+      "sha256": "c1cff3e914c16ffde4131594c140a658af56b69d69716e4173c5d37d6ff7cf03",
+      "git_blob": "7a68fe312f6da51b108022b91787239fff1dfa0f"
+    },
+    "verification_performance.json": {
+      "bytes": 100,
+      "sha256": "c8b37b21b40a87f59343edf6562f4c6e8a50f2681e2ecf2586126cd5fc0ada25",
+      "git_blob": "2769685a5dfcdc5e5767f51bcea22bdad6cb2fa1"
+    },
+    "verified.json": {
+      "bytes": 17124,
+      "sha256": "e3343e901fe9712d23f73b43a4a5ef48594a9a8246c3aafdb81db0534c9d9f18",
+      "git_blob": "fd0070ea14e55a0cacdefd9a4a088cf2b42e70dc"
+    }
+  },
+  "complete_envelopes": 1,
+  "incomplete_envelopes": 0,
+  "original_compressed_envelope_preserves_every_member": true,
+  "materialized_output_members": [
+    "candidate.json",
+    "report.json",
+    "inputs.json",
+    "positive.jsonl",
+    "attempts.jsonl",
+    "targets.json",
+    "verified.json",
+    "verification_performance.json"
+  ],
+  "consumer": {
+    "git_blob": "1a0a51f1711f42c2600c630a8e1790faa4236ffa",
+    "bytes": 7834,
+    "sha256": "46c9fce48c45be093eb4b258e44a93ca9348ca8d76384f18782252ee37e6eb09"
+  },
+  "consumer_source": {
+    "git_blob": "d5786a5819bddeb972f5ad01110bacdbe37168d8",
+    "bytes": 29629,
+    "sha256": "5ea5f05f5b072c36fbac2ce0734b93dd953db3caa471b20c91ea758e137e78f7"
+  },
+  "decoder_source": {
+    "git_blob": "702e166348e11d0757cdf80498708bc1135de061",
+    "bytes": 6899,
+    "sha256": "a63467f8e897d2e4b2fdbe84288160c2d7ca65c58b5eae7348f6cba2c264b694"
+  },
+  "status": "PASS",
+  "complete_exact_subset": true,
+  "all_target_roots_complete": true,
+  "completed_indices": [
+    4830917,
+    4842378,
+    4843096,
+    4843564,
+    4844713,
+    4856842,
+    4856844,
+    4858230,
+    4859896,
+    4863475,
+    4863825,
+    4864728,
+    4865585,
+    4866325,
+    4866734,
+    4867769,
+    4868038,
+    4868083,
+    4868561,
+    4868563,
+    4868586,
+    4868844,
+    4869373,
+    4869952,
+    4871861,
+    4871960,
+    4872060,
+    4872083,
+    4888188,
+    4894964,
+    4901112,
+    4901356,
+    4904277,
+    4909040,
+    4919363,
+    4922901,
+    4923679,
+    4924248,
+    4927667,
+    4942499,
+    4942501,
+    4942648,
+    4943712,
+    4943864,
+    4944118,
+    4944429,
+    4944879,
+    4945180,
+    4945305,
+    4946131,
+    4946399,
+    4946455,
+    4946460,
+    4946607,
+    4952537,
+    4955178,
+    4956950,
+    4957674,
+    4957700,
+    4959564,
+    4960275,
+    4960314,
+    4960351,
+    4960353
+  ],
+  "unknown_indices": [],
+  "whole_main60_complete": false,
+  "coverage_gain_claimed": false
+}
