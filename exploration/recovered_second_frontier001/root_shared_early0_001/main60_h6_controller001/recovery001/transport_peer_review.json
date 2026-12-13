@@ -1,0 +1,37 @@
+{
+  "format": "MAIN60-H6-TRANSPORT-INDEPENDENT-STATIC-REVIEW-V1",
+  "result": "PASS_STATIC",
+  "inputs": {
+    "decoder": {
+      "git_blob": "80af40970d43eb7d40a0946ded2f29cc1c99ae84",
+      "bytes": 6358,
+      "sha256": "f25db6902a39674b8ffded4f6353de43ca03e5d6071c3d42050c42fee26e243d"
+    },
+    "manifest": {
+      "git_blob": "ee0143940968ac337da9637ab7eebf276163e319",
+      "bytes": 6930,
+      "sha256": "91554ac30dba1a36d408a4c902573f362b21e0bd8f242cd076c0f7ae311c0bb6"
+    },
+    "stream": {
+      "git_blob": "bbbe78335b9b64293c781aa7fdc532af85e73fd7",
+      "bytes": 4350,
+      "sha256": "80ece14457e71b05992ba8112165632e2537a2e5487dc12052452b48050954cb"
+    }
+  },
+  "checked": [
+    "All three full sources read; exact blob bytes and JavaScript syntax checked.",
+    "Exact H6 tag/domain; source run/job/head/attempt/workflow and authority/archive binding.",
+    "Canonical base64/framing, unique object accounting, source-part hashes, exact positive 1MiB ISIZE before inflate.",
+    "Exact permitted output paths, complete disjoint file partitions, per-file/aggregate gzip/raw/stdout caps.",
+    "Partial envelopes and absent manifest remain diagnostic; transport does not promote source validity.",
+    "Streaming whole-file hashes and bounded metadata capture.",
+    "Binary lengths checked before streaming: flags260130 and multiplicities7160245; byte values bounded to0..3/0..4.",
+    "Retained zero/three indices bounded immediately at1/44 and11/4928 respectively."
+  ],
+  "resolved_finding": "The initial stream could expand a malformed binary into millions of retained indices. The final frozen stream enforces exact geometry lengths and small retention caps before append.",
+  "superseded_stream": "6d6520e518f0bb96a3e7f227071c29c54404207c",
+  "source_log_fetched": false,
+  "actual_output_replayed": false,
+  "native_or_public_certificate_replay": false,
+  "scope": "Static transport review only. Complete source acceptance requires the independently reviewed receipt consumer and successful exact original source."
+}

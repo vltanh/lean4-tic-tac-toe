@@ -1,0 +1,40 @@
+{
+  "format": "COMPANION003-ROOT-RECOVERY-REVIEW-V1",
+  "status": "ACCEPT_EXACT_CANDIDATE_TRANSPORT",
+  "source": {
+    "run_id": 49069909863,
+    "job_id": 150940811200,
+    "head_sha": "24a0c0265b58faa7d43b71a909c8327db5ce2daf",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery003.yml",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "original_log": {
+    "git_blob": "e88fca8d00574141eac3e291357953a8d0ed677d",
+    "bytes": 176799,
+    "sha256": "929eb34f6b40f9d28735c4a4f5644b049c38eefb1dfe03bee2bc8a7a1fd80e68"
+  },
+  "checks": {
+    "direct_original_job_log_retrieved": true,
+    "all_27_members_decoded_and_hashed": true,
+    "raw_member_bytes": 780862,
+    "original_gzip_git_identity_checked": true,
+    "metadata_blobs_hash_and_git_checked": true,
+    "decoder_changes_limited_to_source_identity_and_input_pin": true,
+    "pure_union_reexecuted_byte_identically": true
+  },
+  "result": {
+    "direct": 6440,
+    "required": 6441,
+    "unknown": [
+      4022
+    ],
+    "union_rows": 693,
+    "finite_entries": 0
+  },
+  "candidate_only": true,
+  "source_completion_accepted": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

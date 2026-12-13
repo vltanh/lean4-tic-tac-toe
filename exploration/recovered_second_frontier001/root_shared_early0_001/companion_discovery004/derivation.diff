@@ -1,0 +1,434 @@
+--- worker.py@e897c89ac63141baa9ec35e24bd1c1c69cb7a6e3
++++ worker.py@3c525f4dcb0de7827d0b8a24e9115cb8fa1ef6c1
+@@ -1,4 +1,4 @@
+-"""Bounded direct and counter continuation search on 198 force30 residuals."""
++"""Bounded search of 109 leaves below the force30 index4022 exception."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -19,11 +19,10 @@
+ HERE = Path(__file__).resolve().parent
+ ROOT = next(p for p in HERE.parents if (p/"ordinary-5x5x5/FiveCube/Board.lean").is_file())
+ GENERIC = ROOT/"exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive"
+-POOL = HERE/"seeds/xy_pool.json"
+-TARGETS = HERE/"seeds/residual_targets.json"
+-DIRECT_CAPACITY = HERE/"seeds/direct_capacity.json"
+-COUNTER_CAPACITY = HERE/"seeds/counter_capacity.json"
+-PRIOR_ATTEMPTS = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery002/runs/actions-49066612847-1/force30/attempts.jsonl"
++POOL = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/recovery001/pure_union_candidates.json"
++PREVIOUS = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery003/runs/actions-49069909863-1"
++NARROW = GENERIC/"source_proof/complete/force90"
++CAPACITY = HERE/"seeds/reply_hints.json"
+ 
+ 
+ def encoded(value):
+@@ -93,55 +92,33 @@
+     assert pin == {k: PINS["files"][name][k] for k in ("bytes", "sha256")}
+ 
+ 
+-BASE = frozenset((0, 1, 60, 90, 120))
+-BEFORE = frozenset((4, 30, 31, 33, 62, 91))
+-FRAMES = {"force30": d.Frame("force30_free_o7", BASE, BEFORE),
+-          "counter32": d.Frame("force30_counter32_h8", BASE | {34}, BEFORE | {32}),
+-          "counter34": d.Frame("force30_counter34_h8", BASE | {32}, BEFORE | {34})}
+-COUNTERS = {"counter32": (32, 34), "counter34": (34, 32)}
++PARENT_BASE = frozenset((0, 1, 60, 90, 120))
++PARENT_BEFORE = frozenset((4, 30, 31, 33, 62, 91))
++PARENT_FRAME = d.Frame("force30_free_o7", PARENT_BASE, PARENT_BEFORE)
++ROOT_INDEX = 4022
++ROOT_X = frozenset((0, 1, 20, 60, 90, 100, 120))
++assert PARENT_FRAME.decode(ROOT_INDEX) == ROOT_X
++BASE = ROOT_X | {34}
++BEFORE = PARENT_BEFORE | {32, 40}
++FRAMES = {"h9": d.Frame("force30_4022_counter32_block40_h9", BASE, BEFORE)}
+ FIXED = {}
+-assert FRAMES["force30"].degree == 2 and FRAMES["force30"].total == 6441
+-for f in FRAMES.values():
+-    assert not f.base & f.before and not d.won(f.base) and not d.won(f.before)
+-    assert 0 <= f.degree <= 3
+-
+-
+-RESIDUAL = read(TARGETS)
+-assert RESIDUAL["candidate_only"] is True and RESIDUAL["complete_source"] is False
+-assert RESIDUAL["base_x"] == sorted(BASE) and RESIDUAL["before_o6"] == sorted(BEFORE)
+-PARENTS = RESIDUAL["indices"]
+-assert PARENTS == sorted(set(PARENTS)) and len(PARENTS) == 198
+-assert [row["index"] for row in RESIDUAL["targets"]] == PARENTS
+-TARGET_INDEX = {name: {} for name in FRAMES}
+-for row in RESIDUAL["targets"]:
+-    parent = row["index"]
+-    x = FRAMES["force30"].decode(parent)
+-    assert row["x7"] == sorted(x) and not x & {32, 34}
+-    assert not d.won(x) and d.live_max(x, BEFORE) <= 3
+-    TARGET_INDEX["force30"][parent] = parent
+-    for name, (reply, forced) in COUNTERS.items():
+-        f = FRAMES[name]
+-        choice = row["counter_choices"][str(reply)]
+-        assert choice["x8"] == sorted(x | {forced})
+-        assert choice["before_o8"] == sorted(f.before)
+-        assert choice["actual_O7"] == reply and choice["forced_X8"] == forced
+-        assert d.status(x | {forced}, f.before)["kind"] == 0
+-        TARGET_INDEX[name][parent] = f.index(x | {forced})
+-PARENT_INDEX = {name: {index: parent for parent, index in mapping.items()}
+-                for name, mapping in TARGET_INDEX.items()}
+-assert all(len(mapping) == 198 for mapping in PARENT_INDEX.values())
+-assert FRAMES["counter32"].total == FRAMES["counter34"].total == 6216
+-assert TARGET_INDEX["counter32"] == TARGET_INDEX["counter34"]
++f = FRAMES["h9"]
++assert f.nx == 9 and f.degree == 1 and f.total == 109
++assert not BASE & BEFORE and not d.won(BASE) and not d.won(BEFORE)
++assert d.live_max(BASE, BEFORE) == 2
++for index in range(f.total):
++    assert d.status(f.decode(index), BEFORE)["kind"] == 0
++PARENTS = list(range(f.total))
++TARGET_INDEX = {"h9": {i: i for i in PARENTS}}
++PARENT_INDEX = {"h9": dict(TARGET_INDEX["h9"])}
+ 
+-DIRECT_HINTS, COUNTER_HINTS = read(DIRECT_CAPACITY), read(COUNTER_CAPACITY)
+-assert DIRECT_HINTS["base_x"] == sorted(BASE) and DIRECT_HINTS["before_o6"] == sorted(BEFORE)
+-assert DIRECT_HINTS["raw_x7"] == 6441 and DIRECT_HINTS["allowed_reply_count"] == 21
+-RANKING = {"force30": DIRECT_HINTS["ranking"]}
+-for name, (reply, _) in COUNTERS.items():
+-    hint = COUNTER_HINTS["orientations"][str(reply)]
+-    assert hint["base_x"] == sorted(FRAMES[name].base)
+-    assert hint["before_o8"] == sorted(FRAMES[name].before)
+-    RANKING[name] = hint["ranking"]
++HINTS = read(CAPACITY)
++assert HINTS["format"] == "FORCE30-4022-H9-REPLY-HINTS-V1"
++assert HINTS["base_x"] == sorted(BASE) and HINTS["before_o8"] == sorted(BEFORE)
++assert HINTS["available_free_cells_after_O9"] == 107
++assert HINTS["raw_X9_positions"] == 109 and HINTS["allowed_reply_count"] == 109
++assert HINTS["candidate_only"] is True and HINTS["complete_source"] is False
++RANKING = {"h9": HINTS["ranking"]}
+ AXES, AXIS_COST = {}, {}
+ for name, ranking in RANKING.items():
+     assert len({row["reply"] for row in ranking}) == len(ranking)
+@@ -150,7 +127,6 @@
+                for row in ranking)
+     AXES[name] = {row["reply"]: row["axes"] for row in ranking}
+     AXIS_COST[name] = {row["reply"]: row["totals"] for row in ranking}
+-assert len(AXES["force30"]) == 21
+ 
+ 
+ def xy_cell(p):
+@@ -183,25 +159,29 @@
+     return [json.loads(line, object_pairs_hook=r.v.unique_object) for line in raw.splitlines() if line]
+ 
+ 
+-def proposals(name, original, direct):
++def proposals(name, groups):
+     f = FRAMES[name]
+     rows = {}
+-    # Retargeting creates proposals; every retained row needs a fresh witness.
+-    for priority, group in enumerate([direct, original]):
+-        for old in group:
+-            assert isinstance(old, list) and len(old) == 3 and r.flat(old[1:])
+-            final = frozenset(old[0])
+-            assert BEFORE < final and len(final) == 7
+-            q, = final-BEFORE
+-            if q in f.base | f.before:
+-                continue
+-            final = f.before | {q}
+-            axis, masks = old[1], list(old[2])
+-            for p in f.base | final:
+-                oriented = r.v.ORIENTED[axis][p]
+-                masks[oriented % 5] &= ~(1 << (oriented // 5))
+-            row = r.normalize([sorted(final), axis, masks], f)
+-            rows.setdefault(r.encoded(row), (priority, row))
++    # Original/XY donor rows are only proposals; this O40 frame is not XY-invariant.
++    for priority, (label, source_before, originals) in enumerate(groups):
++        source_before = frozenset(source_before)
++        for original in originals:
++            assert isinstance(original, list) and len(original) == 3 and r.flat(original[1:])
++            for moved in (False, True):
++                old = xy_row(original) if moved else original
++                old_before = frozenset(map(xy_cell, source_before)) if moved else source_before
++                final = frozenset(old[0])
++                assert old_before < final and len(final) == len(old_before)+1
++                q, = final-old_before
++                if q in f.base | f.before:
++                    continue
++                final = f.before | {q}
++                axis, masks = old[1], list(old[2])
++                for p in f.base | final:
++                    oriented = r.v.ORIENTED[axis][p]
++                    masks[oriented % 5] &= ~(1 << (oriented // 5))
++                row = r.normalize([sorted(final), axis, masks], f)
++                rows.setdefault(r.encoded(row), (priority, row))
+     ranked = sorted(rows.values(), key=lambda item:
+                     (item[0], sum(h.bit_count() for h in item[1][2]), item[1]))
+     return [row for _, row in ranked]
+@@ -214,7 +194,8 @@
+     allowed = AXES[name]
+     if status["holes"]:
+         return [q for q in status["holes"] if q in allowed] if len(status["holes"]) == 1 else []
+-    leading = [20, 100, 24, 104]
++    leading = [row["reply"] for row in RANKING[name][:4]]
++    assert leading
+     rotation %= len(leading)
+     preferred = leading[rotation:]+leading[:rotation]
+     preferred += [row["reply"] for row in RANKING[name] if row["reply"] not in preferred]
+@@ -268,27 +249,50 @@
+         print(json.dumps({"phase": "prepared", "libraries": len(libraries)}), flush=True)
+         return
+ 
+-    names = ["force30"] if a.task == "force30" else ["counter32", "counter34"]
+-    # Counter passes freshly reconstruct direct rows; saved selectors stay unused.
+-    setup_names = ["force30"] if a.task == "force30" else ["force30", *names]
+-    pool = read(POOL)
+-    assert pool["candidate_only"] is True and pool["complete_source"] is False
+-    assert pool["frame"] == FRAMES["force30"].spec() and len(pool["supports"]) == 540
+-    original = pool["supports"]
+-    direct = []
+-    if a.task == "counter":
+-        latest = read(a.output/"force30/candidates.json")
+-        assert latest["format"] == "COMPANION-PURE-CANDIDATES-V1"
+-        assert latest["candidate_only"] is True and latest["complete_source"] is False
+-        assert latest["frame"] == FRAMES["force30"].spec()
+-        direct = latest["supports"]
+-    all_masks = {h for group in [original, direct] for row in group for h in row[2]}
++    names = setup_names = ["h9"]
++    union = read(POOL)
++    assert union["format"] == "COMPANION-PURE-CANDIDATES-V1"
++    assert union["candidate_only"] is True and union["complete_source"] is False
++    assert union["frame"] == PARENT_FRAME.spec() and len(union["supports"]) == 693
++    assert union["fixed_reply"] is None
++    counter = {}
++    for q in (32, 34):
++        raw = read(PREVIOUS/f"counter{q}/candidates.json")
++        assert raw["format"] == "COMPANION-PURE-CANDIDATES-V1"
++        assert raw["candidate_only"] is True and raw["complete_source"] is False
++        assert raw["frame"]["before_o"] == sorted(PARENT_BEFORE | {q})
++        assert raw["frame"]["base_x"] == sorted(PARENT_BASE | ({34} if q == 32 else {32}))
++        counter[q] = raw["supports"]
++    assert len(counter[32]) == 302 and len(counter[34]) == 202
++    narrow = read(NARROW/"source.json")
++    assert narrow["format"] == "B30-EARLY0-H7-FRAME-SOURCE-V1"
++    assert narrow["frame"]["base_x"] == [0, 1, 30, 60, 120]
++    assert narrow["frame"]["before_o"] == [4, 31, 33, 62, 90, 91]
++    assert len(narrow["supports"]) == 788
++    late = read(NARROW/"late.json")
++    assert late["format"] == "B30-EARLY0-H7-FRAME-FINITE-V1"
++    assert set(late["entries"]) == {"14"}
++    node = late["entries"]["14"]["node"]
++    assert node["x"] == [0, 1, 7, 8, 30, 60, 120]
++    assert node["o"] == [4, 20, 31, 33, 62, 90, 91]
++    assert node["unknown"] == [] and len(node["book"]) == 111
++    late_rows = []
++    for q, certificate in node["book"].values():
++        assert type(q) is int and q in d.BOARD-frozenset(node["o"])
++        assert r.flat(certificate)
++        late_rows.append([sorted(set(node["o"]) | {q}), *certificate])
++    groups = [("counter32", PARENT_BEFORE | {32}, counter[32]),
++              ("union693", PARENT_BEFORE, union["supports"]),
++              ("counter34", PARENT_BEFORE | {34}, counter[34]),
++              ("narrow788", narrow["frame"]["before_o"], narrow["supports"]),
++              ("narrow_finite111", node["o"], late_rows)]
++    all_masks = {h for _, _, rows in groups for row in rows for h in row[2]}
+     frames = {}
+     for name in setup_names:
+         f = FRAMES[name]
+         folder = a.output/name
+         folder.mkdir(exist_ok=True)
+-        imports = proposals(name, original, direct if name in COUNTERS else [])
++        imports = proposals(name, groups)
+         all_masks.update(h for row in imports for h in row[2])
+         identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
+                     "fixed_reply": FIXED.get(name), "inputs": meta(HERE/"pins.json"),
+@@ -304,14 +308,6 @@
+         frame_hash = r.digest(r.encoded(f.spec()))
+         attempts = Counter()
+         tried = {}
+-        if name == "force30":
+-            assert PRIOR_ATTEMPTS.stat().st_size <= 2 << 20
+-            prior_raw = PRIOR_ATTEMPTS.read_bytes()
+-            assert not prior_raw or prior_raw.endswith(b"\n")
+-            prior = [json.loads(line, object_pairs_hook=r.v.unique_object)
+-                     for line in prior_raw.splitlines() if line]
+-            # Prior attempts affect ordering only, never certificate admission.
+-            history = prior+history
+         for event in history:
+             assert event["frame_sha256"] == frame_hash
+             assert event["x"] == sorted(f.decode(event["index"]))
+@@ -358,7 +354,7 @@
+         cover, f = t["cover"], t["f"]
+         values, covered = cover.copy()
+         target = sorted(PARENT_INDEX[name])
+-        assert len(target) == 198 and all(cover.flags[i] != 1 for i in target)
++        assert len(target) == 109 and all(cover.flags[i] != 1 for i in target)
+         unknown = [i for i in target if not values[i]]
+         table = {"format": "COMPANION-PURE-CANDIDATES-V1", "candidate_only": True,
+                  "complete_source": False, "frame": f.spec(), "fixed_reply": FIXED.get(name),
+@@ -372,7 +368,8 @@
+         report = {"candidate_only": True, "complete_source": False, "pass": a.pass_number,
+                   "target_count": len(target), "candidate_covered_targets": len(target)-len(unknown),
+                   "all_targets_have_candidates": not unknown, "unknown": len(unknown),
+-                  "joint_parent_unknown_indices": [i for i in PARENTS if not parent_done(i)],
++                  "parent_root_index": ROOT_INDEX,
++                  "unknown_leaf_indices": [i for i in PARENTS if not parent_done(i)],
+                   "journal_replayed": t["journal_replayed"],
+                   "raw": f.total, "excluded_actual_x_wins": cover.flags.count(1),
+                   "fixed_reply_illegal_indices_excluded": int(name in FIXED),
+@@ -390,49 +387,52 @@
+         print(json.dumps({"phase": "snapshot", "frame": name, **report}, sort_keys=True), flush=True)
+ 
+     def finite_candidates():
+-        if a.task != "counter":
++        t = frames["h9"]
++        if "cover" not in t:
+             return
+-        entries = []
+-        unknown = []
+-        direct_cover = frames["force30"].get("cover")
+-        for parent in PARENTS:
+-            if direct_cover is not None and direct_cover.get(parent):
+-                continue
+-            choice = None
+-            for name, (reply, forced) in COUNTERS.items():
+-                t = frames[name]
+-                if "cover" not in t:
+-                    continue
+-                token = t["cover"].get(TARGET_INDEX[name][parent])
+-                if token:
+-                    choice = (reply, forced, t["supports"][token-1])
+-                    break
+-            if choice is None:
+-                unknown.append(parent)
++        book, missing = {}, []
++        for index in PARENTS:
++            x = t["f"].decode(index)
++            p, = x-BASE
++            token = t["cover"].get(index)
++            if not token:
++                missing.append(p)
+                 continue
+-            reply, forced, row = choice
+-            x = FRAMES["force30"].decode(parent)
+-            o = BEFORE | {reply}
+-            q, = frozenset(row[0])-o
+-            assert q in d.BOARD-x-o-{forced}
+-            book = {}
+-            for p in sorted(d.BOARD-x-o):
+-                xx = x | {p}
+-                assert not d.won(xx)
+-                if p == forced:
+-                    book[str(p)] = [q, row[1:]]
++            row = t["supports"][token-1]
++            q, = frozenset(row[0])-BEFORE
++            assert q in d.BOARD-x-BEFORE and not d.won(x)
++            book[str(p)] = [q, row[1:]]
++        child = {"x": sorted(BASE), "o": sorted(BEFORE),
++                 "book": book, "unknown": sorted(missing)}
++        r.atomic(a.output/"partial_child.json",
++                 {"format": "FORCE30-4022-H8-CHILD-CANDIDATES-V1",
++                  "candidate_only": True, "complete_source": False,
++                  "root_index": ROOT_INDEX, "reply_chain": [32, 40],
++                  "h9_frame": t["f"].spec(), "node": child})
++        entries = []
++        if not missing:
++            assert len(book) == 109
++            o7 = PARENT_BEFORE | {32}
++            top = {}
++            for p in sorted(d.BOARD-ROOT_X-o7):
++                assert not d.won(ROOT_X | {p})
++                if p == 34:
++                    assert 40 in d.BOARD-ROOT_X-o7-{p}
++                    top[str(p)] = [40, child]
+                 else:
+-                    assert forced not in xx | o and d.won(o | {forced})
+-                    book[str(p)] = [forced, "OWIN"]
+-            assert len(book) == 111
+-            entries.append({"index": parent, "reply": reply,
+-                            "node": {"x": sorted(x), "o": sorted(o),
+-                                     "unknown": [], "book": book}})
++                    assert 34 in d.BOARD-ROOT_X-o7-{p} and d.won(o7 | {34})
++                    top[str(p)] = [34, "OWIN"]
++            assert len(top) == 111
++            entries = [{"index": ROOT_INDEX, "reply": 32,
++                        "node": {"x": sorted(ROOT_X), "o": sorted(o7),
++                                 "unknown": [], "book": top}}]
+         r.atomic(a.output/"finite_candidates.json",
+                  {"format": "FORCE30-FREE-O7-FINITE-CANDIDATES-V1",
+                   "candidate_only": True, "complete_source": False,
+-                  "frame": FRAMES["force30"].spec(), "target_indices": PARENTS,
+-                  "entries": entries, "unknown_indices": unknown,
++                  "frame": PARENT_FRAME.spec(), "target_indices": [ROOT_INDEX],
++                  "entries": entries,
++                  "unknown_indices": [ROOT_INDEX] if missing else [],
++                  "unknown_X9_cells": sorted(missing),
+                   "adoption": "Proposals only. Every flat leaf and actual OWIN edge needs the cold source walker."})
+ 
+     def admit(name, row, origin, saved=False):
+@@ -492,13 +492,13 @@
+                 for row in t["old"]:
+                     admit(name, row, {"kind": "journal_replay"}, saved=True)
+                 t["journal_replayed"] = True
+-            # Share the import slice across orientations, retaining search time.
++            # Reserve search time after donor imports.
+             import_until = time.monotonic()+30.0
+             while time.monotonic() < import_until:
+                 advanced = False
+                 for name in names:
+                     t = frames[name]
+-                    if time.monotonic() >= import_until or (a.task == "counter" and all(parent_done(i) for i in PARENTS)):
++                    if time.monotonic() >= import_until or all(parent_done(i) for i in PARENTS):
+                         break
+                     position = t["cursor"]
+                     if position == len(t["imports"]):
+@@ -559,7 +559,7 @@
+                 t, f = frames[name], FRAMES[name]
+                 x = f.decode(index)
+                 n = t["attempts"][index]
+-                choices = replies(name, x, a.pass_number-(3 if name in COUNTERS else 1))
++                choices = replies(name, x, a.pass_number-1)
+                 tried = t["tried"].get(index, set())
+                 fresh = [q for q in choices if q not in tried]
+                 q = fresh[0] if fresh else choices[n % len(choices)] if choices else None
+@@ -569,7 +569,7 @@
+                 if q is None:
+                     event["result"] = "NO_LEGAL_SINGLE_BLOCK"
+                 else:
+-                    growth = 0 if n == 0 and a.pass_number < 4 else min(8, max(2, 2*n))
++                    growth = 0 if n == 0 and a.pass_number < 3 else min(8, max(2, 2*n))
+                     axes = sorted(AXES[name][q],
+                                   key=lambda axis: (AXIS_COST[name][q][axis],
+                                                     (axis-n-a.pass_number) % 3))
+@@ -589,9 +589,6 @@
+                             if accepted:
+                                 event["result"] = "POSITIVE"
+                                 positive_queries += 1
+-                                event["xy_admitted"] = admit(
+-                                    name, xy_row([sorted(f.before | {q}), *cert]),
+-                                    {"kind": "native_search_XY", "index": index, "reply": q})
+                             else:
+                                 assert t["last_admission_unknown"]
+                                 event["public_check_time_cap"] = True
+@@ -626,7 +623,7 @@
+ 
+ if __name__ == "__main__":
+     parser = argparse.ArgumentParser()
+-    parser.add_argument("--task", choices=("prepare", "force30", "counter"), required=True)
+-    parser.add_argument("--pass-number", type=int, choices=(1, 2, 3, 4), default=1)
++    parser.add_argument("--task", choices=("prepare", "h9"), required=True)
++    parser.add_argument("--pass-number", type=int, choices=(1, 2, 3), default=1)
+     parser.add_argument("--output", type=Path, required=True)
+     main(parser.parse_args())
+
+--- driver.py@063c0b9bf8bf65b2d7d54b5cd957182036cd0fdc
++++ driver.py@27ce31b29ad1b2bc43a0d74b7bfec48b1826aa75
+@@ -169,13 +169,12 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery003.yml",
++              "workflow_path": ".github/workflows/companion_discovery004.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+               "complete_source": False, "source": source, "processes": [],
+-              "error": None, "plan": [["prepare", 1], ["force30", 1],
+-                                    ["force30", 2], ["counter", 3], ["counter", 4]]}
++              "error": None, "plan": [["prepare", 1], ["h9", 1], ["h9", 2], ["h9", 3]]}
+     atomic(output/"source.json", source)
+     try:
+         for task, number in report["plan"]:

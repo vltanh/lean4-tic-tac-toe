@@ -1,0 +1,92 @@
+{
+  "format": "COMPANION-DISCOVERY004-DELIVERY-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_opening_complete": false,
+  "basis_head": "24a0c0265b58faa7d43b71a909c8327db5ce2daf",
+  "files": {
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/worker.py": {
+      "git_blob": "3c525f4dcb0de7827d0b8a24e9115cb8fa1ef6c1",
+      "bytes": 28211,
+      "sha256": "cbfee8e7b554f6c0342b97a5b154c07a945c45ecf7c84af4740ca980ab0fe9cf"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/driver.py": {
+      "git_blob": "27ce31b29ad1b2bc43a0d74b7bfec48b1826aa75",
+      "bytes": 7891,
+      "sha256": "538b53d60a1278c4cee9734aec6220883bc29140365d872da70919cd492d0521"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/pins.json": {
+      "git_blob": "06bb3b7681bdacada94b7e55efa95576b565a63f",
+      "bytes": 11789,
+      "sha256": "ec22396d58c42a45485daa818d67ac1eec0e547722f7ee3cdfd45058ab743f0e"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/README.md": {
+      "git_blob": "2e91cdc223c5fbc35d5b28fda72c4e86126d96e2",
+      "bytes": 2440,
+      "sha256": "b36b436ae5cc8e369254cb525e2cdc86162a6f14f147cc30a919780f9de74f08"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/derivation.diff": {
+      "git_blob": "8ba0e3289bddf99ce135ae2fd7dcefc2f36c0cbe",
+      "bytes": 22464,
+      "sha256": "cc3acb33ef612a9392b3b65c8c4b67c9b61df30143a3c768fb50eaedad7059f3"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/audit_inputs.js": {
+      "git_blob": "7637427d35eddf12078c23b186b058742e056792",
+      "bytes": 3119,
+      "sha256": "ff86c32f91e4985b6b47aca9d5865c88166adcfc05ff7f21adbd6b344f8fb1e2"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/prelaunch_review.json": {
+      "git_blob": "83b97f282cdb981d779a725ff9b3c7fe9206485e",
+      "bytes": 3242,
+      "sha256": "e2c12a88772528527825020e4910dd0cd776b8d15bdf3ebd3e20fbdda2949ebe"
+    },
+    "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery004/seeds/reply_hints.json": {
+      "git_blob": "8b7af1a5338d1a10a125a88e630e116d73c26aa6",
+      "bytes": 7935,
+      "sha256": "fe1c63b11eee4a0d1efaa5c1a4fa89aa96f3327d005869c5b85c89328ca9a9e5"
+    },
+    ".github/workflows/companion_discovery004.yml": {
+      "git_blob": "d7aa4a7ab84ae4127af5332754a651e4e0f7ff24",
+      "bytes": 2153,
+      "sha256": "9f94d21d27c398276a6ce8516bd13e6ee984ffff03fc8850037d2870c212b6cd"
+    }
+  },
+  "exact_readback_files": 9,
+  "source_dependencies": {
+    "recovery003": "3d105aa61d6724a516d48fb5aa1245a66d933b49",
+    "h9_capacity": "b4941d27c176d02171cb80711a46223f92fb2301",
+    "existing_narrow_source": "e219d722ec81cc65b56befbe50546a692f1cd3a2",
+    "existing_narrow_late": "2df849407b01f80540c60804879346fc97140a91",
+    "unchanged_runtime_imports_and_compiled_inputs": 23
+  },
+  "reviews": {
+    "finite_compatibility": "351453876f61f4672f742311f93023ead310c915",
+    "full_semantics": "0841cc41eb1f69751ba3dcd6b6921d189776676d"
+  },
+  "plan": "Prepare, then three bounded109-leaf H9 passes. No broader family or direct-parent retry. Complete depth2 finite candidate emitted only after every child leaf has a token.",
+  "limits": {
+    "passes": 3,
+    "queries_per_pass": 128,
+    "worker_alarm_seconds": 170,
+    "worker_wall_seconds": 210,
+    "public_check_seconds": 3
+  },
+  "audit": {
+    "candidate_only": true,
+    "complete_source": false,
+    "target_leaves": 109,
+    "donor_original_rows": 2096,
+    "retargeted_unique_imports": 90,
+    "import_pool_sha256": "3127e700f5fb426c3348b6039efe446ea00bc6d139ef42eb1b34fa602846438a",
+    "initial_mask_pool_size": 1014,
+    "reply_candidates": 109,
+    "first_priorities": [
+      24,
+      21,
+      23,
+      72
+    ],
+    "native_or_public_certificate_replay": false
+  },
+  "scope": "Candidates only; all actual flat leaves and OWIN timing remain cold source-gate obligations."
+}

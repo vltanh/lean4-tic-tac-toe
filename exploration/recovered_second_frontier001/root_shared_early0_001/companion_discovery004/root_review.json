@@ -1,0 +1,44 @@
+{
+  "format": "COMPANION004-ROOT-LAUNCH-REVIEW-V1",
+  "status": "ACCEPT_BOUNDED_CANDIDATE_SEARCH",
+  "basis_head": "24a0c0265b58faa7d43b71a909c8327db5ce2daf",
+  "bindings": {
+    "exact_diff_reconstruction": [
+      "worker.py",
+      "driver.py"
+    ],
+    "exact_workflow_title_and_namespace_substitution": true,
+    "existing_input_path_identities": 25,
+    "new_input_path_identities": 6,
+    "all_delivery_files_hash_and_git_checked": 9
+  },
+  "independently_reexecuted_input_audit": {
+    "candidate_only": true,
+    "complete_source": false,
+    "target_leaves": 109,
+    "donor_original_rows": 2096,
+    "retargeted_unique_imports": 90,
+    "import_pool_sha256": "3127e700f5fb426c3348b6039efe446ea00bc6d139ef42eb1b34fa602846438a",
+    "initial_mask_pool_size": 1014,
+    "reply_candidates": 109,
+    "first_priorities": [
+      24,
+      21,
+      23,
+      72
+    ],
+    "native_or_public_certificate_replay": false
+  },
+  "semantic_review": "0841cc41eb1f69751ba3dcd6b6921d189776676d",
+  "finite_compatibility_review": "351453876f61f4672f742311f93023ead310c915",
+  "reviewed_changes": [
+    "Exact fixed root4022, O7=32, forced X8=34, O8=40 and109 legal H9 leaves.",
+    "Donor original/XY images retargeted before fresh public admission; no automatic current-frame XY adoption.",
+    "Complete111-key top and109-key child required before emitting a candidate; partial children remain diagnostic.",
+    "Three170-second/128-query passes; process-group, memory, admission and export bounds unchanged."
+  ],
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}
