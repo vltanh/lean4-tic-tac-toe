@@ -1,0 +1,214 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-PROPOSAL-V1",
+  "bound": true,
+  "launch_performed": false,
+  "candidate_only": true,
+  "complete_source": false,
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "basis": "98030fe93a6437ea7f0ab69c3dd9221345ecd844",
+  "prefix": "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001",
+  "files": {
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/geometry.py": {
+      "git_blob": "48b26a06b9e8ffda557b41634c60068e5507076b",
+      "bytes": 9288,
+      "sha256": "37507fcf33d30e0f64552f184fcf81793c7c35bd4bb931462c100c1c7d9f9bea"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/boundary.py": {
+      "git_blob": "b7339e58d5c5499ad09357161f3a69b08f75c7e1",
+      "bytes": 14808,
+      "sha256": "95c4b4ca367ad5530e4eb04286ba031c5baaf39742ff62a00a58352cad27cc08"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/prepare.py": {
+      "git_blob": "83b0586fbaa80df113c79d14f4af2f69fbbc3df6",
+      "bytes": 4127,
+      "sha256": "961c5475de1023dc81daf5a3b011a3d3bbc745d64948ad37a1b226665807d3ec"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/search.py": {
+      "git_blob": "84b2125555ce8efa892958bb4aaea2f8c6966f76",
+      "bytes": 15690,
+      "sha256": "9068a4e2058d67b57316094b3eb925ea8442aaeb378bedf579c0c2635febe2b9"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/cold.py": {
+      "git_blob": "4307a7e1054fa99f1a3ab5131d320a2ef04a1d05",
+      "bytes": 10478,
+      "sha256": "96878741a1da648b97b6cb04484bd9e6fcfa82d9b23897e00a0587da9f64b8e1"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/driver.py": {
+      "git_blob": "0d2ff43f8ac3352a4c2d46afe28c7896dc6d283b",
+      "bytes": 20611,
+      "sha256": "d7f6ffbc25c5d3de6eef6a475795acdb3b17b30c4b754569a4e988584c49e14a"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/README.md": {
+      "git_blob": "2771b4dfa3acde7976b1999e8a0bfa1c5535af12",
+      "bytes": 5767,
+      "sha256": "fd05dfc02d9324587ebdbee4aed69088663975ed2eec431389fddafe65b5a6ee"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/code_delta001.json": {
+      "git_blob": "b16203c6750067646a67949c2d7ca906c7aa450a",
+      "bytes": 38223,
+      "sha256": "b7a0340d3868bb93ae013d4acfd14ec27b42be92f411c451a1362f7f96806aaa"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/driver_delta001.json": {
+      "git_blob": "a3b0856ab34ee35e73e9f61e988b234bc17a01e0",
+      "bytes": 5578,
+      "sha256": "343200602b9e553a48ac3084e4242aec7790cf9bdae5a71c7d7ced3bdc65a651"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/selection.js": {
+      "git_blob": "d9a53cc412488a5c7e6f0dd2b5877100bfe8b1f8",
+      "bytes": 6544,
+      "sha256": "18a1d48f3745d76f7e39f19e006a77eb8cef603cd3b6468480423c40e39bc503"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/selection_reference.json": {
+      "git_blob": "f322fae6bd581a4bd5c45d6763e512a0e5a20d49",
+      "bytes": 69784,
+      "sha256": "2aca8c744bd6e9dac1085c09a1ac0827f564b82bcd5d909f4db61e1ebaef1226"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/authority.json": {
+      "git_blob": "4acdd86e853dc3bf40d9fe11f729f6d00f97904b",
+      "bytes": 103580,
+      "sha256": "9e2a573890fc70989592c926118560931ebab05a6fbea950ea73d8f6b2095784"
+    },
+    "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001/workflow_delta001.json": {
+      "git_blob": "832234559dca04828240495db3911d751e4660af",
+      "bytes": 4707,
+      "sha256": "d733aa9705ca80ea6c21a4b04571a490f744966476e3f510e8bb792615fd00ef"
+    },
+    ".github/workflows/main60_quiet_h7_fanout001.yml": {
+      "git_blob": "8d636d75202023300164e98f17e7361f89eb8603",
+      "bytes": 7688,
+      "sha256": "9637833a6f7e4bdf00e4cc0a3fc5196353385e23868116210a66bc98c377f1c2"
+    }
+  },
+  "authority": {
+    "git_blob": "4acdd86e853dc3bf40d9fe11f729f6d00f97904b",
+    "bytes": 103580,
+    "sha256": "9e2a573890fc70989592c926118560931ebab05a6fbea950ea73d8f6b2095784"
+  },
+  "mathematical_scope": {
+    "actual_remaining_quiet": 3918,
+    "batches": 62,
+    "batch_sizes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      14
+    ],
+    "previous_pilot_roots_excluded": 16,
+    "xy_admission": false,
+    "new_actual_defenses_require_public_and_cold_checks": true,
+    "source_or_opening_completion_claim": false
+  },
+  "operational_limits": {
+    "maximum_parallel_jobs": 12,
+    "queries_per_root_per_profile": 8,
+    "queries_per_profile": 512,
+    "queries_total_per_batch": 1536,
+    "resume_seconds_per_profile": 170,
+    "search_seconds_per_profile": 170,
+    "live_rss_kib": 245760,
+    "driver_seconds": 2700,
+    "prepare_child_seconds": 660,
+    "search_child_seconds": 360,
+    "cold_child_seconds": 660,
+    "workflow_run_seconds": 3060,
+    "job_minutes": 90
+  },
+  "closures": {
+    "prior_pilot_cold": 30,
+    "existing_static_files": 77,
+    "new_static_files": 11,
+    "static_with_authority": 89,
+    "prepared": 90,
+    "search": 93,
+    "cold": 40
+  },
+  "shared_hints": {
+    "source_path": "exploration/recovered_second_frontier001/components/main60_quiet_h7_pilot001/runs/actions-49045232115-1/mask_hints.json",
+    "git_blob": "6cec05da1a9a289e9b53ee3f8c49819d7cc13d9a",
+    "bytes": 132170,
+    "sha256": "503511270a43fd6c9040ee10dfaaaa11db8cc49b54bb90e272258e10bf7ede85",
+    "validity_adopted": false,
+    "archive_extraction_repeated": false
+  },
+  "deltas": {
+    "core": {
+      "git_blob": "b16203c6750067646a67949c2d7ca906c7aa450a",
+      "bytes": 38223,
+      "sha256": "b7a0340d3868bb93ae013d4acfd14ec27b42be92f411c451a1362f7f96806aaa"
+    },
+    "driver": {
+      "git_blob": "a3b0856ab34ee35e73e9f61e988b234bc17a01e0",
+      "bytes": 5578,
+      "sha256": "343200602b9e553a48ac3084e4242aec7790cf9bdae5a71c7d7ced3bdc65a651"
+    },
+    "workflow": {
+      "git_blob": "832234559dca04828240495db3911d751e4660af",
+      "bytes": 4707,
+      "sha256": "d733aa9705ca80ea6c21a4b04571a490f744966476e3f510e8bb792615fd00ef"
+    }
+  },
+  "root_controls_refs_and_launch": true,
+  "reviews_pending": [
+    "scheduler/admission core",
+    "prior cold/current authority",
+    "outer launcher"
+  ]
+}

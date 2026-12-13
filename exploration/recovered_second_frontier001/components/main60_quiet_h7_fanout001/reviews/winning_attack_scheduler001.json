@@ -1,0 +1,195 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-SCHEDULER-ADMISSION-READONLY-REVIEW-V1",
+  "status": "PASS",
+  "reviewer": "winning_attack",
+  "date_utc": "2026-12-13",
+  "scope": "Frozen six-file candidate-core delta, exact actual-root partition, shared proposal hints, persistent scheduling and actual public admission. Final authority, outer workflow and transitive completed-pilot closure are separately reviewed.",
+  "target_prefix": "exploration/recovered_second_frontier001/components/main60_quiet_h7_fanout001",
+  "donor_prefix": "exploration/recovered_second_frontier001/components/main60_quiet_h7_pilot001",
+  "reviewed_core_map": {
+    "git_blob": "d370f94ccdd01fa3bc9cfd12418b8491ff3559dc",
+    "bytes": 1744,
+    "sha256": "11f5327032f4d9682c72ffc022b04f1984584ef244e8781d999813584daeebfb"
+  },
+  "reviewed_delta": {
+    "git_blob": "b16203c6750067646a67949c2d7ca906c7aa450a",
+    "bytes": 38223,
+    "sha256": "b7a0340d3868bb93ae013d4acfd14ec27b42be92f411c451a1362f7f96806aaa"
+  },
+  "reviewed_files": {
+    "geometry.py": {
+      "git_blob": "48b26a06b9e8ffda557b41634c60068e5507076b",
+      "bytes": 9288,
+      "sha256": "37507fcf33d30e0f64552f184fcf81793c7c35bd4bb931462c100c1c7d9f9bea"
+    },
+    "boundary.py": {
+      "git_blob": "b7339e58d5c5499ad09357161f3a69b08f75c7e1",
+      "bytes": 14808,
+      "sha256": "95c4b4ca367ad5530e4eb04286ba031c5baaf39742ff62a00a58352cad27cc08"
+    },
+    "prepare.py": {
+      "git_blob": "83b0586fbaa80df113c79d14f4af2f69fbbc3df6",
+      "bytes": 4127,
+      "sha256": "961c5475de1023dc81daf5a3b011a3d3bbc745d64948ad37a1b226665807d3ec"
+    },
+    "search.py": {
+      "git_blob": "84b2125555ce8efa892958bb4aaea2f8c6966f76",
+      "bytes": 15690,
+      "sha256": "9068a4e2058d67b57316094b3eb925ea8442aaeb378bedf579c0c2635febe2b9"
+    },
+    "cold.py": {
+      "git_blob": "4307a7e1054fa99f1a3ab5131d320a2ef04a1d05",
+      "bytes": 10478,
+      "sha256": "96878741a1da648b97b6cb04484bd9e6fcfa82d9b23897e00a0587da9f64b8e1"
+    },
+    "selection.js": {
+      "git_blob": "d9a53cc412488a5c7e6f0dd2b5877100bfe8b1f8",
+      "bytes": 6544,
+      "sha256": "18a1d48f3745d76f7e39f19e006a77eb8cef603cd3b6468480423c40e39bc503"
+    },
+    "selection_reference.json": {
+      "git_blob": "f322fae6bd581a4bd5c45d6763e512a0e5a20d49",
+      "bytes": 69784,
+      "sha256": "2aca8c744bd6e9dac1085c09a1ac0827f564b82bcd5d909f4db61e1ebaef1226"
+    },
+    "code_delta001.json": {
+      "git_blob": "b16203c6750067646a67949c2d7ca906c7aa450a",
+      "bytes": 38223,
+      "sha256": "b7a0340d3868bb93ae013d4acfd14ec27b42be92f411c451a1362f7f96806aaa"
+    }
+  },
+  "donor_files": {
+    "geometry.py": {
+      "git_blob": "8193498774a03f8d7b9e498807ba12f498ebe4a7",
+      "bytes": 7222,
+      "sha256": "7ece58a8333f49f0f2e5683bde21867f7023c13950793a89ee5afcc3b84c3050"
+    },
+    "boundary.py": {
+      "git_blob": "4979efe10e71d6a7ea0f70d94d25751f88ff890c",
+      "bytes": 16782,
+      "sha256": "ec3e7b0eab6dec9890ccf59775ea1457cdeb5de42bf1a816dc3bd9a213456291"
+    },
+    "prepare.py": {
+      "git_blob": "914d4fb0cb6dfe06f8ed3b4386dfbeca9b76a446",
+      "bytes": 3919,
+      "sha256": "4257ef17b85dc056917e3285546bfc817ccbacdc46935391da6f9cd64113b717"
+    },
+    "search.py": {
+      "git_blob": "52c3b9ee4d398e1c1a0f3280401e5543697c734b",
+      "bytes": 15432,
+      "sha256": "de4b8d0fd14d0604a3560f4010f07bff3caf5061a2ddb70db146af151b792a87"
+    },
+    "cold.py": {
+      "git_blob": "1fb9ffeadba87fc812c9f4e1f523925012917b27",
+      "bytes": 9677,
+      "sha256": "dd089834b55ffa90dedb0d292362ea9e3c9f02d0adaec406943e59567c258481"
+    },
+    "selection.js": {
+      "git_blob": "dcfa4d7ccb481c663427fedf30d99645aa9d12f4",
+      "bytes": 5350,
+      "sha256": "37eedfe76358d48821a6181d34624f9ca35591a7fbfa608566e034bb07fa7b84"
+    }
+  },
+  "donor_review": {
+    "git_blob": "d4159db57c347508f77e0bc0c4976ab13c15aaa6",
+    "bytes": 8849,
+    "sha256": "12628c1cdc19a11b80b13b5f5cc7df4367499033bcd90a19052ae626ea99a730"
+  },
+  "source_input_evidence": {
+    "remaining": {
+      "git_blob": "39c457046999b18add5e524f714fb02f894bba62",
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+    },
+    "pilot_receipt": {
+      "git_blob": "a3355551861373bc86cba623d38521f0b10aefe0",
+      "bytes": 8704,
+      "sha256": "a7598f5768389a9e6b500fb587fae8fd82809eaa39f20a4671f79f792dbc3d38"
+    },
+    "shared_hints": {
+      "git_blob": "6cec05da1a9a289e9b53ee3f8c49819d7cc13d9a",
+      "bytes": 132170,
+      "sha256": "503511270a43fd6c9040ee10dfaaaa11db8cc49b54bb90e272258e10bf7ede85"
+    },
+    "source_receipt_validation_boundary": "These exact source bytes were authenticated and used only for independent selection/hint comparison. This review does not rerun the prior native/source gate or substitute for the final authority's complete proof-input binding."
+  },
+  "mechanical_reproduction": {
+    "exact": true,
+    "hunks": 49,
+    "replacement_occurrences": 70,
+    "all_six_target_bytes_match": true,
+    "evidence": {
+      "git_blob": "ccfe056b5c4e0d7a36e935d714d2d3c6e8a52cec",
+      "bytes": 3142,
+      "sha256": "586c8464a7557bbac355f42fb44905664cae8e589d55fb0194f44fccf423212f"
+    },
+    "separately_compared_safety_blocks": {
+      "actual_check": true,
+      "admission": true,
+      "finder_call": true
+    },
+    "native_engine": "No native source is changed by this delta; runtime continues to load the frozen root_shared_early0_001/main60 engine and public common module. Their final authority pins remain the outer review's responsibility."
+  },
+  "independent_geometry": {
+    "generator": {
+      "git_blob": "87337ac7af18f9bd0fb36ce379fde1d77dc39049",
+      "bytes": 6079,
+      "sha256": "f2d4df311b7f2e0e6272fd1ee9d6982b82e11d00677ec269e825c642821963ba"
+    },
+    "result": {
+      "git_blob": "a2153f44239ae3de0572ad98576e3f592c1c5127",
+      "bytes": 11351,
+      "sha256": "7ecf6008f7411fa058e2b4f9e63d151efa869ede7394046eca6eb7a02fb9748a"
+    },
+    "execution": "Pure V8 only, using independent endpoint-generated lines and an independently written colex classifier; no Python/native/certificate replay.",
+    "lines": 109,
+    "actual_remaining_flags": {
+      "quiet": 3934,
+      "x_win": 0,
+      "single_four": 3121,
+      "quiet_fork": 4
+    },
+    "diagnostic_quiet_xy_representatives": 2004,
+    "prior_flat_pilot_roots": 16,
+    "remaining_actual_quiet_roots": 3918,
+    "batches": 62,
+    "batch_sizes": "61 x 64, then 14",
+    "exact_sorted_disjoint_union": true,
+    "all_62_target_reply_hashes_match": true,
+    "selected_root_checks": "Every selected actual X7 has the exact BASE/BEFORE geometry, no X win, no current four and no quiet fork. All reply lists contain eight distinct legal cells.",
+    "first_reply_counts": {
+      "24": 1915,
+      "100": 64,
+      "104": 1935,
+      "124": 4
+    },
+    "no_xy_certificate_admission": true
+  },
+  "findings": [
+    "geometry.selection removes exactly the completed pilot's 16 indices from the independently classified 3,934 quiet zeros. bind_batch requires all 3,918 actual indices in a globally sorted unique partition, and target_selection compares each active batch against fresh geometry.",
+    "Each output directory, target file, prepared hint-source record, lease, candidate, phase report and cold receipt carries the active batch. Search and cold independently reconstruct the selected target set; no unrelated batch can be admitted through a reused lease.",
+    "The shared 13,042-mask table and 45,689-row frequency record are immutable proposal inputs. No historical selector, validity assertion or symmetry transform is adopted. Preparation freshly checks an explicit old actual certificate as a smoke test and rejects an occupied-support negative.",
+    "Reply ordering alternates legal 24/104 preferences within each batch, then uses decreasing accepted-cross frequency and increasing cell order. The independent generator reproduced every serialized target list, including occupied-preference fallbacks.",
+    "The slot-first/sorted-root scheduler preserves the pilot's ordering. A durable START charges the (root,profile,reply) triple before Finder. Resume validates both hash chains, charges pending STARTs, rejects duplicate triples and enforces eight starts per root/profile plus 512 per profile.",
+    "There are only three bound profiles, so the persistent total is at most 1,536 starts for a full batch; the 14-root final batch can start at most 336 distinct triples. All 62 batches together have at most 94,032 distinct root/profile/reply triples.",
+    "The actual-check, protected admission and native fixed-query call blocks are byte-identical to the reviewed pilot after label normalization. Every positive must pass the public checker on the exact actual X7/O7 board before the positive journal is fsynced and the entry installed. A native miss remains UNKNOWN.",
+    "Resume freshly checks all committed positives and validates their originating START and any DONE status. Torn raw journal tails are preserved separately before truncating to the exact complete prefix. Candidate/report snapshots are derived from admitted entries.",
+    "The memory ceiling, native resource parameters, 170-second profile timers, protected signal boundary and separate cold requirement are unchanged. The larger query ceilings follow only from the larger disjoint target batches.",
+    "The cold delta retains fresh actual flat checks, full-board DRAW continuations, runtime restoration and explicit complete-subset scope. It adds batch identity and the exact completed-pilot premise. This review does not claim the future cold run succeeded."
+  ],
+  "exclusions": [
+    "No repository refs or source files were modified.",
+    "No Python, native Finder, certificate checker, source archive or Actions job was executed.",
+    "No opening, whole-main60, direct-coverage or completed-fanout claim is made.",
+    "Final authority/workflow, immutable-tree authentication and the full prior30/cold closure remain complementary reviews."
+  ],
+  "reproducibility": {
+    "call": "eval(independent_geometry_js)(remaining_json,pilot_receipt_json,shared_hints_json,selection_reference_json,sha256Bytes,utf8Bytes)",
+    "hash_helpers": {
+      "codec_git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "git_helper_git_blob": "db50f9737cdec1c8c6c9bc5acba9cddb031efd98"
+    },
+    "expected_status": "PASS",
+    "expected_target_batch_hashes": 62
+  }
+}

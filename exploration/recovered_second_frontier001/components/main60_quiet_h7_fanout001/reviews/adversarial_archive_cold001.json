@@ -1,0 +1,147 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-ADVERSARIAL-COLD-AUTHORITY-REVIEW-V1",
+  "result": "PASS",
+  "basis": "98030fe93a6437ea7f0ab69c3dd9221345ecd844",
+  "scope": "Exact prior16 exclusion, current target partition, shared hint boundary and independent flat cold replay. Scheduler/native admission and outer launcher remain separately reviewed.",
+  "bound": {
+    "authority": {
+      "git_blob": "4acdd86e853dc3bf40d9fe11f729f6d00f97904b",
+      "bytes": 103580,
+      "sha256": "9e2a573890fc70989592c926118560931ebab05a6fbea950ea73d8f6b2095784"
+    },
+    "files": {
+      "geometry.py": {
+        "git_blob": "48b26a06b9e8ffda557b41634c60068e5507076b",
+        "bytes": 9288,
+        "sha256": "37507fcf33d30e0f64552f184fcf81793c7c35bd4bb931462c100c1c7d9f9bea"
+      },
+      "boundary.py": {
+        "git_blob": "b7339e58d5c5499ad09357161f3a69b08f75c7e1",
+        "bytes": 14808,
+        "sha256": "95c4b4ca367ad5530e4eb04286ba031c5baaf39742ff62a00a58352cad27cc08"
+      },
+      "prepare.py": {
+        "git_blob": "83b0586fbaa80df113c79d14f4af2f69fbbc3df6",
+        "bytes": 4127,
+        "sha256": "961c5475de1023dc81daf5a3b011a3d3bbc745d64948ad37a1b226665807d3ec"
+      },
+      "cold.py": {
+        "git_blob": "4307a7e1054fa99f1a3ab5131d320a2ef04a1d05",
+        "bytes": 10478,
+        "sha256": "96878741a1da648b97b6cb04484bd9e6fcfa82d9b23897e00a0587da9f64b8e1"
+      },
+      "code_delta001.json": {
+        "git_blob": "b16203c6750067646a67949c2d7ca906c7aa450a",
+        "bytes": 38223,
+        "sha256": "b7a0340d3868bb93ae013d4acfd14ec27b42be92f411c451a1362f7f96806aaa"
+      }
+    },
+    "prior_pilot_receipt": {
+      "git_blob": "a3355551861373bc86cba623d38521f0b10aefe0",
+      "bytes": 8704,
+      "sha256": "a7598f5768389a9e6b500fb587fae8fd82809eaa39f20a4671f79f792dbc3d38"
+    },
+    "prior_pilot_candidate": {
+      "git_blob": "86f54e493c782db5236a71b25c2b2b28673f306d",
+      "bytes": 1636,
+      "sha256": "9694d0ccaf583944d95217ba5d2a553973880222fea066cb0f38e413edf62d9d"
+    },
+    "prior_mask_hints": {
+      "git_blob": "6cec05da1a9a289e9b53ee3f8c49819d7cc13d9a",
+      "bytes": 132170,
+      "sha256": "503511270a43fd6c9040ee10dfaaaa11db8cc49b54bb90e272258e10bf7ede85"
+    },
+    "prior_preflight": {
+      "git_blob": "3eb64ddb2864616467603d09f026056c66fdb26e",
+      "bytes": 18243,
+      "sha256": "47a9f160bb4ebb31a4c43ebad3720e353d38c6c589ae7edba6501b798903bd6d"
+    }
+  },
+  "checks": {
+    "mechanical": {
+      "git_blob": "560277d5eadaf8ebd5ecd03b1700e535a0905a27",
+      "bytes": 2563,
+      "sha256": "b7e8e6fa6ae2b6329b6e0577a29480bf7ae1630998b024a1e93bdc786824526a"
+    },
+    "geometry": {
+      "git_blob": "1119f64696e242318713581035b4bb31a19e49d6",
+      "bytes": 3621,
+      "sha256": "455462b8a64b6be8f9a22aebebcf29a6ed7d55eaa1172c8b5684eab0b62aff44"
+    },
+    "geometry_result": {
+      "git_blob": "019599dd78955615ecf590ff9357e754f895a944",
+      "bytes": 659,
+      "sha256": "afcda28a62af9c4a2b8dec4cec30bc8a6666cc37f58745067fb5f808bed1f546"
+    },
+    "exact_donor_replacements": {
+      "geometry": 4,
+      "boundary": 10,
+      "prepare": 9,
+      "cold": 10
+    },
+    "prior_authority67_input_pins_unchanged": true,
+    "prior_cold30_inputs_exact_and_in_current_authority": true,
+    "prior17_public_proof_pins_unchanged": true,
+    "current_closures": {
+      "static": 89,
+      "prepared": 90,
+      "search": 93,
+      "cold": 40
+    },
+    "prior16_exact_cold_subset_excluded": true,
+    "all7059_old_zero_boards_reclassified_independently": true,
+    "remaining_actual_quiet": 3918,
+    "batches": 62,
+    "batch_sizes": "61x64+14",
+    "no_symmetry_admission": true
+  },
+  "findings": [
+    "The exact root-accepted pilot receipt contains16 flat actual H7 terminals, no finite callbacks, no UNKNOWN roots, the original frame and its full thirty-file current input map. Those exact16 roots are removed solely from the3934 actual quiet positions in the unchanged accepted117 remaining list.",
+    "Independent endpoint/colex V8 reconstruction regenerated109 lines and all7059 classifications, then reproduced the3918-root sorted partition. No source-policy validity, coverage expansion or symmetry image is inferred.",
+    "All67 files in the prior pilot authority occur unchanged in the new authority. The prior receipt's thirty pins, including all17 public proof files, match the current map. The new cold closure is exactly40 after adding its own current code/authority and six output members.",
+    "The fetched13042-mask table and its preflight link match exactly. Both explicitly retain proposal-only status; its45689 historical originals supply masks and reply frequencies only. Preparation fresh-checks one explicit actual pilot certificate and a negative occupied-support mutation.",
+    "The cold gate imports no search/boundary module, derives the exact active batch from current target and prior-subset metadata, rejects nonflat policies, and calls the public checker on each admitted actual H7 board. Every completed root also receives a full pure DRAW continuation; normal and nested-exception runtime restoration and loaded-module pins remain unchanged.",
+    "Partial candidates retain exact UNKNOWN indices. Any positive receipt covers only the fresh completed subset of its single batch; no whole-main60 or new-opening claim is made."
+  ],
+  "limitations": {
+    "Python_native_or_certificate_execution": false,
+    "large_archive_or_original_journal_replay": false,
+    "unchanged_old67_pins_compared_structurally_not_redownloaded": true,
+    "new_workflow_and_scheduler_outside_scope": true
+  },
+  "independent_result": {
+    "format": "MAIN60-QUIET-H7-FANOUT-INDEPENDENT-REVIEW-V1",
+    "lines": 109,
+    "colex_positions": 7059,
+    "remaining_by_flag": {
+      "0": 3934,
+      "1": 11,
+      "2": 3121,
+      "3": 4
+    },
+    "prior_roots": [
+      99,
+      59450,
+      185232,
+      522863,
+      661505,
+      815534,
+      1131997,
+      1640663,
+      2349886,
+      2647001,
+      2900820,
+      5892533,
+      6942821,
+      6993475,
+      7057695,
+      7158645
+    ],
+    "remaining_actual_quiet": 3918,
+    "batches": 62,
+    "batch_sizes": "61x64+14",
+    "partition_sha256": "3c1dedef6af8511f7945a329c981a533566b171574b9673f7fc9b14155dd5fe9",
+    "all_targets_actual_quiet": true,
+    "certificate_or_coverage_replay": false
+  }
+}

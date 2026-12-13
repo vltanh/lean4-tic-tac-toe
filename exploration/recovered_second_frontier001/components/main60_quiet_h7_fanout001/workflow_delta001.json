@@ -1,0 +1,98 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-WORKFLOW-DELTA-V1",
+  "donor": {
+    "git_blob": "577b20eba7c2ff733a8de7983d9db17e1d3ed21d",
+    "bytes": 6568,
+    "sha256": "c4f7543bff525a063ab7023a0ed90e77b73fcd26fec13cebd9dae7ea16835f94"
+  },
+  "target": {
+    "git_blob": "8d636d75202023300164e98f17e7361f89eb8603",
+    "bytes": 7688,
+    "sha256": "9637833a6f7e4bdf00e4cc0a3fc5196353385e23868116210a66bc98c377f1c2"
+  },
+  "replacements": [
+    {
+      "before": "Main60 quiet H7 pilot",
+      "after": "Main60 quiet H7 actual-root fanout",
+      "count": 1
+    },
+    {
+      "before": "main60_quiet_h7_pilot001",
+      "after": "main60_quiet_h7_fanout001",
+      "count": 9
+    },
+    {
+      "before": "main60-quiet-h7-pilot",
+      "after": "main60-quiet-h7-fanout",
+      "count": 2
+    },
+    {
+      "before": "MAIN60-QUIET-H7-PILOT",
+      "after": "MAIN60-QUIET-H7-FANOUT",
+      "count": 1
+    },
+    {
+      "before": "  pilot:\n    runs-on: ubuntu-latest",
+      "after": "  batch:\n    name: quiet-batch-${{ matrix.batch }}\n    strategy:\n      fail-fast: false\n      max-parallel: 12\n      matrix:\n        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61]\n    runs-on: ubuntu-latest",
+      "count": 1
+    },
+    {
+      "before": "      PYTHONDONTWRITEBYTECODE: '1'",
+      "after": "      PYTHONDONTWRITEBYTECODE: '1'\n      BATCH: '${{ matrix.batch }}'",
+      "count": 1
+    },
+    {
+      "before": "fb9208ed58f9228df7a31c358217b75d165eca73d0bb7a4935aef5def8d1f52b",
+      "after": "9e2a573890fc70989592c926118560931ebab05a6fbea950ea73d8f6b2095784",
+      "count": 1
+    },
+    {
+      "before": "Authenticate 68 static inputs and immutable basis",
+      "after": "Authenticate 89 static inputs and immutable basis",
+      "count": 1
+    },
+    {
+      "before": "spec[\"basis\"]==\"c955ccdde5a59a60755b8f9a928d803f83e366fa\"",
+      "after": "spec[\"basis\"]==\"98030fe93a6437ea7f0ab69c3dd9221345ecd844\"",
+      "count": 1
+    },
+    {
+      "before": "assert len(spec[\"files\"])==67 and len(spec[\"existing_files\"])==57 and len(spec[\"new_files\"])==10",
+      "after": "assert len(spec[\"files\"])==88 and len(spec[\"existing_files\"])==77 and len(spec[\"new_files\"])==11",
+      "count": 1
+    },
+    {
+      "before": "assert len(set(spec[\"existing_files\"]+spec[\"new_files\"]))==67",
+      "after": "assert len(set(spec[\"existing_files\"]+spec[\"new_files\"]))==88\n          batch=int(os.environ[\"BATCH\"])\n          assert str(batch)==os.environ[\"BATCH\"] and 0<=batch<62\n          assert spec[\"batch_count\"]==62 and spec[\"maximum_parallel_jobs\"]==12\n          assert spec[\"remaining_actual_quiet\"]==3918 and len(spec[\"batches\"])==62\n          assert list(map(len,spec[\"batches\"]))==[64]*61+[14]\n          assert spec[\"limits\"][\"queries_per_profile\"]==512 and spec[\"limits\"][\"maximum_native_queries\"]==1536\n          assert spec[\"limits\"][\"queries_per_root_per_profile\"]==8 and spec[\"limits\"][\"maximum_targets\"]==64",
+      "count": 1
+    },
+    {
+      "before": "label=\"actions-\"+os.environ[\"GITHUB_RUN_ID\"]+\"-\"+os.environ[\"GITHUB_RUN_ATTEMPT\"]",
+      "after": "label=\"actions-\"+os.environ[\"GITHUB_RUN_ID\"]+\"-\"+os.environ[\"GITHUB_RUN_ATTEMPT\"]+\"-batch-\"+str(batch)",
+      "count": 1
+    },
+    {
+      "before": "print(json.dumps({\"authenticated_inputs\":68,\"immutable_existing\":57,\"quiet_targets\":len(spec[\"selected_indices\"]),\n                            \"native_query_budget\":384,\"whole_main60_complete\":False}))",
+      "after": "print(json.dumps({\"authenticated_inputs\":89,\"immutable_existing\":77,\"batch\":batch,\"quiet_targets\":len(spec[\"batches\"][batch]),\n                            \"native_query_budget\":1536,\"whole_main60_complete\":False}))",
+      "count": 1
+    },
+    {
+      "before": "--output \"$QUIET_H7_OUTPUT\"",
+      "after": "--output \"$QUIET_H7_OUTPUT\" --batch \"$BATCH\"",
+      "count": 2
+    },
+    {
+      "before": "name: main60-quiet-h7-fanout-${{ github.run_id }}-${{ github.run_attempt }}",
+      "after": "name: main60-quiet-h7-fanout-${{ matrix.batch }}-${{ github.run_id }}-${{ github.run_attempt }}",
+      "count": 1
+    },
+    {
+      "before": "actions-${{ github.run_id }}-${{ github.run_attempt }}",
+      "after": "actions-${{ github.run_id }}-${{ github.run_attempt }}-batch-${{ matrix.batch }}",
+      "count": 2
+    }
+  ],
+  "root_authorized_maximum_parallel_jobs": 12,
+  "all_step_and_job_timeouts_unchanged": true,
+  "action_pins_unchanged": true
+}

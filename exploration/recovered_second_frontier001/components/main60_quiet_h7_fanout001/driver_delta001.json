@@ -1,0 +1,102 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-DRIVER-DELTA-V1",
+  "donor": {
+    "git_blob": "58cdb053211f4dc6155f4d4db2b614a785a48ea0",
+    "bytes": 20308,
+    "sha256": "58bfbb8f7acf185f52044efaf4014e35248bc908136a892e4aaaea512c44d53c"
+  },
+  "target": {
+    "git_blob": "0d2ff43f8ac3352a4c2d46afe28c7896dc6d283b",
+    "bytes": 20611,
+    "sha256": "d7f6ffbc25c5d3de6eef6a475795acdb3b17b30c4b754569a4e988584c49e14a"
+  },
+  "replacements": [
+    {
+      "before": "\"\"\"Bounded quiet-H7 pilot launch and stopped lossless candidate/subset export.\"\"\"",
+      "after": "\"\"\"Independent quiet-H7 batch launch with stopped lossless candidate/subset export.\"\"\"",
+      "count": 1
+    },
+    {
+      "before": "MAIN60-QUIET-H7-PILOT",
+      "after": "MAIN60-QUIET-H7-FANOUT",
+      "count": 8
+    },
+    {
+      "before": "MAIN60_QUIET_H7_PILOT",
+      "after": "MAIN60_QUIET_H7_FANOUT",
+      "count": 6
+    },
+    {
+      "before": "    assert sorted(tasks)==spec[\"selected_indices\"] and target[\"targets\"]==pre[\"targets\"]",
+      "after": "    assert sorted(tasks)==spec[\"selected_indices\"] and target[\"targets\"]==pre[\"targets\"]\n    assert target[\"batch\"]==pre[\"batch\"]==candidate[\"batch\"]==report[\"batch\"]==spec[\"active_batch\"]",
+      "count": 1
+    },
+    {
+      "before": "    assert lease[\"targets\"]==g.tasks(pre[\"targets\"]) and lease[\"inputs\"]==dict(sorted(pins.items()))",
+      "after": "    assert lease[\"targets\"]==g.tasks(pre[\"targets\"]) and lease[\"inputs\"]==dict(sorted(pins.items()))\n    assert lease[\"batch\"]==spec[\"active_batch\"]",
+      "count": 1
+    },
+    {
+      "before": "report[\"statistics\"][\"total_saved_starts\"]<=384",
+      "after": "report[\"statistics\"][\"total_saved_starts\"]<=1536",
+      "count": 1
+    },
+    {
+      "before": "    assert receipt[\"complete_exact_subset\"] is True and receipt[\"target_count\"]==len(spec[\"selected_indices\"])",
+      "after": "    assert receipt[\"complete_exact_subset\"] is True and receipt[\"target_count\"]==len(spec[\"selected_indices\"])\n    assert receipt[\"batch\"]==spec[\"active_batch\"] and receipt[\"batch_count\"]==g.BATCH_COUNT",
+      "count": 1
+    },
+    {
+      "before": "        if name.startswith(\"ordinary-5x5x5/\") or name in (",
+      "after": "        if name in spec[\"pilot_source\"][\"proof_inputs\"] or name==spec[\"pilot_source\"][\"receipt\"] or name.startswith(\"ordinary-5x5x5/\") or name in (",
+      "count": 1
+    },
+    {
+      "before": "assert len(pins)==30 and receipt[\"proof_inputs\"]==dict(sorted(pins.items()))",
+      "after": "assert len(pins)==40 and receipt[\"proof_inputs\"]==dict(sorted(pins.items()))",
+      "count": 1
+    },
+    {
+      "before": "            elif path.name==\"hints\":\n                assert path.is_dir()\n                for hint in sorted(path.iterdir()):\n                    assert hint.is_file() and not hint.is_symlink() and hint.resolve()==hint\n                    reproducible_hints[str(hint.relative_to(out))]={**b.meta(hint),\"full_in_artifact\":True,\n                        \"regenerable_from_pinned_archive\":True,\"validity_adopted\":False}\n",
+      "after": "",
+      "count": 1
+    },
+    {
+      "before": "               \"output\":str(out.relative_to(b.ROOT)),\"authority\":b.meta(b.HERE/\"authority.json\"),",
+      "after": "               \"output\":str(out.relative_to(b.ROOT)),\"batch\":spec[\"active_batch\"],\"batch_count\":g.BATCH_COUNT,\n               \"authority\":b.meta(b.HERE/\"authority.json\"),",
+      "count": 1
+    },
+    {
+      "before": "                \"members\":len(files),\"candidate_only\":True,\"complete_source\":False,",
+      "after": "                \"members\":len(files),\"batch\":spec[\"active_batch\"],\"batch_count\":g.BATCH_COUNT,\n                \"candidate_only\":True,\"complete_source\":False,",
+      "count": 1
+    },
+    {
+      "before": "        assert remaining>0,\"Overall quiet H7 pilot deadline\"",
+      "after": "        assert remaining>0,\"Overall quiet H7 batch deadline\"",
+      "count": 1
+    },
+    {
+      "before": "              \"--output\",str(out),*extra]",
+      "after": "              \"--output\",str(out),\"--batch\",str(spec[\"active_batch\"]),*extra]",
+      "count": 1
+    },
+    {
+      "before": "                    \"native_query_budget\":384,\"profile_query_seconds\":170,\"rss_kib\":245760,",
+      "after": "                    \"native_query_budget\":1536,\"profile_query_seconds\":170,\"rss_kib\":245760,\n                    \"batch\":spec[\"active_batch\"],\"batch_count\":g.BATCH_COUNT,",
+      "count": 1
+    },
+    {
+      "before": "    p.add_argument(\"--output\",type=Path,required=True)\n    a=p.parse_args();spec=b.authenticate(a.authority_sha256)\n    out=b.output(a.output.resolve());assert out==a.output.absolute()",
+      "after": "    p.add_argument(\"--output\",type=Path,required=True);p.add_argument(\"--batch\",type=int,required=True)\n    a=p.parse_args();spec=g.bind_batch(b.authenticate(a.authority_sha256),a.batch)\n    out=b.output(a.output.resolve(),a.batch);assert out==a.output.absolute()",
+      "count": 1
+    },
+    {
+      "before": "        emit(\"MAIN60_QUIET_H7_FANOUT_AUTHENTICATED\",{\"inputs\":len(b.inputs(spec)),\"targets\":len(spec[\"selected_indices\"]),",
+      "after": "        emit(\"MAIN60_QUIET_H7_FANOUT_AUTHENTICATED\",{\"inputs\":len(b.inputs(spec)),\"batch\":spec[\"active_batch\"],\"targets\":len(spec[\"selected_indices\"]),",
+      "count": 1
+    }
+  ],
+  "managed_lifecycle_unchanged": true,
+  "all_deadlines_unchanged": true
+}

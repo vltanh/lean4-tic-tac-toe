@@ -1,0 +1,95 @@
+{
+  "exact_core": [
+    {
+      "name": "geometry.py",
+      "donor": {
+        "git_blob": "8193498774a03f8d7b9e498807ba12f498ebe4a7",
+        "bytes": 7222,
+        "sha256": "7ece58a8333f49f0f2e5683bde21867f7023c13950793a89ee5afcc3b84c3050"
+      },
+      "target": {
+        "git_blob": "48b26a06b9e8ffda557b41634c60068e5507076b",
+        "bytes": 9288,
+        "sha256": "37507fcf33d30e0f64552f184fcf81793c7c35bd4bb931462c100c1c7d9f9bea"
+      },
+      "replacements": 4,
+      "exact": true
+    },
+    {
+      "name": "boundary.py",
+      "donor": {
+        "git_blob": "4979efe10e71d6a7ea0f70d94d25751f88ff890c",
+        "bytes": 16782,
+        "sha256": "ec3e7b0eab6dec9890ccf59775ea1457cdeb5de42bf1a816dc3bd9a213456291"
+      },
+      "target": {
+        "git_blob": "b7339e58d5c5499ad09357161f3a69b08f75c7e1",
+        "bytes": 14808,
+        "sha256": "95c4b4ca367ad5530e4eb04286ba031c5baaf39742ff62a00a58352cad27cc08"
+      },
+      "replacements": 10,
+      "exact": true
+    },
+    {
+      "name": "prepare.py",
+      "donor": {
+        "git_blob": "914d4fb0cb6dfe06f8ed3b4386dfbeca9b76a446",
+        "bytes": 3919,
+        "sha256": "4257ef17b85dc056917e3285546bfc817ccbacdc46935391da6f9cd64113b717"
+      },
+      "target": {
+        "git_blob": "83b0586fbaa80df113c79d14f4af2f69fbbc3df6",
+        "bytes": 4127,
+        "sha256": "961c5475de1023dc81daf5a3b011a3d3bbc745d64948ad37a1b226665807d3ec"
+      },
+      "replacements": 9,
+      "exact": true
+    },
+    {
+      "name": "cold.py",
+      "donor": {
+        "git_blob": "1fb9ffeadba87fc812c9f4e1f523925012917b27",
+        "bytes": 9677,
+        "sha256": "dd089834b55ffa90dedb0d292362ea9e3c9f02d0adaec406943e59567c258481"
+      },
+      "target": {
+        "git_blob": "4307a7e1054fa99f1a3ab5131d320a2ef04a1d05",
+        "bytes": 10478,
+        "sha256": "96878741a1da648b97b6cb04484bd9e6fcfa82d9b23897e00a0587da9f64b8e1"
+      },
+      "replacements": 10,
+      "exact": true
+    }
+  ],
+  "prior_30_inputs_exact": true,
+  "all_67_pilot_authority_pins_unchanged": true,
+  "all_17_public_pins_equal": true,
+  "existing_inputs": 77,
+  "new_inputs": 11,
+  "static_inputs": 89,
+  "prepared_inputs": 90,
+  "search_inputs": 93,
+  "cold_inputs": 40,
+  "all_actual_targets": 3918,
+  "excluded_prior_roots": [
+    99,
+    59450,
+    185232,
+    522863,
+    661505,
+    815534,
+    1131997,
+    1640663,
+    2349886,
+    2647001,
+    2900820,
+    5892533,
+    6942821,
+    6993475,
+    7057695,
+    7158645
+  ],
+  "batches": 62,
+  "batch_sizes": "61x64+14",
+  "candidate_validity_not_adopted": true
+}
