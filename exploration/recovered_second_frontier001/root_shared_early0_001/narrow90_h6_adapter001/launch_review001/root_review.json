@@ -1,0 +1,50 @@
+{
+  "format": "NARROW90-H6-ROOT-LAUNCH-REVIEW-V1",
+  "status": "PASS_STATIC_AND_V8_PRELAUNCH",
+  "delivery": {
+    "git_blob": "04b23bc7a37dd30bbea29e2cef2c4f7ea3bf5154",
+    "bytes": 4204,
+    "sha256": "d75671f5c9cc0a33798a35d8dd76c3b1f2cb4d7f54c86854ba6164277a1d79c6"
+  },
+  "basis": "20c426e6fd91e06668fb47410d669a44487bec46",
+  "publication_parent": "5fa212a8aeeeff37de5fe9b85df442b90712f5ef",
+  "all14_file_byte_and_git_pins_checked": true,
+  "six_core_and_dependency_files_unchanged": true,
+  "prior_root_core_review": "207af6b0aa5b7e54c837abc19b537371c3c805d2",
+  "all27_child_inputs_previously_authenticated": true,
+  "exact34_initial_union_reconstructed": true,
+  "absent_initializers_checked": true,
+  "workflow_exact_template_substitution": true,
+  "driver_and_delivery_fully_read": true,
+  "launcher_imports_strategy": false,
+  "termination_preflight_real_SIGTERM_cases": [
+    "registration",
+    "wait"
+  ],
+  "managed_process_reaping_before_export": true,
+  "scope": {
+    "H6_starts": 114,
+    "X7_interfaces": 12882,
+    "child_positions": 6441,
+    "finite_callbacks": 222,
+    "full_play_fixtures": 32,
+    "initial_inputs": 34,
+    "receipt_inputs": 36,
+    "default_inputs": 37
+  },
+  "handoff_sha256": "fe064a142a7c8c5093a69dfd85d5ba0505fb148dfef33c7e0d19d05b82c64869",
+  "finite_callback_sha256": "778ec8fb79112248cdcdf2b058ea2b974ae4cdd5afc8bbeed50f0878ef5332d7",
+  "expected_complete_export_members": 9,
+  "limits": {
+    "address_bytes": 536870912,
+    "log_bytes": 524288,
+    "process_group_rss_kib": 245760,
+    "wall_seconds": 600
+  },
+  "original_outputs_read": false,
+  "source_execution": false,
+  "complete_local_H6_controller": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}
