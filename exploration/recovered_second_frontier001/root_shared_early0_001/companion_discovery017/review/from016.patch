@@ -1,0 +1,266 @@
+--- a/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/worker.py
++++ b/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded primary H8 continuation from exact compact discovery012 and014 proposals."""
++"""Bounded discovery on 7,133 pinned residual H8 boards; prior masks are hints only."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -22,7 +22,7 @@
+ HERE = Path(__file__).resolve().parent
+ ROOT = next(p for p in HERE.parents if (p/"ordinary-5x5x5/FiveCube/Board.lean").is_file())
+ GENERIC = ROOT/"exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive"
+-SEEDS = HERE/"seeds/compact_candidates.json"
++SEEDS = HERE/"seeds/mask_hints.json"
+ CAPACITY = HERE/"seeds/reply_hints.json"
+ TARGETS = HERE/"seeds/targets.json"
+ 
+@@ -103,32 +103,12 @@
+ STEP = 104729
+ assert gcd(STEP, RAW) == 1
+ target_data = read(TARGETS)
+-assert target_data["format"] == "ALTERNATE-O6-30-PRIMARY-CONTINUATION-TARGETS-V1"
++assert target_data["format"] == "PRIMARY012014016-RESIDUAL-TARGETS-V1"
+ assert target_data["candidate_only"] is True and target_data["complete_source"] is False
+ assert target_data["coverage_validity_inherited"] is False
+ f = FRAMES["counter32"]
+ assert f.nx == 8 and f.degree == 3 and f.total == RAW and len(f.variables) == 113
+ assert target_data["frame"] == f.spec()
+-PARENT_SELECTION = target_data["parent_selection"]
+-assert set(PARENT_SELECTION) == {"mode", "excluded_indices", "exclude_owned_cells"}
+-assert PARENT_SELECTION["mode"] == "all_except_and_without_owned_cells"
+-assert PARENT_SELECTION["exclude_owned_cells"] == [90]
+-indices = PARENT_SELECTION["excluded_indices"]
+-assert len(indices) == 64 and indices == sorted(set(indices))
+-assert all(type(i) is int and 0 <= i < RAW for i in indices)
+-SMALL = {"counter32": frozenset(indices)}
+-OWNED90 = bytearray((RAW+7)//8)
+-rank90 = f.variables.index(90)
+-for left in range(113):
+-    for right in range(left+1, 113):
+-        if rank90 in (left, right):
+-            continue
+-        a, b, c = sorted((left, right, rank90))
+-        index = a+comb(b, 2)+comb(c, 3)
+-        assert index not in SMALL["counter32"] and not (OWNED90[index >> 3] & (1 << (index & 7)))
+-        OWNED90[index >> 3] |= 1 << (index & 7)
+-assert sum(v.bit_count() for v in OWNED90) == target_data["owned90_count"] == 6216
+-assert target_data["owned90_mask"] == {"bytes": len(OWNED90), "sha256": hashlib.sha256(OWNED90).hexdigest()}
+ mask = target_data["target_mask"]
+ assert set(mask) == {"encoding", "universe", "bytes", "sha256", "base64"}
+ assert mask["encoding"] == "LSB0-COLEX-BITSET-V1" and mask["universe"] == RAW and mask["bytes"] == 29267
+@@ -140,13 +120,16 @@
+ assert selection == {"mode": "only_pinned_bitset", **{k: mask[k] for k in ("encoding", "universe", "bytes", "sha256")}}
+ SELECTION = {"counter32": selection}
+ TARGET_INDICES = array("I", (i for i in range(RAW) if SELECTED[i >> 3] & (1 << (i & 7))))
+-assert TARGET_INDICES.itemsize == 4 and len(TARGET_INDICES) == 60395
+-assert all(i not in SMALL["counter32"] and not (OWNED90[i >> 3] & (1 << (i & 7))) for i in TARGET_INDICES)
++assert TARGET_INDICES.itemsize == 4 and len(TARGET_INDICES) == 7133
++assert mask["sha256"] == "853c7e83d6ffb9f1c1ca8fc8ada717613b0ec11e09c0abc99a125d552964ba4c"
+ COUNTS = {"counter32": len(TARGET_INDICES)}
+-assert target_data["target_count"] == COUNTS["counter32"] == 60395
+-assert target_data["parent_target_count"] == RAW-64-target_data["owned90_count"] == 227856
++assert target_data["target_count"] == COUNTS["counter32"] == 7133
++assert target_data["prior_target_count"] == 60395 and target_data["prior_candidate_covered"] == 53262
++assert target_data["prior_candidate_covered"]+COUNTS["counter32"] == target_data["prior_target_count"]
++assert target_data["prior_coverage_is_candidate_only"] is True
++assert target_data["current_Coverage_prior_imports"] == 0
+ assert target_data["query_scope_from_prior_candidates"] is True
+-assert target_data["full_revised_primary_domain"] is True
++assert target_data["residual_only"] is True and target_data["full_revised_primary_domain"] is False
+ for flag in ("finite_books_materialized", "ordinary_opening_complete", "concrete_Lean_instance"):
+     assert target_data[flag] is False
+ 
+@@ -195,7 +178,7 @@
+ assert xy_cell(90) == 90
+ for name, f in FRAMES.items():
+     assert frozenset(map(xy_cell, f.base)) == f.base and frozenset(map(xy_cell, f.before)) == f.before
+-    assert {f.index(frozenset(map(xy_cell, f.decode(i)))) for i in SMALL[name]} == SMALL[name]
++    assert all(targeted(name, f.index(frozenset(map(xy_cell, f.decode(i))))) for i in TARGET_INDICES)
+ 
+ 
+ def journals(path):
+@@ -225,20 +208,6 @@
+     r.append(path, event)
+ 
+ 
+-def proposals(name, originals):
+-    f = FRAMES[name]
+-    rows = {}
+-    # The actual O7 and full frame are unchanged. Rows and XY images are proposals only.
+-    for original in originals:
+-        assert isinstance(original, list) and len(original) == 3 and r.flat(original[1:])
+-        assert f.before < frozenset(original[0]) and len(original[0]) == 8
+-        for row in (original, xy_row(original)):
+-            row = r.normalize(row, f)
+-            rows.setdefault(r.encoded(row), row)
+-    assert len(rows) <= 2*len(originals)
+-    return sorted(rows.values(), key=lambda row: (sum(h.bit_count() for h in row[2]), row))
+-
+-
+ def replies(name, x, rotation=0):
+     f = FRAMES[name]
+     status = d.status(x, f.before)
+@@ -306,27 +275,27 @@
+     names = [name]
+     f = FRAMES[name]
+     original = read(SEEDS)
+-    assert original["format"] == "PRIMARY012014-COMPACT-PROPOSALS-V1"
++    assert original["format"] == "PRIMARY012014016-FINDER-MASK-HINTS-V1"
+     assert original["candidate_only"] is True and original["complete_source"] is False
+-    assert original["frame"] == f.spec() and original["target_count"] == COUNTS[name]
+-    assert original["target_file"] == meta(TARGETS)
+-    assert original["source_pools"] == {
+-        "012": {"bytes": 301923, "sha256": "5970afbaba218a598b0dfd7e4e560b8390b8d9137b1c2b24cf5303338cf8ddb8"},
+-        "014": {"bytes": 283139, "sha256": "daa187b575b060ecbba429679aee78d7f5fa82c930b2b68befb744dc57a5eb10"}}
+-    assert original["saved_selectors_used"] is False and original["XY_closed"] is True
+-    assert original["fresh_local_games"] is False and original["fresh_public_runtime"] is False
+-    assert original["ordinary_opening_complete"] is False and original["concrete_Lean_instance"] is False
+-    assert len(original["supports"]) == len(original["origins"]) == 3388
+-    imports = proposals(name, original["supports"])
+-    assert len(imports) == 3388
+-    assert {r.encoded(row) for row in imports} == {r.encoded(row) for row in original["supports"]}
+-    all_masks = {h for row in imports for h in row[2]}
++    assert original["frame"] == f.spec()
++    assert original["source_union"] == target_data["prior_candidate_pool"]
++    assert original["source_compact"] == target_data["prior_compact_pool"]
++    assert original["hints_only"] is True and original["native_or_public_validity_inherited"] is False
++    assert original["current_Coverage_prior_imports"] == 0
++    assert original["mask_count"] == len(original["masks"]) == 406
++    assert original["masks"] == sorted(set(original["masks"]))
++    assert all(type(h) is int and 0 <= h < 1 << 25 for h in original["masks"])
++    # Hints can guide Finder proposals. They never create Coverage rows or tokens.
++    imports = []
++    all_masks = set(original["masks"])
+     folder = a.output/name
+     folder.mkdir(exist_ok=True)
+     identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
+                 "fixed_reply": None, "inputs": meta(HERE/"pins.json"),
+                 "target_selection": SELECTION[name], "target_count": COUNTS[name],
+-                "target_file": meta(TARGETS), "import_pool_sha256": r.digest(r.encoded(imports))}
++                "target_file": meta(TARGETS), "import_pool_sha256": r.digest(r.encoded(imports)),
++                "search_scope": "literal_residual_only", "prior_coverage_imported": False,
++                "finder_hint_file": meta(SEEDS), "finder_hint_mask_count": len(all_masks)}
+     lease = folder/"inputs.json"
+     if lease.exists():
+         assert read(lease) == identity
+@@ -343,7 +312,7 @@
+         attempts[event["index"]] += 1
+         if type(event["reply"]) is int:
+             tried.setdefault(event["index"], set()).add(event["reply"])
+-    assert len(history) <= 320
++    assert len(history) <= 1024
+     old = []
+     for event in saved:
+         assert event["candidate_only"] is True and event["public_checked"] is True
+@@ -366,7 +335,7 @@
+     started = time.monotonic()
+     queries = positive_queries = 0
+     stopped = False
+-    limit_queries, seconds_per_query = 160, 1.5
++    limit_queries, seconds_per_query = 512, 1.5
+     old_runtime = r.runtime.state()
+ 
+     def targets_done():
+@@ -419,7 +388,10 @@
+                   "positive_queries_this_pass": positive_queries,
+                   "rejected_actual_proposals": t["rejected"],
+                   "public_check_unknowns": t["public_check_unknowns"],
+-                  "import_slice_seconds": 45, "public_check_cap_seconds": 3,
++                  "import_slice_seconds": 0, "public_check_cap_seconds": 3,
++                  "import_complete": t["cursor"] == len(t["imports"]) == 0,
++                  "prior_coverage_imported": False, "search_scope": "literal_residual_only",
++                  "finder_hint_mask_count": original["mask_count"],
+                   "import_cursor": t["cursor"], "import_rows": len(t["imports"]),
+                   "support_cap": MAX_SUPPORTS, "budget_stopped": stopped,
+                   "seconds": time.monotonic()-started, "statistics": dict(cover.statistics),
+@@ -488,26 +460,16 @@
+             for row in t["old"]:
+                 admit(name, row, {"kind": "journal_replay"}, saved=True)
+             t["journal_replayed"] = True
+-            import_until = time.monotonic()+45.0
+-            while time.monotonic() < import_until and not targets_done():
+-                position = t["cursor"]
+-                if position == len(imports):
+-                    break
+-                admit(name, imports[position], {"kind": "pinned_seed_or_XY", "index": position})
+-                t["cursor"] = position+1
+-                if t["cursor"] % 64 == 0:
+-                    with r.commit_section():
+-                        snapshot(name)
+-                    r.runtime.collect_and_check()
++            assert not imports and t["cursor"] == 0
+             with r.commit_section():
+                 snapshot(name)
+ 
+             all_masks.update(h for row in t["supports"] for h in row[2])
+             finder = stack.enter_context(engine.Finder(sorted(all_masks),
+-                        seed=1601+317*a.pass_number,
++                        seed=1709+317*a.pass_number,
+                         local_calls=200000, options=128))
+             scan_cursor = 0
+-            offset = (a.pass_number*41999+176837) % RAW
++            offset = (a.pass_number*41999+211337) % RAW
+ 
+             def next_target():
+                 nonlocal scan_cursor
+--- a/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/driver.py
++++ b/exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/driver.py
+@@ -169,7 +169,7 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/companion_discovery016.yml",
++              "workflow_path": ".github/workflows/companion_discovery017.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+--- a/.github/workflows/companion_discovery016.yml
++++ b/.github/workflows/companion_discovery017.yml
+@@ -1,4 +1,4 @@
+-name: Primary H8 continuation from compact discovery012 and014
++name: Primary H8 residual discovery with mask hints
+ 
+ on:
+   workflow_dispatch:
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/companion_discovery016.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/pins.json
++      - .github/workflows/companion_discovery017.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: companion-discovery016-${{ github.ref }}
++  group: companion-discovery017-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 18
+         run: >-
+-          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: companion-discovery016-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery016/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: companion-discovery017-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery017/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30
