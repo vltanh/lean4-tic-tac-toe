@@ -1,0 +1,117 @@
+{
+  "format": "MAIN60-WHOLE-RECOVERY-INDEPENDENT-INTEGRATION-REVIEW-V1",
+  "status": "PASS_READY_FOR_ACTUAL_SOURCE_RECOVERY",
+  "reviewer": "forcing_recovery",
+  "source": {
+    "run_id": 49058286663,
+    "job_id": 150903582601,
+    "head_sha": "226c73e4ff015e01a40e841285d467b1bc7f72e8",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/main60_whole_source001.yml"
+  },
+  "production_modules": {
+    "decoder": {
+      "git_blob": "41762fc7b617fb674887e0561f89a0a4cefd3a72",
+      "bytes": 6326,
+      "sha256": "0b5b728e2f9053dd647a058c546e2495360d5b4904bbbba365fe451c7d183d52"
+    },
+    "manifest": {
+      "git_blob": "9112168c9241a4765e2b7a20e2fbea0f1543201b",
+      "bytes": 9051,
+      "sha256": "d82b8acb726bb3a3e5c5eb7f711a760d6c338a1d725af469d359c4cc6dfa5e9a"
+    },
+    "stream_files": {
+      "git_blob": "3bc7bddb1d98f55b53419ead7d77cc5c2242b384",
+      "bytes": 3564,
+      "sha256": "ccc5fd92453c8ba8dad7e0c92ffc67d54ccab5c59cbb7a0a860d6443d8fa0868"
+    },
+    "receipt_consumer": {
+      "git_blob": "7074c1cf533ed103117e0f03334c9adcdf0156f8",
+      "bytes": 33497,
+      "sha256": "dfe7412fb28c7375acb6a6c462143a21f524674f3232110e5fd72af540916686"
+    }
+  },
+  "transport_regression": {
+    "code": {
+      "git_blob": "ffe450717a39f1169e67c60f8bd30c6cb45923c9",
+      "bytes": 13964,
+      "sha256": "41a760206742119cb4b032df877fad70c7b4d56f3c3336f0acf29bcff75ef95e"
+    },
+    "actual_result": {
+      "git_blob": "eeddd925beb6b7a27101779a5509adb41fd2d377",
+      "bytes": 4303,
+      "sha256": "9582289993ba02dec60b9669c1cf771ff568b62353e81f42e60497e5d439a73a"
+    },
+    "cases": 40
+  },
+  "receipt_regression": {
+    "fixture": {
+      "git_blob": "ab57b3cdec8474b6e6eec752c15d9e3ea0ef60fb",
+      "bytes": 16572,
+      "sha256": "8950020b2d4cfa67c167543bb2785834ab8d1cb39e4b89d6bc63c4084dd84732"
+    },
+    "mutation": {
+      "git_blob": "e2d23333d2e71b7628cd8bea2144e64a780a9f98",
+      "bytes": 683,
+      "sha256": "dbb07e6fa10723a36d1296ab4d3dd12eff8ce2d8114efe954ee8f2efc869a27e"
+    },
+    "runner": {
+      "git_blob": "436faf5277feddfd23ac2c8984e605a8234dd057",
+      "bytes": 3763,
+      "sha256": "7621550ad6b060479ed00ce1b33b6b3355797eb8811012f05a625a4ac03a18a9"
+    },
+    "peer_result": {
+      "git_blob": "e810de04143bdc1816ca421fcd125d7bc3d6e3b0",
+      "bytes": 3583,
+      "sha256": "e879192e6e0864414c6e2ebff6bcd172a5b50bcefe2f4bef43fc26fbafc582ec"
+    },
+    "independent_standalone_result": {
+      "git_blob": "5ef8a7ae139d1e0cc57e276137b8ba46f818b4b1",
+      "bytes": 3287,
+      "sha256": "a79237b22be06ef35eb884af7275debfc0c6d8e533a44678bb3823b14b41924b"
+    },
+    "cases": 16
+  },
+  "root_source_review_reported": true,
+  "independent_metadata_read_complete": true,
+  "resolved_handoff_findings": [
+    {
+      "issue": "Missing manifest-listed object content was conflated with bootstrap paths omitted by a partial producer export.",
+      "resolution": "missingFiles concerns only manifest-listed files; omitted bootstrap paths are checked separately. No-manifest and missing-object states return diagnostic-only before receipt parsing."
+    },
+    {
+      "issue": "Bootstrap transport records needed exact original bundle/artifact identities.",
+      "resolution": "The checker binds the24 original gzip/raw bundle transcript, both artifact names and IDs/digests, original run/head metadata and credential-free signed-host suffixes."
+    }
+  ],
+  "test_harness_correction": {
+    "old": "cf0b8437a230d12856653cb0fae5d2dc9babb4ab",
+    "new": "ffe450717a39f1169e67c60f8bd30c6cb45923c9",
+    "reason": "The last guard test must corrupt the first part in sorted file traversal, not object insertion order; earlier uncorrupted file otherwise invokes the counting inflater.",
+    "production_modules_changed": false
+  },
+  "checks": {
+    "fixed_actual_source_and_reference_bytes": true,
+    "strict_partial_framing_and_no_promotion": true,
+    "one_MiB_preinflate_ISIZE_and_CRC_guard": true,
+    "streamed_complete_file_SHA256": true,
+    "exact_file_part_object_emission_relationships": true,
+    "all_63_original_bootstrap_byte_pins": true,
+    "exact_743_806_811_841_input_closures": true,
+    "exact_167_complete_export_files": true,
+    "all_30_phase_receipts_and_33_driver_phases": true,
+    "exact_finite_domain_transcripts_and_statistics": true,
+    "default_descriptor_and_no_argument_contract": true,
+    "completed_success_required_for_source_acceptance": true,
+    "no_missing_or_unreferenced_objects_for_completion": true
+  },
+  "proof_boundary": {
+    "actual_source_log_decoded": false,
+    "actual_source_result_accepted": false,
+    "independent_native_or_public_certificate_replay": false,
+    "whole_policy_row_semantics_independently_replayed": false,
+    "source_terminal_validity_origin": "Fresh executions of the pinned producer, accepted only through the exact completed successful source and current receipts.",
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false
+  }
+}

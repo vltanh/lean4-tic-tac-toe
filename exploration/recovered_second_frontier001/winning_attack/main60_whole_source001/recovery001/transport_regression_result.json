@@ -1,0 +1,171 @@
+{
+  "format": "MAIN60-WHOLE-RECOVERY-TRANSPORT-REGRESSION-V1",
+  "status": "PASS",
+  "test_count": 40,
+  "tests": [
+    {
+      "name": "empty log has no manifest or source promotion",
+      "status": "PASS"
+    },
+    {
+      "name": "authenticated partial files preserve exact hashes and duplicate objects",
+      "status": "PASS"
+    },
+    {
+      "name": "timestamps and initial BOM preserve envelope identities",
+      "status": "PASS"
+    },
+    {
+      "name": "identical object retry deduplicates",
+      "status": "PASS"
+    },
+    {
+      "name": "identical manifest retry is exact",
+      "status": "PASS"
+    },
+    {
+      "name": "missing object leaves exact missing file subset",
+      "status": "PASS"
+    },
+    {
+      "name": "missing manifest preserves authenticated available objects",
+      "status": "PASS"
+    },
+    {
+      "name": "restarted partial envelope never becomes a separate complete source",
+      "status": "PASS"
+    },
+    {
+      "name": "diagnostic boundary retains partial attempt",
+      "status": "PASS"
+    },
+    {
+      "name": "torn manifest cannot supply a receipt",
+      "status": "PASS"
+    },
+    {
+      "name": "one MiB boundary streams two exact parts",
+      "status": "PASS"
+    },
+    {
+      "name": "chunk outside envelope",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "chunk ordinal mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "END digest mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "missing chunk before END",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "noncanonical or invalid base64",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "duplicate JSON header key",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "raw part above one MiB rejected before inflate",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "gzip ISIZE mismatch rejected before inflate",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "content-addressed gzip name mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "conflicting repeated object metadata",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "conflicting complete manifest retry",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "unexpected envelope protocol line",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "manifest source head mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "observed job mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "frozen authority byte drift",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "path traversal forbidden",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "foreign repository output path forbidden",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "part offset mismatch",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "whole-file cap before streaming",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "cumulative raw cap before streaming",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "declared object count must equal references",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "exact missing-bootstrap set required",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "partial source cannot install global default",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "complete flag without all bootstrap/descriptor forbidden",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "restore module pin drift",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "whole-file hash mismatch rejected after parts",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "unreferenced objects remain explicit partial diagnostics",
+      "status": "PASS"
+    },
+    {
+      "name": "gzip CRC mismatch cannot produce a checked file",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "stream preinflate guard is enforced independently",
+      "status": "PASS"
+    }
+  ],
+  "actual_source_log_decoded": false,
+  "native_or_certificate_replay": false,
+  "source_completion_accepted": false,
+  "scope": "Synthetic framing, provenance/path/cap invariants, partial handling, gzip CRC and streamed complete-file hashes only."
+}

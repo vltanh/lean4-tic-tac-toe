@@ -1,0 +1,170 @@
+{
+  "format": "MAIN60-WHOLE-RECOVERY-REFERENCES-V1",
+  "source": {
+    "run_id": 49058286663,
+    "job_id": 150903582601,
+    "head_sha": "226c73e4ff015e01a40e841285d467b1bc7f72e8",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/main60_whole_source001.yml",
+    "output": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/runs/actions-49058286663-1"
+  },
+  "producer": {
+    "authority": {
+      "git_blob": "ffdc5fd0f07860ac0d5294b6e74ea41a0638788f",
+      "bytes": 301394,
+      "sha256": "39ec3647a5883df16cc44e6d6f7cdeca1444e35c1070c581de61a13b6d83cff5"
+    },
+    "premises": {
+      "git_blob": "7c34df6734be5d25abf89e8f7db9c74da6ba5c93",
+      "bytes": 348730,
+      "sha256": "0c00a2e18d7743b57c2da66c238f207ed8ea0086432370cdffc5489e0eb12c9f"
+    },
+    "workflow": {
+      "git_blob": "fa8e9f49271b087b7ee07d8b81ec91bd431c563c",
+      "bytes": 7669,
+      "sha256": "463017cdb493d861fd5ca818ef54b041c84f6c8d4eab09e77bda845e5ca33b05"
+    },
+    "final_delivery": "9d0684308aa19e2808a38449a3f37edc92d7af31"
+  },
+  "helpers": {
+    "codec.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/codec.js",
+      "git_blob": "e996249b002bd1116bff5f560f055f8a3605ae25",
+      "bytes": 5736,
+      "sha256": "b2fd522f7226d0845caa60b1fb97f1dc1a33365cddbef23ba15e8678a53e5874"
+    },
+    "helpers.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/helpers.js",
+      "git_blob": "6425844b500ebaeb9b15fc68fab5eba9f902ac3a",
+      "bytes": 2268,
+      "sha256": "2b19f9e11c76f3d17ebaedfe6789668503a1567c0b5a9001d71572ef518b8a4f"
+    },
+    "common.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/common.js",
+      "git_blob": "0075ca49c5fc708e2905d8705777c067961dd14e",
+      "bytes": 3598,
+      "sha256": "454c79de9347879560de206aae87daf43eb4740a2b03c04abb2096febbb0c2e7"
+    },
+    "stream_sha256.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/stream_sha256.js",
+      "git_blob": "f89acd9f7e8a443ade039f5c15bdbeb9f156c1b4",
+      "bytes": 2628,
+      "sha256": "f4eac91897575cafa2a77ce56565118c674533790e2f712c3289b4acd8b75ce1"
+    },
+    "git_identity.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/git_identity.js",
+      "git_blob": "db50f9737cdec1c8c6c9bc5acba9cddb031efd98",
+      "bytes": 2574,
+      "sha256": "554873517a249998a9c431a9e1b8c05e0c1ceb55a57823e7accb71dd5eb7b30e"
+    }
+  },
+  "modules": {
+    "decode.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/decode.js",
+      "git_blob": "41762fc7b617fb674887e0561f89a0a4cefd3a72",
+      "bytes": 6326,
+      "sha256": "0b5b728e2f9053dd647a058c546e2495360d5b4904bbbba365fe451c7d183d52"
+    },
+    "check_manifest.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/check_manifest.js",
+      "git_blob": "9112168c9241a4765e2b7a20e2fbea0f1543201b",
+      "bytes": 9051,
+      "sha256": "d82b8acb726bb3a3e5c5eb7f711a760d6c338a1d725af469d359c4cc6dfa5e9a"
+    },
+    "stream_files.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/stream_files.js",
+      "git_blob": "3bc7bddb1d98f55b53419ead7d77cc5c2242b384",
+      "bytes": 3564,
+      "sha256": "ccc5fd92453c8ba8dad7e0c92ffc67d54ccab5c59cbb7a0a860d6443d8fa0868"
+    },
+    "receipt_consumer.js": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/recovery001/receipt_consumer.js",
+      "git_blob": "7074c1cf533ed103117e0f03334c9adcdf0156f8",
+      "bytes": 33497,
+      "sha256": "dfe7412fb28c7375acb6a6c462143a21f524674f3232110e5fd72af540916686"
+    }
+  },
+  "raw_references": {
+    "authority": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/authority.json",
+      "git_blob": "ffdc5fd0f07860ac0d5294b6e74ea41a0638788f",
+      "bytes": 301394,
+      "sha256": "39ec3647a5883df16cc44e6d6f7cdeca1444e35c1070c581de61a13b6d83cff5"
+    },
+    "premises": {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_whole_source001/premises.json",
+      "git_blob": "7c34df6734be5d25abf89e8f7db9c74da6ba5c93",
+      "bytes": 348730,
+      "sha256": "0c00a2e18d7743b57c2da66c238f207ed8ea0086432370cdffc5489e0eb12c9f"
+    }
+  },
+  "bootstrap_bundle_transcript_derivation": {
+    "artifact_only_contract": {
+      "path": "exploration/recovered_second_frontier001/adversarial/main60_forcing_composition001/recovery001/artifact_only_inputs.json",
+      "git_blob": "08beb1edbbea64d770d1ed810917177d191acd33",
+      "bytes": 47866,
+      "sha256": "80cf4b730844d27c0fe448d0ad918586f1ae5913b73bc491a8bb393ef9e93feb"
+    },
+    "canonical_24_rows": {
+      "bytes": 5174,
+      "sha256": "bff44c398e966f5abe75034df421de144ce9f79fd28a6fb1f45c67185ed6e32b"
+    }
+  },
+  "regressions": {
+    "transport": {
+      "code": {
+        "git_blob": "ffe450717a39f1169e67c60f8bd30c6cb45923c9",
+        "bytes": 13964,
+        "sha256": "41a760206742119cb4b032df877fad70c7b4d56f3c3336f0acf29bcff75ef95e"
+      },
+      "result": {
+        "git_blob": "eeddd925beb6b7a27101779a5509adb41fd2d377",
+        "bytes": 4303,
+        "sha256": "9582289993ba02dec60b9669c1cf771ff568b62353e81f42e60497e5d439a73a"
+      },
+      "cases": 40
+    },
+    "receipt": {
+      "fixture": {
+        "git_blob": "ab57b3cdec8474b6e6eec752c15d9e3ea0ef60fb",
+        "bytes": 16572,
+        "sha256": "8950020b2d4cfa67c167543bb2785834ab8d1cb39e4b89d6bc63c4084dd84732"
+      },
+      "mutation": {
+        "git_blob": "e2d23333d2e71b7628cd8bea2144e64a780a9f98",
+        "bytes": 683,
+        "sha256": "dbb07e6fa10723a36d1296ab4d3dd12eff8ce2d8114efe954ee8f2efc869a27e"
+      },
+      "runner": {
+        "git_blob": "436faf5277feddfd23ac2c8984e605a8234dd057",
+        "bytes": 3763,
+        "sha256": "7621550ad6b060479ed00ce1b33b6b3355797eb8811012f05a625a4ac03a18a9"
+      },
+      "peer_result": {
+        "git_blob": "e810de04143bdc1816ca421fcd125d7bc3d6e3b0",
+        "bytes": 3583,
+        "sha256": "e879192e6e0864414c6e2ebff6bcd172a5b50bcefe2f4bef43fc26fbafc582ec"
+      },
+      "independent_standalone_result": {
+        "git_blob": "5ef8a7ae139d1e0cc57e276137b8ba46f818b4b1",
+        "bytes": 3287,
+        "sha256": "a79237b22be06ef35eb884af7275debfc0c6d8e533a44678bb3823b14b41924b"
+      },
+      "cases": 16
+    }
+  },
+  "independent_review": {
+    "git_blob": "f29e7ddfc2726dc3c31157deb8861db3cedda69b",
+    "bytes": 4984,
+    "sha256": "c7bd4738e2064bc15f3db01e1aecb0c38d6f52e173755b6ab7ed122508dd06a5"
+  },
+  "api": {
+    "common": "eval('('+common+')')(codec,helpers)",
+    "decode": "decode(originalLog,u,makeSHA)",
+    "manifest": "checkManifest(decoded,u,{authority,premises},observed)",
+    "files": "await streamFiles(decoded,manifestPlan,u,makeSHA,progress)",
+    "receipts": "checkWholeMain60Recovery(transport,u,{authority,premises},observed)"
+  },
+  "scope": "Bounded exact byte, receipt and current-input recovery. Fresh native/public validity originates in the frozen successful producer. No earlier controller, opening or concrete Lean instance is established.",
+  "actual_source_recovered_at_preparation": false
+}
