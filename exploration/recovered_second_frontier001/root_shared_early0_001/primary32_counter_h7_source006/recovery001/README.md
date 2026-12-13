@@ -1,0 +1,9 @@
+# Source006 blind recovery
+
+This four-layer receiver is frozen for exactly 150 additional H7 starts and 116 retained supports. It requires all 22 original files, all six successful phases, one public batch and one runtime batch, the exact 42-input receipt and 44-input default closure. Both actual live-max histograms are [0,0,74,76,0]. The 30 pending Source005 starts are separate; neither candidate coverage nor that failed run supplies source validity.
+
+Relative to the original Source005 receiver, the production port has 30 literal groups and 44 replacements. The decoder and stream module are byte-identical. The final producer includes the declared-batch completion checks in both driver and exporter and ordered run/export stderr/stdout. Limits, fresh native/public checks, runtime caches and strict default checks remain required.
+
+Current validation independently reproduced the deterministic 150 selected matchings and all prepared-data/transcript bytes, the exact receiver/helper ports, one full compressed pipeline, three scope/late-failure cases, three identity cases and five selected receipt mutations (indices 9, 11, 21, 27, 30). This is 12 current synthetic tests. The unchanged full 20-case transport and 38-case semantic catalogs are included as inherited evidence and were not rerun in full. Forcing separately ran its seven focused positive/scope/identity cases.
+
+Resolve raw strings {authority,candidates,domain,expected_data,source_binding} from references.json. Freeze the external numeric run/job/attempt binding before original output access. Observed fields are job_status/job_conclusion. Synthetic IDs are only fixtures. The APIs and all exact helper inputs are in references.json/helper_references.json. Actual validity still depends on a successfully authenticated original cold run.

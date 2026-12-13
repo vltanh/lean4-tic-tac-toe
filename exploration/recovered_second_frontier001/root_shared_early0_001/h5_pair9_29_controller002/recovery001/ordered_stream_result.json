@@ -1,0 +1,1 @@
+{"case":"stderr_inside_active_envelope_rejected","error":"Chunk outside durable envelope","format":"H5-PAIR9-29-ORDERED-STREAM-REGRESSION-V1","original_endpoint_reads":0,"pass":true,"synthetic_only":true,"unchanged_strict_decoder":true}

@@ -1,0 +1,118 @@
+--- source005/delivery.py
++++ source005_repair001/delivery.py
+@@ -80,7 +80,7 @@
+         assert receipt["scope"]==b.scope(spec) and receipt["statistics"]==b.d.statistics()
+         assert receipt["proof_inputs"]==b.receipt_inputs(spec,out) and len(receipt["proof_inputs"])==42
+         assert len(boundary)==44 and receipt["all_required_batches_complete"] is True
+-        assert receipt["public_batches"]==4 and receipt["runtime_batches"]==1
++        assert receipt["public_batches"]==b.d.PUBLIC_BATCHES and receipt["runtime_batches"]==b.d.RUNTIME_BATCHES
+         assert receipt["selected_supports"]==receipt["public_certificate_witnesses"]==12
+         assert receipt["runtime_source_replies"]==receipt["runtime_pure_handoffs"]==30
+         assert receipt["runtime_counter_callbacks"]==60 and receipt["runtime_actual_OWIN_samples"]==30
+--- source005/driver.py
++++ source005_repair001/driver.py
+@@ -188,7 +188,7 @@
+         assert receipt["runtime_counter_callbacks"]==60 and receipt["runtime_pure_handoffs"]==30
+         assert receipt["runtime_actual_OWIN_samples"]==30 and receipt["max_reply_remaining"]==1
+         assert receipt["native_counter_callbacks"]==3330 and receipt["native_actual_OWIN_deviations"]==3300
+-        assert receipt["public_batches"]==4 and receipt["runtime_batches"]==1
++        assert receipt["public_batches"]==b.d.PUBLIC_BATCHES and receipt["runtime_batches"]==b.d.RUNTIME_BATCHES
+         assert receipt["selected_supports"]==receipt["public_certificate_witnesses"]==12
+         assert receipt["all_required_batches_complete"] is True
+         assert receipt["bounded_authenticated_public_cache_used"] is True
+--- source005/preoutput/derive_data.js
++++ source005_repair001/preoutput/derive_data.js
+@@ -5,7 +5,7 @@
+  candidates:{bytes:2463,sha256:"2baec99458a25454d8119141af3ab46057f2b5ddc7dda8af3d5d4bedf3e9b69a"},
+  domain:{bytes:81976,sha256:"26dae3b4427f782782c0df2c65efd1e34cec11e371260ec66eb40ae574dc0512"},
+  candidate_bindings:{bytes:1644,sha256:"e04a536a0637ba001a9c7af1854050616cbb94ffa5a25d0b835054c6e1689f1a"},
+- authority:{bytes:26419,sha256:"fe6ebcf29e82ee90764987d070e525fb60355921b95c9cef828d23ae55ab0158"}};
++ authority:{bytes:27967,sha256:"31a6510bc032477e331866e9027fecf7be7e474e0d80834750193a2af78a545d"}};
+ for(const[k,p]of Object.entries(PIN))eq(rawMeta(bytes(refs[k])),p,"Frozen "+k);
+ const c=parse(refs.candidates),domain=parse(refs.domain),old=parse(refs.candidate_bindings),spec=parse(refs.authority);
+ ok(c.format==="PRIMARY022-ADDITIVE-COLD-PROPOSALS-V1"&&c.supports.length===12&&c.candidate_only===true&&c.complete_source===false,"Unchanged proposal pool");
+--- source005/workflow.yml
++++ source005_repair001/workflow.yml
+@@ -1,38 +1,38 @@
+-name: Primary O32 cold 30-start ordinary counter gate
++name: Primary O32 cold 30-start ordinary counter gate repair001
+ on:
+   push:
+     branches: [research/five-cube-recovery-checkpoint]
+     paths:
+-      - '.github/workflows/primary32_counter_h7_source005.yml'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/__init__.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/domains.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/common.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/policy.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/source.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/source_check.cpp'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/selected_mask.hpp'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/assemble.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/verify.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/delivery.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/driver.py'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/authority.json'
+-      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/selected_domain.json'
++      - '.github/workflows/primary32_counter_h7_source005_repair001.yml'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/__init__.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/domains.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/common.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/policy.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/source.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/source_check.cpp'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/selected_mask.hpp'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/assemble.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/verify.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/delivery.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/driver.py'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/authority.json'
++      - 'exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/selected_domain.json'
+   workflow_dispatch:
+ permissions:
+   contents: read
+   actions: read
+ concurrency:
+-  group: primary32-counter-h7-source005-${{ github.ref }}
++  group: primary32-counter-h7-source005_repair001-${{ github.ref }}
+   cancel-in-progress: false
+ jobs:
+   verify:
+     runs-on: ubuntu-latest
+     timeout-minutes: 150
+     env:
+-      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005
+-      AUTHORITY_SHA256: fe6ebcf29e82ee90764987d070e525fb60355921b95c9cef828d23ae55ab0158
++      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001
++      AUTHORITY_SHA256: 31a6510bc032477e331866e9027fecf7be7e474e0d80834750193a2af78a545d
+       PYTHONDONTWRITEBYTECODE: '1'
+-      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source005_repair001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+     steps:
+       - name: Checkout exact research commit
+         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+@@ -115,21 +115,21 @@
+         timeout-minutes: 126
+         shell: bash
+         run: |
+-          timeout --signal=TERM --kill-after=30s 7440s python3 -B -u "$TASK_PREFIX/driver.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
++          timeout --signal=TERM --kill-after=30s 7440s python3 -B -u "$TASK_PREFIX/driver.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT" 2>&1
+       - name: Export stopped outputs as permanent hashed gzip parts
+         if: ${{ always() && steps.code.outcome == 'success' }}
+         timeout-minutes: 5
+         shell: bash
+         run: |
+           if [ -d "$SOURCE_OUTPUT" ]; then
+-            timeout --signal=TERM --kill-after=15s 270s python3 -B -u "$TASK_PREFIX/driver.py" export --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
++            timeout --signal=TERM --kill-after=15s 270s python3 -B -u "$TASK_PREFIX/driver.py" export --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT" 2>&1
+           fi
+       - name: Preserve source, receipts, durable parts and diagnostics
+         if: ${{ always() }}
+         timeout-minutes: 3
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         with:
+-          name: primary32-counter-h7-source005-${{ github.run_id }}-${{ github.run_attempt }}
++          name: primary32-counter-h7-source005_repair001-${{ github.run_id }}-${{ github.run_attempt }}
+           path: |
+             ${{ env.SOURCE_RELATIVE }}
+             ${{ env.SOURCE_RELATIVE }}.*.log
