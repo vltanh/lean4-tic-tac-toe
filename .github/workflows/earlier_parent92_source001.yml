@@ -1,0 +1,141 @@
+name: Complete early-O6=104 and XY ordinary general-counter gate
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/earlier_parent92_source001.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/__init__.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/domains.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/common.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/policy.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/source.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/source_check.cpp'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/assemble.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/verify.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/delivery.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/driver.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/authority.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/seeds/candidates.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: earlier-parent92-source-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001
+      AUTHORITY_SHA256: 4d2ee2f6def4a2c7fefe30da1df97d49dbd782cfdaac7e5200cb79ce4bca1eeb
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/earlier_parent92_source001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Checkout exact research commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate source, candidate inputs and Python
+        id: code
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,subprocess,py_compile,tempfile
+          from pathlib import Path
+          root=Path.cwd().resolve();prefix=os.environ["TASK_PREFIX"]
+          authority=root/prefix/"authority.json"
+          assert authority.is_file() and not authority.is_symlink() and authority.stat().st_size<=8<<20
+          raw=authority.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="EARLIER-PARENT92-EARLY104-AUTHORITY-V1" and spec["prefix"]==prefix
+          assert spec["basis"]=="c345691c1f4cfdecc2b89efcfcf740d5f2c23b0d"
+          assert spec["candidate_inputs_supply_no_validity"] is True
+          assert spec["whole_H6_router_complete"] is False
+          assert spec["ordinary_opening_complete"] is False and spec["concrete_Lean_instance"] is False
+          assert spec["statistics"]["H6_roots"]==2 and spec["expected_candidate_rows"]==104
+          assert spec["statistics"]["pure_bindings"]==330 and spec["scope"]["rank_semantics"]=="actual_free_cells"
+          assert spec["scope"]["max_start_remaining"]==113
+          assert spec["scope"]["H6_index"]==100272 and spec["scope"]["XY_companion"]["H6_index"]==133391
+          assert spec["statistics"]["mirrored_pure_bindings"]==330
+          assert spec["expected_closures"]=={"static":32,"initial":33,"prepared":37,"receipt":41,"explicit":42,"default":43}
+          own={prefix+"/"+name for name in ("__init__.py","domains.py","common.py","policy.py","source.py",
+              "source_check.cpp","assemble.py","verify.py","delivery.py","driver.py")}
+          assert set(spec["code"])==own
+          files=spec["files"];assert len(files)==32
+          assert set(spec["existing_files"]).isdisjoint(spec["new_files"])
+          assert set(spec["existing_files"])|set(spec["new_files"])==set(files)
+          assert set(spec["new_files"])>=own
+          def check(data,pin):
+              assert len(data)==pin["bytes"] and hashlib.sha256(data).hexdigest()==pin["sha256"]
+              if "git_blob" in pin:
+                  assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="parent92-compile-") as temporary:
+              for name,pin in files.items():
+                  relative=Path(name);path=root/name
+                  assert name and not relative.is_absolute() and str(relative)==name and ".." not in relative.parts
+                  assert path.resolve()==path and path.is_file() and not path.is_symlink()
+                  assert path.stat().st_size<=8<<20
+                  check(path.read_bytes(),pin)
+                  if name in spec["existing_files"]:
+                      previous=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20).stdout
+                      check(previous,pin)
+                  if name in own and name.endswith(".py"):
+                      target=Path(temporary)/(hashlib.sha256(name.encode()).hexdigest()+".pyc")
+                      py_compile.compile(str(path),cfile=str(target),doraise=True)
+          for name in spec["absent_initializers"]:
+              path=root/name;assert path.resolve()==path and not path.exists()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==os.environ["GITHUB_SHA"]
+          output=root/os.environ["SOURCE_RELATIVE"]
+          assert output==root/prefix/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])
+          assert not output.exists() and not (root/prefix/"complete.json").exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:stream.write("SOURCE_OUTPUT="+str(output)+"\n")
+          subprocess.run(["python3","-B",str(root/prefix/"driver.py"),"authenticate",
+              "--authority-sha256",os.environ["AUTHORITY_SHA256"],"--output",str(output)],check=True,timeout=120)
+          print(json.dumps({"authenticated_files":len(files)+1,"H6_roots":2,
+              "H7_interfaces":226,"pure_bindings":330,"mirrored_pure_bindings":330,"max_start_remaining":113,
+              "candidate_validity_inherited":False,"whole_H6_router_complete":False}))
+          PY
+      - name: Assemble candidates and run six cold general-counter phases
+        id: verify
+        timeout-minutes: 93
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 5460s python3 -B -u "$TASK_PREFIX/driver.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+      - name: Export stopped outputs as permanent hashed gzip parts
+        if: ${{ always() && steps.code.outcome == 'success' }}
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          if [ -d "$SOURCE_OUTPUT" ]; then
+            timeout --signal=TERM --kill-after=15s 150s python3 -B -u "$TASK_PREFIX/driver.py" export --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT"
+          fi
+      - name: Preserve source, receipts, durable parts and diagnostics
+        if: ${{ always() }}
+        timeout-minutes: 3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: earlier-parent92-source-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SOURCE_RELATIVE }}
+            ${{ env.SOURCE_RELATIVE }}.assemble.log
+            ${{ env.SOURCE_RELATIVE }}.native.log
+            ${{ env.SOURCE_RELATIVE }}.public.log
+            ${{ env.SOURCE_RELATIVE }}.runtime.log
+            ${{ env.SOURCE_RELATIVE }}.guards.log
+            ${{ env.SOURCE_RELATIVE }}.aggregate.log
+            ${{ env.TASK_PREFIX }}/complete.json
+          if-no-files-found: warn
+          retention-days: 30
