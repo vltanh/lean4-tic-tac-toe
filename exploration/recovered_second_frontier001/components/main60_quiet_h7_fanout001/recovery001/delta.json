@@ -1,0 +1,234 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-RECOVERY-DELTA-V1",
+  "donor": {
+    "checker": "ab9ce9cdbbd900fddae66fdda10109f0af7c9a00",
+    "decoder": "a9bf6c4656fea948c4a46fef38a829f13bbafbeb"
+  },
+  "target": {
+    "checker": {
+      "git_blob": "d5786a5819bddeb972f5ad01110bacdbe37168d8",
+      "bytes": 29629,
+      "sha256": "5ea5f05f5b072c36fbac2ce0734b93dd953db3caa471b20c91ea758e137e78f7"
+    },
+    "decoder": {
+      "git_blob": "702e166348e11d0757cdf80498708bc1135de061",
+      "bytes": 6899,
+      "sha256": "a63467f8e897d2e4b2fdbe84288160c2d7ca65c58b5eae7348f6cba2c264b694"
+    }
+  },
+  "checker_replacements": [
+    {
+      "before": "checkMain60QuietH7Pilot",
+      "after": "checkMain60QuietH7Fanout",
+      "count": 1
+    },
+    {
+      "before": "MAIN60-QUIET-H7-PILOT",
+      "after": "MAIN60-QUIET-H7-FANOUT",
+      "count": 14
+    },
+    {
+      "before": "main60_quiet_h7_pilot001",
+      "after": "main60_quiet_h7_fanout001",
+      "count": 2
+    },
+    {
+      "before": "const AUTH={git_blob:\"e8ec59929a319a5638fde6fda4abdfbcc2b44d26\",bytes:29811,\n  sha256:\"fb9208ed58f9228df7a31c358217b75d165eca73d0bb7a4935aef5def8d1f52b\"};",
+      "after": "const AUTH={git_blob:\"4acdd86e853dc3bf40d9fe11f729f6d00f97904b\",bytes:103580,\n  sha256:\"9e2a573890fc70989592c926118560931ebab05a6fbea950ea73d8f6b2095784\"};",
+      "count": 1
+    },
+    {
+      "before": "Frozen pilot authority",
+      "after": "Frozen fanout authority",
+      "count": 1
+    },
+    {
+      "before": "a.basis===\"c955ccdde5a59a60755b8f9a928d803f83e366fa\"",
+      "after": "a.basis===\"98030fe93a6437ea7f0ab69c3dd9221345ecd844\"",
+      "count": 1
+    },
+    {
+      "before": "Accepted119 basis/scope",
+      "after": "Accepted121 basis/scope",
+      "count": 1
+    },
+    {
+      "before": "eq([observed.run,observed.job,observed.attempt,observed.head],\n  [49045232115,150860893863,1,\"c942238433d71260242794ecb906a8898216c654\"],\"Exact launched120 source\");\n const OUT=PREFIX+\"/runs/actions-\"+observed.run+\"-\"+observed.attempt;",
+      "after": "const JOBS=[150873493486,150873493678,150873493638,150873493770,150873493688,150873493771,150873493672,150873493615,150873493652,150873493682,150873493630,150873493649,150873493782,150873493726,150873493803,150873493684,150873493686,150873493840,150873493626,150873493667,150873493824,150873493872,150873495072,150873495079,150873495131,150873495167,150873495174,150873495166,150873495126,150873495270,150873495133,150873495232,150873496131,150873496210,150873496281,150873496295,150873496314,150873496354,150873496408,150873496467,150873496442,150873496477,150873497458,150873497520,150873497717,150873497711,150873497719,150873497761,150873497706,150873497736,150873497839,150873497901,150873498667,150873498759,150873498923,150873498919,150873498924,150873499003,150873499100,150873499007,150873499214,150873499234],batch=observed.batch;\n ok(integer(batch)&&batch>=0&&batch<62&&observed.job_name===\"quiet-batch-\"+batch,\"Exact observed batch name\");\n eq([observed.run,observed.job,observed.attempt,observed.head],\n  [49049073826,JOBS[batch],1,\"73c71f4e065d6fc675f422e6170cbe13c8411762\"],\"Exact launched122 batch source\");\n eq([v.batch,v.batch_count,decoded.header.batch,decoded.header.batch_count],[batch,62,batch,62],\"Envelope batch identity\");\n const OUT=PREFIX+\"/runs/actions-\"+observed.run+\"-\"+observed.attempt+\"-batch-\"+batch;",
+      "count": 1
+    },
+    {
+      "before": "Object.keys(fixed).length===68,\"Static68\"",
+      "after": "Object.keys(fixed).length===89,\"Static89\"",
+      "count": 1
+    },
+    {
+      "before": "\"hint_restore.json\",\"targets.json\"",
+      "after": "\"hint_source.json\",\"targets.json\"",
+      "count": 1
+    },
+    {
+      "before": "const target=get(\"targets.json\"),hints=get(\"mask_hints.json\"),pre=get(\"preflight.json\"),restored=get(\"hint_restore.json\");\n const selection=select(remaining,prior,hints.source.reply_frequencies),ids=a.selected_indices;\n eq(selection.targets.map(t=>t.index),ids,\"Independent selected16\");\n eq(target.targets,selection.targets,\"Independent reply-order targets\");",
+      "after": "const ps=a.pilot_source;\n for(const [key,path]of [[\"pilot_receipt\",ps.receipt],[\"pilot_candidate\",ps.candidate],\n  [\"pilot_masks\",ps.mask_hints],[\"pilot_preflight\",ps.preflight]]){\n  ok(typeof refs[key]===\"string\"&&Object.hasOwn(a.files,path),\"Pinned accepted pilot reference \"+key);\n  exact(refs[key],a.files[path],\"Accepted pilot \"+key);\n }\n const pilot=parse(refs.pilot_receipt),pilotCandidate=parse(refs.pilot_candidate),\n  shared=parse(refs.pilot_masks),oldPre=parse(refs.pilot_preflight);\n eq(pilot.proof_inputs,ps.proof_inputs,\"Exact accepted pilot30 closure\");\n ok(Object.keys(ps.proof_inputs).length===30,\"Accepted pilot30\");\n for(const[n,p]of Object.entries(ps.proof_inputs))eq(fixed[n],p,\"Prior cold current pin \"+n);\n ok(pilot.terminal_signature_sha256===\"ff1b9c1132c69f1b3539006b766fa5564cc3d5542ca5edf375fa2f3ec67c4ecf\",\"Exact accepted pilot digest\");\n ok(pilotCandidate.format===\"MAIN60-QUIET-H7-PILOT-CANDIDATE-V1\"\n  &&pilotCandidate.candidate_only===true&&pilotCandidate.complete_source===false\n  &&pilotCandidate.complete_candidate===true,\"Accepted pilot candidate scope\");\n eq(pilotCandidate.target_indices,pilot.complete_indices,\"Accepted pilot candidate domain\");\n eq(pilotCandidate.unknown_indices,[],\"Accepted pilot complete\");\n eq(Object.keys(pilotCandidate.entries).map(Number).sort((x,y)=>x-y),pilot.complete_indices,\"Accepted pilot entries\");\n const target=get(\"targets.json\"),hints=get(\"mask_hints.json\"),pre=get(\"preflight.json\"),restored=get(\"hint_source.json\");\n const selection=select(remaining,prior,pilot,hints.source.reply_frequencies),ids=a.batches[batch];\n eq(selection.batches,a.batches,\"Independent exact3918 partition\");\n eq(selection.target_batches[batch].map(t=>t.index),ids,\"Independent actual batch targets\");\n eq(target.targets,selection.target_batches[batch],\"Independent reply-order targets\");\n eq([target.batch,hints.batch,pre.batch],[batch,batch,batch],\"Fresh generated batch identity\");",
+      "count": 1
+    },
+    {
+      "before": "ok(ids.length===16&&tasks.size===16,\"Target count\");\n const expectedSelection={required_zero_count:selection.current_required_zero_count,quiet_zero_count:selection.current_quiet_zero_count,\n  quiet_xy_representatives:selection.quiet_xy_representatives,remaining_by_flag:remaining.remaining_by_flag,\n  maximum_targets:16,selected_indices:ids,xy_scheduling_only:true,certificate_or_coverage_claim:false};",
+      "after": "ok(ids.length===(batch===61?14:64)&&tasks.size===ids.length,\"Actual batch target count\");\n const expectedSelection={required_zero_count:selection.current_required_zero_count,quiet_zero_count:selection.current_quiet_zero_count,\n  remaining_by_flag:remaining.remaining_by_flag,prior_pilot_indices:pilot.complete_indices,\n  remaining_actual_quiet_count:3918,batch,batch_count:62,maximum_targets:64,selected_indices:ids,\n  all_actual_roots_partitioned:true,xy_scheduling_only:false,certificate_or_coverage_claim:false};",
+      "count": 1
+    },
+    {
+      "before": "target.frequency_hints_only===true&&target.symmetry_used_for_scheduling_only===true",
+      "after": "target.frequency_hints_only===true&&target.symmetry_used_for_scheduling_only===false&&target.all_actual_roots_partitioned===true",
+      "count": 1
+    },
+    {
+      "before": " const archivePath=OUT+\"/hints/xy001_positive.jsonl\",archivePin=part(a.archived_positive.pin);\n eq(v.reproducible_hint_files,{\"hints/xy001_positive.jsonl\":{...archivePin,full_in_artifact:true,\n  regenerable_from_pinned_archive:true,validity_adopted:false}},\"One exact reproducible journal artifact\");\n ok(restored.format===\"MAIN60-QUIET-H7-FANOUT-HINT-RESTORE-V1\"&&restored.candidate_only===true\n  &&restored.complete_source===false&&restored.historical_validity_adopted===false&&restored.source_code_executed===false,\"Hint restore scope\");\n eq(restored.source_archive,part(a.files[a.archived_positive.archive]),\"Original archive authority\");\n eq(restored.restored,archivePin,\"Restored original bytes\");\n ok(restored.restored_path===archivePath&&restored.source_member===\"work/positive.jsonl\",\"Exact private data-only restoration\");\n const prepared={...fixed,[archivePath]:archivePin,[OUT+\"/hint_restore.json\"]:mp(\"hint_restore.json\")};\n ok(Object.keys(prepared).length===70,\"Prepared70\");\n",
+      "after": " const archivePath=ps.mask_hints.replace(/\\/mask_hints\\.json$/,\"\")+\"/hints/xy001_positive.jsonl\",archivePin=part(a.archived_positive.pin);\n eq(v.reproducible_hint_files,{},\"All current hint bytes included in original envelope\");\n ok(restored.format===\"MAIN60-QUIET-H7-FANOUT-HINT-SOURCE-V1\"&&restored.candidate_only===true\n  &&restored.complete_source===false&&restored.batch===batch&&restored.shared_immutable_hints===true\n  &&restored.original_records===45689&&restored.proposal_masks===13042\n  &&restored.historical_validity_adopted===false&&restored.source_code_executed===false\n  &&restored.coverage_reconstructed===false,\"Shared hint source scope\");\n eq(restored.source_mask_hints,part(textPin(refs.pilot_masks)),\"Exact shared immutable masks\");\n eq(restored.source_preflight,part(textPin(refs.pilot_preflight)),\"Exact historical hint preflight\");\n ok(shared.format===\"MAIN60-QUIET-H7-PILOT-MASK-HINTS-V1\"&&shared.candidate_only===true\n  &&shared.complete_source===false&&shared.validity_adopted===false&&shared.coverage_reconstructed===false&&shared.native_queries===0,\"Historical hints are proposals only\");\n ok(oldPre.format===\"MAIN60-QUIET-H7-PILOT-PREFLIGHT-V1\"&&oldPre.complete_preflight===true\n  &&oldPre.runtime_restored===true,\"Historical hint preflight label\");\n eq(oldPre.mask_hints,part(textPin(refs.pilot_masks)),\"Historical exact mask pin\");\n eq(oldPre.inputs,shared.inputs,\"Historical hint input equality\");\n eq(hints.masks,shared.masks,\"Byte-bound shared mask content\");eq(hints.source,shared.source,\"Exact shared hint provenance\");\n const prepared={...fixed,[OUT+\"/hint_source.json\"]:mp(\"hint_source.json\")};\n ok(Object.keys(prepared).length===90,\"Prepared90\");\n",
+      "count": 1
+    },
+    {
+      "before": "eq(pre.hint_restore,mp(\"hint_restore.json\"),\"Restore report pin\")",
+      "after": "eq(pre.hint_source,mp(\"hint_source.json\"),\"Shared hint source pin\")",
+      "count": 1
+    },
+    {
+      "before": "hints.masks.length>0&&",
+      "after": "hints.masks.length===13042&&",
+      "count": 1
+    },
+    {
+      "before": "integer(origin.source_masks)&&origin.source_masks>0&&origin.source_masks<=hints.masks.length",
+      "after": "origin.source_masks===6777&&origin.transpose_hints_added===6265",
+      "count": 1
+    },
+    {
+      "before": "eq(piece.pin,prepared[path],\"Piece current pin\");",
+      "after": "eq(piece.pin,path===archivePath?archivePin:fixed[path],\"Piece immutable original pin\");eq(piece.pin,shared.inputs[path],\"Historical shared-hint input pin\");",
+      "count": 1
+    },
+    {
+      "before": "Object.keys(pins).length===73,\"Search73\"",
+      "after": "Object.keys(pins).length===93,\"Search93\"",
+      "count": 1
+    },
+    {
+      "before": "inputs:pins,targets:target.targets,profiles:a.profiles",
+      "after": "inputs:pins,batch,targets:target.targets,profiles:a.profiles",
+      "count": 1
+    },
+    {
+      "before": "counts[r.profile]<=128&&rootCounts[rk]<=8&&starts.size<384",
+      "after": "counts[r.profile]<=512&&rootCounts[rk]<=8&&starts.size<1536",
+      "count": 1
+    },
+    {
+      "before": "base_x:B,before_o6:D,target_indices:ids",
+      "after": "base_x:B,before_o6:D,batch,target_indices:ids",
+      "count": 1
+    },
+    {
+      "before": "report.targets===16&&report.complete_roots",
+      "after": "report.batch===batch&&report.targets===ids.length&&report.complete_roots",
+      "count": 1
+    },
+    {
+      "before": "\"Report closure73\"",
+      "after": "\"Report closure93\"",
+      "count": 1
+    },
+    {
+      "before": "pr.requested_stop===false&&pr.targets===16",
+      "after": "pr.requested_stop===false&&pr.batch===batch&&pr.targets===ids.length",
+      "count": 1
+    },
+    {
+      "before": "for(const[n,p]of Object.entries(a.files))if(n.startsWith(\"ordinary-5x5x5/\")||\n  [PREFIX+\"/cold.py\",PREFIX+\"/geometry.py\",src.receipt,src.remaining,src.report,src.seed].includes(n))coldPins[n]=part(p);",
+      "after": "for(const[n,p]of Object.entries(a.files))if(Object.hasOwn(ps.proof_inputs,n)||n===ps.receipt||n.startsWith(\"ordinary-5x5x5/\")||\n  [PREFIX+\"/cold.py\",PREFIX+\"/geometry.py\",src.receipt,src.remaining,src.report,src.seed].includes(n))coldPins[n]=part(p);",
+      "count": 1
+    },
+    {
+      "before": "Object.keys(coldPins).length===30,\"Cold30\"",
+      "after": "Object.keys(coldPins).length===40,\"Cold40\"",
+      "count": 1
+    },
+    {
+      "before": "cold.target_count===16&&cold.root_count",
+      "after": "cold.batch===batch&&cold.batch_count===62&&cold.target_count===ids.length&&cold.root_count",
+      "count": 1
+    },
+    {
+      "before": "\"Exact cold closure30\"",
+      "after": "\"Exact cold closure40\"",
+      "count": 1
+    },
+    {
+      "before": "run.whole_main60_complete===false,\"Run scope\"",
+      "after": "run.whole_main60_complete===false&&run.batch===batch&&run.batch_count===62,\"Run scope\"",
+      "count": 1
+    },
+    {
+      "before": "run.native_query_budget===384",
+      "after": "run.native_query_budget===1536",
+      "count": 1
+    },
+    {
+      "before": "selected_indices:ids,completed_indices:complete,unknown_indices:unknown,",
+      "after": "batch,batch_count:62,selected_indices:ids,completed_indices:complete,unknown_indices:unknown,",
+      "count": 1
+    },
+    {
+      "before": "closures:{static:68,prepared:70,search:73,cold:cold?30:null}",
+      "after": "closures:{static:89,prepared:90,search:93,cold:cold?40:null}",
+      "count": 1
+    }
+  ],
+  "decoder_replacements": [
+    {
+      "before": "function decodeMain60QuietH7PilotLog(log,u)",
+      "after": "function decodeMain60QuietH7FanoutLog(log,u,expectedBatch)",
+      "count": 1
+    },
+    {
+      "before": "MAIN60_QUIET_H7_PILOT",
+      "after": "MAIN60_QUIET_H7_FANOUT",
+      "count": 1
+    },
+    {
+      "before": "MAIN60-QUIET-H7-PILOT",
+      "after": "MAIN60-QUIET-H7-FANOUT",
+      "count": 2
+    },
+    {
+      "before": " const {ok,parse,same}=u,tag=\"MAIN60_QUIET_H7_FANOUT\",attempts=[];",
+      "after": " const {ok,parse,same}=u,tag=\"MAIN60_QUIET_H7_FANOUT\",attempts=[];\n ok(Number.isSafeInteger(expectedBatch)&&expectedBatch>=0&&expectedBatch<62,\"Expected source batch\");",
+      "count": 1
+    },
+    {
+      "before": "  ok(h.candidate_only===true&&h.complete_source===false,\"Envelope scope\");",
+      "after": "  ok(h.candidate_only===true&&h.complete_source===false,\"Envelope scope\");\n  ok(h.batch===expectedBatch&&h.batch_count===62,\"Exact envelope batch\");",
+      "count": 1
+    },
+    {
+      "before": "\"hint_restore.json\"",
+      "after": "\"hint_source.json\"",
+      "count": 1
+    },
+    {
+      "before": "ids.length<=16",
+      "after": "ids.length<=(expectedBatch===61?14:64)",
+      "count": 1
+    },
+    {
+      "before": "   ok(value.complete_exact_subset===active.header.complete_exact_subset&&value.all_target_roots_complete===active.header.all_target_roots_complete,\"Header subset identity\");",
+      "after": "   ok(value.batch===expectedBatch&&value.batch_count===62,\"Exact payload batch\");\n   ok(value.complete_exact_subset===active.header.complete_exact_subset&&value.all_target_roots_complete===active.header.all_target_roots_complete,\"Header subset identity\");",
+      "count": 1
+    },
+    {
+      "before": "   ok(u.object(value.reproducible_hint_files),\"Historical hint metadata\");\n   for(const[name,p]of Object.entries(value.reproducible_hint_files)){\n    ok(name===\"hints/xy001_positive.jsonl\",\"Only one regenerated journal\");\n    u.pinShape(p,5760370);\n    ok(p.full_in_artifact===true&&p.regenerable_from_pinned_archive===true&&p.validity_adopted===false,\"Hint-only artifact boundary\");\n   }\n",
+      "after": "   ok(u.object(value.reproducible_hint_files)&&Object.keys(value.reproducible_hint_files).length===0,\"No per-batch archive journal regeneration\");\n",
+      "count": 1
+    }
+  ],
+  "no_Python_or_native_replay": true
+}
