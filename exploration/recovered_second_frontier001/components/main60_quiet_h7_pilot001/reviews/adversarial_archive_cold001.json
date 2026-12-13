@@ -1,0 +1,281 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-ARCHIVE-TARGET-COLD-READONLY-REVIEW-V1",
+  "reviewer": "adversarial",
+  "status": "PASS",
+  "repository": "vltanh/lean4-tic-tac-toe",
+  "basis": "c955ccdde5a59a60755b8f9a928d803f83e366fa",
+  "scope": "Archive data restoration, accepted remaining-set selection, actual-board cold subset and current input closure. Search scheduling/admission is a separate peer review; outer lifecycle/export is root's scope.",
+  "pins": {
+    "authority": {
+      "git_blob": "e8ec59929a319a5638fde6fda4abdfbcc2b44d26",
+      "bytes": 29811,
+      "sha256": "fb9208ed58f9228df7a31c358217b75d165eca73d0bb7a4935aef5def8d1f52b"
+    },
+    "install_map": {
+      "git_blob": "a53dc7dc461239b459b9cbf2d6d001bc54a8fb0b",
+      "bytes": 4663,
+      "sha256": "cc1fdc1ece47f9fe6c8d71bbef6e3449dcbfd3309b63ad8ac10752f78ffa8e0c"
+    },
+    "core": {
+      "geometry.py": {
+        "git_blob": "8193498774a03f8d7b9e498807ba12f498ebe4a7",
+        "bytes": 7222,
+        "sha256": "7ece58a8333f49f0f2e5683bde21867f7023c13950793a89ee5afcc3b84c3050"
+      },
+      "boundary.py": {
+        "git_blob": "4979efe10e71d6a7ea0f70d94d25751f88ff890c",
+        "bytes": 16782,
+        "sha256": "ec3e7b0eab6dec9890ccf59775ea1457cdeb5de42bf1a816dc3bd9a213456291"
+      },
+      "prepare.py": {
+        "git_blob": "914d4fb0cb6dfe06f8ed3b4386dfbeca9b76a446",
+        "bytes": 3919,
+        "sha256": "4257ef17b85dc056917e3285546bfc817ccbacdc46935391da6f9cd64113b717"
+      },
+      "search.py": {
+        "git_blob": "52c3b9ee4d398e1c1a0f3280401e5543697c734b",
+        "bytes": 15432,
+        "sha256": "de4b8d0fd14d0604a3560f4010f07bff3caf5061a2ddb70db146af151b792a87"
+      },
+      "cold.py": {
+        "git_blob": "1fb9ffeadba87fc812c9f4e1f523925012917b27",
+        "bytes": 9677,
+        "sha256": "dd089834b55ffa90dedb0d292362ea9e3c9f02d0adaec406943e59567c258481"
+      }
+    },
+    "mechanical_delta": {
+      "git_blob": "2340a44d8632fce31bcd4da0c8ef5826c4a0af38",
+      "bytes": 42183,
+      "sha256": "a96f7de3e06fef3f479487a4858318cde8f896747a5c457c7101e1c39c38d84f"
+    },
+    "independent_geometry": {
+      "git_blob": "b35adce95dc36b1e7c5c690f7a35feefc5143fbd",
+      "bytes": 3775,
+      "sha256": "574c5ccd0463a358cf382c6134c22343c1f65a53cdbb60e794bb2077413d4392"
+    },
+    "independent_geometry_result": {
+      "git_blob": "b0eae64c4b20f366c32e49ff95afa069ecd1a7df",
+      "bytes": 6123,
+      "sha256": "abf206452613fda2f5c17ef2912f097ee46823d1b00c862c8365e40003294190"
+    }
+  },
+  "source_measurement": {
+    "receipt": {
+      "git_blob": "67e69bab91c92e657c3870801b652a879b7472d1",
+      "bytes": 52809,
+      "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5"
+    },
+    "remaining": {
+      "git_blob": "39c457046999b18add5e524f714fb02f894bba62",
+      "bytes": 54333,
+      "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+    },
+    "report": {
+      "git_blob": "89ef9e80c5b01b8e36760c4bef5661750f688a28",
+      "bytes": 57638,
+      "sha256": "9399e90c0b832a8b033e6a204b34910ea625e09480b7bcebe0e47501e2475a3e"
+    },
+    "seed": {
+      "git_blob": "5563571bf5ed207a300539e3248e531854ced09a",
+      "bytes": 52364,
+      "sha256": "7626bbc2af537c4094b8a7725feb7b80c4eab98a82103bf70b8ac8320a792dbf"
+    },
+    "proof_inputs": 258,
+    "covered": 7153175,
+    "required_remaining": 7059,
+    "remaining_by_flag": {
+      "0": 3934,
+      "1": 11,
+      "2": 3121,
+      "3": 4
+    },
+    "root_accepted_checkpoint": "c955ccdde5a59a60755b8f9a928d803f83e366fa"
+  },
+  "mechanical_reproduction": [
+    {
+      "file": "geometry.py",
+      "edits": 4,
+      "replacement_counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pin": {
+        "git_blob": "8193498774a03f8d7b9e498807ba12f498ebe4a7",
+        "bytes": 7222,
+        "sha256": "7ece58a8333f49f0f2e5683bde21867f7023c13950793a89ee5afcc3b84c3050"
+      },
+      "exact_readback": true
+    },
+    {
+      "file": "boundary.py",
+      "edits": 21,
+      "replacement_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pin": {
+        "git_blob": "4979efe10e71d6a7ea0f70d94d25751f88ff890c",
+        "bytes": 16782,
+        "sha256": "ec3e7b0eab6dec9890ccf59775ea1457cdeb5de42bf1a816dc3bd9a213456291"
+      },
+      "exact_readback": true
+    },
+    {
+      "file": "prepare.py",
+      "edits": 8,
+      "replacement_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pin": {
+        "git_blob": "914d4fb0cb6dfe06f8ed3b4386dfbeca9b76a446",
+        "bytes": 3919,
+        "sha256": "4257ef17b85dc056917e3285546bfc817ccbacdc46935391da6f9cd64113b717"
+      },
+      "exact_readback": true
+    },
+    {
+      "file": "search.py",
+      "edits": 9,
+      "replacement_counts": [
+        1,
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "pin": {
+        "git_blob": "52c3b9ee4d398e1c1a0f3280401e5543697c734b",
+        "bytes": 15432,
+        "sha256": "de4b8d0fd14d0604a3560f4010f07bff3caf5061a2ddb70db146af151b792a87"
+      },
+      "exact_readback": false
+    },
+    {
+      "file": "cold.py",
+      "edits": 14,
+      "replacement_counts": [
+        1,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pin": {
+        "git_blob": "1fb9ffeadba87fc812c9f4e1f523925012917b27",
+        "bytes": 9677,
+        "sha256": "dd089834b55ffa90dedb0d292362ea9e3c9f02d0adaec406943e59567c258481"
+      },
+      "exact_readback": true
+    }
+  ],
+  "independent_geometry": {
+    "endpoint_lines": 109,
+    "remaining_indices_classified": 7059,
+    "quiet_xy_representatives": 2004,
+    "targets": 16,
+    "selected_indices": [
+      99,
+      59450,
+      185232,
+      522863,
+      661505,
+      815534,
+      1131997,
+      1640663,
+      2349886,
+      2647001,
+      2900820,
+      5892533,
+      6942821,
+      6993475,
+      7057695,
+      7158645
+    ],
+    "all_selected_quiet": true,
+    "legal_initial_replies_per_target": 112,
+    "full_remaining_flags_match": true,
+    "selected_reference_boards_match": true,
+    "symmetry_used_for_scheduling_only": true
+  },
+  "checks": [
+    "All five private core texts mechanically reproduce from the frozen literal-four donor. The final outer-only revision leaves their bytes and the 57 old input pins unchanged.",
+    "The pinned successful Literal4 receipt, verification report, remaining list and seed mutually bind exact hashes and the 258-input accepted measurement. Every remaining colex board was independently classified; the deterministic 16 representatives and all board coordinates match.",
+    "Only one historical journal is restored as hint data. The authenticated archive names 16 ordered contiguous gzip parts and the exact 5,760,370-byte journal. Each range, final gzip/raw payload and journal bytes are checked before installation; archived Python is never executed. This review authenticated the archive metadata and range pins without re-downloading or replaying the large archive.",
+    "The 45,689 ordered original records are structurally normalized and deduplicated, with exact byte/count/hash checks. Their masks, transposes and reply frequencies remain proposals. Preparation performs a separate fresh public positive/occupied-support smoke; no historical selector or certificate validity is adopted.",
+    "The independent cold checker imports no discovery code. It requires exact selected indices, disjoint completed/UNKNOWN partition, a legal actual O7 reply and a flat certificate at each accepted X7/O7 board. Every accepted terminal is publicly checked. Finite nodes are rejected by this pilot.",
+    "Every admitted root receives a continued pure game fixture. O wins do not end this check; DRAW requires the full 125-cell board. Runtime restoration, loaded Python pins and final file rehashes remain enforced.",
+    "The authority has 68 static inputs, restoration adds two for 70, search adds three for 73, and the independent cold closure contains 30. All 17 frozen public dependencies match the independently held repair002 public boundary."
+  ],
+  "outer_revision": {
+    "current_driver": {
+      "git_blob": "58cdb053211f4dc6155f4d4db2b614a785a48ea0",
+      "bytes": 20308,
+      "sha256": "58bfbb8f7acf185f52044efaf4014e35248bc908136a892e4aaaea512c44d53c"
+    },
+    "current_delta": {
+      "git_blob": "2340a44d8632fce31bcd4da0c8ef5826c4a0af38",
+      "bytes": 42183,
+      "sha256": "a96f7de3e06fef3f479487a4858318cde8f896747a5c457c7101e1c39c38d84f"
+    },
+    "scope": "Bound for identity only; root owns the optional target-header parsing/export catch review."
+  },
+  "limits": {
+    "rss_kib": 245760,
+    "setup_seconds": 600,
+    "profiles": 3,
+    "seconds_per_profile": 170,
+    "starts_per_profile": 128,
+    "starts_per_target_profile": 8,
+    "total_starts": 384,
+    "cold_seconds": 600
+  },
+  "not_performed": [
+    "Python or native execution",
+    "certificate/source replay",
+    "coverage reconstruction",
+    "large historical journal decode",
+    "outer workflow execution"
+  ],
+  "conclusion": "No blocker in the reviewed archive/selection/cold boundary. Any new source claim still requires the fresh Actions cold subset receipt; no whole-main60 or opening completion follows from this review."
+}

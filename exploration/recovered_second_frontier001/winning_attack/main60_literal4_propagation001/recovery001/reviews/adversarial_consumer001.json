@@ -1,0 +1,125 @@
+{
+  "format": "MAIN60-LITERAL4-RECOVERY-ADDITIVE-READONLY-REVIEW-V1",
+  "reviewer": "adversarial",
+  "status": "PASS",
+  "basis": "c955ccdde5a59a60755b8f9a928d803f83e366fa",
+  "scope": "Semantic/current-pin review of the successful corrected Literal4 recovery consumer. Root already independently decoded and accepted the original source run; this is additive evidence.",
+  "pins": {
+    "consumer": {
+      "git_blob": "38537c9311c9fe0ee79203fa0cdd3490d430e205",
+      "bytes": 22937,
+      "sha256": "d24e67b6cd4d9f321de520f2a54c301a2db0f3f1356e223caa55cd645a727059"
+    },
+    "references": {
+      "git_blob": "73cb9ecac23c9a3a4192ee62b4c9325a119d34f9",
+      "bytes": 5472,
+      "sha256": "6890fef6ef38ea9f6dffbee80813f75abda3fa43537a6d88c956d270db89b1ac"
+    },
+    "actual_result": {
+      "git_blob": "b3fe48a17420b7254f904212c6629150b88197c7",
+      "bytes": 6459,
+      "sha256": "b8df12c9e73563782676df1c37886a30a3a54e84797b03e413c9ee7749f77c1b"
+    },
+    "regression": {
+      "git_blob": "dd66b7054dd9c7043962619a26351be10e7e2e01",
+      "bytes": 5040,
+      "sha256": "d4cb956fae64bb2b1131b27b226ca3d09bd27ae2cf414f1be44695bb74bcd699"
+    },
+    "regression_result": {
+      "git_blob": "86fb2c69b0d6e0eea2f935764e757eeb1df8cbf8",
+      "bytes": 4854,
+      "sha256": "9abfbd98aa64d8994c6a20badd94ba11a40059bc0619f5dd719f8d1fae708cf1"
+    },
+    "actual_journal": {
+      "git_blob": "7f718e5a17a9b912e821c3a2827a50dce6981cfb",
+      "bytes": 4035,
+      "sha256": "71babdc58653621a1af3e8dda43c7419361596cfd5f179c255f6751bdac13ddc"
+    }
+  },
+  "source": {
+    "run": 49042136468,
+    "job": 150850823983,
+    "attempt": 1,
+    "head": "621380271e4b2177dceab1d61e220ba083f1cfb1"
+  },
+  "independent_checks": {
+    "format": "MAIN60-LITERAL4-ADDITIVE-READONLY-CHECKS-V1",
+    "static_inputs": 197,
+    "restored_inputs": 50,
+    "fresh_inputs": 258,
+    "journal_records": 4,
+    "journal_pin": {
+      "git_blob": "7f718e5a17a9b912e821c3a2827a50dce6981cfb",
+      "bytes": 4035,
+      "sha256": "71babdc58653621a1af3e8dda43c7419361596cfd5f179c255f6751bdac13ddc"
+    },
+    "chain_tip": "39889d2b238a5f0e6436af89195ffbf8cc7e062f1df593644d7a00af31681b57",
+    "source_terminal_digest": "c9f1303de0d7040bf1ebc193a8567c22fbe34b3885bcb109ecc42719725be055",
+    "records": [
+      {
+        "index": 2369,
+        "native_witness": 2369,
+        "gain": 3,
+        "reply": 24
+      },
+      {
+        "index": 2373,
+        "native_witness": 2373,
+        "gain": 1,
+        "reply": 24
+      },
+      {
+        "index": 1088383,
+        "native_witness": 1088383,
+        "gain": 1,
+        "reply": 104
+      },
+      {
+        "index": 1088405,
+        "native_witness": 1088405,
+        "gain": 2,
+        "reply": 104
+      }
+    ],
+    "gain": 7,
+    "removed_indices": [
+      2369,
+      2373,
+      1088383,
+      1088405,
+      1088406,
+      5597579,
+      6199047
+    ],
+    "remaining_count": 7059,
+    "remaining_by_flag": {
+      "0": 3934,
+      "1": 11,
+      "2": 3121,
+      "3": 4
+    },
+    "independent_remaining_geometry": {
+      "git_blob": "b0eae64c4b20f366c32e49ff95afa069ecd1a7df",
+      "bytes": 6123,
+      "sha256": "abf206452613fda2f5c17ef2912f097ee46823d1b00c862c8365e40003294190"
+    },
+    "native_or_certificate_replay": false
+  },
+  "findings": [
+    "The consumer binds the corrected immutable authority, separately observed run/job identity, workflow path and successful mandatory steps. Every exported member is authenticated before semantic use; unsuccessful or receipt-free runs return PARTIAL_EVIDENCE_ONLY without accepted gain.",
+    "Historical cross and self-XY closures are reconstructed by exact pin maps. The fresh preparation/seed/lease derive 197 static, 173 cross-static, 175 historical, 224 prior, 256 seed and 258 prepared inputs. Actual successful receipt/report metadata was independently fetched and its 197 fixed plus 50 restored pin entries were matched.",
+    "All four source allocations are tied to the completed literal source and its terminal digest. The recovery checker validates canonical hash-chain records, actual/colex origin boards, legal O replies, fresh positive native witness boards, zero-gain semantics and fsync/admission provenance reported by the pinned producer.",
+    "The four actual journal records were independently fetched from checkpoint119, rehashed and walked. Their allocations equal the source payloads; all literal/native witnesses round-trip and are disjoint from their actual O boards. Gains 3+1+1+2 total seven; the seven removed indices match the accepted old/new remaining lists.",
+    "The final remaining set was independently classified by a separate endpoint-generated 109-line geometry pass: 7,059 required zeros comprise 3,934 quiet, 3,121 single-four and four forks; eleven actual X wins remain excluded. This is metadata/geometry validation, not replay of 45,693 certificate rows.",
+    "Measurement and independent fresh verification must agree on complete selector/retained/classification hashes, counts, remaining bytes, runtime restoration and all actual witness counters. The recovered result explicitly says binary arrays remain artifact-only and were not rehashed by this consumer.",
+    "Receipt and completion fields are exact and candidate-only. No complete main60 or opening claim is promoted. All 35 focused semantic mutations and the positive fixture were inspected; the existing suite was not rerun."
+  ],
+  "limitations": {
+    "native_execution": false,
+    "certificate_replay": false,
+    "large_array_rehash": false,
+    "full_original_log_decode_repeated": false,
+    "entire_semantic_regression_reexecuted": false
+  },
+  "conclusion": "No blocker found. The accepted +7 candidate-coverage result and its exact current closure are consistently represented; this audit adds no source-completion claim."
+}

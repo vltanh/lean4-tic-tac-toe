@@ -1,0 +1,38 @@
+[
+  {
+    "batch": 8,
+    "source_job": 150821770903,
+    "range_parts": 12,
+    "journal_bytes": 11799569,
+    "all_original_member_pins_match": true,
+    "fresh_log_header_matches": true,
+    "root_full_journal_reassembled": false
+  },
+  {
+    "batch": 9,
+    "source_job": 150821770898,
+    "range_parts": 11,
+    "journal_bytes": 10848236,
+    "all_original_member_pins_match": true,
+    "fresh_log_header_matches": true,
+    "root_full_journal_reassembled": false
+  },
+  {
+    "batch": 10,
+    "source_job": 150821771100,
+    "range_parts": 12,
+    "journal_bytes": 12158521,
+    "all_original_member_pins_match": true,
+    "fresh_log_header_matches": true,
+    "root_full_journal_reassembled": false
+  },
+  {
+    "batch": 11,
+    "source_job": 150821770965,
+    "range_parts": 11,
+    "journal_bytes": 11511422,
+    "all_original_member_pins_match": true,
+    "fresh_log_header_matches": true,
+    "root_full_journal_reassembled": false
+  }
+]

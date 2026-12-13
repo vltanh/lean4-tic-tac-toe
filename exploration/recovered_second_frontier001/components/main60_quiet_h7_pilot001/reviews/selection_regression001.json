@@ -1,0 +1,101 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-SELECTION-REGRESSION-V1",
+  "source": {
+    "git_blob": "dcfa4d7ccb481c663427fedf30d99645aa9d12f4",
+    "bytes": 5350,
+    "sha256": "37eedfe76358d48821a6181d34624f9ca35591a7fbfa608566e034bb07fa7b84"
+  },
+  "remaining": {
+    "git_blob": "39c457046999b18add5e524f714fb02f894bba62",
+    "bytes": 54333,
+    "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+  },
+  "receipt": {
+    "git_blob": "67e69bab91c92e657c3870801b652a879b7472d1",
+    "bytes": 52809,
+    "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5"
+  },
+  "cases": [
+    {
+      "name": "exact accepted remaining selects16",
+      "result": "PASS"
+    },
+    {
+      "name": "frequency changes replies but not target identities",
+      "result": "PASS"
+    },
+    {
+      "name": "duplicate zero rank",
+      "result": "PASS"
+    },
+    {
+      "name": "boolean zero rank",
+      "result": "PASS"
+    },
+    {
+      "name": "out-of-domain rank",
+      "result": "PASS"
+    },
+    {
+      "name": "wrong quiet count",
+      "result": "PASS"
+    },
+    {
+      "name": "extra flag key",
+      "result": "PASS"
+    },
+    {
+      "name": "unvalidated old receipt",
+      "result": "PASS"
+    },
+    {
+      "name": "old baseline coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "fresh input count changed",
+      "result": "PASS"
+    },
+    {
+      "name": "source claim promoted",
+      "result": "PASS"
+    },
+    {
+      "name": "remaining length mismatch",
+      "result": "PASS"
+    },
+    {
+      "name": "noncanonical frequency key",
+      "result": "PASS"
+    },
+    {
+      "name": "negative hint frequency",
+      "result": "PASS"
+    },
+    {
+      "name": "nonintegral hint frequency",
+      "result": "PASS"
+    }
+  ],
+  "total": 15,
+  "passed": 15,
+  "execution": "Pure V8 only; no Python, native Finder or certificate replay.",
+  "selected_indices": [
+    99,
+    59450,
+    185232,
+    522863,
+    661505,
+    815534,
+    1131997,
+    1640663,
+    2349886,
+    2647001,
+    2900820,
+    5892533,
+    6942821,
+    6993475,
+    7057695,
+    7158645
+  ]
+}

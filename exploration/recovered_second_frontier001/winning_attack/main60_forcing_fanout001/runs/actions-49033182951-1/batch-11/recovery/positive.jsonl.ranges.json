@@ -1,0 +1,101 @@
+{
+  "format": "MAIN60-FORCING-FANOUT-JOURNAL-RANGES-V1",
+  "original_path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/materialized/positive.jsonl",
+  "original": {
+    "bytes": 11511422,
+    "sha256": "0e62fcea3442a7b0c78272ea031f22d7e3ac63f0683e5fb3d78bdcefa8324400",
+    "computed_git_blob": "ed7f98d3a2d5021da82b5c3cb47ce06c0b72c85c"
+  },
+  "single_blob_created": false,
+  "range_bytes": 1048576,
+  "parts": [
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0000.bin",
+      "offset": 0,
+      "bytes": 1048576,
+      "sha256": "1f6518df8115f55f20a2408d3c23971569f87faa5abc53ba7b3cbe8c08c56f66",
+      "git_blob": "349c2772dd0895daf10a1136e4ec751c6b919f93"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0001.bin",
+      "offset": 1048576,
+      "bytes": 1048576,
+      "sha256": "d21e6d94a12011e4d10e54a7779c01da58af83c21082937ea831ecba23314203",
+      "git_blob": "112567bbb7527ec810b88c89e95218d46a849ce0"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0002.bin",
+      "offset": 2097152,
+      "bytes": 1048576,
+      "sha256": "35b3ed981aa74451d15908a6393ef83c41cb78e8bd133a12aa893eada4386d66",
+      "git_blob": "273fed72fdf074b3a91b0fd188b2f4cd2c6ea1bb"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0003.bin",
+      "offset": 3145728,
+      "bytes": 1048576,
+      "sha256": "b8b3b83e9a6e3885010d7033a6267f8962af381c55167f9e5108a2213f027db9",
+      "git_blob": "5d043a19ff36f85eb190ffc65e5fda639eddb94f"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0004.bin",
+      "offset": 4194304,
+      "bytes": 1048576,
+      "sha256": "de1cadf1283826fdfbd517ae3e72304bbafa85d6f0fc0cae97d3c539a95f21cb",
+      "git_blob": "a79452bc1723fb013ce74159abd52def0b893c11"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0005.bin",
+      "offset": 5242880,
+      "bytes": 1048576,
+      "sha256": "959efd1486a14af80f321598db1647c6e72b942389db24d00510ded553d611cb",
+      "git_blob": "489c3fe959df55e2db9da8c3a4bc4893a66aad27"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0006.bin",
+      "offset": 6291456,
+      "bytes": 1048576,
+      "sha256": "aa47a30461e6f19d0835319753b12aab7df7ad7f98050f8cc6c71c2d0c060e03",
+      "git_blob": "348904d22d2334eb49129c0cb07113816b8fd510"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0007.bin",
+      "offset": 7340032,
+      "bytes": 1048576,
+      "sha256": "47f4af9b397f9d9de297a2a83d703e5711b4ecbba1627e27a85549bec2365fb5",
+      "git_blob": "b1a82c2a85128ce18f83640e20b24175c8579fa7"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0008.bin",
+      "offset": 8388608,
+      "bytes": 1048576,
+      "sha256": "b6a3707c2353148aab13a1b8d3b49615e664b328dcba25d6f1338780291df979",
+      "git_blob": "8b337109e44fd2d5426bf3bb97e5b87e03a4a9ce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0009.bin",
+      "offset": 9437184,
+      "bytes": 1048576,
+      "sha256": "d58badf01a210bb11960e11fdfc0a3912ccb1fe25b3ea753e10827a69eeffed1",
+      "git_blob": "02fa7643bdc27a6a1eb16691121ba519d987bdda"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/winning_attack/main60_forcing_fanout001/runs/actions-49033182951-1/batch-11/recovery/positive.jsonl.parts/0010.bin",
+      "offset": 10485760,
+      "bytes": 1025662,
+      "sha256": "498220c8275c51eeb90ee3c48ca471f4fd9930cd8cd18a40bfe709bdadce70cd",
+      "git_blob": "e4fbbe5979c5edda6b514050cef2892d0a33553e"
+    }
+  ],
+  "source_gzip": {
+    "bytes": 2266109,
+    "sha256": "0e975d3b687549190df13cea1a43b6761e8949862da2cb852990f1546f954d2e",
+    "git_blob": "8ca1a59fae7fe98151d20f1eeabf24b999ac12e4"
+  },
+  "source_log": {
+    "bytes": 3143414,
+    "sha256": "2f023925fd4db4a2933205081f9c78add0fbd274b727f5d74eab6bd3ebc01a74",
+    "git_blob": "3800c91cc3eb66e16991b312a55b564c751ef2cb"
+  },
+  "restoration": "Concatenate parts in listed order after checking each exact byte count/SHA256/Git blob; require contiguous offsets and verify final original byte count/SHA256/computed Git identity. Original journal bytes are preserved unchanged; these ranges confer no new certificate validity."
+}

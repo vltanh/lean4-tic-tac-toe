@@ -1,0 +1,395 @@
+{
+  "format": "MAIN60-QUIET-H7-PILOT-SELECTION-REFERENCE-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "source_remaining": {
+    "git_blob": "39c457046999b18add5e524f714fb02f894bba62",
+    "bytes": 54333,
+    "sha256": "2e95423bd3687f9892ef6019c4cccf982d438f5fb278f0e4528c59efb5df137b"
+  },
+  "source_receipt": {
+    "git_blob": "67e69bab91c92e657c3870801b652a879b7472d1",
+    "bytes": 52809,
+    "sha256": "e7de982fd3b393b5d1095c5b442aff7e6d69bcbd40733a920cf26f0843decee5"
+  },
+  "lines": 109,
+  "required_zero_count": 7059,
+  "quiet_zero_count": 3934,
+  "quiet_xy_representatives": 2004,
+  "maximum_targets": 16,
+  "selected_indices": [
+    99,
+    59450,
+    185232,
+    522863,
+    661505,
+    815534,
+    1131997,
+    1640663,
+    2349886,
+    2647001,
+    2900820,
+    5892533,
+    6942821,
+    6993475,
+    7057695,
+    7158645
+  ],
+  "selected_boards": [
+    {
+      "index": 99,
+      "x7": [
+        0,
+        1,
+        6,
+        7,
+        9,
+        11,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 166084,
+      "selection_ordinal": 0
+    },
+    {
+      "index": 59450,
+      "x7": [
+        0,
+        1,
+        15,
+        16,
+        18,
+        41,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 1210195,
+      "selection_ordinal": 1
+    },
+    {
+      "index": 185232,
+      "x7": [
+        0,
+        1,
+        25,
+        28,
+        40,
+        52,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 1088526,
+      "selection_ordinal": 2
+    },
+    {
+      "index": 522863,
+      "x7": [
+        0,
+        1,
+        6,
+        12,
+        22,
+        68,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 3135925,
+      "selection_ordinal": 3
+    },
+    {
+      "index": 661505,
+      "x7": [
+        0,
+        1,
+        55,
+        56,
+        59,
+        71,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 4427754,
+      "selection_ordinal": 4
+    },
+    {
+      "index": 815534,
+      "x7": [
+        0,
+        1,
+        6,
+        7,
+        23,
+        75,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 3185834,
+      "selection_ordinal": 5
+    },
+    {
+      "index": 1131997,
+      "x7": [
+        0,
+        1,
+        15,
+        69,
+        71,
+        80,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 4512148,
+      "selection_ordinal": 6
+    },
+    {
+      "index": 1640663,
+      "x7": [
+        0,
+        1,
+        42,
+        69,
+        78,
+        87,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 1818370,
+      "selection_ordinal": 7
+    },
+    {
+      "index": 2349886,
+      "x7": [
+        0,
+        1,
+        39,
+        42,
+        53,
+        96,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 5428061,
+      "selection_ordinal": 8
+    },
+    {
+      "index": 2647001,
+      "x7": [
+        0,
+        1,
+        14,
+        88,
+        89,
+        98,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 5812884,
+      "selection_ordinal": 9
+    },
+    {
+      "index": 2900820,
+      "x7": [
+        0,
+        1,
+        7,
+        42,
+        95,
+        100,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 5228428,
+      "selection_ordinal": 10
+    },
+    {
+      "index": 5892533,
+      "x7": [
+        0,
+        1,
+        43,
+        68,
+        98,
+        118,
+        120
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 5893981,
+      "selection_ordinal": 11
+    },
+    {
+      "index": 6942821,
+      "x7": [
+        0,
+        1,
+        14,
+        24,
+        64,
+        120,
+        124
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 7057865,
+      "selection_ordinal": 12
+    },
+    {
+      "index": 6993475,
+      "x7": [
+        0,
+        1,
+        24,
+        51,
+        86,
+        120,
+        124
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 7057939,
+      "selection_ordinal": 13
+    },
+    {
+      "index": 7057695,
+      "x7": [
+        0,
+        1,
+        49,
+        59,
+        104,
+        120,
+        124
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 7080572,
+      "selection_ordinal": 14
+    },
+    {
+      "index": 7158645,
+      "x7": [
+        0,
+        1,
+        96,
+        106,
+        120,
+        123,
+        124
+      ],
+      "before_o6": [
+        4,
+        31,
+        33,
+        60,
+        62,
+        91
+      ],
+      "xy_image_index": 7159623,
+      "selection_ordinal": 15
+    }
+  ],
+  "reply_orders_pending_hint_preparation": true,
+  "xy_scheduling_only": true,
+  "certificate_or_coverage_claim": false
+}

@@ -1,0 +1,327 @@
+{
+  "format": "MAIN60-ALL-RESIDUAL-H8-CORE-DELTA-V1",
+  "candidate_only": true,
+  "source_or_certificate_execution": false,
+  "files": {
+    "boundary.py": {
+      "donor": {
+        "git_blob": "1196292ad11a2e255f076854a96fc1e1fd7527eb",
+        "bytes": 16718,
+        "sha256": "6908170a2642b38a3151cd9485a9a77fcbd2d81a50306fea2d79306512e202e7"
+      },
+      "target": {
+        "git_blob": "e03d581ab6b8c638d01e01b88924c8e1341da858",
+        "bytes": 18880,
+        "sha256": "757ab7e600603c4a365c616421c4db78318e30253a4f8fdd3b29082283c1bf0f"
+      },
+      "edits": [
+        {
+          "old": "\"\"\"Pinned main60 batch0 residuals, exact actual H8 boards and public admission.\"\"\"",
+          "new": "\"\"\"Pinned all-batch residual H8 boards, immutable source projection and fresh admission.\"\"\""
+        },
+        {
+          "old": "EXPECTED={\"parents\":128,\"complete_parents\":122,\"known_bindings\":14202,\n          \"finite_H8_children\":0,\"unknown_bindings\":6,\"unknown_boards\":4,\n          \"quiet_unknown\":4,\"forced_unknown\":0,\"repair_parents\":6,\n          \"selected_old_siblings\":660}\nREPAIR_PARENTS=(2459,2817,2903,2908,6478,6480)\n",
+          "new": "EXPECTED={\"parents\":96,\"complete_parents\":0,\"known_bindings\":10526,\"finite_H8_children\":0,\"unknown_bindings\":130,\"unknown_boards\":74,\"quiet_unknown\":74,\"forced_unknown\":0,\"repair_parents\":96,\"selected_old_siblings\":10526}\nREPAIR_PARENTS=tuple([2459,2817,2903,2908,6478,6480,6484,6527,6915,120220,149698,558692,636223,690182,690263,854893,1089799,1089868,1089874,1128938,1311418,1466933,1503870,1503939,1503945,2556559,2556628,2556634,2764228,2808583,2810347,2845328,2845421,2851218,2853610,2853633,2913935,3009353,3211988,3254568,3255405,3255423,3323329,3323398,3323404,3338449,3338793,3351982,3355573,3364728,3379389,3379733,3380217,3380218,3380220,3380231,3380242,3380849,3380873,3381154,3381178,3381508,3395872,3396727,3454258,3833231,4422644,4422713,4422719,4552099,5773933,5917169,5918573,5918597,6027582,6914709,6914778,6914784,7037057,7057324,7058728,7058752,7153713,7153729,7153735,7153736,7153767,7153782,7153788,7153792,7153793,7153802,7160139,7160144,7160153,7160228])\n"
+        },
+        {
+          "old": "def authenticate(expected):\n    raw=(HERE/\"authority.json\").read_bytes()\n    assert hashlib.sha256(raw).hexdigest()==expected\n    spec=read(raw)\n    assert spec[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-AUTHORITY-V1\"\n    assert spec[\"candidate_only\"] is True and spec[\"complete_source\"] is False\n    assert spec[\"basis\"]==\"e918598d8c4b35ef1049cf05f257120f97d1ab13\"\n    assert spec[\"source_head\"]==\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\"\n    assert spec[\"source_run\"]==49033182951 and spec[\"source_job\"]==150821770573\n    assert spec[\"source_batch\"]==0 and spec[\"source_attempt\"]==1\n    assert spec[\"prefix\"]==str(HERE.relative_to(ROOT))\n    assert spec[\"repair_parent_indices\"]==list(REPAIR_PARENTS)\n    assert spec[\"base_x\"]==sorted(g.BASE) and spec[\"before_o6\"]==sorted(g.BEFORE)\n    assert spec[\"expected\"]==EXPECTED and spec[\"profiles\"]==PROFILES and spec[\"limits\"]==LIMITS\n    assert spec[\"new_H9_expansion\"] is False\n    for name,pin in spec[\"files\"].items():\n        assert meta(safe(name))==part(pin),name\n    for name in spec[\"absent_initializers\"]:\n        path=ROOT/name;assert path.resolve()==path and not path.exists(),name\n    assert len(spec[\"public_files\"])==17 and len(spec[\"native_files\"])==2\n    assert all(n in spec[\"files\"] for n in spec[\"public_files\"]+spec[\"native_files\"])\n    assert set(spec[\"seed_files\"])=={\"candidate\",\"receipt\",\"targets\",\"report\",\"missing\",\n                                    \"recovery\",\"structural\",\"seed_map\"}\n    assert spec[\"old_receipts_are_not_mathematical_premises\"] is True\n    assert all(n in spec[\"files\"] for n in spec[\"seed_files\"].values())\n    assert spec[\"assessment\"] in spec[\"files\"]\n    return spec\n\n",
+          "new": "def authenticate(expected):\n    raw=(HERE/\"authority.json\").read_bytes()\n    assert hashlib.sha256(raw).hexdigest()==expected\n    spec=read(raw)\n    assert spec[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-AUTHORITY-V1\"\n    assert spec[\"candidate_only\"] is True and spec[\"complete_source\"] is False\n    assert spec[\"source_run\"]==49033182951 and spec[\"source_attempt\"]==1\n    assert spec[\"source_head\"]==\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\"\n    assert spec[\"observer_run\"]==49039922485 and spec[\"observer_job\"]==150843610774\n    assert spec[\"observer_head\"]==\"b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa\"\n    assert spec[\"prefix\"]==str(HERE.relative_to(ROOT))\n    assert spec[\"repair_parent_indices\"]==list(REPAIR_PARENTS)\n    assert spec[\"base_x\"]==sorted(g.BASE) and spec[\"before_o6\"]==sorted(g.BEFORE)\n    assert spec[\"expected\"]==EXPECTED and spec[\"profiles\"]==PROFILES and spec[\"limits\"]==LIMITS\n    assert spec[\"new_H9_expansion\"] is False and spec[\"old_receipts_are_not_mathematical_premises\"] is True\n    for name,pin in spec[\"files\"].items():assert meta(safe(name))==part(pin),name\n    for name in spec[\"absent_initializers\"]:\n        path=ROOT/name;assert path.resolve()==path and not path.exists(),name\n    assert len(spec[\"public_files\"])==17 and len(spec[\"native_files\"])==2\n    assert all(n in spec[\"files\"] for n in spec[\"public_files\"]+spec[\"native_files\"])\n    assert all(spec[k] in spec[\"files\"] for k in (\"source_map\",\"observer_hints\",\"hint_originals\"))\n    source=load(safe(spec[\"source_map\"]))\n    assert source[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-SOURCE-MAP-V1\"\n    assert source[\"repair_parent_indices\"]==list(REPAIR_PARENTS) and source[\"expected\"]==EXPECTED\n    assert source[\"artifact\"][\"id\"]==16644876436 and source[\"artifact\"][\"size_in_bytes\"]==110453370\n    assert source[\"artifact\"][\"digest\"]==\"sha256:121d5e4489c16a661ee9be98381398b3e78588903aed373d23813189d09aaaf0\"\n    assert len(source[\"batches\"])==20\n    return spec\n\n"
+        },
+        {
+          "old": "def inputs(spec):\n    return dict(sorted({**{n:part(p) for n,p in spec[\"files\"].items()},\n               str((HERE/\"authority.json\").relative_to(ROOT)):meta(HERE/\"authority.json\")}.items()))\n\n",
+          "new": "def inputs(spec,out=None):\n    pins={n:part(p) for n,p in spec[\"files\"].items()}\n    pins[str((HERE/\"authority.json\").relative_to(ROOT))]=meta(HERE/\"authority.json\")\n    if out is not None:\n        assert out.resolve()==out and out.is_relative_to(HERE/\"runs\")\n        boot=load(out/\"bootstrap.json\");source=load(safe(spec[\"source_map\"]))\n        assert boot[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-BOOTSTRAP-V1\"\n        assert boot[\"static_inputs\"]==dict(sorted(pins.items()))\n        assert boot[\"artifact\"]=={\"id\":16644876436,\"bytes\":110453370,\n            \"sha256\":\"121d5e4489c16a661ee9be98381398b3e78588903aed373d23813189d09aaaf0\"}\n        expected={}\n        for record in source[\"batches\"]:\n            folder=\"source/batch-\"+str(record[\"batch\"]).zfill(2)\n            for name,old in ((\"candidate.json\",\"materialized/candidate.json\"),(\"targets.json\",\"targets.json\")):\n                expected[folder+\"/\"+name]=part(record[\"members\"][old])\n        assert boot[\"source_files\"]==expected and boot[\"certificate_validity_adopted\"] is False\n        assert boot[\"expected\"]==EXPECTED and boot[\"selected_parent_indices\"]==list(REPAIR_PARENTS)\n        assert boot[\"all130_aliases_preserved\"] is True and boot[\"native_queries\"]==0\n        for name,pin in expected.items():\n            path=out/name;assert path.resolve()==path and meta(path)==pin\n            pins[str(path.relative_to(ROOT))]=pin\n        for name in (\"seed.json\",\"targets.json\"):\n            assert meta(out/name)==boot[\"projected_files\"][name]\n            pins[str((out/name).relative_to(ROOT))]=meta(out/name)\n        pins[str((out/\"bootstrap.json\").relative_to(ROOT))]=meta(out/\"bootstrap.json\")\n    return dict(sorted(pins.items()))\n\n"
+        },
+        {
+          "old": "def seed(spec):\n    catalog=load(safe(spec[\"seed_files\"][\"candidate\"]))\n    receipt=load(safe(spec[\"seed_files\"][\"receipt\"]))\n    targets=load(safe(spec[\"seed_files\"][\"targets\"]))\n    report=load(safe(spec[\"seed_files\"][\"report\"]))\n    missing=load(safe(spec[\"seed_files\"][\"missing\"]))\n    recovery=load(safe(spec[\"seed_files\"][\"recovery\"]))\n    structural=load(safe(spec[\"seed_files\"][\"structural\"]))\n    source_map=load(safe(spec[\"seed_files\"][\"seed_map\"]))\n    source={\"run\":49033182951,\"job\":150821770573,\n            \"head\":\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\",\n            \"attempt\":1,\"batch\":0,\"job_conclusion\":\"success\"}\n    assert recovery[\"source\"]==structural[\"source\"]==source_map[\"source\"]==source\n    assert recovery[\"format\"]==\"MAIN60-FORCING-FANOUT-LOSSLESS-RECOVERY-V1\"\n    assert structural[\"format\"]==\"MAIN60-FORCING-FANOUT-STRUCTURAL-RECOVERY-V1\"\n    assert structural[\"status\"]==\"PASS\" and structural[\"complete_source\"] is False\n    historical={\"candidate\":\"materialized/candidate.json\",\"receipt\":\"materialized/verified.json\",\n                \"targets\":\"targets.json\",\"report\":\"materialized/report.json\",\n                \"missing\":\"materialized/missing.json\"}\n    for label,name in historical.items():\n        current=meta(safe(spec[\"seed_files\"][label]))\n        assert part(recovery[\"exported_members\"][name])==current\n        assert part(source_map[\"files\"][name])==current\n    assert structural[\"candidate\"]==meta(safe(spec[\"seed_files\"][\"candidate\"]))\n    assert structural[\"cold_receipt\"]==meta(safe(spec[\"seed_files\"][\"receipt\"]))\n    domain={t[\"index\"]:t for t in g.four_tasks()}\n    assert len(domain)==5223\n    assert targets[\"format\"]==\"MAIN60-FORCING-FANOUT-TARGETS-V1\"\n    assert targets[\"batch\"]==0 and targets[\"all_batch_count\"]==24\n    chosen=targets[\"targets\"];indices=[t[\"index\"] for t in chosen]\n    assert indices==sorted(set(indices)) and len(indices)==128\n    assert all(domain[t[\"index\"]]==t for t in chosen)\n    assert catalog[\"format\"]==\"MAIN60-FORCING-FANOUT-CANDIDATES-V1\"\n    assert catalog[\"candidate_only\"] is True and catalog[\"complete_source\"] is False\n    assert catalog[\"complete_candidate\"] is False and catalog[\"target_indices\"]==indices\n    assert catalog[\"base_x\"]==sorted(g.BASE) and catalog[\"before_o6\"]==sorted(g.BEFORE)\n    assert set(catalog[\"entries\"])==set(map(str,indices))\n    groups={};known=[];complete=[];partial=[];finite=0;all_boards=set()\n    for task in chosen:\n        i=task[\"index\"];x=g.cells(task[\"x7\"]);q=task[\"reply\"];o=g.BEFORE|{q}\n        entry=catalog[\"entries\"][str(i)]\n        assert set(entry)=={\"reply\",\"node\"} and entry[\"reply\"]==q and type(q) is int\n        assert g.index_of(x)==i and not g.won(x) and g.holes(x,g.BEFORE)=={q}\n        node=entry[\"node\"]\n        assert set(node)=={\"x\",\"o\",\"book\",\"unknown\"}\n        assert node[\"x\"]==sorted(x) and node[\"o\"]==sorted(o)\n        legal=g.BOARD-x-o;assert len(legal)==111 and isinstance(node[\"book\"],dict)\n        assert isinstance(node[\"unknown\"],list) and all(type(p) is int for p in node[\"unknown\"])\n        assert node[\"unknown\"]==sorted(set(node[\"unknown\"]))\n        assert {str(p) for p in legal}==set(node[\"book\"])|{str(p) for p in node[\"unknown\"]}\n        assert not set(node[\"book\"])&{str(p) for p in node[\"unknown\"]}\n        (partial if node[\"unknown\"] else complete).append(i)\n        for xp in sorted(legal):\n            xx=x|{xp};key=g.group_key(xx,o);all_boards.add(key)\n            assert g.classify(xx,o)==(\"quiet\",frozenset())\n            if str(xp) in node[\"book\"]:\n                value=node[\"book\"][str(xp)]\n                assert isinstance(value,list) and len(value)==2\n                q8,child=value\n                assert type(q8) is int and q8 in g.safe_replies(xx,o)\n                assert flat(child),\"This fixed seed has no finite H8 children\"\n                known.append((i,xp,q8,child))\n            else:\n                rec=groups.setdefault(key,{\"key\":key,\"x8\":sorted(xx),\"before_o7\":sorted(o),\"bindings\":[]})\n                rec[\"bindings\"].append([i,xp])\n    for rec in groups.values():\n        rec[\"bindings\"].sort()\n        xx,oo=g.cells(rec[\"x8\"]),g.cells(rec[\"before_o7\"])\n        rec[\"tactics\"]={\"xwin\":g.won(xx),\"forced_replies\":sorted(g.holes(xx,oo)),\n                       \"quiet_fork_moves\":sorted({next(iter(a&b)) for a,b in g.tail_pairs(xx,oo)})}\n    assessment=load(safe(spec[\"assessment\"]))\n    assert assessment[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-GEOMETRY-V1\"\n    assert assessment[\"targets\"]==sorted(groups.values(),key=lambda v:v[\"bindings\"][0])\n    assert assessment[\"complete_seed_parents\"]==complete\n    assert assessment[\"partial_seed_parents\"]==partial==list(REPAIR_PARENTS)\n    assert len(complete)==122 and len(known)==14202 and len(all_boards)==13529\n    assert len(groups)==4 and sum(len(v[\"bindings\"]) for v in groups.values())==6\n    assert sum(i in REPAIR_PARENTS for i,xp,q,c in known)==660\n    assert all(not v[\"tactics\"][\"xwin\"] and not v[\"tactics\"][\"quiet_fork_moves\"]\n               and not v[\"tactics\"][\"forced_replies\"] for v in groups.values())\n    literal=[{\"group_key\":v[\"key\"],\"x8\":v[\"x8\"],\"before_o7\":v[\"before_o7\"],\"bindings\":v[\"bindings\"]}\n             for key,v in sorted(groups.items())]\n    assert literal==source_map[\"actual_missing_groups\"]==structural[\"remaining_H8_groups\"]\n    assert missing[\"format\"]==\"MAIN60-FORCING-FANOUT-UNKNOWN-V1\"\n    assert missing[\"unresolved_H8_bindings\"]==6 and missing[\"unknown_H9_groups\"]==[]\n    assert missing[\"unresolved_H8_groups\"]==sorted(groups)\n    assert report[\"format\"]==\"MAIN60-FORCING-FANOUT-MATERIALIZER-REPORT-V1\"\n    assert report[\"complete_indices\"]==complete and report[\"complete_H8_bindings\"]==14202\n    assert report[\"unresolved_H8_bindings\"]==6 and report[\"distinct_unresolved_H8\"]==4\n    assert report[\"runtime_restored\"] is True and report[\"budget_stopped\"] is False\n    assert report[\"error\"] is None and report[\"native_game_queries\"]==0\n    assert receipt[\"format\"]==\"MAIN60-FORCING-FANOUT-COLD-SUBSET-V1\"\n    assert receipt[\"complete_exact_subset\"] is True and receipt[\"complete_indices\"]==complete\n    assert receipt[\"unknown_indices\"]==partial and receipt[\"root_count\"]==122\n    assert receipt[\"actual_callbacks\"]==receipt[\"actual_terminal_occurrences\"]==13542\n    assert receipt[\"max_reply_remaining\"]==1 and receipt[\"whole_main60_complete\"] is False\n    cpath=spec[\"original_output\"]+\"/materialized/candidate.json\"\n    assert receipt[\"proof_inputs\"][cpath]==meta(safe(spec[\"seed_files\"][\"candidate\"]))\n    # Historical receipts bind provenance only. The new cold gate independently\n    # rechecks all 111 actual children of each newly completed repair parent.\n    return catalog,groups,known\n\n",
+          "new": "def project(spec,out):\n    source=load(safe(spec[\"source_map\"]));hints=load(safe(spec[\"observer_hints\"]))\n    assert hints[\"complete_observation\"] is True and hints[\"hints_only\"] is True\n    assert hints[\"distinct_missing_actual_boards\"]==74 and hints[\"missing_aliases\"]==130\n    assert hints[\"reported_present_aliases\"]==hints[\"unobserved_batch_aliases\"]==0\n    assert hints[\"source_run\"]==49033182951 and hints[\"source_head\"]==spec[\"source_head\"]\n    domain={t[\"index\"]:t for t in g.four_tasks()};assert len(domain)==5223\n    chosen=source[\"targets\"];assert [t[\"index\"] for t in chosen]==list(REPAIR_PARENTS)\n    assert all(domain[t[\"index\"]]==t for t in chosen)\n    entries={};batch_by_index={}\n    for record in source[\"batches\"]:\n        batch=record[\"batch\"];folder=out/(\"source/batch-\"+str(batch).zfill(2))\n        for name,old in ((\"candidate.json\",\"materialized/candidate.json\"),(\"targets.json\",\"targets.json\")):\n            assert meta(folder/name)==part(record[\"members\"][old])\n        catalog=load(folder/\"candidate.json\");targets=load(folder/\"targets.json\")\n        assert targets[\"format\"]==\"MAIN60-FORCING-FANOUT-TARGETS-V1\" and targets[\"batch\"]==batch\n        assert targets[\"all_batch_count\"]==24\n        tasks=targets[\"targets\"];ids=[t[\"index\"] for t in tasks]\n        assert ids==sorted(set(ids)) and len(ids)==(19 if batch==23 else 128)\n        assert all(domain[t[\"index\"]]==t for t in tasks)\n        assert catalog[\"format\"]==\"MAIN60-FORCING-FANOUT-CANDIDATES-V1\"\n        assert catalog[\"candidate_only\"] is True and catalog[\"complete_source\"] is False\n        assert catalog[\"base_x\"]==sorted(g.BASE) and catalog[\"before_o6\"]==sorted(g.BEFORE)\n        assert catalog[\"target_indices\"]==ids and set(catalog[\"entries\"])==set(map(str,ids))\n        selected=record[\"selected_indices\"]\n        assert selected==sorted(set(selected)) and set(selected)<=set(ids)\n        for i in selected:\n            assert i in REPAIR_PARENTS and str(i) not in entries\n            entries[str(i)]=catalog[\"entries\"][str(i)];batch_by_index[i]=batch\n    assert set(map(int,entries))==set(REPAIR_PARENTS)\n    seed={\"format\":\"MAIN60-ALL-RESIDUAL-H8-CANDIDATES-V1\",\"candidate_only\":True,\n          \"complete_source\":False,\"complete_candidate\":False,\"base_x\":sorted(g.BASE),\n          \"before_o6\":sorted(g.BEFORE),\"target_indices\":list(REPAIR_PARENTS),\n          \"source_batch_by_index\":{str(i):batch_by_index[i] for i in REPAIR_PARENTS},\n          \"entries\":entries}\n    groups={};known=[]\n    for task in chosen:\n        i=task[\"index\"];x=g.cells(task[\"x7\"]);q=task[\"reply\"];o=g.BEFORE|{q}\n        entry=entries[str(i)]\n        assert set(entry)=={\"reply\",\"node\"} and type(entry[\"reply\"]) is int and entry[\"reply\"]==q\n        assert g.index_of(x)==i and not g.won(x) and g.holes(x,g.BEFORE)=={q}\n        node=entry[\"node\"];assert set(node)=={\"x\",\"o\",\"book\",\"unknown\"}\n        assert node[\"x\"]==sorted(x) and node[\"o\"]==sorted(o)\n        legal=g.BOARD-x-o;assert len(legal)==111 and isinstance(node[\"book\"],dict)\n        assert isinstance(node[\"unknown\"],list) and node[\"unknown\"]\n        assert all(type(p) is int for p in node[\"unknown\"])\n        assert node[\"unknown\"]==sorted(set(node[\"unknown\"]))\n        assert set(node[\"book\"])|{str(p) for p in node[\"unknown\"]}=={str(p) for p in legal}\n        assert not set(node[\"book\"])&{str(p) for p in node[\"unknown\"]}\n        for xp in sorted(legal):\n            xx=x|{xp};key=g.group_key(xx,o)\n            assert g.classify(xx,o)==(\"quiet\",frozenset())\n            if str(xp) in node[\"book\"]:\n                value=node[\"book\"][str(xp)]\n                assert isinstance(value,list) and len(value)==2 and flat(value[1])\n                q8,child=value;assert type(q8) is int and q8 in g.safe_replies(xx,o)\n                known.append((i,xp,q8,child))\n            else:\n                rec=groups.setdefault(key,{\"key\":key,\"x8\":sorted(xx),\"before_o7\":sorted(o),\n                                          \"bindings\":[],\"aliases\":[]})\n                rec[\"bindings\"].append([i,xp]);rec[\"aliases\"].append([batch_by_index[i],i,xp])\n    assert len(known)==10526 and len(groups)==74 and sum(len(v[\"bindings\"]) for v in groups.values())==130\n    for rec in groups.values():\n        rec[\"bindings\"].sort();rec[\"aliases\"].sort()\n        rec[\"tactics\"]={\"xwin\":False,\"forced_replies\":[],\"quiet_fork_moves\":[]}\n    expected={v[\"group_key\"]:v for v in hints[\"boards\"]}\n    assert set(expected)==set(groups)\n    for key,rec in groups.items():\n        h=expected[key]\n        assert rec[\"x8\"]==h[\"x8\"] and rec[\"before_o7\"]==h[\"before_o7\"]\n        assert rec[\"aliases\"]==h[\"missing_aliases\"] and h[\"reported_present_aliases\"]==h[\"unobserved_batch_aliases\"]==[]\n    return seed,dict(sorted(groups.items())),known\n\ndef targets(spec,seed,groups):\n    return {\"format\":\"MAIN60-ALL-RESIDUAL-H8-TARGETS-V1\",\"candidate_only\":True,\"complete_source\":False,\n            \"parents\":list(REPAIR_PARENTS),\"source_map\":meta(safe(spec[\"source_map\"])),\n            \"targets\":list(groups.values())}\n\ndef seed(spec,out):\n    result=project(spec,out);catalog,groups,known=result\n    assert (out/\"seed.json\").read_bytes()==encoded(catalog)\n    assert (out/\"targets.json\").read_bytes()==encoded(targets(spec,catalog,groups))\n    return result\n\ndef hint_rows(spec,groups):\n    raw=safe(spec[\"hint_originals\"]).read_bytes()\n    assert raw.endswith(b\"\\n\")\n    rows=[];previous=\"0\"*64\n    for number,line in enumerate(raw.splitlines(keepends=True)):\n        item=read(line);assert encoded(item)==line\n        assert item[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-POSITIVE-V1\"\n        assert item[\"sequence\"]==number and item[\"previous_sha256\"]==previous\n        previous=hashlib.sha256(line).hexdigest()\n        key=item[\"key\"];assert key in groups and item[\"public_checked\"] is True\n        group=groups[key]\n        assert item[\"x8\"]==group[\"x8\"] and item[\"before_o7\"]==group[\"before_o7\"]\n        assert type(item[\"reply\"]) is int and item[\"reply\"] in g.safe_replies(group[\"x8\"],group[\"before_o7\"])\n        assert flat(item[\"certificate\"])\n        rows.append({\"key\":key,\"reply\":item[\"reply\"],\"certificate\":item[\"certificate\"],\n                     \"number\":number,\"source_sha256\":hashlib.sha256(raw).hexdigest()})\n    assert len(rows)==4 and len({v[\"key\"] for v in rows})==4\n    assert sum(len(groups[v[\"key\"]][\"bindings\"]) for v in rows)==8\n    return rows\n\n"
+        },
+        {
+          "old": "\"main60_fanout_h8_repair001_native_engine\"",
+          "new": "\"main60_all_residual_h8_repair002_native_engine\""
+        }
+      ]
+    },
+    "repair.py": {
+      "donor": {
+        "git_blob": "cb1f489f9b84a67a7404aca8984a9925f6ef9627",
+        "bytes": 18411,
+        "sha256": "6b353be463cc42f54beeaedfbc556ef78de580ecfb621ca05106aecb912d594a"
+      },
+      "target": {
+        "git_blob": "f024cb7c6ba39551bed59a3caed8671b3afbdaec",
+        "bytes": 19702,
+        "sha256": "cce5fdd5a86345d13980aab7f244d3e64a4042656fcd67dfc70195a11954dc95"
+      },
+      "edits": [
+        {
+          "old": "\"\"\"Bounded direct-H8 repair of four exact main60 batch0 residual boards.\"\"\"",
+          "new": "\"\"\"Bounded direct-H8 repair of all74 exact residual boards; immutable old policies.\"\"\"",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FANOUT-H8-REPAIR",
+          "new": "MAIN60-ALL-RESIDUAL-H8",
+          "count": 8
+        },
+        {
+          "old": "pins=b.inputs(spec);",
+          "new": "pins=b.inputs(spec,out);",
+          "count": 1
+        },
+        {
+          "old": "seed,groups,known=b.seed(spec)",
+          "new": "seed,groups,known=b.seed(spec,out)\n    hints=b.hint_rows(spec,groups);hints_by_number={row['number']:row for row in hints}",
+          "count": 1
+        },
+        {
+          "old": "assert (out/\"seed.json\").read_bytes()==b.safe(spec[\"seed_files\"][\"candidate\"]).read_bytes()",
+          "new": "assert (out/\"seed.json\").read_bytes()==b.encoded(seed)",
+          "count": 1
+        },
+        {
+          "old": "14202",
+          "new": "10526",
+          "count": 3
+        },
+        {
+          "old": "\"original_missing_bindings\":6,\"original_missing_boards\":4",
+          "new": "\"original_missing_bindings\":130,\"original_missing_boards\":74",
+          "count": 1
+        },
+        {
+          "old": "660",
+          "new": "10526",
+          "count": 5
+        },
+        {
+          "old": "\"fresh_propagation_positives\":0,\"rejected_actual_proposals\":0",
+          "new": "\"fresh_propagation_positives\":0,\"fresh_seed_hint_positives\":0,\"rejected_actual_proposals\":0",
+          "count": 1
+        },
+        {
+          "old": "known_count+unknown==128*111",
+          "new": "known_count+unknown==96*111",
+          "count": 1
+        },
+        {
+          "old": "unknown==6-added_bindings and len(missing)==4-counts[\"positive\"]",
+          "new": "unknown==130-added_bindings and len(missing)==74-counts[\"positive\"]",
+          "count": 1
+        },
+        {
+          "old": "\"fresh_seed_scope\":\"six partial parents only\"",
+          "new": "\"fresh_seed_scope\":\"all96 selected partial parents only\"",
+          "count": 1
+        },
+        {
+          "old": "# 10526 siblings in the six repair parents are replayed here.",
+          "new": "#10526 siblings in all96 selected repair parents are replayed here.",
+          "count": 1
+        },
+        {
+          "old": "assert origin[\"kind\"] in (\"native\",\"actual_checked_proposal\")",
+          "new": "assert origin[\"kind\"] in (\"native\",\"actual_checked_proposal\",\"fresh_seed_hint\")",
+          "count": 1
+        },
+        {
+          "old": "                            else:\n                                assert origin[\"from_key\"] in replayed_positives",
+          "new": "                            elif origin[\"kind\"]==\"fresh_seed_hint\":\n                                hint=hints_by_number[origin[\"number\"]]\n                                assert hint[\"key\"]==key and hint[\"reply\"]==q and hint[\"certificate\"]==cert\n                                assert origin[\"source_sha256\"]==hint[\"source_sha256\"]\n                            else:\n                                assert origin[\"from_key\"] in replayed_positives",
+          "count": 1
+        },
+        {
+          "old": "                            if item[\"status\"]==\"POSITIVE\":\n                                q=attempt_map[number]",
+          "new": "                            if item[\"status\"]==\"UNKNOWN\":\n                                assert not any(v[\"origin\"].get(\"kind\")==\"native\" and v[\"origin\"].get(\"attempt\")==number for v in logs[\"positive\"])\n                            if item[\"status\"]==\"POSITIVE\":\n                                assert any(v[\"origin\"].get(\"kind\")==\"native\" and v[\"origin\"].get(\"attempt\")==number for v in logs[\"positive\"])\n                                q=attempt_map[number]",
+          "count": 1
+        },
+        {
+          "old": "                        logs.clear();known.clear();gc.collect()",
+          "new": "                        for hint in hints:\n                            key,q,cert=hint[\"key\"],hint[\"reply\"],hint[\"certificate\"]\n                            if done(key):continue\n                            assert admit(key,q,cert,{\"kind\":\"fresh_seed_hint\",\"number\":hint[\"number\"],\n                                \"source_sha256\":hint[\"source_sha256\"]})\n                            stats[\"fresh_seed_hint_positives\"]+=1\n                            propagate(key,q,cert)\n                        logs.clear();known.clear();gc.collect()",
+          "count": 1
+        }
+      ]
+    },
+    "preflight.py": {
+      "donor": {
+        "git_blob": "24f540d2fbfc6f96dc6317e07a7e29bcd997e5b3",
+        "bytes": 4963,
+        "sha256": "9b00fbf26f7ff4ab83a8c0c7c3b8a325b06dd4b454b30f6eb2e8e3d13eae6111"
+      },
+      "target": {
+        "git_blob": "f230dad06803b68678cf715b42b729b3d09f98ce",
+        "bytes": 5146,
+        "sha256": "6c51a967718c525116a5b5bdb524059f147d5d3d5361f2f4342efcc00256d6d0"
+      },
+      "edits": [
+        {
+          "old": "MAIN60-FANOUT-H8-REPAIR",
+          "new": "MAIN60-ALL-RESIDUAL-H8",
+          "count": 2
+        },
+        {
+          "old": "assert not out.exists();out.mkdir(parents=True)",
+          "new": "assert out.is_dir() and (out/\"bootstrap.json\").is_file() and not (out/\"preflight.json\").exists()",
+          "count": 1
+        },
+        {
+          "old": "pins=b.inputs(spec);seed,groups,known=b.seed(spec)",
+          "new": "pins=b.inputs(spec,out);seed,groups,known=b.seed(spec,out)",
+          "count": 1
+        },
+        {
+          "old": "    b.exact(out/\"seed.json\",b.safe(spec[\"seed_files\"][\"candidate\"]).read_bytes())\n    b.exact(out/\"targets.json\",b.encoded({\"format\":\"MAIN60-ALL-RESIDUAL-H8-TARGETS-V1\",\n       \"candidate_only\":True,\"complete_source\":False,\"source_batch\":0,\n       \"seed\":b.meta(out/\"seed.json\"),\"targets\":list(groups.values())}))",
+          "new": "    assert (out/\"seed.json\").read_bytes()==b.encoded(seed)\n    assert (out/\"targets.json\").read_bytes()==b.encoded(b.targets(spec,seed,groups))",
+          "count": 1
+        },
+        {
+          "old": "        assert stats=={\"actual_terminal_checks\":6,\"finite_callbacks\":0}",
+          "new": "        for hint in b.hint_rows(spec,groups):\n            group=groups[hint[\"key\"]]\n            b.actual_child(r.proof.v,hint[\"certificate\"],b.g.cells(group[\"x8\"]),\n                b.g.cells(group[\"before_o7\"])|{hint[\"reply\"]},stats,budget=0)\n        assert stats=={\"actual_terminal_checks\":100,\"finite_callbacks\":0}",
+          "count": 1
+        },
+        {
+          "old": "len(v[\"bindings\"])==2",
+          "new": "len(v[\"bindings\"])>=2",
+          "count": 1
+        },
+        {
+          "old": "\"source_batch\":0,\"parents\":128,\"repair_parents\":6,\"unknown_bindings\":6,\n            \"unknown_boards\":4,\"quiet\":4,\"forced\":0,",
+          "new": "\"source_batches\":20,\"parents\":96,\"repair_parents\":96,\"unknown_bindings\":130,\n            \"unknown_boards\":74,\"quiet\":74,\"forced\":0,",
+          "count": 1
+        },
+        {
+          "old": "\"fresh_actual_terminal_checks\":6,\"native_compiled\":True",
+          "new": "\"fresh_actual_terminal_checks\":100,\"four_hint_certificates_fresh_checked\":True,\"native_compiled\":True",
+          "count": 1
+        }
+      ]
+    },
+    "verify.py": {
+      "donor": {
+        "git_blob": "0cb61dce0005bd3b854d5aeebf66a548eb55c012",
+        "bytes": 19447,
+        "sha256": "70164502ddddb53d7d60f89e7a1425464c1a6ea6b716d9bb16e3d3d4f5593375"
+      },
+      "target": {
+        "git_blob": "736118e805ffde06905414d54dab4a52412ced86",
+        "bytes": 24466,
+        "sha256": "910611d02fc86b6ab132757ae7ee22b74845a1b70652323cd3fa9f1cc4437c40"
+      },
+      "edits": [
+        {
+          "old": "\"\"\"Independent cold replay of newly completed main60 batch0 residual parents.\n\nAll 128 original candidate parents and 14,202 known child payloads are preserved.\nOnly completed parents among the six initially partial roots are replayed here.\nNo old receipt, search hint or candidate coverage is a validity premise.\n\"\"\"",
+          "new": "\"\"\"Independent cold replay of completed parents among the exact96 residuals.\n\nAll10526 old child payloads and130 missing aliases are retained explicitly.\nNo old receipt, search hint or candidate coverage is a validity premise.\n\"\"\"",
+          "count": 1
+        },
+        {
+          "old": "REPAIR_PARENTS=(2459,2817,2903,2908,6478,6480)",
+          "new": "REPAIR_PARENTS=tuple([2459,2817,2903,2908,6478,6480,6484,6527,6915,120220,149698,558692,636223,690182,690263,854893,1089799,1089868,1089874,1128938,1311418,1466933,1503870,1503939,1503945,2556559,2556628,2556634,2764228,2808583,2810347,2845328,2845421,2851218,2853610,2853633,2913935,3009353,3211988,3254568,3255405,3255423,3323329,3323398,3323404,3338449,3338793,3351982,3355573,3364728,3379389,3379733,3380217,3380218,3380220,3380231,3380242,3380849,3380873,3381154,3381178,3381508,3395872,3396727,3454258,3833231,4422644,4422713,4422719,4552099,5773933,5917169,5918573,5918597,6027582,6914709,6914778,6914784,7037057,7057324,7058728,7058752,7153713,7153729,7153735,7153736,7153767,7153782,7153788,7153792,7153793,7153802,7160139,7160144,7160153,7160228])",
+          "count": 1
+        },
+        {
+          "old": "MAIN60-FANOUT-H8-REPAIR",
+          "new": "MAIN60-ALL-RESIDUAL-H8",
+          "count": 6
+        },
+        {
+          "old": "    assert spec[\"source_batch\"]==0 and spec[\"source_run\"]==49033182951\n    assert spec[\"source_job\"]==150821770573 and spec[\"source_attempt\"]==1\n    assert spec[\"source_head\"]==\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\"\n    assert spec[\"repair_parent_indices\"]==list(REPAIR_PARENTS)\n    assert spec[\"old_receipts_are_not_mathematical_premises\"] is True\n    assert spec[\"new_H9_expansion\"] is False\n    pins={n:{k:p[k] for k in (\"bytes\",\"sha256\")} for n,p in spec[\"files\"].items()}\n    pins[str(authority.relative_to(ROOT))]=meta(authority)\n    recheck(pins)\n    for name in spec[\"absent_initializers\"]:assert not (ROOT/name).exists()\n    seed=read(ROOT/spec[\"seed_files\"][\"candidate\"])\n    assert (out/\"seed.json\").read_bytes()==(ROOT/spec[\"seed_files\"][\"candidate\"]).read_bytes()\n    targets=read(ROOT/spec[\"seed_files\"][\"targets\"])\n    assessment=read(ROOT/spec[\"assessment\"])\n    domain={t[\"index\"]:t for t in g.four_tasks()}\n    assert len(domain)==5223\n    assert targets[\"format\"]==\"MAIN60-FORCING-FANOUT-TARGETS-V1\"\n    assert targets[\"batch\"]==0 and targets[\"all_batch_count\"]==24\n    selected=targets[\"targets\"]\n    assert len(selected)==128 and all(domain[t[\"index\"]]==t for t in selected)\n    assert [t[\"index\"] for t in selected]==sorted({t[\"index\"] for t in selected})\n    indices=[t[\"index\"] for t in selected]\n",
+          "new": "    assert spec[\"source_run\"]==49033182951 and spec[\"source_attempt\"]==1\n    assert spec[\"source_head\"]==\"65c3b3f51ff6d101e1ced6532d15b6993b129ddb\"\n    assert spec[\"observer_run\"]==49039922485 and spec[\"observer_job\"]==150843610774\n    assert spec[\"observer_head\"]==\"b04dbd8a40d8cd0ee7794fdf3e9a97d891ce2ffa\"\n    assert spec[\"repair_parent_indices\"]==list(REPAIR_PARENTS)\n    assert spec[\"old_receipts_are_not_mathematical_premises\"] is True and spec[\"new_H9_expansion\"] is False\n    pins={n:{k:p[k] for k in (\"bytes\",\"sha256\")} for n,p in spec[\"files\"].items()}\n    pins[str(authority.relative_to(ROOT))]=meta(authority)\n    recheck(pins)\n    for name in spec[\"absent_initializers\"]:assert not (ROOT/name).exists()\n    source=read(ROOT/spec[\"source_map\"]);hints=read(ROOT/spec[\"observer_hints\"])\n    boot=read(out/\"bootstrap.json\")\n    assert boot[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-BOOTSTRAP-V1\"\n    assert boot[\"static_inputs\"]==dict(sorted(pins.items())) and boot[\"certificate_validity_adopted\"] is False\n    assert boot[\"artifact\"]=={\"id\":16644876436,\"bytes\":110453370,\n        \"sha256\":\"121d5e4489c16a661ee9be98381398b3e78588903aed373d23813189d09aaaf0\"}\n    assert boot[\"selected_parent_indices\"]==list(REPAIR_PARENTS) and boot[\"all130_aliases_preserved\"] is True\n    domain={t[\"index\"]:t for t in g.four_tasks()};assert len(domain)==5223\n    selected=source[\"targets\"];indices=[t[\"index\"] for t in selected]\n    assert indices==list(REPAIR_PARENTS) and len(indices)==96 and all(domain[t[\"index\"]]==t for t in selected)\n    entries={};batch_by_index={};source_files={}\n    for record in source[\"batches\"]:\n        batch=record[\"batch\"];folder=out/(\"source/batch-\"+str(batch).zfill(2))\n        for name,old in ((\"candidate.json\",\"materialized/candidate.json\"),(\"targets.json\",\"targets.json\")):\n            expected={k:record[\"members\"][old][k] for k in (\"bytes\",\"sha256\")}\n            assert meta(folder/name)==expected\n            source_files[str((folder/name).relative_to(out))]=expected\n            pins[str((folder/name).relative_to(ROOT))]=expected\n        old=read(folder/\"candidate.json\");tasks=read(folder/\"targets.json\")\n        assert old[\"format\"]==\"MAIN60-FORCING-FANOUT-CANDIDATES-V1\"\n        assert old[\"candidate_only\"] is True and old[\"complete_source\"] is False\n        assert tasks[\"batch\"]==batch and tasks[\"all_batch_count\"]==24\n        assert all(domain[t[\"index\"]]==t for t in tasks[\"targets\"])\n        oldids=[t[\"index\"] for t in tasks[\"targets\"]]\n        assert oldids==old[\"target_indices\"]==sorted(set(oldids))\n        assert set(old[\"entries\"])==set(map(str,oldids))\n        for i in record[\"selected_indices\"]:\n            assert i in indices and str(i) not in entries and i in oldids\n            entries[str(i)]=old[\"entries\"][str(i)];batch_by_index[i]=batch\n    assert boot[\"source_files\"]==source_files and set(map(int,entries))==set(indices)\n    expected_seed={\"format\":\"MAIN60-ALL-RESIDUAL-H8-CANDIDATES-V1\",\"candidate_only\":True,\n        \"complete_source\":False,\"complete_candidate\":False,\"base_x\":sorted(g.BASE),\n        \"before_o6\":sorted(g.BEFORE),\"target_indices\":indices,\n        \"source_batch_by_index\":{str(i):batch_by_index[i] for i in indices},\"entries\":entries}\n    seed=read(out/\"seed.json\");assert seed==expected_seed\n    assert (out/\"seed.json\").read_bytes()==encoded(expected_seed)\n    for name in (\"seed.json\",\"targets.json\"):\n        assert meta(out/name)==boot[\"projected_files\"][name]\n        pins[str((out/name).relative_to(ROOT))]=meta(out/name)\n    pins[str((out/\"bootstrap.json\").relative_to(ROOT))]=meta(out/\"bootstrap.json\")\n",
+          "count": 1
+        },
+        {
+          "old": "seed[\"format\"]==catalog[\"format\"]==\"MAIN60-FORCING-FANOUT-CANDIDATES-V1\"",
+          "new": "seed[\"format\"]==catalog[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-CANDIDATES-V1\"",
+          "count": 1
+        },
+        {
+          "old": "rec=groups.setdefault(key,{\"key\":key,\"x8\":sorted(xx),\"before_o7\":sorted(o),\"bindings\":[]})",
+          "new": "rec=groups.setdefault(key,{\"key\":key,\"x8\":sorted(xx),\"before_o7\":sorted(o),\"bindings\":[],\"aliases\":[]})",
+          "count": 1
+        },
+        {
+          "old": "            rec[\"bindings\"].append([i,xp])",
+          "new": "            rec[\"bindings\"].append([i,xp]);rec[\"aliases\"].append([batch_by_index[i],i,xp])",
+          "count": 1
+        },
+        {
+          "old": "14202",
+          "new": "10526",
+          "count": 4
+        },
+        {
+          "old": "len(old_complete)==122",
+          "new": "len(old_complete)==0",
+          "count": 1
+        },
+        {
+          "old": "len(groups)==4 and sum(len(v[\"bindings\"]) for v in groups.values())==6",
+          "new": "len(groups)==74 and sum(len(v[\"bindings\"]) for v in groups.values())==130",
+          "count": 1
+        },
+        {
+          "old": "660",
+          "new": "10526",
+          "count": 5
+        },
+        {
+          "old": "        group[\"bindings\"].sort()",
+          "new": "        group[\"bindings\"].sort();group[\"aliases\"].sort()",
+          "count": 1
+        },
+        {
+          "old": "    assert assessment[\"targets\"]==sorted(groups.values(),key=lambda v:v[\"bindings\"][0])\n    assert assessment[\"format\"]==\"MAIN60-ALL-RESIDUAL-H8-GEOMETRY-V1\"\n    assert assessment[\"complete_seed_parents\"]==old_complete\n    assert assessment[\"partial_seed_parents\"]==list(REPAIR_PARENTS)\n    assert Counter(len(v[\"tactics\"][\"forced_replies\"]) for v in groups.values())=={0:4}",
+          "new": "    expected_groups={v[\"group_key\"]:v for v in hints[\"boards\"]}\n    assert set(expected_groups)==set(groups) and hints[\"complete_observation\"] is True\n    for key,group in groups.items():\n        expected=expected_groups[key]\n        assert group[\"x8\"]==expected[\"x8\"] and group[\"before_o7\"]==expected[\"before_o7\"]\n        assert group[\"aliases\"]==expected[\"missing_aliases\"]\n        assert expected[\"reported_present_aliases\"]==expected[\"unobserved_batch_aliases\"]==[]\n    assert read(out/\"targets.json\")=={\"format\":\"MAIN60-ALL-RESIDUAL-H8-TARGETS-V1\",\n        \"candidate_only\":True,\"complete_source\":False,\"parents\":list(REPAIR_PARENTS),\n        \"source_map\":meta(ROOT/spec[\"source_map\"]),\"targets\":[groups[k] for k in sorted(groups)]}\n    assert Counter(len(v[\"tactics\"][\"forced_replies\"]) for v in groups.values())=={0:74}",
+          "count": 1
+        },
+        {
+          "old": "lease[\"original_missing_boards\"]==4 and lease[\"original_missing_bindings\"]==6",
+          "new": "lease[\"original_missing_boards\"]==74 and lease[\"original_missing_bindings\"]==130",
+          "count": 1
+        },
+        {
+          "old": "6-added_bindings",
+          "new": "130-added_bindings",
+          "count": 2
+        },
+        {
+          "old": "4-len(added)",
+          "new": "74-len(added)",
+          "count": 1
+        },
+        {
+          "old": "\"six partial parents only\"",
+          "new": "\"all96 selected partial parents only\"",
+          "count": 1
+        },
+        {
+          "old": "\"selected_parent_count\":6,\"preserved_seed_parent_count\":128",
+          "new": "\"selected_parent_count\":96,\"preserved_seed_parent_count\":96",
+          "count": 1
+        },
+        {
+          "old": "\"old_122_receipt_expanded\":False",
+          "new": "\"old_receipts_expanded\":False",
+          "count": 1
+        },
+        {
+          "old": "        if not previous[\"unknown\"]:old_complete.append(i)",
+          "new": "        assert all(g.classify(x|{xp},o)==(\"quiet\",frozenset()) for xp in legal)\n        if not previous[\"unknown\"]:old_complete.append(i)",
+          "count": 1
+        },
+        {
+          "old": "    positives=journal(out/\"positive.jsonl\",\"positive\",lease_hash);seen={}",
+          "new": "    raw_hints=(ROOT/spec[\"hint_originals\"]).read_bytes();assert raw_hints.endswith(b\"\\n\")\n    hints_by_number={};previous=\"0\"*64\n    for number,line in enumerate(raw_hints.splitlines(keepends=True)):\n        item=json.loads(line);assert encoded(item)==line\n        assert item[\"format\"]==\"MAIN60-FANOUT-H8-REPAIR-POSITIVE-V1\"\n        assert item[\"sequence\"]==number and item[\"previous_sha256\"]==previous\n        previous=hashlib.sha256(line).hexdigest()\n        key=item[\"key\"];assert key in groups\n        assert item[\"x8\"]==groups[key][\"x8\"] and item[\"before_o7\"]==groups[key][\"before_o7\"]\n        assert type(item[\"reply\"]) is int and item[\"reply\"] in g.safe_replies(item[\"x8\"],item[\"before_o7\"])\n        assert flat(item[\"certificate\"]);hints_by_number[number]=item\n    assert len(hints_by_number)==4 and len({v[\"key\"] for v in hints_by_number.values()})==4\n    assert sum(len(groups[v[\"key\"]][\"bindings\"]) for v in hints_by_number.values())==8\n    positives=journal(out/\"positive.jsonl\",\"positive\",lease_hash);seen={}",
+          "count": 1
+        },
+        {
+          "old": "        else:\n            assert origin[\"kind\"]==\"actual_checked_proposal\" and origin[\"from_key\"] in seen",
+          "new": "        elif origin[\"kind\"]==\"fresh_seed_hint\":\n            hint=hints_by_number[origin[\"number\"]]\n            assert hint[\"key\"]==key and [hint[\"reply\"],hint[\"certificate\"]]==added[key]\n            assert origin[\"source_sha256\"]==hashlib.sha256(raw_hints).hexdigest()\n        else:\n            assert origin[\"kind\"]==\"actual_checked_proposal\" and origin[\"from_key\"] in seen",
+          "count": 1
+        },
+        {
+          "old": "        if item[\"status\"]==\"POSITIVE\":\n            start=starts[number];assert start[\"key\"] in added and added[start[\"key\"]][0]==start[\"reply\"]",
+          "new": "        if item[\"status\"]==\"UNKNOWN\":\n            assert not any(v[\"origin\"].get(\"kind\")==\"native\" and v[\"origin\"].get(\"attempt\")==number for v in positives)\n        if item[\"status\"]==\"POSITIVE\":\n            assert any(v[\"origin\"].get(\"kind\")==\"native\" and v[\"origin\"].get(\"attempt\")==number for v in positives)\n            start=starts[number];assert start[\"key\"] in added and added[start[\"key\"]][0]==start[\"reply\"]",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

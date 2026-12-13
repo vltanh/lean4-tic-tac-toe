@@ -1,0 +1,41 @@
+{
+  "format": "MAIN60-ALL-RESIDUAL-H8-INDEPENDENT-GEOMETRY-V1",
+  "status": "PASS",
+  "lines": 109,
+  "source_batches": 20,
+  "selected_parents": 96,
+  "H8_bindings": 10656,
+  "all_H8_quiet": true,
+  "retained_bindings": 10526,
+  "missing_aliases": 130,
+  "actual_missing_boards": 74,
+  "fresh_hint_boards": 4,
+  "fresh_hint_aliases": 8,
+  "remaining_actual_boards_after_fresh_hints": 70,
+  "remaining_aliases_after_fresh_hints": 122,
+  "partial_parents_after_geometric_hint_graft": 88,
+  "hints": [
+    {
+      "key": "0,1,10,15,17,18,20,120|4,5,31,33,60,62,91",
+      "reply": 72,
+      "aliases": 2
+    },
+    {
+      "key": "0,1,5,10,11,20,50,120|4,15,31,33,60,62,91",
+      "reply": 72,
+      "aliases": 2
+    },
+    {
+      "key": "0,1,5,15,18,20,118,120|4,10,31,33,60,62,91",
+      "reply": 124,
+      "aliases": 2
+    },
+    {
+      "key": "0,1,5,7,12,18,24,120|4,6,31,33,60,62,91",
+      "reply": 112,
+      "aliases": 2
+    }
+  ],
+  "native_or_certificate_replay": false,
+  "hint_certificate_validity_adopted": false
+}
