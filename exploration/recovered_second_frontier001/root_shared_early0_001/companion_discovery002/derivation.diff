@@ -1,0 +1,234 @@
+--- worker.py@07258ef67da2dec4239d3f649904c8b8df21f842
++++ worker.py@cb082d7790c45118c184beb68129470a6ab10e4a
+@@ -1,4 +1,4 @@
++"""Bounded free-O7 force30 discovery. Candidates never establish a source."""
+-"""Bounded companion discovery. Candidate journals never establish a source."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -20,6 +20,8 @@
+ ROOT = next(p for p in HERE.parents if (p/"ordinary-5x5x5/FiveCube/Board.lean").is_file())
+ GENERIC = ROOT/"exploration/recovered_second_frontier001/b30/root_early0/h7_preemptive"
+ POOL = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/force90_relaxed_pool001/candidate.json"
++MAPPED = HERE/"seeds/isometric_collision_pool.json"
++COLLISION = ROOT/"exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery001/runs/actions-49063622074-1/collision/candidates.json"
+ 
+ 
+ def encoded(value):
+@@ -91,15 +93,9 @@
+ 
+ BASE = frozenset((0, 1, 60, 90, 120))
+ BEFORE = frozenset((4, 30, 31, 33, 62, 91))
++FRAMES = {"force30": d.Frame("force30_free_o7", BASE, BEFORE)}
++FIXED = {}
++assert FRAMES["force30"].degree == 2 and FRAMES["force30"].total == 6441
+-FRAMES = {
+-    "endpoint32": d.Frame("force30_endpoint32", BASE | {32}, BEFORE),
+-    "endpoint34": d.Frame("force30_endpoint34", BASE | {34}, BEFORE),
+-    "collision": d.Frame("force30_collision", BASE | {32, 34}, BEFORE),
+-    "force90": d.Frame("force90_relaxed", frozenset((0, 1, 60, 120)),
+-                       frozenset((4, 31, 33, 62, 90, 91))),
+-}
+-FIXED = {"endpoint32": 34, "endpoint34": 32}
+-assert [FRAMES[n].total for n in ("endpoint32", "endpoint34", "collision", "force90")] == [113, 113, 1, 246905]
+ for f in FRAMES.values():
+     assert not f.base & f.before and not d.won(f.base) and not d.won(f.before)
+     assert 0 <= f.degree <= 3
+@@ -120,34 +116,37 @@
+     return [json.loads(line, object_pairs_hook=r.v.unique_object) for line in raw.splitlines() if line]
+ 
+ 
++def proposals(name, original, seeded):
+-def proposals(name, original):
+     f = FRAMES[name]
+     rows = {}
++    # Seeds are priorities only, without inherited validity.
++    for priority, group in enumerate([seeded[0], seeded[1], original]):
++        for old in group:
++            assert isinstance(old, list) and len(old) == 3 and r.flat(old[1:])
+-    for old in original:
+-        assert isinstance(old, list) and len(old) == 3 and r.flat(old[1:])
+-        if name in FIXED:
+-            final = f.before | {FIXED[name]}
+-        elif name == "collision":
+-            final = (frozenset(old[0]) - {90}) | {30}
+-        else:
+             final = frozenset(old[0])
++            if 90 in final and 30 not in final:
++                final = (final-{90}) | {30}
++            if len(final) != f.nx or not f.before < final or final & f.base:
++                continue
++            axis, masks = old[1], list(old[2])
++            for p in f.base | final:
++                oriented = r.v.ORIENTED[axis][p]
++                masks[oriented % 5] &= ~(1 << (oriented // 5))
++            row = r.normalize([sorted(final), axis, masks], f)
++            rows.setdefault(r.encoded(row), (priority, row))
++    ranked = sorted(rows.values(), key=lambda item:
++                    (item[0], sum(h.bit_count() for h in item[1][2]), item[1]))
++    return [row for _, row in ranked]
+-        if len(final) != f.nx or not f.before < final or final & f.base:
+-            continue
+-        axis, masks = old[1], list(old[2])
+-        for p in f.base | final:
+-            oriented = r.v.ORIENTED[axis][p]
+-            masks[oriented % 5] &= ~(1 << (oriented // 5))
+-        row = r.normalize([sorted(final), axis, masks], f)
+-        rows[r.encoded(row)] = row
+-    return sorted(rows.values(), key=lambda row: (sum(h.bit_count() for h in row[2]), row))
+ 
+ 
++def replies(f, x, rotation=0):
+-def replies(f, x):
+     status = d.status(x, f.before)
+     assert status["kind"] != 1
+     if status["holes"]:
+         return status["holes"] if len(status["holes"]) == 1 else []
++    leading = [20, 100, 24, 104]
++    rotation %= len(leading)
++    preferred = leading[rotation:]+leading[:rotation]+[124, 2, 3, 5, 25, 61, 63, 92]
+-    preferred = [20, 24, 100, 104, 124, 2, 3, 5, 25, 61, 63, 92]
+     priority = {q: i for i, q in enumerate(preferred)}
+     live = [line for line in d.LINES if not line & f.before]
+     return sorted(d.BOARD-x-f.before, key=lambda q:
+@@ -202,19 +201,29 @@
+         print(json.dumps({"phase": "prepared", "libraries": len(libraries)}), flush=True)
+         return
+ 
++    names = [a.task]
+-    names = ["endpoint32", "endpoint34"] if a.task == "endpoints" else [a.task]
+     pool = read(POOL)
+     assert pool["candidate_only"] is True and pool["complete_source"] is False
+     assert len(pool["supports"]) == 1576
+     assert pool["base_x"] == [0, 1, 60, 120] and pool["before_o6"] == [4, 31, 33, 62, 90, 91]
+     original = pool["supports"]
++    mapped, collision = read(MAPPED), read(COLLISION)
++    assert mapped["format"] == "FORCE30-ISOMETRIC-COLLISION-PROPOSAL-POOL-V1"
++    assert mapped["candidate_only"] is True and mapped["complete_source"] is False
++    assert mapped["base_x"] == sorted(BASE) and mapped["before_o6"] == sorted(BEFORE)
++    assert len(mapped["supports"]) == 56
++    assert collision["format"] == "COMPANION-PURE-CANDIDATES-V1"
++    assert collision["candidate_only"] is True and collision["complete_source"] is False
++    assert collision["frame"]["base_x"] == sorted(BASE | {32, 34})
++    assert collision["frame"]["before_o"] == sorted(BEFORE) and len(collision["supports"]) == 1
++    seeded = [collision["supports"], mapped["supports"]]
++    all_masks = {h for group in [original, *seeded] for row in group for h in row[2]}
+-    all_masks = {h for row in original for h in row[2]}
+     frames = {}
+     for name in names:
+         f = FRAMES[name]
+         folder = a.output/name
+         folder.mkdir(exist_ok=True)
++        imports = proposals(name, original, seeded)
+-        imports = proposals(name, original)
+         all_masks.update(h for row in imports for h in row[2])
+         identity = {"candidate_only": True, "complete_source": False, "frame": f.spec(),
+                     "fixed_reply": FIXED.get(name), "inputs": meta(HERE/"pins.json"),
+@@ -228,11 +237,14 @@
+         history = journals(folder/"attempts.jsonl")
+         frame_hash = r.digest(r.encoded(f.spec()))
+         attempts = Counter()
++        tried = {}
+         for event in history:
+             assert event["frame_sha256"] == frame_hash
+             assert event["x"] == sorted(f.decode(event["index"]))
+             assert event["result"] in ("UNKNOWN", "POSITIVE", "NO_LEGAL_SINGLE_BLOCK")
+             attempts[event["index"]] += 1
++            if type(event["reply"]) is int:
++                tried.setdefault(event["index"], set()).add(event["reply"])
+         old = []
+         for event in saved:
+             assert event["candidate_only"] is True and event["public_checked"] is True
+@@ -249,7 +261,7 @@
+             cursor = state["import_cursor"]
+             assert type(cursor) is int and 0 <= cursor <= len(imports)
+         frames[name] = {"f": f, "folder": folder, "imports": imports, "identity": identity,
++                        "frame_hash": frame_hash, "attempts": attempts, "tried": tried, "old": old,
+-                        "frame_hash": frame_hash, "attempts": attempts, "old": old,
+                         "cursor": cursor, "supports": [], "seen": set(), "rejected": 0,
+                         "journal_replayed": False, "public_check_unknowns": 0,
+                         "last_admission_unknown": False}
+@@ -257,8 +269,8 @@
+     started = time.monotonic()
+     queries = positive_queries = 0
+     stopped = False
++    limit_queries = 128
++    seconds_per_query = 1.5
+-    limit_queries = 24 if a.task == "collision" else 128
+-    seconds_per_query = 2.0 if a.task == "collision" else 1.5
+     old_runtime = r.runtime.state()
+ 
+     def snapshot(name):
+@@ -270,10 +282,7 @@
+         target = [i for i in range(f.total)
+                   if cover.flags[i] != 1 and
+                   (name not in FIXED or FIXED[name] not in f.decode(i))]
++        assert len(target) == 6441
+-        if name in FIXED:
+-            assert len(target) == 112
+-        elif name == "collision":
+-            assert len(target) == 1
+         unknown = [i for i in target if not values[i]]
+         table = {"format": "COMPANION-PURE-CANDIDATES-V1", "candidate_only": True,
+                  "complete_source": False, "frame": f.spec(), "fixed_reply": FIXED.get(name),
+@@ -426,15 +435,17 @@
+                 t, f = frames[name], FRAMES[name]
+                 x = f.decode(index)
+                 n = t["attempts"][index]
++                choices = replies(f, x, a.pass_number-1)[:24]
++                tried = t["tried"].get(index, set())
++                fresh = [q for q in choices if q not in tried]
++                q = fresh[0] if fresh else choices[n % len(choices)] if choices else None
+-                choices = [FIXED[name]] if name in FIXED else replies(f, x)
+-                q = choices[n % min(len(choices), 24)] if choices else None
+                 cert = None
+                 event = {"candidate_only": True, "frame_sha256": t["frame_hash"], "index": index,
+                          "x": sorted(x), "reply": q, "result": "UNKNOWN", "pass": a.pass_number}
+                 if q is None:
+                     event["result"] = "NO_LEGAL_SINGLE_BLOCK"
+                 else:
++                    growth = 0 if n == 0 and a.pass_number < 4 else min(8, max(2, 2*n))
+-                    growth = 0 if a.pass_number == 1 and n == 0 else 16
+                     axes = [(n+a.pass_number+j) % 3 for j in range(3)]
+                     cert = finder.fixed(x, f.before | {q}, seconds=seconds_per_query,
+                                         growth=growth, nodes=200000, axes=axes, check=False)
+@@ -458,6 +469,8 @@
+                 with r.commit_section():
+                     r.append(t["folder"]/"attempts.jsonl", event)
+                     t["attempts"][index] += 1
++                    if q is not None:
++                        t["tried"].setdefault(index, set()).add(q)
+                     queries += 1
+                     if queries % 8 == 0:
+                         for frame_name in frames:
+@@ -483,8 +496,8 @@
+ 
+ if __name__ == "__main__":
+     parser = argparse.ArgumentParser()
++    parser.add_argument("--task", choices=("prepare", "force30"), required=True)
++    parser.add_argument("--pass-number", type=int, choices=(1, 2, 3, 4), default=1)
+-    parser.add_argument("--task", choices=("prepare", "collision", "endpoints", "force90"), required=True)
+-    parser.add_argument("--pass-number", type=int, choices=(1, 2), default=1)
+     parser.add_argument("--output", type=Path, required=True)
+     main(parser.parse_args())
+ 
+
+--- driver.py@68ef1b94e736c49e5e3e1699b972cd48210f04f3
++++ driver.py@dff7a1241238c150218e1db63062e867d508ef32
+@@ -169,13 +169,13 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
++              "workflow_path": ".github/workflows/companion_discovery002.yml",
+-              "workflow_path": ".github/workflows/companion_discovery001.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+               "complete_source": False, "source": source, "processes": [],
++              "error": None, "plan": [["prepare", 1], ["force30", 1],
++                                    ["force30", 2], ["force30", 3], ["force30", 4]]}
+-              "error": None, "plan": [["prepare", 1], ["collision", 1],
+-                                    ["endpoints", 1], ["endpoints", 2], ["force90", 1]]}
+     atomic(output/"source.json", source)
+     try:
+         for task, number in report["plan"]:

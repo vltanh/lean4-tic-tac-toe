@@ -1,0 +1,121 @@
+{
+  "format": "FORCE30-H6-COUNTER-FROZEN-UNBOUND-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/force30_counter001",
+  "plan": {
+    "git_blob": "35e1f1fa0de60bd0c7df56c2a6f5d1215ae4c8d3"
+  },
+  "files": {
+    "domains.py": {
+      "git_blob": "e8a926b5807ada3f107fbe4ad8df6901cb4a8394",
+      "bytes": 4511,
+      "sha256": "4f54f168b34e6253f75096fb061385b5932894149e1fa83b15ab6c05a9ed28e6"
+    },
+    "geometry_check.cpp": {
+      "git_blob": "3d2e61fbb8e2d3beccd2cdfdee9e04b9345103c4",
+      "bytes": 5557,
+      "sha256": "42996006bbc8ee57ae36e1fb81cd4235951a583a5d44dfd4aad8cc716a3b3e89"
+    },
+    "common.py": {
+      "git_blob": "4962389861f423b348b4ca5387e6f443a10a48ff",
+      "bytes": 9450,
+      "sha256": "0991fe059116c0beaa3e3c08e3775b6a681a0f446cccec7b0c4ad05521fcdae3"
+    },
+    "collision.py": {
+      "git_blob": "07d8c6e117f25f2cf3bdff3119be806aa6eb509d",
+      "bytes": 2624,
+      "sha256": "e57c17acf3b88f2ad0cc8da378eeafc65295a126ba408cec68294548479f4a18"
+    },
+    "source.py": {
+      "git_blob": "47e65656c5ebbfb049042f2449e50d5743301102",
+      "bytes": 10258,
+      "sha256": "68f6a1ca6cdc17db0f6c34b6536d6b0bde9356e4f66c4205c3efac68fee8c04b"
+    },
+    "assemble.py": {
+      "git_blob": "dac6b79aa73404988fee155d9834dc50e315f316",
+      "bytes": 4589,
+      "sha256": "90d8cb41eb73cc40493fb29a2c89a3a5e178cbe1805cd099dbaac92a03ea2a4d"
+    },
+    "verify.py": {
+      "git_blob": "67457508603e5d459cbbffc1a1059732609fb5e2",
+      "bytes": 18378,
+      "sha256": "9e23da7d3566e1039edc3e0c330f112db50f8010193612eac6b58ad3770c274f"
+    },
+    "__init__.py": {
+      "git_blob": "a3e32ea61996a0ce8b63d674255ed6f6207294dd",
+      "bytes": 77,
+      "sha256": "61483f27178c7930a31a56bf422f3690d66878f8ac18a5112930f43c0017c477"
+    },
+    "README.md": {
+      "git_blob": "c37852707355f200dcd27c18bd3f2ea4976a1040",
+      "bytes": 3477,
+      "sha256": "41c8da6bfae3ce5d8d7380e82f4ab9618551a3da2aca8dfde83f406e7432c5b5"
+    },
+    "reviews/core_static002.json": {
+      "git_blob": "f67f8d568705bad979cb3f3d17f531b9dc4929f6",
+      "bytes": 5744,
+      "sha256": "200773f1643a77069d71ea7b97c9f77b9bfd745fbb1ed4c9f0a1e87a6f224835"
+    },
+    "reviews/root_preliminary001.json": {
+      "git_blob": "d33dea130420d13c21e25cf2a1efbf4508f7f45e",
+      "bytes": 1754,
+      "sha256": "38351480113a80b8b58dc0ea500aa5203b93f043e3af63484321343c040af030"
+    }
+  },
+  "expected": {
+    "roots": 114,
+    "targets": 225,
+    "X7_interfaces": 12882,
+    "delayed_handoffs": 12432,
+    "native_O8_win_branches": 1367520,
+    "actual_O8_win_samples": 12432
+  },
+  "reviews": [
+    {
+      "scope": "initial five files only; historical preliminary",
+      "git_blob": "d33dea130420d13c21e25cf2a1efbf4508f7f45e",
+      "bytes": 1754,
+      "sha256": "38351480113a80b8b58dc0ea500aa5203b93f043e3af63484321343c040af030"
+    },
+    {
+      "scope": "all eight final code files; PASS_STATIC_UNBOUND_PROTOTYPE",
+      "git_blob": "f67f8d568705bad979cb3f3d17f531b9dc4929f6",
+      "bytes": 5744,
+      "sha256": "200773f1643a77069d71ea7b97c9f77b9bfd745fbb1ed4c9f0a1e87a6f224835"
+    }
+  ],
+  "fixed_endpoint_discovery": {
+    "run": 49063622074,
+    "endpoint32_covered": 0,
+    "endpoint34_covered": 0,
+    "collision_covered": 1,
+    "validity_adopted": false
+  },
+  "capacity": {
+    "delivery": {
+      "git_blob": "7e4ac51decf0e74b6a59c24f1c813ed1dc92c6f6",
+      "bytes": 4126,
+      "sha256": "c5840fa3441dc2a74d294c01bded0eeb05ce91bf463574b55c67b075b09d5868"
+    },
+    "axis_minima": [
+      114,
+      114,
+      116
+    ],
+    "free_cells": 111,
+    "fixed_endpoint_flat_certificates_excluded": true,
+    "ordinary_game_loss_proved": false
+  },
+  "held": true,
+  "reason": "The224 fixed endpoint flat-certificate premises are excluded by the checked capacity argument. This conditional prototype has no data, authority, driver or launch workflow bound.",
+  "data_bound": false,
+  "executed": false,
+  "complete_controller": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "pending": [
+    "complete finite endpoint providers or revised free-O7 decomposition",
+    "exact data and dependency binding",
+    "authority, durable export and execution"
+  ]
+}

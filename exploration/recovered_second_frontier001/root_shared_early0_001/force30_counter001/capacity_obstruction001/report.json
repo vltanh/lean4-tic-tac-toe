@@ -1,0 +1,980 @@
+{
+  "format": "FORCE30-FIXED-ENDPOINT-FLAT-CAPACITY-V1",
+  "status": "EXCLUDED_FROM_EXISTING_EXHAUSTIVE_TEMPLATE_PREMISES",
+  "basis": {
+    "commit": "72f37624f73825d6ad4819bada43a852c4ead93b",
+    "tree": "4400665df1509425d0db9332f07e02b8c2338f88"
+  },
+  "derivation": {
+    "git_blob": "2c5ea33ba3ed6e18acdc601fdc65ed7b5dfce65b",
+    "bytes": 6119,
+    "sha256": "be27f6094851486be7db796af3f55c56a30236d333e9c7041dc4dc202e06d045"
+  },
+  "independent_review": {
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/force30_counter001/capacity_obstruction001/independent_review.json",
+    "git_blob": "09269dc1bf1a8f5798fdb474e36c2896996bc854",
+    "bytes": 6141,
+    "sha256": "6baa52a2dbf0c281b1beddbb2b31af086802fc7f08890392b997778c8f55844f"
+  },
+  "previous_template_receipt": {
+    "path": "exploration/recovered_last4_early104/diagnosis/verified_bounds.json",
+    "git_blob": "125f3b691a4a758529760fb12015c3b5436a2edc",
+    "bytes": 39325,
+    "sha256": "ab8e4b4ec394c3fdfb29d6b8fefec25ff3fa29c957561db1bbe90db362931ad6"
+  },
+  "previous_receipt_inputs": [
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/actual_plane_bound.cpp",
+      "git_blob": "40c9623cd4c9291e964025dbd532875a2bd2f4f4",
+      "bytes": 807,
+      "sha256": "1bb6fe7c5993f8fc3da5f3615bafc52c615ff9e0f0c892618b6bcacd7fdd0f33"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/bounds.py",
+      "git_blob": "c1cdfb8275740179a5b3cc901d6432d796de5362",
+      "bytes": 3937,
+      "sha256": "a016321e9c44cc1de0e50213387dc12d6d9cc209a4ff5e5a73ea135038a7fbf1"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/planar_bounds.json",
+      "git_blob": "ac43ec7158b5c27a145e40c51ca01f5829d30488",
+      "bytes": 9598,
+      "sha256": "975228bf58e6747b492c7b49260e4de8ca830639dcbaac351ad224a06d15c036"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/strong_capacity.cpp",
+      "git_blob": "f5e08aca2e118daf11758998e998aa24b02bb637",
+      "bytes": 3515,
+      "sha256": "8df673fb50f066efb0b112fc9d9cf90bd24d56cc66cb9493ad8a2c45f2d01502"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/verify_bounds.py",
+      "git_blob": "3cfd78c4910a2304df1f01d9b90e9546aa4610be",
+      "bytes": 3659,
+      "sha256": "a04f85d3f4c0a8f55dfbd89f5b671d15a190d42884791d69a8259f75315f3081"
+    },
+    {
+      "path": "ordinary-5x5x5/slices/noncentral_bound.cpp",
+      "git_blob": "168473d2e8cff6f7090268d4f544e70e6a6e410f",
+      "bytes": 6238,
+      "sha256": "7acaa04305615ceb77bbe2c0744bd994b9f2dad346b737af183f0f8c09242950"
+    },
+    {
+      "path": "ordinary-5x5x5/slices/square_game.hpp",
+      "git_blob": "5223931aa1e64f4b1ff4a6b37feda736f8daf058",
+      "bytes": 2501,
+      "sha256": "1a8f557375e02a01733b0ebf3fbec421ef17ebb364cca816e5af57a0f4e71932"
+    }
+  ],
+  "public_format_boundary": [
+    {
+      "path": "ordinary-5x5x5/three_round/verify.py",
+      "git_blob": "51a4de0545680a6ab9e9de60427fc36b0bac29c4",
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    {
+      "path": "ordinary-5x5x5/four_round/verify.py",
+      "git_blob": "6a603b09f9e5fdaf7b056f70f9c0f21e6bb10ad4",
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    }
+  ],
+  "execution": {
+    "new_V8_geometry_and_explicit_embedding_replay": true,
+    "all_previous_receipt_input_bytes_git_sha256_rechecked": true,
+    "new_native_minimax_replay": false,
+    "new_Python_execution": false,
+    "new_Lean_kernel_execution": false,
+    "existing_completed_template_receipt_used_as_explicit_premise": true
+  },
+  "result": {
+    "checked_embeddings": [
+      {
+        "pattern": 0,
+        "template": 0,
+        "lower": 16,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 12
+      },
+      {
+        "pattern": 1057,
+        "template": 9,
+        "lower": 13,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 9
+      },
+      {
+        "pattern": 1090,
+        "template": 9,
+        "lower": 13,
+        "rows": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "columns": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "transpose": false,
+        "mapped_target_count": 9
+      },
+      {
+        "pattern": 1123,
+        "template": 11,
+        "lower": 10,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 7
+      },
+      {
+        "pattern": 1354,
+        "template": 14,
+        "lower": 10,
+        "rows": [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        "columns": [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 7
+      },
+      {
+        "pattern": 2120,
+        "template": 9,
+        "lower": 13,
+        "rows": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "columns": [
+          3,
+          4,
+          2,
+          0,
+          1
+        ],
+        "transpose": true,
+        "mapped_target_count": 9
+      },
+      {
+        "pattern": 2561,
+        "template": 9,
+        "lower": 13,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "transpose": false,
+        "mapped_target_count": 9
+      },
+      {
+        "pattern": 3204,
+        "template": 18,
+        "lower": 12,
+        "rows": [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "columns": [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 8
+      },
+      {
+        "pattern": 3270,
+        "template": 21,
+        "lower": 9,
+        "rows": [
+          1,
+          2,
+          0,
+          3,
+          4
+        ],
+        "columns": [
+          1,
+          2,
+          0,
+          3,
+          4
+        ],
+        "transpose": false,
+        "mapped_target_count": 6
+      }
+    ],
+    "line_count": 109,
+    "actual_positions": 224,
+    "free_cells": 111,
+    "frames": [
+      {
+        "name": "endpoint32",
+        "endpoint_x": 32,
+        "reply_o": 34,
+        "o7": [
+          4,
+          30,
+          31,
+          33,
+          34,
+          62,
+          91
+        ],
+        "x7_count": 112,
+        "axes": [
+          {
+            "axis": 0,
+            "live_lines": 69,
+            "crossing_lines": 26,
+            "crossing_pairs": 52,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 2561,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 3938,
+                "table_bound": 0,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  2
+                ],
+                "disjoint_bound": 8,
+                "required": 8
+              },
+              {
+                "layer": 2,
+                "blocked": 3204,
+                "table_bound": 12,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 12
+              },
+              {
+                "layer": 3,
+                "blocked": 2120,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 0,
+                "table_bound": 16,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 10,
+                "required": 16
+              }
+            ],
+            "local_required": 62,
+            "total_required": 114,
+            "free_cells": 111,
+            "excluded": true
+          },
+          {
+            "axis": 1,
+            "live_lines": 69,
+            "crossing_lines": 26,
+            "crossing_pairs": 52,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 2561,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 3938,
+                "table_bound": 0,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  2
+                ],
+                "disjoint_bound": 8,
+                "required": 8
+              },
+              {
+                "layer": 2,
+                "blocked": 3204,
+                "table_bound": 12,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 12
+              },
+              {
+                "layer": 3,
+                "blocked": 2120,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 0,
+                "table_bound": 16,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 10,
+                "required": 16
+              }
+            ],
+            "local_required": 62,
+            "total_required": 114,
+            "free_cells": 111,
+            "excluded": true
+          },
+          {
+            "axis": 2,
+            "live_lines": 69,
+            "crossing_lines": 29,
+            "crossing_pairs": 58,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 1090,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 1354,
+                "table_bound": 10,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  4
+                ],
+                "disjoint_bound": 6,
+                "required": 10
+              },
+              {
+                "layer": 2,
+                "blocked": 3204,
+                "table_bound": 12,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 12
+              },
+              {
+                "layer": 3,
+                "blocked": 1090,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 1123,
+                "table_bound": 10,
+                "disjoint_live_rows": [
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 6,
+                "required": 10
+              }
+            ],
+            "local_required": 58,
+            "total_required": 116,
+            "free_cells": 111,
+            "excluded": true
+          }
+        ]
+      },
+      {
+        "name": "endpoint34",
+        "endpoint_x": 34,
+        "reply_o": 32,
+        "o7": [
+          4,
+          30,
+          31,
+          32,
+          33,
+          62,
+          91
+        ],
+        "x7_count": 112,
+        "axes": [
+          {
+            "axis": 0,
+            "live_lines": 69,
+            "crossing_lines": 26,
+            "crossing_pairs": 52,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 2561,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 3554,
+                "table_bound": 0,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 8
+              },
+              {
+                "layer": 2,
+                "blocked": 3204,
+                "table_bound": 12,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 12
+              },
+              {
+                "layer": 3,
+                "blocked": 2120,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 0,
+                "table_bound": 16,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 10,
+                "required": 16
+              }
+            ],
+            "local_required": 62,
+            "total_required": 114,
+            "free_cells": 111,
+            "excluded": true
+          },
+          {
+            "axis": 1,
+            "live_lines": 69,
+            "crossing_lines": 26,
+            "crossing_pairs": 52,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 2561,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 3554,
+                "table_bound": 0,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 8
+              },
+              {
+                "layer": 2,
+                "blocked": 3204,
+                "table_bound": 12,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 12
+              },
+              {
+                "layer": 3,
+                "blocked": 2120,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 0,
+                "table_bound": 16,
+                "disjoint_live_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 10,
+                "required": 16
+              }
+            ],
+            "local_required": 62,
+            "total_required": 114,
+            "free_cells": 111,
+            "excluded": true
+          },
+          {
+            "axis": 2,
+            "live_lines": 69,
+            "crossing_lines": 29,
+            "crossing_pairs": 58,
+            "layers": [
+              {
+                "layer": 0,
+                "blocked": 1090,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 1,
+                "blocked": 1354,
+                "table_bound": 10,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  4
+                ],
+                "disjoint_bound": 6,
+                "required": 10
+              },
+              {
+                "layer": 2,
+                "blocked": 3270,
+                "table_bound": 9,
+                "disjoint_live_rows": [
+                  0,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 6,
+                "required": 9
+              },
+              {
+                "layer": 3,
+                "blocked": 1090,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              },
+              {
+                "layer": 4,
+                "blocked": 1057,
+                "table_bound": 13,
+                "disjoint_live_rows": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_live_columns": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "disjoint_bound": 8,
+                "required": 13
+              }
+            ],
+            "local_required": 58,
+            "total_required": 116,
+            "free_cells": 111,
+            "excluded": true
+          }
+        ]
+      }
+    ],
+    "every_axis_excluded": true
+  },
+  "necessity": {
+    "local_supports": "Each planar H is tested against every live planar target intersected with H. All H subsets below each template bound are enumerated by checkSupports, and a sound Maker attack is found for every subset. This excludes every adaptive defender-winning support of that size, not merely catalog masks.",
+    "template_attack": "Singleton or empty targets lose immediately. A Maker move on a two-cell target forces its opposite endpoint as the reply; otherwise Maker wins next. General moves quantify over every active legal reply. Off-active replies are dominated by active replies. The checked search depth is sufficient to prove these attacks and is not used to infer losses from misses.",
+    "symmetry": "Each recorded row/column permutation, followed by an optional transpose, bijects the 25 cells and maps the complete live template target family exactly to the actual planar target family.",
+    "disjoint_rows": "For blocked patterns 3554 and 3938, live rows 0,2,3,4 are pairwise disjoint. Each needs at least 2 H cells, giving 8 without any general planar formula.",
+    "global_count": "The five H sets lie in disjoint layers. The public crossing matching reserves two distinct spare cells per crossing line, all outside H, X, and O. Thus every accepted flat certificate needs at least sum(local lower bounds)+2*crossing lines free cells.",
+    "contradiction": "Both fixed endpoint O7 sets require 114,114,116 cells along axes 0,1,2. Seven X and seven O leave 111 cells. Neither O7 set is already winning, so the public OWIN alternative is also unavailable."
+  },
+  "scope": {
+    "fixed_endpoint_pilot_targets": 224,
+    "depends_only_on_O7_and_seven_X_marks": true,
+    "flat_five_plane_certificates_excluded": true,
+    "coarse_3_min_formula_used": false,
+    "Finder_UNKNOWN_used_as_proof": false,
+    "finite_response_books_excluded": false,
+    "free_O7_replies_excluded": false,
+    "other_pure_defenses_excluded": false,
+    "ordinary_game_loss_proved": false,
+    "complete_controller": false,
+    "ordinary_opening_complete": false,
+    "concrete_Lean_instance": false
+  },
+  "supersedes_coarse_formula_ledger": {
+    "git_blob": "efe5b059f82e3989accfe13984c9282b04c35400",
+    "reason": "Explicit exhaustive template embeddings and disjoint rows establish stronger bounds without the search-only coarse formula."
+  }
+}

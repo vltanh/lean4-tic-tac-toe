@@ -1,0 +1,109 @@
+{
+  "format": "FORCE30-FIXED-ENDPOINT-CAPACITY-DELIVERY-V1",
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/force30_counter001/capacity_obstruction001",
+  "files": {
+    "derive.js": {
+      "git_blob": "2c5ea33ba3ed6e18acdc601fdc65ed7b5dfce65b",
+      "bytes": 6119,
+      "sha256": "be27f6094851486be7db796af3f55c56a30236d333e9c7041dc4dc202e06d045"
+    },
+    "report.json": {
+      "git_blob": "7fcffe4139b40f0c5b71d7f9e0a96d342c682ce4",
+      "bytes": 25955,
+      "sha256": "ad699da9f2d314679738fe947e69e118f6c38e9f151baf4a76807a5d7be3097a"
+    },
+    "README.md": {
+      "git_blob": "03843feac174ce3936cf03f66c2b7281b9c284c8",
+      "bytes": 3421,
+      "sha256": "bba857f97380bfe8c9ac3d2e20464301bcc93e2f07ec84c48e3d11da271401b4"
+    },
+    "independent_review.json": {
+      "git_blob": "09269dc1bf1a8f5798fdb474e36c2896996bc854",
+      "bytes": 6141,
+      "sha256": "6baa52a2dbf0c281b1beddbb2b31af086802fc7f08890392b997778c8f55844f"
+    }
+  },
+  "existing_inputs": [
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/verified_bounds.json",
+      "git_blob": "125f3b691a4a758529760fb12015c3b5436a2edc",
+      "bytes": 39325,
+      "sha256": "ab8e4b4ec394c3fdfb29d6b8fefec25ff3fa29c957561db1bbe90db362931ad6"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/actual_plane_bound.cpp",
+      "git_blob": "40c9623cd4c9291e964025dbd532875a2bd2f4f4",
+      "bytes": 807,
+      "sha256": "1bb6fe7c5993f8fc3da5f3615bafc52c615ff9e0f0c892618b6bcacd7fdd0f33"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/bounds.py",
+      "git_blob": "c1cdfb8275740179a5b3cc901d6432d796de5362",
+      "bytes": 3937,
+      "sha256": "a016321e9c44cc1de0e50213387dc12d6d9cc209a4ff5e5a73ea135038a7fbf1"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/planar_bounds.json",
+      "git_blob": "ac43ec7158b5c27a145e40c51ca01f5829d30488",
+      "bytes": 9598,
+      "sha256": "975228bf58e6747b492c7b49260e4de8ca830639dcbaac351ad224a06d15c036"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/strong_capacity.cpp",
+      "git_blob": "f5e08aca2e118daf11758998e998aa24b02bb637",
+      "bytes": 3515,
+      "sha256": "8df673fb50f066efb0b112fc9d9cf90bd24d56cc66cb9493ad8a2c45f2d01502"
+    },
+    {
+      "path": "exploration/recovered_last4_early104/diagnosis/verify_bounds.py",
+      "git_blob": "3cfd78c4910a2304df1f01d9b90e9546aa4610be",
+      "bytes": 3659,
+      "sha256": "a04f85d3f4c0a8f55dfbd89f5b671d15a190d42884791d69a8259f75315f3081"
+    },
+    {
+      "path": "ordinary-5x5x5/slices/noncentral_bound.cpp",
+      "git_blob": "168473d2e8cff6f7090268d4f544e70e6a6e410f",
+      "bytes": 6238,
+      "sha256": "7acaa04305615ceb77bbe2c0744bd994b9f2dad346b737af183f0f8c09242950"
+    },
+    {
+      "path": "ordinary-5x5x5/slices/square_game.hpp",
+      "git_blob": "5223931aa1e64f4b1ff4a6b37feda736f8daf058",
+      "bytes": 2501,
+      "sha256": "1a8f557375e02a01733b0ebf3fbec421ef17ebb364cca816e5af57a0f4e71932"
+    },
+    {
+      "path": "ordinary-5x5x5/three_round/verify.py",
+      "git_blob": "51a4de0545680a6ab9e9de60427fc36b0bac29c4",
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    {
+      "path": "ordinary-5x5x5/four_round/verify.py",
+      "git_blob": "6a603b09f9e5fdaf7b056f70f9c0f21e6bb10ad4",
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    }
+  ],
+  "result": {
+    "axis_minima": [
+      114,
+      114,
+      116
+    ],
+    "free_cells": 111,
+    "fixed_endpoint_targets": 224,
+    "flat_format_excluded": true,
+    "ordinary_game_loss_proved": false
+  },
+  "execution": {
+    "new_V8_geometry_and_explicit_embedding_replay": true,
+    "all_previous_receipt_input_bytes_git_sha256_rechecked": true,
+    "new_native_minimax_replay": false,
+    "new_Python_execution": false,
+    "new_Lean_kernel_execution": false,
+    "existing_completed_template_receipt_used_as_explicit_premise": true
+  },
+  "refs_mutated": false,
+  "source_authority_bound": false
+}
