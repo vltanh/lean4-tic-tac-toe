@@ -1,13 +1,19 @@
-# Exact O6=30 subset: 2,552 H6 roots
+# O6=30 controller for 2,552 literal H6 roots
 
-This unbound controller preserves each completed provider's returned child object and inherited reply/step methods. It plays O6=30 on the literal 2,552-root roster, then dispatches all 288,376 legal X7 interfaces by the pinned broad-H7 role map.
+The core preserves all seven completed-provider method identities and exact returned child objects. Its only ordinary move before delegation is O6=30. The pinned roster excludes hard H6 index131268. The 114 starts with a unique X winning hole at30 are admitted explicitly; every actual post-O6 board is nonwinning and has no open X four.
 
-The fresh V8 geometry census gives 255,831 direct, 32,313 primary, 222 alternate, one finite26, seven finite22 and two narrow handoffs. The finite4 inventory is retained, with zero interfaces in this subset. There are 114 starts whose unique earlier X threat forces O6=30; the admission guard permits exactly that hole and checks the actual post-O6 board. Global H6 index131268 is outside the roster.
+## Frozen interface gate
 
-All seven children use the same authenticated last4 runtime and b30 pure API. The direct child retains its two-layer dynamic hook. Every issued outer state seals the exact descendant objects, mutable containers and values. Actual O wins terminate ordinary play, including narrow pure continuations whose underlying primitive deliberately continues virtually. Full-board DRAW requires the actual final X move and exact child terminal.
+All288,376 legal X7 interfaces are partitioned into255,831 direct,32,313 primary,222 alternate,one finite26,seven finite22,zero finite4 andtwo narrow handoffs. Six accepted dependency maps are exact; only primary99 awaits its accepted cold-source boundary. Finite4 remains in the authenticated inventory despite zero use here.
 
-Six exact accepted dependency maps are included: direct45, alternate41, finite26=65, finite22=63, finite4=50 and narrow47. Only primary99 awaits the original accepted cold-source boundary. There is no authority, executable completion receipt or workflow in this draft. Both normal and verifier construction require all seven genuine completed children once an authority is bound.
+The gate has20 managed phases: independent geometry;16 runtime batches of160 roots (last152); one finite/fullplay phase; guards; and aggregate. Each runtime batch checks every actual handoff and exact child identity. For all32,535 counter handoffs it additionally checks the forced pure continuation and one actual OWIN deviation. It does not claim to repeat all110 deviations per parent; the completed child source already proved those interfaces.
 
-The planned gate uses 16 bounded runtime batches, exhaustive literal-root first handoffs, all reachable finite entries, separate ordinary fullplays and state-mutation guards. Its temporary authenticated API cache will be confined to verification phases and declared explicitly; production public hooks remain strict. The final fixture plan and verifier are separate pending artifacts.
+The nine reachable finite entries are walked through all5,468 callbacks and50 nodes. Their structural leaves are997 pure and4,430 actual OWIN, totaling5,427. The hashes are independently derived from the exact accepted indexed policy bytes. The wrapper also runs30 specified ordinary fullplays, exercises nested2-to1-to0 paths, rejects30 state/payload mutations before public access, rejects all4,003 outside roots in the O30 pair frame, and checks genuine explicit and no-argument defaults.
 
-The source/common port ledger is exact against the accepted retiming44 modules. The geometry audit is executable V8 and pins every routing input. No Python/native execution or new strategy-validity claim is made here.
+Runtime and fixture phases cache only authenticated API lookups. Production start/step and every inherited child policy method remain unchanged. Exact methods/primitives are checked on cached access; the original strict hooks and full input/module rehashes run at both phase boundaries. The context enters bounded_runtime before caching and tests restoration through nested exceptions. Receipts explicitly say that strict rehashing did not run at every callback.
+
+The direct provider retains its two-layer dynamic hook. All descendant mutable objects and values are sealed. The narrow source's pure primitive can continue virtually after O wins; this outer ordinary wrapper stops immediately on the actual winning O board. Full-board DRAW requires the actual final X move and exact returned child terminal.
+
+## Pending execution
+
+This package has no bound authority or workflow yet. Both normal and verifier constructors require seven genuine completed sources. Only the primary accepted99-input boundary is still unavailable. The input/geometry derivations ran in V8; no Python/native execution or new controller-completion claim is made. The source/domains bytes are unchanged from the reviewed core. The common delta only adds the interface expectation premise/helper and clarifies the cache-boundary flag.

@@ -39,7 +39,7 @@ COMPLETION_FLAGS=("all_start_boards_and_O6_legal","all_legal_X7_interfaces_check
     "inherited_policy_methods_unchanged","closed_foreign_and_fabricated_states_rejected",
     "runtime_restored_after_nested_exception","completed_children_required_in_verifier",
     "ordinary_terminal_timing_checked","issued_state_and_descendant_mutations_rejected",
-    "all_role_hooks_authenticated","cached_public_access_rechecks_loaded_modules",
+    "all_role_hooks_authenticated","cached_public_phase_boundaries_recheck_loaded_modules",
     "all_runtime_batches_complete","all_reachable_finite_entries_wrapped",
     "nested_finite_decrements_checked","fresh_explicit_and_default_constructors_checked")
 
@@ -167,7 +167,7 @@ def authority(expected=None):
     required=set(spec["code"])|{d.ROOTS_PATH,str((HERE/"routing.json").relative_to(ROOT))}
     assert part(spec["files"][d.ROOTS_PATH])==d.ROOTS_PIN
     assert part(spec["files"][str((HERE/"routing.json").relative_to(ROOT))])==d.ROUTING_PIN
-    for field in ("expected_geometry","expected_fixture_plan"):
+    for field in ("expected_geometry","expected_fixture_plan","expected_interfaces"):
         assert part(spec["files"][spec[field]["path"]])==part(spec[field])
         required.add(spec[field]["path"])
     for item in spec["providers"].values():
@@ -353,3 +353,13 @@ def expected_fixture_plan(spec):
 def runtime_roots(number):
     assert type(number) is int and 0<=number<RUNTIME_BATCHES
     return d.ROOT_ROWS[number*RUNTIME_BATCH_SIZE:min((number+1)*RUNTIME_BATCH_SIZE,2552)]
+
+def expected_interfaces(spec):
+    pin=spec["expected_interfaces"]
+    assert meta(relative(pin["path"]))==part(pin)
+    value=load(relative(pin["path"]))
+    assert value["format"]=="O30-H6-2552-INTERFACE-EXPECTATIONS-V1"
+    assert value["runtime_H6_starts"]==2552 and value["runtime_X7_interfaces"]==288376
+    assert len(value["runtime_batches"])==RUNTIME_BATCHES
+    assert value["fixture_plan"]==part(spec["expected_fixture_plan"])
+    return value
