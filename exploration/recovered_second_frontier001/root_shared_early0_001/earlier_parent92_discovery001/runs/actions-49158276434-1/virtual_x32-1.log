@@ -1,0 +1,6 @@
+{"budget_stopped": false, "covered": 73, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 0, "supports": 13, "unknown": 36}
+{"budget_stopped": false, "covered": 87, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 8, "supports": 21, "unknown": 22}
+{"budget_stopped": false, "covered": 101, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 16, "supports": 29, "unknown": 8}
+{"budget_stopped": false, "covered": 109, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 24, "supports": 36, "unknown": 0}
+{"budget_stopped": false, "covered": 109, "frame": "virtual_x32", "pass": 1, "phase": "snapshot", "queries": 24, "supports": 36, "unknown": 0}
+{"budget_stopped": false, "candidate_only": true, "complete_source": false, "current_rss_kib": 58700, "cyclic_objects_collected": 0, "frame": "virtual_x32", "pass": 1, "phase": "frame_done", "positive_queries": 23, "queries": 24, "task": "virtual_x32"}
