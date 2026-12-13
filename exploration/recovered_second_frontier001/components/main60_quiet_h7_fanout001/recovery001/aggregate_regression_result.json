@@ -1,0 +1,63 @@
+{
+  "format": "MAIN60-QUIET-H7-FANOUT-AGGREGATE-REGRESSION-V1",
+  "cases": 9,
+  "all_passed": true,
+  "results": [
+    {
+      "name": "all62 actual sources",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "missing final batch",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "All62 records required"
+    },
+    {
+      "name": "swapped batch positions",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Accepted batch"
+    },
+    {
+      "name": "wrong source job",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Exact source job"
+    },
+    {
+      "name": "modified actual policy",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Exact source candidate bytes"
+    },
+    {
+      "name": "changed candidate pin",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Exact source candidate bytes"
+    },
+    {
+      "name": "changed batch digest",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Actual batch transcript"
+    },
+    {
+      "name": "incomplete current cold closure",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Fresh current closures"
+    },
+    {
+      "name": "unbound extra entry",
+      "passed": true,
+      "expected": "reject",
+      "diagnostic": "Exact admitted entries"
+    }
+  ],
+  "actual_terminal_digest": "482f6d63ccd34381916f9b9d92f7fa163685c7e649cf99a2b6b8d5dc071829ad",
+  "certificate_or_native_replay": false,
+  "precondition": "Every input record was produced by the frozen full source consumer; these tests cover assembly only."
+}
