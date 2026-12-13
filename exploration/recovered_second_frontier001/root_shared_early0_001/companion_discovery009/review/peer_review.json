@@ -1,0 +1,79 @@
+{
+  "format": "COMPANION-DISCOVERY009-REVISED-PEER-REVIEW-V1",
+  "reviewer": "main60_integration",
+  "status": "PASS_STATIC_AND_V8_CANDIDATE_AUDIT",
+  "delivery": {
+    "git_blob": "50d8e7c9e2b22c54a49269bc528d50bc85f62359",
+    "bytes": 9222,
+    "sha256": "f4f8f51c6c282e63d962f4c216e253ec91ce4312729ae9f11a26f5ad3fc1c30b"
+  },
+  "worker": {
+    "bytes": 26755,
+    "git_blob": "07caae93594a850c528273097bf58fe2097ce481",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/worker.py",
+    "sha256": "7b91886f4ef95eddfd4a79e6aa821225151af1d835876016aea8a0b43ca8d529"
+  },
+  "driver": {
+    "bytes": 7894,
+    "git_blob": "c6ede0cee1923d972bc5f2db7deecc0b6c8c846d",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/driver.py",
+    "sha256": "c686e71379ad75ac0acc91829622743a25a5975e110d16d433a88afda08e4cd1"
+  },
+  "workflow": {
+    "bytes": 2149,
+    "git_blob": "e5e2a6484fb1eef18b7325cba2337b3dddc29153",
+    "path": ".github/workflows/companion_discovery009.yml",
+    "sha256": "167a467c99951353a3ac3ab909b1adcc526ab889d00cf493712eaf47e724048b"
+  },
+  "inputs": {
+    "bytes": 7773,
+    "git_blob": "d6cabda08b9dfba454f41a1e6f78c64ce2dade5f",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/pins.json",
+    "sha256": "6d5984d8f9d885436e2092a39aa6ca320ca142e49c2501d7f79d05d5257ab088"
+  },
+  "held_worker": {
+    "bytes": 26257,
+    "git_blob": "48ca4c1642a3cdf923cd310d8cdff7cf273f8349",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/review/held009_worker.py",
+    "sha256": "cb99d6f7b39f73064cc19db71e559f4e6e5ea4ff5ebfddf02d3cdf112f3627d9"
+  },
+  "diff": {
+    "bytes": 3395,
+    "git_blob": "075d0f880a79f277b97b6daf868e7d37be6adcde",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/changes_from_held009.diff",
+    "sha256": "19d0cf175ec968285170118d6007f4c720c63d47b276778e222c585100e72bd3"
+  },
+  "diff_replayer": {
+    "git_blob": "1f9399975e9a4c82f63483199d855abe00f182a7",
+    "bytes": 1071,
+    "sha256": "a726bb799b668108c63de6379184d6136c4c95b00cb002f00d57f70fc7883aca"
+  },
+  "all_24_delivered_files_git_bytes_sha_checked": true,
+  "all_11_audit_references_git_bytes_sha_checked": true,
+  "exact_six_hunk_held_worker_reconstruction": true,
+  "driver_and_workflow_equal_held009": true,
+  "public_timer_admission_and_native_search_slices_equal_held009": true,
+  "input_audit_reexecuted_exactly": {
+    "bytes": 45627,
+    "git_blob": "f48d9ee68824be1a2cd16e45d6dab283d2814383",
+    "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery009/input_audit.json",
+    "sha256": "62bcc3beb67da0a0724348a77a6fe71120d8969f977cfbd21859ce47199cfb27"
+  },
+  "findings": [
+    "All 60,395 selected H8 boards are exactly the previous 214,725 primary targets minus the 154,330 directly matched H7 parents; the full H8-to-H7 projection and ordered mapping digest reproduce.",
+    "The 45,206 post-crop residual is diagnostic metadata. Runtime selection remains all 60,395 targets; no previous selector or conditional coverage count creates an admission.",
+    "The 78 cropped/XY rows reconstruct exactly from original008. Their deduplicated union with 786 old rows is 864 rows and 256 masks. All imports remain proposals and pass the current probe/public-check/commit path.",
+    "The independent candidate audit recomputes all 45,304 residual crossing tests and exactly reproduces 98 gains, first witnesses and the 45,206 remaining mask.",
+    "Two passes have at most 512 queries each and at most two original/XY admissions per query. The 2,912-row upper bound fits the 4,096 support cap. The conservative 365-byte positive event gives 1,495,040 bytes at that cap, below 2 MiB.",
+    "The 170-second outer timer, 1.5-second native limit, 3-second public check, 30-second import slice and 210-second parent watchdog remain bounded. Interruptions carry no truth value.",
+    "The unchanged process driver reaps children before subsequent work and exports bounded diagnostics; all output scope flags remain candidate-only and incomplete."
+  ],
+  "native_or_python_execution": false,
+  "crop_local_recurrence_reexecuted": false,
+  "repository_basis_path_checks_owned_by_root": true,
+  "original009_output_read": false,
+  "candidate_only": true,
+  "complete_source": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

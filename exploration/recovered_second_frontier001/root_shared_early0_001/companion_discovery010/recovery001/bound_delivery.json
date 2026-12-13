@@ -1,0 +1,45 @@
+{
+  "format": "COMPANION-DISCOVERY010-BOUND-RECOVERY-DELIVERY-V1",
+  "base_delivery": {
+    "git_blob": "27601f4db55547c84bf16b5dc8cf46aaa599d5ab",
+    "bytes": 4877,
+    "sha256": "56d22690848d4c93adb62a9748809ea91f2922d356ee4185cdf61ec995197c67"
+  },
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery010/recovery001/source_binding.json",
+      "git_blob": "33a3d81a64100c60700f41340b1c27ab5a86d11d",
+      "bytes": 347,
+      "sha256": "38946eddc63abec2dc66cc64e6c4ce82720f71aafbef177b025633075aca4ba4"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery010/recovery001/bound_tests.js",
+      "git_blob": "c73af6521f9f3731bb66e172d8c4577ec8182b4c",
+      "bytes": 1547,
+      "sha256": "b5cb51cad6ef6663e6b151f52882f6b67d754e93c285d5ddff955d92a4ac5afd"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery010/recovery001/bound_tests.json",
+      "git_blob": "ef3c069a9569d85a871766192272dbdb2b7d0e85",
+      "bytes": 663,
+      "sha256": "ffa7f7a399e09383604fc16da3403ce5c8b9d80ce3b6051d901a88f1eaea74d6"
+    }
+  ],
+  "unchanged_decoder": {
+    "git_blob": "85f8a8e2350409fce1d6a752656a1b2441d91280",
+    "bytes": 4387,
+    "sha256": "fa6f772f2ad99f45faff8f9e214d4a8b835539a784a62061fef0387b1d0b7085"
+  },
+  "unchanged_consumer": {
+    "git_blob": "825cbbda38571410b7f3056ff63c92a96faf8c16",
+    "bytes": 15911,
+    "sha256": "760abe1b85a35d86e09000956414bfb021dde2d8f9a417a107ce97b11c58af5c"
+  },
+  "all_files_readback_exact": true,
+  "actual_source_binding_fixed_before_outputs": true,
+  "synthetic_bound_cases_pass": 3,
+  "unbound_fixture_cases_pass": 39,
+  "candidate_only": true,
+  "complete_source": false,
+  "original_outputs_read": false
+}

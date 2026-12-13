@@ -1,0 +1,84 @@
+{
+  "format": "COMPANION-DISCOVERY011-EXACT-EDIT-LEDGER-V1",
+  "candidate_only": true,
+  "complete_source": false,
+  "worker_baseline": {
+    "git_blob": "535705784d087d49f009cc1bbf16d8b357fe2d98",
+    "bytes": 30665,
+    "sha256": "1122547b3fbdb5c68d3489c4ec7937d980a3b1a6fd2bd69229702823e5a02d22"
+  },
+  "worker": {
+    "git_blob": "643b82a1c8200237d63492dab96d37628df22a65",
+    "bytes": 31097,
+    "sha256": "1ecb3a381d2f0df7cfc22f68e72fe12734ddcd82dee8ffbca960a29381cbc357"
+  },
+  "worker_edits": [
+    {
+      "old": "\"\"\"Bounded continuation with global local-mask hints for 52 forced H7 parents.\"\"\"",
+      "new": "\"\"\"Bounded forced-H8 continuation with compact progress output.\"\"\""
+    },
+    {
+      "old": "KNOWN_COMPLETE = (494, 897, 55798, 108053, 127881, 203837)\nassert seed_data[\"finite_entries\"] == [] and seed_data[\"complete_roots\"] == list(KNOWN_COMPLETE)",
+      "new": "KNOWN_COMPLETE = (494, 897, 55798, 108053, 127881, 203837)\nSEED_COMPLETE = (317, 494, 897, 902, 51129, 55798, 108053, 127881, 127903, 203837)\nassert seed_data[\"finite_entries\"] == [] and seed_data[\"complete_roots\"] == list(SEED_COMPLETE)\nassert set(KNOWN_COMPLETE) <= set(SEED_COMPLETE)"
+    },
+    {
+      "old": "assert len(entry[\"supports\"]) <= 36",
+      "new": "assert len(entry[\"supports\"]) <= 39"
+    },
+    {
+      "old": "assert sum(len(e[\"supports\"]) for e in entries) == 1054",
+      "new": "assert sum(len(e[\"supports\"]) for e in entries) == 1450"
+    },
+    {
+      "old": "assert len(rows) <= 36",
+      "new": "assert len(rows) <= 39"
+    },
+    {
+      "old": "        print(json.dumps({\"phase\": \"snapshot\", **report}, sort_keys=True), flush=True)",
+      "new": "        progress = {\"phase\": \"snapshot\", \"frame\": name, \"pass\": a.pass_number,\n                    \"covered\": COUNTS[name]-missing, \"unknown\": missing,\n                    \"supports\": len(t[\"supports\"]), \"queries\": queries,\n                    \"budget_stopped\": stopped}\n        line = json.dumps(progress, sort_keys=True)\n        assert len(line.encode(\"utf-8\")) <= 256\n        print(line, flush=True)"
+    }
+  ],
+  "driver_baseline": {
+    "git_blob": "28ac2306a0dc1e0064ce59b52a0dddb6db945c56",
+    "bytes": 7994,
+    "sha256": "9230e84f0bcf7382be90b338c808974f688be7218b30c64255e33218ccf3a6a8"
+  },
+  "driver": {
+    "git_blob": "333ae2e1ed0e031bcb497e065f26c712d3792eb5",
+    "bytes": 7994,
+    "sha256": "fe1d2a60fef25b62ca2c068fb800fdf4648c48b84dabf6d454fc232cf782b9ab"
+  },
+  "driver_edits": [
+    {
+      "old": "companion_discovery010",
+      "new": "companion_discovery011",
+      "count": 1
+    }
+  ],
+  "workflow_baseline": {
+    "git_blob": "311cf9c07f8758e76e590cbf7265d6829089ddae",
+    "bytes": 2161,
+    "sha256": "5750deb9c96b508b2a9b0fa0c3968d8f1dd638d43fb34d2c59b1efdfd998ddfa"
+  },
+  "workflow": {
+    "git_blob": "5cbfc270bda18bed348a21c838f6c6f3c3f2f4af",
+    "bytes": 2159,
+    "sha256": "adac06e0453c11dbcd9a9d8cbe62494008f20efe69785542ef279c7ec0f47dc3"
+  },
+  "workflow_edits": [
+    {
+      "old": "discovery010",
+      "new": "discovery011",
+      "count": 9
+    },
+    {
+      "old": "name: Forced-block O6=30 continuation with global local masks",
+      "new": "name: Forced-block O6=30 continuation with compact progress",
+      "count": 1
+    }
+  ],
+  "exact_replacement_replay_pass": true,
+  "full_snapshot_report_and_file_emission_unchanged": true,
+  "all_timer_admission_and_query_code_unchanged": true,
+  "preserved_six_input_book_bytes_unchanged": true
+}
