@@ -21,3 +21,4 @@ import FiveCube.CounterDefenseGeneral
 import FiveCube.H24Guard.Strategy
 import FiveCube.Take31Postblock.Strategy
 import FiveCube.Counter81Collision.Strategy
+import FiveCube.Hard131268Early24.Strategy

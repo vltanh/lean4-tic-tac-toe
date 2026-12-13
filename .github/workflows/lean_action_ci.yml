@@ -73,6 +73,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       LEAN_NUM_THREADS: 1
+      LEAN_STACK_SIZE_KB: "65536"
+      LEAN_MAIN_USE_THREAD: "1"
     steps:
       - uses: actions/checkout@v7
       - name: Verify counter81 collision
@@ -89,6 +91,8 @@ jobs:
       - run: lake env lean scripts/AuditCounterGuard.lean
         working-directory: ordinary-5x5x5
       - run: lake env lean scripts/AuditCounterGeneral.lean
+        working-directory: ordinary-5x5x5
+      - run: lake env lean -j1 -s65536 scripts/AuditHard131268Early24.lean
         working-directory: ordinary-5x5x5
       - run: lake env lean scripts/AuditTake31Postblock.lean
         working-directory: ordinary-5x5x5
