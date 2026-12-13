@@ -1,0 +1,413 @@
+﻿2026-12-13T07:43:51.3666945Z Current runner version: '2.338.2'
+2026-12-13T07:43:51.3697564Z ##[group]Runner Image Provisioner
+2026-12-13T07:43:51.3698576Z Hosted Compute Agent
+2026-12-13T07:43:51.3699439Z Version: 20261111.635
+2026-12-13T07:43:51.3700231Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-13T07:43:51.3701361Z Build Date: 2026-11-11T01:49:01Z
+2026-12-13T07:43:51.3702196Z Worker ID: {4960490c-4c33-4d86-ba2f-0f59c22f8460}
+2026-12-13T07:43:51.3703141Z Region: eastus2
+2026-12-13T07:43:51.3703792Z Cloud: Azure
+2026-12-13T07:43:51.3704522Z ##[endgroup]
+2026-12-13T07:43:51.3706283Z ##[group]Operating System
+2026-12-13T07:43:51.3707022Z Ubuntu
+2026-12-13T07:43:51.3707712Z 26.04.1
+2026-12-13T07:43:51.3708305Z LTS
+2026-12-13T07:43:51.3709079Z ##[endgroup]
+2026-12-13T07:43:51.3709729Z ##[group]Runner Image
+2026-12-13T07:43:51.3710547Z Image: ubuntu-26.04
+2026-12-13T07:43:51.3711449Z Version: 20261129.15.1
+2026-12-13T07:43:51.3713204Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-13T07:43:51.3715268Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-13T07:43:51.3716517Z ##[endgroup]
+2026-12-13T07:43:51.3718000Z ##[group]GITHUB_TOKEN Permissions
+2026-12-13T07:43:51.3720944Z Contents: read
+2026-12-13T07:43:51.3721831Z Metadata: read
+2026-12-13T07:43:51.3722584Z ##[endgroup]
+2026-12-13T07:43:51.3725139Z Secret source: Actions
+2026-12-13T07:43:51.3726419Z Cache mode: write
+2026-12-13T07:43:51.3727319Z Prepare workflow directory
+2026-12-13T07:43:51.4225211Z Prepare all required actions
+2026-12-13T07:43:51.4285647Z Getting action download info
+2026-12-13T07:43:51.6965575Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-13T07:43:51.8556630Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-13T07:43:51.9646069Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-13T07:43:52.2050682Z Complete job name: verify
+2026-12-13T07:43:52.2892259Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-13T07:43:52.2893718Z with:
+2026-12-13T07:43:52.2894355Z   fetch-depth: 1
+2026-12-13T07:43:52.2895061Z   persist-credentials: false
+2026-12-13T07:43:52.2895907Z   repository: vltanh/lean4-tic-tac-toe
+2026-12-13T07:43:52.2903132Z   token: ***
+2026-12-13T07:43:52.2903816Z   ssh-strict: true
+2026-12-13T07:43:52.2904496Z   ssh-user: git
+2026-12-13T07:43:52.2905151Z   clean: true
+2026-12-13T07:43:52.2905851Z   sparse-checkout-cone-mode: true
+2026-12-13T07:43:52.2906682Z   fetch-tags: false
+2026-12-13T07:43:52.2907380Z   show-progress: true
+2026-12-13T07:43:52.2908075Z   lfs: false
+2026-12-13T07:43:52.2908715Z   submodules: false
+2026-12-13T07:43:52.2909421Z   set-safe-directory: true
+2026-12-13T07:43:52.2910208Z   allow-unsafe-pr-checkout: false
+2026-12-13T07:43:52.2911511Z env:
+2026-12-13T07:43:52.2912172Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-13T07:43:52.2912980Z   PYTHONUNBUFFERED: 1
+2026-12-13T07:43:52.2913757Z   OMP_NUM_THREADS: 1
+2026-12-13T07:43:52.2914466Z   OPENBLAS_NUM_THREADS: 1
+2026-12-13T07:43:52.2915446Z   MKL_NUM_THREADS: 1
+2026-12-13T07:43:52.2916834Z   NARROW90_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001
+2026-12-13T07:43:52.2918848Z   NARROW90_AUTHORITY_SHA256: 36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3
+2026-12-13T07:43:52.2920721Z   NARROW90_LAUNCH_SHA256: 8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932
+2026-12-13T07:43:52.2922262Z ##[endgroup]
+2026-12-13T07:43:52.5392616Z Syncing repository: vltanh/lean4-tic-tac-toe
+2026-12-13T07:43:52.5395483Z ##[group]Getting Git version info
+2026-12-13T07:43:52.5397097Z Working directory is '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-13T07:43:52.5399739Z [command]/usr/bin/git version
+2026-12-13T07:43:52.5406722Z git version 2.56.1
+2026-12-13T07:43:52.5424700Z ##[endgroup]
+2026-12-13T07:43:52.5434599Z Temporarily overriding HOME='/home/runner/work/_temp/34aca4dc-5e55-4af5-957d-2186662fe9b0' before making global git config changes
+2026-12-13T07:43:52.5437941Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T07:43:52.5441238Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-13T07:43:52.5496226Z Deleting the contents of '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-13T07:43:52.5501843Z ##[group]Determining repository object format
+2026-12-13T07:43:52.5505398Z ##[endgroup]
+2026-12-13T07:43:52.5507911Z ##[group]Initializing the repository
+2026-12-13T07:43:52.5514212Z [command]/usr/bin/git init /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-13T07:43:52.5603369Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-13T07:43:52.5605824Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-13T07:43:52.5607950Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-13T07:43:52.5609578Z hint: call:
+2026-12-13T07:43:52.5610420Z hint:
+2026-12-13T07:43:52.5611646Z hint: 	git config --global init.defaultBranch <name>
+2026-12-13T07:43:52.5612999Z hint:
+2026-12-13T07:43:52.5614233Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-13T07:43:52.5616328Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-13T07:43:52.5617978Z hint:
+2026-12-13T07:43:52.5618841Z hint: 	git branch -m <name>
+2026-12-13T07:43:52.5619847Z hint:
+2026-12-13T07:43:52.5621460Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-13T07:43:52.5623444Z Initialized empty Git repository in /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/
+2026-12-13T07:43:52.5626868Z [command]/usr/bin/git remote add origin https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-13T07:43:52.5670974Z ##[endgroup]
+2026-12-13T07:43:52.5673258Z ##[group]Disabling automatic garbage collection
+2026-12-13T07:43:52.5674919Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-13T07:43:52.5714866Z ##[endgroup]
+2026-12-13T07:43:52.5716900Z ##[group]Setting up auth
+2026-12-13T07:43:52.5718087Z Removing SSH command configuration
+2026-12-13T07:43:52.5719986Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T07:43:52.5775569Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T07:43:52.6281927Z Removing HTTP extra header
+2026-12-13T07:43:52.6293406Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T07:43:52.6346077Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T07:43:52.6700324Z Removing includeIf entries pointing to credentials config files
+2026-12-13T07:43:52.6704718Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T07:43:52.6745427Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T07:43:52.6991638Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-13T07:43:52.7028917Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path /home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:43:52.7073446Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:43:52.7092282Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:43:52.7125189Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:43:52.7154705Z ##[endgroup]
+2026-12-13T07:43:52.7156490Z ##[group]Fetching the repository
+2026-12-13T07:43:52.7161575Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b2ce037f33a1047f3d0d74d0c1588d27629054e4:refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:06.1827127Z From https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-13T07:44:06.1828184Z  * [new ref]         b2ce037f33a1047f3d0d74d0c1588d27629054e4 -> origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:06.1840959Z [command]/usr/bin/git branch --list --remote origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:06.1866043Z   origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:06.1872737Z [command]/usr/bin/git rev-parse refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:06.1893887Z b2ce037f33a1047f3d0d74d0c1588d27629054e4
+2026-12-13T07:44:06.1897345Z ##[endgroup]
+2026-12-13T07:44:06.1897882Z ##[group]Determining the checkout info
+2026-12-13T07:44:06.1898623Z ##[endgroup]
+2026-12-13T07:44:06.1902766Z [command]/usr/bin/git sparse-checkout disable
+2026-12-13T07:44:06.1949761Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-13T07:44:06.1977099Z ##[group]Checking out the ref
+2026-12-13T07:44:06.1980508Z [command]/usr/bin/git checkout --progress --force -B research/five-cube-recovery-checkpoint refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-13T07:44:07.2145239Z Updating files:  39% (4473/11279)
+2026-12-13T07:44:07.2240651Z Updating files:  40% (4512/11279)
+2026-12-13T07:44:07.2399632Z Updating files:  41% (4625/11279)
+2026-12-13T07:44:07.2562134Z Updating files:  42% (4738/11279)
+2026-12-13T07:44:07.2759948Z Updating files:  43% (4850/11279)
+2026-12-13T07:44:07.2957731Z Updating files:  44% (4963/11279)
+2026-12-13T07:44:07.3124734Z Updating files:  45% (5076/11279)
+2026-12-13T07:44:07.3203792Z Updating files:  46% (5189/11279)
+2026-12-13T07:44:07.3297960Z Updating files:  47% (5302/11279)
+2026-12-13T07:44:07.3454153Z Updating files:  48% (5414/11279)
+2026-12-13T07:44:07.3556405Z Updating files:  49% (5527/11279)
+2026-12-13T07:44:07.4064553Z Updating files:  50% (5640/11279)
+2026-12-13T07:44:07.4329310Z Updating files:  51% (5753/11279)
+2026-12-13T07:44:07.4756903Z Updating files:  52% (5866/11279)
+2026-12-13T07:44:07.5096443Z Updating files:  53% (5978/11279)
+2026-12-13T07:44:07.5525809Z Updating files:  54% (6091/11279)
+2026-12-13T07:44:07.5875842Z Updating files:  55% (6204/11279)
+2026-12-13T07:44:07.6111371Z Updating files:  56% (6317/11279)
+2026-12-13T07:44:07.8248657Z Updating files:  57% (6430/11279)
+2026-12-13T07:44:08.0315112Z Updating files:  58% (6542/11279)
+2026-12-13T07:44:08.1902493Z Updating files:  59% (6655/11279)
+2026-12-13T07:44:08.2126411Z Updating files:  60% (6768/11279)
+2026-12-13T07:44:08.2598292Z Updating files:  60% (6852/11279)
+2026-12-13T07:44:08.4027969Z Updating files:  61% (6881/11279)
+2026-12-13T07:44:08.5385149Z Updating files:  62% (6993/11279)
+2026-12-13T07:44:08.6670940Z Updating files:  63% (7106/11279)
+2026-12-13T07:44:08.8154844Z Updating files:  64% (7219/11279)
+2026-12-13T07:44:08.8657670Z Updating files:  65% (7332/11279)
+2026-12-13T07:44:09.2185235Z Updating files:  66% (7445/11279)
+2026-12-13T07:44:09.3680451Z Updating files:  66% (7515/11279)
+2026-12-13T07:44:09.3919146Z Updating files:  67% (7557/11279)
+2026-12-13T07:44:09.4443724Z Updating files:  68% (7670/11279)
+2026-12-13T07:44:09.5008471Z Updating files:  69% (7783/11279)
+2026-12-13T07:44:09.5341221Z Updating files:  70% (7896/11279)
+2026-12-13T07:44:09.5638504Z Updating files:  71% (8009/11279)
+2026-12-13T07:44:09.5854856Z Updating files:  72% (8121/11279)
+2026-12-13T07:44:09.5966209Z Updating files:  73% (8234/11279)
+2026-12-13T07:44:09.6042428Z Updating files:  74% (8347/11279)
+2026-12-13T07:44:09.6131326Z Updating files:  75% (8460/11279)
+2026-12-13T07:44:09.7090589Z Updating files:  76% (8573/11279)
+2026-12-13T07:44:09.7324109Z Updating files:  77% (8685/11279)
+2026-12-13T07:44:09.9180627Z Updating files:  78% (8798/11279)
+2026-12-13T07:44:10.0224275Z Updating files:  79% (8911/11279)
+2026-12-13T07:44:10.1089185Z Updating files:  80% (9024/11279)
+2026-12-13T07:44:10.1152367Z Updating files:  81% (9136/11279)
+2026-12-13T07:44:10.1213979Z Updating files:  82% (9249/11279)
+2026-12-13T07:44:10.1315889Z Updating files:  83% (9362/11279)
+2026-12-13T07:44:10.1562211Z Updating files:  84% (9475/11279)
+2026-12-13T07:44:10.1735922Z Updating files:  85% (9588/11279)
+2026-12-13T07:44:10.2181237Z Updating files:  86% (9700/11279)
+2026-12-13T07:44:10.2532604Z Updating files:  86% (9806/11279)
+2026-12-13T07:44:10.2764230Z Updating files:  87% (9813/11279)
+2026-12-13T07:44:10.3026566Z Updating files:  88% (9926/11279)
+2026-12-13T07:44:10.3176183Z Updating files:  89% (10039/11279)
+2026-12-13T07:44:10.3638130Z Updating files:  90% (10152/11279)
+2026-12-13T07:44:10.4918500Z Updating files:  91% (10264/11279)
+2026-12-13T07:44:10.5419520Z Updating files:  92% (10377/11279)
+2026-12-13T07:44:10.6498936Z Updating files:  93% (10490/11279)
+2026-12-13T07:44:10.7025410Z Updating files:  94% (10603/11279)
+2026-12-13T07:44:10.7503589Z Updating files:  95% (10716/11279)
+2026-12-13T07:44:10.7580092Z Updating files:  96% (10828/11279)
+2026-12-13T07:44:10.7685837Z Updating files:  97% (10941/11279)
+2026-12-13T07:44:10.7770701Z Updating files:  98% (11054/11279)
+2026-12-13T07:44:10.8686792Z Updating files:  99% (11167/11279)
+2026-12-13T07:44:10.8687208Z Updating files: 100% (11279/11279)
+2026-12-13T07:44:10.8687531Z Updating files: 100% (11279/11279), done.
+2026-12-13T07:44:10.8910414Z Switched to a new branch 'research/five-cube-recovery-checkpoint'
+2026-12-13T07:44:10.8923848Z branch 'research/five-cube-recovery-checkpoint' set up to track 'origin/research/five-cube-recovery-checkpoint'.
+2026-12-13T07:44:10.9077317Z ##[endgroup]
+2026-12-13T07:44:10.9118628Z [command]/usr/bin/git log -1 --format=%H
+2026-12-13T07:44:10.9142600Z b2ce037f33a1047f3d0d74d0c1588d27629054e4
+2026-12-13T07:44:10.9153683Z ##[group]Removing auth
+2026-12-13T07:44:10.9153962Z Removing SSH command configuration
+2026-12-13T07:44:10.9162239Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T07:44:10.9187280Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T07:44:10.9442367Z Removing HTTP extra header
+2026-12-13T07:44:10.9447028Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T07:44:10.9480033Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T07:44:10.9723807Z Removing includeIf entries pointing to credentials config files
+2026-12-13T07:44:10.9726881Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T07:44:10.9749961Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-13T07:44:10.9750720Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-13T07:44:10.9751576Z includeif.gitdir:/github/workspace/.git.path
+2026-12-13T07:44:10.9752022Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-13T07:44:10.9768732Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-13T07:44:10.9791679Z /home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:44:10.9802416Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-04f6daa6\-fc7c\-45fc\-ab4c\-33b1c3b3e092\.config
+2026-12-13T07:44:11.0195360Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-13T07:44:11.0220727Z /home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:44:11.0232333Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-04f6daa6\-fc7c\-45fc\-ab4c\-33b1c3b3e092\.config
+2026-12-13T07:44:11.0468927Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-13T07:44:11.0492098Z /github/runner_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:44:11.0504484Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-04f6daa6\-fc7c\-45fc\-ab4c\-33b1c3b3e092\.config
+2026-12-13T07:44:11.0798488Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-13T07:44:11.0820268Z /github/runner_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config
+2026-12-13T07:44:11.0827012Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-04f6daa6\-fc7c\-45fc\-ab4c\-33b1c3b3e092\.config
+2026-12-13T07:44:11.1031490Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T07:44:11.1284474Z Removing credentials config '/home/runner/work/_temp/git-credentials-04f6daa6-fc7c-45fc-ab4c-33b1c3b3e092.config'
+2026-12-13T07:44:11.1296823Z ##[endgroup]
+2026-12-13T07:44:11.2243844Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+2026-12-13T07:44:11.2244192Z with:
+2026-12-13T07:44:11.2244368Z   python-version: 3.11
+2026-12-13T07:44:11.2244557Z   check-latest: false
+2026-12-13T07:44:11.2246388Z   token: ***
+2026-12-13T07:44:11.2246569Z   update-environment: true
+2026-12-13T07:44:11.2246776Z   allow-prereleases: false
+2026-12-13T07:44:11.2246977Z   freethreaded: false
+2026-12-13T07:44:11.2247145Z env:
+2026-12-13T07:44:11.2247308Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-13T07:44:11.2247500Z   PYTHONUNBUFFERED: 1
+2026-12-13T07:44:11.2247670Z   OMP_NUM_THREADS: 1
+2026-12-13T07:44:11.2247841Z   OPENBLAS_NUM_THREADS: 1
+2026-12-13T07:44:11.2248021Z   MKL_NUM_THREADS: 1
+2026-12-13T07:44:11.2248361Z   NARROW90_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001
+2026-12-13T07:44:11.2248897Z   NARROW90_AUTHORITY_SHA256: 36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3
+2026-12-13T07:44:11.2249419Z   NARROW90_LAUNCH_SHA256: 8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932
+2026-12-13T07:44:11.2249762Z ##[endgroup]
+2026-12-13T07:44:11.3335506Z ##[group]Installed versions
+2026-12-13T07:44:11.3734744Z (node:2316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T07:44:11.3735745Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T07:44:11.3736240Z Successfully set up CPython (3.11.18)
+2026-12-13T07:44:11.3736910Z ##[endgroup]
+2026-12-13T07:44:11.4338538Z ##[group]Run python -B - <<'PY'
+2026-12-13T07:44:11.4339024Z [36;1mpython -B - <<'PY'[0m
+2026-12-13T07:44:11.4339364Z [36;1mfrom pathlib import Path[0m
+2026-12-13T07:44:11.4340062Z [36;1mimport hashlib,json,os[0m
+2026-12-13T07:44:11.4340368Z [36;1mroot=Path.cwd().resolve()[0m
+2026-12-13T07:44:11.4340879Z [36;1mprefix="exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001"[0m
+2026-12-13T07:44:11.4341560Z [36;1mhere=root/prefix[0m
+2026-12-13T07:44:11.4341830Z [36;1mdef read(rel,limit=1<<20):[0m
+2026-12-13T07:44:11.4342113Z [36;1m    path=root/rel[0m
+2026-12-13T07:44:11.4342519Z [36;1m    assert path.resolve()==path and path.is_file() and not path.is_symlink()[0m
+2026-12-13T07:44:11.4343007Z [36;1m    raw=path.read_bytes()[0m
+2026-12-13T07:44:11.4343376Z [36;1m    assert len(raw)<=limit[0m
+2026-12-13T07:44:11.4343663Z [36;1m    return raw[0m
+2026-12-13T07:44:11.4343893Z [36;1mdef meta(raw):[0m
+2026-12-13T07:44:11.4344303Z [36;1m    return {"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()}[0m
+2026-12-13T07:44:11.4344710Z [36;1mdef unique(pairs):[0m
+2026-12-13T07:44:11.4344982Z [36;1m    out=dict(pairs)[0m
+2026-12-13T07:44:11.4345246Z [36;1m    assert len(out)==len(pairs)[0m
+2026-12-13T07:44:11.4345517Z [36;1m    return out[0m
+2026-12-13T07:44:11.4345752Z [36;1mdef parse(raw):[0m
+2026-12-13T07:44:11.4346281Z [36;1m    return json.loads(raw,object_pairs_hook=unique,parse_constant=lambda s:(_ for _ in ()).throw(ValueError(s)))[0m
+2026-12-13T07:44:11.4347015Z [36;1mauthority_raw=read(prefix+"/authority.json")[0m
+2026-12-13T07:44:11.4347392Z [36;1mlaunch_raw=read(prefix+"/launch.json")[0m
+2026-12-13T07:44:11.4347968Z [36;1massert meta(authority_raw)["sha256"]=="36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3"[0m
+2026-12-13T07:44:11.4348836Z [36;1massert meta(launch_raw)["sha256"]=="8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932"[0m
+2026-12-13T07:44:11.4349380Z [36;1mauthority,launch=map(parse,(authority_raw,launch_raw))[0m
+2026-12-13T07:44:11.4349766Z [36;1massert authority["basis"]==launch["basis"]=="20c426e6fd91e06668fb47410d669a44487bec46"[0m
+2026-12-13T07:44:11.4350178Z [36;1massert authority["format"]=="NARROW90-ORDINARY-H6-AUTHORITY-V1"[0m
+2026-12-13T07:44:11.4350520Z [36;1massert launch["format"]=="NARROW90-H6-LAUNCH-V1"[0m
+2026-12-13T07:44:11.4350816Z [36;1massert authority["prefix"]==launch["prefix"]==prefix[0m
+2026-12-13T07:44:11.4351301Z [36;1massert launch["authority"]==meta(authority_raw)[0m
+2026-12-13T07:44:11.4351749Z [36;1mexpected={prefix+"/"+n for n in ("__init__.py","domains.py","common.py","source.py","verify.py","completed_child.json")}[0m
+2026-12-13T07:44:11.4352172Z [36;1massert set(authority["files"])==expected[0m
+2026-12-13T07:44:11.4352491Z [36;1massert set(launch["files"])=={prefix+"/driver.py",prefix+"/delivery.py"}[0m
+2026-12-13T07:44:11.4352868Z [36;1mfor rel,pin in {**authority["files"],**launch["files"]}.items():[0m
+2026-12-13T07:44:11.4353159Z [36;1m    raw=read(rel)[0m
+2026-12-13T07:44:11.4353415Z [36;1m    assert meta(raw)=={k:pin[k] for k in ("bytes","sha256")},rel[0m
+2026-12-13T07:44:11.4353819Z [36;1m    assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==pin["git_blob"],rel[0m
+2026-12-13T07:44:11.4354210Z [36;1mdep=parse(read(prefix+"/completed_child.json"))[0m
+2026-12-13T07:44:11.4354480Z [36;1massert len(dep["proof_inputs"])==27[0m
+2026-12-13T07:44:11.4354704Z [36;1mtotal=0[0m
+2026-12-13T07:44:11.4354903Z [36;1mfor rel,pin in dep["proof_inputs"].items():[0m
+2026-12-13T07:44:11.4355143Z [36;1m    raw=read(rel)[0m
+2026-12-13T07:44:11.4355400Z [36;1m    assert meta(raw)=={k:pin[k] for k in ("bytes","sha256")},rel[0m
+2026-12-13T07:44:11.4355703Z [36;1m    total+=len(raw)[0m
+2026-12-13T07:44:11.4355905Z [36;1massert total<=16<<20[0m
+2026-12-13T07:44:11.4356142Z [36;1mfor rel in authority["absent_initializers"]:[0m
+2026-12-13T07:44:11.4356651Z [36;1m    assert not (root/rel).exists(),rel[0m
+2026-12-13T07:44:11.4356914Z [36;1massert not (here/"verified.json").exists()[0m
+2026-12-13T07:44:11.4357335Z [36;1massert not (here/"runs"/("actions-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"])).exists()[0m
+2026-12-13T07:44:11.4357994Z [36;1mprint("NARROW90_H6_PREIMPORT_IDENTITY 33 static premises and 2 launcher files checked",flush=True)[0m
+2026-12-13T07:44:11.4358359Z [36;1mPY[0m
+2026-12-13T07:44:11.4358582Z [36;1mpython -B "$NARROW90_PREFIX/driver.py" authenticate \[0m
+2026-12-13T07:44:11.4358898Z [36;1m  --authority-sha256 "$NARROW90_AUTHORITY_SHA256" \[0m
+2026-12-13T07:44:11.4359178Z [36;1m  --launch-sha256 "$NARROW90_LAUNCH_SHA256" \[0m
+2026-12-13T07:44:11.4359566Z [36;1m  --output "$GITHUB_WORKSPACE/$NARROW90_PREFIX/runs/actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"[0m
+2026-12-13T07:44:11.4568187Z shell: /usr/bin/bash -e {0}
+2026-12-13T07:44:11.4568468Z env:
+2026-12-13T07:44:11.4568707Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-13T07:44:11.4569012Z   PYTHONUNBUFFERED: 1
+2026-12-13T07:44:11.4569268Z   OMP_NUM_THREADS: 1
+2026-12-13T07:44:11.4569552Z   OPENBLAS_NUM_THREADS: 1
+2026-12-13T07:44:11.4569856Z   MKL_NUM_THREADS: 1
+2026-12-13T07:44:11.4570394Z   NARROW90_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001
+2026-12-13T07:44:11.4571386Z   NARROW90_AUTHORITY_SHA256: 36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3
+2026-12-13T07:44:11.4571874Z   NARROW90_LAUNCH_SHA256: 8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932
+2026-12-13T07:44:11.4572275Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:11.4572613Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T07:44:11.4572939Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:11.4573231Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:11.4573528Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:11.4573826Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T07:44:11.4574081Z ##[endgroup]
+2026-12-13T07:44:11.9761355Z NARROW90_H6_PREIMPORT_IDENTITY 33 static premises and 2 launcher files checked
+2026-12-13T07:44:12.2766136Z NARROW90_H6_AUTHENTICATED {"completed_child_required":true,"initial_inputs":34,"interfaces":12882,"roots":114,"whole_H6_router_complete":false}
+2026-12-13T07:44:12.2859629Z ##[group]Run python -B "$NARROW90_PREFIX/driver.py" run \
+2026-12-13T07:44:12.2859999Z [36;1mpython -B "$NARROW90_PREFIX/driver.py" run \[0m
+2026-12-13T07:44:12.2860291Z [36;1m  --authority-sha256 "$NARROW90_AUTHORITY_SHA256" \[0m
+2026-12-13T07:44:12.2860586Z [36;1m  --launch-sha256 "$NARROW90_LAUNCH_SHA256" \[0m
+2026-12-13T07:44:12.2860986Z [36;1m  --output "$GITHUB_WORKSPACE/$NARROW90_PREFIX/runs/actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"[0m
+2026-12-13T07:44:12.2891293Z shell: /usr/bin/bash -e {0}
+2026-12-13T07:44:12.2891498Z env:
+2026-12-13T07:44:12.2891672Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-13T07:44:12.2891875Z   PYTHONUNBUFFERED: 1
+2026-12-13T07:44:12.2892049Z   OMP_NUM_THREADS: 1
+2026-12-13T07:44:12.2892221Z   OPENBLAS_NUM_THREADS: 1
+2026-12-13T07:44:12.2892402Z   MKL_NUM_THREADS: 1
+2026-12-13T07:44:12.2892764Z   NARROW90_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001
+2026-12-13T07:44:12.2893334Z   NARROW90_AUTHORITY_SHA256: 36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3
+2026-12-13T07:44:12.2893823Z   NARROW90_LAUNCH_SHA256: 8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932
+2026-12-13T07:44:12.2894215Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:12.2894544Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T07:44:12.2894866Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:12.2895157Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:12.2895447Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:12.2895744Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T07:44:12.2895999Z ##[endgroup]
+2026-12-13T07:44:12.3404458Z NARROW90_H6_TERMINATION_PREFLIGHT {"all_children_reaped":true,"candidate_only":true,"complete_local_H6_controller":false,"real_SIGTERM_cases":["registration","wait"]}
+2026-12-13T07:44:28.6161520Z NARROW90_H6_PHASE {"address_cap_bytes":536870912,"all_children_stopped":true,"log":{"bytes":146,"sha256":"deff7165410ea35951ba2c15a6da33492c1faad1692c5647b75ab241955d9fc7"},"log_cap_bytes":524288,"name":"verify","peak_process_group_rss_kib":44700,"returncode":0,"rss_cap_kib":245760,"seconds":16.269244088999997,"stop_reason":null,"wall_cap_seconds":600}
+2026-12-13T07:44:28.6680900Z NARROW90_H6_BEGIN {"chunk_characters":8192,"complete_local_H6_controller":true,"format":"NARROW90-H6-EXPORT-LOG-V1","gzip":{"bytes":13766,"sha256":"5b5cbc4e081e1523b8fa8383de71b5ca61314ae8b34de33f9fab2286798089ce"},"member_bytes":55402,"members":9,"raw":{"bytes":79704,"sha256":"441fb036b05b004b67e8774e19d70e9f6e61aff87c69f6c56a83c5e1b8ce34d3"}}
+2026-12-13T07:44:28.6729352Z NARROW90_H6_CHUNK 0 H4sIAAAAAAAAA+19a3PiWJbt9/sz8nN1t55gOmI+4BRguNahwUJCujGRARJC6IE9fgGa6P9+1zr4gYXtzCxntatnFBVZtkGg89iPtfdZe+u/v8SX18Xs9svfv4j2eDz0Wspfzhp/6Uz/MRw7fzmdCOu88xdX/fLbl2K2XsWLG1z5319md7fJ5fXqdsc/5rvbxc2Xv+tGQ/vty00y08wGvk1vzFrNmaZrjYVuhDNlvpgrjThUTLWhhY25dqK2dG2mn8wVXKNpzZPZQp+ZM+1EMWdqNNe//PO3L+FlcZUvbhff8stwln87a3wLL9e315d5vrj+8vfb67sFr1mH17zmfDFbf1utb25n63Dx5e/xLL/B29Eint3lt3jj6u6Wo2z+9mWxvbq8vv2Wr4oVX8IMZjeLhvEtTGbXs/B2cc3rVMNsaie/fZnfraN88e1hkg2thTcauG1yt85efAITwvzj1fPFqmKcmM3G/kX+jfeX5erq8X1NaTVVEy8Wi2K+uH582VBbhq4Y/3z63H9zxPnl9ex2dbn+2/UivLxfXC+ibzf4bR19i6+xKKvFtaKof7u+vLz9hj3g24vZdb5TvvHl9ez6+nLTUr4ljW+zaHZ1+3D13frmbxg/vvbmL0ZLOdF1pdlQzb+of3tcN7nguOSv6c3l+mC3G+aJcrDbrUhV5pEea3FkKlFLby5akRJH2NL5bGGYs8ZCjZWGGqr6yUmohPPWiXGCS1paaC7ik0XI3f6ESV6vcJNv1wvKQ3WGavOkeTDDudFQFnpjHjXninnSmilxU1N1LVJaYdTCPIzwRD9pGk193mrOW/OF0lRCY2Y2Gs2W3lBPjM+Z4XJxWSxur3fH26c2DianzVqKacbzsIGRN0J9YRhNZRGHrQU262QRnUBQG/NWazbXZhTaWGsuZmZzYcwVNT6JTz5ncnjrdlUsjjZOMai4T5NTmoaiKIvQaIYLFb/No7Chz7g1C12P4tCIVGNuqnNsVbMZNuImlgKCGzVaumFE0exzJndzeXcdHs3t5ORw22IliiCRxkmsGHOtcQKLaoaK2oywN40WNCtW9Xmk6YoaxgvVNEwN049a6mLeWixio/E5M8MVxWot7/jt6noR56tlcqR9LfNQ9xbRXFONhtFYzELDjKI4OolUNZzHWhSfYKIni4VmxM1FU9Ob86bOS6MwbjZmEWzSZ4kn7rCKV4voSD4N4+TQUzYVbI42108UQ200dEXH95qGbjYVWJmFojTMBuakxXpTh/OZ6zCoBiwo5jVvRJ9mWeTsdn/NL5cvpnYonvAhMeyGaajKYqabLejYTAtVeINopusGjKYaz2aR2qAbaBjYORMGBu7PNKNWHDb/wIn96/aGbvwdhGW3Rb/buXD2GGu1Xt2ugHSe0Irx25d8drcOk8Mx6pp+MMSTaDZbQEH0GJZNjQxzburaiWHE+kKZxY1m2Go1tThWVM1oxDOYPsAsvREvYgAwBRaDq/wSgJimoWARLq8jqOn17tvl1WK9Wi+/PcKxJ3B1eXeLcWIM/3Lxw1rhPovV1QGyo+hJo/kJCDUCFFzlEaDEf92tMLkfRKevSsbFcDL+2vnLeCL2QhFfz4r9nCIAVt7rDMNXVcgGgeu3Lf76f8pv6m+68lsDPzXlP/HOAt+9+HZp4j3jNx1v6r9h9i31P4ldOdSzJmCAYajQsVmYPIy/AOZbXeWrUK4cVitfLCGP0ybGjk2B/OyB7Am15AmVX67z3eOMr2ebh/GZ3KOrHPKDP1tAi5vkEuAY119DcCBuFXnCciaLWUTxoM3XwoWiN2OIKxw6fkZK1DQiBfbj5CTSmkDiimksjC//Gg35syvD3frbDLJRXGEE6v7vFaTw4Lrvrj8uuLzO4vxy8+1qdov1/PLX5eo2uZv/7fH1mzfG9tddkXOR7mf5Kto79gWuQ4y2vsvzH9n4vQH608U6Mi7klu4Gia+PVd/bxvOiFfvTwTry1Hy+Hse+1roL9fEu8oQy1wf4O8l97TYPvvYb0dlADS42K17j64M86rmx03OTed66mq+F4ntmGlz0G0HRvQm1yU2/CO7DQk0ifLafmaeTfPAPt8w255PWxbiTD0fuIDifjLvjrOs63dHtSEm6I+Xm1k07q/OvA3x2fDUvuruF27oPe+7dzDPXU03cz6enN8F0nPfTqwJzKDmm8GxwP9eCGNdsoum4xHvNfuEaYW+L7+kqM691d44xY+xaMB3kQbdVBh6+qxjHwRqfXY+vgml/Y1udez+1N7j2fq7jPa+7m59hzNpSn+qnu8Bzb8Oz8VVUTO5DhM9hIXK+Ptdaxbna4v2vom4rPl+fmvsxDEysE8Zzqds7jFNLEjudaPh7FVjZJuj1laEzToU3UoPeaBMU9jawMA7NTXxNrIIiSHCdYheTjXBsxbYGqe+4WdDDv2Ji+E6e+tqkFLjOtvpb++ughbXLF2enN9i/JOrl9/NVa8e5RoWLn+M41Nx0rpnZVAswbhNr4+5sq7091/ql/bXFuShT3D8stib+vhRqaxMWbo51V2bTID/X8V3TQRq4fL11H6xa+D51M++5SnDRKnDfNHC4Zlvcf3I3W2OdV/0G5G61wL6Fu35DpBNTfH25Hn6amXbq65jrVpTdRJSjnV90s6EVFH4aGsLrl77T2QXFSLUtX8FP00/7WuB1tr6T5EML/3r2xk5F4TvdXFh9w979idbj8boLM53rQQ65XFNfDtcFa6GLdHTTX4tL3+mrAuvWLyaYd1uzy0wVVmj4WAfbyTOhYQ3LIB32Ohu7zJPAm2hDr6P4KdbIGqyGjq3aWl/1tXFqW7YReP7W7o0zW/NLUS5XMfQmmCYYZ2vnT6FrmgFdcR/G5mZTXVBf7qArBeZ1h7XLw7S9sS9aK7ts33OukPUc9uNm4bTvZxbizzPolqducK2GuZdz3d35mhvv9dO/x/fdQidhOyb3QYH7Yg5Y04fr3pAVx9/Zjl1ZE+qAvfG9IBVWe2f3uqnN61KRidLXsQ4GZEbhnH2tu7Kt5UZogwwygfXt4pp2KazTAmun2oW/GTpuYhf2n2lNaKeugiKH7TX/C7bmrmJPIA9tDbJdznqdHdZoNVz1dduCvjgdEzajtNMkpz4FziAXKcbtTHaUEayP4ZdJ6nujjV/6iu/4G2lL0v5OpC4+b29tzClwllg/SNBaufmX21JtfD/3uvAr9l14lq2G65uVv86VYGqvhqlvirQiD+lp6pfYZ83FPEeaXwSZXw4S4Q3SobWEnfRVUVIPAugibImV7QI535GJeWrC6sJ+QL+0zobzD9LMgJ58ijxgz+/g164WxeSVucMHlGF17okoBkVgLXW7HBd2z9Zsr1sE0H/aRfgMyD3kXZts7WIE+e+YohhhDfJ86GGtyonmOwHsxQC6NJZ6JYr+p8z9UQ5e8Z+USeXIh3oCvy9hz7DXVlL4GmRbc2n7dgJ+g3ZXlLZhw2cKr7PxNfjI0oafceFv+iqugy09zYO0Y8BmmPhEPrz4FJ/xtBZ7zHUDjHW6qayBCd3eVXRe8YuJDv01h8QPzmgjrAl++rh2osM+JqInoP9uDhtaYm93Q8vf+eVyC5nHmnXgQ6ETnlvg/7CTkCnL3n2Kzku5yovFhblZVP0iZFmkWdUHFH6Z7WC/yyH0G7PD/o+gHx1l6PH3CV7rrgLYvWHP32JvV/AWK6wFfEU3s9OwtEvKUl+BDMFPAltpo4/I/X7fdYxxv0YPsn8a72XDTEKsVQQMPNWW2lTrZj7k4XHdpipwdJErU/XkFb0Pt5V9V/0y1P0Se1ZSd5MCdkEdWp1SpPy+U8wz3GIdMlHAkjnuKsBnh70xdAJ2wgF2gv23LfiaYqJKzFl0th/Z9wd9xxi7Ukce935ayrW5w1rs5npo2l3oQ95Kgl4XduBRb7pq1EvwHbmC/X/N38Ff+1XZB+6FLdM6O7sEDgQ+9mG//cKFHGP/y7ZKTCDXKF1uaRN8x4afa/N6YAViKWIrlzZkA/uwBR4vP28N8J2eCltzLP9Dy1bEqmL7YK9hv3Xsac59HHrAvWUHMgDsC59uw8/ZwAEibet2mmMNBjn3WpSYM+YOvTApH/CPsK05bIGtBx+JHx50nmOUevJo/7oncm0Yy2F99CH0YWYFse+NE9iCR915xswe49Dkat4bvYEHMedK7ABbB3t2mvtepwycBDGqbcIuYlyZBpunwd+VtA/AQVmQ2vD50HnLh1+ALqeTLXDQJqBcpN0EOBuyBLn6SOzwsbXIsBYJYsnyFT+oIC4yq7jPR9woEEcCwxLzGrhma3vAyA50BD+h68oe62WQBfiEsr2D3U+gK7ldurmAHRWer+N1bQgs7aewIp+lB/pABe679z0h7xnuFMTIbQOeGr7c34oLBboS5VijPDobmOfFVQkbXcWI1P0KThok+B5VeMEKa0H5YCSEOHGk2z36kjz3y1PEU8DAFtZJYqI88fE5m397/k5gH4UT5aKHeWKdg/RDcdSH/EW4drE2LeZycE/ICmw64hzIeZsYTz139tfgfrfB6zZ1a1ujXVWXbCuEbgD/e7A5mgBuwFh7A+Bp/Od14IcDyAz0iLJmMd6E/sBzir0/KiBDWGPYGGBL2FxFIOb0P4KpPqZLT7HlKz4VGLgSa6fEilFmW+MCdga28hQ65RvDnpSZHeYDmYlWfjGAjNjQl74GvIPviQq/GK/4ni1xZRf+18c6wiY5H8LSH5IRru3MC64C73VbChygDK1+ZQ1CxoOIFfrl0ALmdnzGmiXvhzUphRNugJWBMdsbAZnxiaMK5hSAq50xYjDmXsawITkwZbKC7d0Orc/DVQ9rYL4aU5SZMbyo5KHoE7QAcSNiBcSLtgY/0iOWhH3wIOcp8flgZTNOdkLgKMbOOfzxaSroXy3YBw/j7MGXEIf1JsqD/D/nNC8UdWG5hkCsFHnb6+kT9m2ls56bznZmGp61K/La0bCOZcX2E8+XsEXQw4x2bEU7hrHrsAVmgNjQZmykdYEPMRdnAlxA/NfRbAv+AWOFTdSColvgJ/DiGPbtNNvbfuhnL6etNs8djHW6VM812Obebfy0pu9gduCKjV21LWV7C/wJ2clh80VB/AJ9KW3GnGV/I4hl0hHwCWJyYHcfsbmNa4HXDMa0xLqck494RTgZbB3i17fXNgu8bbLwaDNgZzyTMkGZK8Me/MqrNmGCNa74jcLeUA6GVgiMbGO8bcSPwFSwcYGFvdUGCeIpUzjdFP5WHXrwxWkE3xEqwnER72J+tCspbATsMmIMPUj3NgG2MIOfh/xmt1zfhTW5f/CVhu221hF+D7624qmW382m43i6O15n6GRlvMSEjHEDyGCQ0HaJHjEBbRpiXOg8MKDpa2PESGPYpwyxBOJoxovOaMvX8Z0b7hnGir1wV9ibnxnvQ0z72lihU7sqdjuFzZjokD3EoeMEMbsKeU1kzjsNYWOBy4lpS+Z2oF8eczUYK2J25ntEr4O9gDww1kE8F3iDQrwtEznwymaO9Yws2A+nv/lu3n5VzVPDtnlYk55gXhEyEKpBD3FU2Yf/DXAdsQd8hDNY0SbCR0JXYRdL4HVnH5f65RhzgI2Aj9jryU+M993cGPBeOanY8w5iny7k9xS+nHm/Qc4cgSjhwxwgYsR+wIEZYgHsA7CkRn/XLXzYM9gJkzpna8wTQY6Zl2dsUWbvyIOZQb8wvhHwHmKzd+TBTjPl6BwA6wjMhbW1S8TtO4wzFb2AOWzoUwS/C3zjZAoxPOYK3AqdZOxfMLc0Jn7ZMha2pU1mzrOzFas317cgPpgCY8A+ZO/ZM+HYZjUGs60ks3tdxF+QPYv5aB8YKGQ8jTkgBmEMVobQuQw+pK8JbWRApvFaZkqMhTkBO5mBx1xVe0tbJ96WhRt/KhTx5P86G/y+17kz+zv5A//Ibzz4bGAX5gqXKnET1nhLH4Y4UhEW9MsZMQ9a+gV0zpmUkAMTmGkDmVF9p6Pz/MUuRGaXp5Br23jbb2yTUB8958ScNn6PVFyTAcO+F+8Ae3SMl2MfFLDFJvFZ4AGPa9DFgudo9LmIc2DvMUZg9fFKaLDRxHO0y/AtwCOptIWMCYlhneXWd7qZcPJ3fN67Y9/Rr8w89bWcJfBTVs1ZqPDViMlhGyATkN+NKEQCGYbvI5Zum5B5g9kLmzbP45lfH547T+FDdj5sH3BGQjsDnYZ/I852i7fHrgJri0t5dorYLThz0wfsfel725uH81RgaMQJZ/bd7Owo5wgMn20qczAF/Z3Xx/rDrjg8U8kzxtrQT6y5jXkJ2HEbuK+DGGG58TXGom3ES5B1R8AuTvi9pcSLxOGwM2/OQRcK48/Ai0zsgYFxwXdjDogRo14C/e5iPwTiCqHCt8eB5sI+ugps0it6wLMy+2hPmB+FfVwFsC2+xrxoGzYd8mKNIUv+ljZfWKewlyNjCPwkCn8bEANA3njGBowHDAw5dOzS1zol85C/aj74B8zcfRW/YvylqOJXyD39RGDBFhHnOYi/0m7G82HgQugTz4NGmt2TWD3dnwe6KbDZbh8PdIAnO1vYNfgw+g43sd+2n8qMOX0XGF137+D7b4ALFcpaqEOu1q/m8hFXtZXKHmwCyD99KvyWyfH7zNchthTETh4wrLM0obWIOzvYjwzjhG4DJ9qwO5Ax2FPmgYl7Tgu8hrm+o9P6+JL5+B+x+9B38+j8EbZdOBODuBXYb0OfPnQ6PGfCmDLEzhMTuKYY9uCPmXNxQqztGDgxxJ4xz5BDlibwBYOc5xCw+yt5JjvFeNfMsbhX4dmoKruwycuq7EIGEY8Da9gYB2w24hPgVeZZnIlilxPEAcDPPeB+y1dhJ+ErB8wVY61ob6insJla34TNQRwTwFYu97JLTsd0oITqQ0wCHZYxkzNufV3+x398+e1/A3/+kDUz721jIK8734sYhWJV8psA0j/PW2XUA8rpMdKANlDi3BazHffhmrtIRg0ZMd0drG/BzNYUKC7SzJs5olUpZV/JrGHWc0xGDr9bC6biSfsRwa+GRZDMz6BRXwfP2VK3he8Qybzb6oucWVQT1gWv9dwdtA5W0OX1uCfG+vI7yEy49acjelSycS4cNTTtr2pfrNTOJMu9sdt/ZOMgIu/ePrAVELmpV9HZmGvQpzYAJVKbV0An0KglrNDVHPPZngMRnVs+/gEFdqmJT2tzL/BdXjm6gXfHP/tGpP0beLSIc5Pryu+WTBFYWGYO4Glmj2vebd0ialZm01NYG4GxZES++P5tHmjdm6m61BkxMaOIyDZ90B5EylJ7DtcLnm9rHqzTzp9G8YXl8/qttKxc/7M8npd8TXpCfdZr3WAO/DytHrSTTKmnU/ynNX6JkPEd+inQfH4XqIcMkQPG1Pr0kmtIefB0aL43zmS0iuv96Wl8EKUCQSCKt7Ito5MHTw4vv+X1d1Od7K3TjdzvJ9nb3ge7o+xPhUEwyIhEEXHBk4/gAWD5ESkismU0g2gAaKsASixtoq3U9gJE4iNY6GzHU2RhwfuXbuLzRI1RnDeCVbH1vRXG/Y/nsSNLhxnI+YN89dePlphZKWb0b+XpMCwi12EN2VbDbmuHuDCeaflKZsQZmX+Ve6VE08Ed9iLjd8nX1qLE2iT4zPXM61NOEEWE2j4zsc847tfCv0PkBu8BebOW8PIZLHimc32o2/Ro2BuZQZuv3Zs5Ph9B1iBHck6H3yXS9iZ2pQXdZ7TO9tmb8xTIiaf0QK+MAHgPfv9DhnJv7aeuAvnaIdo/QpP/2hOwZ6Zd8Kx3u2DaVWfMwv1SRuBSO3fFP1x3YI0v1At3YtR254N2Bx47CeQJTId6vUKUhijV1hFHk0W3YcYa0RxQYgiEzkh/gqgfUZPMcreJaJU+bAt8jzovxOVx5rRfjSgNZjwDnjalouCJge2NFEYJzN4Ja4z7TTYyg6rZkP0Qa8RTSugjxs3TBVvryFN8srYgq2Ti7KoIbqq1YNdMoNDo1bkTpUbT8Sba+7XPOHFgRFieA1nLe67tW2Flm6EFabNgd5zJrS1t20CFniSUZ7JCuKaUA3w2ntFup5XTnJ/Yf16LOV8HsLmR2tr40/ElI4PzIrpChKH6q9bz+7r9nfmY5tzbyGwPxsboZPN8QjvG38ZqmN9GPyWfo8sD9Pg/tDbxEDjScMFhXR0fU9pM/1VCCzh3j2nkkTbsuUyNmkMLPx1S04IC4RigfpQIb08JhsLCyY7ToRWs
+2026-12-13T07:44:28.6804425Z NARROW90_H6_CHUNK 1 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
+2026-12-13T07:44:28.6838550Z NARROW90_H6_CHUNK 2 Y32J7fg6e5YKa8I+bsBo1I++LnkzHvC55r/NK33lGbfv12lMqrky4iH2LtMgg4h9+Kz5sfSHgeRbQqdZR+CRP4R/Hnmu7JXSQazUUWy+njKGwp6x/52GODENf2q8h8/krYx1d9xvKtswZyGA49hLbc+3j6A7zPf6OuzL1vaYmwhV5m9gVxP29BMae34J+O5xwr0I4Ltl/Q/WG+P/mR6O38lZ96s5WsXXurnslcmcmjbShTdG7AkZpb1gvon9A4vODusGnCU5+AproXzEaDIm82yFOhqw564l9eRnxvteXmjH/pAVe85ali17eQXs46V1V/D3KvWNeS6/RNyDeCFAvIh9AI4itzhJgqKzYYwoeyKngjkSfDf50cTV9ts97V6p23lbHvrmUY9m3Ic5baxtaZeIWSF7fgk5LtvwoxPWkWzY41XIejn2woSPJq6lP/IgP+xd5zAOlDaZ+T5ywd9e3wK+MX/9mbwV2S2HR3zGthFYpwm5c+TDMxcL/68zlsQcsPeMP2z4iAl7t61Eyh6fPl9jbQHwBeKNXh84DLJbsH8xbd3vrMd4P3bWjv0GcwbMC0G3GA+zLpE1Ak5A+SQfXvY4ZA7Q1gaydy05h6xbImdRsPeoBj+fDtLAsjcB443f2d/zXayf2tsqP5I1fbC3iqwxdIBH04BnSMQGwPiwBcA0wKmQhShn/919n1rEiJ5vUJaGFuOhEPgNvshjHmRivuPzfub51pV4fWke5aoc9nr22f+P9SMq+y/7rDuyxjy3gG9JgKmBxGU/aeLP9g4aaMoetQXrP4EzpJ3JtvBvxJh58HaN4i1wJnnQ7G/F9VH3XFXjHljqZt596PekmTnwVnleJEf5NuBXs9rrGnEh/J27Yl2irLcsWc+K+CBl7+IoxbxK2PFS1lH1RvD3rG+cbBArQNYnJeyiKr+3JHeV51rwS2/X1f3cc7wPecmv1jTY5fGeMDe4ZI+xDewffM9I1gizngqypNmseeRZicXejBnwE/bHY07hNGPNrmBNXsmcC/vIioS9HN/pdfuR55JX8CtscbUnMnw2sCls+kgTrG1NOwrrYgLKEXEh/FDg+Ipg3UmKuZbyLEz1ETPZKXvjMn/Whc08TeDD6DvUxx73P1JPMu/lRdT9Xq0x4qMq57kH+bdYU9yBH+X4Wb/N/pE+bBT7dU4M9nRm32/sB+uRVOgF8CHsTo+9S9tYi4x57U3A7m/O8j2dfvdZ7NW+qhhP9awF95morH+xe7aUb8Y7PGOhriJuzFnnGKQJsN+EcbTOtfXZz9mZMMaGvmT4vM/aqR17xEInEEerHO9T3919b7Y9d3q/37J24vn992sXnq+TmHd8v89DdAteP4XOh7rkXecLjJ/nES/bjP14f8CXvdxUwzjRDjqLNZV4oWpz/UQx1EZDV3RFUU1DN5tKa6YsFKVhNuZNXYv1pt5Sjbk+WxhGOG/F8cm8Eaknxid2Ftv9Nb9cVtuKPS+B2zosD2EaSIEa3OC9w9IktvGCGZY0keHIHVw4KkLVr+o/Jtl4wNIa70Lti5VqOYo6cjruZHzx2K7yGV5NtRbCaPPh8ZfH5SM/KhYvO8CpxmHbvWgRx021YRqqspjpZstU5zMtVM1ZI5rputHC7/FsFqkN/GY2jOa8ac4gMmrLNKNWHDb/wI2q+7zVfd5qzlDNGao5QzVnqOYM1ZyhmjNUc4ZqztCfjzNU93mr+7zVfd7qPm91n7e6z1vd563u81b3eav7vNV93uo+b3Wft7rPW93nre7zVvd5q/u81X3e6j5vdZ+3us9b3eet7vNW93mr+7zVfd7qPm91n7e6z1vd563u81ZzNmvOZs3ZrDmbNWez5mzWnM2as1lzNus+b3Wft7rPW93nre7zVvd5q/u81X3e6j5vdZ+3us9b3eet7vNW93mr+7zVfd7qPm91n7e6z1vd563u81b3eft37/P2z3/+n/8PpbagVlg3AQA=
+2026-12-13T07:44:28.6845120Z NARROW90_H6_END 5b5cbc4e081e1523b8fa8383de71b5ca61314ae8b34de33f9fab2286798089ce
+2026-12-13T07:44:28.6913683Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-13T07:44:28.6914011Z with:
+2026-12-13T07:44:28.6914206Z   name: narrow90-h6-adapter001-49083307615-1
+2026-12-13T07:44:28.6914927Z   path: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001/runs/actions-49083307615-1
+exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001/verified.json
+
+2026-12-13T07:44:28.6915606Z   if-no-files-found: error
+2026-12-13T07:44:28.6915800Z   retention-days: 30
+2026-12-13T07:44:28.6915979Z   compression-level: 6
+2026-12-13T07:44:28.6916157Z   overwrite: false
+2026-12-13T07:44:28.6916334Z   include-hidden-files: false
+2026-12-13T07:44:28.6916520Z env:
+2026-12-13T07:44:28.6916684Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-13T07:44:28.6916921Z   PYTHONUNBUFFERED: 1
+2026-12-13T07:44:28.6917093Z   OMP_NUM_THREADS: 1
+2026-12-13T07:44:28.6917269Z   OPENBLAS_NUM_THREADS: 1
+2026-12-13T07:44:28.6917616Z   MKL_NUM_THREADS: 1
+2026-12-13T07:44:28.6917964Z   NARROW90_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001
+2026-12-13T07:44:28.6918470Z   NARROW90_AUTHORITY_SHA256: 36a97a2326e34ca0beb06fc05162c6b281932a38b02322278ae3a5a2805a1db3
+2026-12-13T07:44:28.6918935Z   NARROW90_LAUNCH_SHA256: 8daaeedb3f0bd1d45b532844f3e0af67c9972ff01246fac633a536fef1930932
+2026-12-13T07:44:28.6919330Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:28.6919664Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-13T07:44:28.6919991Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:28.6920289Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:28.6920593Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-13T07:44:28.6920887Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-13T07:44:28.6921247Z ##[endgroup]
+2026-12-13T07:44:28.8247215Z (node:2335) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T07:44:28.8247893Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T07:44:28.8325785Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T07:44:28.8328755Z The least common ancestor is /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/narrow90_h6_adapter001. This will be the root directory of the artifact
+2026-12-13T07:44:28.8330081Z With the provided path, there will be 9 files uploaded
+2026-12-13T07:44:28.8332899Z Artifact name is valid!
+2026-12-13T07:44:28.8333529Z Root directory input is valid!
+2026-12-13T07:44:29.0566237Z Beginning upload of artifact content to blob storage
+2026-12-13T07:44:29.0814731Z (node:2335) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-13T07:44:29.1186853Z Uploaded bytes 16837
+2026-12-13T07:44:29.1328750Z Finished uploading artifact content to blob storage!
+2026-12-13T07:44:29.1329543Z SHA256 digest of uploaded artifact zip is 407feb5381dea39ff1d8268067a4b341c6fd02521e816e1aa7ce1feaed66f13f
+2026-12-13T07:44:29.1330765Z Finalizing artifact upload
+2026-12-13T07:44:29.4561468Z Artifact narrow90-h6-adapter001-49083307615-1.zip successfully finalized. Artifact ID 16662824569
+2026-12-13T07:44:29.4562505Z Artifact narrow90-h6-adapter001-49083307615-1 has been successfully uploaded! Final size is 16837 bytes. Artifact ID is 16662824569
+2026-12-13T07:44:29.4567658Z Artifact download URL: https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49083307615/artifacts/16662824569
+2026-12-13T07:44:29.4736301Z Post job cleanup.
+2026-12-13T07:44:29.5724175Z (node:2347) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T07:44:29.5724770Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T07:44:29.5996395Z Post job cleanup.
+2026-12-13T07:44:29.6752024Z [command]/usr/bin/git version
+2026-12-13T07:44:29.6812214Z git version 2.56.1
+2026-12-13T07:44:29.6829603Z Temporarily overriding HOME='/home/runner/work/_temp/1c0af399-1425-450f-9c0f-16e4dbcc12a0' before making global git config changes
+2026-12-13T07:44:29.6830811Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T07:44:29.6836621Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-13T07:44:29.6881671Z Removing SSH command configuration
+2026-12-13T07:44:29.6887380Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T07:44:29.6928553Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T07:44:29.7313208Z Removing HTTP extra header
+2026-12-13T07:44:29.7332101Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T07:44:29.7373361Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T07:44:29.7722052Z Removing includeIf entries pointing to credentials config files
+2026-12-13T07:44:29.7729724Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T07:44:29.7763158Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T07:44:29.8163236Z Cleaning up orphan processes
+2026-12-13T07:44:29.8473845Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

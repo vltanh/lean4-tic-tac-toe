@@ -16,7 +16,7 @@ The legacy child returns policy dictionaries. The wrapper preserves each returne
 
 The fresh gate exhausts all first interfaces and finite callbacks, follows 32 full-play fixtures, checks premature DRAW and mutated/foreign/fabricated/closed states, verifies runtime restoration, and opens the real no-argument default only after writing its completed receipt.
 
-## Bound launch, not yet executed
+## Bound launch and completed original run
 
 authority.json binds the five previously reviewed executable files and the completed-child contract. The initial exact proof union has 34 inputs. Geometry/runtime outputs extend the completed receipt to 36 inputs; the receipt itself extends the default to 37.
 
@@ -24,4 +24,4 @@ launch.json separately authenticates driver.py and delivery.py. These launcher m
 
 The verifier has a 600-second wall cap, 245,760 KiB process-group RSS cap, 512 MiB address cap and 512 KiB log cap. The driver checks real SIGTERM during child registration and wait, kills and reaps each managed process group, and exports only after no managed children remain. The export preserves up to 12 small files in a bounded gzip/base64 envelope; a successful export has eight run files plus the global completed receipt. The independent receiver must authenticate the original successful job, all exact bytes and both receipt/default contracts before accepting completion.
 
-The authority and bounded launcher are prepared for execution. No wrapper Python/native run or completed wrapper receipt is claimed here. This is a local 114-root H6 branch; it does not complete the broad O30 branch, the full H6 router, the opening or a concrete Lean theorem.
+The original Actions run 49083307615/job150982985552 completed successfully at checkpoint140. The unchanged independent receiver accepted its exact nine exported members as ACCEPT_COMPLETE_PRODUCER_H6_CONTROLLER after root reproduced all38 frozen synthetic cases before reading the original output. The fresh gate checked114 starts,12,882 interfaces,222 finite callbacks and32 full-play fixtures, all ending in actual O wins. Its exact input closure is34 initial,36 receipt and37 default inputs. The verifier took16.27 seconds with44,700KiB peak group RSS. The completed receipt is now available as verified.json; recovery001 preserves the original bytes and provenance. This is a local 114-root H6 branch; it does not complete the broad O30 branch, the full H6 router, the opening or a concrete Lean theorem.

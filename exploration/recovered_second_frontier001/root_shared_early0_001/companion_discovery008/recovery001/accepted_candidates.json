@@ -1,0 +1,263 @@
+{
+  "format": "COMPANION-DISCOVERY008-CANDIDATE-CONSUMER-V1",
+  "candidate_only": true,
+  "source": {
+    "head_sha": "b2ce037f33a1047f3d0d74d0c1588d27629054e4",
+    "job_id": 150982985638,
+    "run_attempt": 1,
+    "run_id": 49083307641,
+    "workflow_path": ".github/workflows/companion_discovery008.yml"
+  },
+  "source_binding": {
+    "bytes": 475,
+    "sha256": "6676005ec0a1f2f049103b4660daf0da7a4d125187ca611f0715f60480a8ab52"
+  },
+  "source_job_success": true,
+  "member_pins": {
+    "build.json": {
+      "bytes": 580,
+      "sha256": "d90df7643373066751d0508ff603ee39cefb5c734f6a342897a3a8d40ed3a062"
+    },
+    "driver_report.json": {
+      "bytes": 1094,
+      "sha256": "417231f2d380752489b50e34fd7cc2c0c06f011c19cb799098ac5f9960e0e3df"
+    },
+    "prepare-1.log": {
+      "bytes": 1380,
+      "sha256": "d44eca8bbe268810cdda2830af79775b16464c19834cf059aada6754416001eb"
+    },
+    "quiet_endpoint-1.log": {
+      "bytes": 82944,
+      "sha256": "1edfc963a2d99d373510b8c255bd8aee6d6c63ee11bb55042836fb2ac8e493d5"
+    },
+    "quiet_endpoint-2.log": {
+      "bytes": 21483,
+      "sha256": "1c9efa6d5439b395912726eea36c621755c6bbaba885c803150de360a6a6aa47"
+    },
+    "quiet_endpoint/attempts.jsonl": {
+      "bytes": 269942,
+      "sha256": "1945dd4fe71b193f4e84244312a32e24b0dd02ca07594d05f6da42efd0fae2c4"
+    },
+    "quiet_endpoint/candidates.json": {
+      "bytes": 159627,
+      "sha256": "9ecff9d8f7311ec52dac5910df7f498908a298b64d511414ab961e771f0b9644"
+    },
+    "quiet_endpoint/inputs.json": {
+      "bytes": 987,
+      "sha256": "fc773afc0f4aa916738f3292b11600871da4ae89168ef8fd048f2d4c2b569c9c"
+    },
+    "quiet_endpoint/positive.jsonl": {
+      "bytes": 547763,
+      "sha256": "e54077c8fc5007e1b551947613774ac0df564b9b46dda5232fe92d5c2a3ad5de"
+    },
+    "quiet_endpoint/report.json": {
+      "bytes": 954,
+      "sha256": "80fd5b85ad153de291f877ac09608934d71499348c5cd9a63962b14b0833fc86"
+    },
+    "quiet_endpoint/state.json": {
+      "bytes": 1020,
+      "sha256": "afa0a1ec405795943a7baaaff5d66537ae1ec92dd8ac0b63fd671320674558e5"
+    },
+    "source.json": {
+      "bytes": 302,
+      "sha256": "8c139d30579db58c72f509e6e729a70d915d2ae800da5eb47a5b6a76332c5278"
+    }
+  },
+  "journal_byte_bounds_checked": true,
+  "journal_records_semantically_replayed": false,
+  "journals": {
+    "quiet_endpoint/attempts.jsonl": {
+      "bytes": 269942,
+      "complete_lines": 586,
+      "trailing_bytes": 0,
+      "complete_lines_only": true
+    },
+    "quiet_endpoint/positive.jsonl": {
+      "bytes": 547763,
+      "complete_lines": 1651,
+      "trailing_bytes": 0,
+      "complete_lines_only": true
+    }
+  },
+  "source_completion_accepted": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "native_or_public_certificate_replay": false,
+  "finite_books_materialized": false,
+  "classification": "complete_candidate_pools",
+  "complete_candidate_pools": true,
+  "structurally_complete_pools": true,
+  "clean_original_execution": true,
+  "missing_members": [],
+  "skipped_files": [],
+  "frames": {
+    "quiet_endpoint": {
+      "frame": {
+        "name": "alternate30_quiet_endpoint_h7",
+        "base_x": [
+          0,
+          1,
+          60,
+          120
+        ],
+        "before_o": [
+          4,
+          30,
+          31,
+          33,
+          62,
+          91
+        ],
+        "degree": 3,
+        "variables": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          32,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          121,
+          122,
+          123,
+          124
+        ],
+        "raw": 246905
+      },
+      "target_selection": {
+        "mode": "owns_any_without_owned_cells",
+        "owns_any": [
+          32,
+          34
+        ],
+        "exclude_owned_cells": [
+          90
+        ]
+      },
+      "target_count": 12544,
+      "candidate_covered_targets": 12544,
+      "unknown_targets": 0,
+      "unknown_sample": [],
+      "unknown_bitset": {
+        "bytes": 30864,
+        "sha256": "3cd59e0c6d72006a93a6f2ca8e802a12037dd482554297b12bddc1023ecd3040"
+      },
+      "retained_supports": 1651,
+      "domain_coverage": {
+        "covered": 186095,
+        "raw": 246905,
+        "required": 246905
+      },
+      "import_rows": 694,
+      "import_cursor": 694
+    }
+  },
+  "target_count_total": 12544,
+  "candidate_covered_targets_total": 12544,
+  "unknown_targets_total": 0,
+  "reason": "Candidate support and residual metadata only. Journals are preserved with byte/row bounds but are not semantically replayed; fresh cold source matching and public checks remain required."
+}

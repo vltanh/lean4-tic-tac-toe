@@ -1,0 +1,67 @@
+{
+  "format": "COMPANION-DISCOVERY008-RECOVERY-FROZEN-DELIVERY-V1",
+  "source": {
+    "run_id": 49083307641,
+    "job_id": 150982985638,
+    "head_sha": "b2ce037f33a1047f3d0d74d0c1588d27629054e4",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery008.yml"
+  },
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/decode.js",
+      "git_blob": "58f6132ba96a7f6b25189d9ba23f80f6057ca066",
+      "bytes": 3951,
+      "sha256": "78341ed08751797fbfbee3ad267a6cd5cf28163cf45c6f84a3c592a266635bdc"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/check_candidates.js",
+      "git_blob": "bfd9fad371418ca231eafb8d884061ffb74beac1",
+      "bytes": 15563,
+      "sha256": "f8ab9a56601ba1268c161d717dbb6cecfa2591709ed7e48b5c496a311b9c0e36"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/synthetic_fixture.js",
+      "git_blob": "c61c17ba4765929dd36f1e38831bd5eef475bc28",
+      "bytes": 4456,
+      "sha256": "9646d3be2283e8635cf0f4a8febc7f896bd919b8b5c74b11c6d669c62c001a76"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/synthetic_tests.js",
+      "git_blob": "3d9fe25ae6e1990708fe3c6d0750a9301a7f5186",
+      "bytes": 5544,
+      "sha256": "59921acb8f77d1202b305f27ffc43eb3a20056c903af0817fbe58eccf9100823"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/synthetic_tests_result.json",
+      "git_blob": "5d7ea3f300e84e7b064ab3e43b26295abd7c2ffd",
+      "bytes": 4942,
+      "sha256": "a873de21cf6a87ca2e0050ab0dffcd47d36d05f84cf325c90b3736c4ea908d17"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/README.md",
+      "git_blob": "b4d651764ecf1a7585dcd38c9c6dc80dcbd9f5bb",
+      "bytes": 2331,
+      "sha256": "24e7b8f80753667351f8ea390a22c756b1cdb9230b83fa8ae0ab1a1451162b2b"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery008/recovery001/source_binding.json",
+      "git_blob": "c6fb914b351c7cd34f7c8b3589c05e5f92045088",
+      "bytes": 475,
+      "sha256": "6676005ec0a1f2f049103b4660daf0da7a4d125187ca611f0715f60480a8ab52"
+    }
+  ],
+  "input_files": 28,
+  "selected_target_count": 12544,
+  "whole_raw_frame_X_wins": 0,
+  "consumer_scope": "Candidate support/coverage metadata and journal byte bounds only; no native/public certificate replay or completed source",
+  "synthetic_cases": 23,
+  "synthetic_passed": 23,
+  "all_file_pins_verified": true,
+  "new_blobs_readback_exact": true,
+  "original_outputs_accessed": false,
+  "source_completion_accepted": false,
+  "replaces_pre_output_delivery": "cbffc94e2d780b3e4f82bc99a45bbbdd74ed29d6",
+  "revision": "Before any original output read, require all246905 raw boards nonwinning and excluded_actual_x_wins=0; decoder/binding unchanged."
+}

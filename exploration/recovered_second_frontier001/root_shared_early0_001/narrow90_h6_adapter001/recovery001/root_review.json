@@ -1,0 +1,61 @@
+{
+  "format": "NARROW90-H6-ROOT-RECOVERY-REVIEW-V1",
+  "status": "ACCEPT_COMPLETE_PRODUCER_H6_CONTROLLER",
+  "source": {
+    "head_sha": "b2ce037f33a1047f3d0d74d0c1588d27629054e4",
+    "job_id": 150982985552,
+    "run_attempt": 1,
+    "run_id": 49083307615,
+    "workflow_path": ".github/workflows/narrow90_h6_adapter001.yml"
+  },
+  "preoutput_review": {
+    "git_blob": "e5a838a8fdb346ca4d10c6209b5c0676e029c0f5",
+    "bytes": 919,
+    "sha256": "fd7f6876cc67a703cdb898acd528a2bb57194149996ad910f292e5fd82fb0763"
+  },
+  "frozen_recovery_delivery": {
+    "git_blob": "a2ccabfdcb885b7484ede310b124601d68e99c8b",
+    "bytes": 4097,
+    "sha256": "b214f5ab0658814ad668ce6e7c700e0327597f72b7e9fdc489854e86df674486"
+  },
+  "root_synthetic_cases": 38,
+  "original_job_log_retrievals": 1,
+  "original_log": {
+    "bytes": 54634,
+    "sha256": "b5cef33f76a002711cc61cd57a7d76ec36c4057ecfe360a27c51aa41dbc94b43"
+  },
+  "original_gzip": {
+    "bytes": 13766,
+    "sha256": "5b5cbc4e081e1523b8fa8383de71b5ca61314ae8b34de33f9fab2286798089ce"
+  },
+  "original_members": 9,
+  "original_member_bytes": 55402,
+  "all_original_member_hashes_checked": true,
+  "unchanged_consumer_accepted_original": true,
+  "accepted_scope": {
+    "starts": 114,
+    "interfaces": 12882,
+    "finite_callbacks": 222,
+    "ordinary_fixtures": 32,
+    "initial_inputs": 34,
+    "receipt_inputs": 36,
+    "default_inputs": 37
+  },
+  "process": {
+    "seconds": 16.269244088999997,
+    "peak_rss_kib": 44700,
+    "all_children_stopped": true
+  },
+  "fixtures": {
+    "OWIN": 32
+  },
+  "before_ref_move_required": [
+    "All created text originals/metadata read back exactly",
+    "Original gzip read back at staged Git path"
+  ],
+  "child_validity_inherited": true,
+  "Python_or_native_replayed_by_recovery": false,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false
+}

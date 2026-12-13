@@ -1,0 +1,178 @@
+{
+  "format": "COMPANION-DISCOVERY008-CONSUMER-SYNTHETIC-TESTS-V1",
+  "passed": 23,
+  "total": 23,
+  "synthetic_only": true,
+  "transport_authentication_assumed": true,
+  "native_or_public_certificate_replay": false,
+  "source_completion_accepted": false,
+  "fixture_note": "Zero masks are intentional shape-only data. These tests verify metadata and partial boundaries, not game certificates or actual execution.",
+  "results": [
+    {
+      "name": "synthetic_complete_shape_only",
+      "expected": "complete_candidate_pools",
+      "pass": true,
+      "classification": "complete_candidate_pools"
+    },
+    {
+      "name": "synthetic_partial_all_targets_unknown",
+      "expected": "partial_candidate_pools",
+      "pass": true,
+      "classification": "partial_candidate_pools"
+    },
+    {
+      "name": "nonendpoint_bit_cannot_be_unknown",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Only selected targets may be unknown"
+    },
+    {
+      "name": "owned90_bit_cannot_be_unknown",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Only selected targets may be unknown"
+    },
+    {
+      "name": "changed_compact_filter",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact compact candidate scope"
+    },
+    {
+      "name": "old_narrow_frame_rejected",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact compact candidate scope"
+    },
+    {
+      "name": "oversized_bitset_rejected_before_decode",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact compact bitset allocation bound"
+    },
+    {
+      "name": "bit_count_mismatch_rejected",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact bit count"
+    },
+    {
+      "name": "changed_import_lease",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact compact lease"
+    },
+    {
+      "name": "mismatched_report_coverage",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Exact compact report counts"
+    },
+    {
+      "name": "failed_process_stays_diagnostic",
+      "expected": "diagnostic_partial",
+      "pass": true,
+      "classification": "diagnostic_partial"
+    },
+    {
+      "name": "failed_job_stays_diagnostic",
+      "expected": "diagnostic_partial",
+      "pass": true,
+      "classification": "diagnostic_partial"
+    },
+    {
+      "name": "missing_required_file_stays_diagnostic",
+      "expected": "diagnostic_partial",
+      "pass": true,
+      "classification": "diagnostic_partial"
+    },
+    {
+      "name": "explicit_finite_books_not_in_pool_export",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Known008 member"
+    },
+    {
+      "name": "512_query_cap_shape_allowed",
+      "expected": "complete_candidate_pools",
+      "pass": true,
+      "classification": "complete_candidate_pools"
+    },
+    {
+      "name": "513_query_count_rejected",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Queries"
+    },
+    {
+      "name": "positive_row_byte_cap",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Journal row byte cap"
+    },
+    {
+      "name": "attempt_row_byte_cap",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Journal row byte cap"
+    },
+    {
+      "name": "1025_attempt_lines_rejected",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Sparse query history count"
+    },
+    {
+      "name": "torn_journal_stays_diagnostic",
+      "expected": "diagnostic_partial",
+      "pass": true,
+      "classification": "diagnostic_partial"
+    },
+    {
+      "name": "zero_byte_log_is_preserved",
+      "expected": "complete_candidate_pools",
+      "pass": true,
+      "classification": "complete_candidate_pools"
+    },
+    {
+      "name": "unused_colex_bits_rejected",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Zero unused colex bits"
+    },
+    {
+      "name": "whole_frame_zero_X_wins_required",
+      "expected": "reject",
+      "pass": true,
+      "rejection": "Whole frame has zero X wins"
+    }
+  ],
+  "bound_source": {
+    "run_id": 49083307641,
+    "job_id": 150982985638,
+    "head_sha": "b2ce037f33a1047f3d0d74d0c1588d27629054e4",
+    "run_attempt": 1,
+    "workflow_path": ".github/workflows/companion_discovery008.yml"
+  },
+  "source_binding": {
+    "bytes": 475,
+    "sha256": "6676005ec0a1f2f049103b4660daf0da7a4d125187ca611f0715f60480a8ab52"
+  },
+  "consumer": {
+    "bytes": 15563,
+    "sha256": "f8ab9a56601ba1268c161d717dbb6cecfa2591709ed7e48b5c496a311b9c0e36"
+  },
+  "decoder": {
+    "bytes": 3951,
+    "sha256": "78341ed08751797fbfbee3ad267a6cd5cf28163cf45c6f84a3c592a266635bdc"
+  },
+  "original_outputs_accessed": false,
+  "whole_domain_geometry": {
+    "winning_lines": 109,
+    "live_lines": 71,
+    "maximum_fixed_X_on_live_line": 1,
+    "variable_X_cells": 3,
+    "maximum_X_on_live_line": 4,
+    "raw_X_wins": 0
+  }
+}

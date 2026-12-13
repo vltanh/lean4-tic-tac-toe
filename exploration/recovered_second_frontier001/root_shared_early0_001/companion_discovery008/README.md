@@ -30,4 +30,10 @@ The process limits remain 245,760 KiB RSS and 512 MiB address space; preparation
 
 The strategy output is one COMPANION-PURE-COMPACT-CANDIDATES-V1 pool and a 30,864-byte unknown bitset, accompanied by reports and bounded journals. Set bits refer only to selected colex indices. source completion, ordinary opening completion and Lean-instance flags remain false even if candidate coverage becomes complete.
 
-pins.json binds 28 files on checkpoint 138:23 shared runtime inputs, the exact donor union, two compact seed files and worker/driver. audit_inputs.js reconstructs the selected mask, complete quiet-board census, normalized donor identity and resource bounds. It does not replay native or public certificates. The exact 006-to-008 diff is included. Native execution is reserved for the bounded original Actions run.
+pins.json binds 28 files on checkpoint 138:23 shared runtime inputs, the exact donor union, two compact seed files and worker/driver. audit_inputs.js reconstructs the selected mask, complete quiet-board census, normalized donor identity and resource bounds. It does not replay native or public certificates. The exact 006-to-008 diff is included. The original bounded execution and its exact recovered outputs are recorded below.
+
+## Original run recovered: all targets have candidates
+
+Run49083307641/job150982985638 completed successfully at checkpoint140. The unchanged frozen receiver accepts a complete candidate pool:12,544 of12,544 targets, zero unknown and1,651 retained supports. All694 initial proposals were imported. The original producer reports186,095 covered boards in the full246,905-board H7 frame; broader reuse requires an independently reconstructed domain and source gate.
+
+Root reproduced all23 bound synthetic cases before reading the original output. All12 members totaling1,088,076 bytes and the original218,587-byte log are preserved in recovery001, together with the141,927-byte original gzip. All three processes ended normally with no public-check timeouts. This is complete candidate coverage, with source_completion_accepted still false. A separate cold ordinary-game source check remains required.
