@@ -1,0 +1,68 @@
+{
+  "format": "FIVE-CUBE-RECOVERY-CHECKPOINT135-V1",
+  "basis": {
+    "head": "56fbb33fdcd4e15b1653a4e12f91792561dd621d",
+    "tree": "4f2fc317c31d7d97bd07844741e3c5c4ab1215f1"
+  },
+  "evidence_stage": {
+    "head": "a3db9747ae6b135c91cbf9fe44a4e942a3f24b7b",
+    "tree": "17094d28ae63b7e5e88f7110db7dd2da6a0843e4",
+    "new_files": 70
+  },
+  "publication": {
+    "new_files": 73,
+    "old_edits": 0,
+    "commits": 2,
+    "public_pr_head": "e0434aa29996b9a4b6d7f8a09c3a5b4ef21f584b"
+  },
+  "force30": {
+    "source": {
+      "run_id": 49075081270,
+      "job_id": 150957113689,
+      "head_sha": "56fbb33fdcd4e15b1653a4e12f91792561dd621d",
+      "run_attempt": 1,
+      "workflow_path": ".github/workflows/force30_free_o7_source001.yml"
+    },
+    "status": "ACCEPT_COMPLETE_PRODUCER_FREE_O7_SOURCE_AND_H6",
+    "sourceCompletionAccepted": true,
+    "delivery": {
+      "git_blob": "ac519bc51426de26cb97b65a6c6a2dc5469bffd1",
+      "bytes": 23999,
+      "sha256": "3458537a2daad1168425aa98fb1a585c8e6e1c6920bd132990ec07d1b2268ce3"
+    },
+    "root_review": {
+      "git_blob": "6a766fbb8c7bc7da13f5f9c8ad8aa3bf0828c202",
+      "bytes": 3090,
+      "sha256": "6d6387e6aad6c7faa1c00a7d05b692d43291fc0895270fdf98957cc25c5f4354"
+    },
+    "H7": 6441,
+    "direct": 6440,
+    "finite": 1,
+    "selected_supports": 551,
+    "H6": 114,
+    "interfaces": 12882,
+    "ordinary_full_fixtures": 552,
+    "ordinary_terminal_kinds": [
+      "DRAW",
+      "OWIN"
+    ],
+    "original_files": 20,
+    "raw_bytes": 360765,
+    "gzip_objects": 20,
+    "gzip_bytes": 44964,
+    "binary_git_readbacks": 23,
+    "input_closures": [
+      33,
+      34,
+      39,
+      45,
+      47
+    ]
+  },
+  "main60_H7_accepted": true,
+  "main60_H6_accepted": true,
+  "whole_H6_router_complete": false,
+  "ordinary_opening_complete": false,
+  "concrete_Lean_instance": false,
+  "pr_state": "open"
+}
