@@ -1,0 +1,64 @@
+{
+  "format": "COMPANION-DISCOVERY006-RECOVERY-FROZEN-DELIVERY-V1",
+  "source": {
+    "head_sha": "20c426e6fd91e06668fb47410d669a44487bec46",
+    "job_id": 150975038915,
+    "run_attempt": 1,
+    "run_id": 49080764895,
+    "workflow_path": ".github/workflows/companion_discovery006.yml"
+  },
+  "prefix": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001",
+  "files": [
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/decode.js",
+      "git_blob": "bfc9a9b1376c1d0996c4a2336e9915c3642b3b4b",
+      "bytes": 3782,
+      "sha256": "89d335d171a68d2ab77d9afc2197d66e88dca8332afba6dcb179d59e8732c5ed"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/check_candidates.js",
+      "git_blob": "d7560b54e80e4782dc1af62bddf25ecd6128a296",
+      "bytes": 15840,
+      "sha256": "ddd9695081aeca5a6c21c327c2188b6ba22cedf0240a8ec34534c7323ff67217"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/synthetic_fixture.js",
+      "git_blob": "e0144c9cda4cc2e606719009e4b2fd0c31ff9c86",
+      "bytes": 4403,
+      "sha256": "f7bf7490a702416b5ee7e81934d30e3000c43d097d54a864b2be07511dd11840"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/synthetic_tests.js",
+      "git_blob": "4ba09c4377264664ce6945fc1c20bf97e23061a8",
+      "bytes": 4799,
+      "sha256": "0372d220cc247e5d19b3d060c0a37a4feaab3c94dc423d6f3822a72b36084bc1"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/synthetic_tests_result.json",
+      "git_blob": "cbb0d5299f8d0b3eb8f671fbb8025d0f5ce8fa80",
+      "bytes": 4263,
+      "sha256": "4d23516bf70be2aebd1d9113b56da8323da8036c1aac25a06c95f665f85260ce"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/README.md",
+      "git_blob": "2adf71dad4a82382d81268336978de5f55f61428",
+      "bytes": 2336,
+      "sha256": "673683507913e047e0fad0946540198eb5a029b99aa4e2533a12fea7b149116e"
+    },
+    {
+      "path": "exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery006/recovery001/source_binding.json",
+      "git_blob": "cd18be00f53fccae2a9d1170ba062dafbaab7fd8",
+      "bytes": 476,
+      "sha256": "812d2f8354576e2eefd64b4089b7a8a6c5b6eae76e4e43df3f55d88ce7644931"
+    }
+  ],
+  "input_files": 28,
+  "selected_target_count": 227856,
+  "consumer_scope": "Candidate support/coverage metadata and journal byte bounds only; no native/public certificate replay or completed source",
+  "synthetic_cases": 20,
+  "synthetic_passed": 20,
+  "all_file_pins_verified": true,
+  "new_blobs_readback_exact": true,
+  "original_outputs_accessed": false,
+  "source_completion_accepted": false
+}
