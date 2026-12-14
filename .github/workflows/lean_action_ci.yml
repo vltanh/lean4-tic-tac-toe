@@ -98,6 +98,8 @@ jobs:
         working-directory: ordinary-5x5x5
       - run: lake env lean -j1 -s65536 scripts/AuditPrimary009010H7.lean
         working-directory: ordinary-5x5x5
+      - run: lake env lean -j1 -s65536 scripts/AuditAdaptiveFiveH7.lean
+        working-directory: ordinary-5x5x5
       - run: lake env lean scripts/AuditTake31Postblock.lean
         working-directory: ordinary-5x5x5
       - run: lake build FiveCube.Counter81Collision.Audit

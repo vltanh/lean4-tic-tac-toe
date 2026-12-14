@@ -24,3 +24,4 @@ import FiveCube.Counter81Collision.Strategy
 import FiveCube.Hard131268Early24.Strategy
 import FiveCube.Primary006H7.Strategy
 import FiveCube.Primary009010H7.Strategy
+import FiveCube.AdaptiveFiveH7.Strategy
