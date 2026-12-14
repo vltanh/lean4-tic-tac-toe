@@ -1,0 +1,37 @@
+async function testH64Audit(u,git,auditCode,refs,options){
+"use strict";options=options||{};
+const ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m),P="exploration/recovered_second_frontier001/root_shared_early0_001/alternate30_h6_additional4_controller001",pin=s=>({git_blob:git.gitBlob(u.bytes(s)),...u.rawMeta(u.bytes(s))}),parse=u.parse,clone=x=>JSON.parse(JSON.stringify(x));
+eq(pin(auditCode),{git_blob:"611c50922732ae4b349560ab79dbf067eaabc39c",bytes:37854,sha256:"7d90e5b15eeea7c1f8bb6a3b892b66120e6a9c50ed81ec65bb8a79a4adfbf14a"},"Frozen auditor before controls");
+function readPins(code){const a=code.indexOf("const PINS=")+11,b=code.indexOf(",ok=u.ok",a);ok(a>10&&b>a,"Audit pin literal");return{a,b,pins:parse(code.slice(a,b))};}
+function rehash(x,base,pins,path=""){if(typeof x==="string"){if(x===base)return pins;if(pins.encoding==="base64"){const b=u.b64decode(x);return{...pins,git_blob:git.gitBlob(b),...u.rawMeta(b)};}return pin(x);}return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,rehash(v,base[k],pins[k],path+"/"+k)]));}
+function substitutePins(code,pins){const{a,b}=readPins(code);return code.slice(0,a)+JSON.stringify(pins)+code.slice(b);}
+function replace(x,file,before,after){const raw=x.files[file];ok(raw.split(before).length-1===1,"Unique test setup "+before);x.files[file]=raw.replace(before,after);}
+function rebindFreeze(x){const f=parse(x.production_freeze),pins={...Object.fromEntries(Object.entries(x.files).map(([n,s])=>[P+"/"+n,pin(s)])),[P+"/authority.json"]:pin(x.authority),[".github/workflows/alternate30_h6_additional4_controller001.yml"]:pin(x.workflow)};f.files=f.files.map(p=>({path:p.path,...pins[p.path]}));f.authority={path:P+"/authority.json",...pin(x.authority)};f.workflow={path:".github/workflows/alternate30_h6_additional4_controller001.yml",...pin(x.workflow)};x.production_freeze=u.encoded(f);const p=parse(x.exact_port);p.production_freeze={path:P+"/review/production_freeze.json",...pin(x.production_freeze)};x.exact_port=u.encoded(p);}
+function rebindBinder(x){const p=readPins(refs.binder_code).pins;x.binder_code=substitutePins(refs.binder_code,rehash(x.binding_inputs,refs.binding_inputs,p));}
+const cases=[
+{name:"positive_final_frozen_inputs",positive:true,run:x=>{}},
+{name:"rehashed_stale_live_guard_count",needle:"Exact repaired live scope assert outside==6551",run:x=>replace(x,"verify.py","assert outside==6551","assert outside==6535")},
+{name:"rehashed_stale_guard_label",needle:"Exact repaired live scope all6551_outside_pair_roots",run:x=>replace(x,"verify.py","all6551_outside_pair_roots","all6535_outside_pair_roots")},
+{name:"rehashed_stale_geometry_assertion",needle:"Exact repaired live scope len(set(allpairs)-set(d.ROOT_BY_INDEX))==6551",run:x=>replace(x,"verify.py","len(set(allpairs)-set(d.ROOT_BY_INDEX))==6551","len(set(allpairs)-set(d.ROOT_BY_INDEX))==6535")},
+{name:"rehashed_stale_geometry_receipt_count",needle:'Exact repaired live scope "outside_selected_pair_frame":6551',run:x=>replace(x,"verify.py",'"outside_selected_pair_frame":6551','"outside_selected_pair_frame":6535')},
+{name:"rehashed_stale_workflow_interface_diagnostic",needle:"Exact workflow interface diagnostic",run:x=>{ok(x.workflow.split('"legal_X7_interfaces":452').length===2,"Workflow diagnostic setup");x.workflow=x.workflow.replace('"legal_X7_interfaces":452','"legal_X7_interfaces":2260');}},
+{name:"rehashed_missing_workflow_source011_role",needle:"Workflow exactly16 providers",run:x=>{ok(x.workflow.split(',"primary011"}').length===2,"Workflow role setup");x.workflow=x.workflow.replace(',"primary011"}','}');}},
+{name:"rehashed_changed_literal_root",needle:"Exact four literal roots",run:x=>{const d=parse(x.files["roots4.json"]);d.roots[0][1]=21;x.files["roots4.json"]=u.encoded(d);}},
+{name:"rehashed_source011_route_reassigned",needle:"Fresh domain output routing",run:x=>{const d=parse(x.files["routing.json"]),b=u.b64decode(d.base64);ok(b[122405]===16,"Old exact Source011 role");b[122405]=15;d.base64=u.b64encode(b);d.sha256=u.sha(b);x.files["routing.json"]=u.encoded(d);}},
+{name:"rehashed_wrong_forced_fixture_prefix",needle:"Fresh exact fixture bytes",run:x=>{const p=parse(x.files["review/fixture_plan.json"]),f=p.fixtures.find(f=>f.forced_prefix.length);ok(f.forced_prefix[0]===34,"Forced fixture setup");f.forced_prefix=[35];x.files["review/fixture_plan.json"]=u.encoded(p);}},
+{name:"rehashed_unaccepted_source011",needle:"Actual accepted Source011",run:x=>{const r=parse(x.binding_inputs.source011.recovery);r.sourceCompletionAccepted=false;x.binding_inputs.source011.recovery=u.encoded(r);rebindBinder(x);}},
+{name:"rehashed_removed_X_before_O_check",needle:"Exact complete core port source.py",run:x=>replace(x,"source.py",'assert not d.won(xx),"An X win precedes every O reply"','assert True,"An X win precedes every O reply"')},
+{name:"rehashed_removed_issued_state_disposal",needle:"Exact complete core port source.py",run:x=>replace(x,"source.py","self._issued.clear()","pass # synthetic control removes issued-state disposal")},
+{name:"rehashed_incomplete_accepted_source011_boundary",needle:"Actual accepted default45",run:x=>{const d=parse(x.binding_inputs.source011.defaults),n=Object.keys(d).find(n=>n.endsWith("/primary32_counter_h7_source011/complete.json"));ok(n,"Exact completed descriptor");delete d[n];x.binding_inputs.source011.defaults=u.encoded(d);rebindBinder(x);}}
+];
+if(options.listOnly)return{total:cases.length,names:cases.map(c=>c.name)};
+const start=options.start??0,end=options.end??cases.length;ok(Number.isInteger(start)&&Number.isInteger(end)&&start>=0&&end<=cases.length&&start<end,"Exact test range");const basePins=readPins(auditCode).pins,results=[];
+for(let n=start;n<end;n++){const c=cases[n],x=clone(refs);c.run(x);if(!c.positive)rebindFreeze(x);const testCode=c.positive?auditCode:substitutePins(auditCode,rehash(x,refs,basePins));const sameBody=code=>{const p=readPins(code);return code.slice(0,p.a)+"PIN_LITERAL"+code.slice(p.b);};eq(sameBody(testCode),sameBody(auditCode),"Only test input identities rebound");
+if(options.setupOnly){results.push({number:n,name:c.name,setup_passed:true,rebound_input_identity_layer:!c.positive});continue;}
+let result,error=null;try{result=eval("("+testCode+")")(u,git,x);}catch(e){error=String(e.message||e);}
+if(c.positive){ok(error===null,"Positive control "+error);eq(pin(u.encoded(result)),{git_blob:"c5e505d6c67f3038d49f4efbc045cdf74f7a4733",bytes:3572,sha256:"45f5242e15e3e12696744b74511acbac7406990e50e8643316e7ef33aa3f4e8a"},"Exact positive audit");}
+else ok(error!==null&&error.includes(c.needle),"Expected targeted rejection "+c.name+": "+error);
+const r={number:n,name:c.name,pass:true,positive:!!c.positive,detail:c.positive?"Exact frozen positive audit reproduced":error,rebound_input_identity_layer:!c.positive,production_edited:false};results.push(r);if(options.progress)await options.progress(r);
+}
+return{format:"O30-H6-4-INPUT-AUDIT-CONTROLS-V1",total_cases:cases.length,range:[start,end],executed:options.setupOnly?0:results.length,passed:options.setupOnly?0:results.length,setups_passed:options.setupOnly?results.length:undefined,results,synthetic_input_mutations_only:true,frozen_production_unchanged:true,original_output_endpoints_read:0,source_execution_claimed:false,source_completion_claimed:false};
+}

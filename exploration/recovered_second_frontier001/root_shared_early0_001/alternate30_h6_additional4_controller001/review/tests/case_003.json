@@ -1,0 +1,1 @@
+{"detail":"Exact repaired live scope len(set(allpairs)-set(d.ROOT_BY_INDEX))==6551","name":"rehashed_stale_geometry_assertion","number":3,"pass":true,"positive":false,"production_edited":false,"rebound_input_identity_layer":true}
