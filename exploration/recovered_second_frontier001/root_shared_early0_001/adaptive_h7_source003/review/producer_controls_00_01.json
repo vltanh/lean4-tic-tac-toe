@@ -1,0 +1,1 @@
+{"cases":[{"name":"unchanged_positive","ordinal":0,"pass":true,"positive":true,"result_sha256":"5a1d274eef49eb2d76bbb147e3d62afc9828e3aeeb2f4cf0e6fc1c3ed92ced24"}],"end":1,"format":"ADAPTIVE-H7-SOURCE003-PRODUCER-CONTROL-SHARD-V1","pass":1,"setup_only":false,"source_admission":false,"source_production_modified":false,"start":0,"total_cases":30}

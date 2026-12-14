@@ -1,0 +1,14 @@
+function deriveHardFiveSharedLibrary(u,git,raws){
+"use strict";u.ok(git.gitBlob(raws.seed)==="9e6639c0f1908b787fe4ca9eec7d2cc337e37749","Frozen five-root candidate");u.ok(git.gitBlob(raws.geometry)==="20def01e310a5aff3fe19f0a6732c07dcebe3518","Frozen geometry");
+const S=u.parse(raws.seed),g=eval("("+raws.geometry+")")(),lib=[],byKey=new Map();
+for(const r of S.roots)for(const[,id]of r.selectors){const row=r.projection==="reflected"?g.transform(S.support_rows[id]):S.support_rows[id],key=u.encoded(row);if(!byKey.has(key)){byKey.set(key,lib.length);lib.push(row);}}
+const outgoing=lib.map(()=>new Set()),indegree=lib.map(()=>0),constraints=[];let compatibleChecks=0;
+for(const r of S.roots.filter(r=>r.projection==="canonical")){const prep=lib.map(row=>g.prepare(row,r.frame.x,r.frame.o));
+for(const [xp,id]of r.selectors){const chosen=byKey.get(u.encoded(S.support_rows[id]));u.ok(chosen!==undefined&&g.match(prep[chosen],[...r.frame.x,xp]),"Selected geometry");
+for(let k=0;k<lib.length;k++){compatibleChecks++;if(k!==chosen&&g.match(prep[k],[...r.frame.x,xp])&&!outgoing[chosen].has(k)){outgoing[chosen].add(k);indegree[k]++;constraints.push({before:chosen,after:k,H7:r.H7,X9:xp});}}}}
+const stack=indegree.map((v,i)=>v===0?i:-1).filter(i=>i>=0),order=[];while(stack.length){stack.sort((a,b)=>b-a);const p=stack.pop();order.push(p);for(const q of outgoing[p])if(--indegree[q]===0)stack.push(q);}
+u.ok(lib.length===101&&constraints.length===644&&order.length===101,"Acyclic complete exact shared priority order");
+const rows=order.map(i=>lib[i]),replay=[];let attempts=0;
+for(const r of S.roots){const donor=r.projection==="reflected"?rows.map(g.transform):rows,prep=donor.map(row=>g.prepare(row,r.frame.x,r.frame.o));for(const[xp,id,op]of r.selectors){let selected=-1;for(let k=0;k<prep.length;k++){attempts++;if(g.match(prep[k],[...r.frame.x,xp])){selected=k;break;}}u.ok(selected>=0&&u.same(donor[selected],S.support_rows[id]),"Exact frozen selected certificate after shared reorder");const answer=donor[selected][0].filter(p=>!r.frame.o.includes(p));u.ok(u.same(answer,[op]),"Exact selected response");replay.push([r.H7,xp,selected+1,op]);}}
+return{library:{format:"ORDERED-HARD-ADAPTIVE-CANDIDATE-LIBRARY-V1",candidate_only:true,source_admission:false,source_seed_git_blob:git.gitBlob(raws.seed),row_count:101,rows},audit:{format:"HARD-FIVE-SHARED-DONOR-ORDER-V1",source_seed_git_blob:git.gitBlob(raws.seed),canonical_rows:101,unpermuted_rows:lib,compatible_checks:compatibleChecks,constraints,topological_order:order,first_fit_checks:attempts,selected:545,first_fit:replay,first_fit_sha256:u.sha(u.bytes(u.encoded(replay))),preserved_original_selector_certificates:545,prior_triple_selector_certificates:327,candidate_only:true,native_source_execution:false,source_admission:false,original_endpoints_read:0}};
+}

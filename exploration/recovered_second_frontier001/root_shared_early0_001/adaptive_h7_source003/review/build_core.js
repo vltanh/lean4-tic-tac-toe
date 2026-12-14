@@ -1,0 +1,44 @@
+function buildAdaptive003Core(u,git,base,model,seed){
+"use strict";const eq=(a,b,m)=>u.ok(u.same(a,b),m),files={...base},edits=[];
+eq(model.literal_indices,[121673,122097,122933,124130,133878],"Exact five-root source003 scope");eq([model.unique_flat_rows,seed.first_fit_checks,seed.library_row_count],[126,15178,86],"Frozen actual census");
+function change(file,before,after,count=1){eq(files[file].split(before).length-1,count,"Exact source003 port "+file+" "+before.slice(0,70));u.ok(before!==after,"Substantive literal edit");files[file]=files[file].split(before).join(after);edits.push({file,before,after,count});}
+change("domains.py","INDICES=(121692,121998,122168,122828,122987,123272,124277,124662,124988,138156,)","INDICES=("+model.literal_indices.join(",")+",)");
+change("domains.py",'ROOT_BOOKS=((121692,"shared","canonical",24),(121998,"shared","canonical",24),(122168,"shared","canonical",24),(122828,"shared","reflected",104),(122987,"shared","canonical",24),(123272,"shared","reflected",104),(124277,"shared","reflected",104),(124662,"shared","canonical",24),(124988,"shared","canonical",24),(138156,"shared","reflected",104),)','ROOT_BOOKS=('+model.root_routes.map(r=>'('+r.H7_index+',"shared","'+r.motion+'",'+r.O8+')').join(",")+',)');
+change("domains.py","H8_INDICES=(113771,114016,114176,114806,114959,115234,116209,116584,116902,129513,)","H8_INDICES=("+seed.H8.join(",")+",)");
+change("domains.py","FIRST_FIT_CHECKS=45120","FIRST_FIT_CHECKS=15178");
+change("domains.py","UNIQUE_FLAT_ROWS=142","UNIQUE_FLAT_ROWS=126");
+change("domains.py","len(INDICES)==10","len(INDICES)==5");
+change("domains.py",'{"roots":10,"root_child_bindings":1110,"finite_nodes":20,"callbacks":2200,"terminals":2190,"pure_terminals":1090,"OWIN_terminals":1100,"max_remaining":2}',JSON.stringify(model.statistics));
+change("domains.py",'"positions":10','"positions":5');
+change("common.py","residual153.json","residual137.json");
+change("common.py","d37c202e23f98265d33a03f8ec3209ee925c57c0","1ade2ad81b6865bb99e905f557c346d0a2d09607");
+change("common.py","accepted001_exclusion","accepted_previous_exclusion");
+change("common.py","8f1920c73b25facc3cc9ba31631e4808069a5f81","42a4cd1e7b2fba7753326bfc3fad243eec6c0be3");
+change("common.py","[123213,124583,124905,125507,219932]","[52621,142524,240757,244563]");
+change("common.py","[115177,116507,116821,117409,208089]","[48132,133696,228213,231840]");
+change("common.py","PRIMARY-H7-RESIDUAL153-V1","PRIMARY-H7-RESIDUAL137-V1");
+change("common.py","(153,70,83,60242,60395)","(137,64,73,60258,60395)");
+change("common.py","8441af027d90a0c147216f0ca60533cb576f44d0973e03a8122be19030be9769","1a11a1da2b171bd254020ca639a42ed690363ff9c8bf48c953c53b74977cacf2");
+change("common.py","len(indices)==153","len(indices)==137");
+change("common.py","hard==83 and len(indices)-hard==70","hard==73 and len(indices)-hard==64");
+change("assemble.py","BOUNDED-TEN-H7-ADAPTIVE-CANDIDATE-SEED-V1","BOUNDED-HARD-FIVE-H7-ADAPTIVE-CANDIDATE-SEED-V1");
+change("assemble.py",'seed["library_row_count"]==170','seed["library_row_count"]==86');
+change("assemble.py",'seed["current_residual_count"]==153 and seed["accepted_primary_positions"]==60242','seed["current_residual_count"]==137 and seed["accepted_primary_positions"]==60258');
+change("assemble.py","accepted001","accepted_previous",4);
+change("assemble.py","EXPANDED-HARD-ADAPTIVE-RESEARCH-LIBRARY-V1","ORDERED-HARD-ADAPTIVE-CANDIDATE-LIBRARY-V1");
+change("assemble.py",'len(library["rows"])==library["row_count"]==170','len(library["rows"])==library["row_count"]==86');
+change("source_check.cpp","static const std::array<int,10> IDS={121692,121998,122168,122828,122987,123272,124277,124662,124988,138156};","static const std::array<int,5> IDS={121673,122097,122933,124130,133878};");
+change("source_check.cpp","int nr=read_int(input,10,10),nn=read_int(input,20,20);","int nr=read_int(input,5,5),nn=read_int(input,10,10);");
+change("source_check.cpp","need(total.nodes==20&&total.callbacks==2200&&total.pure==1090&&total.owin==1100&&total.max_depth==2,","need(total.nodes==10&&total.callbacks==1100&&total.pure==545&&total.owin==550&&total.max_depth==2,");
+change("source_check.cpp","\\\"root_count\\\":10,","\\\"root_count\\\":5,");
+change("workflow.template.yml","Ten additional literal ordinary adaptive-H7 source gate","Five additional hard ordinary adaptive-H7 source gate");
+change("workflow.template.yml","adaptive_h7_source002","adaptive_h7_source003",14);
+change("workflow.template.yml","adaptive-h7-source002","adaptive-h7-source003",2);
+change("workflow.template.yml","927eb82b7641cad14d761673f009083263624771","775646bdd7e2f4684775b44975f4ea6f7c3f5e50");
+change("workflow.template.yml",'"H7_roots":10','"H7_roots":5');
+change("workflow.template.yml",'"finite_callbacks":2200','"finite_callbacks":1100');
+change("workflow.template.yml","native,10 public batches","native,5 public batches");
+const unchanged=["__init__.py","policy.py","source.py","verify.py","driver.py","delivery.py"];
+for(const name of unchanged)eq(files[name],base[name],"Byte-identical accepted production mechanics "+name);
+return{files,port:{format:"ADAPTIVE-H7-SOURCE003-EXACT-CORE-PORT-V1",baseline:"adaptive_h7_source002",namespace:"adaptive_h7_source003",edit_groups:edits.length,literal_replacements:edits.reduce((n,e)=>n+e.count,0),edits,unchanged_modules:unchanged,baseline_pins:Object.fromEntries(Object.entries(base).map(([k,v])=>[k,{...u.rawMeta(u.bytes(v)),git_blob:git.gitBlob(v)}])),result_pins:Object.fromEntries(Object.entries(files).map(([k,v])=>[k,{...u.rawMeta(u.bytes(v)),git_blob:git.gitBlob(v)}])),resource_delta:{none:true,rss_cap_kib:245760,max_files:48,max_objects:48,whole_seconds:3600,phase_seconds:{assemble:120,native:300,public_each:300,runtime:1800,aggregate:300},raw_gzip_stdout_and_file_byte_caps_unchanged:true,lifetime_and_termination_mechanics_unchanged:true},source_execution_claimed:false,source_admission:false}};
+}

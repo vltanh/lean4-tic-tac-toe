@@ -1,0 +1,1 @@
+{"error":"Exact bounded raw ISIZE before inflate","expected":"reject","index":41,"name":"gzip_ISIZE_mismatch_before_inflate","passed":true,"status":null}
