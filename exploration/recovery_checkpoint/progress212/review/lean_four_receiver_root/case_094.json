@@ -1,0 +1,1 @@
+{"error":"Exact local dependency chain","expectation":"reject","index":94,"name":"extra_local_import_rejected","passed":true}
