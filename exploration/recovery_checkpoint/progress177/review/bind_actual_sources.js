@@ -1,0 +1,15 @@
+async function bind177ActualSource(key,run,job){
+ const{u,fn,save}=eval("("+load("r172:UtilCode")+")")(),n="r177:"+key;
+ u.ok(["H54080","Discovery025"].includes(key),"Known frozen source");u.ok(!load(n+"OriginalLogReadAttempted"),"Unread original source");
+ const production=load(n+"ReceiverProduction"),rawRefs=load(n+"RawRefs"),binding=u.parse(rawRefs.source_binding),P=binding.output.split("/runs/")[0],R=P+"/recovery001/";
+ u.ok(run.id===job.run_id&&run.head_sha===load("r177:FinalHead")&&run.path===binding.source.workflow_path&&run.run_attempt===1&&job.run_attempt===1&&job.name===(key==="H54080"?"verify":"discover"),"Exact actual source identity");
+ for(const v of[run.id,job.id,run.run_attempt])u.ok(Number.isSafeInteger(v)&&v>0,"Numeric source ID");
+ const source={run_id:run.id,job_id:job.id,run_attempt:1,head_sha:run.head_sha,workflow_path:run.path};binding.source=source;binding.output=P+"/runs/actions-"+run.id+"-1";if(key==="H54080")binding.source_outputs_read=false;
+ const raw=u.encoded(binding),refs={...rawRefs,source_binding:raw};store(n+"Source",source);store(n+"Prefix",P);store(n+"RecoveryPrefix",R);store(n+"Output",binding.output);store(n+"ActualRefs",refs);store(n+"RunMetadata",run);store(n+"JobMetadata",job);
+ const rp=await save(R+"original_run_metadata_before_output.json",u.encoded(run),n+"RunMetadataBefore"),jp=await save(R+"original_job_metadata_before_output.json",u.encoded(job),n+"JobMetadataBefore"),bp=await save(R+"actual_source_binding.json",raw,n+"SourceBinding");let tested;
+ if(key==="H54080"){const f=eval("(()=>{"+production["synthetic_fixture.js"]+";return{make:makeH5Pair4080Fixture,pack:packH5Pair4080Fixture};})()"),api={...f,decode:fn(production["decode_log.js"]),manifest:fn(production["check_manifest.js"]),stream:fn(production["stream_files.js"]),check:fn(production["check_receipts.js"]),makeSHA:fn(load("resume:streamSHA"))};tested=u.parse(await fn(production["binding_tests.js"])(u,api,refs));}
+ else tested=fn(production["actual_binding_tests.js"])(fn(production["synthetic_fixture.js"]),fn(production["decode.js"]),fn(production["consume.js"]),fn(production["synthetic_framing.js"]),u,refs,u.rawMeta(u.bytes(raw)));
+ u.ok(tested.passed===3,"Three actual-bound synthetic cases");const tp=await save(R+"actual_binding_tests_result.json",u.encoded(tested),n+"ActualTests");
+ const record={format:"ROOT-177-FROZEN-PREOUTPUT-V1",source,producer:load(n+"ProducerDeliveryGit"),receiver:load(n+"ReceiverDeliveryGit"),source_binding:bp,actual_binding_tests:tp,run_metadata:rp,job_metadata:jp,root_scoped_review:load(n+"RootScopedReviewPin"),original_outputs_read:false,original_log_retrievals:0,immediate_log_journal_branch:"research/five-cube-intake-journal",synthetic_tests_are_not_source_execution:true};
+ const pp=await save(R+"preoutput_review.json",u.encoded(record),n+"Preoutput");store(n+"PreoutputReady",true);store(n+"OriginalLogReadAttempted",false);return{key,source,preoutput:pp,original_outputs_read:false};
+}

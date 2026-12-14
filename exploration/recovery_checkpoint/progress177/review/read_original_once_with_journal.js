@@ -1,0 +1,32 @@
+async function readOriginalOnceWithJournal(key,namespace){
+ const{u,git,repo,save}=eval("("+load("r172:UtilCode")+")")(),n=namespace+":"+key;
+ u.ok(load(n+"PreoutputReady")&&!load(n+"OriginalLogReadAttempted"),"Frozen unread original required");
+ const source=load(n+"Source"),R=load(n+"RecoveryPrefix")||load(n+"Prefix")+"/recovery001/",path=R+"original_job.log",branch="research/five-cube-intake-journal";
+ const rs=await Promise.allSettled(["","/jobs?per_page=100"].map(s=>tools.mcp__codex_apps__github_fetch({url:"https://api.github.com/repos/"+repo+"/actions/runs/"+source.run_id+s})));
+ for(const r of rs)u.ok(r.status==="fulfilled"&&!r.value.isError,"Source metadata fetch");
+ const run=u.parse(rs[0].value.structuredContent.content),jobs=u.parse(rs[1].value.structuredContent.content),job=jobs.jobs.find(j=>j.id===source.job_id);
+ u.ok(run.head_sha===source.head_sha&&run.id===source.run_id&&run.run_attempt===source.run_attempt&&run.path===source.workflow_path&&job&&job.run_id===source.run_id&&job.run_attempt===source.run_attempt,"Frozen source identity");
+ if(run.status!=="completed"||job.status!=="completed")return{key,status:job.status,original_outputs_read:false};
+ u.ok(["success","failure","cancelled","timed_out"].includes(job.conclusion),"Terminal job conclusion");
+ const existing=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:repo,path,ref:branch,encoding:"utf-8"});
+ u.ok(existing.isError&&JSON.stringify(existing.content).includes("404"),"Journal target must be absent; recover an existing log without refetching original");
+ const rp=await save(R+"original_run_metadata_completed.json",u.encoded(run),n+"CompletedRunMetadata"),jp=await save(R+"original_job_metadata_completed.json",u.encoded(job),n+"CompletedJobMetadata");
+ store(n+"CompletedRunMetadata",run);store(n+"CompletedJobMetadata",job);store(n+"Observed",{...source,job_status:job.status,job_conclusion:job.conclusion});
+ const attempt={acceptance_requires_frozen_receiver_success:true,attempt:1,completed_job:jp,completed_run:rp,format:"ROOT-JOURNALED-ORIGINAL-READ-ATTEMPT-V1",job_conclusion:job.conclusion,original_log_retrievals_before_attempt:0,preoutput:load(n+"PreoutputPin"),source,journal_branch:branch,journal_path:path};
+ await save(R+"original_read_attempt.json",u.encoded(attempt),n+"ReadAttempt");
+ store(n+"OriginalLogReadAttempted",true);
+ const r=await tools.mcp__codex_apps__github_fetch_workflow_job_logs({repo_full_name:repo,job_id:source.job_id});
+ u.ok(!r.isError&&typeof r.structuredContent?.content==="string","Original log retrieval");
+ const raw=r.structuredContent.content;
+ store(n+"OriginalLogRaw",raw);store(n+"OriginalOutputsRead",true);store(n+"SuccessfulOriginalLogRetrievals",1);
+ const persisted=await tools.mcp__codex_apps__github_create_file({repository_full_name:repo,branch,path,content:raw,message:"Preserve once-read original proof log for Actions "+source.run_id+" job "+source.job_id});
+ u.ok(!persisted.isError&&persisted.structuredContent?.commit_sha,"Immediate durable original log");
+ const commit=persisted.structuredContent.commit_sha,pin={path,...u.rawMeta(u.bytes(raw)),git_blob:git.gitBlob(raw)};
+ store(n+"OriginalLogPin",pin);store(n+"OriginalJournalCommit",commit);
+ notify({key,original_log_preserved:true,journal_branch:branch,journal_commit:commit,original_log:pin,original_log_retrievals:1});
+ const restored=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:repo,path,ref:commit,encoding:"utf-8"});
+ u.ok(!restored.isError&&restored.structuredContent?.sha===pin.git_blob&&restored.structuredContent.content===raw,"Exact original journal readback");
+ const record={format:"ROOT-ORIGINAL-LOG-JOURNAL-V1",source,journal_branch:branch,journal_commit:commit,original_log:pin,original_log_retrievals:1,exact_journal_readback:true,source_completion_not_claimed:true};
+ await save(R+"original_log_journal.json",u.encoded(record),n+"OriginalLogJournal");
+ return{key,status:job.status,conclusion:job.conclusion,original_log:pin,journal_commit:commit,original_log_retrievals:1};
+}

@@ -1,0 +1,15 @@
+# Primary discovery025: refreshed masks on the remaining regular targets
+
+This candidate-only continuation of discovery024 selects all 204 current residual counter32 H8 boards: 104 regular query targets and 100 explicit hard20/100 holdouts. The prior 60,191 primary positions are separately accepted, including Source007's 36. This run imports zero Coverage rows and creates no ordinary validity by itself.
+
+The hint corpus contains 1,934 distinct 25-bit plane masks: the prior 753, 1,154 first-seen masks from the three immutable Shared44 candidate tables, and 27 from two separately frozen adaptive screens. Each first origin is recorded in review/mask_origins.json. These are untrusted Finder hints. The explicit 32 KiB JSON limit replaces the inherited generic 4 MiB read limit for this file; its actual size is 18,664 bytes.
+
+The immutable history sidecar is rederived from all 733 archived discovery024 query records. The 104 current targets retain 1,478 completed attempts, 1,086 distinct tried replies and 392 repeats. Each legal 20/100 growth-8 endpoint was already tried, so endpoint debt is zero. The changed hints and deterministic Finder seeds 8360 and 9171 provide new bounded proposals. At most one legal endpoint retry per remaining target per pass is counted when the current attempt journal commits. Completion of all 104 retries is never promised.
+
+The H5/H6 ordering begins with indices 115577, 117469, 176568 and 205769. Every selected target remains in the output mask. The worker stops when regular targets are covered, even if held-out hard targets remain. Incidental hard coverage from a freshly admitted regular proposal is preserved.
+
+The limits remain two 512-query passes, 1.5 seconds per native query, and 3 seconds per public check within the 170-second worker deadline. The process watchdog is 210 seconds; process-group RSS is bounded by 245,760 KiB. Preparation is bounded by 120 seconds and 393,216 KiB, and each process log by 256 KiB. The conservative 2,052-row bound includes two admissions per query (literal and XY) and one interrupted-query allowance per pass. It remains below 4,096 rows and the existing 2 MiB positive/attempt journal limits. The driver retains its 64-file, 2 MiB per-file, 8 MiB total raw, 4 MiB gzip and 6 MiB base64 bounds, ordered stdout/stderr and stopped-child checks.
+
+The exact discovery024 port comprises 39 worker groups with 44 substitutions, one driver path substitution and nine workflow namespace substitutions. The complete search loop, public timer, fresh probe/check/fsync/commit block and process/export logic are byte-identical. The reproducible audit checks all 29 runtime input files, 23 exact checkpoint176 basis paths, all hint origins and historical records, six scan/stop models, six malformed-history cases and output-bound arithmetic.
+
+No Python/native execution or original endpoint access is claimed here. An independent blind receiver and actual numeric source binding must be frozen before any original discovery025 output is read.

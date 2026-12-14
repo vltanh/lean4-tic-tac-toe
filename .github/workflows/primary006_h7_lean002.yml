@@ -1,3 +1,4 @@
+# Repeat the unchanged proof build after runtime loss interrupted the prior bound evidence intake.
 name: Exact150 Primary006 H7 Lean theorems with repaired workspace launch
 on:
   push:
