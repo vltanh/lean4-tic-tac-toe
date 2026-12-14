@@ -2,6 +2,12 @@
 
 X and O alternately mark one empty cell. The first to own five collinear cells wins. There are 109 winning lines, comprising 75 coordinate-axis lines, 30 diagonals in coordinate planes, and four body diagonals. **The perfect-play outcome from the empty board remains open.** The results below concern the ordinary game and, where indicated, the stronger defensive task in which only X can win.
 
+The [150-position Primary006 H7 family](FiveCube/Primary006H7/README.md) is now
+kernel-checked in Lean. From its exact listed X7 boards against
+O6=`{4,30,31,33,62,91}`, O7=32 gives nonloss for every finite horizon.
+The proof supplies 3,589 local proofs and passes a six-declaration axiom
+audit. The empty-board outcome and earlier opening counts remain unchanged.
+
 The [take31 post-block book](FiveCube/Take31Postblock/README.md) is now
 kernel-checked in Lean. From X6=`{0,1,61,91,104,121}` and
 O5=`{4,20,33,43,62}`, O6=31 blocks the current four and all 113 X7 replies
