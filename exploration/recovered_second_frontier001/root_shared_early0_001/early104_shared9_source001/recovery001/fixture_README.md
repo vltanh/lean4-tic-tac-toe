@@ -1,0 +1,7 @@
+# Shared9 synthetic recovery evidence
+
+The fixture constructs the exact46-file successful schema from the frozen raw authority, candidates, expected data and synthetic numeric binding. It reproduces the four prepared-data hashes, five public batches and nine distinct family batches. All claimed process, native, public and fullplay results inside the fixture are synthetic test inputs; no source validity or actual execution is adopted.
+
+`makeShared9Fixture(refs,u,options)` returns files, refs and observed synthetic identity. `packShared9Fixture(fixture,u,options)` uses the accepted stored-gzip/CRC/framing mechanism with only namespace and64-file-cap changes. The full positive exercised decoder, manifest, streamed decompression and receipt checking against the final corrected modules. A separate direct receipt case exercises one full-board DRAW in each orientation, pure virtual continuation after an actual early win, and eighteen empty logs. The full positive uses about2.50MiB raw/gzip and3.45MiB framed text, within unchanged production caps.
+
+The first draft fixture exposed two prelaunch issues: Python's candidate loader expected dict frames although the file contains a three-element list, and the receipt consumer compared a two-key streamed pin with a richer expected Git pin. Both final corrections are exact and preserve all source semantics and hash checks. Final evidence is bound to corrected producer505d5682 and final consumerb2dc9f12. Original outputs were never accessed.

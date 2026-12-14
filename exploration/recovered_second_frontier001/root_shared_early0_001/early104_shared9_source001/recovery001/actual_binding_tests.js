@@ -1,0 +1,14 @@
+async function testShared9ActualBinding(u,api,refs,options){
+"use strict";options=options||{};
+const binding=u.parse(refs.source_binding),fixture=options.fixture||api.makeFixture(refs,u,{}),packet=options.packet||api.packFixture(fixture,u,{});
+const observed={...binding.source,job_status:"completed",job_conclusion:"success"},decoded=api.decoder(packet.log,u,api.makeSHA);
+const plan=api.manifest(decoded,u,refs,observed),transport=await api.stream(decoded,plan,u,api.makeSHA),result=api.receipts(transport,u,refs,observed);
+u.ok(result.sourceCompletionAccepted&&result.H6_roots===18&&result.pure_bindings===2862&&result.support_rows===540&&result.original_files===46&&result.default_input_count===55,"Exact complete bound Shared9 pipeline");
+u.ok(u.same(result.source,binding.source),"All original numeric/head/workflow fields preserved");
+function reject(fn,label){let error=null;try{fn();}catch(e){error=String(e&&e.message||e);}u.ok(error!==null,label);return{pass:true,name:label,error};}
+const tests=[{name:"exact_frozen_numeric_binding_pipeline",pass:true,files:46,roots:18,defaults:55}];
+tests.push(reject(()=>api.manifest(decoded,u,refs,{...observed,job_id:observed.job_id+1}),"different_observed_job_rejected"));
+const wrong=JSON.parse(refs.source_binding);wrong.source.workflow_path=".github/workflows/early104_shared9_source_other.yml";
+tests.push(reject(()=>api.manifest(decoded,u,{...refs,source_binding:u.encoded(wrong)},{...observed,workflow_path:wrong.source.workflow_path}),"different_workflow_rejected"));
+return{format:"EARLY104-SHARED9-ACTUAL-BINDING-TESTS-V1",source:binding.source,authority:binding.authority,binding:u.rawMeta(u.bytes(refs.source_binding)),fixture_is_synthetic:true,original_outputs_read:false,source_or_native_execution:false,cases:3,passed:3,tests};
+}

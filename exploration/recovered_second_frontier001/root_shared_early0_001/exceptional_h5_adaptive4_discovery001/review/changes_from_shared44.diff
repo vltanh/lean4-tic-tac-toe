@@ -1,0 +1,427 @@
+--- a/worker.py
++++ b/worker.py
+@@ -1,4 +1,4 @@
+-"""Bounded shared early104 proposals for 44 canonical roots and their XY images."""
++"""Bounded reply-dependent candidate books for four exceptional H5 interfaces."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -102,29 +102,27 @@
+     assert pin == {k: PINS["files"][name][k] for k in ("bytes", "sha256")}
+ 
+ 
+-O5 = frozenset((4, 31, 33, 62, 91))
+-SPECIAL_X7, SPECIAL_O7 = 90, 30
+ seed_data, target_data = read(SEEDS), read(TARGETS)
+ schedule_data = read(SCHEDULE)
+-assert seed_data["format"] == "EARLY104-SHARED44-PROPOSALS-V1"
+-assert target_data["format"] == "EARLY104-SHARED44-TARGETS-V1"
+-assert schedule_data["format"] == "EARLY104-SHARED44-PILOT-SCHEDULE-V1"
++assert seed_data["format"] == "EXCEPTIONAL-H5-ADAPTIVE4-PROPOSALS-V1"
++assert target_data["format"] == "EXCEPTIONAL-H5-ADAPTIVE4-TARGETS-V1"
++assert schedule_data["format"] == "EXCEPTIONAL-H5-ADAPTIVE4-PILOT-SCHEDULE-V1"
+ for value in (seed_data, target_data, schedule_data):
+     assert value["candidate_only"] is True and value["complete_source"] is False
+ FAMILIES = tuple(target_data["family_values"])
+-assert FAMILIES == (2,3,19,22,23,35,36,38,41,42,43,44,46,48,49,55,56,58,61,63,64,66,
+-                   71,74,79,81,82,83,84,86,93,95,97,102,103,108,109,111,114,115,117,
+-                   121,122,123)
++assert FAMILIES == (30,32,34,90)
+ FAMILY_SET = frozenset(FAMILIES)
+-assert target_data["before_O5"] == sorted(O5)
+-assert target_data["canonical_base_x"] == [0,1,20,60,120] and target_data["O6"] == 104
+-assert target_data["special_X7"] == 90 and target_data["mandatory_O7"] == 30
+-assert target_data["counter_endpoints"] == [32,34]
+-assert target_data["rank_semantics"] == "actual_free_cells"
++assert target_data["actual_X4"] == [0,1,60,120] and target_data["actual_O4"] == [4,31,33,62]
++assert target_data["O6"] == 20
++assert target_data["rank_semantics"] == "actual_free_cells" and target_data["start_free_cells"] == 113
++assert target_data["old_validity_inherited"] is False
++assert target_data["prior_forced_child_count"] == len(target_data["prior_forced_children"]) == 113
++assert target_data["prior_forced_children_not_in_current_query_domain"] is True
++assert target_data["deeper6327_alternative_not_in_current_query_domain"] is True
+ assert schedule_data["scheduling_only"] is True and schedule_data["no_imported_Coverage"] is True
+ assert schedule_data["all_selected_targets_remain_eligible"] is True
+ assert schedule_data["query_scope_from_prior_candidates"] is False
+-assert schedule_data["pass_count"] == 2 and schedule_data["frames_per_pass"] == 3
++assert schedule_data["pass_count"] == 2 and schedule_data["frames_per_pass"] == 2
+ assert schedule_data["one_active_frame"] is True
+ assert schedule_data["maximum_queries_per_frame_pass"] == 512
+ assert schedule_data["attempt_history_per_frame"] == 1024
+@@ -133,24 +131,26 @@
+ assert schedule_data["native_seconds_per_query"] == 2 and schedule_data["public_seconds_per_check"] == 3
+ assert schedule_data["native_local_calls"] == 500000 and schedule_data["native_nodes"] == 500000
+ assert schedule_data["plane_options"] == 256 and schedule_data["initial_growth"] == 8
+-assert schedule_data["support_caps"] == [1132,1128,1090]
+-assert schedule_data["maximum_retained_rows_all_frames"] == 3350
++assert schedule_data["support_caps"] == [1027,1035]
++assert schedule_data["maximum_retained_rows_all_frames"] == 2062
++assert schedule_data["candidate_books_require_all113_callbacks"] is True
++assert schedule_data["ordinary_strategy_claimed"] is False
+ 
+ entries = seed_data["frames"]
+-assert [e["name"] for e in entries] == ["h7", "virtual_x32", "virtual_x34"]
+-assert seed_data["source_rows"] == 524 and seed_data["deduplicated_rows"] == 278
++assert [e["name"] for e in entries] == ["exceptional30", "exceptional91"]
++assert seed_data["source_rows"] == seed_data["deduplicated_rows"] == 14
++assert seed_data["old_validity_inherited"] is False and seed_data["saved_selectors_used"] is False
+ FRAMES, ENTRIES, COUNTS, SELECTION, SELECTED, SEED_PATHS, ROLES = {}, {}, {}, {}, {}, {}, {}
+ QUERY_ORDER, SUPPORT_CAPS, IMPORT_ROWS = {}, {}, {}
+-bases = ((0,1,20,60,120), (0,1,20,32,60,90,120), (0,1,20,34,60,90,120))
+-befores = ((4,31,33,62,91,104), (4,30,31,33,34,62,91,104), (4,30,31,32,33,62,91,104))
++bases = ((0,1,30,60,91,120), (0,1,60,91,120))
++befores = ((4,20,31,33,62,90), (4,20,30,31,33,62))
+ for fi, (entry, target, schedule, expected_raw, expected_count, expected_rows) in enumerate(zip(
+         entries, target_data["frames"], schedule_data["schedules"],
+-        (6441,5995,5995), (3982,3850,3850), (108,104,66))):
++        (113,6441), (113,336), (3,11))):
+     name, raw = entry["name"], target["frame"]
+     f = d.Frame(raw["name"], frozenset(raw["base_x"]), frozenset(raw["before_o"]))
+-    assert raw == f.spec() and f.degree == 2 and f.total == expected_raw
+-    assert f.base == frozenset(bases[fi]) and f.before == frozenset(befores[fi])
+-    assert f.nx == (7 if fi == 0 else 9)
++    assert raw == f.spec() and f.degree == fi+1 and f.total == expected_raw
++    assert f.base == frozenset(bases[fi]) and f.before == frozenset(befores[fi]) and f.nx == 7
+     assert not f.base & f.before and not r.v.won(f.base) and not r.v.won(f.before)
+     selected = target["selection"]
+     assert selected["mode"] == "only_pinned_bitset" and selected["encoding"] == "LSB0-COLEX-BITSET-V1"
+@@ -162,55 +162,90 @@
+     chosen = tuple(i for i in range(f.total) if mask[i>>3] & (1 << (i&7)))
+     assert len(chosen) == selected["set_bits"] == target["selected_count"] == expected_count
+     expected = tuple(i for i in range(f.total)
+-                     if (f.decode(i)-f.base) & FAMILY_SET and
+-                        not (fi == 0 and SPECIAL_X7 in f.decode(i)))
++                     if fi == 0 or (f.decode(i)-f.base) & {32,34,90})
+     assert chosen == expected
+-    assert target["selected_colex_pairs"] == [[i, *sorted(f.decode(i)-f.base)] for i in chosen]
++    assert target["selected_colex_cells"] == [[i, *sorted(f.decode(i)-f.base)] for i in chosen]
+     assert all(not r.v.won(f.decode(i)) and len(d.holes(f.decode(i), f.before)) <= 1 for i in chosen)
+     assert target["name"] == name and schedule["name"] == name
+-    role = "H7_DIRECT" if fi == 0 else "PURE_VIRTUAL_X"+str(32 if fi == 1 else 34)
++    role = "H7_ADAPTIVE_PURE"
+     assert target["role"] == role and len(entry["supports"]) == expected_rows
+-    assert len(entry["origins"]) == expected_rows
++    assert len(entry["origins"]) == expected_rows and target["raw_X_wins"] == 0
+     order = tuple(schedule["index_order"])
+     assert len(order) == len(set(order)) == len(chosen) and set(order) == set(chosen)
+     FRAMES[name], ENTRIES[name], ROLES[name], SEED_PATHS[name] = f, entry, role, SEEDS
+     SELECTED[name], COUNTS[name], SELECTION[name] = frozenset(chosen), len(chosen), selected
+     QUERY_ORDER[name], IMPORT_ROWS[name] = order, expected_rows
+     SUPPORT_CAPS[name] = expected_rows+1024
+-assert sum(COUNTS.values()) == 11682 and sum(SUPPORT_CAPS.values()) == 3350
++assert sum(COUNTS.values()) == target_data["shared_target_count"] == 449
++assert sum(SUPPORT_CAPS.values()) == 2062
+ NAMES = tuple(FRAMES)
+ FRAME_SECONDS = dict.fromkeys(NAMES, 170)
+ QUERY_CAPS = dict.fromkeys(NAMES, 512)
+ IMPORT_SECONDS = dict.fromkeys(NAMES, 45)
+-FRAME_SEEDS = dict(zip(NAMES, (44001,44032,44034)))
++FRAME_SEEDS = dict(zip(NAMES, (30191,913290)))
+ assert list(FRAME_SEEDS.values()) == schedule_data["native_seeds"]
+-assert len(target_data["interfaces"]) == 14520
+-for v, fi, move, index in target_data["interfaces"]:
+-    assert v in FAMILY_SET and fi in range(3)
+-    f = FRAMES[NAMES[fi]]
+-    assert index in SELECTED[NAMES[fi]] and f.decode(index) == f.base | {v,move}
+-    assert v != move and not (fi == 0 and move == 90)
+ 
++def interface_index(f, x):
++    points = sorted(f.variables.index(p) for p in x-f.base)
++    assert len(points) == f.degree and f.degree in (1,2)
++    index = points[0] if f.degree == 1 else points[0]+points[1]*(points[1]-1)//2
++    assert f.decode(index) == x
++    return index
++
++BOOKS = tuple(target_data["books"])
++assert [b["family_value"] for b in BOOKS] == list(FAMILIES)
++expected_prefixes = ((30,90,91,"exceptional30"), (91,30,32,"exceptional91"),
++                     (91,30,34,"exceptional91"), (90,30,91,"exceptional91"))
++actual_interfaces = []
++for book, (x5, o5, x6move, name) in zip(BOOKS, expected_prefixes):
++    assert (book["H5"],book["O5"],book["X6"],book["frame"]) == (x5,o5,x6move,name)
++    x4, o4 = frozenset((0,1,60,120)), frozenset((4,31,33,62))
++    assert x5 not in x4|o4 and not r.v.won(x4|{x5})
++    assert o5 not in x4|{x5}|o4 and not r.v.won(o4|{o5})
++    x5board, o5board = x4|{x5}, o4|{o5}
++    assert x6move not in x5board|o5board
++    x6 = x5board|{x6move}
++    assert not r.v.won(x6) and 20 not in x6|o5board
++    f = FRAMES[name]
++    assert book["x6"] == sorted(x6) and book["before_O6"] == sorted(o5board)
++    assert book["O6"] == 20 and book["after_O6"] == sorted(f.before) == sorted(o5board|{20})
++    assert not r.v.won(f.before)
++    moves = tuple(sorted(d.BOARD-x6-f.before))
++    assert len(moves) == 113 and [c["X7"] for c in book["children"]] == list(moves)
++    for move, child in zip(moves, book["children"]):
++        x = x6|{move}
++        assert not r.v.won(x)
++        index = interface_index(f,x)
++        assert child == {"X7":move,"frame":name,"index":index} and index in SELECTED[name]
++        actual_interfaces.append([book["family_value"],NAMES.index(name),move,index])
++assert actual_interfaces == target_data["interfaces"]
++assert len(actual_interfaces) == target_data["book_bindings"] == 452
++assert len({(fi,i) for _,fi,_,i in actual_interfaces}) == 449
++
+ def targeted(name, index):
+     assert name in FRAMES and type(index) is int and 0 <= index < FRAMES[name].total
+     return index in SELECTED[name]
+ 
+ def target_families(name, index):
+     assert targeted(name,index)
+-    result = sorted((FRAMES[name].decode(index)-FRAMES[name].base) & FAMILY_SET)
++    if name == "exceptional30":
++        return [30]
++    result = sorted((FRAMES[name].decode(index)-FRAMES[name].base) & {32,34,90})
+     assert 1 <= len(result) <= 2
+     return result
+ 
+-MASK_DATA = read(MASK_HINTS, 16 << 10)
+-assert MASK_DATA["format"] == "EARLY104-SHARED44-MASK-HINTS-V1"
++MASK_DATA = read(MASK_HINTS, 32 << 10)
++assert MASK_DATA["format"] == "EXCEPTIONAL-H5-ADAPTIVE4-MASK-HINTS-V1"
+ assert MASK_DATA["candidate_only"] is True and MASK_DATA["complete_source"] is False
++assert MASK_DATA["untrusted_Finder_hints_only"] is True
+ GLOBAL_MASKS = tuple(MASK_DATA["masks"])
+-assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 1223
++assert len(GLOBAL_MASKS) == MASK_DATA["mask_count"] == 1934
+ assert list(GLOBAL_MASKS) == sorted(set(GLOBAL_MASKS))
+ assert all(type(h) is int and 0 <= h < 1 << 25 for h in GLOBAL_MASKS)
+ 
+-# The virtual books have different O sets; no inherited capacity exclusion is used.
+-PREFERRED = (24, 124, 80, 40, 103, 23, 84, 44, 104, 100, 20)
++# Every child uses its actual O6 frame; old row validity is never imported.
++PREFERRED = (41,43,24,44,67,101,103,104,119,26,48,78,84,93,96)
++assert list(PREFERRED) == schedule_data["preferred_O7"]
+ RANKING, AXES, AXIS_COST = {}, {}, {}
+ for name, f in FRAMES.items():
+     choices = [q for q in PREFERRED if q not in f.base | f.before]
+@@ -428,6 +463,7 @@
+                   "queried_family_values_this_pass": sorted(queried_families_this_pass),
+                   "queried_family_values_total": sorted({v for i in attempts for v in target_families(name,i)}),
+                   "import_cursor": t["cursor"], "import_rows": len(t["imports"]),
++                  "import_complete": t["cursor"] == len(t["imports"]),
+                   "support_cap": support_cap, "budget_stopped": stopped,
+                   "seconds": time.monotonic()-started, "statistics": dict(cover.statistics),
+                   "finite_books_materialized": False}
+@@ -643,24 +679,6 @@
+     return rows, values, missing
+ 
+ 
+-def pair_index(f, a, b):
+-    i,j = sorted((f.variables.index(a),f.variables.index(b)))
+-    assert i != j
+-    index = i+j*(j-1)//2
+-    assert f.decode(index) == f.base | {a,b}
+-    return index
+-
+-
+-def h6_index(x):
+-    variables = tuple(sorted(d.BOARD-frozenset((0,1,120))-O5))
+-    i,j,k = sorted(variables.index(p) for p in x if p not in (0,1,120))
+-    return i+j*(j-1)//2+k*(k-1)*(k-2)//6
+-
+-
+-def xy_cells(x):
+-    return sorted(25*(p//5%5)+5*(p//25)+p%5 for p in x)
+-
+-
+ def finalize(output):
+     current, absent = {}, []
+     for name in NAMES:
+@@ -669,73 +687,61 @@
+             absent.append(name)
+         else:
+             current[name] = value
+-    family_results, complete_families = [], []
+-    family_covered = family_unknown = 0
+-    for v in FAMILIES:
+-        nodes, counts = {}, {}
+-        for fi,name in enumerate(NAMES):
+-            f = FRAMES[name]
+-            moves = tuple(p for p in f.variables if p != v and not(fi == 0 and p == 90))
+-            assert len(moves) == (112 if fi == 0 else 109)
+-            book, unknown = {}, []
+-            for move in moves:
+-                index = pair_index(f,v,move)
+-                assert index in SELECTED[name]
+-                token = current[name][1][index] if name in current else 0
+-                if not token:
+-                    unknown.append(move)
+-                    family_unknown += 1
+-                    continue
+-                row = current[name][0][token-1]
+-                q, = frozenset(row[0])-f.before
+-                assert q not in f.base | {v,move} | f.before and r.flat(row[1:])
+-                book[str(move)] = [q,row[1:]]
+-                family_covered += 1
+-            nodes[name] = {"x":sorted(f.base|{v}),"o":sorted(f.before),
+-                           "book":book,"unknown":unknown}
+-            counts[name] = len(book)
+-        x6 = FRAMES["h7"].base | {v}
+-        complete = all(not n["unknown"] for n in nodes.values())
+-        if complete:
+-            complete_families.append(v)
+-        complete_virtual = [name for name in ("virtual_x32","virtual_x34")
+-                            if not nodes[name]["unknown"]]
+-        family_results.append({
+-            "family_value":v,"canonical_H6_index":h6_index(x6),"X6":sorted(x6),
+-            "before_O5":sorted(O5),"O6":104,"XY_H6_index":h6_index(xy_cells(x6)),
+-            "XY_X6":xy_cells(x6),"XY_O6":24,
+-            "direct_selected_target_count":112,"direct_partial_book":nodes["h7"],
+-            "special_X7":90,"mandatory_O7":30,
+-            "counter_actual_x":sorted(x6|{90}),
+-            "counter_actual_o":sorted(FRAMES["h7"].before|{30}),
+-            "counter_endpoints":[32,34],
+-            "pure_virtual_books":{name:nodes[name] for name in ("virtual_x32","virtual_x34")},
+-            "complete_pure_virtual_book_names":complete_virtual,
+-            "all330_selected_leaves_have_candidates":complete,
+-            "selected_candidate_coverage":counts,
+-            "unknown_cells":{name:nodes[name]["unknown"] for name in NAMES},
++    results, complete_books = [], []
++    callback_covered = callback_unknown = 0
++    for definition in BOOKS:
++        name = definition["frame"]
++        f = FRAMES[name]
++        x6 = frozenset(definition["x6"])
++        moves = tuple(sorted(d.BOARD-x6-f.before))
++        assert len(moves) == 113
++        book, unknown = {}, []
++        for move in moves:
++            index = interface_index(f,x6|{move})
++            assert index in SELECTED[name]
++            token = current[name][1][index] if name in current else 0
++            if not token:
++                unknown.append(move)
++                callback_unknown += 1
++                continue
++            row = current[name][0][token-1]
++            q, = frozenset(row[0])-f.before
++            assert q not in x6|{move}|f.before and r.flat(row[1:])
++            assert not r.v.won(x6|{move})
++            book[str(move)] = [q,row[1:]]
++            callback_covered += 1
++        if not unknown:
++            complete_books.append(definition["id"])
++        results.append({
++            "id":definition["id"],"family_value":definition["family_value"],
++            "H5":definition["H5"],"O5":definition["O5"],"X6":definition["X6"],
++            "before_O6":definition["before_O6"],"O6":20,"x":sorted(x6),"o":sorted(f.before),
++            "frame":name,"book":book,"unknown":unknown,
++            "selected_target_count":113,"candidate_covered":len(book),
++            "all113_selected_leaves_have_candidates":not unknown,
+             "ordinary_strategy_claimed":False})
+-    assert family_covered+family_unknown == 14520
++    assert callback_covered+callback_unknown == 452
+     shared_unknown = {name:(len(current[name][2]) if name in current else COUNTS[name]) for name in NAMES}
+     result = {
+-        "format":"EARLY104-SHARED44-ROUTE-CANDIDATES-V1",
++        "format":"EXCEPTIONAL-H5-ADAPTIVE4-ROUTE-CANDIDATES-V1",
+         "candidate_only":True,"complete_source":False,"family_values":list(FAMILIES),
+-        "canonical_families":44,"projected_H6_roots":88,
+-        "family_pure_interfaces":14520,"shared_target_count":11682,
+-        "family_candidate_covered":family_covered,"family_unknown":family_unknown,
+-        "shared_candidate_covered":11682-sum(shared_unknown.values()),
++        "literal_books":4,"book_bindings":452,"shared_target_count":449,
++        "callback_candidate_covered":callback_covered,"callback_unknown":callback_unknown,
++        "shared_candidate_covered":449-sum(shared_unknown.values()),
+         "shared_unknown":shared_unknown,"absent_frames":absent,
+-        "complete_family_values":complete_families,"families":family_results,
+-        "composition_contract":"CounterDefenseGeneral.two_endpoint_nonloss_of_books",
+-        "ordinary_finite_book_materialized":False,"maximum_handoff_round_claimed":False,
++        "complete_book_ids":complete_books,"books":results,
++        "ordinary_finite_book_materialized":False,"ordinary_strategy_claimed":False,
++        "rank_semantics":"actual_free_cells","start_free_cells":113,
+         "inputs":meta(HERE/"pins.json"),"saved_selectors_used":False,
+         "current_seeds":meta(SEEDS),"current_targets":meta(TARGETS),
+         "current_schedule":meta(SCHEDULE),"ordinary_opening_complete":False,
++        "prior_forced_child_count":113,"prior_forced_children_separate":True,
++        "deeper6327_alternative_separate":True,
+         "complete_local_H6_controller":False,"concrete_Lean_instance":False}
+     emit(output/"route_candidates.json",result)
+-    print(json.dumps({"phase":"candidate_assembly","candidate_covered":family_covered,
+-        "unknown":family_unknown,"shared_unknown":sum(shared_unknown.values()),
+-        "complete_families":len(complete_families),"absent_frames":len(absent),
++    print(json.dumps({"phase":"candidate_assembly","candidate_covered":callback_covered,
++        "unknown":callback_unknown,"shared_unknown":sum(shared_unknown.values()),
++        "complete_books":len(complete_books),"absent_frames":len(absent),
+         "candidate_only":True,"complete_source":False}),flush=True)
+ 
+ def main(a):
+--- a/driver.py
++++ b/driver.py
+@@ -1,4 +1,4 @@
+-"""Serial shared-frame discovery and bounded candidate-only durable export."""
++"""Serial exceptional-frame discovery and bounded candidate-only durable export."""
+ if not __debug__:
+     raise RuntimeError("Assertions required")
+ 
+@@ -170,17 +170,17 @@
+     source = {"run_id": int(os.environ["GITHUB_RUN_ID"]),
+               "run_attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+               "head_sha": os.environ["GITHUB_SHA"],
+-              "workflow_path": ".github/workflows/early104_shared44_discovery001.yml",
++              "workflow_path": ".github/workflows/exceptional_h5_adaptive4_discovery001.yml",
+               "inputs": pin((HERE/"pins.json").read_bytes()),
+               "candidate_only": True, "complete_source": False}
+     report = {"format": "COMPANION-DISCOVERY-DRIVER-V1", "candidate_only": True,
+               "complete_source": False, "source": source, "processes": [],
+               "error": None, "plan": [["prepare", 1]]+[[name, p] for p in (1,2)
+-                              for name in ("h7", "virtual_x32", "virtual_x34")]+[["finalize", 1]]}
++                              for name in ("exceptional30", "exceptional91")]+[["finalize", 1]]}
+     atomic(output/"source.json", source)
+     try:
+         for task, number in report["plan"]:
+-            wall = {"prepare": 120, "finalize": 60, "h7": 210, "virtual_x32": 210, "virtual_x34": 210}[task]
++            wall = {"prepare": 120, "finalize": 60, "exceptional30": 210, "exceptional91": 210}[task]
+             row = managed(output, task, number, wall,
+                           393216 if task == "prepare" else 245760)
+             report["processes"].append(row)
+--- a/workflow.yml
++++ b/workflow.yml
+@@ -1,4 +1,4 @@
+-name: Shared early104 candidate search for 44 canonical families
++name: Four exceptional H5 adaptive candidate books
+ 
+ on:
+   workflow_dispatch:
+@@ -6,16 +6,16 @@
+     branches:
+       - research/five-cube-recovery-checkpoint
+     paths:
+-      - .github/workflows/early104_shared44_discovery001.yml
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/worker.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/driver.py
+-      - exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/pins.json
++      - .github/workflows/exceptional_h5_adaptive4_discovery001.yml
++      - exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/worker.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/driver.py
++      - exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/pins.json
+ 
+ permissions:
+   contents: read
+ 
+ concurrency:
+-  group: early104-shared44-discovery001-${{ github.ref }}
++  group: exceptional-h5-adaptive4-discovery001-${{ github.ref }}
+   cancel-in-progress: false
+ 
+ jobs:
+@@ -43,14 +43,14 @@
+       - name: Bounded candidate generation
+         timeout-minutes: 29
+         run: >-
+-          timeout --signal=TERM --kill-after=30s 1680s python -B exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/driver.py
+-          --output exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }} 2>&1
++          timeout --signal=TERM --kill-after=30s 1680s python -B exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/driver.py
++          --output exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }} 2>&1
+       - name: Retain diagnostics and candidate journals
+         if: always()
+         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         timeout-minutes: 2
+         with:
+-          name: early104-shared44-discovery001-${{ github.run_id }}-${{ github.run_attempt }}
+-          path: exploration/recovered_second_frontier001/root_shared_early0_001/early104_shared44_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
++          name: exceptional-h5-adaptive4-discovery001-${{ github.run_id }}-${{ github.run_attempt }}
++          path: exploration/recovered_second_frontier001/root_shared_early0_001/exceptional_h5_adaptive4_discovery001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+           if-no-files-found: error
+           retention-days: 30
