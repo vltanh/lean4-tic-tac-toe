@@ -1,0 +1,35 @@
+name: Diagnostic third163124 allocator threshold
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/third163124_memory_diagnostic001.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    name: Fresh third163124 gate - ${{ matrix.gate }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        gate: [third163124]
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONNOUSERSITE: '1'
+      PYTHONHASHSEED: '0'
+      PYTHONOPTIMIZE: ''
+      MALLOC_MMAP_THRESHOLD_: '131072'
+    steps:
+      - name: Checkout published proof inputs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: c25e1dc94b30fa4d6bcf3ee89fa85c52475c43e2
+      - name: Select Python3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Replay full gate and byte-compare its canonical receipt
+        run: python3 -B -u ordinary-5x5x5/recovered_third_1_63_124/ci.py "${{ matrix.gate }}"
