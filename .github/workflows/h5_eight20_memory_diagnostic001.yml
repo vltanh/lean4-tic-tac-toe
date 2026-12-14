@@ -1,0 +1,80 @@
+name: Diagnostic only - EightH5 aggregate peak RSS
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/h5_eight20_memory_diagnostic001.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_memory_diagnostic001/trace_aggregate.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_memory_diagnostic001/inputs.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: h5-eight20-memory-diagnostic001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_memory_diagnostic001
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Checkout exact diagnostic commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up unchanged Python minor version
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate and copy diagnostic observer outside repository import boundary
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,py_compile,subprocess
+          from pathlib import Path
+          root=Path.cwd().resolve();prefix=Path(os.environ['TASK_PREFIX'])
+          subprocess.run(['git','merge-base','--is-ancestor','3a22f03de65d48f0d085c2e3b97b51eaba2f268e',os.environ['GITHUB_SHA']],check=True)
+          pins={"script":{"path":"exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_memory_diagnostic001/trace_aggregate.py","bytes":8174,"sha256":"94c567b330f03daa05a9ab064e35430fd56a1fab4c0d634487dd604fbf9da72c"},"inputs":{"path":"exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_memory_diagnostic001/inputs.json","bytes":22037,"sha256":"c72f3f78aa4175319f521a243d7bf6dd34e766f0a6df2bccbb8f43cffd92c321"}}
+          for pin in pins.values():
+              path=root/pin['path'];assert path.is_file() and not path.is_symlink()
+              raw=path.read_bytes();assert len(raw)==pin['bytes'] and hashlib.sha256(raw).hexdigest()==pin['sha256']
+          manifest=json.loads((root/pins['inputs']['path']).read_bytes())
+          assert manifest['diagnostic_only'] is True and manifest['source_admission'] is False
+          temporary=Path(os.environ['RUNNER_TEMP'])/'h5-eight20-memory-diagnostic001'
+          temporary.mkdir(exist_ok=False)
+          script=temporary/'trace_aggregate.py';script.write_bytes((root/pins['script']['path']).read_bytes())
+          py_compile.compile(str(script),cfile=str(temporary/'syntax.pyc'),doraise=True)
+          print('H5_EIGHT20_MEMORY_DIAGNOSTIC_AUTHENTICATED '+json.dumps({'diagnostic_only':True,'source_admission':False,'script_sha256':pins['script']['sha256'],'manifest_sha256':pins['inputs']['sha256']},sort_keys=True),flush=True)
+          PY
+      - name: Replay only unchanged aggregate and real constructor sequence
+        timeout-minutes: 14
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 780s python3 -B -u "$RUNNER_TEMP/h5-eight20-memory-diagnostic001/trace_aggregate.py" \
+            --manifest "$TASK_PREFIX/inputs.json" \
+            --manifest-sha256 c72f3f78aa4175319f521a243d7bf6dd34e766f0a6df2bccbb8f43cffd92c321
+      - name: Confirm temporary completion artifacts are absent
+        if: always()
+        timeout-minutes: 1
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path.cwd().resolve()
+          source=root/'exploration/recovered_second_frontier001/root_shared_early0_001/h5_eight20_controller001'
+          output=source/'runs/actions-49296735246-1'
+          removed=[]
+          for path in (output/'verified.json',output/'performance.json',output/'default_contract.json',source/'complete.json'):
+              if path.exists():
+                  assert path.is_file() and not path.is_symlink()
+                  removed.append(str(path.relative_to(root)));path.unlink()
+          print('H5_EIGHT20_MEMORY_DIAGNOSTIC_FINAL_CLEANUP '+json.dumps({'diagnostic_only':True,'source_admission':False,'remaining_completion_files':0,'late_removed':removed},sort_keys=True),flush=True)
+          PY
