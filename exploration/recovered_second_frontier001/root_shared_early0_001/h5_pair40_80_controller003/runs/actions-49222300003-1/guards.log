@@ -1,0 +1,3 @@
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":290684,"stage":"guards/failed_constructor_probes_disposed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":296920,"stage":"guards/verifier_family_constructed"}
+{"complete_source":false,"format":"H5-PAIR40-80-GUARDS-V1","phase":"guards"}

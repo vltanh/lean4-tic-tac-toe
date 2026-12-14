@@ -1,0 +1,10 @@
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":290664,"stage":"aggregate/failed_constructor_probes_disposed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":295656,"stage":"aggregate/verifier_family_constructed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":295656,"stage":"aggregate/family_disposed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":295656,"stage":"aggregate/phase_receipts_reduced"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":298960,"stage":"aggregate/explicit_constructor"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":300240,"stage":"aggregate/explicit_disposed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":300240,"stage":"aggregate/default_constructor"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":300248,"stage":"aggregate/default_disposed"}
+{"admission_cap_kib":393216,"diagnostic_only":true,"format":"H5-PAIR40-80-RSS-OBSERVATION-V1","process_peak_rss_kib":300248,"stage":"aggregate/before_admission"}
+{"complete_source":true,"format":"H5-PAIR40-80-COMPLETE-V1","phase":"aggregate"}
