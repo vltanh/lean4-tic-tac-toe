@@ -1,0 +1,1 @@
+{"format":"PUBLIC-CI-DIAGNOSTIC-PREOUTPUT-V1","job_conclusion":"failure","original_outputs_read":false,"purpose":"Inspect CI failure only; no strategy or proof-source admission","source":{"head_sha":"fd47cbeec25f5da128af810bcade5753e4b17ed9","job_id":151633506535,"run_attempt":1,"run_id":49283919520,"workflow_path":".github/workflows/third163124_composition.yml"}}
