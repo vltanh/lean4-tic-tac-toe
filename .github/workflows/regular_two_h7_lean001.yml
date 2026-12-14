@@ -1,0 +1,157 @@
+# Candidate kernel proof for two regular H7 roots and all218 selected pure leaves.
+name: Regular two H7 kernel proof
+on:
+  push:
+    branches: [research/five-cube-recovery-checkpoint]
+    paths:
+      - '.github/workflows/regular_two_h7_lean001.yml'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/generate_certificate.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/runner.py'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/AuditRegularTwoH7.lean'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/authority.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/seeds/bindings.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/seeds/candidates.json'
+      - 'exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/seeds/domain.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: regular-two-h7-lean001-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TASK_PREFIX: exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001
+      AUTHORITY_SHA256: c9bf99333047cbb92777479d518aae3dff26ae2678affdfbd799acc64c046475
+      SOURCE_RELATIVE: exploration/recovered_second_frontier001/root_shared_early0_001/regular_two_h7_lean001/runs/actions-${{ github.run_id }}-${{ github.run_attempt }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      LEAN_NUM_THREADS: '1'
+      LEAN_STACK_SIZE_KB: '65536'
+      LEAN_MAIN_USE_THREAD: '1'
+    steps:
+      - name: Checkout exact research commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 3
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        timeout-minutes: 2
+        with:
+          python-version: '3.11'
+      - name: Authenticate and materialize exact public premises in an isolated workspace
+        id: inputs
+        env:
+          COMPILE_ROOT: ${{ runner.temp }}/regular-two-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        timeout-minutes: 7
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,json,os,py_compile,subprocess,tempfile
+          from pathlib import Path
+          research=Path.cwd().resolve();prefix=os.environ["TASK_PREFIX"]
+          authority=research/prefix/"authority.json"
+          assert authority.is_file() and not authority.is_symlink() and authority.stat().st_size<=1<<20
+          raw=authority.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()==os.environ["AUTHORITY_SHA256"]
+          def unique(items):
+              result=dict(items);assert len(result)==len(items);return result
+          spec=json.loads(raw,object_pairs_hook=unique)
+          assert spec["format"]=="REGULAR-TWO-H7-LEAN-AUTHORITY-V1" and spec["prefix"]==prefix
+          assert spec["basis"]=="c25e1dc94b30fa4d6bcf3ee89fa85c52475c43e2"
+          assert spec["launch_basis"]=="3781fcdd53eb8654cbde47d6ff0d6b63fa22600d"
+          assert spec["module"]=="FiveCube.RegularTwoH7"
+          assert spec["formal_entry_theorem"]=="FiveCube.RegularTwoH7.family_before_O7"
+          assert spec["concrete_Lean_instance"] is False and spec["ordinary_opening_complete"] is False
+          own={prefix+"/"+name for name in ("generate_certificate.py","runner.py","AuditRegularTwoH7.lean")}
+          own.add("ordinary-5x5x5/FiveCube/OneEndpointDefense.lean")
+          assert set(spec["code"])==own and len(spec["files"])==36
+          assert len(spec["existing_files"])==30 and len(spec["new_files"])==6
+          assert spec["modified_files"]=={} and len(spec["foundation_files"])==23
+          assert set(spec["existing_files"]).isdisjoint(spec["new_files"])
+          assert set(spec["existing_files"])|set(spec["new_files"])==set(spec["files"])
+          assert spec["workspace"]["isolated_minimal_public_basis"] is True
+          assert spec["workspace"]["research_foundations_modified"] is False
+          run=os.environ["GITHUB_RUN_ID"];attempt=os.environ["GITHUB_RUN_ATTEMPT"]
+          assert run.isdecimal() and attempt.isdecimal()
+          workspace=Path(os.environ["COMPILE_ROOT"])
+          assert workspace==Path(os.environ["RUNNER_TEMP"]).resolve()/("regular-two-lean-"+run+"-"+attempt)
+          assert workspace.resolve()==workspace and not workspace.exists()
+          workspace.mkdir()
+          def check(data,pin):
+              assert len(data)==pin["bytes"]<=8<<20 and hashlib.sha256(data).hexdigest()==pin["sha256"]
+              assert hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()==pin["git_blob"]
+          with tempfile.TemporaryDirectory(prefix="regular-two-python-syntax-") as temp:
+              for name,pin in spec["files"].items():
+                  relative=Path(name)
+                  assert name and not relative.is_absolute() and str(relative)==name and ".." not in relative.parts
+                  if name in spec["existing_files"]:
+                      data=subprocess.run(["git","show",spec["basis"]+":"+name],check=True,
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20,cwd=research).stdout
+                  else:
+                      source=research/name
+                      assert source.resolve()==source and source.is_file() and not source.is_symlink()
+                      assert source.stat().st_size<=8<<20
+                      data=source.read_bytes()
+                      absent=subprocess.run(["git","cat-file","-e",spec["basis"]+":"+name],
+                          stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20,cwd=research)
+                      assert absent.returncode!=0, "New public input already exists at basis"
+                  check(data,pin)
+                  target=workspace/name
+                  assert target.resolve()==target and not target.exists()
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  with target.open("xb") as stream:assert stream.write(data)==len(data)
+                  check(target.read_bytes(),pin)
+                  if name in own and name.endswith(".py"):
+                      compiled=Path(temp)/(hashlib.sha256(name.encode()).hexdigest()+".pyc")
+                      py_compile.compile(str(target),cfile=str(compiled),doraise=True)
+          target_authority=workspace/prefix/"authority.json"
+          with target_authority.open("xb") as stream:assert stream.write(raw)==len(raw)
+          assert (workspace/"lean-toolchain").read_text()==(workspace/"ordinary-5x5x5/lean-toolchain").read_text()=="leanprover/lean4:v4.36.0\n"
+          assert not any(workspace.rglob("*.olean"))
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True,cwd=research).strip()==os.environ["GITHUB_SHA"]
+          output=workspace/os.environ["SOURCE_RELATIVE"]
+          assert output==workspace/prefix/"runs"/("actions-"+run+"-"+attempt)
+          assert not output.exists()
+          with open(os.environ["GITHUB_ENV"],"a") as stream:stream.write("COMPILE_ROOT="+str(workspace)+"\nSOURCE_OUTPUT="+str(output)+"\n")
+          subprocess.run(["python3","-B",str(workspace/prefix/"runner.py"),"authenticate",
+              "--authority-sha256",os.environ["AUTHORITY_SHA256"],"--output",str(output)],check=True,timeout=120)
+          PY
+
+      - name: Install the pinned proof-search canonicalizer
+        timeout-minutes: 5
+        shell: bash
+        run: python3 -m pip install --disable-pip-version-check pynauty==2.8.8.1
+      - name: Install the exact repository Lean toolchain without cached project objects
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        timeout-minutes: 10
+        with:
+          lake-package-directory: ${{ env.COMPILE_ROOT }}/ordinary-5x5x5
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Generate explicit books, compile the concrete theorem and audit its axioms
+        id: proof
+        timeout-minutes: 93
+        shell: bash
+        run: |
+          timeout --signal=TERM --kill-after=30s 5460s python3 -B -u "$COMPILE_ROOT/$TASK_PREFIX/runner.py" run --authority-sha256 "$AUTHORITY_SHA256" --output "$SOURCE_OUTPUT" 2>&1
+      - name: Preserve every generated proof, compiler log and exact compressed evidence
+        if: ${{ always() }}
+        timeout-minutes: 3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: regular-two-h7-lean-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.SOURCE_OUTPUT }}
+            ${{ env.COMPILE_ROOT }}/ordinary-5x5x5/FiveCube/RegularTwoH7
+            ${{ env.COMPILE_ROOT }}/ordinary-5x5x5/FiveCube/OneEndpointDefense.lean
+            ${{ env.COMPILE_ROOT }}/ordinary-5x5x5/scripts/AuditRegularTwoH7.lean
+          if-no-files-found: warn
+          retention-days: 30
