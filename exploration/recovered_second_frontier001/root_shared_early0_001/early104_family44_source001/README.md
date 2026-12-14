@@ -1,0 +1,13 @@
+# Family44 ordinary cold source
+
+This separately scoped source proposes an ordinary defense for before-O6 roots 26993 and 132824. The canonical policy plays O6=104; its literal XY companion plays O6=24. It adds no fixed-O6=30 certificate and inherits no validity from Shared9 or the archived discovery.
+
+The unchanged 119 proposed rows (41/37/41) cover 330 selected shared boards. The independent candidate packet replays 339 distinct local games, 319,374 states and both orientations. The cold gate freshly checks all local rows, 13,094 native row/board combinations, 449 mirrored assignments/witnesses, 226 actual first interfaces, 222 initial counter interfaces, 7,630 pending callbacks and 7,560 immediate O wins across both orientations. Initial counter cases per orientation are 2 endpoint, 74 equal and 35 unequal.
+
+All 119 pure fixtures continue to virtual completion (6,508 steps); 111 ordinary counter fixtures run independently in each orientation under actual free-cell rank 113. Ordinary O wins stop actual play. The accepted general-counter transition, issued descendant seals and public signatures are unchanged apart from namespace. The 33 guards retain 15 pre-public mutations. Since only one family is supported, an independently issued same-family equal-board payload replaces the former cross-family substitution probe; unknown-family tag mutations remain.
+
+The source has six phases, one public batch, one runtime batch, 22 complete text outputs and exact 32/33/37/41/42/43 input closures. Complete export and restore both check the same 22-file roster. The existing RSS cap (245,760 KiB), managed-child cleanup and stream bounds are retained. Aggregation releases consumed phase documents and sequentially disposes completed families before either independent constructor.
+
+Candidate packet witnesses are valid first assigned targets. The inherited native selector instead chooses each row's first matching target; source normalization freshly exhausts all 13,094 pairs and changes 74 witness coordinates while preserving every first-fit binding, row, candidate origin and scope. review/native_selection.json supplies the matching native order; the candidate packet is unchanged.
+
+review/references.json resolves all exact audit inputs and APIs. The full audit reproduces the 129-group/217-replacement executable port, 18/33 workflow port, 63-group static/data port, fresh selection and all prepared data hashes. Twenty-one inherited paths were fetched and checked at immutable checkpoint178 6f5587e3258457ea1b713ae50fbbb7908cba6bdb. No Python, native source, public policy or Lean execution is claimed here. A blind receiver and successful fresh ordinary gate remain required before acceptance.
