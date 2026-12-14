@@ -1,0 +1,339 @@
+﻿2026-12-14T07:17:49.0060134Z Current runner version: '2.338.2'
+2026-12-14T07:17:49.0081009Z ##[group]Runner Image Provisioner
+2026-12-14T07:17:49.0081854Z Hosted Compute Agent
+2026-12-14T07:17:49.0082347Z Version: 20261111.635
+2026-12-14T07:17:49.0082854Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-14T07:17:49.0083491Z Build Date: 2026-11-11T01:49:01Z
+2026-12-14T07:17:49.0084122Z Worker ID: {292249d5-9b22-4837-af33-04ddb33ae054}
+2026-12-14T07:17:49.0084739Z Region: centralus
+2026-12-14T07:17:49.0085204Z Cloud: Azure
+2026-12-14T07:17:49.0085626Z ##[endgroup]
+2026-12-14T07:17:49.0086743Z ##[group]Operating System
+2026-12-14T07:17:49.0087231Z Ubuntu
+2026-12-14T07:17:49.0087654Z 26.04.1
+2026-12-14T07:17:49.0088077Z LTS
+2026-12-14T07:17:49.0088466Z ##[endgroup]
+2026-12-14T07:17:49.0088922Z ##[group]Runner Image
+2026-12-14T07:17:49.0089384Z Image: ubuntu-26.04
+2026-12-14T07:17:49.0089875Z Version: 20261129.15.1
+2026-12-14T07:17:49.0091059Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-14T07:17:49.0092377Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-14T07:17:49.0093126Z ##[endgroup]
+2026-12-14T07:17:49.0094099Z ##[group]GITHUB_TOKEN Permissions
+2026-12-14T07:17:49.0095915Z Contents: read
+2026-12-14T07:17:49.0096391Z Metadata: read
+2026-12-14T07:17:49.0096830Z ##[endgroup]
+2026-12-14T07:17:49.0098830Z Secret source: Actions
+2026-12-14T07:17:49.0099650Z Cache mode: write
+2026-12-14T07:17:49.0100193Z Prepare workflow directory
+2026-12-14T07:17:49.0428441Z Prepare all required actions
+2026-12-14T07:17:49.0498396Z Getting action download info
+2026-12-14T07:17:49.3943765Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-14T07:17:49.4762240Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-14T07:17:49.5485658Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-14T07:17:49.7736688Z Complete job name: discover
+2026-12-14T07:17:49.8442740Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-14T07:17:49.8443626Z with:
+2026-12-14T07:17:49.8444060Z   fetch-depth: 1
+2026-12-14T07:17:49.8444569Z   persist-credentials: false
+2026-12-14T07:17:49.8445061Z   repository: vltanh/lean4-tic-tac-toe
+2026-12-14T07:17:49.8448136Z   token: ***
+2026-12-14T07:17:49.8448584Z   ssh-strict: true
+2026-12-14T07:17:49.8449001Z   ssh-user: git
+2026-12-14T07:17:49.8449719Z   clean: true
+2026-12-14T07:17:49.8450245Z   sparse-checkout-cone-mode: true
+2026-12-14T07:17:49.8451024Z   fetch-tags: false
+2026-12-14T07:17:49.8451757Z   show-progress: true
+2026-12-14T07:17:49.8452313Z   lfs: false
+2026-12-14T07:17:49.8452786Z   submodules: false
+2026-12-14T07:17:49.8453334Z   set-safe-directory: true
+2026-12-14T07:17:49.8453870Z   allow-unsafe-pr-checkout: false
+2026-12-14T07:17:49.8454691Z env:
+2026-12-14T07:17:49.8455290Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-14T07:17:49.8455862Z   PYTHONUNBUFFERED: 1
+2026-12-14T07:17:49.8456463Z   OMP_NUM_THREADS: 1
+2026-12-14T07:17:49.8456972Z   OPENBLAS_NUM_THREADS: 1
+2026-12-14T07:17:49.8457580Z   MKL_NUM_THREADS: 1
+2026-12-14T07:17:49.8458078Z ##[endgroup]
+2026-12-14T07:17:50.1182484Z Syncing repository: vltanh/lean4-tic-tac-toe
+2026-12-14T07:17:50.1186053Z ##[group]Getting Git version info
+2026-12-14T07:17:50.1187346Z Working directory is '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-14T07:17:50.1189487Z [command]/usr/bin/git version
+2026-12-14T07:17:50.1190245Z git version 2.56.1
+2026-12-14T07:17:50.1192832Z ##[endgroup]
+2026-12-14T07:17:50.1201708Z Temporarily overriding HOME='/home/runner/work/_temp/ae03cea8-9f38-48a9-bc65-2cae2ee0de83' before making global git config changes
+2026-12-14T07:17:50.1203805Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-14T07:17:50.1205781Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-14T07:17:50.1236059Z Deleting the contents of '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe'
+2026-12-14T07:17:50.1238844Z ##[group]Determining repository object format
+2026-12-14T07:17:50.1241022Z ##[endgroup]
+2026-12-14T07:17:50.1242836Z ##[group]Initializing the repository
+2026-12-14T07:17:50.1244428Z [command]/usr/bin/git init /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-14T07:17:50.1321816Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-14T07:17:50.1323491Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-14T07:17:50.1324918Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-14T07:17:50.1326566Z hint: call:
+2026-12-14T07:17:50.1327227Z hint:
+2026-12-14T07:17:50.1327963Z hint: 	git config --global init.defaultBranch <name>
+2026-12-14T07:17:50.1328843Z hint:
+2026-12-14T07:17:50.1329612Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-14T07:17:50.1331184Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-14T07:17:50.1332160Z hint:
+2026-12-14T07:17:50.1332780Z hint: 	git branch -m <name>
+2026-12-14T07:17:50.1333466Z hint:
+2026-12-14T07:17:50.1334279Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-14T07:17:50.1335606Z Initialized empty Git repository in /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/
+2026-12-14T07:17:50.1338045Z [command]/usr/bin/git remote add origin https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-14T07:17:50.1381435Z ##[endgroup]
+2026-12-14T07:17:50.1382553Z ##[group]Disabling automatic garbage collection
+2026-12-14T07:17:50.1383755Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-14T07:17:50.1410103Z ##[endgroup]
+2026-12-14T07:17:50.1411817Z ##[group]Setting up auth
+2026-12-14T07:17:50.1412874Z Removing SSH command configuration
+2026-12-14T07:17:50.1414045Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-14T07:17:50.1443839Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-14T07:17:50.1834167Z Removing HTTP extra header
+2026-12-14T07:17:50.1839078Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-14T07:17:50.1868159Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-14T07:17:50.2044790Z Removing includeIf entries pointing to credentials config files
+2026-12-14T07:17:50.2048066Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-14T07:17:50.2070081Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-14T07:17:50.2239232Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-14T07:17:50.2264256Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path /home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:17:50.2287489Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:17:50.2316613Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:17:50.2343518Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:17:50.2366735Z ##[endgroup]
+2026-12-14T07:17:50.2367397Z ##[group]Fetching the repository
+2026-12-14T07:17:50.2372774Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b8b6acd12670249983e5dedbda0bb414456be6f1:refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:07.7679638Z From https://github.com/vltanh/lean4-tic-tac-toe
+2026-12-14T07:18:07.7680724Z  * [new ref]           b8b6acd12670249983e5dedbda0bb414456be6f1 -> origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:07.7688518Z [command]/usr/bin/git branch --list --remote origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:07.7709285Z   origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:07.7715866Z [command]/usr/bin/git rev-parse refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:07.7735949Z b8b6acd12670249983e5dedbda0bb414456be6f1
+2026-12-14T07:18:07.7737701Z ##[endgroup]
+2026-12-14T07:18:07.7738386Z ##[group]Determining the checkout info
+2026-12-14T07:18:07.7739096Z ##[endgroup]
+2026-12-14T07:18:07.7742668Z [command]/usr/bin/git sparse-checkout disable
+2026-12-14T07:18:07.7789182Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-14T07:18:07.7813530Z ##[group]Checking out the ref
+2026-12-14T07:18:07.7816521Z [command]/usr/bin/git checkout --progress --force -B research/five-cube-recovery-checkpoint refs/remotes/origin/research/five-cube-recovery-checkpoint
+2026-12-14T07:18:08.8282204Z Updating files:  22% (4793/21657)
+2026-12-14T07:18:08.8606766Z Updating files:  23% (4982/21657)
+2026-12-14T07:18:08.8879019Z Updating files:  24% (5198/21657)
+2026-12-14T07:18:08.9032993Z Updating files:  25% (5415/21657)
+2026-12-14T07:18:08.9153920Z Updating files:  26% (5631/21657)
+2026-12-14T07:18:08.9263864Z Updating files:  27% (5848/21657)
+2026-12-14T07:18:08.9487078Z Updating files:  28% (6064/21657)
+2026-12-14T07:18:08.9764552Z Updating files:  29% (6281/21657)
+2026-12-14T07:18:08.9864399Z Updating files:  30% (6498/21657)
+2026-12-14T07:18:09.0006024Z Updating files:  31% (6714/21657)
+2026-12-14T07:18:09.0333095Z Updating files:  32% (6931/21657)
+2026-12-14T07:18:09.0385486Z Updating files:  33% (7147/21657)
+2026-12-14T07:18:09.0572351Z Updating files:  34% (7364/21657)
+2026-12-14T07:18:09.0611185Z Updating files:  35% (7580/21657)
+2026-12-14T07:18:09.0812283Z Updating files:  36% (7797/21657)
+2026-12-14T07:18:09.0994634Z Updating files:  37% (8014/21657)
+2026-12-14T07:18:09.1207951Z Updating files:  38% (8230/21657)
+2026-12-14T07:18:09.1511731Z Updating files:  39% (8447/21657)
+2026-12-14T07:18:09.1668225Z Updating files:  40% (8663/21657)
+2026-12-14T07:18:09.1808463Z Updating files:  41% (8880/21657)
+2026-12-14T07:18:09.1945083Z Updating files:  42% (9096/21657)
+2026-12-14T07:18:09.2060683Z Updating files:  43% (9313/21657)
+2026-12-14T07:18:09.2124151Z Updating files:  44% (9530/21657)
+2026-12-14T07:18:09.2184003Z Updating files:  45% (9746/21657)
+2026-12-14T07:18:09.2324983Z Updating files:  46% (9963/21657)
+2026-12-14T07:18:09.2585772Z Updating files:  47% (10179/21657)
+2026-12-14T07:18:09.2887768Z Updating files:  48% (10396/21657)
+2026-12-14T07:18:09.3042456Z Updating files:  49% (10612/21657)
+2026-12-14T07:18:09.3200011Z Updating files:  50% (10829/21657)
+2026-12-14T07:18:09.3273294Z Updating files:  51% (11046/21657)
+2026-12-14T07:18:09.3367662Z Updating files:  52% (11262/21657)
+2026-12-14T07:18:09.3478021Z Updating files:  53% (11479/21657)
+2026-12-14T07:18:09.3588845Z Updating files:  54% (11695/21657)
+2026-12-14T07:18:09.3711116Z Updating files:  55% (11912/21657)
+2026-12-14T07:18:09.3800887Z Updating files:  56% (12128/21657)
+2026-12-14T07:18:09.3961547Z Updating files:  57% (12345/21657)
+2026-12-14T07:18:09.4064718Z Updating files:  58% (12562/21657)
+2026-12-14T07:18:09.4565660Z Updating files:  59% (12778/21657)
+2026-12-14T07:18:09.4697536Z Updating files:  60% (12995/21657)
+2026-12-14T07:18:09.4868135Z Updating files:  61% (13211/21657)
+2026-12-14T07:18:09.5159063Z Updating files:  62% (13428/21657)
+2026-12-14T07:18:09.5569708Z Updating files:  63% (13644/21657)
+2026-12-14T07:18:09.5874548Z Updating files:  64% (13861/21657)
+2026-12-14T07:18:09.6160099Z Updating files:  65% (14078/21657)
+2026-12-14T07:18:09.6292359Z Updating files:  66% (14294/21657)
+2026-12-14T07:18:09.6425283Z Updating files:  67% (14511/21657)
+2026-12-14T07:18:09.6483105Z Updating files:  68% (14727/21657)
+2026-12-14T07:18:09.6542030Z Updating files:  69% (14944/21657)
+2026-12-14T07:18:09.6643574Z Updating files:  70% (15160/21657)
+2026-12-14T07:18:09.6793322Z Updating files:  71% (15377/21657)
+2026-12-14T07:18:09.7718395Z Updating files:  72% (15594/21657)
+2026-12-14T07:18:09.8033543Z Updating files:  73% (15810/21657)
+2026-12-14T07:18:09.8532709Z Updating files:  73% (15873/21657)
+2026-12-14T07:18:09.9259496Z Updating files:  74% (16027/21657)
+2026-12-14T07:18:10.1528545Z Updating files:  75% (16243/21657)
+2026-12-14T07:18:10.5623103Z Updating files:  76% (16460/21657)
+2026-12-14T07:18:10.8026093Z Updating files:  77% (16676/21657)
+2026-12-14T07:18:10.8085564Z Updating files:  77% (16890/21657)
+2026-12-14T07:18:11.1205750Z Updating files:  78% (16893/21657)
+2026-12-14T07:18:11.3520376Z Updating files:  79% (17110/21657)
+2026-12-14T07:18:11.8141605Z Updating files:  80% (17326/21657)
+2026-12-14T07:18:11.9239794Z Updating files:  80% (17442/21657)
+2026-12-14T07:18:12.0992874Z Updating files:  81% (17543/21657)
+2026-12-14T07:18:12.1843308Z Updating files:  82% (17759/21657)
+2026-12-14T07:18:12.2308979Z Updating files:  83% (17976/21657)
+2026-12-14T07:18:12.2478688Z Updating files:  84% (18192/21657)
+2026-12-14T07:18:12.3778787Z Updating files:  85% (18409/21657)
+2026-12-14T07:18:12.6500264Z Updating files:  86% (18626/21657)
+2026-12-14T07:18:12.8037423Z Updating files:  87% (18842/21657)
+2026-12-14T07:18:12.8657346Z Updating files:  87% (18993/21657)
+2026-12-14T07:18:12.8755253Z Updating files:  88% (19059/21657)
+2026-12-14T07:18:12.8924607Z Updating files:  89% (19275/21657)
+2026-12-14T07:18:12.9059220Z Updating files:  90% (19492/21657)
+2026-12-14T07:18:12.9266104Z Updating files:  91% (19708/21657)
+2026-12-14T07:18:12.9706161Z Updating files:  92% (19925/21657)
+2026-12-14T07:18:13.1053841Z Updating files:  93% (20142/21657)
+2026-12-14T07:18:13.1361229Z Updating files:  94% (20358/21657)
+2026-12-14T07:18:13.4125255Z Updating files:  95% (20575/21657)
+2026-12-14T07:18:13.5810185Z Updating files:  96% (20791/21657)
+2026-12-14T07:18:13.6821208Z Updating files:  97% (21008/21657)
+2026-12-14T07:18:13.6981929Z Updating files:  98% (21224/21657)
+2026-12-14T07:18:13.7122337Z Updating files:  99% (21441/21657)
+2026-12-14T07:18:13.7123064Z Updating files: 100% (21657/21657)
+2026-12-14T07:18:13.7123755Z Updating files: 100% (21657/21657), done.
+2026-12-14T07:18:13.8161433Z Switched to a new branch 'research/five-cube-recovery-checkpoint'
+2026-12-14T07:18:13.8165104Z branch 'research/five-cube-recovery-checkpoint' set up to track 'origin/research/five-cube-recovery-checkpoint'.
+2026-12-14T07:18:13.8276883Z ##[endgroup]
+2026-12-14T07:18:13.8323556Z [command]/usr/bin/git log -1 --format=%H
+2026-12-14T07:18:13.8346944Z b8b6acd12670249983e5dedbda0bb414456be6f1
+2026-12-14T07:18:13.8355204Z ##[group]Removing auth
+2026-12-14T07:18:13.8355669Z Removing SSH command configuration
+2026-12-14T07:18:13.8381540Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-14T07:18:13.8386634Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-14T07:18:13.8620813Z Removing HTTP extra header
+2026-12-14T07:18:13.8623836Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-14T07:18:13.8646435Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-14T07:18:13.8871351Z Removing includeIf entries pointing to credentials config files
+2026-12-14T07:18:13.8873256Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-14T07:18:13.8899618Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-14T07:18:13.8900311Z includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-14T07:18:13.8902158Z includeif.gitdir:/github/workspace/.git.path
+2026-12-14T07:18:13.8902548Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-14T07:18:13.8907864Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path
+2026-12-14T07:18:13.8924642Z /home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:18:13.8937314Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-f687d7ef\-c0cb\-40f0\-b45a\-112c26da4174\.config
+2026-12-14T07:18:13.9223718Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path
+2026-12-14T07:18:13.9241202Z /home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:18:13.9251750Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-f687d7ef\-c0cb\-40f0\-b45a\-112c26da4174\.config
+2026-12-14T07:18:13.9574083Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-14T07:18:13.9592712Z /github/runner_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:18:13.9597799Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-f687d7ef\-c0cb\-40f0\-b45a\-112c26da4174\.config
+2026-12-14T07:18:13.9777900Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-14T07:18:13.9796430Z /github/runner_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config
+2026-12-14T07:18:13.9799772Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-f687d7ef\-c0cb\-40f0\-b45a\-112c26da4174\.config
+2026-12-14T07:18:13.9855780Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-14T07:18:14.0069213Z Removing credentials config '/home/runner/work/_temp/git-credentials-f687d7ef-c0cb-40f0-b45a-112c26da4174.config'
+2026-12-14T07:18:14.0079852Z ##[endgroup]
+2026-12-14T07:18:14.0327707Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+2026-12-14T07:18:14.0328101Z with:
+2026-12-14T07:18:14.0328333Z   python-version: 3.11
+2026-12-14T07:18:14.0328611Z   check-latest: false
+2026-12-14T07:18:14.0330303Z   token: ***
+2026-12-14T07:18:14.0330773Z   update-environment: true
+2026-12-14T07:18:14.0331069Z   allow-prereleases: false
+2026-12-14T07:18:14.0331310Z   freethreaded: false
+2026-12-14T07:18:14.0331540Z env:
+2026-12-14T07:18:14.0331757Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-14T07:18:14.0332037Z   PYTHONUNBUFFERED: 1
+2026-12-14T07:18:14.0332289Z   OMP_NUM_THREADS: 1
+2026-12-14T07:18:14.0332516Z   OPENBLAS_NUM_THREADS: 1
+2026-12-14T07:18:14.0332760Z   MKL_NUM_THREADS: 1
+2026-12-14T07:18:14.0333017Z ##[endgroup]
+2026-12-14T07:18:14.1301808Z ##[group]Installed versions
+2026-12-14T07:18:14.1407003Z (node:2289) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-14T07:18:14.1408125Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-14T07:18:14.1408704Z Successfully set up CPython (3.11.18)
+2026-12-14T07:18:14.1409176Z ##[endgroup]
+2026-12-14T07:18:14.1553267Z ##[group]Run python -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery026/driver.py --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery026/runs/actions-49233991914-1 2>&1
+2026-12-14T07:18:14.1555529Z [36;1mpython -B exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery026/driver.py --output exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery026/runs/actions-49233991914-1 2>&1[0m
+2026-12-14T07:18:14.1593846Z shell: /usr/bin/bash -e {0}
+2026-12-14T07:18:14.1594202Z env:
+2026-12-14T07:18:14.1594471Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-14T07:18:14.1594883Z   PYTHONUNBUFFERED: 1
+2026-12-14T07:18:14.1595233Z   OMP_NUM_THREADS: 1
+2026-12-14T07:18:14.1595592Z   OPENBLAS_NUM_THREADS: 1
+2026-12-14T07:18:14.1595897Z   MKL_NUM_THREADS: 1
+2026-12-14T07:18:14.1596238Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:18:14.1596879Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-14T07:18:14.1597384Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:18:14.1597899Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:18:14.1598348Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:18:14.1598827Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-14T07:18:14.1599241Z ##[endgroup]
+2026-12-14T07:18:23.3598273Z {"all_children_stopped": true, "pass": 1, "peak_process_group_rss_kib": 369656, "phase": "process", "returncode": 0, "rss_cap_kib": 393216, "seconds": 9.039485756000005, "stop_reason": null, "task": "prepare", "wall_cap_seconds": 120}
+2026-12-14T07:19:52.9161770Z {"all_children_stopped": true, "pass": 1, "peak_process_group_rss_kib": 53988, "phase": "process", "returncode": 0, "rss_cap_kib": 245760, "seconds": 89.34894206899999, "stop_reason": null, "task": "counter32", "wall_cap_seconds": 210}
+2026-12-14T07:21:20.0648873Z {"all_children_stopped": true, "pass": 2, "peak_process_group_rss_kib": 56284, "phase": "process", "returncode": 0, "rss_cap_kib": 245760, "seconds": 87.147135687, "stop_reason": null, "task": "counter32", "wall_cap_seconds": 210}
+2026-12-14T07:21:20.0706390Z COMPANION_DISCOVERY_BEGIN {"candidate_only":true,"chunk_characters":8192,"complete_source":false,"format":"COMPANION-DISCOVERY-LOG-V1","gzip":{"bytes":21264,"sha256":"7ae392015e73acecc57b5cd9c03955b2befe286c79029b607c794f5e1de2813a"},"member_bytes":153940,"members":11,"raw":{"bytes":207266,"sha256":"491b94667f3e84abfc170ada8b65cfc6d40e0564583200204eff17162bde7828"},"skipped_files":[]}
+2026-12-14T07:21:20.0748486Z COMPANION_DISCOVERY_CHUNK 0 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
+2026-12-14T07:21:20.0803398Z COMPANION_DISCOVERY_CHUNK 1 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
+2026-12-14T07:21:20.0852739Z COMPANION_DISCOVERY_CHUNK 2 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
+2026-12-14T07:21:20.0889894Z COMPANION_DISCOVERY_CHUNK 3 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
+2026-12-14T07:21:20.0901629Z COMPANION_DISCOVERY_END 7ae392015e73acecc57b5cd9c03955b2befe286c79029b607c794f5e1de2813a
+2026-12-14T07:21:20.0968091Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-14T07:21:20.0968462Z with:
+2026-12-14T07:21:20.0968714Z   name: companion-discovery026-49233991914-1
+2026-12-14T07:21:20.0969180Z   path: exploration/recovered_second_frontier001/root_shared_early0_001/companion_discovery026/runs/actions-49233991914-1
+2026-12-14T07:21:20.0969640Z   if-no-files-found: error
+2026-12-14T07:21:20.0969899Z   retention-days: 30
+2026-12-14T07:21:20.0970131Z   compression-level: 6
+2026-12-14T07:21:20.0970348Z   overwrite: false
+2026-12-14T07:21:20.0970851Z   include-hidden-files: false
+2026-12-14T07:21:20.0971145Z env:
+2026-12-14T07:21:20.0971389Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-14T07:21:20.0971692Z   PYTHONUNBUFFERED: 1
+2026-12-14T07:21:20.0971913Z   OMP_NUM_THREADS: 1
+2026-12-14T07:21:20.0972175Z   OPENBLAS_NUM_THREADS: 1
+2026-12-14T07:21:20.0972434Z   MKL_NUM_THREADS: 1
+2026-12-14T07:21:20.0972709Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:21:20.0973178Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-14T07:21:20.0974039Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:21:20.0974400Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:21:20.0974762Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-14T07:21:20.0975124Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-14T07:21:20.0975422Z ##[endgroup]
+2026-12-14T07:21:20.2243596Z (node:2366) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-14T07:21:20.2244328Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-14T07:21:20.2314862Z With the provided path, there will be 11 files uploaded
+2026-12-14T07:21:20.2319824Z Artifact name is valid!
+2026-12-14T07:21:20.2320335Z Root directory input is valid!
+2026-12-14T07:21:20.5378912Z Beginning upload of artifact content to blob storage
+2026-12-14T07:21:20.5675864Z (node:2366) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-14T07:21:20.7813173Z Uploaded bytes 15874
+2026-12-14T07:21:20.8238885Z Finished uploading artifact content to blob storage!
+2026-12-14T07:21:20.8239490Z SHA256 digest of uploaded artifact zip is 46bbb89f7782cf5c0112520340172aa6b8f3739d3222ca5eb0b32975eaba9dc9
+2026-12-14T07:21:20.8240604Z Finalizing artifact upload
+2026-12-14T07:21:21.1865790Z Artifact companion-discovery026-49233991914-1.zip successfully finalized. Artifact ID 16726184021
+2026-12-14T07:21:21.1866443Z Artifact companion-discovery026-49233991914-1 has been successfully uploaded! Final size is 15874 bytes. Artifact ID is 16726184021
+2026-12-14T07:21:21.1872225Z Artifact download URL: https://github.com/vltanh/lean4-tic-tac-toe/actions/runs/49233991914/artifacts/16726184021
+2026-12-14T07:21:21.2025703Z Post job cleanup.
+2026-12-14T07:21:21.2933483Z (node:2378) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-14T07:21:21.2934336Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-14T07:21:21.3121206Z Post job cleanup.
+2026-12-14T07:21:21.3816213Z [command]/usr/bin/git version
+2026-12-14T07:21:21.3850390Z git version 2.56.1
+2026-12-14T07:21:21.3876461Z Temporarily overriding HOME='/home/runner/work/_temp/1963657f-f345-4d3e-83c6-fdd9331b1d6e' before making global git config changes
+2026-12-14T07:21:21.3877617Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-14T07:21:21.3881372Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe
+2026-12-14T07:21:21.3907705Z Removing SSH command configuration
+2026-12-14T07:21:21.3912675Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-14T07:21:21.3937915Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-14T07:21:21.4238148Z Removing HTTP extra header
+2026-12-14T07:21:21.4242174Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-14T07:21:21.4281848Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-14T07:21:21.4602295Z Removing includeIf entries pointing to credentials config files
+2026-12-14T07:21:21.4603222Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-14T07:21:21.4633862Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-14T07:21:21.4982762Z Cleaning up orphan processes
+2026-12-14T07:21:21.5243914Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
