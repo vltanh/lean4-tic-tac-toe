@@ -1,0 +1,4 @@
+function replayDiscovery024Receiver(u,git,ledger,oldFiles,newFiles){
+"use strict";let groups=0,replacements=0;const rows=[];
+for(const f of ledger.files){let s=oldFiles[f.name];u.checked(u.bytes(s),f.baseline,1048576);u.ok(git.gitBlob(u.bytes(s))===f.baseline.git_blob,"Old Git");for(const e of f.edits){u.ok(s.split(e.before).length-1===e.count,"Exact replacement count");s=s.split(e.before).join(e.after);groups++;replacements+=e.count;}u.ok(s===newFiles[f.name],"Exact ported bytes");u.checked(u.bytes(s),f.final,1048576);u.ok(git.gitBlob(u.bytes(s))===f.final.git_blob,"New Git");rows.push({name:f.name,...f.final});}
+u.ok(groups===ledger.groups&&replacements===ledger.replacements,"Port totals");return{format:"DISCOVERY024-RECEIVER-EXACT-REPLAY-V1",groups,replacements,files:rows,source_outputs_read:false};}

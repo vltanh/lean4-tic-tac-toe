@@ -1,0 +1,6 @@
+function testPrimary005RetryBatchContract(u,check,refs){
+const positive=check(u,refs.files,refs.authority,refs.phase_plan),clause='assert receipt["public_batches"]==b.d.PUBLIC_BATCHES and receipt["runtime_batches"]==b.d.RUNTIME_BATCHES',stale='assert receipt["public_batches"]==4 and receipt["runtime_batches"]==1',cases=[{name:"identical_declared_batch_postconditions",pass:true}];
+for(const names of [["driver.py"],["delivery.py"],["driver.py","delivery.py"]]){const files={...refs.files};for(const n of names){u.ok(files[n].split(clause).length===2,"One current clause");files[n]=files[n].replace(clause,stale);}let rejected=false;try{check(u,files,refs.authority,refs.phase_plan);}catch(e){rejected=true;}u.ok(rejected,"Reject stale count");cases.push({name:"reject_stale_"+names.join("+"),pass:true});}
+const a=u.parse(refs.authority);a.resource_plan.public_batches=4;let rejected=false;try{check(u,refs.files,u.encoded(a),refs.phase_plan);}catch(e){rejected=true;}u.ok(rejected,"Reject stale authority");cases.push({name:"reject_stale_authority",pass:true});
+return{...positive,cases,all_five_passed:true};
+}
