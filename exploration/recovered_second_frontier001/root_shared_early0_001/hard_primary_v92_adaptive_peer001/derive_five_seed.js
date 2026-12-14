@@ -1,0 +1,21 @@
+function deriveFiveAdaptiveSeed(u,git,raws){
+"use strict";
+const ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m),P=u.parse;
+eq(git.gitBlob(u.bytes(raws.library)),"07983f3bb0e966e41ab4a22a85771074a5154d81","exact54 library");
+eq(git.gitBlob(u.bytes(raws.census)),"afd9a5039079eb0f484f4b4f2f4ddc1871d960f5","exact current158 census");
+const lib=P(raws.library),census=P(raws.census),rows=lib.rows,sort=a=>a.slice().sort((a,b)=>a-b);
+eq(rows.length,54,"library54");ok(census.status==="PASS_EXACT_CANDIDATE_CENSUS"&&census.distinct_complete_H7===5&&census.source_admission===false,"candidate census scope");
+const coords=p=>[p/25|0,(p/5|0)%5,p%5],xy=p=>{const c=coords(p);return 25*c[1]+5*c[0]+c[2];};
+function transform(row){const[o,axis,m]=row,a=axis===0?1:axis===1?0:2,ms=[0,0,0,0,0];for(let p=0;p<125;p++){const c=coords(p),ij=c.filter((_,k)=>k!==axis);if(m[c[axis]]&(1<<(5*ij[0]+ij[1]))){const q=coords(xy(p)),uv=q.filter((_,k)=>k!==a);ms[q[a]]|=1<<(5*uv[0]+uv[1]);}}return[sort(o.map(xy)),a,ms];}
+const xyRows=rows.map(transform);for(let i=0;i<rows.length;i++)eq(transform(xyRows[i]),rows[i],"XY involution");
+const scope=[[67,123213,115177,24,"canonical"],[87,124583,116507,104,"reflected"],[92,124905,116821,24,"canonical"],[99,125507,117409,104,"reflected"],[119,219932,208089,24,"canonical"]];
+const B=Array.from({length:125},(_,i)=>i),baseX=[0,1,20,34,60,100,120],beforeO7=[4,30,31,33,62,91],o7=sort([...beforeO7,32]),chosen=[],actualRows=new Map(),origins=new Map();
+for(const[v,H7,H8,O8,projection]of scope){const found=census.complete_fixed_O8_candidates.filter(x=>x.v===v&&x.H7===H7&&x.H8===H8&&x.O8===O8&&x.projection===projection);eq(found.length,1,"exact branch");
+const x8=sort([...baseX,v]),o8=sort([...o7,O8]),legal=B.filter(p=>!x8.includes(p)&&!o8.includes(p)),sels=found[0].selectors;eq(sels.map(x=>x[0]),legal,"109 exact ordered X9");eq(legal.length,109,"109 callbacks");
+for(const[x,t,q]of sels){ok(Number.isSafeInteger(t)&&t>=1&&t<=rows.length,"library token");const row=(projection==="canonical"?rows:xyRows)[t-1];eq(row[0],sort([...o8,q]),"actual selected O9 set");ok(!x8.includes(q)&&x!==q&&!o8.includes(q),"selected O9 legal");const key=JSON.stringify(row);actualRows.set(key,row);if(!origins.has(key))origins.set(key,new Set());origins.get(key).add(projection+":"+t);}
+chosen.push({v,H7,H8,O7:32,forced_X8:34,O8,projection,X7:x8.filter(p=>p!==34),before_O7:beforeO7,frame:{x:x8,o:o8},library_selectors:sels});}
+const cmp=(a,b)=>{for(let i=0;i<Math.min(a.length,b.length);i++){const n=Array.isArray(a[i])?cmp(a[i],b[i]):a[i]-b[i];if(n)return n;}return a.length-b.length;},support=[...actualRows.values()].sort(cmp),tokens=new Map(support.map((r,i)=>[JSON.stringify(r),i+1]));
+const roots=chosen.map((r,root)=>{const src=r.projection==="canonical"?rows:xyRows,selectors=r.library_selectors.map(([x,t,q])=>[x,tokens.get(JSON.stringify(src[t-1])),q]);return{root,...r,selectors,selected_support_tokens:sort([...new Set(selectors.map(x=>x[1]))])};});
+const selectedCount=new Set(roots.flatMap(r=>r.selected_support_tokens));eq(selectedCount.size,support.length,"every retained support is selected");
+return{format:"BOUNDED-FIVE-H7-ADAPTIVE-CANDIDATE-SEED-V1",candidate_only:true,scope_selection:"Ascending H7; canonical O8=24 for XY-fixed v92; no other root included.",library_git_blob:"07983f3bb0e966e41ab4a22a85771074a5154d81",census_git_blob:"afd9a5039079eb0f484f4b4f2f4ddc1871d960f5",historical_current_residual_git_blob:"91597dd559634e4889d34fa32d66731ce16b9f94",historical_current_residual_count:158,root_count:5,H7:scope.map(x=>x[1]),H8:scope.map(x=>x[2]),O8:scope.map(x=>x[3]),roots,support_row_count:support.length,support_rows:support,support_origins:support.map((r,i)=>({token:i+1,origins:[...origins.get(JSON.stringify(r))].sort().map(s=>{const[p,t]=s.split(":");return{projection:p,library_token:Number(t)};})})),selected_adaptive_X9_callbacks:545,first_counter_X8_callbacks:555,immediate_OWIN_X8_callbacks:550,forced_X8_branches:5,local_validity:"Frozen fresh literal candidate audits inherited through exact library provenance; source must independently validate its prepared inputs.",native_source_execution:false,source_admission:false,whole_primary_frame_complete:false,original_endpoints_read:0};
+}
