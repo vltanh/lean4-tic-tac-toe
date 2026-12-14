@@ -1,0 +1,19 @@
+async function checkAdaptiveTenBases(u,git,compileRaw,publicRaw,expected,preserved,cacheProof,fetchTree){
+"use strict";const ok=u.ok,C=u.parse(compileRaw),P=u.parse(publicRaw),compile="4f253c780fc5115ec57b3fabec84c098a8f9562f",pub="78e61077415feb6cdcbc80a04d3dcd526d3af6f6";
+ok(C.sha===compile&&C.tree.sha==="31e5947938e9c3a6b9c9677249ddf099455432db","Exact recovery198 basis");ok(P.sha===pub&&P.tree.sha==="ec4cdb9ab3f96f9c21ab421500912e6be71511ec","Exact preserved public basis");
+const cached=new Map(Object.values(cacheProof.trees||{}).map(t=>[t.sha,t])),allTrees={},rawTrees={};
+function hash(entries){const body=[],sorted=[...entries].sort((a,b)=>{const x=a.path+(a.type==="tree"?"/":"\0"),y=b.path+(b.type==="tree"?"/":"\0");return x<y?-1:x>y?1:0;});ok(new Set(sorted.map(x=>x.path)).size===sorted.length,"Unique tree names");for(const e of sorted){ok(e.path&&!e.path.includes("/")&&/^[0-9a-f]{40}$/.test(e.sha),"Tree entry");body.push(...git.utf8Bytes(e.mode.replace(/^0+/,"")+" "+e.path+"\0"));for(let i=0;i<40;i+=2)body.push(parseInt(e.sha.slice(i,i+2),16));}return git.sha1Bytes([...git.utf8Bytes("tree "+body.length+"\0"),...body]);}
+async function one(commit,wanted,absent){
+ const trees={};async function get(path,sha){if(trees[path]){ok(trees[path].sha===sha,"Tree consistency");return;}let t=cached.get(sha);if(!t){const raw=await fetchTree(sha);rawTrees[sha]=raw;t=u.parse(raw);}ok(t.sha===sha&&t.truncated!==true&&Array.isArray(t.tree)&&hash(t.tree)===sha,"Recomputed tree "+path);cached.set(sha,t);allTrees[sha]={sha,tree:t.tree};trees[path]={sha,tree:t.tree};}
+ const dirs=new Set([""]);for(const path of [...Object.keys(wanted),...absent]){const a=path.split("/");for(let i=1;i<a.length;i++)dirs.add(a.slice(0,i).join("/"));}
+ await get("",commit.tree.sha);const depth=p=>p?p.split("/").length:0;
+ for(let d=1;d<=Math.max(...[...dirs].map(depth));d++){const jobs=[...dirs].filter(p=>depth(p)===d).map(async p=>{const i=p.lastIndexOf("/"),par=i<0?"":p.slice(0,i),n=p.slice(i+1),e=trees[par]?.tree.find(x=>x.path===n);ok(e&&e.type==="tree"&&e.mode==="040000","Existing parent "+p);await get(p,e.sha);});const got=await Promise.allSettled(jobs);for(const r of got)ok(r.status==="fulfilled",String(r.reason||"Tree read"));}
+ function leaf(path){const i=path.lastIndexOf("/"),par=i<0?"":path.slice(0,i);return trees[par]?.tree.find(x=>x.path===path.slice(i+1));}
+ const checked=[];for(const[path,pin]of Object.entries(wanted)){const e=leaf(path);ok(e&&e.type==="blob"&&e.mode==="100644"&&e.sha===pin.git_blob&&e.size===pin.bytes,"Exact unchanged file "+path);checked.push({path,git_blob:e.sha,bytes:e.size,mode:e.mode,sha256:pin.sha256});}for(const p of absent)ok(!leaf(p),"New path absent "+p);
+ return{commit:commit.sha,tree:commit.tree.sha,checked:checked.sort((a,b)=>a.path<b.path?-1:1),absent,trees};
+}
+ok(Object.keys(expected).length===30&&Object.keys(preserved).length===33,"Exact dependency and preservation domains");
+const absent=["exploration/recovered_second_frontier001/root_shared_early0_001/adaptive_ten_h7_lean001",".github/workflows/adaptive_ten_h7_lean001.yml","ordinary-5x5x5/FiveCube/AdaptiveTenH7","ordinary-5x5x5/scripts/AuditAdaptiveTenH7.lean"];
+const launch_result=await one(C,{},absent),public_result=await one(P,{...expected,...preserved},["ordinary-5x5x5/FiveCube/AdaptiveTenH7","ordinary-5x5x5/scripts/AuditAdaptiveTenH7.lean"]);
+return{format:"ADAPTIVE-TEN-LEAN-TWO-BASES-AUDIT-V1",status:"PASS",launch_basis:compile,proof_premise_basis:pub,preserved_public_basis:pub,existing_dependency_count:30,preserved_accepted_Lean5_files:33,unchanged_foundations:23,recomputed_unique_trees:Object.keys(allTrees).length,new_tree_API_reads:Object.keys(rawTrees).length,launch:launch_result,public:public_result,trees:allTrees,rawTrees,source_execution:false,Lean_kernel_compilation:false,source_admission:false};
+}

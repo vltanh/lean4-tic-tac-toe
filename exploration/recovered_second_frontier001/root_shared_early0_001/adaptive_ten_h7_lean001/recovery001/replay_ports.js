@@ -1,0 +1,6 @@
+function replayAdaptiveTenLeanReceiverPorts(u,git,r){
+"use strict";const ok=u.ok;function exact(raw,p,label){ok(typeof raw==="string"&&git.gitBlob(raw)===p.git_blob&&u.same(u.rawMeta(u.bytes(raw)),{bytes:p.bytes,sha256:p.sha256}),label);}
+function replay(base,target,port,basePins,targetPins){for(const[n,p]of Object.entries(basePins))exact(base[n],p,"Exact baseline "+n);const out={...base};let n=0;for(const e of port.edits){const k=out[e.file].split(e.before).length-1;ok(k===e.count&&k>0,"Exact replacement group");out[e.file]=out[e.file].split(e.before).join(e.after);n+=k;}for(const[file,p]of Object.entries(targetPins)){exact(target[file],p,"Exact target "+file);ok(target[file]===out[file],"Exact replay bytes");}ok(port.groups===port.edits.length&&port.replacements===n,"Recorded totals");return{groups:port.edits.length,replacements:n,files:Object.keys(targetPins).length};}
+const p=u.parse(r.production_port),h=u.parse(r.helper_port);const production=replay(r.baseline_production,r.production,p,p.baseline_files,p.target),helpers=replay(r.baseline_helpers,r.helpers,h,h.baseline,h.target);
+return{format:"ADAPTIVE-TEN-LEAN-INDEPENDENT-RECEIVER-PORT-REPLAY-V1",status:"PASS",production,helpers,matched_production_edits:0,synthetic_helpers_only:true,source_outputs_read:false,Lean_executed:false};
+}
