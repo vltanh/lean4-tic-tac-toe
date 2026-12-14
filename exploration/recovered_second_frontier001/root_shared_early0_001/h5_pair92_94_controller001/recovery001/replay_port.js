@@ -1,4 +1,0 @@
-function replayH5Pair9294Receiver(u,git,ledger,oldFiles,newFiles){
-"use strict";let groups=0,replacements=0;const results=[];
-for(const [name,p]of Object.entries(ledger.files)){let raw=oldFiles[name];u.checked(u.bytes(raw),p.old,1048576);u.ok(git.gitBlob(u.bytes(raw))===p.old.git_blob,"Old Git "+name);for(const e of p.edits){u.ok(raw.split(e.before).length-1===e.count,"Exact replacement count "+name);raw=raw.split(e.before).join(e.after);groups++;replacements+=e.count;}u.ok(raw===newFiles[name],"Exact new bytes "+name);u.checked(u.bytes(raw),p.new,1048576);u.ok(git.gitBlob(u.bytes(raw))===p.new.git_blob,"New Git "+name);results.push({name,...p.new});}
-u.ok(groups===ledger.groups&&replacements===ledger.replacements,"Total exact port");return{format:"H5-PAIR92-94-RECEIVER-PORT-REPLAY-V1",groups,replacements,files:results,source_outputs_read:false,production_scope_unbroadened:true};}

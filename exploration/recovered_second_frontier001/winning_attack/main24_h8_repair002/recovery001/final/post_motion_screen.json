@@ -1,8 +1,0 @@
-{
-  "format": "MAIN24-RESIDUAL-POST-MOTION-SCREEN-V1",
-  "motions": 192,
-  "poststates": 15,
-  "cross_state_matches": [],
-  "only_colored_board_geometry": true,
-  "new_source_claim": false
-}

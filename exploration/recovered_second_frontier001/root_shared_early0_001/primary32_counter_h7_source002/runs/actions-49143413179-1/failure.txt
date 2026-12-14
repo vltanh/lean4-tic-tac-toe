@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source002/driver.py", line 180, in run
-    phase(name,argv,seconds,out,deadline,observation)
-  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source002/driver.py", line 143, in phase
-    if code:raise subprocess.CalledProcessError(code,argv)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3', '-B', '-u', '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source002/verify.py', '--authority-sha256', '931943ab8d388ffa41d082b667bb4624da7e6ef45252415cec09ec0a77e3a35c', '--output', '/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/primary32_counter_h7_source002/runs/actions-49143413179-1', '--phase', 'aggregate']' returned non-zero exit status 1.

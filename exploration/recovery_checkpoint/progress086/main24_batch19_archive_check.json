@@ -1,9 +1,0 @@
-{
-  "format": "MAIN24-BATCH19-H8-ROOT-ARCHIVE-CHECK-V1",
-  "all20_member_hashes_and_git_ids": true,
-  "all17_export_files_equal_root_decoding": true,
-  "gzip_exact": true,
-  "delivery": "cd2418ebcc123280f6f8201fb5879b35f8bc6135",
-  "root_replayed_reviewed_structural_checker": true,
-  "root_certificate_replay": false
-}

@@ -1,8 +1,0 @@
-function derivePrimaryH6Priorities(u,mappingRaw){
-"use strict";u.checked(u.bytes(mappingRaw),{bytes:484327,sha256:"841947e0f1559821f151d4bb6c6e4705a863d45c9e11339980d3d6e0b7b52481"},1<<20);const m=u.parse(mappingRaw),by=new Map(m.H6_rows.map(r=>[r[0],r])),priorities=[],hist={};u.ok(by.size===6555&&m.residual_rows.length===7133,"Exact incidence");
-for(const r of m.residual_rows){if(!r[8])continue;const hs=r.slice(5,8),closing=hs.filter(i=>by.get(i)[5]===1),counts=hs.map(i=>by.get(i)[5]);priorities.push([r[0],r[1],...r.slice(2,5),closing,counts]);hist[closing.length]=(hist[closing.length]||0)+1;}
-u.ok(priorities.length===7023&&hist[0]===5971&&hist[1]===1008&&hist[2]===44&&!hist[3],"Exact closing weights");
-priorities.sort((a,b)=>b[5].length-a[5].length||a[6].reduce((x,y)=>x+y,0)-b[6].reduce((x,y)=>x+y,0)||a[0]-b[0]);const selected=priorities.filter(r=>r[5].length);
-u.ok(selected.length===1052&&new Set(selected.flatMap(r=>r[5])).size===1096,"Every single-gap H6 exactly once");
-return{format:"PRIMARY7023-H6-CLOSURE-PRIORITIES-V1",candidate_only:true,complete_source:false,mapping:{bytes:484327,sha256:"841947e0f1559821f151d4bb6c6e4705a863d45c9e11339980d3d6e0b7b52481"},current_unknown_H8:7023,selected_H8:1052,single_gap_H6:1096,closing_weight_histogram:hist,columns:["H8_index","H7_index","variable0","variable1","variable2","H6_closed_if_this_board_admitted","current_H6_primary_gap_counts"],order:"Descending closed-H6 count, then ascending sum of predecessor gaps, then H8 colex index.",rows:selected,proof_scope:"Priorities follow exact candidate residual incidence. They do not adopt candidate validity or constitute completed H6 controllers.",ordinary_opening_complete:false,concrete_Lean_instance:false};
-}

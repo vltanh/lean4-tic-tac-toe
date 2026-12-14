@@ -1,9 +1,0 @@
-# Blind Parent116 discovery recovery
-
-Frozen before any Parent116 discovery output exists. This is the Parent106 discovery receiver with30 exact edit groups/46 substitutions across six changed modules; geometry and synthetic compression remain byte-identical. It binds the exact77-row seed corpus,1030 masks and all330 selected interfaces. The original run/job/head/attempt/workflow/output are supplied by a separately frozen numeric binding.
-
-All36 full decode-to-consumer synthetic cases passed before a reporting-only correction from79 to77 input proposal rows. The affected seeded294 case and all3 binding-helper cases were then rerun successfully with exact77 assertions; summary_correction_evidence.json distinguishes these executions. Seeded metadata independently reconstructs294 candidate bindings and36 unknowns; empty and complete metadata stay candidate-only. The suite rejects wrong bindings, shifted boards, pure-book OWIN shortcuts, false ordinary promotion, wrong query/import limits, stale masks, torn journals and abnormal process completion. Three additional binding-helper cases construct one synthetic complete packet and reject two wrong identities before inflation. These fixtures are metadata tests, not local-game or ordinary-controller proofs.
-
-The consumer preserves each original member and replays current journal/selector relations. Every normal complete candidate result still sets complete_source, ordinary_opening_complete and concrete_Lean_instance false. A budget-stopped clean process may preserve partial rows; missing or abnormal phases remain diagnostic. No prior selector is accepted as source validity.
-
-Use references.json for exact source bytes and APIs. The actual-binding helper must be rerun with the externally frozen original IDs before root reads the original log. No endpoint access or ref mutation is performed by this package.

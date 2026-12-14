@@ -1,5 +1,0 @@
-function replayPrimary005RepairFixturePort(u,git,refs){
-"use strict";const ok=u.ok,p=u.parse(refs.port),pin=s=>({git_blob:git.gitBlob(u.bytes(s)),...u.rawMeta(u.bytes(s))});let groups=0,replacements=0;
-for(const[n,e]of Object.entries(p.files)){ok(u.same(pin(refs.old_files[n]),e.baseline),"Baseline "+n);let raw=refs.old_files[n];for(const edit of e.edits){ok(raw.split(edit.old).length-1===edit.count,"Exact helper occurrence");raw=raw.split(edit.old).join(edit.new);groups++;replacements+=edit.count;}ok(raw===refs.files[n]&&u.same(pin(raw),e.target),"Entire helper "+n);}
-ok(groups===p.total_groups&&replacements===p.total_replacements&&groups===4&&replacements===5,"Exact helper4/5");const b=u.parse(refs.binding);ok(b.format==="PRIMARY32-COUNTER-SOURCE-BINDING-V1"&&b.source_outputs_read===false&&b.output.includes("/primary32_counter_h7_source005_repair001/runs/actions-"),"Separate synthetic binding");return{format:"PRIMARY32-SOURCE005-REPAIR001-HELPER-PORT-RESULT-V1",synthetic_only:true,groups,replacements,files:Object.keys(p.files).length,passed:true};
-}

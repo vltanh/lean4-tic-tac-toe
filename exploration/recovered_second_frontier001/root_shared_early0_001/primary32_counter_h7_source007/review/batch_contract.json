@@ -1,1 +1,0 @@
-{"Python_execution":false,"complete_exports":22,"driver_and_exporter_same_declared_counts":true,"format":"PRIMARY32-DECLARED-BATCH-POSTCONDITION-AUDIT-V1","phase_names":["assemble","native","public-000","runtime-000","guards","aggregate"],"public_batches":1,"retained_supports":28,"runtime_batches":1,"selected_positions":36,"wrong_receipt_batch_counts_rejected":true}

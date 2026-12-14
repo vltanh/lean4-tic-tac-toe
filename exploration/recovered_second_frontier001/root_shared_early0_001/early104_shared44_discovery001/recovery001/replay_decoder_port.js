@@ -1,3 +1,0 @@
-function replaySharedEarly104DecoderPort(u,git,ledgerRaw,baselineRaw,finalRaw){
-"use strict";const e=u.parse(ledgerRaw);u.checked(u.bytes(baselineRaw),e.baseline);u.checked(u.bytes(finalRaw),e.target);u.ok(git.gitBlob(u.bytes(baselineRaw))===e.baseline.git_blob&&git.gitBlob(u.bytes(finalRaw))===e.target.git_blob,"Decoder Git identities");let raw=baselineRaw,total=0;for(const x of e.edits){u.ok(raw.split(x.old).length-1===x.count,"Exact decoder hunk multiplicity");raw=raw.split(x.old).join(x.new);total+=x.count;}u.ok(raw===finalRaw,"Exact decoder reconstruction");return{format:"EARLY104-SHARED44-DECODER-PORT-REPLAY-V1",groups:e.edits.length,replacements:total,exact:true,consumer_is_new_independent_schema_checker:true,original_outputs_read:false};
-}

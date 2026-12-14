@@ -1,1 +1,0 @@
-function XYFlatRow(row){const [o,a,m]=row,b=a===0?1:a===1?0:2,n=Array(5).fill(0),xy=c=>25*((c/5|0)%5)+5*(c/25|0)+c%5;for(let p=0;p<125;p++){const c=[p/25|0,(p/5|0)%5,p%5],ij=c.filter((_,k)=>k!==a);if(m[c[a]]&(1<<(5*ij[0]+ij[1]))){const q=xy(p),d=[q/25|0,(q/5|0)%5,q%5],uv=d.filter((_,k)=>k!==b);n[d[b]]|=1<<(5*uv[0]+uv[1]);}}return[o.map(xy).sort((a,b)=>a-b),b,n];}

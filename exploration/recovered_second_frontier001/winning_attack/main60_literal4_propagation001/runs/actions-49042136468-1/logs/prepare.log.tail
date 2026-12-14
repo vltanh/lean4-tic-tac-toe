@@ -1,3 +1,0 @@
-{"bootstrap_complete":true,"candidate_only":true,"complete_source":false,"new_positive_records":8689,"original_prepared_inputs":105,"source_records":18}
-{"native_queries":0,"original_records":45685,"phase":"prepare","positive_seed":{"bytes":18242818,"sha256":"83dd9d388e726f4d3c4696f6551f70bb54f56db0e261d08dd327bf6c5ad4144d"}}
-{"bytes":18245859,"inputs":258,"native_game_queries":0,"original_records":45689,"phase":"prepare"}

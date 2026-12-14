@@ -1,9 +1,0 @@
-# Literal checks for pilot projections
-
-This bounded experiment proposes 169 flat allocations for 65 currently uncovered quiet H7 boards, with 193 exact row/board bindings. The generator enumerates all 26,304 terminal occurrences in the accepted 128-root forcing pilot and projects later boards to H7. Erasing O marks can invalidate a certificate, so source validity is never transferred.
-
-`screen.js` reproduces `screen.json` from the immutable candidate and quiet-index screen named in `inputs.json`. It uses locale-independent lexical ordering. The output retains one illustrative source per allocation; `targets` can collect bindings from several distinct source leaves. The generator and complete inputs reproduce all bindings.
-
-`check.py scan` calls the unchanged public `three_round.verify.check_cert` on each actual X7/O7 board. It validates the exact colex rank, legal reply and nonterminal position. Assertion failures are INVALID for this allocation; time, memory and recursion limits are UNKNOWN. Neither outcome proves the board lost. The separate `cold` process replays every positive binding from a fresh public-checker import and writes an exact receipt. There is no Finder, native program, coverage-array propagation, or complete-source claim.
-
-The workflow authenticates all ten inputs before importing any project code and compares the four preexisting files with checkpoint109. Each process has a 240 MiB address-space ceiling. Scan and cold each permit 300 seconds of checks and at most 10 seconds per binding; the shell also bounds wall time. Every successful or stopped scan and available cold receipt is exported losslessly, with an unconditional artifact upload. Only a complete cold receipt can support the listed literal subset. The public PR and protected proof files are unchanged.

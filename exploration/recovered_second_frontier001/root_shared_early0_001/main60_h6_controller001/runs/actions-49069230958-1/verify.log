@@ -1,6 +1,0 @@
-{"checked":50000,"phase":"H6 starts","rss_kib":144560}
-{"checked":100000,"phase":"H6 starts","rss_kib":144560}
-{"checked":150000,"phase":"H6 starts","rss_kib":144560}
-{"checked":200000,"phase":"H6 starts","rss_kib":144560}
-{"checked":250000,"phase":"H6 starts","rss_kib":144560}
-{"interfaces":28636008,"ordinary_terminal_kinds":["OWIN"],"phase":"complete H6 adapter","roots":253416,"runtime_handoffs":52553,"whole_H6_router_complete":false}

@@ -1,8 +1,0 @@
-function testEarlierParent94ActualBinding(u,g,make,pack,gzip,decode,consume,refs,bindingRaw,expectedBindingPin){
-"use strict";u.checked(u.bytes(bindingRaw),expectedBindingPin,4096);const b=u.parse(bindingRaw),f=make(u,g,refs,"complete",bindingRaw),packet=pack(f,u,gzip),decoded=decode(packet.log,u,f.observed,bindingRaw),result=consume(decoded,f.observed,refs,u);
-u.ok(result.status==="RECOVERED_CANDIDATES_ONLY"&&result.complete_candidate_route===true&&result.candidate_covered===330&&result.unknown===0&&result.input_proposal_rows===48&&result.complete_source===false&&result.ordinary_opening_complete===false&&result.concrete_Lean_instance===false,"Actual-bound synthetic complete metadata");
-u.ok(u.same(result.source_binding,u.rawMeta(u.bytes(bindingRaw)))&&["run_id","job_id","head_sha","run_attempt","workflow_path"].every(k=>result.observed_source[k]===b[k]),"Actual binding retained");
-const cases=[{name:"actual_bound_synthetic_complete330",pass:true}];
-for(const name of["wrong_observed_job","wrong_binding_output"]){let calls=0,rejected=false;const observed={...f.observed},binding={...b},bounded={...u,gunzip64(...a){calls++;return u.gunzip64(...a);}};if(name==="wrong_observed_job")observed.job_id++;else binding.output+="-wrong";try{decode(packet.log,bounded,observed,u.encoded(binding));}catch{rejected=true;}u.ok(rejected&&calls===0,"Early identity rejection "+name);cases.push({name,pass:true,inflate_calls:calls});}
-return u.encoded({format:"EARLIER-PARENT94-ACTUAL-BINDING-SYNTHETIC-TESTS-V1",synthetic_only:true,passed:3,total:3,cases,source_binding:u.rawMeta(u.bytes(bindingRaw)),source:b,synthetic_packet_constructed_once:true,original_outputs_read:false,native_or_public_execution:false,source_completion_accepted:false});
-}

@@ -1,7 +1,0 @@
-{"calls": 119, "reply_counts": {"0": 1, "4": 118}, "rss_kib": 110828, "stage": "all_actual_X4_bindings"}
-{"fixture": "minimum", "plies": 4, "rss_kib": 261948, "stage": "full_ordinary_play", "terminal": "OWIN"}
-{"fixture": "maximum", "plies": 4, "rss_kib": 259572, "stage": "full_ordinary_play", "terminal": "OWIN"}
-{"fixture": "legacy_fourth", "plies": 5, "rss_kib": 289576, "stage": "full_ordinary_play", "terminal": "OWIN"}
-{"fixture": "owned124_child", "plies": 8, "rss_kib": 239388, "stage": "full_ordinary_play", "terminal": "OWIN"}
-{"rss_kib": 238300, "stage": "all_checks_finished"}
-{"missing_default_checked": true, "peak_rss_kib": 391128, "report": "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/components/third_1_63_124_001/runs/actions-49008571497-1/case/ordinary-5x5x5/recovered_third_1_63_124/verified.json", "seconds": 99.42643468300002, "sha256": "0a6d28910aa62e9c0b12cc7530d3bd443452ed2b0d35e4df0f3698e0aa0f21d9"}
