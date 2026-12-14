@@ -1,0 +1,11 @@
+async function searchRegular242827DirectCompletion(move,reply,options){
+const{u,fn,save}=eval("("+load("r172:UtilCode")+")")(),state=load("m242827:State"),g=fn(load("m242827:GeometryRaw"))(),settings={axis:1,flex:1,count:200000,maxExactProfiles:150000,...options},num=state.attempts.length;
+u.ok(state.missing.includes(move),"Search an uncovered direct branch");const synthesis=fn(load("m242827:SynthesisRaw")),search=fn(load("m242827:SearchRaw")),audit=fn(load("m242827:NewAuditRaw")),literal=fn(load("m242827:LiteralRaw"));
+const result=synthesis(u,g,fn(load("m242827:PoolBuilderRaw")),fn(load("m242827:LocalRaw")),audit,literal,search,u.parse(load("m242827:HintsRaw")),u.parse(load("m242827:PriorRaw")).state,state.frame,move,reply,u.parse(load("m242827:ExpandedRaw")).layers[0].wins,settings);
+let leaf=result.leaf,fallback=null;
+if(!leaf&&!result.pool.budget_stopped&&result.pool.pools[settings.flex].length){fallback=search(u,g,result.pool,result.pool.pools[settings.flex],{start:0,count:settings.count,maxMillis:20000,maxExactProfiles:settings.maxExactProfiles,flex:settings.flex,seed:17});if(fallback.found)leaf=audit(u,g,literal,state.frame,move,fallback.found.row);}
+const base="exploration/recovered_second_frontier001/root_shared_early0_001/regular_primary242827_direct_completion001/attempts/",stem="attempt_"+String(num).padStart(3,"0")+"_x"+move+"_o"+reply+"_a"+settings.axis,key="m242827:Attempt"+num,record={format:"REGULAR242827-DIRECT-COMPLETION-SEARCH-V1",number:num,move,reply,options:settings,expanded_result:result,fresh_128_pool_fallback:fallback,selected_leaf:leaf,source_admission:false};
+const rp=await save(base+stem+".json",u.encoded(record),key);let pp=null;if(leaf){pp=await save(base+stem+"_positive.json",u.encoded(leaf),key+"Positive");state.direct_leaves.push(leaf);}
+state.covered=[...new Set(state.direct_leaves.flatMap(x=>x.covered_X9))].sort((a,b)=>a-b);state.missing=state.domain.filter(p=>!state.covered.includes(p));state.attempts.push({number:num,move,reply,options:settings,result:rp,positive:pp,found:!!leaf});store("m242827:State",state);
+const cp=await save(base+"checkpoint_"+String(state.attempts.length).padStart(3,"0")+".json",u.encoded(state),"m242827:StateLatest");return{number:num,move,reply,found:!!leaf,covered:state.covered.length,remaining:state.missing,result:rp,positive:pp,checkpoint:cp};
+}
