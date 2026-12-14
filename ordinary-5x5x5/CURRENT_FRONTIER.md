@@ -12,6 +12,12 @@ second-X choices in that frame are
 remain outside the completed second-position inventory. The two new
 whole-second contracts are distinct from the fixed-O2 third inventory.
 
+The [Primary009010 H7 family](FiveCube/Primary009010H7/README.md) adds ten
+kernel-checked literal positions to the earlier 150-position family. Its fresh
+build compiles six modules with 191 explicit local proofs and audits all six
+entry declarations. These later-position theorems leave the opening counts
+above unchanged.
+
 ## Complete continuations
 
 The main prefix uses cell index `25*x+5*y+z`, fixed X marks `{1,120}`, and
