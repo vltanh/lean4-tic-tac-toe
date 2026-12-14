@@ -2,6 +2,16 @@
 
 X and O alternately mark one empty cell. The first to own five collinear cells wins. There are 109 winning lines, comprising 75 coordinate-axis lines, 30 diagonals in coordinate planes, and four body diagonals. **The perfect-play outcome from the empty board remains open.** The results below concern the ordinary game and, where indicated, the stronger defensive task in which only X can win.
 
+The [two-position regular H7 family](FiveCube/RegularTwoH7/README.md) is now
+kernel-checked in Lean. Its two complete 109-reply books use 218 explicit
+leaf embeddings and 1,928 local proofs, with a largest local game of 17
+cells. These two boards are disjoint from the four families below, bringing
+their combined scope to **177 literal X7 positions**. The fresh isolated
+build and audit checked all 29 generated Lean files and audited 13,597
+declarations, including all eight required entries. All 23 foundations and
+the existing 175 formal positions are unchanged. The empty-board outcome
+remains open.
+
 The [ten-position adaptive H7 family](FiveCube/AdaptiveTenH7/README.md) is now
 kernel-checked in Lean. Its ten complete 109-reply books use 1,090 explicit
 leaf embeddings and 1,267 local proofs. These ten boards are disjoint from

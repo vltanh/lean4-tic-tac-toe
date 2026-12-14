@@ -26,3 +26,4 @@ import FiveCube.Primary006H7.Strategy
 import FiveCube.Primary009010H7.Strategy
 import FiveCube.AdaptiveFiveH7.Strategy
 import FiveCube.AdaptiveTenH7.Strategy
+import FiveCube.RegularTwoH7.Strategy
