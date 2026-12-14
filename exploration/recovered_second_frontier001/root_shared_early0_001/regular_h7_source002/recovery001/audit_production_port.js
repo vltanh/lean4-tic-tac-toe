@@ -1,0 +1,10 @@
+function auditRegularH7Source002ProductionPort(u,git,r){
+"use strict";const PIN={"path":"exploration/recovered_second_frontier001/root_shared_early0_001/regular_h7_source002/recovery001/production_port.json","bytes":77046,"sha256":"f9d29fea086cf72a26d41c933f3bad6df9fd5c2215371496af0aca82b0bb8504","git_blob":"9cf618301a4c9afe4260b5237e75d5230ed429ab"},ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m),meta=p=>({bytes:p.bytes,sha256:p.sha256});
+function exact(raw,p,name){ok(typeof raw==="string"&&git.gitBlob(raw)===p.git_blob,"Git "+name);eq(u.rawMeta(u.bytes(raw)),meta(p),"Bytes "+name);}
+exact(r.port,PIN,"Frozen production port");const p=u.parse(r.port);eq(Object.keys(r.baseline).sort(),Object.keys(p.baseline).sort(),"Exact baseline roster");eq(Object.keys(r.targets).sort(),Object.keys(p.targets).sort(),"Exact target roster");
+let groups=0,replacements=0;for(const[name,bp]of Object.entries(p.baseline)){exact(r.baseline[name],bp,"Baseline "+name);let s=r.baseline[name];for(const e of p.operations[name]){const n=s.split(e.old).length-1;ok(n>0&&n===e.count,"Exact operation "+name+":"+e.label);s=s.split(e.old).join(e.replacement);groups++;replacements+=n;}exact(r.targets[name],p.targets[name],"Target "+name);ok(s===r.targets[name],"Exact complete transformation "+name);}
+ok(groups===77&&groups===p.groups&&replacements===93&&replacements===p.literal_replacements,"77 groups and93 replacements");
+const embedded=["derive_data.js","derive_obligations.js","reconstruct_candidates.js"];for(const n of embedded)ok(r.targets["check_receipts.js"].split(r.targets[n]).length===2,"One identical embedded "+n);
+for(const n of["codec.js","common.js","helpers.js","git.js","sha256_stream.js"])ok(r.targets[n]===r.baseline[n],"Unchanged codec/hash implementation "+n);
+return{format:"REGULAR-H7-SOURCE002-PRODUCTION-PORT-AUDIT-V1",status:"PASS",port:PIN,files:12,groups,replacements,all_target_bytes_reproduced:true,embedded_helpers_exact:3,shared_codec_and_hash_implementations_unchanged:5,resource_limits_unchanged:true,matched_production_edits:0,original_endpoints_read:0,source_admission:false};
+}

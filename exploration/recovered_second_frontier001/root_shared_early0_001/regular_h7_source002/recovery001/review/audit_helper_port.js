@@ -1,0 +1,14 @@
+function auditRegularH7Source002HelperPort(u,git,r){
+"use strict";const PIN={"path":"exploration/recovered_second_frontier001/root_shared_early0_001/regular_h7_source002/recovery001/helper_port.json","bytes":35727,"sha256":"c409d779b87d0483fb7719e8c696f636e413a8da28263c081b2f0ba0329f5b60","git_blob":"7a72c93ea6b01b8315e93c1be594ad740677dc81"},ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m);
+function exact(raw,p,name){ok(typeof raw==="string"&&git.gitBlob(raw)===p.git_blob,"Exact Git "+name);eq(u.rawMeta(u.bytes(raw)),{bytes:p.bytes,sha256:p.sha256},"Exact bytes "+name);}
+exact(r.port,PIN,"helper port");const p=u.parse(r.port);eq(Object.keys(r.baseline).sort(),Object.keys(p.baseline).sort(),"baseline roster");eq(Object.keys(r.targets).sort(),Object.keys(p.targets).sort(),"target roster");
+let groups=0,replacements=0;for(const[n,b]of Object.entries(p.baseline)){exact(r.baseline[n],b,n+" baseline");let s=r.baseline[n];for(const e of p.operations[n]){const count=s.split(e.old).length-1;ok(count===e.count&&count>0,n+" exact operation "+e.label);s=s.split(e.old).join(e.replacement);groups++;replacements+=count;}exact(r.targets[n],p.targets[n],n+" target");ok(s===r.targets[n],n+" complete target");}
+ok(groups===45&&groups===p.groups&&replacements===65&&replacements===p.replacements,"Exact45/65 port");
+for(const k of ["synthetic_gzip","generic_port"])ok(r.baseline_unchanged[k]===r.current_unchanged[k],"Unchanged "+k);
+exact(r.current_unchanged.generic_port,p.unchanged_generic_port_checker,"generic checker");exact(r.binder,p.new_external_source_binder,"new binder");exact(r.expected,p.bound_reference_data.expected,"frozen expected data");exact(r.ordinary,p.bound_reference_data.ordinary,"frozen ordinary plays");exact(r.reference_check,p.reference_derivation,"preoutput consistency");
+ok(r.targets["tests.js"].includes('x.support_rows[0][2][4]^=1;')&&r.baseline["tests.js"].includes('x.support_rows[0][2][4]^=1;'),"Baseline corrected case57 unchanged");
+ok(p.production_changed===false&&p.matched_controls_started===false&&p.baseline_case57_mask_slot4_preserved===true,"Pretest helper-only ledger");
+ok(p.focused===128&&p.numeric===3&&p.added_scope_controls===7,"Exact control census");
+const expected=u.parse(r.expected),plays=u.parse(r.ordinary);ok(plays.length===178&&plays.reduce((n,x)=>n+x.ordinary_steps,0)===4707&&plays.every(x=>x.ordinary_result==="OWIN"),"Bound ordinary census");ok(u.sha(u.bytes(r.ordinary))===expected.runtime.ordinary_plays_sha256,"Expected ordinary hash");
+return {format:"REGULAR-H7-SOURCE002-HELPER-PORT-AUDIT-V1",status:"PASS",port:PIN,modified_helpers:5,groups,replacements,unchanged_helpers:2,new_binder:1,bound_reference_documents:2,baseline_case57_mask_slot4_preserved:true,added_scope_controls:7,focused:128,numeric:3,production_edits:0,source_admission:false,original_endpoints_read:0};
+}

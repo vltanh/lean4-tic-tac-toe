@@ -1,0 +1,4 @@
+function bindRegularH7Source002(u,source){
+"use strict";u.ok(u.object(source)&&u.same(Object.keys(source).sort(),["run_id","job_id","run_attempt","head_sha","workflow_path"].sort()),"Exact external source fields");for(const k of["run_id","job_id","run_attempt"])u.ok(Number.isSafeInteger(source[k])&&source[k]>0,"Positive safe source "+k);
+u.ok(typeof source.head_sha==="string"&&/^[0-9a-f]{40}$/.test(source.head_sha),"Exact head SHA");u.ok(source.workflow_path===".github/workflows/regular_h7_source002.yml","Exact source002 workflow");
+return u.encoded({format:"REGULAR-H7-FINITE-SOURCE-BINDING-V1",source:{...source},authority:{bytes:25447,sha256:"39ac5fdc2c75c2e7c65736a3e70ce67192e36942a52bb338298fd19d97ded643"},output:"exploration/recovered_second_frontier001/root_shared_early0_001/regular_h7_source002/runs/actions-"+source.run_id+"-"+source.run_attempt,source_outputs_read:false});}
