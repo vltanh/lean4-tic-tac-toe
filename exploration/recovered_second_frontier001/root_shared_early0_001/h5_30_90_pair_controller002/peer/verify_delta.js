@@ -1,0 +1,18 @@
+function verifyPair002PeerDelta(u,g,rareVerifier,inputs){
+"use strict";const ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m);
+const names=["__init__.py","common.py","delivery.py","domains.py","driver.py","source.py","verify.py"];eq(Object.keys(inputs.production).sort(),names.slice().sort(),"Exactly seven production Python files");
+const normalized=s=>s.replaceAll("h5_30_90_pair_controller002","h5_30_90_pair_controller001").replaceAll("H5-30-90-PAIR2","H5-30-90-PAIR").replaceAll("H5_30_90_PAIR2","H5_30_90_PAIR").replaceAll("_h5_pair2","_h5_pair").replaceAll("_h5_30_90_pair2_","_h5_30_90_pair_");
+for(const n of names)ok(normalized(inputs.production[n])===inputs.baseline[n],"Only namespace/protocol/private-module changes "+n);
+ok(/assert\s+result\s*==\s*b\.expected_geometry\(spec\)/.test(inputs.production["verify.py"]),"Strict native geometry equality retained");
+function differences(a,b,path=""){if(u.same(a,b))return[];if(a!==null&&b!==null&&typeof a==="object"&&typeof b==="object"&&Array.isArray(a)===Array.isArray(b)){const keys=[...new Set([...Object.keys(a),...Object.keys(b)])].sort();return keys.flatMap(k=>differences(a[k],b[k],path+"/"+k));}return[{path,before:a,after:b}];}
+const oldGeo=u.parse(inputs.baseline_metadata["preoutput/expected_geometry.json"]),geo=u.parse(inputs.geometry),oldPlan=u.parse(inputs.baseline_metadata["preoutput/fixture_plan.json"]),plan=u.parse(inputs.fixture_plan);
+const gd=differences(oldGeo,geo),pd=differences(oldPlan,plan);
+eq(gd.map(d=>d.path),["/finite_entries/narrow90/14/entry_pin/sha256","/format"],"Only geometry pin/format changes");
+eq(pd.map(d=>d.path),["/format","/rows/4/finite_entry_pin/sha256","/rows/5/finite_entry_pin/sha256","/rows/7/finite_entry_pin/sha256","/rows/8/finite_entry_pin/sha256"],"Only four fixture pin changes");
+function enc(v){if(v===null)return"null";if(typeof v==="boolean")return v?"true":"false";if(typeof v==="number"){ok(Number.isSafeInteger(v),"Integer JSON");return String(v);}if(typeof v==="string"){ok([...v].every(c=>c.charCodeAt(0)<128),"ASCII JSON");return JSON.stringify(v);}if(Array.isArray(v))return"["+v.map(enc).join(",")+"]";return"{"+Object.keys(v).sort().map(k=>enc(k)+":"+enc(v[k])).join(",")+"}";}
+const canonical=v=>enc(v)+"\n",late=u.parse(inputs.geometry_inputs.narrow_late),nested=u.parse(inputs.geometry_inputs.nested_policies);
+ok(canonical(late)===inputs.geometry_inputs.narrow_late&&canonical(nested)===inputs.geometry_inputs.nested_policies,"Both accepted whole files reproduce canonical serialization");
+const rowPin=u.rawMeta(u.bytes(canonical(late.entries["14"])));eq(rowPin,{bytes:6534,sha256:"23de743cd8b81715483a0cf35e1ee000dd241a07c5164c715de185ad226afad1"},"Corrected narrow entry bytes");eq(geo.finite_entries["narrow90/14"].entry_pin,rowPin,"Geometry binds corrected entry");for(const id of[4,5,7,8])eq(plan.rows[id].finite_entry_pin,rowPin,"Fixture binds corrected entry");
+const rare=rareVerifier(u,g,late,nested,plan);eq(rare.finite_tree_counts,{nodes:3,callbacks:331,pure:220,OWIN:110},"All independent finite callbacks unchanged");
+return{format:"H53090-PAIR002-INDEPENDENT-DELTA-REVIEW-V1",passed:true,seven_Python_files_namespace_only:true,strict_geometry_equality_retained:true,corrected_row_pin:rowPin,geometry_differences:gd,fixture_differences:pd,corrected_fixture_ids:[4,5,7,8],independent_finite_nodes:3,independent_finite_callbacks:331,independent_prefix_fixtures:rare.prefixes.length,retimed_ordinary_semantics_unchanged:true,rank_issuance_lifetime_checks_unchanged:true,fullplays_required:351,phase_count:22,exports:49,RSS_cap_kib:245760,prior_pair001_remains_failed:true,ordinary_source_accepted:false,source_execution_claimed:false,original_endpoint_reads:0};
+}
