@@ -26,7 +26,9 @@ matched controls. All 55 producer controls passed. These tests executed in V8:
 36 semantic authority cases, five frozen-byte mutations, 11 dimension cases
 and three source mutants. No Python generator, pynauty, or Lean kernel
 execution is claimed for this new family. The actual local proof count remains
-unknown. The independent receiver is being matched to the producer contract.
+unknown. The independent receiver is frozen and matches the producer contract. The
+producer's assigned receiver controls 50–84 passed exactly once; the receiver
+collects the remaining disjoint partitions.
 
 ## Exact premises and preservation
 
