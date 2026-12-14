@@ -1,0 +1,12 @@
+function enumerateFlexiblePlaneMasks(u,g,local,target,pool,layers,improvement){
+ u.ok(Number.isInteger(improvement)&&improvement>=0&&improvement<=1,"Reservation improvement");
+ const pc=n=>{let c=0;for(;n;n&=n-1)c++;return c;},X=target.frames[0].base_x,o=pool.o,a=pool.axis,cross=g.L.filter(l=>!l.some(p=>o.includes(p))&&!l.every(p=>g.C[p][a]===g.C[l[0]][a])),project=p=>{const c=g.C[p].filter((_,i)=>i!==a);return 1<<(5*c[0]+c[1]);},out=[];
+ for(const h of layers){
+  let free=0,neighbor=0;for(const p of g.B)if(g.C[p][a]===h&&!X.includes(p)&&!o.includes(p))free|=project(p);for(const l of cross)for(const p of l)if(g.C[p][a]===h&&!X.includes(p))neighbor|=project(p);
+  neighbor&=free;const outside=free&~neighbor,oldMinimum=Math.min(...pool.pools[h].map(v=>pc(v.mask&neighbor))),limit=oldMinimum-improvement,cells=[];for(let v=neighbor;v;v&=v-1)cells.push(v&-v);
+  const targets=g.L.filter(l=>!l.some(p=>o.includes(p))&&l.every(p=>g.C[p][a]===h)).map(l=>l.reduce((m,p)=>m|project(p),0)),gameCache=new Map(),wins=[],stats={enumerated:0,immediate_losing:0,checked:0,losing:0,winning:0,unknown:0,local_nodes:0,cache_hits:0};
+  function visit(pos,left,chosen){if(!left){const mask=outside|chosen,edges=[...new Set(targets.map(e=>e&mask))].sort((a,b)=>a-b);stats.enumerated++;if(edges.some(e=>pc(e)<2)){stats.immediate_losing++;return;}const key=edges.join(",");let r;if(gameCache.has(key)){r=gameCache.get(key);stats.cache_hits++;}else{r=local(edges,{nodes:250000,memo:250000,millis:1000000000});gameCache.set(key,r);stats.local_nodes+=r.nodes;}stats.checked++;if(r.result===true){stats.winning++;wins.push({mask,crossing_reserved:pc(chosen),total_reserved:pc(mask),edges});}else if(r.result===false)stats.losing++;else stats.unknown++;return;}for(let i=pos;i<=cells.length-left;i++)visit(i+1,left-1,chosen|cells[i]);}
+  visit(0,limit,0);out.push({layer:h,free_mask:free,crossing_neighbor_mask:neighbor,all_non_crossing_mask:outside,crossing_cells:cells.length,non_crossing_cells:pc(outside),previous_minimum_crossing_reservation:oldMinimum,target_maximum_crossing_reservation:limit,monotone_maximal_support_enumeration:true,stats,wins,complete:true,continuation_frontier:[]});
+ }
+ return{format:"FLEXIBLE-PLANE-MAXIMAL-SUPPORTS-V1",improvement,candidate_only:true,reply:pool.reply,axis:a,X8:X,before_O8:target.frames[0].before_o,final_O8:o,solver:"optimized exact recurrence",solver_git_blob:"34d8b8c2ff7754c601af9318363f8c454bf60b9f",layers:out,global_rows_constructed:0,source_admission:false,original_endpoints_read:false,refs_mutated:false};
+}
