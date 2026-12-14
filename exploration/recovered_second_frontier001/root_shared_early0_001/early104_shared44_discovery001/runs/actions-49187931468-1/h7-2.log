@@ -1,0 +1,15 @@
+{"budget_stopped": false, "covered": 3171, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 0, "supports": 224, "unknown": 811}
+{"budget_stopped": false, "covered": 3225, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 8, "supports": 232, "unknown": 757}
+{"budget_stopped": false, "covered": 3310, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 16, "supports": 240, "unknown": 672}
+{"budget_stopped": false, "covered": 3352, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 24, "supports": 248, "unknown": 630}
+{"budget_stopped": false, "covered": 3379, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 32, "supports": 256, "unknown": 603}
+{"budget_stopped": false, "covered": 3397, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 40, "supports": 264, "unknown": 585}
+{"budget_stopped": false, "covered": 3417, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 48, "supports": 272, "unknown": 565}
+{"budget_stopped": false, "covered": 3438, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 56, "supports": 280, "unknown": 544}
+{"budget_stopped": false, "covered": 3464, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 64, "supports": 287, "unknown": 518}
+{"budget_stopped": false, "covered": 3492, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 72, "supports": 295, "unknown": 490}
+{"budget_stopped": false, "covered": 3512, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 80, "supports": 303, "unknown": 470}
+{"budget_stopped": false, "covered": 3535, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 88, "supports": 309, "unknown": 447}
+{"budget_stopped": false, "covered": 3556, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 96, "supports": 315, "unknown": 426}
+{"budget_stopped": true, "covered": 3563, "frame": "h7", "pass": 2, "phase": "snapshot", "queries": 99, "supports": 318, "unknown": 419}
+{"budget_stopped": true, "candidate_only": true, "complete_source": false, "current_rss_kib": 74264, "cyclic_objects_collected": 0, "frame": "h7", "pass": 2, "phase": "frame_done", "positive_queries": 94, "queries": 99, "task": "h7"}
