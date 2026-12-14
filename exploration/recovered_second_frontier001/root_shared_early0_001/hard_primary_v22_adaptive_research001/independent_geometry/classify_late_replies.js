@@ -1,0 +1,10 @@
+function classifyHard22LateReplies(u,git,geometryRaw){
+"use strict";const PIN={"bytes":2873,"sha256":"860bf98147905a132dfac6be2535e83ade18b94f824f20bbdd16da0222107614","git_blob":"20def01e310a5aff3fe19f0a6732c07dcebe3518"};u.ok(git.gitBlob(geometryRaw)===PIN.git_blob&&u.same(u.rawMeta(u.bytes(geometryRaw)),{bytes:PIN.bytes,sha256:PIN.sha256}),"Exact original geometry");
+const g=eval("("+geometryRaw+")")(),X8=[0,1,20,22,34,60,100,120],O8=[4,24,30,31,32,33,62,91],free=(x,o)=>g.B.filter(p=>!x.includes(p)&&!o.includes(p));
+u.ok(!g.won(X8)&&!g.won(O8)&&new Set([...X8,...O8]).size===16,"Live literal H8 board");
+const wins=(x,o)=>g.L.filter(l=>!l.some(p=>o.includes(p))&&l.filter(p=>x.includes(p)).length===4).map(line=>({line,move:line.find(p=>!x.includes(p))})),results=[];
+for(const X9 of[40,75,80,105]){u.ok(free(X8,O8).includes(X9),"Legal X9");const x=g.sort([...X8,X9]);u.ok(!g.won(x),"X9 not already won");const xThreats=wins(x,O8),oWins=wins(O8,x),forced=[...new Set(xThreats.map(t=>t.move))];
+results.push({X9,X:x,O:O8,X_four_mark_lines:xThreats,immediate_O_winning_moves:oWins,forced_O9:oWins.length===0&&forced.length===1?forced[0]:null,live_X_three_mark_lines:g.L.filter(l=>!l.some(p=>O8.includes(p))&&l.filter(p=>x.includes(p)).length===3).map(line=>({line,open:line.filter(p=>!x.includes(p))}))});}
+u.ok(results[0].forced_O9===80&&results[2].forced_O9===40&&results[1].forced_O9===null&&results[3].forced_O9===null&&results.every(x=>x.immediate_O_winning_moves.length===0),"Exact forced-reply classification");
+return{format:"HARD22-INDEPENDENT-LATE-REPLY-GEOMETRY-V1",status:"PASS_LITERAL_FORCED_REPLY_CLASSIFICATION",geometry:PIN,X8,O8,results,necessary_conditions_only:true,any_pure_certificate_or_source_validity_claimed:false,searches_performed:0,native_source_execution:false,source_admission:false,original_endpoints_read:0};
+}

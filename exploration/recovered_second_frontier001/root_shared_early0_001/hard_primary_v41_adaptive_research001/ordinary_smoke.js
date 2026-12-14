@@ -1,0 +1,8 @@
+function smokeHard41And81Ordinary(u,git,raws,options){
+"use strict";u.ok(git.gitBlob(raws.seed)==="acf9079eb8144c948c49063a4a294eb7d142466d","Frozen pair seed");u.ok(git.gitBlob(raws.engine)==="f56f949ece5a9609cf895aa75a89b1ae846c8fb8","Exact ordinary engine");u.ok(git.gitBlob(raws.literal)==="3d89cc6aacf47f89797af3d08f1ccb3b23ce4e62","Exact literal local game");
+const S=u.parse(raws.seed),root=S.roots[options.root];u.ok(root&&["min","max"].includes(options.mode),"Smoke selection");const sel=root.selectors.find(s=>S.support_origins[s[1]].some(o=>o.new_positive));u.ok(sel,"Actual new-certificate fixture");const [xp,id,op]=sel,row=S.support_rows[id],sort=a=>a.slice().sort((a,b)=>a-b),x=sort([...root.frame.x,xp]),o=sort([...root.frame.o,op]),engine=eval("("+raws.engine+")")(u,eval("("+raws.literal+")"),{maxNodes:80000000,maxMillis:45000});
+engine.checkCert(x,o,[row[1],row[2]]);let current=engine.ordinary(engine.pure(x,o,[row[1],row[2]])),steps=[];
+while(current.kind==="single"){u.ok(steps.length<54,"Finite ordinary smoke bound");const free=engine.free(current.x,current.o),p=options.mode==="min"?free[0]:free[free.length-1],[q,next]=engine.ordinaryStep(current,p);steps.push({X:p,O:q,kind:next.kind,remaining:next.remaining});current=next;}
+u.ok(["OWIN","DRAW"].includes(current.kind)&&!engine.won(current.x),"Ordinary legal terminal");const stats=engine.stats();delete stats.local.millis;
+return{format:"HARD41-81-CANDIDATE-ORDINARY-SMOKE-V1",root:options.root,H7:root.H7,mode:options.mode,selected_X9:xp,support:id,initial_x:x,initial_o:o,steps,terminal:{kind:current.kind,x:current.x,o:current.o,remaining:current.remaining},engine_stats:stats,candidate_only:true,native_source_execution:false,source_admission:false,original_endpoints_read:0};
+}
