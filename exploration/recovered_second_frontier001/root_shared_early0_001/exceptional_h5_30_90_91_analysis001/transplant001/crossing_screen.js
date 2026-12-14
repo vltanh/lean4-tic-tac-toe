@@ -1,0 +1,4 @@
+function screenExceptional91Crossings(u,g,prepared,state,count){
+u.ok(count>0&&count<=512&&Number.isSafeInteger(count),"Chunk bound");if(state===null)state={cursor:0,queries:0,positive_pairs:0,rows:[],covered:Array(113).fill(false)};
+const end=Math.min(prepared.rows.length,state.cursor+count);for(;state.cursor<end;state.cursor++){const p=prepared.rows[state.cursor],r=g.prepare(p.row,prepared.base,prepared.before),targets=[];u.ok(r,"Fresh row");for(let j=0;j<prepared.targets.length;j++){state.queries++;if(g.match(r,prepared.targets[j].x)){targets.push(j);state.covered[j]=true;state.positive_pairs++;}}if(targets.length)state.rows.push({row:state.cursor+1,targets});}
+return{state,done:state.cursor===prepared.rows.length,covered:state.covered.filter(Boolean).length,matching_only:true,local_validity_adopted:false};}
