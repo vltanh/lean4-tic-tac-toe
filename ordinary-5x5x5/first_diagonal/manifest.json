@@ -1,0 +1,44 @@
+{
+  "format": "five-cube-first-diagonal-v1",
+  "roots": 6441,
+  "max_round": 9,
+  "ordered_x5_x6_x7_histories": 83700795,
+  "files": {
+    "README.md": {
+      "bytes": 6629,
+      "sha256": "9118ebf3a855c5b06e4b756780b7817327d5948f2c5b5bd81b500c11435893a5"
+    },
+    "corner.py": {
+      "bytes": 3820,
+      "sha256": "15433b9e56f1d9bea465697744968f732748865bbe38885adf4534245cebc2fc"
+    },
+    "domains.py": {
+      "bytes": 1764,
+      "sha256": "62d2f4ad1ece21c9fc6672c35226ed513c0ed2fdca7ef0a083cf5daf252d2cc8"
+    },
+    "guards.json.gz": {
+      "bytes": 1627,
+      "sha256": "a0e9d31ce44c4c98ee0e30468f82731980d9d12aacfd9379d7b6ad7d9953ffc2"
+    },
+    "main.coverage.gz": {
+      "bytes": 8497043,
+      "sha256": "9ef6530681466fd1f1ac5aab66d7a5688133df536cfd1ab93fabba4a25fa9346"
+    },
+    "main.json.gz": {
+      "bytes": 434285,
+      "sha256": "da24af64064cf307c782035a701e125b8c71aacab01696b907f818fa545599fd"
+    },
+    "routing.cpp": {
+      "bytes": 9238,
+      "sha256": "67e13122cb436771f8066265a28ee08aa674a94eacbf576198baa60eadb50161"
+    },
+    "small_tables.tar.gz": {
+      "bytes": 1704314,
+      "sha256": "860de892720c200660d5a710bb43f1a95465c1cde4509133700728923b9f14f1"
+    },
+    "verify.py": {
+      "bytes": 6433,
+      "sha256": "5aa8d7a515d64e452f8b6a19c992234278a620a9056a79f48da497d3ddb530c3"
+    }
+  }
+}

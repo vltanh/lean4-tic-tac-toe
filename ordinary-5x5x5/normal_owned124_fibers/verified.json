@@ -1,0 +1,2033 @@
+{
+  "actual_binding_sha256": "be808fa240840628b94a79e34e91e17ace5d8905f51c0c44aba98264abba5ce6",
+  "all_nonterminal_actual_branches_replayed": true,
+  "all_source_leaves_replayed_from_original_certificates": true,
+  "before_o4": [
+    0,
+    33,
+    62,
+    91
+  ],
+  "complete": true,
+  "counts": {
+    "actual_O6": 928,
+    "actual_O7": 103968,
+    "actual_O8": 209384,
+    "actual_O9": 20928,
+    "actual_calls": 335208,
+    "actual_common_blocks": 96,
+    "actual_counter_settlements": 109824,
+    "actual_fifth_roots": 8,
+    "actual_sixth_prefixes": 920,
+    "continued_handoffs": 8,
+    "counter_nonforced_histories_bound_geometrically": 12059712,
+    "fresh_collision_permanent_leaves": 678,
+    "fresh_double_leaves": 6,
+    "fresh_virtual_permanent_leaves": 1344,
+    "terminal_OWIN": 109824,
+    "terminal_handoff": 114520
+  },
+  "discovery_coverage_used": false,
+  "forced_geometry": [
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 248,
+        "forced_blocks": 12,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 13988,
+        "quiet_counter_arrivals": 13728
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 64,
+          "moves": [
+            4,
+            34
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            64,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            34,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 34,
+          "moves": [
+            4,
+            64
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            34,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            64,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 64,
+          "moves": [
+            34,
+            4
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            64,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            34,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 4,
+          "moves": [
+            34,
+            64
+          ],
+          "o": [
+            0,
+            4,
+            20,
+            33,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            34,
+            64,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 34,
+          "moves": [
+            64,
+            4
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            34,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            64,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 4,
+          "moves": [
+            64,
+            34
+          ],
+          "o": [
+            0,
+            4,
+            20,
+            33,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            34,
+            64,
+            90,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            90,
+            94,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        90,
+        94
+      ]
+    },
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 248,
+        "forced_blocks": 12,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 13988,
+        "quiet_counter_arrivals": 13728
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 64,
+          "moves": [
+            4,
+            34
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            64,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            34,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 34,
+          "moves": [
+            4,
+            64
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            34,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            64,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 64,
+          "moves": [
+            34,
+            4
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            64,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            34,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 4,
+          "moves": [
+            34,
+            64
+          ],
+          "o": [
+            0,
+            4,
+            20,
+            33,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            34,
+            64,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 34,
+          "moves": [
+            64,
+            4
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            34,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            4,
+            64,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 4,
+          "moves": [
+            64,
+            34
+          ],
+          "o": [
+            0,
+            4,
+            20,
+            33,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            34,
+            64,
+            92,
+            94,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            92,
+            94,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        92,
+        94
+      ]
+    },
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 236,
+        "forced_blocks": 6,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 13322,
+        "quiet_counter_arrivals": 13080
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            52,
+            79,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        52,
+        79
+      ]
+    },
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 236,
+        "forced_blocks": 6,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 13322,
+        "quiet_counter_arrivals": 13080
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            90,
+            92,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        90,
+        92
+      ]
+    },
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 236,
+        "forced_blocks": 6,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 13322,
+        "quiet_counter_arrivals": 13080
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            30,
+            90,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        30,
+        90
+      ]
+    },
+    {
+      "all_common_block_continuations_enumerated": true,
+      "counts": {
+        "endpoint_arrivals": 272,
+        "forced_blocks": 24,
+        "maximum_blocks": 1,
+        "normal_X6": 112,
+        "ordinary_next_moves": 15320,
+        "quiet_counter_arrivals": 15024
+      },
+      "fixtures": [
+        {
+          "blocks": 1,
+          "hole": 96,
+          "moves": [
+            48,
+            72
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            96,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            48,
+            72,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 72,
+          "moves": [
+            48,
+            96
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            72,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            48,
+            96,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 99,
+          "moves": [
+            49,
+            74
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            99,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            49,
+            74,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 74,
+          "moves": [
+            49,
+            99
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            74,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            49,
+            99,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 96,
+          "moves": [
+            72,
+            48
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            96,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            48,
+            72,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 48,
+          "moves": [
+            72,
+            96
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            48,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            72,
+            96,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 99,
+          "moves": [
+            74,
+            49
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            99,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            49,
+            74,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 49,
+          "moves": [
+            74,
+            99
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            49,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            74,
+            99,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 72,
+          "moves": [
+            96,
+            48
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            72,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            48,
+            96,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 48,
+          "moves": [
+            96,
+            72
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            48,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            72,
+            96,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 74,
+          "moves": [
+            99,
+            49
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            74,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            49,
+            99,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 49,
+          "moves": [
+            99,
+            74
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            49,
+            62,
+            91,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            74,
+            99,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 110,
+          "moves": [
+            100,
+            105
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            110
+          ],
+          "x": [
+            1,
+            24,
+            100,
+            105,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 105,
+          "moves": [
+            100,
+            110
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            105
+          ],
+          "x": [
+            1,
+            24,
+            100,
+            110,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 110,
+          "moves": [
+            105,
+            100
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            110
+          ],
+          "x": [
+            1,
+            24,
+            100,
+            105,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 100,
+          "moves": [
+            105,
+            110
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            100,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            105,
+            110,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 105,
+          "moves": [
+            110,
+            100
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            105
+          ],
+          "x": [
+            1,
+            24,
+            100,
+            110,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 100,
+          "moves": [
+            110,
+            105
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            100,
+            104
+          ],
+          "x": [
+            1,
+            24,
+            105,
+            110,
+            115,
+            120,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            121,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            121,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 123,
+          "moves": [
+            122,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            123
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            121,
+            122,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            122,
+            123
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 122,
+          "moves": [
+            123,
+            121
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            122
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "blocks": 1,
+          "hole": 121,
+          "moves": [
+            123,
+            122
+          ],
+          "o": [
+            0,
+            20,
+            33,
+            62,
+            91,
+            104,
+            121
+          ],
+          "x": [
+            1,
+            24,
+            115,
+            120,
+            122,
+            123,
+            124
+          ]
+        }
+      ],
+      "maximum_handoff_round": 9,
+      "pair": [
+        24,
+        115
+      ]
+    }
+  ],
+  "format": "OWNED124-COMPACT-FIBERS-VERIFIED-V1",
+  "maximum_round": 9,
+  "nonforced_counter_moves_bound_by_live_incidence_and_actual_O_win": true,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/README.md": {
+      "bytes": 10988,
+      "sha256": "8075c82fe429a875cdfa3ac01619eeb135afbc2b869bf14ab6ef031f2fa76174"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/README.md": {
+      "bytes": 4977,
+      "sha256": "452558ba9439523e4f03c85d2821a161b1438557ced84a423f15086895e95a5d"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_24_115.json": {
+      "bytes": 6554,
+      "sha256": "4bcf14d5066f3022e3d2f6e0184a9f6e1cb3b24ed3102eeb354105e1de8c7215"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_30_90.json": {
+      "bytes": 6573,
+      "sha256": "38128b74a11d4886a226eb1a58fdd268dea4bfbec0c2ab0142b4b21cb0ea3d29"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_52_79.json": {
+      "bytes": 6568,
+      "sha256": "127a734c4b0f7aa9dfe6e68053e83089be9769c724a146de2fdd9e9266902a4f"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_90_92.json": {
+      "bytes": 6546,
+      "sha256": "59ed1de1d37e66a6e98f2ca6b8809cf1e24d0e11cc6810473c3ba169a6135084"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_90_94.json": {
+      "bytes": 6597,
+      "sha256": "89e11a9d8f2117c79857c3f0852def1ccac66a80464ba0361745c68c0ac20a01"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_data/collision_92_94.json": {
+      "bytes": 6579,
+      "sha256": "4b0f08cc41ca23e2978d38986ee7acf01d204d8f188011ce5b71f39b67073ff1"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_domains.py": {
+      "bytes": 4280,
+      "sha256": "3d8aba2d6df1e96d388d0df61dac30ffba3cd005d854db7d4b9eb8a9900907f3"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_24_115.json": {
+      "bytes": 12390,
+      "sha256": "659f29aa740544741627e816cc1c67ac445f34d5b75c2bf8706ee7537300f7ca"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_30_90.json": {
+      "bytes": 12500,
+      "sha256": "0f9920c5c137102aa28d3f633241e26dfe82dcdccde22e5d90a4a2e1aa8a0015"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_52_79.json": {
+      "bytes": 12308,
+      "sha256": "a2dc09fb9f97dc4a5db7e83910e5f8178b3a24aa3318e90e9a99214fb38c0cd9"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_90_92.json": {
+      "bytes": 12419,
+      "sha256": "0abc2b560dad26cb5765a5443c1c37a707301b68adb43213380eac2559d4a637"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_90_94.json": {
+      "bytes": 12460,
+      "sha256": "c2c0c386b601d3f646e0d7baaec6a9413954901d18e1bba1b8c3ae09a5176821"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_exports/pair_92_94.json": {
+      "bytes": 12394,
+      "sha256": "096cbf851ad73ff1ee3a6489bafeeffb3605e64dff6bb48879e575b039445cf4"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/fiber_proof.py": {
+      "bytes": 1018,
+      "sha256": "61b2e697b5071025dc8c1279e3a12c87f680ef3b9092da10ce7bdf678aa03a14"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/manifest.json": {
+      "bytes": 4867,
+      "sha256": "24100cba40cca834e52d03f71b8277544e7d1eac320ae29d21adb65910e2eaa5"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/strategy.py": {
+      "bytes": 9602,
+      "sha256": "4407eadff0571beb91635a46eeb12b91863ad32e03242e05fc0d9bea734c03ef"
+    },
+    "ordinary-5x5x5/normal_owned124_fibers/verify.py": {
+      "bytes": 8587,
+      "sha256": "b6b084548de18683b90e30fced7f8ed5a735d29fff5720f59ed9c0dbf7d55bf6"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "roots": [
+    [
+      1,
+      12,
+      19,
+      120,
+      124
+    ],
+    [
+      1,
+      24,
+      115,
+      120,
+      124
+    ],
+    [
+      1,
+      30,
+      90,
+      120,
+      124
+    ],
+    [
+      1,
+      52,
+      79,
+      120,
+      124
+    ],
+    [
+      1,
+      90,
+      92,
+      120,
+      124
+    ],
+    [
+      1,
+      90,
+      94,
+      120,
+      124
+    ],
+    [
+      1,
+      92,
+      94,
+      120,
+      124
+    ],
+    [
+      1,
+      95,
+      104,
+      120,
+      124
+    ]
+  ],
+  "runtime_state_restored": true
+}

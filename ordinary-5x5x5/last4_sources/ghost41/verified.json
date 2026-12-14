@@ -1,0 +1,174 @@
+{
+  "actual": {
+    "actual_X6_X7_histories": 740715,
+    "all_future_histories_executed": false,
+    "all_pre_handoff_moves_executed": true,
+    "arrivals_sha256": "a6f28061b963b11b74f3dbb9281a1d5e6bd9665cad2049aded1aec86ab69c6a6",
+    "complete": true,
+    "finite_binding_sha256": "b5fbdfd8d80afc8f49c27ec098487b3295363c3ef7b6d4820b72c61eef28d3f0",
+    "finite_counts": {
+      "actual_X6_X7_histories": 740715,
+      "actual_book_responses": 6216,
+      "actual_calls": 746931,
+      "initial_quiet_X6": 6555,
+      "unique_book_X7": 56,
+      "unique_direct_X7": 246849
+    },
+    "format": "LAST4-PRIMARY-ACTUAL-VERIFIED-V1",
+    "ghost": 41,
+    "initial_quiet_X6": 6555,
+    "permanent_continuation_uses_pure_defense_theorem": true,
+    "predecessors_per_X7": 3,
+    "sample_counts": {
+      "actual_X6_X7_histories": 740715,
+      "actual_book_responses": 6216,
+      "actual_calls": 746931,
+      "initial_quiet_X6": 6555,
+      "sample_full_board_plays": 8,
+      "sample_pure_replies": 444,
+      "unique_book_X7": 56,
+      "unique_direct_X7": 246849
+    },
+    "unique_X7_states": 246905,
+    "virtual_O_wins_do_not_terminate_source": true
+  },
+  "actual_H8_terminal_sha256": "01ee2d63d5174c78dcc31d2d1c01a76c6e2faf23558f80816bc6faffaaae2db6",
+  "actual_X6_X7_histories": 740715,
+  "classification_sha256": "5a21be4673d30e107dea7c4151e6b63d3ab7b896a9633b20df1886463886cce1",
+  "complete": true,
+  "complete_H8_books": 56,
+  "complete_actual_controller_gate": true,
+  "direct_source_positions": 246849,
+  "discovery_modules_imported": false,
+  "format": "LAST4-PRIMARY-SOURCE-VERIFIED-V1",
+  "fresh_H8_terminals": 6216,
+  "fresh_all_original_local_games": true,
+  "fresh_every_book_terminal": true,
+  "fresh_every_direct_matching": true,
+  "ghost": 41,
+  "initial_quiet_X6": 6555,
+  "lean_kernel_checked": false,
+  "maximum_source_round": 8,
+  "native": {
+    "Hall_cross_checks": 246849,
+    "complete_direct_and_late_binding": true,
+    "current_fours": 56,
+    "direct_forced_replies_checked": 0,
+    "direct_positions": 246849,
+    "fresh_direct_matchings": 246849,
+    "ghost": 41,
+    "late_leaf_proof_delegated_to_Python": true,
+    "late_positions": 56,
+    "quiet_forks": 0,
+    "quiet_positions": 246849,
+    "raw_positions": 246905,
+    "source_positions": 246905,
+    "unsupported_Hall_matching_only": 0,
+    "used_originals": 11165
+  },
+  "nested_exception_runtime_restored": true,
+  "original_witness_sha256": "59e7b930e7d30329d071409c12821b6ada5390962da32ea568f73c1359974ecc",
+  "prior_source_receipt_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/last4_sources/__init__.py": {
+      "bytes": 90,
+      "sha256": "d3828c92f486f4e91be5300a2d3ff8541a6cad0c13cfee335797a9b5d3a43d19"
+    },
+    "ordinary-5x5x5/last4_sources/actual.py": {
+      "bytes": 4894,
+      "sha256": "fd070568615727d9cbab1ee71f0e377266ce4d68b2911a139fba20b5d7c7df15"
+    },
+    "ordinary-5x5x5/last4_sources/domains.py": {
+      "bytes": 3760,
+      "sha256": "5b4755bd8ca5457bf69bad241796faffe922d5dbcf27728248978fb55ea05db9"
+    },
+    "ordinary-5x5x5/last4_sources/finalize.py": {
+      "bytes": 4850,
+      "sha256": "3cf4c6d49efd5a39a1da5c8acb73d31a1510cf2a19a82b6814b3fd5e655c67cc"
+    },
+    "ordinary-5x5x5/last4_sources/ghost41/source.coverage": {
+      "bytes": 987620,
+      "sha256": "87308bf095861aa48930d038dd637869546fc06beafe9219b5f1f36a0892cc69"
+    },
+    "ordinary-5x5x5/last4_sources/ghost41/source.json": {
+      "bytes": 2513065,
+      "sha256": "4f63ef039dab2d689d07cd9c98e7527603efc73ae2ba1600766c0dee6baeae11"
+    },
+    "ordinary-5x5x5/last4_sources/ghost41/source_late.json": {
+      "bytes": 1416829,
+      "sha256": "c74d66de9d40393f620942a3c5a8d877f9f184cc5d2860fdc960caaa2efe12e0"
+    },
+    "ordinary-5x5x5/last4_sources/source.py": {
+      "bytes": 9984,
+      "sha256": "1359c624325149d4c092b0804d3dbec021396f8ac70b518c0a98ef757fd34eb9"
+    },
+    "ordinary-5x5x5/last4_sources/source_check.cpp": {
+      "bytes": 9157,
+      "sha256": "dd96bb4d5bf24c7394c26acdfe47c4b4f4be19b837cbe47fe4b05183bd51911d"
+    },
+    "ordinary-5x5x5/last4_sources/verify.py": {
+      "bytes": 10993,
+      "sha256": "bbb1b330634380be3bc882f31fb433e2dedd9ff8f5ae6d191d379a8ce4e8d0d9"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "retained_originals": 11165,
+  "runtime_aliases_counters_and_AS_restored": true,
+  "saved_matching_or_minimax_answers_used": false,
+  "source_positions": 246905
+}

@@ -1,0 +1,59 @@
+{
+  "format": "LAST4-FIVE-LITERALS-INPUT-MANIFEST-V1",
+  "files": {
+    "__init__.py": {
+      "bytes": 53,
+      "sha256": "8ecaa44799f089d7e58d9c287d0c46e80e8e0010f1a0588452c082c36c6e2812"
+    },
+    "domains.py": {
+      "bytes": 3595,
+      "sha256": "49a5e9822a5c16d437b9d16a36c7dacbcf5f72683626269d697cb571e962ae36"
+    },
+    "runtime.py": {
+      "bytes": 3891,
+      "sha256": "9de4c0f1cf5eabf8da811b52c0d9b7904f9aafbf512fd72f7175e0482c6e31bd"
+    },
+    "source.py": {
+      "bytes": 7432,
+      "sha256": "4e1fcb7900888cbfb89d9b37f01df1e7b2eabf18afde6f1a5330e6dd34430d83"
+    },
+    "verify.py": {
+      "bytes": 7467,
+      "sha256": "24ca6e0ca9ea1140cceb3eb7209dc5b57835384a0859430af0792e8a02231d29"
+    },
+    "data/book_A.json": {
+      "bytes": 19704,
+      "sha256": "ba0b774e29e3db7b137ccfd3743cb499c3bc342f1da5fcb21cc04b6da51c0002"
+    },
+    "data/book_B.json": {
+      "bytes": 19650,
+      "sha256": "9e6c68b0f837d2d1cacd3a732761bed476aa15a672a95b93cb4b63975c5cfc4d"
+    },
+    "data/book_C.json": {
+      "bytes": 19828,
+      "sha256": "466749bad826326abc95d90c18c281f29f236e343700d9ff1121bcd4e8a67619"
+    },
+    "data/literal_pairs.json": {
+      "bytes": 982,
+      "sha256": "40ad14ad8d6ef5f9baf4c73db8e33a54a6e1d669865fb9930a29f61fcaf04d6c"
+    }
+  },
+  "source_origins": {
+    "data/book_A.json": {
+      "git_blob": "ace95dcd9e89a2641862c57fa2e9042fa015b466",
+      "kind": "unchanged completed literal A book"
+    },
+    "data/book_B.json": {
+      "git_blob": "a0075e963c296422839a781fe4e9ea5c0b919977",
+      "kind": "unchanged public-admitted literal B book"
+    },
+    "data/book_C.json": {
+      "git_blob": "dd00a6e5e9fdaa16e0eedef389d94de5dd6bd305",
+      "kind": "exact native completed literal C book"
+    },
+    "data/literal_pairs.json": {
+      "git_blob": "6d98a54bab2867ad3a2176fa431d00b245571085",
+      "kind": "unchanged two literal H7 certificates"
+    }
+  }
+}

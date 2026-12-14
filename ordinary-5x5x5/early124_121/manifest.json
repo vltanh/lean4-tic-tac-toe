@@ -1,0 +1,117 @@
+{
+  "format": "five-cube-early124-121-v1",
+  "files": {
+    "tables/late93.json.gz": {
+      "bytes": 5832,
+      "sha256": "73b03793b18403840e3350279fb27ed6295b4a8c0c386f88aba7cd49e82beb2f"
+    },
+    "tables/late93.coverage.gz": {
+      "bytes": 7583,
+      "sha256": "a027d1e17fcd6ec4915a99fcc20ef02e169c14b17f696ebe22f20e5d053fe8ac"
+    },
+    "tables/early91_main.json.gz": {
+      "bytes": 40976,
+      "sha256": "dc285cb085498b8db31a80a5143a7df0f04f632ea100c1654642608a1de3a25f"
+    },
+    "tables/early91_main.coverage.gz": {
+      "bytes": 331572,
+      "sha256": "639a03736181eadae36b212f03b2f7386b0d35c7229a36b3b7d5338469b953b7"
+    },
+    "tables/early4_main.json.gz": {
+      "bytes": 62955,
+      "sha256": "5ab42a8a4fbcd642f45b6be87d17c400e0b970a731defa88ee63e3fe0d3641d9"
+    },
+    "tables/early4_main.coverage.gz": {
+      "bytes": 328212,
+      "sha256": "df3c56676349264321ee8c5a4fa6b5f42dda4b5d848d66a72e702097b3891d57"
+    },
+    "tables/early4_91.json.gz": {
+      "bytes": 5830,
+      "sha256": "10a61c1f20b7cc468c2879c4d259d85353e072cc378c9bdc6a1bb944de95a52d"
+    },
+    "tables/early4_91.coverage.gz": {
+      "bytes": 8007,
+      "sha256": "126d64025dc00e0cfa6feaadb064750368f593d36c1eb9edb9d475fd2111194b"
+    },
+    "tables/early4_64.json.gz": {
+      "bytes": 6171,
+      "sha256": "03401c18542c0204dbd5232ea8053dd794adcca18351448c41ddd8b05bea2687"
+    },
+    "tables/early4_64.coverage.gz": {
+      "bytes": 8097,
+      "sha256": "fcd0d52a9e87691b347e948e6a4af8e23d5d78e730af8cd5c39fb43757ee2bbd"
+    },
+    "tables/early91_axis_main.json.gz": {
+      "bytes": 40217,
+      "sha256": "d85e4d86ae1e56a743934a46ecbced43a79467949b6141a9fd1aedec05cc4fb9"
+    },
+    "tables/early91_axis_main.coverage.gz": {
+      "bytes": 294860,
+      "sha256": "b1a48f50794177cf8dfab15187a57a35d29164e9b2b9462ada0754b3974e015a"
+    },
+    "tables/early91_axis92.json.gz": {
+      "bytes": 4148,
+      "sha256": "f5ef0618b9b133877f3155319280116c1016210b59d830a4a26676fce1625283"
+    },
+    "tables/early91_axis92.coverage.gz": {
+      "bytes": 7167,
+      "sha256": "17185b81178689b99e2924566cc8bd055724fc787fdc3db1da2cc2888c5f89e2"
+    },
+    "tables/early91_axis9290.json.gz": {
+      "bytes": 634,
+      "sha256": "caff956bcd99970dfb1991877a427d42156228161882647a8358722586867e2c"
+    },
+    "tables/early91_axis9290.coverage.gz": {
+      "bytes": 158,
+      "sha256": "715bfa7cb36a48ceed5987bd05ea9e5089f259d02ebe13d4184ee1a36e56677a"
+    },
+    "tables/early91_axis63.json.gz": {
+      "bytes": 3846,
+      "sha256": "6e128bdf89a20f1a10b287b95f5055983c627323e33786b75acb2a0f95e1b4fe"
+    },
+    "tables/early91_axis63.coverage.gz": {
+      "bytes": 6698,
+      "sha256": "546de63dcaafa35d729915170c44caa5eec9e59f169b9b34a3d8cfe806bc1c73"
+    },
+    "tables/early91_axis6392.json.gz": {
+      "bytes": 638,
+      "sha256": "3720c91e11ccc1e9a0eb43085721c3b7a47daa9bbc2c5c82c14691246247f293"
+    },
+    "tables/early91_axis6392.coverage.gz": {
+      "bytes": 158,
+      "sha256": "1863145c7e2399d2d6dc2abcc6cad0cfdc2f1542a8367f223ded82fe333ee738"
+    },
+    "tables/early4_9193_axis.json.gz": {
+      "bytes": 5773,
+      "sha256": "ef9121beced544a107dd529c8d44af3a3cbfe08ef0745641ed85709c64eb4ea7"
+    },
+    "tables/early4_9193_axis.coverage.gz": {
+      "bytes": 7731,
+      "sha256": "955b4430ce379930c569ea26a0a91091faa1dba5be069ea837e3e81c030a9d16"
+    },
+    "tables/early4_9193_axis92.json.gz": {
+      "bytes": 740,
+      "sha256": "26fbc29618c7f8cf342f6d26b6a4ef607a9917039b68a8f25fb4474058fb06bd"
+    },
+    "tables/early4_9193_axis92.coverage.gz": {
+      "bytes": 160,
+      "sha256": "1d9dca2c831bcb1f4538b820da50a8d837145c6a64ae437719431d92d757691f"
+    },
+    "tables/early4_64_93_h8.json.gz": {
+      "bytes": 5922,
+      "sha256": "7d41f3b2dbe9679a1358cde968ba8e633fb4cd117c681605b9f885c6b49d0d76"
+    },
+    "tables/early4_64_93_h8.coverage.gz": {
+      "bytes": 6791,
+      "sha256": "5f82852524c2193fe4d72efafa4104c9d6135978bfbf2ba20db9c3ef00ccd04c"
+    },
+    "late_main4.json.gz": {
+      "bytes": 24509,
+      "sha256": "c7ce9941201d32516f941c8081210bf3a497ac28b4341510eeb4cc8c00cf94a2"
+    },
+    "late_four.json.gz": {
+      "bytes": 1017,
+      "sha256": "691288abfacbca958a636aa2f4d4acbcce803824dacef64f30aee98f4ed71fa4"
+    }
+  }
+}

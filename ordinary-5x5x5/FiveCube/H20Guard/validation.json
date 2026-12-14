@@ -1,0 +1,198 @@
+{
+  "format": "five-cube-h20-lean-validation-v1",
+  "complete": true,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "prior_repository_commit": "7bdd9e4d24ef619aaae9a0967b43efc21be7bde5",
+  "source_positions": 113,
+  "physical_guards": 2,
+  "local_games": 924,
+  "audited_declarations": 6889,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "finite_checks": "decide +kernel",
+  "stages": [
+    {
+      "stage": "local_and_leaf_checks",
+      "commands": [
+        [
+          "build",
+          "FiveCube.H20Guard.Local8"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves0"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves1"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves2"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves3"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves4"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves5"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves6"
+        ],
+        [
+          "build",
+          "FiveCube.H20Guard.Leaves7"
+        ],
+        [
+          "build",
+          "FiveCube"
+        ],
+        [
+          "env",
+          "lean",
+          "-j1",
+          "scripts/AuditGuard.lean"
+        ]
+      ],
+      "seconds": 239.899,
+      "all_exit_codes_zero": true,
+      "maximum_sampled_process_rss_kib": 1214452,
+      "maximum_sampled_process_tree_rss_kib": 1345528
+    },
+    {
+      "stage": "final_chained_build_and_audit",
+      "commands": [
+        [
+          "build",
+          "FiveCube"
+        ],
+        [
+          "env",
+          "lean",
+          "-j1",
+          "scripts/AuditGuard.lean"
+        ]
+      ],
+      "seconds": 95.505,
+      "all_exit_codes_zero": true,
+      "maximum_sampled_process_rss_kib": 1020724,
+      "maximum_sampled_process_tree_rss_kib": 1138788
+    }
+  ],
+  "measurement": {
+    "sampled_individual_rss_stop_bytes": 2147483648,
+    "sample_seconds": 0.1,
+    "hard_address_space_limit": false,
+    "includes_reused_build_dependencies": true
+  },
+  "input_files": {
+    "ordinary-5x5x5/FiveCube/BitboardDefense.lean": {
+      "bytes": 5689,
+      "sha256": "760b0fc1aa6c802706f36b4f180d14af4762fa0aa7262b6f5660b3a180bdd0dc"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves0.lean": {
+      "bytes": 31575,
+      "sha256": "4d5491a378f38ec8795006b14e9c33e611a7e053807d29307bcc7fb8e5ee37a3"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves1.lean": {
+      "bytes": 31620,
+      "sha256": "f0ad7baee0b5be21a2e13efb9a53499201815f58e8edb13deefd2aee72b8a91f"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves2.lean": {
+      "bytes": 31637,
+      "sha256": "fbae2fd6010a8689d12085f2f074b98b4e263732160d6ffde4cc1da54620f6b6"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves3.lean": {
+      "bytes": 31643,
+      "sha256": "ce5d3f5ac7cbc1ebb1b27f0453eecfa498b28da33c0d081e5982bf9f00e19586"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves4.lean": {
+      "bytes": 31641,
+      "sha256": "e07390b83e5de7dd4ddb2c5159a908b3d9c6e177fa841032f784ceba0b1f61dd"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves5.lean": {
+      "bytes": 31642,
+      "sha256": "05bc45369ac985e1fcb0cedd43bea43f5fe56bd72b2c2fff3c0c1b9c7fb513ea"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves6.lean": {
+      "bytes": 31754,
+      "sha256": "74259cbef944feca96eb758ad10b2c0a050bfa99172e52dd6713569c424ed71b"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Leaves7.lean": {
+      "bytes": 2182,
+      "sha256": "8d8679e65d816b961f143e976071ca4016bd9bfd2a359eedab24920288c2cf82"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local0.lean": {
+      "bytes": 62248,
+      "sha256": "41dc4f05d95efbe85f98ddc9d17802c92bf18fbdc45c9807d2f01fdf822ced96"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local1.lean": {
+      "bytes": 78930,
+      "sha256": "270db6fad104b3ef3fa4476eab4e1fcbc5a3b05bf73842c337a4e8a82a558000"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local2.lean": {
+      "bytes": 101992,
+      "sha256": "58601293fc428e22009e66a609331765f611f1ef1e04c73083820db9376d988d"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local3.lean": {
+      "bytes": 99010,
+      "sha256": "1c912ad76b0f7abb311d9775abc3a73f644cad819e1ea12aba70474cbebb90e5"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local4.lean": {
+      "bytes": 136136,
+      "sha256": "fafc471c5d64744569a3e86246545d2b9609a45862571edf652cff69f2da5acd"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local5.lean": {
+      "bytes": 159031,
+      "sha256": "09c5b7bc6fe01ac82ff7e311b441d1250c02ed3480ee902de75ed03dae5c7bb3"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local6.lean": {
+      "bytes": 100521,
+      "sha256": "bfb1751a707f4e7222660af492d76600c4497ee4ae81199d321972883610e2d8"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local7.lean": {
+      "bytes": 196269,
+      "sha256": "de391cd3127bf1d6c7891b7924c0d75ce203fffebef55491a44cac740710a153"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Local8.lean": {
+      "bytes": 47132,
+      "sha256": "41c7472ae9014428569fd09031a2aba6d9cb27d17dcea934b865ea4ff0237d94"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Positions.lean": {
+      "bytes": 1732,
+      "sha256": "c5e4a34259bb0f185c84ba5d8a3cc36a49a9b35daafc338bf1cd62ebf3a38847"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/Strategy.lean": {
+      "bytes": 3719,
+      "sha256": "0344e534827e447b70c00366d63d42acc16bccfb9cde54a8872070031250bc68"
+    },
+    "ordinary-5x5x5/FiveCube/H20Guard/generation.json": {
+      "bytes": 3177,
+      "sha256": "8c983e7a60a105b8fbae21314c28280d9af62d9962a6d313f81fae82823af478"
+    },
+    "ordinary-5x5x5/FiveCube/LocalDefense.lean": {
+      "bytes": 2124,
+      "sha256": "61e3a30cd3d01ddba33cccc47dbb6e0302db2fc7b23570c00a3299a7fb501b4b"
+    },
+    "ordinary-5x5x5/FiveCube/generate_h20_guard.py": {
+      "bytes": 13544,
+      "sha256": "bda28f2f6d68bd0d089039d1cfbd8c12c14aaf2c0a32dd62a1e049096e4350da"
+    },
+    "ordinary-5x5x5/scripts/AuditGuard.lean": {
+      "bytes": 985,
+      "sha256": "318a9012df9a2f995ff4baf1dbdd0bb7385112e716d70adf989ac220250df4e0"
+    }
+  },
+  "empty_board_claimed": false,
+  "earlier_opening_count_change": 0
+}

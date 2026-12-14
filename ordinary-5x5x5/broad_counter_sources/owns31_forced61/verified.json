@@ -1,0 +1,100 @@
+{
+  "base_x": [
+    0,
+    1,
+    31,
+    91,
+    104,
+    121
+  ],
+  "before_o": [
+    4,
+    20,
+    33,
+    43,
+    61,
+    62,
+    78
+  ],
+  "binding_sha256": "276c413c11ee2fa80d65064cd26c4ea8ccd183b218d54dd9922f9f14c5170c03",
+  "block": 61,
+  "complete": true,
+  "discovery_code_imported": false,
+  "earlier_opening_claimed": false,
+  "format": "BROAD-OWNS31-FORCED-VERIFIED-V1",
+  "fresh_all_local_games": true,
+  "fresh_every_terminal_matching": true,
+  "maximum_source_round": 8,
+  "original_allocations": 672,
+  "prior_source_theorem_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/__init__.py": {
+      "bytes": 63,
+      "sha256": "02216d789ce9a37546e2fe2b4f6c1a817f209ad1851084f5ce57291cafaea85f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/domains.py": {
+      "bytes": 1845,
+      "sha256": "9ce5ea3e8a36d3cbb960c2987fc5c0377e13427f9ac05abde80b691e51f01b10"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.coverage": {
+      "bytes": 24864,
+      "sha256": "c493644595562434e63c77aa0b91d689b12f31e0285e749da78f986d974a2589"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.json": {
+      "bytes": 50728,
+      "sha256": "309ba918bc6d1c4ae9947a6116fc8723a6be924b4bbdc0d8df6115f2edde054b"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/source.py": {
+      "bytes": 2950,
+      "sha256": "fe3cad4e185259f366bd78efd1ec4514d26bfde0a8a9dfeb4fea03a78e54e4d2"
+    },
+    "ordinary-5x5x5/broad_counter_sources/owns31_forced61/verify.py": {
+      "bytes": 3027,
+      "sha256": "8b1dadcf9201f78e2f9e98aaf00bd3bce5f57efad83aadf84d60386aac5af25e"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "pure_terminal_certificates_only": true,
+  "runtime_state_restored": true,
+  "saved_matching_imported": false,
+  "source_positions": 6216
+}

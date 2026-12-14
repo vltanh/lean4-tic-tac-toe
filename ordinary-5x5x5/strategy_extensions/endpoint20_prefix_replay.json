@@ -1,0 +1,132 @@
+{
+  "format": "endpoint20-prefix-v1",
+  "complete": true,
+  "complete_fourth_roots": [
+    [
+      1,
+      4,
+      20,
+      120
+    ],
+    [
+      1,
+      4,
+      100,
+      120
+    ]
+  ],
+  "actual_first_fifth_replies": 234,
+  "normal": {
+    "fourth_roots": [
+      [
+        1,
+        4,
+        20,
+        120
+      ],
+      [
+        1,
+        4,
+        100,
+        120
+      ]
+    ],
+    "normal_fifth_roots": 116,
+    "exceptional_fifth_roots": 1,
+    "normal_unordered_X6_states": 6670,
+    "normal_ordered_X6_histories": 13340,
+    "two_counter_sources_each": 6441,
+    "distinct_forced_X6_states": 6,
+    "forced_ordered_X6_histories": 12,
+    "maximum_exterior_blocks": 1,
+    "normal_handoff_by_O8_if_sources_complete": true,
+    "source_premises_supplied": false,
+    "empty_board_solution_claimed": false,
+    "complete_normal_fifth_continuations": 116,
+    "fresh_left_source_responses": 6441,
+    "fresh_right_source_responses": 6441,
+    "ordered_normal_X6_histories_bound_by_sets": 13340,
+    "normal_pending_handoffs": 6435,
+    "exact_direct_next_bindings": 25764,
+    "actual_direct_next_replies": 456,
+    "actual_forced_next_replies": 678,
+    "forced_O7_handoffs": 12,
+    "forced_O8_handoffs": 666,
+    "actual_collision_next_replies": 113,
+    "actual_counter_wins": 2,
+    "actual_reflected_full_routes": 5,
+    "complete_fourth_roots_claimed": 0,
+    "exceptional_fifth_replayed_here": false,
+    "left_restricted_source_freshly_replayed": true,
+    "full_246905_source_theorem_assumed": false
+  },
+  "exception": {
+    "complete": true,
+    "complete_exceptional_fifth_roots": 1,
+    "base_x": [
+      1,
+      4,
+      20,
+      120,
+      124
+    ],
+    "before_O5": [
+      0,
+      33,
+      62,
+      91
+    ],
+    "actual_O5": 24,
+    "canonical_source_positions": 338,
+    "book_allocations": {
+      "virtual43": 19,
+      "virtual81": 24,
+      "early100": 43
+    },
+    "double_allocations": 1,
+    "maximum_local_cells": 14,
+    "quiet_O7_pair_forcings": 12402,
+    "voluntary_O7_handoffs": 224,
+    "forced_O7_blocks": 30,
+    "single_O7_handoffs": 224,
+    "double_O7_handoffs": 2,
+    "early100_O7_handoffs": 113,
+    "quiet_pending_routes_replayed": 112,
+    "delayed_routes_counted": {
+      "quiet_O9_handoffs": 3270,
+      "O8_handoffs": 60
+    },
+    "delayed_pending_routes_replayed": 30,
+    "later_replies_replayed": 2,
+    "maximum_exterior_blocks": 1,
+    "latest_handoff_or_actual_win": 9,
+    "literal_bytes": 4694,
+    "literal_sha256": "556283ee101757ece0be66e3cf258d953f02dcc820f53d88eab4b7d417484219",
+    "saved_coverage_or_matching_used": false,
+    "large_source_archive_used": false,
+    "empty_board_solution_claimed": false,
+    "Lean_formalization_claimed": false
+  },
+  "actual_reflected_exception_routes": 4,
+  "latest_handoff_or_actual_win": 9,
+  "proof_inputs": {
+    "endpoint20_prefix.py": "9a1a74af1f7b6d9c240695796c5f8d22072b0fd9f560caab207ff216bb67310a",
+    "endpoint20_opposite_source.py": "06ca8f6f6ac1601ebc307b56d3b597cc3861d5683fcfb103c39ec796ff6ff3f7",
+    "endpoint20_opposite_source.json": "417106d76fc48328c44200d915e0540a4224fd211f57d81d0054fe7ec1592be3",
+    "endpoint20_interception.py": "257ba1a4b25a56d2fa63d2cba7469790df3f423548ec78607c81ae23b9b2e61f",
+    "endpoint20_interception.json": "556283ee101757ece0be66e3cf258d953f02dcc820f53d88eab4b7d417484219",
+    "global_quiet_double_complete.py": "f1eb91c094142bf1f9ace180437939fb2e82afa02a1c110fa3cce99d2e28276c",
+    "global_quiet_double_complete.manifest.json": "3550e04cdfdf26b01a555b7c934cdae14917e99f146336961cf872a2317f9fbf",
+    "global_quiet_double_complete.json.gz": "66a84fa8714e5b4967fc3bb2b7d58cfbe8817082f744dcba93717a2183ff30d8",
+    "global_quiet_double_complete.coverage.gz": "e7042788e653f41becdad9a4e3f5c10c7316e095b31a6ca3ffaeb86cb66045d0",
+    "global_quiet_double_counter_pair.py": "cbe37a8f24795854133952b5f6682a128f6537e1b94ad7b3b2bc417f822819b3",
+    "opening_transport_double.py": "d8e06482fd169dedd5cd6df660d157a9b413440d0ad4c30e9fc7bad8c389a929",
+    "threat_closure_geometry.py": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4",
+    "threat_closure_replay.py": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2",
+    "../three_round/verify.py": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78",
+    "../four_round/verify.py": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+  },
+  "large_246905_source_theorem_assumed": false,
+  "empty_board_solution_claimed": false,
+  "Lean_formalization_claimed": false
+}

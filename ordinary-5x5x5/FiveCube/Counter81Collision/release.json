@@ -1,0 +1,72 @@
+{
+  "bounded_handoff_formalized": false,
+  "complete": true,
+  "file_count": 14,
+  "files": {
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Audit.lean": {
+      "bytes": 978,
+      "sha256": "3e9ed6b2f39fd94eddd6de144edcd314bb2c91a9ac9821cc51926677b36b6bff"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local0.lean": {
+      "bytes": 63467,
+      "sha256": "f5c23a6a770e37ebd385a9046f27f6483c461f9fd2cbdd15666f2c40fc7f2a8f"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local1.lean": {
+      "bytes": 89014,
+      "sha256": "3951d3f281119c8bc6b9ccbde607f86472e4b36053028355734c42f39c025363"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local2.lean": {
+      "bytes": 122810,
+      "sha256": "3b2df5c9984e2cdc1d33876578ae03f8a1ff27decf6b0bf9bc38d0eae307b27d"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local3.lean": {
+      "bytes": 106795,
+      "sha256": "83597a3a75fa2f488c9bd0c108fdf1369ad05f406a67e8cb0f32614d9ec5f647"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Positions.lean": {
+      "bytes": 9532,
+      "sha256": "815c677b649c39c069679213b7525fa6cb2445e226ad2eb0954905515874ca2c"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/README.md": {
+      "bytes": 4004,
+      "sha256": "e23fb3cee7901a46b27bd12594f189edec44f7e875adc216f9a3d714a8cecbd8"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Sources.lean": {
+      "bytes": 33973,
+      "sha256": "60aaf27b943f667ab04d4d1ee33a1e469e982b2cd38c3c18a050e231ed0d9bf2"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Strategy.lean": {
+      "bytes": 22060,
+      "sha256": "91f98afebd4f5498db4b2f4dbb1a68db7d03171bda102047ceeebeec15e77966"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/generate.py": {
+      "bytes": 21849,
+      "sha256": "3648cc903455b3b2ce9dbd505d8b12ee34acddedd84ecf4058fd2866bb726b7f"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/generated.json": {
+      "bytes": 19268,
+      "sha256": "0dd1fdfc19dd4a167a36e73b839504b0e5d679232222c0cd986d8622cda7b02c"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/verified.json": {
+      "bytes": 7495,
+      "sha256": "7e2e859c45cb521aea03adf4f7e5fb87f19c8184a0a02ff5384e971e2bac22c4"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/verify.py": {
+      "bytes": 5010,
+      "sha256": "4baf40f59dba587406e7db9245ab3cde5697a304787ac44bb717611dca49efe5"
+    },
+    "ordinary-5x5x5/FiveCube/ForcedCounter.lean": {
+      "bytes": 4228,
+      "sha256": "b772be56153394f07f01bbbf528b3018d6838d416fc59bcea1efdca9d5b4367b"
+    }
+  },
+  "format": "COUNTER81-COLLISION-LEAN-RELEASE-V1",
+  "full_opening_complete": false,
+  "lean_kernel_checked": true,
+  "scope": "Exact ordinary nonloss from the stated six-X/five-O position and four retimed entries",
+  "total_bytes": 510483,
+  "verification_receipt": {
+    "bytes": 7495,
+    "sha256": "7e2e859c45cb521aea03adf4f7e5fb87f19c8184a0a02ff5384e971e2bac22c4"
+  }
+}

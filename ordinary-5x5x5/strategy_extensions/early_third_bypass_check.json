@@ -1,0 +1,24 @@
+{
+  "format": "early-third-bypass-independent-v1",
+  "carriers": 109,
+  "motions": 192,
+  "independent_third_roots": 267,
+  "exact_set_sha256": "2eabef8e1fb6e0f31288514388b5e276d90461e085d4661934e21011c05cdc3b",
+  "complete_source_pair_frames": {
+    "two_round": 12,
+    "two_round_121": 3
+  },
+  "actual_pair121_fourth_adapter_bindings": 357,
+  "actual_early124_fifth_adapter_bindings": 351,
+  "new_endpoint_third_geometry": {
+    "third_roots": 1,
+    "legal_X4_moves": 119,
+    "retimed_fourth_children": 118,
+    "exceptional_fourth_X": 91,
+    "exceptional_O4": 124,
+    "exceptional_post_X5_live_X_bound": 3
+  },
+  "complete_source_policies_are_explicit_premises": true,
+  "source_archives_replayed_here": false,
+  "empty_board_solution_claimed": false
+}

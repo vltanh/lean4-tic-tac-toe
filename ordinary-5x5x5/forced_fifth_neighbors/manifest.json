@@ -1,0 +1,76 @@
+{
+  "format": "five-cube-forced-fifth-neighbors-v1",
+  "maximum_round": 9,
+  "roots": {
+    "122": {
+      "auxiliary_positions": 246790,
+      "direct_eighth_replies": 246782,
+      "complete_ninth_books": 8,
+      "ninth_responses": 872
+    },
+    "123": {
+      "auxiliary_positions": 246790,
+      "direct_eighth_replies": 246786,
+      "complete_ninth_books": 4,
+      "ninth_responses": 436
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 5072,
+      "sha256": "5955b4966edf901483f902466961a84828c4264ac4f880624146eecd1dcbf1a7"
+    },
+    "h122_a.coverage.gz": {
+      "bytes": 6308,
+      "sha256": "d4381860a89dc69fb9e517d0055989fed3a717aee0b3c29ab9bd8107c054ddb2"
+    },
+    "h122_ac.coverage.gz": {
+      "bytes": 143,
+      "sha256": "4f4c5c237034836b0cf1cbeae60178f4ff8331e9f35162d5c76187a1ee87043f"
+    },
+    "h122_b.coverage.gz": {
+      "bytes": 6854,
+      "sha256": "8223520821dbf2c9ab64076e3111623dd5cf6cae3721c4baf455d0addafab06b"
+    },
+    "h122_bc.coverage.gz": {
+      "bytes": 155,
+      "sha256": "cdf1db65f239f0a146c687e0a45c0ffd72927afa97cc5289237ace3ad3825fea"
+    },
+    "h122_main.coverage.gz": {
+      "bytes": 280115,
+      "sha256": "881306d5c8001414ca0500d16d9cd1d9282d3092ea8b75095f5c87d14e83143e"
+    },
+    "h123_a.coverage.gz": {
+      "bytes": 6300,
+      "sha256": "86799d3c55df4b2b19c56767b957d08112018012c02e8951026b2f06fb9d908b"
+    },
+    "h123_ac.coverage.gz": {
+      "bytes": 148,
+      "sha256": "1ab4b6860063701c4e838399f242878a5a79633ac9df37157bbb85ecb232f77e"
+    },
+    "h123_b.coverage.gz": {
+      "bytes": 6904,
+      "sha256": "457a0dcadf0db4637cf9cb625146eea5e1951101ecee9f1e90605190a731e0b0"
+    },
+    "h123_bc.coverage.gz": {
+      "bytes": 151,
+      "sha256": "027238b70d104f636df5c455e97b5cb32ebe60e2533b2af4c3f6b218f05fd593"
+    },
+    "h123_main.coverage.gz": {
+      "bytes": 304241,
+      "sha256": "159b0b7c0e3450a8c3e82405d59707dadda902cafe4a8e3291589e3772703d3a"
+    },
+    "strategy.json.gz": {
+      "bytes": 104559,
+      "sha256": "e300c45904219c1f10a73dc28f6d4c0cea3f28ed0f5d346aad4afeb02de9670c"
+    },
+    "strategy.py": {
+      "bytes": 7227,
+      "sha256": "cf9ce605b091b413ce6a79b4b5522c4e9b2219c876725e2eedabdc995f5a8dca"
+    },
+    "verify.py": {
+      "bytes": 13980,
+      "sha256": "19a629f2ee83f12b427e8a1fd81f8ba3e2733c82717c8401704735d403337f49"
+    }
+  }
+}

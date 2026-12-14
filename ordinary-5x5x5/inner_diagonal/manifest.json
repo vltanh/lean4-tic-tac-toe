@@ -1,0 +1,40 @@
+{
+  "format": "five-cube-inner-diagonal-v1",
+  "max_round": 8,
+  "nonwinning_positions": 6913217,
+  "x_win_exclusions": 11,
+  "files": {
+    "README.md": {
+      "bytes": 3862,
+      "sha256": "186227e11cabc1466cd5c06cb31bf676c00d11d62fe9117b022a1d6a572ae605"
+    },
+    "first.coverage.gz": {
+      "bytes": 8145444,
+      "sha256": "71f68c8a8f41c49d9a5b6f555f3eaed3c2831bce62c3d7b98cce218d98d97126"
+    },
+    "first.json.gz": {
+      "bytes": 342350,
+      "sha256": "c7f75d150c3336005101ae08fc8f9f62e7c66adfa5581eebb54b54ec1d49c6f2"
+    },
+    "second.coverage.gz": {
+      "bytes": 289578,
+      "sha256": "7a66c50316f3142975dcedf6708a397e86adc30975899cbf32fea5c2b2a5b313"
+    },
+    "second.json.gz": {
+      "bytes": 62732,
+      "sha256": "02e2e20500fa1aed5b38b2ee5412996dde479de429063d4d119219d9a307a323"
+    },
+    "third.coverage.gz": {
+      "bytes": 7091,
+      "sha256": "680cdc375a8491dac9a1ea2e4e0e6eb043050f1dcf91674f0127cd604a3a1d8c"
+    },
+    "third.json.gz": {
+      "bytes": 7726,
+      "sha256": "7c1b249ce901c3aedd93a22f632c6ba9c48585c424031825125fe8679a520d5e"
+    },
+    "verify.py": {
+      "bytes": 4458,
+      "sha256": "561f2b51d8d17384bfc189ffe13552cbf1ff56a0388cd207c29e5418950b8b03"
+    }
+  }
+}

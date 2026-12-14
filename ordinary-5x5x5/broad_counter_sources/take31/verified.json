@@ -1,0 +1,250 @@
+{
+  "actual": {
+    "actual_X6_X7_histories": 740263,
+    "all_future_play_histories_executed": false,
+    "all_pre_handoff_moves_executed": true,
+    "arrivals_sha256": "4e4d6f83da65a094c4bbff0d2983bb6fca25336bbae820a283cf6becd388b1db",
+    "complete": true,
+    "complete_sample_binding_sha256": "8824fa16e3c813a380547af464e79045f7ecd1f3b65969311044e1de266196e8",
+    "counts_including_sample_play": {
+      "actual_O10": 8,
+      "actual_O11": 8,
+      "actual_O12": 8,
+      "actual_O13": 8,
+      "actual_O14": 8,
+      "actual_O15": 8,
+      "actual_O16": 8,
+      "actual_O17": 8,
+      "actual_O18": 8,
+      "actual_O19": 8,
+      "actual_O20": 8,
+      "actual_O21": 8,
+      "actual_O22": 8,
+      "actual_O23": 8,
+      "actual_O24": 8,
+      "actual_O25": 8,
+      "actual_O26": 8,
+      "actual_O27": 8,
+      "actual_O28": 8,
+      "actual_O29": 8,
+      "actual_O30": 8,
+      "actual_O31": 8,
+      "actual_O32": 8,
+      "actual_O33": 8,
+      "actual_O34": 8,
+      "actual_O35": 8,
+      "actual_O36": 8,
+      "actual_O37": 8,
+      "actual_O38": 8,
+      "actual_O39": 8,
+      "actual_O40": 8,
+      "actual_O41": 8,
+      "actual_O42": 8,
+      "actual_O43": 8,
+      "actual_O44": 8,
+      "actual_O45": 8,
+      "actual_O46": 8,
+      "actual_O47": 8,
+      "actual_O48": 8,
+      "actual_O49": 8,
+      "actual_O50": 8,
+      "actual_O51": 8,
+      "actual_O52": 8,
+      "actual_O53": 8,
+      "actual_O54": 8,
+      "actual_O55": 8,
+      "actual_O56": 8,
+      "actual_O57": 8,
+      "actual_O58": 8,
+      "actual_O59": 8,
+      "actual_O60": 8,
+      "actual_O61": 8,
+      "actual_O62": 16,
+      "actual_O7": 740263,
+      "actual_O8": 1780,
+      "actual_O9": 8,
+      "actual_X6_X7_histories": 740263,
+      "actual_book_responses": 1776,
+      "actual_calls": 742483,
+      "initial_quiet_X6": 6551,
+      "sample_complete_plays": 8,
+      "sample_permanent_replies": 444,
+      "sample_terminal_DRAW": 8,
+      "unique_book_X7": 16,
+      "unique_direct_X7": 246888
+    },
+    "excluded_X_win_index": 55752,
+    "finite_binding_sha256": "4ab3be5d1d9c64d3b1625c8738c4988bfec9401abf301e8e58a10a60eaf5aa90",
+    "finite_counts": {
+      "actual_O7": 740263,
+      "actual_O8": 1776,
+      "actual_X6_X7_histories": 740263,
+      "actual_book_responses": 1776,
+      "actual_calls": 742039,
+      "initial_quiet_X6": 6551,
+      "unique_book_X7": 16,
+      "unique_direct_X7": 246888
+    },
+    "format": "BROAD-TAKE31-ACTUAL-VERIFIED-V1",
+    "initial_quiet_X6": 6551,
+    "maximum_finite_handoff_round": 8,
+    "permanent_continuation_uses_pure_defense_theorem": true,
+    "predecessor_multiplicities": {
+      "2": 449,
+      "3": 246455
+    },
+    "unique_X7_states": 246904
+  },
+  "actual_H8_terminal_sha256": "9269eab6cdf4b508c7fb81e3596352452416ae540d12616b2d13cea60fca9aed",
+  "actual_X6_X7_histories": 740263,
+  "classification_sha256": "3851c9d08c5b0b998329a9f8fea746779d231a1f7f21ee32dc385ba4bc1abb9a",
+  "complete": true,
+  "complete_H8_books": 16,
+  "complete_actual_controller_gate": true,
+  "direct_source_positions": 246888,
+  "discovery_modules_imported": false,
+  "excluded_X_win": [
+    0,
+    1,
+    26,
+    52,
+    78,
+    91,
+    104
+  ],
+  "excluded_X_win_index": 55752,
+  "format": "BROAD-TAKE31-VERIFIED-V1",
+  "fresh_H8_terminals": 1776,
+  "fresh_all_original_local_games": true,
+  "fresh_every_book_terminal": true,
+  "fresh_every_direct_matching": true,
+  "initial_quiet_X6": 6551,
+  "lean_kernel_checked": false,
+  "maximum_source_round": 8,
+  "native": {
+    "Hall_cross_checks": 246888,
+    "complete_direct_and_late_binding": true,
+    "current_fours": 388,
+    "direct_forced_replies_checked": 372,
+    "direct_positions": 246888,
+    "excluded_X_win_index": 55752,
+    "fresh_direct_matchings": 246888,
+    "late_leaf_proof_delegated_to_Python": true,
+    "late_positions": 16,
+    "nonwinning_positions": 246904,
+    "quiet_forks": 6,
+    "quiet_positions": 246510,
+    "raw_positions": 246905,
+    "unsupported_Hall_matching_only": 0,
+    "used_originals": 11240
+  },
+  "original_witness_sha256": "1478f5129a23439f309578a2a088d9e17cd574486e8bcfa2a6ff25d61f38753a",
+  "prior_source_receipt_used": false,
+  "proof_inputs": {
+    "ordinary-5x5x5/broad_counter_sources/__init__.py": {
+      "bytes": 81,
+      "sha256": "f7ddd363e9f07d1face5f9901d184213dfae07681de2a84cb01aed8cfa2236de"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/__init__.py": {
+      "bytes": 74,
+      "sha256": "e600fa65893fb2b7d326c9c6fb06a8d41977b2fb10eec1fb80396678dc8e49e3"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/actual.py": {
+      "bytes": 6634,
+      "sha256": "dd567b85f33f4ec5beeb7db929941ef017fad064b28f0a51067b84dd27fdf0aa"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/controller.py": {
+      "bytes": 3068,
+      "sha256": "6f02b20125112f7071b205f4daa061403208af6412b504a163da6d7df1025f52"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/domains.py": {
+      "bytes": 5159,
+      "sha256": "b9ebc91a797bd3bcf4779f85232cee8e86ad7462be4bb7d39840cefb96b8ec98"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/source.coverage": {
+      "bytes": 987620,
+      "sha256": "064ce8258974c5366fd071a90a520488057c122b200f333ff9b9fabc29a5126a"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/source.json": {
+      "bytes": 806656,
+      "sha256": "f2bee74a3a9feb539f38cd659cc0c52df5f15200bf452cc435d4cda2a279d5f5"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/source.py": {
+      "bytes": 9666,
+      "sha256": "6c8a3a95526f994a8f92e8088c0f52ad518e0ec3cf80f6c80409023513cfaf88"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/source_check.cpp": {
+      "bytes": 7577,
+      "sha256": "0337b8d620523ed0062bc1fc82ca6373149ab8bca0d1e539add2aeafeeef8b73"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/source_late.json": {
+      "bytes": 108068,
+      "sha256": "b6049a8288414181a56ce4bfd62322d8e1372e2e035d06eed874d1deab4d501f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/take31/verify.py": {
+      "bytes": 9403,
+      "sha256": "7ba7347da1eb6cfd31bbb4067460c011d626eaa4293eb875c07dbbcde0e5df38"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/__init__.py": {
+      "bytes": 72,
+      "sha256": "b4caeb4cb083d75de932906a26517ba2b739d1254b32c96fce5c4e82ef648800"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "raw_positions": 246905,
+  "retained_originals": 11240,
+  "runtime_aliases_counters_and_AS_restored": true,
+  "saved_matching_or_minimax_answers_used": false,
+  "source_positions": 246904
+}

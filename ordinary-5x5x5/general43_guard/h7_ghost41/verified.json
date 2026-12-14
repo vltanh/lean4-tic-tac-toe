@@ -1,0 +1,342 @@
+{
+  "Hall_and_matching_agree": true,
+  "actual_source_calls": 1024,
+  "all_actual_matchings_fresh": true,
+  "all_local_games_fresh": true,
+  "all_terminal_leaves_pure": true,
+  "complete_exact_source": true,
+  "complete_fifth_controller": false,
+  "complete_third_controller": false,
+  "continued_pure_handoffs": 8,
+  "deferred_H7_positions": 9,
+  "direct_H7_positions": 6432,
+  "discovery_code_imported": false,
+  "files": {
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/general43_guard/__init__.py": {
+      "bytes": 62,
+      "sha256": "8b3927933adfc309e3abc4be1aa8dcc9aa663dfbb1b5fee3863c621fcf993514"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/__init__.py": {
+      "bytes": 58,
+      "sha256": "e1d37cca36750cc580793f4bd81a794140a434f5d9f0452aa17eb1369fa65bd5"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/domains41.py": {
+      "bytes": 3371,
+      "sha256": "310700aaa02bcda6dbafefe6bf35f6bd5700bff58256668691e88ca2d8450657"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/late.json": {
+      "bytes": 59128,
+      "sha256": "dc3ccbbc022314217e2db3d6276b92b6b7ad79b50f85c373552c36bc01a1715f"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/source41.py": {
+      "bytes": 5552,
+      "sha256": "f06c919b3352479169a94616df8a4696844c7c9b7ce2c74719a63849814b9bf6"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/table.coverage": {
+      "bytes": 25764,
+      "sha256": "33b495a1e7298a807691b9a29a2b12866c6fe828a6bd520c5f8493afac16ee3a"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/table.json": {
+      "bytes": 39617,
+      "sha256": "5909512ce66025c95cf095d6aa76198ce15552be8aa535494d33083b7f0570f5"
+    },
+    "ordinary-5x5x5/general43_guard/h7_ghost41/verify41.py": {
+      "bytes": 6204,
+      "sha256": "6935a2afb1dfbcbbae63d7ced190fbe021d4cf02479eafbc38d982e21702d7da"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "format": "GENERAL-SWAPPED43-GHOST41-VERIFIED-V1",
+  "geometry": {
+    "base_x": [
+      0,
+      1,
+      41,
+      43,
+      91
+    ],
+    "before_o6": [
+      4,
+      20,
+      33,
+      62,
+      83,
+      104
+    ],
+    "double_fours": 0,
+    "fixed_live_incidence": 2,
+    "forced_H8_double_four_positions": [],
+    "forced_positions": [
+      {
+        "extra": [
+          40,
+          42
+        ],
+        "index": 665,
+        "postblock_live_incidence": 2,
+        "reply7": 44,
+        "x7": [
+          0,
+          1,
+          40,
+          41,
+          42,
+          43,
+          91
+        ]
+      },
+      {
+        "extra": [
+          40,
+          44
+        ],
+        "index": 701,
+        "postblock_live_incidence": 2,
+        "reply7": 42,
+        "x7": [
+          0,
+          1,
+          40,
+          41,
+          43,
+          44,
+          91
+        ]
+      },
+      {
+        "extra": [
+          42,
+          44
+        ],
+        "index": 702,
+        "postblock_live_incidence": 2,
+        "reply7": 40,
+        "x7": [
+          0,
+          1,
+          41,
+          42,
+          43,
+          44,
+          91
+        ]
+      },
+      {
+        "extra": [
+          31,
+          61
+        ],
+        "index": 1458,
+        "postblock_live_incidence": 2,
+        "reply7": 121,
+        "x7": [
+          0,
+          1,
+          31,
+          41,
+          43,
+          61,
+          91
+        ]
+      },
+      {
+        "extra": [
+          16,
+          66
+        ],
+        "index": 1666,
+        "postblock_live_incidence": 2,
+        "reply7": 116,
+        "x7": [
+          0,
+          1,
+          16,
+          41,
+          43,
+          66,
+          91
+        ]
+      },
+      {
+        "extra": [
+          19,
+          67
+        ],
+        "index": 1727,
+        "postblock_live_incidence": 2,
+        "reply7": 115,
+        "x7": [
+          0,
+          1,
+          19,
+          41,
+          43,
+          67,
+          91
+        ]
+      },
+      {
+        "extra": [
+          19,
+          115
+        ],
+        "index": 5372,
+        "postblock_live_incidence": 2,
+        "reply7": 67,
+        "x7": [
+          0,
+          1,
+          19,
+          41,
+          43,
+          91,
+          115
+        ]
+      },
+      {
+        "extra": [
+          67,
+          115
+        ],
+        "index": 5415,
+        "postblock_live_incidence": 2,
+        "reply7": 19,
+        "x7": [
+          0,
+          1,
+          41,
+          43,
+          67,
+          91,
+          115
+        ]
+      },
+      {
+        "extra": [
+          16,
+          116
+        ],
+        "index": 5473,
+        "postblock_live_incidence": 2,
+        "reply7": 66,
+        "x7": [
+          0,
+          1,
+          16,
+          41,
+          43,
+          91,
+          116
+        ]
+      },
+      {
+        "extra": [
+          66,
+          116
+        ],
+        "index": 5518,
+        "postblock_live_incidence": 2,
+        "reply7": 16,
+        "x7": [
+          0,
+          1,
+          41,
+          43,
+          66,
+          91,
+          116
+        ]
+      },
+      {
+        "extra": [
+          31,
+          121
+        ],
+        "index": 6022,
+        "postblock_live_incidence": 2,
+        "reply7": 61,
+        "x7": [
+          0,
+          1,
+          31,
+          41,
+          43,
+          91,
+          121
+        ]
+      },
+      {
+        "extra": [
+          61,
+          121
+        ],
+        "index": 6049,
+        "postblock_live_incidence": 2,
+        "reply7": 31,
+        "x7": [
+          0,
+          1,
+          41,
+          43,
+          61,
+          91,
+          121
+        ]
+      }
+    ],
+    "quiet_fork_positions": [],
+    "source_completeness_claim": false,
+    "total": 6441,
+    "winning_X_positions": 0
+  },
+  "maximum_source_round": 8,
+  "ordinary_OWIN_shortcuts_in_source": 0,
+  "positions": 6441,
+  "pure_H8_replies": 999,
+  "runtime_restored": true,
+  "saved_semantic_answers_used": false,
+  "winning_X_exclusions": 0
+}

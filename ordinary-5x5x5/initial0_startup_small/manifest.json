@@ -1,0 +1,28 @@
+{
+  "format": "initial0-startup-small-v1",
+  "files": {
+    "source.json.gz": {
+      "bytes": 9509,
+      "sha256": "e91137abdb63d28a40987dd2c10cae08c67a6f38c7d4a0ef96dd86cbbaa7ac8c",
+      "raw_bytes": 42454,
+      "raw_sha256": "ca75ceb411e5b33a9b0c48c900ef5931dd25458431a6869dd5854898300165d7"
+    },
+    "source.coverage.gz": {
+      "bytes": 7511,
+      "sha256": "3a56c68d2d1c439f716de23fed68e96a860223e830ee1e8c3f3dd91b32cc2681",
+      "raw_bytes": 25764,
+      "raw_sha256": "5e640a0520ec532ed2c6c815fc7ff8089877821e9b20f6ad848cdf4e307d4a69"
+    },
+    "reserves.json.gz": {
+      "bytes": 6138,
+      "sha256": "ce9d79317cba487ba36db849f61ba96bf1b1b9e105e624fb818d8fd38fadf387",
+      "raw_bytes": 65381,
+      "raw_sha256": "793c3c684b1f6ec7e10e3101a3341afba31246958b3855e53fd5642376bd9643"
+    }
+  },
+  "source_positions": 6441,
+  "direct_positions": 6431,
+  "deferred_positions": 10,
+  "later_replies": 1110,
+  "maximum_round": 8
+}

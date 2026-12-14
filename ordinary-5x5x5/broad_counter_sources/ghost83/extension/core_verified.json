@@ -1,0 +1,105 @@
+{
+  "all_actual_matchings_fresh": true,
+  "complete_subset": true,
+  "direct_positions": 221827,
+  "format": "BROAD83-PURE-CORE-VERIFIED-V1",
+  "fresh_originals": 5861,
+  "locals_cold_started": true,
+  "native": {
+    "Hall_agreement_checks": 221827,
+    "X_wins": 2,
+    "complete_subset": true,
+    "current_fours": 706,
+    "fresh_actual_matchings": 221827,
+    "ghost": 83,
+    "quiet_forks": 6,
+    "raw_positions": 240464,
+    "safe_positions": 239750,
+    "unproved_safe_zeros": 17923,
+    "unsupported_Hall_matching_only": 0,
+    "used_originals": 5861,
+    "whole_source_complete": false
+  },
+  "proof_inputs": {
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/__init__.py": {
+      "bytes": 71,
+      "sha256": "76d5f396d008fefc83634ced6f6991b9d1fb3ac5ece878dcf3af5640e02c4873"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.coverage": {
+      "bytes": 961856,
+      "sha256": "19898713f459bb61b044e79f3a080973777a061626c261fff18b9e8e0d09bd59"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.json": {
+      "bytes": 287185,
+      "sha256": "bcef1ea744db2cd6da7d98f4775e6b281635dd5a8978b46cc71b70f96fd2b89f"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core.py": {
+      "bytes": 3072,
+      "sha256": "06b6ad250b24519285c347873668005512957f742df6ae22e3a5f6b344dd369e"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/core_check.cpp": {
+      "bytes": 5548,
+      "sha256": "5a9a90e6c7ab460c43a0306a480591edd9aca8fd08bcaf24113b2fd9556ca921"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/domains.py": {
+      "bytes": 4464,
+      "sha256": "a9ee7e836d5676b487e725fd23df0e33723b2639efb97cd4b5d103eebe7261eb"
+    },
+    "ordinary-5x5x5/broad_counter_sources/ghost83/extension/verify_core.py": {
+      "bytes": 3076,
+      "sha256": "7a24ef84628dfd816f4d97ce1b3f40d0062f04fd974ab365f34163dcbafbc211"
+    },
+    "ordinary-5x5x5/bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "safe_zero_positions": 17923,
+  "scope": "Only exact positive-token H7 entries. Safe zero tokens remain unproved by this core.",
+  "verifier_state_and_resource_limit_restored": true,
+  "whole_source_complete": false
+}

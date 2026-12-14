@@ -1,0 +1,36 @@
+name: Last4 primary sources
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_primary_sources.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_primary_sources.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  primary:
+    name: Replay last4 primary${{ matrix.ghost }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        ghost: [41, 83]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Fresh local games, every actual matching and complete move bindings
+        run: python3 -B -u ordinary-5x5x5/last4_sources/verify.py --ghost "${{ matrix.ghost }}" --report /tmp/last4-primary-verified.json
+      - name: Compare the deterministic completed-source receipt
+        run: diff -u "ordinary-5x5x5/last4_sources/ghost${{ matrix.ghost }}/verified.json" /tmp/last4-primary-verified.json

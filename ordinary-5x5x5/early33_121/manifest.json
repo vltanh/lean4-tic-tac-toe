@@ -1,0 +1,56 @@
+{
+  "format": "five-cube-early33-121-v1",
+  "max_round": 8,
+  "root_positions": 117,
+  "histories": 1520415,
+  "tables": {
+    "main": {
+      "positions": 246905,
+      "direct": 246873,
+      "later_books": 32,
+      "supports": 5659
+    },
+    "midpoint_collision": {
+      "positions": 6441,
+      "direct": 6441,
+      "later_books": 0,
+      "supports": 740
+    },
+    "endpoint_collision": {
+      "positions": 113,
+      "direct": 113,
+      "later_books": 0,
+      "supports": 31
+    }
+  },
+  "files": {
+    "main.json.gz": {
+      "bytes": 50481,
+      "sha256": "4a9c68287cdc2c9139ae4a69db7f027b4424b18b034ce4dbe22bc7ea13336dfe"
+    },
+    "main.coverage.gz": {
+      "bytes": 336021,
+      "sha256": "fc35097a9d44711ced84d3f0067e7b5600fdbb21b95ba05db8e87d2c04d55af7"
+    },
+    "midpoint_collision.json.gz": {
+      "bytes": 10010,
+      "sha256": "ffbd6ba50a1987567b699556fc38ec386cfaf3f5cfc46c2144700fe2a97f8ef9"
+    },
+    "midpoint_collision.coverage.gz": {
+      "bytes": 8300,
+      "sha256": "37ea95ad6cefa9ec18fddd3fc332c71670339b8a8b5e552e7a9f3500ba2dd29f"
+    },
+    "endpoint_collision.json.gz": {
+      "bytes": 980,
+      "sha256": "b7a9db3526b0d67eb6d0ede156968c27a3f5e18530dad47b7d5c4c62ef49bc03"
+    },
+    "endpoint_collision.coverage.gz": {
+      "bytes": 158,
+      "sha256": "6eadfee978fc4d5dd3cdb6a31e768c4d3448904c9ff280ee11d98f593cb940f0"
+    },
+    "main.late.json.gz": {
+      "bytes": 19580,
+      "sha256": "789b7614f028957711473c2c5d9d6f70e961b4ed3f972721a04361509d064430"
+    }
+  }
+}

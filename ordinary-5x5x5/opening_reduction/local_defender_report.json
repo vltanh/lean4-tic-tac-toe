@@ -1,0 +1,20 @@
+{
+  "all_four_cell_target_families": 32768,
+  "four_cell_comparison": "passed",
+  "sample": {
+    "tables": 82,
+    "distinct_local_games": 666,
+    "comparisons_passed": 666,
+    "baseline_timeouts": 0
+  },
+  "hard_table": {
+    "file": "diagonal_one/tables/post8_d1_C_24.json.gz",
+    "replay": "passed",
+    "nonwinning_positions": 234133,
+    "excluded_x_wins": 3,
+    "handoffs": 6502,
+    "late_books": 809
+  },
+  "full_two_round_strategy_replayed_with_reduced_solver": false,
+  "production_local_solver_changed": false
+}

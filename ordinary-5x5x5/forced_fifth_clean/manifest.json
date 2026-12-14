@@ -1,0 +1,149 @@
+{
+  "format": "five-cube-forced-fifth-clean-v1",
+  "maximum_round": 10,
+  "source_dependency": "clean_forced_companions",
+  "roots": {
+    "108": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12652,
+      "complete_ninth_books": 2,
+      "ninth_responses": 218
+    },
+    "112": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "116": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12650,
+      "complete_ninth_books": 4,
+      "ninth_responses": 436
+    },
+    "6": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12649,
+      "complete_ninth_books": 5,
+      "ninth_responses": 545
+    },
+    "11": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12651,
+      "complete_ninth_books": 3,
+      "ninth_responses": 327
+    },
+    "16": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12650,
+      "complete_ninth_books": 4,
+      "ninth_responses": 436
+    },
+    "21": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "105": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12651,
+      "complete_ninth_books": 3,
+      "ninth_responses": 327
+    },
+    "110": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "115": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12653,
+      "complete_ninth_books": 1,
+      "ninth_responses": 109
+    },
+    "48": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12652,
+      "complete_ninth_books": 2,
+      "ninth_responses": 218
+    },
+    "72": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "96": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12650,
+      "complete_ninth_books": 4,
+      "ninth_responses": 436
+    },
+    "26": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12649,
+      "complete_ninth_books": 5,
+      "ninth_responses": 545
+    },
+    "51": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12651,
+      "complete_ninth_books": 3,
+      "ninth_responses": 327
+    },
+    "76": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12650,
+      "complete_ninth_books": 4,
+      "ninth_responses": 436
+    },
+    "101": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "45": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12651,
+      "complete_ninth_books": 3,
+      "ninth_responses": 327
+    },
+    "70": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12654,
+      "complete_ninth_books": 0,
+      "ninth_responses": 0
+    },
+    "95": {
+      "auxiliary_positions": 12654,
+      "direct_eighth_replies": 12653,
+      "complete_ninth_books": 1,
+      "ninth_responses": 109
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 5536,
+      "sha256": "09fadd50004a16d0c4cab08037ec7a186b6cb583d241d7dadb161f42bb43a0a2"
+    },
+    "domains.py": {
+      "bytes": 5967,
+      "sha256": "c087f4843aa2564023d180282ba9b885fdf17b58d0f2629d18710591e98fea34"
+    },
+    "strategy.py": {
+      "bytes": 8291,
+      "sha256": "3b17fa8662ff7eafe12c1350b8d0eddf2f71da62a238414a74f5665666725764"
+    },
+    "verify.py": {
+      "bytes": 19208,
+      "sha256": "267db318249397ba9b3a0112ef086d8117c127e9a4f9594931490a5c488568c7"
+    },
+    "strategy.json.gz": {
+      "bytes": 556733,
+      "sha256": "7a7d267e8b10e0edc1b6e1e52d21ecfbcbbbd75ef31a9a6e6c1276fbca858b25"
+    }
+  }
+}

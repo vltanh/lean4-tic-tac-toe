@@ -1,0 +1,264 @@
+{
+  "axiom_audit": {
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 2944,
+    "unexpected": []
+  },
+  "before_o5": [
+    4,
+    20,
+    33,
+    43,
+    62
+  ],
+  "bounded_handoff_formalized": false,
+  "build_target": "FiveCube.Counter81Collision.Audit",
+  "complete_earlier_family": false,
+  "complete_exact_helper": true,
+  "counts": {
+    "counter_boards": 9,
+    "endpoint_books": 18,
+    "forced_transitions": 12,
+    "largest_local_support": 16,
+    "local_defense_lemmas": 413,
+    "original_planar_games": 10,
+    "source_positions": 2
+  },
+  "format": "COUNTER81-COLLISION-LEAN-VERIFIED-V1",
+  "initial_x6": [
+    0,
+    1,
+    31,
+    78,
+    91,
+    104
+  ],
+  "lean_kernel_checked": true,
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "native_decide_used": false,
+  "ordinary_nonloss_for_every_fuel": true,
+  "proof_inputs": {
+    "TicTacToe/3D/Normal/Six/generate_lean_certificate.py": {
+      "bytes": 13422,
+      "sha256": "539ccf564adbe28840f5049024739fa2964398b1c05eb2c8190bb3243796459c"
+    },
+    "TicTacToe/Common/GuardEmbedding.lean": {
+      "bytes": 5523,
+      "sha256": "49c7195af2acc95c102947a53486bc7cbe5e48b0657487bbd783d8cdec50153b"
+    },
+    "TicTacToe/Common/LocalMoves.lean": {
+      "bytes": 3271,
+      "sha256": "27cd5b5aadd61b2daa49f6a75fba0fef078164247fc944bcb1968c660ed11a65"
+    },
+    "TicTacToe/Common/OrdinaryAcross.lean": {
+      "bytes": 8100,
+      "sha256": "638cbab9c2dfa1c7861d6266f1bacdc99c52f1f92a604c37c3e9f2f384dc64d0"
+    },
+    "ordinary-5x5x5/FiveCube/BitboardDefense.lean": {
+      "bytes": 5689,
+      "sha256": "760b0fc1aa6c802706f36b4f180d14af4762fa0aa7262b6f5660b3a180bdd0dc"
+    },
+    "ordinary-5x5x5/FiveCube/Board.lean": {
+      "bytes": 5812,
+      "sha256": "480929caf2492ffe73628a6e407646e7291c40e7202d4b73a24ce16202a9e9f3"
+    },
+    "ordinary-5x5x5/FiveCube/Census.lean": {
+      "bytes": 2394,
+      "sha256": "c09ad645317b86ea136a18a662202324fefc9fe66acb19e3e52b08117f1a3a04"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Audit.lean": {
+      "bytes": 978,
+      "sha256": "3e9ed6b2f39fd94eddd6de144edcd314bb2c91a9ac9821cc51926677b36b6bff"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local0.lean": {
+      "bytes": 63467,
+      "sha256": "f5c23a6a770e37ebd385a9046f27f6483c461f9fd2cbdd15666f2c40fc7f2a8f"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local1.lean": {
+      "bytes": 89014,
+      "sha256": "3951d3f281119c8bc6b9ccbde607f86472e4b36053028355734c42f39c025363"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local2.lean": {
+      "bytes": 122810,
+      "sha256": "3b2df5c9984e2cdc1d33876578ae03f8a1ff27decf6b0bf9bc38d0eae307b27d"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Local3.lean": {
+      "bytes": 106795,
+      "sha256": "83597a3a75fa2f488c9bd0c108fdf1369ad05f406a67e8cb0f32614d9ec5f647"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Positions.lean": {
+      "bytes": 9532,
+      "sha256": "815c677b649c39c069679213b7525fa6cb2445e226ad2eb0954905515874ca2c"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Sources.lean": {
+      "bytes": 33973,
+      "sha256": "60aaf27b943f667ab04d4d1ee33a1e469e982b2cd38c3c18a050e231ed0d9bf2"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/Strategy.lean": {
+      "bytes": 22060,
+      "sha256": "91f98afebd4f5498db4b2f4dbb1a68db7d03171bda102047ceeebeec15e77966"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/generate.py": {
+      "bytes": 21849,
+      "sha256": "3648cc903455b3b2ce9dbd505d8b12ee34acddedd84ecf4058fd2866bb726b7f"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/generated.json": {
+      "bytes": 19268,
+      "sha256": "0dd1fdfc19dd4a167a36e73b839504b0e5d679232222c0cd986d8622cda7b02c"
+    },
+    "ordinary-5x5x5/FiveCube/Counter81Collision/verify.py": {
+      "bytes": 5010,
+      "sha256": "4baf40f59dba587406e7db9245ab3cde5697a304787ac44bb717611dca49efe5"
+    },
+    "ordinary-5x5x5/FiveCube/CounterDefense.lean": {
+      "bytes": 6787,
+      "sha256": "6c170cc783ff040dafb0a18d075890fb47baa31ff29f4673bdf5bdef6be7ddb2"
+    },
+    "ordinary-5x5x5/FiveCube/ForcedCounter.lean": {
+      "bytes": 4228,
+      "sha256": "b772be56153394f07f01bbbf528b3018d6838d416fc59bcea1efdca9d5b4367b"
+    },
+    "ordinary-5x5x5/FiveCube/LocalDefense.lean": {
+      "bytes": 2124,
+      "sha256": "61e3a30cd3d01ddba33cccc47dbb6e0302db2fc7b23570c00a3299a7fb501b4b"
+    },
+    "ordinary-5x5x5/FiveCube/Openings.lean": {
+      "bytes": 5731,
+      "sha256": "786a829f2c74b8f342c80591862eec2b17f6a1f21382820d3f9e264ed5c3468e"
+    },
+    "ordinary-5x5x5/FiveCube/Pairing.lean": {
+      "bytes": 12627,
+      "sha256": "f7b3e068230413073b3979f26f0cba36bef7b5bb9fc0eff534d427d97238f19b"
+    },
+    "ordinary-5x5x5/FiveCube/Positions.lean": {
+      "bytes": 4119,
+      "sha256": "3512214fd29f3f7ffb0020f08dd7f70245d74a8adddd6e8cdf9f96183c40f4df"
+    },
+    "ordinary-5x5x5/counter81_collision/strategy.js": {
+      "bytes": 20379,
+      "sha256": "6e03537b98728c6fb01b0a7f2eed7f69a530fed3041ee3777eef5016070e6da1"
+    },
+    "ordinary-5x5x5/counter81_collision/verified.json": {
+      "bytes": 18690,
+      "sha256": "c5cbff3f24e4fc384b1146829960fecabcb15542f4444b6af24992bfc79f21cc"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "regeneration_byte_identical": true,
+  "reply6": 81,
+  "retimed_entries": [
+    {
+      "board": 1,
+      "o6": [
+        4,
+        20,
+        33,
+        43,
+        52,
+        62
+      ],
+      "reply7": 81,
+      "x7": [
+        0,
+        1,
+        26,
+        31,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "board": 2,
+      "o6": [
+        4,
+        20,
+        26,
+        33,
+        43,
+        62
+      ],
+      "reply7": 81,
+      "x7": [
+        0,
+        1,
+        31,
+        52,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "board": 3,
+      "o6": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        121
+      ],
+      "reply7": 81,
+      "x7": [
+        0,
+        1,
+        31,
+        61,
+        78,
+        91,
+        104
+      ]
+    },
+    {
+      "board": 4,
+      "o6": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62
+      ],
+      "reply7": 81,
+      "x7": [
+        0,
+        1,
+        31,
+        78,
+        91,
+        104,
+        121
+      ]
+    }
+  ],
+  "theorems": [
+    "FiveCube.Counter81Collision.endpoint0_24",
+    "FiveCube.Counter81Collision.endpoint0_100",
+    "FiveCube.Counter81Collision.nonloss_after_O6",
+    "FiveCube.Counter81Collision.nonloss_before_O6",
+    "FiveCube.Counter81Collision.retimed_26_nonloss",
+    "FiveCube.Counter81Collision.retimed_52_nonloss",
+    "FiveCube.Counter81Collision.retimed_61_nonloss",
+    "FiveCube.Counter81Collision.retimed_121_nonloss"
+  ]
+}

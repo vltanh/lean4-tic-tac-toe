@@ -1,0 +1,2182 @@
+{
+  "format": "main-prefix-source-reuse-report-v1",
+  "source_commit": "5e059e206c88d0704a7e49c170f5e3fb8a80d98e",
+  "source_entry_git_blobs": {
+    "ordinary-5x5x5/generic_four/README.md": "f29e536f4faea2ecac2f68321d65f5dccc36340b",
+    "ordinary-5x5x5/generic_four/verify.py": "4a807126ee3f72873c28dd6070adea4525adf76d",
+    "ordinary-5x5x5/two_round_121/README.md": "46a7b107190c8bf568fa78d3d27e28b192936c4a",
+    "ordinary-5x5x5/two_round_121/strategy.py": "19ecac6825a4b1c1ab44fa0cda4af2e19fa8c1e0",
+    "ordinary-5x5x5/two_round_121/domains.py": "0d5fe9e6e281ad2d6a679b9e525d8de73a1e67dc",
+    "ordinary-5x5x5/two_round_121/verify.py": "8de39df2e2523a731027b79932f4b6f7402597bd",
+    "ordinary-5x5x5/corner_prefix/strategy.py": "b6b26a8c580763e149e04cdbdcaf72ada26110c0",
+    "ordinary-5x5x5/corner_prefix/README.md": "69374067975a37e67a5dad187186d147c206df97",
+    "ordinary-5x5x5/alternate_corner_prefix/strategy.py": "549d645c12ab3eca5db2618b96505baa7adf568d",
+    "ordinary-5x5x5/alternate_corner_prefix/README.md": "6212555c97c3e6501718327f8601079ac3570513",
+    "ordinary-5x5x5/first_diagonal/README.md": "759ab023742057b686b6603cb146a6c83d181b51",
+    "ordinary-5x5x5/first_diagonal/domains.py": "3a6cef270326f7e2b3f6032ebdede16d4d4d19d2",
+    "ordinary-5x5x5/first_diagonal/manifest.json": "20d4a89bd863a36bc8ac0cb6436485e95a308c6e",
+    "ordinary-5x5x5/first_diagonal/verify.py": "61ec2b6bed6c231c46d1abaa2af30ce49f991098",
+    "ordinary-5x5x5/first_diagonal/routing.cpp": "b86796823df9611109b48507024bf41c22216d33"
+  },
+  "verification": {
+    "javascript_runtime_elapsed_ms": 28579,
+    "native_node_exit_code": 0,
+    "independent_censuses_agreed": true,
+    "full_source_archives_replayed": false,
+    "original_python_dispatcher_modified": false,
+    "repository_lean_build": {
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "command": "LEAN_NUM_THREADS=1 lake build",
+      "working_directory": "ordinary-5x5x5",
+      "exit_code": 0,
+      "completed_jobs": 52,
+      "release_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+      "scope": "Existing development and the new conditional PrefixCounter lemma. External source certificates and finite source-union counts are not Lean-formalized.",
+      "new_module": "FiveCube/PrefixCounter.lean"
+    },
+    "independent_native_source_audit": {
+      "report": "main_prefix_reuse_audit.json",
+      "seconds": 242.107,
+      "peak_rss_kib": 166620,
+      "actual_x5_x6_entries": 1548015,
+      "new_delayed_critical_x8_choices": 3552,
+      "actual_terminal_bindings": 27528,
+      "fresh_distinct_actual_certificates": 15536,
+      "full_source_replay": false
+    }
+  },
+  "result": {
+    "format": "main-prefix-source-reuse-v1",
+    "source_commit": "5e059e206c88d0704a7e49c170f5e3fb8a80d98e",
+    "generated_symmetries": 192,
+    "stabilizer_of_K": 12,
+    "fifth": {
+      "main_domain": 273819,
+      "baseline_complete": 20393,
+      "prior_domain_symmetry_additions": 28,
+      "generic_source_images": 12,
+      "generic_source_union": 14602,
+      "generic_additions": 13885,
+      "second_pair_source_images": 3,
+      "second_pair_source_union": 351,
+      "second_pair_additions": 336,
+      "complete": 34642,
+      "classes": {
+        "forced": 32,
+        "both_corners_free": 27456,
+        "only0": 254,
+        "only124": 6783,
+        "both_corners_owned": 117
+      },
+      "unresolved": 239177
+    },
+    "fourth": {
+      "initial_x_must_include": 1,
+      "O3": [
+        33,
+        62,
+        91
+      ],
+      "reply": 4,
+      "complete": 35000,
+      "without_120": 34634,
+      "with_120": 366,
+      "legal_fifth_histories": 4095000,
+      "actual_O5_counter_wins": 4017544,
+      "certified_fifth_continuations": 77456,
+      "source_child_bindings_enumerated": 42822,
+      "counter_source_bindings_enumerated": 34634,
+      "excluded_live_fours": 8
+    },
+    "delayed": {
+      "original_python_adapter_pending": 740,
+      "new_logical_source_reuses": 32,
+      "star_reuses": 8,
+      "nonstar_reuses": 24,
+      "remaining_after_logical_reuse": 708,
+      "original_python_adapter_modified": false,
+      "maximum_round": 9
+    },
+    "maximum_ordinary_round": 10,
+    "full_source_archives_replayed": false,
+    "lean_kernel_theorem": false,
+    "empty_board_solution_claimed": false,
+    "generic_source_bases": [
+      [
+        1,
+        57,
+        120
+      ],
+      [
+        19,
+        63,
+        120
+      ],
+      [
+        1,
+        37,
+        120
+      ],
+      [
+        19,
+        37,
+        120
+      ],
+      [
+        63,
+        79,
+        120
+      ],
+      [
+        57,
+        79,
+        120
+      ],
+      [
+        3,
+        67,
+        120
+      ],
+      [
+        9,
+        61,
+        120
+      ],
+      [
+        3,
+        87,
+        120
+      ],
+      [
+        9,
+        87,
+        120
+      ],
+      [
+        29,
+        61,
+        120
+      ],
+      [
+        29,
+        67,
+        120
+      ]
+    ],
+    "second_pair_bases": [
+      [
+        34,
+        94,
+        120
+      ],
+      [
+        28,
+        76,
+        120
+      ],
+      [
+        8,
+        16,
+        120
+      ]
+    ],
+    "prior_domain_transport_witnesses": [
+      {
+        "target": [
+          0,
+          1,
+          9,
+          20,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          20,
+          24,
+          120
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          9,
+          100,
+          120
+        ],
+        "source": "initial124",
+        "source_root": [
+          1,
+          9,
+          24,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          9,
+          104,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          24,
+          104,
+          120
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          19,
+          20,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          20,
+          24,
+          120
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          19,
+          100,
+          120
+        ],
+        "source": "initial124",
+        "source_root": [
+          1,
+          19,
+          24,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          19,
+          104,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          24,
+          104,
+          120
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          20,
+          29,
+          120
+        ],
+        "source": "initial124",
+        "source_root": [
+          1,
+          9,
+          24,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          20,
+          79,
+          120
+        ],
+        "source": "initial124",
+        "source_root": [
+          1,
+          19,
+          24,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          24,
+          29,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          24,
+          104,
+          120
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          24,
+          79,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          24,
+          104,
+          120
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          29,
+          100,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          20,
+          24,
+          120
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          0,
+          1,
+          79,
+          100,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          20,
+          24,
+          120
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          9,
+          24,
+          100,
+          120
+        ],
+        "source": "both_corners",
+        "source_root": [
+          0,
+          1,
+          9,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          9,
+          105,
+          110,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          121,
+          122
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          9,
+          105,
+          115,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          121,
+          123
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          9,
+          110,
+          115,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          122,
+          123
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          19,
+          24,
+          100,
+          120
+        ],
+        "source": "both_corners",
+        "source_root": [
+          0,
+          1,
+          19,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          19,
+          105,
+          110,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          122,
+          123
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          19,
+          105,
+          115,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          121,
+          123
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          19,
+          110,
+          115,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          121,
+          122
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          0,
+          2,
+          1
+        ],
+        "flips": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          20,
+          29,
+          104,
+          120
+        ],
+        "source": "both_corners",
+        "source_root": [
+          0,
+          1,
+          9,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          20,
+          79,
+          104,
+          120
+        ],
+        "source": "both_corners",
+        "source_root": [
+          0,
+          1,
+          19,
+          120,
+          124
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          29,
+          45,
+          70,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          121,
+          122
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          29,
+          45,
+          95,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          121,
+          123
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          29,
+          70,
+          95,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          9,
+          120,
+          122,
+          123
+        ],
+        "rank": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          45,
+          70,
+          79,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          122,
+          123
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          45,
+          79,
+          95,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          121,
+          123
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          70,
+          79,
+          95,
+          120
+        ],
+        "source": "quiet",
+        "source_root": [
+          1,
+          19,
+          120,
+          121,
+          122
+        ],
+        "rank": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "axes": [
+          2,
+          0,
+          1
+        ],
+        "flips": [
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "delayed_source_witnesses": [
+      {
+        "x6": [
+          1,
+          37,
+          45,
+          70,
+          95,
+          120
+        ],
+        "forced_hole": 20,
+        "virtual_x5": [
+          1,
+          37,
+          70,
+          95,
+          120
+        ],
+        "last_x": 45,
+        "source_x5": [
+          1,
+          57,
+          110,
+          115,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          45,
+          57,
+          70,
+          95,
+          120
+        ],
+        "forced_hole": 20,
+        "virtual_x5": [
+          1,
+          57,
+          70,
+          95,
+          120
+        ],
+        "last_x": 45,
+        "source_x5": [
+          1,
+          57,
+          70,
+          95,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          37,
+          48,
+          72,
+          96,
+          120
+        ],
+        "forced_hole": 24,
+        "virtual_x5": [
+          1,
+          37,
+          72,
+          96,
+          120
+        ],
+        "last_x": 48,
+        "source_x5": [
+          1,
+          57,
+          112,
+          116,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          48,
+          57,
+          72,
+          96,
+          120
+        ],
+        "forced_hole": 24,
+        "virtual_x5": [
+          1,
+          57,
+          72,
+          96,
+          120
+        ],
+        "last_x": 48,
+        "source_x5": [
+          1,
+          57,
+          72,
+          96,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          37,
+          105,
+          110,
+          115,
+          120
+        ],
+        "forced_hole": 100,
+        "virtual_x5": [
+          1,
+          37,
+          110,
+          115,
+          120
+        ],
+        "last_x": 105,
+        "source_x5": [
+          1,
+          57,
+          70,
+          95,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          57,
+          105,
+          110,
+          115,
+          120
+        ],
+        "forced_hole": 100,
+        "virtual_x5": [
+          1,
+          57,
+          110,
+          115,
+          120
+        ],
+        "last_x": 105,
+        "source_x5": [
+          1,
+          57,
+          110,
+          115,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          37,
+          108,
+          112,
+          116,
+          120
+        ],
+        "forced_hole": 104,
+        "virtual_x5": [
+          1,
+          37,
+          112,
+          116,
+          120
+        ],
+        "last_x": 108,
+        "source_x5": [
+          1,
+          57,
+          72,
+          96,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          57,
+          108,
+          112,
+          116,
+          120
+        ],
+        "forced_hole": 104,
+        "virtual_x5": [
+          1,
+          57,
+          112,
+          116,
+          120
+        ],
+        "last_x": 108,
+        "source_x5": [
+          1,
+          57,
+          112,
+          116,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          31,
+          57,
+          83,
+          109,
+          120
+        ],
+        "forced_hole": 5,
+        "virtual_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          5,
+          57,
+          83,
+          109,
+          120
+        ],
+        "forced_hole": 31,
+        "virtual_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "last_x": 5,
+        "source_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          5,
+          31,
+          57,
+          109,
+          120
+        ],
+        "forced_hole": 83,
+        "virtual_x5": [
+          1,
+          5,
+          57,
+          109,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          5,
+          57,
+          109,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          5,
+          31,
+          57,
+          83,
+          120
+        ],
+        "forced_hole": 109,
+        "virtual_x5": [
+          1,
+          5,
+          57,
+          83,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          5,
+          57,
+          83,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          32,
+          57,
+          82,
+          107,
+          120
+        ],
+        "forced_hole": 7,
+        "virtual_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "last_x": 32,
+        "source_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          7,
+          57,
+          82,
+          107,
+          120
+        ],
+        "forced_hole": 32,
+        "virtual_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "last_x": 7,
+        "source_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          7,
+          32,
+          57,
+          107,
+          120
+        ],
+        "forced_hole": 82,
+        "virtual_x5": [
+          1,
+          32,
+          57,
+          107,
+          120
+        ],
+        "last_x": 7,
+        "source_x5": [
+          1,
+          32,
+          57,
+          107,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          7,
+          32,
+          57,
+          82,
+          120
+        ],
+        "forced_hole": 107,
+        "virtual_x5": [
+          1,
+          32,
+          57,
+          82,
+          120
+        ],
+        "last_x": 7,
+        "source_x5": [
+          1,
+          32,
+          57,
+          82,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          31,
+          37,
+          43,
+          49,
+          120
+        ],
+        "forced_hole": 25,
+        "virtual_x5": [
+          1,
+          37,
+          43,
+          49,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          25,
+          37,
+          43,
+          49,
+          120
+        ],
+        "forced_hole": 31,
+        "virtual_x5": [
+          1,
+          37,
+          43,
+          49,
+          120
+        ],
+        "last_x": 25,
+        "source_x5": [
+          1,
+          57,
+          83,
+          109,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          25,
+          31,
+          37,
+          49,
+          120
+        ],
+        "forced_hole": 43,
+        "virtual_x5": [
+          1,
+          25,
+          37,
+          49,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          5,
+          57,
+          109,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          25,
+          31,
+          37,
+          43,
+          120
+        ],
+        "forced_hole": 49,
+        "virtual_x5": [
+          1,
+          25,
+          37,
+          43,
+          120
+        ],
+        "last_x": 31,
+        "source_x5": [
+          1,
+          5,
+          57,
+          83,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          32,
+          37,
+          42,
+          47,
+          120
+        ],
+        "forced_hole": 27,
+        "virtual_x5": [
+          1,
+          37,
+          42,
+          47,
+          120
+        ],
+        "last_x": 32,
+        "source_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          27,
+          37,
+          42,
+          47,
+          120
+        ],
+        "forced_hole": 32,
+        "virtual_x5": [
+          1,
+          37,
+          42,
+          47,
+          120
+        ],
+        "last_x": 27,
+        "source_x5": [
+          1,
+          57,
+          82,
+          107,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          27,
+          32,
+          37,
+          47,
+          120
+        ],
+        "forced_hole": 42,
+        "virtual_x5": [
+          1,
+          32,
+          37,
+          47,
+          120
+        ],
+        "last_x": 27,
+        "source_x5": [
+          1,
+          32,
+          57,
+          107,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          27,
+          32,
+          37,
+          42,
+          120
+        ],
+        "forced_hole": 47,
+        "virtual_x5": [
+          1,
+          32,
+          37,
+          42,
+          120
+        ],
+        "last_x": 27,
+        "source_x5": [
+          1,
+          32,
+          57,
+          82,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          36,
+          37,
+          38,
+          39,
+          120
+        ],
+        "forced_hole": 35,
+        "virtual_x5": [
+          1,
+          37,
+          38,
+          39,
+          120
+        ],
+        "last_x": 36,
+        "source_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          35,
+          37,
+          38,
+          39,
+          120
+        ],
+        "forced_hole": 36,
+        "virtual_x5": [
+          1,
+          37,
+          38,
+          39,
+          120
+        ],
+        "last_x": 35,
+        "source_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          35,
+          36,
+          37,
+          39,
+          120
+        ],
+        "forced_hole": 38,
+        "virtual_x5": [
+          1,
+          36,
+          37,
+          39,
+          120
+        ],
+        "last_x": 35,
+        "source_x5": [
+          1,
+          56,
+          57,
+          59,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          35,
+          36,
+          37,
+          38,
+          120
+        ],
+        "forced_hole": 39,
+        "virtual_x5": [
+          1,
+          36,
+          37,
+          38,
+          120
+        ],
+        "last_x": 35,
+        "source_x5": [
+          1,
+          56,
+          57,
+          58,
+          120
+        ],
+        "motion": "XY"
+      },
+      {
+        "x6": [
+          1,
+          56,
+          57,
+          58,
+          59,
+          120
+        ],
+        "forced_hole": 55,
+        "virtual_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "last_x": 56,
+        "source_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          55,
+          57,
+          58,
+          59,
+          120
+        ],
+        "forced_hole": 56,
+        "virtual_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "last_x": 55,
+        "source_x5": [
+          1,
+          57,
+          58,
+          59,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          55,
+          56,
+          57,
+          59,
+          120
+        ],
+        "forced_hole": 58,
+        "virtual_x5": [
+          1,
+          56,
+          57,
+          59,
+          120
+        ],
+        "last_x": 55,
+        "source_x5": [
+          1,
+          56,
+          57,
+          59,
+          120
+        ],
+        "motion": "identity"
+      },
+      {
+        "x6": [
+          1,
+          55,
+          56,
+          57,
+          58,
+          120
+        ],
+        "forced_hole": 59,
+        "virtual_x5": [
+          1,
+          56,
+          57,
+          58,
+          120
+        ],
+        "last_x": 55,
+        "source_x5": [
+          1,
+          56,
+          57,
+          58,
+          120
+        ],
+        "motion": "identity"
+      }
+    ],
+    "one_child_gaps": [
+      {
+        "x4": [
+          1,
+          9,
+          20,
+          120
+        ],
+        "missing_x5": 104,
+        "pending_x5": [
+          1,
+          9,
+          20,
+          104,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          19,
+          20,
+          120
+        ],
+        "missing_x5": 104,
+        "pending_x5": [
+          1,
+          19,
+          20,
+          104,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          20,
+          24,
+          120
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          20,
+          24,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          20,
+          100,
+          120
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          20,
+          100,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          24,
+          104,
+          120
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          24,
+          104,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          29,
+          100,
+          120
+        ],
+        "missing_x5": 24,
+        "pending_x5": [
+          1,
+          24,
+          29,
+          100,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          79,
+          100,
+          120
+        ],
+        "missing_x5": 24,
+        "pending_x5": [
+          1,
+          24,
+          79,
+          100,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          100,
+          104,
+          120
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          100,
+          104,
+          120
+        ]
+      },
+      {
+        "x4": [
+          1,
+          120,
+          121,
+          122
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          120,
+          121,
+          122
+        ]
+      },
+      {
+        "x4": [
+          1,
+          120,
+          121,
+          123
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          120,
+          121,
+          123
+        ]
+      },
+      {
+        "x4": [
+          1,
+          120,
+          122,
+          123
+        ],
+        "missing_x5": 0,
+        "pending_x5": [
+          0,
+          1,
+          120,
+          122,
+          123
+        ]
+      }
+    ]
+  }
+}

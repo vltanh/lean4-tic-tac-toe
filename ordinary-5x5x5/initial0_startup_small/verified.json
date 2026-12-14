@@ -1,0 +1,90 @@
+{
+  "complete": true,
+  "ordinary_root": {
+    "x5": [
+      0,
+      1,
+      24,
+      104,
+      120
+    ],
+    "o4": [
+      4,
+      33,
+      62,
+      91
+    ]
+  },
+  "maximum_round": 8,
+  "source_positions": 6441,
+  "direct_positions": 6431,
+  "deferred_positions": 10,
+  "source_later_replies": 1110,
+  "source_x_wins": 0,
+  "allocations": 582,
+  "fresh_direct_matchings": 6431,
+  "physical_x6_choices": 115,
+  "physical_x6_x7_histories": 12995,
+  "physical_x8_responses": 2220,
+  "actual_terminal_calls": 15195,
+  "geometry": {
+    "source_parents": 6441,
+    "source_current_fours": 18,
+    "source_x_wins": 0,
+    "physical_x6_choices": 115,
+    "physical_x6_x7_histories": 12995,
+    "transported_collision_histories": 113
+  },
+  "files": {
+    "initial0_startup_small/domains.py": {
+      "bytes": 2631,
+      "sha256": "78d29bd81eee9ba094becf0f075becf36be153fa2db44ba2a2ced7cd2b482d24"
+    },
+    "initial0_startup_small/strategy.py": {
+      "bytes": 6166,
+      "sha256": "11807c922e13bf2142b82a1e153603fd0bc2f97e2217b59b73fb0f374a39fa9e"
+    },
+    "initial0_startup_small/verify.py": {
+      "bytes": 7116,
+      "sha256": "3b2e6c3b4d64021d73c63f83e3704b797d841b5483a890459db0788842d68dc2"
+    },
+    "initial0_startup_small/manifest.json": {
+      "bytes": 945,
+      "sha256": "aee9a68f17235e7684a5c791902762fe783c608116388ba74a43eeec2265fa54"
+    },
+    "initial0_startup_small/source.json.gz": {
+      "bytes": 9509,
+      "sha256": "e91137abdb63d28a40987dd2c10cae08c67a6f38c7d4a0ef96dd86cbbaa7ac8c"
+    },
+    "initial0_startup_small/source.coverage.gz": {
+      "bytes": 7511,
+      "sha256": "3a56c68d2d1c439f716de23fed68e96a860223e830ee1e8c3f3dd91b32cc2681"
+    },
+    "initial0_startup_small/reserves.json.gz": {
+      "bytes": 6138,
+      "sha256": "ce9d79317cba487ba36db849f61ba96bf1b1b9e105e624fb818d8fd38fadf387"
+    },
+    "three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    },
+    "four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    }
+  },
+  "seconds": 17.019,
+  "peak_rss_kib": 54652
+}

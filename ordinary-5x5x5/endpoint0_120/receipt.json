@@ -1,0 +1,34 @@
+{
+  "format": "FIVECUBE-ENDPOINT0-120-RECEIPT-V1",
+  "complete": true,
+  "informational_only": true,
+  "consumed_by_default_verifier": false,
+  "x4": [
+    0,
+    1,
+    4,
+    120
+  ],
+  "o3": [
+    33,
+    62,
+    91
+  ],
+  "first_reply": 3,
+  "maximum_round": 9,
+  "empty_board_complete": false,
+  "command": "python ordinary-5x5x5/endpoint0_120/verify.py",
+  "original_table_allocations": 8134,
+  "fresh_direct_matchings": 474696,
+  "main_nonwinning_positions": 246904,
+  "main_actual_calls": 2008959,
+  "x5_roots": 117,
+  "x5_x6_histories": 13455,
+  "x5_x6_x7_histories": 1520415,
+  "physical_actual_calls": 5509760,
+  "later_actual_calls": 3975773,
+  "optimized_python_rejected": true,
+  "verified_inputs_sha256": "93676f413677d292cea8470cd362a0814e6a0364c7485baf5411fad73e51be6d",
+  "seconds": 1348.167,
+  "peak_rss_kib": 128304
+}

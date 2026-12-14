@@ -1,0 +1,32 @@
+name: Five last4 literal sources
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_literals.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - '.github/workflows/last4_literals.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  literals:
+    name: Replay five last4 literal sources
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Fresh local games, actual replies and full-board continuations
+        run: python3 -B -u ordinary-5x5x5/last4_literals/verify.py --report /tmp/last4-literals-verified.json
+      - name: Compare the deterministic completed-source receipt
+        run: diff -u ordinary-5x5x5/last4_literals/verified.json /tmp/last4-literals-verified.json

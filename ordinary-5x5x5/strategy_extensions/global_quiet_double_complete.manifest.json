@@ -1,0 +1,25 @@
+{
+  "format": "five-cube-double-complete-v1",
+  "base_x": [
+    1,
+    4,
+    93,
+    120
+  ],
+  "base_o": [
+    0,
+    31,
+    33,
+    62,
+    91,
+    124
+  ],
+  "total": 246905,
+  "rows": 5302,
+  "slice_rows": 4547,
+  "literal_rows": 755,
+  "files": {
+    "global_quiet_double_complete.json.gz": "66a84fa8714e5b4967fc3bb2b7d58cfbe8817082f744dcba93717a2183ff30d8",
+    "global_quiet_double_complete.coverage.gz": "e7042788e653f41becdad9a4e3f5c10c7316e095b31a6ca3ffaeb86cb66045d0"
+  }
+}

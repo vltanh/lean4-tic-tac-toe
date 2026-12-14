@@ -1,0 +1,77 @@
+name: Second30 and second94 ordinary composition
+
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/second30_composition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/second30_composition.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: Full replay (${{ matrix.gate }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        gate:
+          - collision_both43_100
+          - collision_both43_81
+          - collision_controller
+          - collision_ghost100
+          - collision_ghost43
+          - collision_ghost81
+          - early0_both33_120_force90
+          - early0_both33_120_preempt60
+          - early0_both91_120_force90
+          - early0_both91_120_preempt60
+          - early0_controller
+          - early0_early33_93
+          - early0_early33_owned93
+          - early0_early33_owned93_24
+          - early0_early91_owned93
+          - early0_early91_owned93_24
+          - early0_force60_owned91
+          - early0_force90
+          - early0_force90_owned91
+          - early0_main60
+          - early0_ordinary_union
+          - early33_controller
+          - early33_endpoint
+          - early33_intercepted4
+          - early33_main
+          - early33_midpoint
+          - early91_controller
+          - early91_corner
+          - early91_force90
+          - early91_force92
+          - early91_force94
+          - early91_main24
+          - inventory659
+          - normal_controller
+          - normal_double
+          - normal_guards
+          - normal_prefix
+          - second30
+          - second94
+    steps:
+      - name: Checkout public proof inputs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Reconstruct and compare the complete receipt
+        run: python3 -B -u ordinary-5x5x5/recovered_second_1_30/ci.py "${{ matrix.gate }}"

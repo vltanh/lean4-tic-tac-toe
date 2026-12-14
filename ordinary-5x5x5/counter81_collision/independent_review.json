@@ -1,0 +1,370 @@
+{
+  "scope": "Independent full check of the counter81 collision: both pure endpoint sources, all ordinary counter states and wins, and every concrete quiet-source continuation.",
+  "initial_x6": [
+    0,
+    1,
+    31,
+    78,
+    91,
+    104
+  ],
+  "initial_o5": [
+    4,
+    20,
+    33,
+    43,
+    62
+  ],
+  "actual_o6": 81,
+  "endpoints": [
+    24,
+    100
+  ],
+  "ordinary_game_from_empty_board": "open",
+  "root_source_results": {
+    "ghost24": {
+      "valid": true,
+      "localCalls": 25025,
+      "memoStates": 4781,
+      "crossingSlots": 50
+    },
+    "ghost100": {
+      "valid": true,
+      "localCalls": 245798,
+      "memoStates": 35661,
+      "crossingSlots": 46
+    }
+  },
+  "distinct_common_block_boards": 9,
+  "forced_transitions": 12,
+  "quiet_dispatches": 963,
+  "endpoint_dispatches": 18,
+  "actual_decline_wins": 103362,
+  "max_common_blocks": 2,
+  "fresh_endpoint_source_checks": 18,
+  "completion_bound": "O10",
+  "nodes": [
+    {
+      "x": [
+        0,
+        1,
+        31,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        81
+      ],
+      "forced": [
+        [
+          26,
+          52
+        ],
+        [
+          52,
+          26
+        ],
+        [
+          61,
+          121
+        ],
+        [
+          121,
+          61
+        ]
+      ],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        52,
+        62,
+        81
+      ],
+      "forced": [
+        [
+          61,
+          121
+        ],
+        [
+          121,
+          61
+        ]
+      ],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        31,
+        52,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        26,
+        33,
+        43,
+        62,
+        81
+      ],
+      "forced": [
+        [
+          61,
+          121
+        ],
+        [
+          121,
+          61
+        ]
+      ],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        31,
+        61,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        81,
+        121
+      ],
+      "forced": [
+        [
+          26,
+          52
+        ],
+        [
+          52,
+          26
+        ]
+      ],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        31,
+        78,
+        91,
+        104,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        61,
+        62,
+        81
+      ],
+      "forced": [
+        [
+          26,
+          52
+        ],
+        [
+          52,
+          26
+        ]
+      ],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        61,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        52,
+        62,
+        81,
+        121
+      ],
+      "forced": [],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        26,
+        31,
+        78,
+        91,
+        104,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        33,
+        43,
+        52,
+        61,
+        62,
+        81
+      ],
+      "forced": [],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        31,
+        52,
+        61,
+        78,
+        91,
+        104
+      ],
+      "o": [
+        4,
+        20,
+        26,
+        33,
+        43,
+        62,
+        81,
+        121
+      ],
+      "forced": [],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    },
+    {
+      "x": [
+        0,
+        1,
+        31,
+        52,
+        78,
+        91,
+        104,
+        121
+      ],
+      "o": [
+        4,
+        20,
+        26,
+        33,
+        43,
+        61,
+        62,
+        81
+      ],
+      "forced": [],
+      "quiet_count": 107,
+      "endpoint_moves": [
+        24,
+        100
+      ]
+    }
+  ],
+  "ci_preceding_lean_commit": {
+    "sha": "ff1e6f79a15b01634f25ed97a352256fa75daf7d",
+    "run": 48702892372,
+    "conclusion": "success"
+  },
+  "concrete_quiet_advancements": {
+    "checked": 963,
+    "trial_replies": 2509,
+    "fresh_local_memo_states": 75175,
+    "all_actual_flat_certificates_valid": true
+  },
+  "scope_exclusions": [
+    "No new empty-board result",
+    "No complete earlier opening family",
+    "No Lean kernel theorem for this helper"
+  ],
+  "controller_full_replay": {
+    "matched": true,
+    "elapsedMs": 10140,
+    "sourceBytes": 20378,
+    "reportBytes": 18690,
+    "commonjs_report_matched": true,
+    "certificate_checks": 5757,
+    "local_memo_states": 80966,
+    "pure_tail_responses": 112,
+    "inactive_local_insertions": 86,
+    "pure_draws": 2,
+    "ordinary_terminal_playouts": 4
+  }
+}

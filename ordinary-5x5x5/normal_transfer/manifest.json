@@ -1,0 +1,25 @@
+{
+  "base_x": [
+    1,
+    32,
+    93,
+    120
+  ],
+  "base_o": [
+    0,
+    4,
+    31,
+    33,
+    62,
+    91,
+    124
+  ],
+  "degree": 4,
+  "total": 6672876,
+  "nonwinning": 6672864,
+  "winning_exclusions": 12,
+  "supports": 48201,
+  "archive": "table.json.gz",
+  "bytes": 518215,
+  "sha256": "906858957ae91a2b9b8018b445905e2155e25e739dfada97ea0859d1d1fbc1ff"
+}

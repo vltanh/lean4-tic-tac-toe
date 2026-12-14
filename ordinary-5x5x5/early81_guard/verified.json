@@ -1,0 +1,380 @@
+{
+  "additional_four": {
+    "actual_binding_sha256": "7dd5562217e5a0433d92a3c66c3a6ab2c246a87a34bdd489eefc02fcb9eba7f7",
+    "before_fourth_o3": [
+      4,
+      33,
+      62
+    ],
+    "combined_fifth_roots": 116,
+    "complete": true,
+    "complete_fourth_or_third_claim": false,
+    "counts": {
+      "actual_O6": 460,
+      "actual_O7": 678,
+      "actual_O8": 32,
+      "actual_calls": 1170,
+      "actual_extension_interface_calls": 32,
+      "additional_fifth_roots": 4,
+      "additional_setup_histories": 460,
+      "bound_later_source_entries": 32,
+      "extension_source_reply_bindings": 3552,
+      "handoffs": 678,
+      "new_frontier_X7_replies": 678,
+      "new_frontier_ordered_histories": 12,
+      "unchanged_prior_post_O6_states": 448
+    },
+    "covered_X5_children": 116,
+    "format": "EARLY0-EARLY81-FOUR-ROOT-DELTA-V1",
+    "fourth_root": [
+      0,
+      1,
+      81,
+      91
+    ],
+    "fresh_source_archives_replayed": true,
+    "maximum_round": 10,
+    "new_frontier_maximum_round": 8,
+    "prior_actual_gate_replayed": true,
+    "remaining_X5_moves": [
+      20
+    ],
+    "reply4": 43,
+    "runtime_state_restored": true,
+    "scope": "Four additional X5=F+a starts for a in {41,83,104,112}; actual O5=20.",
+    "source_premises": "Fresh source replay and the preceding complete 112-root actual gate."
+  },
+  "all_quiet_counter_callbacks_replayed": false,
+  "all_source_local_games_and_actual_matchings_fresh": true,
+  "before_o4": [
+    4,
+    33,
+    43,
+    62
+  ],
+  "complete": true,
+  "complete_actual_controller_gate": true,
+  "complete_fourth_or_third_claim": false,
+  "fifth_roots": 116,
+  "fixed_x4": [
+    0,
+    1,
+    81,
+    91
+  ],
+  "format": "EARLY81-GUARD-VERIFIED-V1",
+  "fresh_source_replay": true,
+  "maximum_round": 10,
+  "original_112": {
+    "actual_binding_sha256": "07056e9b2c2135c3e3e8f096aa203d2e74db5a50a2ab2f479de98f20d9b8fc1f",
+    "all_counter_endpoint_and_forced_replies_replayed": true,
+    "all_initial_and_guard_actual_replies_replayed": true,
+    "all_quiet_counter_callbacks_replayed": false,
+    "complete": true,
+    "counter_boards": 7035,
+    "counts": {
+      "actual_O10": 42,
+      "actual_O6": 12880,
+      "actual_O7": 59028,
+      "actual_O8": 20774,
+      "actual_O9": 1447,
+      "actual_X5_X6_histories": 12880,
+      "actual_calls": 94171,
+      "actual_common_block_replies": 1488,
+      "actual_counter_endpoint_replies": 14070,
+      "actual_counter_interface_settlements": 7035,
+      "actual_extension_interface_calls": 1653,
+      "actual_fifth_roots": 112,
+      "actual_guard_X7_replies": 38646,
+      "actual_later_source_entries": 4989,
+      "actual_literal_H8_replies": 4329,
+      "actual_permanent_handoffs": 60084,
+      "actual_terminal_O_wins": 7035,
+      "counter_entries_common_block": 1488,
+      "counter_entries_normal": 6322,
+      "counter_entries_postblock": 660,
+      "counter_states_O6": 6322,
+      "counter_states_O7": 692,
+      "counter_states_O8": 21,
+      "extension_reply_domain_bindings": 183483,
+      "ordered_guard_X5_X6_X7_histories": 39324,
+      "quiet_counter_histories_bound_geometrically": 777929
+    },
+    "format": "EARLY0-ACTUAL-EARLY81-VERIFIED-V1",
+    "maximum_round": 10,
+    "quiet_counter_replies_bound_by_pure_source_theorem_and_exhaustive_geometry": true,
+    "repeated_guard_histories_have_identical_full_controller_states": true,
+    "runtime_state_restored": true,
+    "scope": "Exactly112 canonical X5=F+a roots against O4, actual O5=20. No broader opening claim.",
+    "source_premises": "All six source components freshly replayed by the default gate.",
+    "unique_X6_partition": {
+      "dual": 4655,
+      "finite_dual": 1667,
+      "forced": 6,
+      "interception104": 112,
+      "interception_pair": 224
+    }
+  },
+  "proof_inputs": {
+    "ordinary-5x5x5/bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "ordinary-5x5x5/delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "ordinary-5x5x5/early81_guard/__init__.py": {
+      "bytes": 54,
+      "sha256": "d78c926edfa8fb4f874f519e44759cdfcdea95c3a157a41cdf540256cd3b5b72"
+    },
+    "ordinary-5x5x5/early81_guard/actual.py": {
+      "bytes": 10960,
+      "sha256": "c2609514b8e2667297822651bbc1d5b53d87a2a5f7d3679f7d06f9b323689539"
+    },
+    "ordinary-5x5x5/early81_guard/base_strategy.py": {
+      "bytes": 8531,
+      "sha256": "fe9c04f7defb7fd4a6fdffae634ccdc275a310ce802b9cdf4e328648ec22d1c3"
+    },
+    "ordinary-5x5x5/early81_guard/data.py": {
+      "bytes": 2768,
+      "sha256": "d0578f249d96715cdee692bb0f7bb59749fa155c0f88a267dce0eb5c1c446b0f"
+    },
+    "ordinary-5x5x5/early81_guard/data.tar.gz": {
+      "bytes": 147865,
+      "sha256": "ebe35e5c913304acffa633b8a540fc8ae78c2edf85826fd387a11e6d39a1e11d"
+    },
+    "ordinary-5x5x5/early81_guard/extended.py": {
+      "bytes": 6001,
+      "sha256": "175f30ceb259656dae4abba5ba8cc33d9609e9c4dd696051130abba6cafe7f57"
+    },
+    "ordinary-5x5x5/early81_guard/manifest.json": {
+      "bytes": 4466,
+      "sha256": "b9cec2155b1406f8d29b634b5fcdfc49c56e0db1bf830ff0c99d93e02b1b101f"
+    },
+    "ordinary-5x5x5/early81_guard/proof.py": {
+      "bytes": 5213,
+      "sha256": "90b3e79dcedae957aa2e0677711d1e75ea555ae857b183ee4a71ef5fd78aebf5"
+    },
+    "ordinary-5x5x5/early81_guard/source_ghost41.py": {
+      "bytes": 5796,
+      "sha256": "c3e39be7e47ccdb794f485c6c7424843cf7d6ff9d876ef74c702209852f0c7bc"
+    },
+    "ordinary-5x5x5/early81_guard/source_ghost83.py": {
+      "bytes": 7025,
+      "sha256": "aa1b5e1eab6df6ed2dbb2ef4390af2fc14e92bae29ca2c0fc21f3db5f5516123"
+    },
+    "ordinary-5x5x5/early81_guard/source_owns31.py": {
+      "bytes": 3135,
+      "sha256": "5658b9e3a637a57b839df6c2ad776d4813989c12a46063cec456f4e5435c4d8d"
+    },
+    "ordinary-5x5x5/early81_guard/source_small.py": {
+      "bytes": 4953,
+      "sha256": "368d47940cecf362a9ad53cf0f9db05eb189b3bf196a50604679bf79a4f58ae5"
+    },
+    "ordinary-5x5x5/early81_guard/source_special104.py": {
+      "bytes": 5868,
+      "sha256": "e6c31069d5714dd047d4774e4182261cb7e6ce8a64f94714e39d7c5be9d7cfab"
+    },
+    "ordinary-5x5x5/early81_guard/source_take31.py": {
+      "bytes": 4958,
+      "sha256": "4513313633428bea6956be3e793752cf7d57cb4f558f31247c0539c3b9b37c5c"
+    },
+    "ordinary-5x5x5/early81_guard/sources.py": {
+      "bytes": 7342,
+      "sha256": "e4bdcdc3cce251ba807efa964e08f6bbb4644a6ef3419a56824902be6007ed74"
+    },
+    "ordinary-5x5x5/early81_guard/strategy.py": {
+      "bytes": 2518,
+      "sha256": "3ea9428535677bcef7df043c7815a1ad66ad1e9c9eada787c1f07ce2958b8379"
+    },
+    "ordinary-5x5x5/early81_guard/verify.py": {
+      "bytes": 4738,
+      "sha256": "7d7ccfc3099b715b51d3c9ad47e57d25176492342e6f46f637f5aa0532638850"
+    },
+    "ordinary-5x5x5/endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "ordinary-5x5x5/endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "ordinary-5x5x5/four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "ordinary-5x5x5/strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "ordinary-5x5x5/three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "ordinary-5x5x5/three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "quiet_counter_geometry_and_pure_source_binding_complete": true,
+  "reply5": 20,
+  "source_archives_or_private_receipts_used_as_unchecked_premises": false,
+  "source_components": {
+    "ghost41": {
+      "actual_H8_replies": 0,
+      "complete": true,
+      "exact_exclusions": {
+        "current_four": 12,
+        "quiet_fork": 4
+      },
+      "format": "early0-ghost41-verified-v1",
+      "fresh_local_games_and_actual_matching": true,
+      "fresh_pure_certificates": 6312,
+      "full_H8_books": 0,
+      "maximum_source_round": 7,
+      "original_allocations": 862,
+      "raw_positions": 6328,
+      "scope": "Equal-turn X7/O7 roots containing the fixed ghost41 base, excluding exactly twelve current fours and four quiet forks. No earlier opening or entire counter controller is claimed.",
+      "source_positions": 6312,
+      "verifier_state_and_AS_restored": true
+    },
+    "ghost83": {
+      "all_nonprojection_actual_matchings_fresh": true,
+      "binding_sha256": "9f473c17a91be81900653591e7805fccd47e249be09a8b473081cc95d09bc498",
+      "complete": true,
+      "counts": {
+        "X_wins": 4,
+        "fresh_direct_H8_certificates": 12347,
+        "fresh_pure_pair_certificates": 4663,
+        "projection_positions": 221785,
+        "safe_X7_roots": 6316
+      },
+      "format": "EARLY0-GHOST83-ORDINARY-EXTENSION-VERIFIED-V1",
+      "maximum_source_round": 8,
+      "native_discovery_imported": false,
+      "projection_semantics": "One legal insertion into an independently checked pure permanent defense.",
+      "saved_semantic_checkpoints_trusted": false,
+      "scope": "All6316 equal-turn safe X7/O7 roots of the fixed ghost83 frame; a pure seed or a complete one-response extension. No earlier controller claim.",
+      "verifier_state_and_AS_restored": true,
+      "winning_X8_sets": [
+        [
+          0,
+          1,
+          80,
+          81,
+          82,
+          83,
+          84,
+          91
+        ],
+        [
+          0,
+          1,
+          79,
+          81,
+          83,
+          87,
+          91,
+          95
+        ],
+        [
+          0,
+          1,
+          76,
+          81,
+          83,
+          86,
+          91,
+          96
+        ],
+        [
+          0,
+          1,
+          31,
+          61,
+          81,
+          83,
+          91,
+          121
+        ]
+      ]
+    },
+    "owns31": {
+      "actual_H8_replies": 888,
+      "actual_X7_replies": 113,
+      "all_actual_local_games_and_matchings_fresh": true,
+      "complete": true,
+      "direct_H7_replies": 105,
+      "format": "EARLY0-OWNS31-FALLBACK-VERIFIED-V1",
+      "fresh_pure_terminal_certificates": 993,
+      "full_H8_books": 8,
+      "maximum_source_round": 8,
+      "o6": [
+        4,
+        20,
+        33,
+        43,
+        62,
+        78
+      ],
+      "scope": "The single exact equal-turn X6/O6 state; no earlier opening claim.",
+      "source_state_and_AS_restored": true,
+      "x6": [
+        0,
+        1,
+        31,
+        81,
+        91,
+        104
+      ]
+    },
+    "small": {
+      "actual_H8_replies": 1554,
+      "complete": true,
+      "complete_H8_books": 14,
+      "direct_H7": 127,
+      "format": "early0-small-interception-verified-v1",
+      "fresh_local_games_and_actual_matching": true,
+      "fresh_winning_lines": 109,
+      "literal_roots": 28,
+      "maximum_round": 8,
+      "runtime_restored": true,
+      "scope": "Exactly the 113 shared and 28 regenerated exceptional X7/O6 roots; no complete early81 or earlier opening policy is claimed.",
+      "shared_roots": 113
+    },
+    "special104": {
+      "actual_H8_replies": 1665,
+      "complete": true,
+      "exact_source_roots": 16,
+      "format": "early0-special104-verified-v1",
+      "fresh_local_games_and_actual_matching": true,
+      "full_H8_books": 15,
+      "maximum_source_round": 8,
+      "pure_post_O7_certificates": 1,
+      "scope": "Only the sixteen exact equal-turn X7/O7 roots in the source. No entire early0 opening or counter controller is claimed.",
+      "unsafe_completion_roots_regenerated": 19,
+      "verifier_state_and_AS_restored": true,
+      "winning_lines_freshly_regenerated": 109
+    },
+    "take31": {
+      "actual_H8_replies": 222,
+      "all_local_games_replayed": true,
+      "binding_sha256": "f52af016044ef19a639a3108e989fafb647eafba03bb2098a321504f95521fcb",
+      "complete": true,
+      "current_four_roots": 6,
+      "direct_H7_replies": 6439,
+      "format": "EARLY0-TAKE31-SOURCE-VERIFIED-V1",
+      "fresh_actual_matching_every_position": true,
+      "full_H8_books": 2,
+      "maximum_source_round": 8,
+      "scope": "All6441 actual X7 states of the fixed take31 O6 frame; no earlier opening claim.",
+      "source_positions": 6441,
+      "source_state_and_AS_restored": true
+    }
+  }
+}

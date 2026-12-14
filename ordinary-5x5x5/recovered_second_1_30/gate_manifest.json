@@ -1,0 +1,602 @@
+{
+  "format": "SECOND30-CANONICAL-CI-GATES-V1",
+  "gates": {
+    "collision_both43_100": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both43_100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_100/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "collision_both43_81": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both43_81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/both43_81/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "collision_controller": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/controller_proof/verified.json",
+      "complete_field": "complete_fourth",
+      "dependencies": [
+        "collision_both43_100",
+        "collision_both43_81",
+        "collision_ghost100",
+        "collision_ghost43",
+        "collision_ghost81"
+      ],
+      "supports_report": true
+    },
+    "collision_ghost100": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "ghost100"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost100/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "collision_ghost43": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "ghost43"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost43/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "collision_ghost81": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "ghost81"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/components/collision/source_proof/complete/ghost81/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_both33_120_force90": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both33_120_force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_force90/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_both33_120_preempt60": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both33_120_preempt60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both33_120_preempt60/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_both91_120_force90": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both91_120_force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_force90/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_both91_120_preempt60": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "both91_120_preempt60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/both91_120_preempt60/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_controller": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/controller_proof/verified.json",
+      "complete_field": "complete_third_position",
+      "dependencies": [
+        "early0_both33_120_force90",
+        "early0_both33_120_preempt60",
+        "early0_both91_120_force90",
+        "early0_both91_120_preempt60",
+        "early0_early33_93",
+        "early0_early33_owned93",
+        "early0_early33_owned93_24",
+        "early0_early91_owned93",
+        "early0_early91_owned93_24",
+        "early0_force60_owned91",
+        "early0_force90",
+        "early0_force90_owned91",
+        "early0_main60",
+        "early0_ordinary_union"
+      ],
+      "supports_report": true
+    },
+    "early0_early33_93": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "early33_93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_93/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_early33_owned93": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "early33_owned93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_early33_owned93_24": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "early33_owned93_24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early33_owned93_24/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_early91_owned93": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "early91_owned93"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_early91_owned93_24": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "early91_owned93_24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/early91_owned93_24/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_force60_owned91": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force60_owned91"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force60_owned91/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_force90": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_force90_owned91": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force90_owned91"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/force90_owned91/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_main60": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "main60"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/source_proof/complete/main60/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early0_ordinary_union": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verify.py",
+      "mode": "file",
+      "args": [
+        "--report",
+        "{receipt}"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_early0/h7_preemptive/ordinary_union/verified.json",
+      "complete_field": "complete_ordinary_adapter",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early33_controller": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verify.py",
+      "mode": "module",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_controller/verified.json",
+      "complete_field": "complete_ordinary_fifth_family",
+      "dependencies": [
+        "early33_endpoint",
+        "early33_intercepted4",
+        "early33_main",
+        "early33_midpoint"
+      ],
+      "supports_report": false,
+      "module": "recovered_second_1_30.winning_attack.early33_controller.verify"
+    },
+    "early33_endpoint": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "endpoint"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_endpoint/source_proof/complete/endpoint/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early33_intercepted4": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "intercepted4"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_intercepted4/source_proof/complete/intercepted4/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early33_main": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_main/source_proof/complete/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early33_midpoint": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "midpoint"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/winning_attack/early33_midpoint/source_proof/complete/midpoint/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early91_controller": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/controller_proof/verified.json",
+      "complete_field": "complete_ordinary_family",
+      "dependencies": [
+        "early91_corner",
+        "early91_force90",
+        "early91_force92",
+        "early91_force94",
+        "early91_main24"
+      ],
+      "supports_report": true
+    },
+    "early91_corner": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "corner"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/corner/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early91_force90": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force90"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force90/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early91_force92": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force92"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force92/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early91_force94": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "force94"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/force94/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "early91_main24": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/verify.py",
+      "mode": "file",
+      "args": [
+        "--frame",
+        "main24"
+      ],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/early91/source_proof/complete/main24/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "inventory659": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/inventory_closure001/verified.json",
+      "complete_field": "complete_inventory_union",
+      "dependencies": [
+        "collision_both43_100",
+        "collision_both43_81",
+        "collision_controller",
+        "collision_ghost100",
+        "collision_ghost43",
+        "collision_ghost81",
+        "early0_both33_120_force90",
+        "early0_both33_120_preempt60",
+        "early0_both91_120_force90",
+        "early0_both91_120_preempt60",
+        "early0_controller",
+        "early0_early33_93",
+        "early0_early33_owned93",
+        "early0_early33_owned93_24",
+        "early0_early91_owned93",
+        "early0_early91_owned93_24",
+        "early0_force60_owned91",
+        "early0_force90",
+        "early0_force90_owned91",
+        "early0_main60",
+        "early0_ordinary_union",
+        "early33_controller",
+        "early33_endpoint",
+        "early33_intercepted4",
+        "early33_main",
+        "early33_midpoint",
+        "early91_controller",
+        "early91_corner",
+        "early91_force90",
+        "early91_force92",
+        "early91_force94",
+        "early91_main24",
+        "normal_controller",
+        "normal_double",
+        "normal_guards",
+        "normal_prefix",
+        "second30",
+        "second94"
+      ],
+      "supports_report": true
+    },
+    "normal_controller": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/controller_proof/verified.json",
+      "complete_field": "complete_normal_controller",
+      "dependencies": [
+        "normal_double",
+        "normal_guards"
+      ],
+      "supports_report": true
+    },
+    "normal_double": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/verify_double.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/double_verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "normal_guards": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal/guards/complete/verified.json",
+      "complete_field": "complete_source",
+      "dependencies": [],
+      "supports_report": true
+    },
+    "normal_prefix": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/adversarial/normal_prefix/verified.json",
+      "complete_field": "complete_normal_fourth_family",
+      "dependencies": [
+        "early33_controller",
+        "early33_endpoint",
+        "early33_intercepted4",
+        "early33_main",
+        "early33_midpoint",
+        "early91_controller",
+        "early91_corner",
+        "early91_force90",
+        "early91_force92",
+        "early91_force94",
+        "early91_main24",
+        "normal_controller",
+        "normal_double",
+        "normal_guards"
+      ],
+      "supports_report": true
+    },
+    "second30": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_opening30/verified.json",
+      "complete_field": "complete_second_position",
+      "dependencies": [
+        "collision_both43_100",
+        "collision_both43_81",
+        "collision_controller",
+        "collision_ghost100",
+        "collision_ghost43",
+        "collision_ghost81",
+        "early0_both33_120_force90",
+        "early0_both33_120_preempt60",
+        "early0_both91_120_force90",
+        "early0_both91_120_preempt60",
+        "early0_controller",
+        "early0_early33_93",
+        "early0_early33_owned93",
+        "early0_early33_owned93_24",
+        "early0_early91_owned93",
+        "early0_early91_owned93_24",
+        "early0_force60_owned91",
+        "early0_force90",
+        "early0_force90_owned91",
+        "early0_main60",
+        "early0_ordinary_union",
+        "early33_controller",
+        "early33_endpoint",
+        "early33_intercepted4",
+        "early33_main",
+        "early33_midpoint",
+        "early91_controller",
+        "early91_corner",
+        "early91_force90",
+        "early91_force92",
+        "early91_force94",
+        "early91_main24",
+        "normal_controller",
+        "normal_double",
+        "normal_guards",
+        "normal_prefix"
+      ],
+      "supports_report": true
+    },
+    "second94": {
+      "entry": "ordinary-5x5x5/recovered_second_1_30/root_second94/verify.py",
+      "mode": "file",
+      "args": [],
+      "receipt": "ordinary-5x5x5/recovered_second_1_30/root_second94/verified.json",
+      "complete_field": "complete_second_position",
+      "dependencies": [
+        "collision_both43_100",
+        "collision_both43_81",
+        "collision_controller",
+        "collision_ghost100",
+        "collision_ghost43",
+        "collision_ghost81",
+        "early0_both33_120_force90",
+        "early0_both33_120_preempt60",
+        "early0_both91_120_force90",
+        "early0_both91_120_preempt60",
+        "early0_controller",
+        "early0_early33_93",
+        "early0_early33_owned93",
+        "early0_early33_owned93_24",
+        "early0_early91_owned93",
+        "early0_early91_owned93_24",
+        "early0_force60_owned91",
+        "early0_force90",
+        "early0_force90_owned91",
+        "early0_main60",
+        "early0_ordinary_union",
+        "early33_controller",
+        "early33_endpoint",
+        "early33_intercepted4",
+        "early33_main",
+        "early33_midpoint",
+        "early91_controller",
+        "early91_corner",
+        "early91_force90",
+        "early91_force92",
+        "early91_force94",
+        "early91_main24",
+        "normal_controller",
+        "normal_double",
+        "normal_guards",
+        "normal_prefix",
+        "second30"
+      ],
+      "supports_report": true
+    }
+  }
+}

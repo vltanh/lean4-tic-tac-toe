@@ -1,0 +1,72 @@
+name: Second123 ordinary composition
+on:
+  pull_request:
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/second123_composition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'ordinary-5x5x5/**'
+      - 'TicTacToe/Common/**'
+      - '.github/workflows/second123_composition.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    name: Full replay (${{ matrix.gate }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        gate:
+          - double123
+          - early124_controller
+          - early124_early4_64
+          - early124_early4_64_93_h8
+          - early124_early4_91
+          - early124_early4_9193_axis
+          - early124_early4_9193_axis92
+          - early124_early4_main
+          - early124_early91_axis63
+          - early124_early91_axis6392
+          - early124_early91_axis92
+          - early124_early91_axis9290
+          - early124_early91_axis_main
+          - early124_first_h3_collision
+          - early124_guards
+          - early124_inner
+          - early124_late93
+          - early33_controller
+          - early33_main
+          - early91_controller
+          - early91_corner
+          - early91_force90
+          - early91_force92
+          - early91_force94
+          - early91_main24
+          - endpoint
+          - intercepted4
+          - midpoint
+          - normal_controller
+          - normal_guards
+          - prior_three
+          - second123
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Reconstruct and compare the complete receipt
+        run: python3 -B -u ordinary-5x5x5/recovered_second_1_123/ci.py "${{ matrix.gate }}"
+  inventory:
+    name: Inventory and transported thirds
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Reconstruct and compare the inventory receipt
+        run: python3 -B -u ordinary-5x5x5/recovered_second_1_123/winning_attack/inventory_closure001/verify.py

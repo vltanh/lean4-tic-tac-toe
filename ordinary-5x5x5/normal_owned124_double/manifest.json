@@ -1,0 +1,140 @@
+{
+  "before_o4": [
+    0,
+    33,
+    62,
+    91
+  ],
+  "collision_source": {
+    "flat_only": true,
+    "o6": [
+      0,
+      4,
+      20,
+      33,
+      62,
+      91
+    ],
+    "replies": 113,
+    "x6": [
+      1,
+      41,
+      83,
+      104,
+      120,
+      124
+    ]
+  },
+  "files": {
+    "README.md": {
+      "bytes": 3626,
+      "sha256": "89d8d44006d886938e51efd7b582a3695d4b619d8486eb38fa77f69080dbd830"
+    },
+    "double.coverage": {
+      "bytes": 25764,
+      "sha256": "7014ec3dec59e4701a8692a966a8a5e51b89b1da2df2c3f3e130b51d9c627a9b"
+    },
+    "double.json": {
+      "bytes": 31864,
+      "sha256": "e07b2c2cb697ee03361bc1a4f3257a0a2eb30f115a03d98bfdad75eaa37728d9"
+    },
+    "double_collision.json": {
+      "bytes": 6547,
+      "sha256": "aa42e223a1ef8840191f613336ab0224097b876ff0279994cd3694795b855c8d"
+    },
+    "strategy.py": {
+      "bytes": 7836,
+      "sha256": "b49193ca3987af3650575559f61419de057ddd3796eb04bf65af380107f346d4"
+    },
+    "verify.py": {
+      "bytes": 7396,
+      "sha256": "211e927ec15ecca4401294abefce7d18d0451a3ecc3425ec08e0497bd405f815"
+    }
+  },
+  "format": "OWNED124-DOUBLE-FIFTH-V1",
+  "maximum_round": 7,
+  "normal_source": {
+    "base_o": [
+      0,
+      20,
+      33,
+      62,
+      91,
+      104
+    ],
+    "base_x": [
+      1,
+      41,
+      83,
+      120,
+      124
+    ],
+    "deferred": 0,
+    "degree": 2,
+    "direct": 6441,
+    "total": 6441,
+    "wins": 0
+  },
+  "primitives": {
+    "bulk_verify/check.cpp": {
+      "bytes": 16843,
+      "sha256": "28631f4b970ebc9e827089f0a32a7af36c15018711605dd7e906faf9019da50d"
+    },
+    "bulk_verify/verify.py": {
+      "bytes": 8800,
+      "sha256": "301e80e9adcf9d72230c07204de243b8671ba8619a3281af36bf0aaef593346a"
+    },
+    "delayed_counter/response.py": {
+      "bytes": 5686,
+      "sha256": "c006c8702c72092071e3d54cbac8951ce259c167b97455eeb323827fb15cd7f2"
+    },
+    "endpoint0_120/domains.py": {
+      "bytes": 2375,
+      "sha256": "1191c80e18cabe45072d93c420bed9fb3b7cf88afa0c11936b3d6c2331a56039"
+    },
+    "endpoint0_120/proof.py": {
+      "bytes": 2944,
+      "sha256": "c29b2b0338f272c4fc03457d807594e247525c736fbbeedb07137529be52ea16"
+    },
+    "four_round/verify.py": {
+      "bytes": 5396,
+      "sha256": "08d0ae06d430af7c75d29b39a78379e920b67d8678399000d34b69effe0119a4"
+    },
+    "matching_reduction/hall_components.hpp": {
+      "bytes": 6990,
+      "sha256": "97895b5eac92769d09657b7c273ae31814d80cede08f69e3b75699314b278519"
+    },
+    "strategy_extensions/threat_closure_geometry.py": {
+      "bytes": 10332,
+      "sha256": "565e80bd07caa405dded4d461b4c40d9489876f1f070d43b54e32eb533ca3cd4"
+    },
+    "strategy_extensions/threat_closure_replay.py": {
+      "bytes": 15635,
+      "sha256": "cdb120d67a1614db1d02182632e6460db3ac3f375c3021448131a10aba1195a2"
+    },
+    "three_round/lift_response.py": {
+      "bytes": 5704,
+      "sha256": "0da44cba29120a32b516381ba5893cdfa1b94853f863c8d8906393920f3c189d"
+    },
+    "three_round/verify.py": {
+      "bytes": 10913,
+      "sha256": "395580c0c80ce5918a63f90ee990f8b359717214ac7159ec9d95862eb2519b78"
+    }
+  },
+  "roots": [
+    [
+      1,
+      41,
+      83,
+      120,
+      124
+    ],
+    [
+      1,
+      43,
+      81,
+      120,
+      124
+    ]
+  ]
+}

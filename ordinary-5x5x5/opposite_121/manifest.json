@@ -1,0 +1,44 @@
+{
+  "format": "five-cube-opposite-121-v1",
+  "root_x": [
+    0,
+    1,
+    121,
+    124
+  ],
+  "root_o": [
+    4,
+    31,
+    62,
+    120
+  ],
+  "max_round": 7,
+  "tables": {
+    "endpoint33": {
+      "positions": 6441,
+      "supports": 584
+    },
+    "endpoint91": {
+      "positions": 6441,
+      "supports": 607
+    }
+  },
+  "files": {
+    "endpoint33.json.gz": {
+      "bytes": 6215,
+      "sha256": "24fa87b3059deffabb67693d8d0e8ba40304782712ee13f114a18846ef3f925e"
+    },
+    "endpoint33.coverage.gz": {
+      "bytes": 7154,
+      "sha256": "c7f741c5474076baabcc1ddb6845c13ad6830236ab786c54dfa0d2c2624a9c33"
+    },
+    "endpoint91.json.gz": {
+      "bytes": 6269,
+      "sha256": "be76e40099ec17ccd079f8c93a59b239cc3f771a16d31e14d8927528b20ee9df"
+    },
+    "endpoint91.coverage.gz": {
+      "bytes": 7026,
+      "sha256": "2b93c4a2c5cbd958e49184847926636d693a912419cbbfa011fb9d8af98cb106"
+    }
+  }
+}
