@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/h5_pair40_80_controller002/verify.py", line 650, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/h5_pair40_80_controller002/verify.py", line 643, in main
+    elif args.phase=="aggregate":result=aggregate(spec,out,family,pins,failed_probes)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/h5_pair40_80_controller002/verify.py", line 615, in aggregate
+    b.exact(out/"performance.json",b.encoded({"rss_kib":b.rss(),
+                                                        ^^^^^^^
+  File "/home/runner/work/lean4-tic-tac-toe/lean4-tic-tac-toe/exploration/recovered_second_frontier001/root_shared_early0_001/h5_pair40_80_controller002/common.py", line 227, in rss
+    assert value<=245760,("RSS bound",value);return value
+           ^^^^^^^^^^^^^
+AssertionError: ('RSS bound', 299028)

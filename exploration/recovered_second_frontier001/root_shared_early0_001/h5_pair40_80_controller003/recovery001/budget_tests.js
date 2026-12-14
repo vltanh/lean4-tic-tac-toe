@@ -1,0 +1,34 @@
+async function testH54080BudgetReceiver(u,api,refs,options){
+"use strict";options=options||{};
+const a=u.parse(refs.authority),P=a.prefix,OUT=u.parse(refs.source_binding).output,fixture=options.fixture||api.make(refs,u),packed=options.packed||api.pack(fixture,u),base=packed.transport,observed=fixture.observed,results=[],cases=[];
+const eq=(a,b,m)=>u.ok(u.same(a,b),m),check=(t=base,r=refs,o=observed)=>api.check(t,u,r,o),add=(name,run)=>cases.push({name,run});
+async function reject(fn,needle){let error=null;try{await fn();}catch(e){error=String(e.message||e);}u.ok(error!==null&&error.includes(needle),"Expected "+needle+"; received "+error);return error;}
+function mutate(name,change){const path=name==="complete.json"?P+"/complete.json":OUT+"/"+name,t={...base,captured:{...base.captured},filePins:{...base.filePins}},v=u.parse(t.captured[path]);change(v);const raw=u.encoded(v);u.ok(raw!==t.captured[path],"Substantive mutation");t.captured[path]=raw;t.filePins[path]=u.rawMeta(u.bytes(raw));return t;}
+function withRSS(value){const f={...fixture,files:{...fixture.files}},path=OUT+"/performance.json",v=u.parse(f.files[path]);v.rss_kib=value;f.files[path]=u.encoded(v);return{fixture:f,packed:api.pack(f,u)};}
+async function pipeline(f,p){const d=api.decode(p.log,u,api.makeSHA),m=api.manifest(d,u,refs,f.observed),s=await api.stream(d,m,u,api.makeSHA);return api.check(s,u,refs,f.observed);}
+function scope(r){u.ok(r.status==="ACCEPT_COMPLETE_PRODUCER_H5_CONTROLLER","Complete synthetic metadata");eq([r.H5_roots,r.X6_interfaces,r.geometric_X7_interfaces,r.ordinary_fixture_count,r.fixture_batches,r.original_files],[2,230,25990,92,4,21],"Unchanged ordinary scope");eq([r.static_input_count,r.initial_input_count,r.receipt_input_count,r.explicit_input_count,r.default_input_count],[655,656,663,664,665],"Unchanged complete closure");for(const k of ["failed_constructor_probe_disposal_checked","aggregate_reduction_without_live_family","phase_envelopes_released_after_validation"])u.ok(r[k]===true,"Required disposal flag");}
+add("complete_pipeline_at_explicit393216_cap",async()=>{const x=withRSS(393216),r=await pipeline(x.fixture,x.packed);scope(r);eq(r.rss_kib,393216,"Inclusive new cap");return{rss_kib:r.rss_kib,files:r.original_files,raw_bytes:r.original_raw_bytes,gzip_bytes:r.original_gzip_bytes,ordinary_fixture_results:r.ordinary_fixture_results,default_inputs:r.default_input_count};});
+add("54_DRAW_plus38_fixed_OWIN_pipeline",async()=>{const f=api.make(refs,u,{fixture_mode:"DRAW",emptyLogs:true}),p=api.pack(f,u),r=await pipeline(f,p);scope(r);eq(r.ordinary_fixture_results,{DRAW:54,OWIN:38},"Unchanged full-board ordinary timing");return{results:r.ordinary_fixture_results,X_callbacks:r.ordinary_fixture_X_callbacks,O_replies:r.ordinary_fixture_O_replies};});
+for(const value of [245760,245761,299028,393215])add("synthetic_RSS_"+value+"_within_new_budget",()=>{const x=withRSS(value),r=check(x.packed.transport);scope(r);eq(r.rss_kib,value,"New explicitly authorized budget");return{rss_kib:value,synthetic_only:true,archived002_still_failed:true};});
+for(const value of [393217,0,393215.5,"393216"])add("reject_invalid_or_over_cap_RSS_"+String(value)+(typeof value==="string"?"_string":""),()=>reject(()=>check(mutate("performance.json",v=>v.rss_kib=value)),"Observed RSS bound"));
+add("missing_RSS_measurement_rejected",()=>reject(()=>check(mutate("performance.json",v=>delete v.rss_kib)),"Exact performance fields"));
+add("failed_fresh_job_never_accepted_under_larger_budget",()=>{const r=check({...base,sourceJobSuccess:false},refs,{...observed,job_conclusion:"failure"});u.ok(r.status==="RECOVERED_DIAGNOSTICS_ONLY"&&!r.complete_source&&!r.sourceCompletionAccepted,"Failed source remains failed");});
+add("controller002_authority_cannot_be_rebound",()=>{u.ok(options.legacyRefs,"Original authority reference required");return reject(()=>check(base,options.legacyRefs),"Frozen H5 authority");});
+add("controller002_workflow_cannot_be_rebound",()=>{const r={...refs},b=u.parse(r.source_binding);b.source.workflow_path=".github/workflows/h5_pair40_80_controller002.yml";r.source_binding=u.encoded(b);return reject(()=>check(base,r),"Original workflow/head");});
+for(const flag of ["failed_constructor_probe_disposal_checked","aggregate_reduction_without_live_family","phase_envelopes_released_after_validation"]){
+ add("verified_"+flag+"_false",()=>reject(()=>check(mutate("verified.json",v=>v[flag]=false)),"Exact complete ordinary H5 receipt"));
+ add("default_"+flag+"_missing",()=>reject(()=>check(mutate("default_contract.json",v=>delete v[flag])),"Fresh actual explicit and default constructors"));
+}
+add("default665_input_missing_rejected",()=>reject(()=>check(mutate("default_contract.json",v=>delete v.proof_inputs[P+"/complete.json"])),"Fresh actual explicit and default constructors"));
+add("all64_mutation_rejections_still_required",()=>reject(()=>check(mutate("guards.json",v=>v.mutations_rejected_before_public_access=63)),"Exact64 pre-public mutations"));
+add("constructor_all_roles_still_required",()=>reject(()=>check(mutate("default_contract.json",v=>v.all_H5_roots_and_child_roles_checked=false)),"Fresh actual explicit and default constructors"));
+add("diagnostic_RSS_stdout_keeps_proof_schemas",()=>{
+ const f={...fixture,files:{...fixture.files}},log=OUT+"/aggregate.log";
+ f.files[log]+=u.encoded({format:"H5-PAIR40-80-RSS-OBSERVATION-V1",stage:"aggregate/before_admission",process_peak_rss_kib:299028,admission_cap_kib:393216,diagnostic_only:true});
+ const path=OUT+"/driver_report.json",driver=u.parse(f.files[path]);driver.phases.find(x=>x.name==="aggregate").log=u.rawMeta(u.bytes(f.files[log]));f.files[path]=u.encoded(driver);
+ const r=check(api.pack(f,u).transport);scope(r);return{proof_inputs:r.default_input_count,new_proof_files:0};
+});
+const begin=options.start===undefined?0:options.start,end=options.end===undefined?cases.length:options.end;u.ok(Number.isInteger(begin)&&Number.isInteger(end)&&begin>=0&&begin<end&&end<=cases.length,"Exact test range");
+for(let i=begin;i<end;i++){const c=cases[i],detail=await c.run();results.push({number:i,name:c.name,pass:true,...(detail===undefined?{}:{detail})});if(options.progress)await options.progress(results.at(-1));}
+return{format:"H5-PAIR40-80-CONTROLLER003-BUDGET-TESTS-V1",total_cases:cases.length,range:[begin,end],executed:results.length,passed:results.length,results,old_RSS_cap_KiB:245760,aggregate_RSS_cap_KiB:393216,source003_outputs_read:false,source002_accepted:false,synthetic_metadata_only:true,fullplay_paths_executed:false,Python_or_native_execution:false,source_completion_claimed:false};
+}
