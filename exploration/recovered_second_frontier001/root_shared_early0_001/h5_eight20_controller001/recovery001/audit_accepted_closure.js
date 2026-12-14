@@ -1,0 +1,16 @@
+function auditH5EightAcceptedClosure(u,git,refs){
+"use strict";const ok=u.ok,eq=(a,b,m)=>ok(u.same(a,b),m),part=p=>({bytes:p.bytes,sha256:p.sha256}),read=s=>u.parse(s),merge=(...maps)=>{const o={};for(const m of maps)for(const[p,v]of Object.entries(m)){if(o[p])eq(o[p],part(v),"Conflicting child input");o[p]=part(v);}return o;};
+const roles=["o30","o30_3100","o30_362","o30_184","o30_52","o30_34","o30_20","narrow90","shared9"],counts={o30:337,o30_3100:391,o30_362:402,o30_184:451,o30_52:475,o30_34:500,o30_20:552,narrow90:37,shared9:55},scopes={o30:2552,o30_3100:3100,o30_362:362,o30_184:184,o30_52:52,o30_34:34,o30_20:20},boundaries={};
+for(const role of roles){const d=read(refs.dependencies[role]),r=read(refs.children[role+"_receipt"]),a=read(refs.children[role+"_authority"]);eq(d.role,role,"Premise role");ok(d.accepted_completed_source===true&&d.module==="source","Accepted source premise");
+u.checked(u.bytes(refs.children[role+"_receipt"]),d.receipt);u.checked(u.bytes(refs.children[role+"_authority"]),d.authority);
+eq(Object.keys(d.proof_inputs).length,counts[role],"Boundary count");eq(d.proof_inputs[d.authority.path],part(d.authority),"Authority included");eq(d.proof_inputs[d.receipt.path],part(d.receipt),"Receipt included");
+ok(r.complete_local_H6_controller===true&&r.whole_H6_router_complete===false&&r.ordinary_opening_complete===false&&r.concrete_Lean_instance===false,"Local-only completed child");
+let boundary=merge(r.proof_inputs,{[d.receipt.path]:d.receipt});
+if(role==="narrow90"){ok(d.default_descriptor===null&&r.format==="NARROW90-ORDINARY-H6-COMPLETE-V1"&&r.runtime_H6_starts===114,"Accepted narrow90");}
+else{const dd=read(refs.children[role+"_default"]),p=d.default_descriptor;u.checked(u.bytes(refs.children[role+"_default"]),p);eq(dd.authority,part(d.authority),"Default authority");eq(dd.verified,part(d.receipt),"Default receipt");eq(dd.root+"/verified.json",d.receipt.path,"Default exact output root");ok(p.path===d.prefix+"/complete.json","Default path");
+ if(role==="shared9")ok(dd.format==="EARLY104-SHARED9-DEFAULT-V1"&&r.format==="EARLY104-SHARED9-COMPLETE-V1"&&r.runtime_H6_starts===18,"Accepted Shared9");else ok(dd.format==="O30-H6-"+scopes[role]+"-DEFAULT-V1"&&r.format==="O30-H6-"+scopes[role]+"-COMPLETE-V1"&&r.runtime_H6_starts===scopes[role]&&r.runtime_X7_interfaces===113*scopes[role],"Accepted fixed-O6 scope");
+ boundary=merge(boundary,{[p.path]:p});}
+eq(boundary,d.proof_inputs,"Receipt/default exact boundary");boundaries[role]=boundary;}
+const union=merge(...roles.map(r=>boundaries[r]));eq(Object.keys(union).length,815,"815 distinct accepted inputs");eq(union,read(refs.union).proof_inputs,"Producer union exact");eq(boundaries.o30_20,read(refs.h620_bare),"Root accepted552 map exact");
+return{format:"H5-EIGHT20-INDEPENDENT-ACCEPTED-CLOSURE-V1",basis:"52134801c5489c50465baa23a358adedf9f5581e",passed:true,child_counts:counts,union:815,expected_own_static:833,expected_initial:834,expected_receipt:859,expected_explicit:860,expected_default:861,H620_accepted_bare_exact:true,child_receipts_checked:9,child_default_descriptors_checked:8,child_authorities_authenticated:9,new_parent_source_execution_claimed:false,new_parent_source_admission:false,original_endpoints_read:0};
+}
