@@ -1,0 +1,6 @@
+function reproduceH591Target(u,git,geometryFactory,literalFactory,verifyCounter,deriveExtension,inputs){
+ const base=u.parse(inputs.base),prior=u.parse(inputs.prior),g=geometryFactory(),audits=[];
+ for(let i=0;i<inputs.counters.length;i++){const spec=inputs.counters[i],a=verifyCounter(u,g,literalFactory,spec.pair,spec.row);u.ok(u.encoded(a)===inputs.expected_audits[i],"Exact fresh literal counter audit");audits.push(a);}
+ const e=deriveExtension(u,g,base,prior,audits,inputs.target);u.ok(u.encoded(e)===inputs.expected_extension,"Exact independent BFS extension");
+ return{format:"H591-TARGET-INDEPENDENT-REPLAY-V1",passed:true,target:inputs.target,base_git:git.gitBlob(inputs.base),prior_extension_git:git.gitBlob(inputs.prior),counter_audit_git:audits.map(a=>git.gitBlob(u.encoded(a))),extension_git:git.gitBlob(u.encoded(e)),direct_callbacks:e.direct_callbacks,counter_callbacks:e.counter_callbacks,raw_counter_X8_callbacks:e.raw_counter_X8_callbacks,direct_rows:e.direct_rows.length,fresh_counter_rows:audits.length,local_games:5*audits.length,literal_calls:audits.reduce((s,a)=>s+a.literal_solver.calls,0),complete_candidate_children:e.complete_candidate_children,source_execution_claimed:false,ordinary_source_accepted:false,original_endpoint_reads:0};
+}
