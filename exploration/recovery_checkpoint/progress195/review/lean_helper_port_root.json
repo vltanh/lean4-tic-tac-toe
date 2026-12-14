@@ -1,0 +1,1 @@
+{"all_final_frozen_production_and_helpers_exact":true,"exact_modules":["synthetic_fixture.js","synthetic_packet.js","test_synthetic.js","actual_binding_tests.js","synthetic_gzip.js"],"format":"ADAPTIVE-FIVE-LEAN-ROOT-HELPER-PORT-V1","groups":43,"production_caps_unchanged":true,"source_acceptance_from_synthetic":false,"synthetic_gzip_limit_only":[1048576,2097152]}
