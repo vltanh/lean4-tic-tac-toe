@@ -1,0 +1,6 @@
+function verifyFamily19SelectedDonorGames(u,g,local,census,censusPin){
+ const selected=census.rows.filter(r=>census.frames.flatMap(f=>f.selected_tokens).includes(r.token)),games=new Map();let slices=0;
+ for(const r of selected){const[o,a,m]=r.row;for(let h=0;h<5;h++){const edges=[...new Set(g.L.filter(l=>!l.some(p=>o.includes(p))&&l.every(p=>g.C[p][a]===h)).map(l=>{let edge=0;for(const p of l){const c=g.C[p].filter((_,k)=>k!==a);edge|=1<<(5*c[0]+c[1]);}return edge&m[h];}))].sort((a,b)=>a-b),key=edges.join(",");if(!games.has(key))games.set(key,{edges,slices:[]});games.get(key).slices.push([r.token,h]);slices++;}}
+ let states=0;const out=[];for(const v of games.values()){const a=local(v.edges,{nodes:25000000,memo:250000,millis:40000});u.ok(a.result===true,"Fresh selected donor local game");states+=a.nodes;out.push({...v,result:a.result,nodes:a.nodes});}
+ return{format:"FAMILY19-SELECTED-DONOR-LOCAL-AUDIT-V1",candidate_only:true,selection_census:censusPin,method:"optimized exact local recurrence",solver_git_blob:"34d8b8c2ff7754c601af9318363f8c454bf60b9f",selected_rows:selected.length,slices,distinct_games:out.length,states,games:out,source_admission:false,refs_mutated:false};
+}
